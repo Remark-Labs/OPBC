@@ -1,0 +1,121 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Digital loans from the Black Hills Library Digital Consortium and Siouxland Libraries with a South Dakota Digital Consortium card.",
+      "quote": "You can use your South Dakota Digital Consortium card to borrow titles from these partner libraries:\nBlack Hills Library Digital Consortium\nSiouxland Libraries",
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Download free e-books and audiobooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Download free eBooks and audiobooks directly to your portable devices and computers.",
+      "url": "https://hazelmeyermemorial.yoursdlibrary.org/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Stop in the library to get your free library number and visit http://southdakota.lib.overdrive.com to check out your favorite book from home.",
+          "url": "https://www.cityofdesmet.com/library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "South Dakota State Library electronic resources",
+      "details": "Free online research databases and educational resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The South Dakota State Library provides a collection of free online research and educational resources and databases for a variety of ages and interests.",
+      "url": "https://hazelmeyermemorial.yoursdlibrary.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Four public computers with high-speed internet.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The city library is located just off the north end of main street in De Smet. In addition to books and magazines for children and adults, it provides internet access and many other educational opportunities. The library has 4 computers with high-speed internet access available for public use. In addition, visitors can find the De Smet News on microfilm, a Laura Ingalls Wilder display case, and 5 Harvey Dunn original paintings.",
+      "url": "https://www.cityofdesmet.com/library",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "De Smet News",
+      "details": "Consult the local newspaper on microfilm.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The city library is located just off the north end of main street in De Smet. In addition to books and magazines for children and adults, it provides internet access and many other educational opportunities. The library has 4 computers with high-speed internet access available for public use. In addition, visitors can find the De Smet News on microfilm, a Laura Ingalls Wilder display case, and 5 Harvey Dunn original paintings.",
+      "url": "https://www.cityofdesmet.com/library",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby reciprocal lending",
+      "details": "Borrow digital titles from the Black Hills Library Digital Consortium and Siouxland Libraries.",
+      "limits": "unknown",
+      "restrictions": "South Dakota Digital Consortium card.",
+      "quote": "You can use your South Dakota Digital Consortium card to borrow titles from these partner libraries:\nBlack Hills Library Digital Consortium\nSiouxland Libraries",
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Hazel L Meyer Memorial Library",
+          "url": "https://southdakota.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "park_passes",
+      "name": "Check Out South Dakota State Parks",
+      "details": "Borrow a state park pass free of charge.",
+      "limits": "Up to three days.",
+      "restrictions": "unknown",
+      "quote": "Library patrons can check out a state park pass from a participating library, free of charge, for up to three days.",
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Hazel L. Meyer Library\nDeSmet",
+          "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://hazelmeyermemorial.yoursdlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sd38-home.txt.gz"
+    },
+    {
+      "url": "https://www.cityofdesmet.com/library",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sd38-city.txt.gz"
+    },
+    {
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sd-consortium.txt.gz"
+    },
+    {
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sdparks-local.txt.gz"
+    }
+  ]
+}

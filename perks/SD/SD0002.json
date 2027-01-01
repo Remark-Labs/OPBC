@@ -1,0 +1,104 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Digital loans from the Black Hills Library Digital Consortium and Siouxland Libraries with a South Dakota Digital Consortium card.",
+      "quote": "You can use your South Dakota Digital Consortium card to borrow titles from these partner libraries:\nBlack Hills Library Digital Consortium\nSiouxland Libraries",
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Collection loans",
+      "details": "Check out books, DVDs, newspapers and electronic resources.",
+      "limits": "unknown",
+      "restrictions": "Library cardholders.",
+      "quote": "We have a large selection of books, DVDs, newspapers, and electronic resources available to be checked out by our library card holders.",
+      "url": "https://www.alcesterlibrary.com/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Free access to South Dakota Titles to Go e-books and audiobooks on computers and mobile devices.",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "quote": "We offer ebooks and audiobooks through OverDrive (using the free Libby app), free with your library card 24/7. Read on phones, tablets, computers and eReaders including Kindle from our South Dakota Titles to Go Overdrive website or on mobile devices using the Libby app.",
+      "url": "https://www.alcesterlibrary.com/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby reciprocal lending",
+      "details": "Borrow digital titles from the Black Hills Library Digital Consortium and Siouxland Libraries.",
+      "limits": "unknown",
+      "restrictions": "South Dakota Digital Consortium card.",
+      "quote": "You can use your South Dakota Digital Consortium card to borrow titles from these partner libraries:\nBlack Hills Library Digital Consortium\nSiouxland Libraries",
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Alcester Public Library",
+          "url": "https://southdakota.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "park_passes",
+      "name": "Check Out South Dakota State Parks",
+      "details": "Borrow a state park pass free of charge.",
+      "limits": "Up to three days.",
+      "restrictions": "unknown",
+      "quote": "Library patrons can check out a state park pass from a participating library, free of charge, for up to three days.",
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Alcester Community Library\nAlcester",
+          "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.alcesterlibrary.com/about-us",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://alcester.sdcity.gov/library",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.alcesterlibrary.com/resources",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.alcesterlibrary.com/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sd2-home.txt.gz"
+    },
+    {
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sd-consortium.txt.gz"
+    },
+    {
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sdparks-local.txt.gz"
+    }
+  ]
+}

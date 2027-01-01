@@ -1,0 +1,62 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "delivery_and_pickup",
+      "name": "Hamlin-Codington bookmobile",
+      "details": "Year-round bookmobile service to communities and care centers in Hamlin and Codington counties.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The bookmobile travels year-round to Schools, communities and care centers in Hamlin & Codington counties.",
+      "url": "https://hcbookmobile.yoursdlibrary.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "South Dakota State Library electronic resources",
+      "details": "Free online research and educational databases.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The South Dakota State Library provides a collection of free online research and educational resources and databases for a variety of ages and interests.",
+      "url": "https://hcbookmobile.yoursdlibrary.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "park_passes",
+      "name": "Check Out South Dakota State Parks",
+      "details": "Borrow a state park pass free of charge.",
+      "limits": "Up to three days.",
+      "restrictions": "unknown",
+      "quote": "Library patrons can check out a state park pass from a participating library, free of charge, for up to three days.",
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Hamlin-Codington Regional Bookmobile Library\nHamlin-Codington",
+          "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://hcbookmobile.yoursdlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sd32-home.txt.gz"
+    },
+    {
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sdparks-local.txt.gz"
+    }
+  ]
+}
