@@ -1,0 +1,88 @@
+{
+  "coverage": {
+    "databases": "documented",
+    "park_passes": "not_found",
+    "shared_ebooks": "documented",
+    "reciprocal_cards": "documented"
+  },
+  "perks": [
+    {
+      "topic": "reciprocal_cards",
+      "type": "other",
+      "name": "Ocean State Libraries",
+      "scope": "All Rhode Island public libraries",
+      "details": "Use public libraries statewide at no charge.",
+      "limits": "unknown",
+      "restrictions": "Ocean State Libraries cardholders.",
+      "quote": "Ocean State Libraries cardholders can use any public library in the state free of charge.",
+      "url": "https://myrilibrary.com/questions/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "AskRI",
+      "scope": "Rhode Island statewide reference service",
+      "details": "Access research resources through the state reference portal.",
+      "limits": "unknown",
+      "restrictions": "Available to Rhode Island residents.",
+      "quote": "AskRI.org is designed to be a comprehensive research resource for Rhode Island residents.",
+      "url": "https://www.askri.org/about/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "scope": "Ocean State Libraries eZone",
+      "details": "Borrow e-books and audiobooks.",
+      "limits": "unknown",
+      "restrictions": "Ocean State Library card.",
+      "quote": "Use your Ocean State Library Card to borrow ebooks and audiobooks.",
+      "url": "https://middletownpubliclibraryri.org/libby-digital-downloads",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://myrilibrary.com/questions/",
+      "date_read": "2027-01-01",
+      "snapshot": "ri-card.txt.gz"
+    },
+    {
+      "url": "https://warwicklibrary.org/get-library-card",
+      "date_read": "2027-01-01",
+      "snapshot": "ri-w.txt.gz"
+    },
+    {
+      "url": "https://www.askri.org/about/",
+      "date_read": "2027-01-01",
+      "snapshot": "ri-about.txt.gz"
+    },
+    {
+      "url": "https://middletownpubliclibraryri.org/libby-digital-downloads",
+      "date_read": "2027-01-01",
+      "snapshot": "ri-ebooks.txt.gz"
+    },
+    {
+      "url": "https://www.askri.org/topics/library-references/",
+      "date_read": "2027-01-01",
+      "snapshot": "ri-db.txt.gz"
+    },
+    {
+      "url": "https://barringtonlibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://newportlibraryri.org/library-services/museum-passes/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://lincolnlibrary.com/museum-passes",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}

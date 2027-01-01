@@ -1,0 +1,117 @@
+{
+  "coverage": {
+    "databases": "documented",
+    "park_passes": "documented",
+    "shared_ebooks": "documented",
+    "reciprocal_cards": "documented"
+  },
+  "perks": [
+    {
+      "topic": "reciprocal_cards",
+      "type": "other",
+      "name": "HomeCard",
+      "scope": "Participating libraries in Chittenden, Grand Isle, Franklin and Addison counties",
+      "details": "Borrow from other libraries in the cooperative.",
+      "limits": "unknown",
+      "restrictions": "Use a library card issued by your home community.",
+      "quote": "With a library card issued from your home community, you can check out materials from libraries in Chittenden, Grand Isle, Franklin, and Addison counties.",
+      "url": "https://brownelllibrary.org/homecard/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Vermont Online Library",
+      "scope": "Vermont residents",
+      "details": "Access journals, newspapers, e-books and specialized research tools.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Vermont Online Library (VOL), is a suite of digital, authoritative databases providing Vermont residents, students, and libraries with access to scholarly journals, newspapers, eBooks, and specialized research tools.",
+      "url": "https://damlvt.org/index.php/digital-library",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "scope": "Green Mountain Library Consortium (LUV)",
+      "details": "Download digital audio and e-books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "LUV (Overdrive/Libby), a GMLC (Green Mountain Library Consortium) project, provides downloadable audio and eBooks.",
+      "url": "https://damlvt.org/index.php/digital-library",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "The Palace Project",
+      "scope": "Vermont Department of Libraries program",
+      "details": "Free digital books and audio.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Palace Project, sponsored by the Vermont Department of Libraries, offers free e-book and e-audio content.",
+      "url": "https://www.georgiapubliclibraryvt.org/online-resources.html",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "park_passes",
+      "type": "park_passes",
+      "name": "Vermont State Parks Pass",
+      "scope": "Participating Vermont libraries including Highgate, Chelsea and Putney",
+      "details": "Day entry at participating Vermont state parks.",
+      "limits": "Up to eight people in one vehicle.",
+      "restrictions": "unknown",
+      "quote": "This pass provides free day admission for up to 8 people in one vehicle.",
+      "url": "https://hlccvt.org/library-day-passes/",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://brownelllibrary.org/homecard/",
+      "date_read": "2027-01-01",
+      "snapshot": "vt-card.txt.gz"
+    },
+    {
+      "url": "https://damlvt.org/index.php/digital-library",
+      "date_read": "2027-01-01",
+      "snapshot": "vt-daml.txt.gz"
+    },
+    {
+      "url": "https://www.georgiapubliclibraryvt.org/online-resources.html",
+      "date_read": "2027-01-01",
+      "snapshot": "vt-online.txt.gz"
+    },
+    {
+      "url": "https://damlvt.org/index.php/services/attraction-passes/vermont-state-parks",
+      "date_read": "2027-01-01",
+      "snapshot": "vt-parks2.txt.gz"
+    },
+    {
+      "url": "https://www.chelsealibrary.com/museum--park-passes.html",
+      "date_read": "2027-01-01",
+      "snapshot": "vt-chelsea.txt.gz"
+    },
+    {
+      "url": "https://putneylibrary.org/borrow-and-download/park-and-museum-passes/",
+      "date_read": "2027-01-01",
+      "snapshot": "vt-putney.txt.gz"
+    },
+    {
+      "url": "https://fairfaxvtlibrary.org/services/area-attraction-passes/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://hlccvt.org/library-day-passes/",
+      "date_read": "2027-01-01",
+      "snapshot": "vt-high.txt.gz"
+    },
+    {
+      "url": "https://www.marylbloodmemoriallibrary.org/passes",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}

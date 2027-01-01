@@ -1,0 +1,100 @@
+{
+  "coverage": {
+    "databases": "documented",
+    "park_passes": "documented",
+    "shared_ebooks": "documented",
+    "reciprocal_cards": "documented"
+  },
+  "perks": [
+    {
+      "topic": "reciprocal_cards",
+      "type": "other",
+      "name": "Monadnock Regional Library Consortium",
+      "scope": "Jaffrey, Rindge and Marlborough in New Hampshire",
+      "details": "Reciprocal borrowing among member libraries.",
+      "limits": "unknown",
+      "restrictions": "Cardholders in good standing.",
+      "quote": "In July 2024, the Monadnock Regional Library Consortium was founded by the Jaffrey Public Library in Jaffrey and the Ingalls Memorial Library in Rindge. Both libraries extended reciprocal borrowing privileges to all cardholders in good standing, expanding patron access at no extra cost to taxpayers. In the fall of 2024, the Frost-Free Library in Marlborough joined the group, essentially allowing us to provide the collections and services of three libraries to our patrons.",
+      "url": "https://townofjaffrey.com/588/Monadnock-Regional-Library-Consortium",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "scope": "New Hampshire State Library database program for public libraries",
+      "details": "Find reviews and recommendations for similar books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "NoveList Plus provides reviews, read-alikes, and other content for librarians and readers.",
+      "url": "https://nhsl.libguides.com/databasesupport",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "New Hampshire Downloadable Books",
+      "scope": "Member public libraries of the NHDB consortium",
+      "details": "Access the shared digital collection, which may include e-books, digital audiobooks and magazines.",
+      "limits": "unknown",
+      "restrictions": "Cardholders at member libraries.",
+      "quote": "The NHDB consortium is funded by its member public libraries. Member libraries have access to the digital collaborative collection and as such, their library card-holders are authorized users. The community served by this collection is diverse and as such, the collection must reflect the needs, interests, and viewpoints of this large community in its entirety, taking into consideration access needs in a digital environment.\nThe collection is broad, current, and popular. The collection may include, but is not limited to, eBooks, digital audiobooks, and digital magazines.",
+      "url": "https://nhsl.libguides.com/nhdb/home",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "park_passes",
+      "type": "park_passes",
+      "name": "New Hampshire State Parks Pass",
+      "scope": "Participating New Hampshire libraries including Hall Memorial and Pillsbury Free Library",
+      "details": "Day-use admission on the date printed on the pass.",
+      "limits": "Two adults and four children. Exclusions include camping, metered parking and certain parks and attractions.",
+      "restrictions": "Valid library card required.",
+      "quote": "Each library pass is valid for the date listed on the pass and grants admission for two adults and four children to any day-use park at no additional charge.\nYou must have a valid library card to use this pass.\nOne pass is available per day.\nYou may call to reserve a pass up to one week in advance.\nNot valid at the Cannon Mountain Aerial Tramway, the Flume Gorge, Hampton Beach State Park – South Beach, Wallis Sands State Park, or metered parking.\nThe pass may not be used for camping fees.",
+      "url": "https://hallmemoriallibrary.org/museum-passes",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://townofjaffrey.com/588/Monadnock-Regional-Library-Consortium",
+      "date_read": "2027-01-01",
+      "snapshot": "nh-card.txt.gz"
+    },
+    {
+      "url": "https://nhsl.libguides.com/databasesupport",
+      "date_read": "2027-01-01",
+      "snapshot": "nh-db.txt.gz"
+    },
+    {
+      "url": "https://nhsl.libguides.com/nhdb/home",
+      "date_read": "2027-01-01",
+      "snapshot": "nh-books.txt.gz"
+    },
+    {
+      "url": "https://hallmemoriallibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "snapshot": "nh-hall.txt.gz"
+    },
+    {
+      "url": "https://library.warnernh.gov/services/passes-2/",
+      "date_read": "2027-01-01",
+      "snapshot": "nh-warner.txt.gz"
+    },
+    {
+      "url": "https://www.nhstateparks.org/fees-reservations/buy-or-renew-a-season-pass",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.concordnh.gov/607/Museum-Passes",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://nhlibraries.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}

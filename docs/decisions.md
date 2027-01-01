@@ -1,5 +1,21 @@
 # Decisions
 
+## 2027-01-01 · Vermont, New Hampshire and Rhode Island
+
+- Preserve the regional boundaries of Vermont HomeCard and New Hampshire's
+  Monadnock consortium. Do not project these borrowing rights onto every
+  library in either state. The Vermont and New Hampshire park entries refer
+  to participating public libraries, with local procedures kept local.
+- Rhode Island park passes are marked `not_found`. Searched for state park
+  entry and beach parking benefits through public libraries. Reviewed the
+  statewide My RI Library questions and the [Barrington](https://barringtonlibrary.org/museum-passes),
+  [Newport](https://newportlibraryri.org/library-services/museum-passes/) and
+  [Lincoln](https://lincolnlibrary.com/museum-passes) pass lists. A zoo or
+  aquarium discount does not establish a park entry benefit. The state parks
+  host returned 403, so no claim about absence of a program is warranted.
+- Respect the Vermont state hosts' robots exclusions. Use accessible library
+  descriptions of the programs and record the actual participating libraries.
+
 ## 2027-01-01 · First access review
 
 - Same-day DNS checks of Anchor Point confirm the worker's initial observation.
