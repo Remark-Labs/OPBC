@@ -2,6 +2,11 @@
 
 ## 2027-01-01 · Montana MT0074 through MT0064 and local read accounting
 
+- After the New Hampshire merge, added the initial failures for NH0005,
+  NH0011 and NH0017 from the [dated collection log](workers/3.md). The
+  first two failures occurred at robots endpoints. Kensington timed out
+  on the homepage. No same-day attempt counts as a later retry.
+
 - [Valier](https://www.townofvalier.com/public-library) and
   [Three Forks](https://threeforksmontana.us/three-forks-community-library)
   have substantive city pages. An older Valier link did not resolve
