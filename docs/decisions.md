@@ -1,5 +1,13 @@
 # Decisions
 
+## 2027-01-01 · Ohio statewide and regional access and reviews through PR #224
+
+- Reviewed 24 public pages. Matched 239 excerpts to 20 archives for 70 database and learning entries, ten shared digital and accessible reading entries, nine card and lending entries and one regional vehicle pass. The public Ohio Web Library index repeats resources by subject. Counted each title once there. Matched individually named EBSCOhost products to the network’s Libraries Connect Ohio offer. Preserved the in-library Ancestry restriction.
+- The State Library’s digital and account links returned 404. Used the consortium and public library sources. Chillicothe still lists 30 holds. Archbold dates the reduction to 20 to May 15, 2025. Westerville and Mansfield Richland confirm 20. Kept loan terms tied to the publishing systems, with separate CLEVNET services. Skipped a robots-excluded secondary source for accessible books.
+- The [Ohio State Parks Foundation](https://ohiostateparksfoundation.org/about-us) describes free general admission. The [Great Parks operator](https://www.greatparks.org/about/community-access) explicitly lists a dated vehicle pass for adult Cincinnati and Hamilton County cardholders. The library page does not name that park in its visible partner list, so left current inventory and the amount of any savings unspecified. Excluded museum, conservatory and arboretum passes from park entry.
+- PR #223 supplied six partner-only Finger Lakes systems. Restored the Cayuga County member list for NY0138 and NY0140 from the worker’s original captures. The Moravia and Union Springs anchors point to the two local sites. Ovid’s robots redirect returned HTML. Groton’s two HTTP 500 responses count for one day and need two later UTC retry dates.
+- PR #224 supplied six partner-only Michigan systems. Confirmed five homepage exclusions from the cached rules. Sherman Township returned no readable content. All twelve partner reviews stay outside the local read count.
+
 ## 2027-01-01 · Arrowhead Library System and MN0030 through MN0025
 
 - Matched the [Arrowhead directory](https://www.alslib.info/connect-with-your-public-library-website/) to the six roster names and cities, including the abbreviated Mt. Iron entry at OverDrive. Used named memberships and the regional application for Arrowhead terms. Counted local reads for Virginia, Two Harbors, Mountain Iron and Moose Lake. Checked all 173 local and 27 regional excerpts against the saved text.
