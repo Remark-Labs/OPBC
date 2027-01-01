@@ -70,14 +70,26 @@
       "details": "Borrow tools and equipment and place holds through the catalog."
     },
     {
-      "type": "other",
+      "type": "delivery_and_pickup",
       "name": "Homebound Delivery",
-      "limits": "Up to ten items on the last Thursday of each month.",
+      "limits": "Up to ten items on the last Thursday of each month. Four-week loans with one four-week renewal if no one is waiting.",
       "restrictions": "Granby residents, local care facility residents or primary caregivers of Granby residents. Hometown card and application required. Minimum four weeks homebound.",
       "quote": "Deliveries to residences are made on the last Thursday of the month, with a maximum of 10 items per delivery.",
       "url": "https://www.granby-ct.gov/523/Homebound-Delivery",
       "date_read": "2027-01-01",
-      "details": "Home delivery of library materials."
+      "details": "Home delivery of library materials.",
+      "additional_sources": [
+        {
+          "quote": "Local library lovers who have difficulty leaving their homes permanently or temporarily due to disability, health issues, inability to drive, and similar reasons. Residents of local care facilities, primary caregivers of homebound patrons and new mothers/fathers home with a newborn are also eligible.\n\nAPPLICANTS MUST:\n\nBe a Granby resident, reside in a Granby care facility, or are the primary caregiver of a Granby resident.\n\nPossess a valid library card for the town of residence. Granby residents without a library card can apply by phone or on the library’s website.\n\nBe permanently or temporarily homebound for a minimum of four weeks.\n\nComplete and submit a Homebound Delivery Service application. Applications may be completed online, by phone, or mail.",
+          "url": "https://www.granby-ct.gov/523/Homebound-Delivery",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "2) Materials are loaned for four weeks. Items for which no other borrowers are waiting may be renewed once for an additional four weeks.\n\n3) Pickups and deliveries will be made at the door of the residence by library staff or volunteers. Library staff and volunteers cannot enter private homes.",
+          "url": "https://www.granby-ct.gov/523/Homebound-Delivery",
+          "date_read": "2027-01-01"
+        }
+      ]
     },
     {
       "type": "interlibrary_loan",

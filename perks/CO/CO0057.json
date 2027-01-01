@@ -75,14 +75,21 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "delivery_and_pickup",
       "name": "Library at Your Door",
       "limits": "Two approvals monthly, one checkout at a time",
       "restrictions": "Patrons in good standing, subject to item eligibility",
-      "details": "Request eligible books or DVDs for direct delivery",
+      "details": "Eligible requests are shipped to the patron at no charge and must be returned to a library desk.",
       "quote": "The Library at Your Door service offers you a way to request books or DVD’s that the Spanish Peaks Library District doesn’t already own.",
       "url": "https://www.spld.org/services/library-at-your-door/",
-      "date_read": "2027-01-01"
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Is free for Spanish Peaks Library Patrons in good standing.\nAllows you to request items NOT already owned by the library or are marked LOST or MISSING.\nMust be at least 6 months old.\nMay be a book, large print book, or a DVD/Blu-Ray.\nCannot be a test prep guide, textbook or planner.\nMust be Prime Eligible or $20.00 or less and Shipping $5.00 or less.\nWhen approved, will ship directly to your door via Amazon.\nMust be returned to the library front desk at either the Walsenburg or Gardner locations, during open hours by the given due date.\nPatrons are limited to 2 approved Library at Your Door items per month, with only 1 Library at Your Door item checked out at a time.",
+          "url": "https://www.spld.org/services/library-at-your-door/",
+          "date_read": "2027-01-01"
+        }
+      ]
     },
     {
       "type": "rooms_and_spaces",

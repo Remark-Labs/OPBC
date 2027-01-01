@@ -150,11 +150,11 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "delivery_and_pickup",
       "name": "Bookmobile",
       "details": "Check out books, magazines and other materials on the bookmobile.",
       "quote": "Cardholders in good standing can check out books, magazines, and other materials right from the Bookmobile — no trip to the library required. It’s the same great service, just delivered with a little extra heart.",
-      "limits": "Two to four weeks, aligned with the next visit.",
+      "limits": "Two to four weeks, aligned with the next visit. The bookmobile is not wheelchair accessible.",
       "restrictions": "Cardholders in good standing must choose bookmobile or library checkout, not both.",
       "url": "https://adaircountypubliclibrary.com/bookmobile/",
       "date_read": "2027-01-01",
@@ -168,11 +168,16 @@
           "quote": "Library Card Required: A valid library card is required to borrow materials.\nLoan Periods: Items have a flexible checkout period aligned with the next scheduled visit (2–4 weeks).",
           "url": "https://adaircountypubliclibrary.com/bookmobile/",
           "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note: The Bookmobile is not wheelchair accessible.",
+          "url": "https://adaircountypubliclibrary.com/bookmobile/",
+          "date_read": "2027-01-01"
         }
       ]
     },
     {
-      "type": "other",
+      "type": "delivery_and_pickup",
       "name": "Homebound delivery",
       "details": "Receive materials at home.",
       "quote": "Homebound Delivery: Direct-to-home delivery is available for those unable to visit the Bookmobile or library.",
@@ -189,7 +194,7 @@
       ]
     },
     {
-      "type": "borrowing_holds_and_fines",
+      "type": "delivery_and_pickup",
       "name": "Bookmobile loans and requests",
       "details": "Request items for the next bookmobile visit.",
       "quote": "Library Card Required: A valid library card is required to borrow materials.\nLoan Periods: Items have a flexible checkout period aligned with the next scheduled visit (2–4 weeks).\nHolds & Requests: Patrons may request specific items or types of materials for their next visit.",

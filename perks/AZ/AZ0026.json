@@ -60,14 +60,21 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "delivery_and_pickup",
       "name": "Curbside pickup",
       "details": "Request books and DVDs for pickup.",
       "quote": "Patrons are currently able to request books and DVDs for pickup.",
       "limits": "Five items per household.",
       "restrictions": "Place items on hold first.",
       "url": "https://cityofsafford.us/816/Additional-Services",
-      "date_read": "2027-01-01"
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "•5 items total per household\n•Items must be placed on hold to qualify for curb side pickup\n•Please allow 2 hours for holds to be ready. Holds placed after 4pm will be available the next business day.\n•Pick up between Noon – 6PM. Call us at 928-432-4165 when you are in front of the library and we will bring books to you. Have your library card or picture ID ready.",
+          "url": "https://cityofsafford.us/816/Additional-Services",
+          "date_read": "2027-01-01"
+        }
+      ]
     },
     {
       "type": "document_services",

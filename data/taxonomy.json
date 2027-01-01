@@ -89,9 +89,19 @@
     "examples": ["Suspending a hold", "Automatic renewals", "Fine-free borrowing"],
     "services": ["My First Library Card", "Courtesy Renewals", "Lucky Day"]
   },
+  "delivery_and_pickup": {
+    "definition": "Receive or return library materials through home delivery, mail, mobile libraries, pickup lockers, curbside service or drive-through windows.",
+    "examples": ["Homebound delivery", "Curbside pickup", "Hold locker", "Bookmobile"],
+    "services": ["Books by Mail", "Zip Books", "Holds Hopper", "SmartAxess"]
+  },
+  "accessible_reading_and_technology": {
+    "definition": "Use adapted reading formats, specialized library services or assistive technology for people with disabilities.",
+    "examples": ["Talking book player", "Braille magazines", "Large-print books", "Screen reader", "Video magnifier"],
+    "services": ["National Library Service for the Blind and Print Disabled", "BARD", "Bookshare", "NFB-NEWSLINE", "NVDA", "Microsoft Narrator"]
+  },
   "other": {
     "definition": "A documented patron benefit that fits none of the named categories.",
-    "examples": ["Bookmobile", "Home delivery of holds"],
-    "services": ["Books by Mail", "Talking Book Service"]
+    "examples": ["Monthly book giveaways", "Personalized reading lists"],
+    "services": ["Dolly Parton’s Imagination Library", "Wowbrary"]
   }
 }

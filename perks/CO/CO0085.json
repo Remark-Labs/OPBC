@@ -215,7 +215,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "in_person_services",
+      "type": "delivery_and_pickup",
       "name": "Bookmobile and Book Van",
       "limits": "unknown",
       "restrictions": "unknown",
@@ -225,14 +225,21 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "in_person_services",
+      "type": "delivery_and_pickup",
       "name": "Home delivery",
-      "limits": "Ten items in one bag per address per delivery. Request by noon Friday for Tuesday delivery.",
+      "limits": "Ten items in one bag per address per delivery. Request by noon Friday for Tuesday delivery, subject to closures and holidays.",
       "restrictions": "unknown",
       "details": "Free delivery of most catalog items in and around Montrose and Olathe.",
       "quote": "The Montrose Library offers delivery of most items in our catalog right to your door for free!",
       "url": "https://www.montroselibrary.org/outreach/",
-      "date_read": "2027-01-01"
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "All deliveries are on Tuesdays, unless it is a major/federal holiday or library closure.\nPlease note that any requests for deliveries must be received by noon the Friday before delivery (otherwise it will processed the following week).\nWe deliver in and around the City of Montrose and the Town of Olathe.\nDue to limited space in the outreach delivery vehicle, the library allows 10 items in one delivery bag per address per delivery.",
+          "url": "https://www.montroselibrary.org/outreach/",
+          "date_read": "2027-01-01"
+        }
+      ]
     }
   ],
   "pages_read": [

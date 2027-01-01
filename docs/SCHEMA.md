@@ -152,6 +152,8 @@ source groups them under a broader heading.
 | `public_computers_and_wifi` | Public terminals, on-site laptops, guest computer passes, internet and Wi-Fi | Take-home devices and hotspots, equipment for creative work |
 | `document_services` | Printing, faxing, copying and ordinary document scanning, including remote print jobs | 3D printers, studio equipment and archival digitization |
 | `borrowing_holds_and_fines` | Local borrowing terms, renewals, hold management and waived late fees | Eligibility and registration fees belong in `card`. Keep unrelated delivery services separate. |
+| `delivery_and_pickup` | Home or postal delivery of loans, mobile libraries, smart lockers, curbside and drive-through collection or returns | Routine desk pickup and holds stay under circulation. Requests to other libraries stay under interlibrary loan. Free books for families to keep are gifts. |
+| `accessible_reading_and_technology` | Adapted formats, talking book libraries, screen readers, magnifiers and support using assistive devices | Ordinary audiobooks and general computer access keep their own types. A delivery service with an eligibility restriction remains delivery. |
 
 Use the actual service name. If one sentence supports more than one distinct
 benefit, cite it for each. A question, menu heading or mention of a service

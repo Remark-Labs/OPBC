@@ -70,14 +70,21 @@
       "quote": "Computers in our lab provide access to the internet and library catalog."
     },
     {
-      "type": "other",
+      "type": "delivery_and_pickup",
       "name": "Curbside pickup",
       "details": "Staff bring requested items to your vehicle.",
       "limits": "Contact the library the day before pickup.",
       "restrictions": "Library card and photo ID.",
       "url": "https://delnortecountylibrary.org/services-1",
       "date_read": "2027-01-01",
-      "quote": "Call us when you arrive and we will be happy to bring the items to your vehicle."
+      "quote": "Call us when you arrive and we will be happy to bring the items to your vehicle.",
+      "additional_sources": [
+        {
+          "quote": "To take advantage of this service, simply contact us on the day before desired pickup. We will need your Name, Phone number, Library Card number, and requested item(s). Call us when you arrive and we will be happy to bring the items to your vehicle. You will need to show your Library Card and Photo ID.",
+          "url": "https://delnortecountylibrary.org/services-1",
+          "date_read": "2027-01-01"
+        }
+      ]
     },
     {
       "type": "other",
@@ -90,14 +97,21 @@
       "quote": "Anyone with a DNCLD Library card can submit their manuscript for consideration."
     },
     {
-      "type": "other",
+      "type": "delivery_and_pickup",
       "name": "Zip Books",
       "details": "Free requests for books absent from the collection.",
       "limits": "unknown",
       "restrictions": "unknown",
       "url": "https://delnortecountylibrary.org/services-1",
       "date_read": "2027-01-01",
-      "quote": "If we don't have your book, then you can request it through the Zip program."
+      "quote": "If we don't have your book, then you can request it through the Zip program.",
+      "additional_sources": [
+        {
+          "quote": "Your library. Delivered! If we don't have your book, then you can request it through the Zip program. Zip Books is free, easy to use, and extremely popular with the public.",
+          "url": "https://delnortecountylibrary.org/services-1",
+          "date_read": "2027-01-01"
+        }
+      ]
     },
     {
       "type": "research_and_reference_databases",

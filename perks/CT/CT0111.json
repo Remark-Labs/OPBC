@@ -370,14 +370,26 @@
       "details": "Request items statewide for pickup in North Haven."
     },
     {
-      "type": "other",
+      "type": "delivery_and_pickup",
       "name": "Homebound Delivery Service",
       "limits": "One delivery or pickup per week.",
-      "restrictions": "Items must be available at the library or ready on the hold shelf.",
+      "restrictions": "North Haven residents. Items must be available at the library or ready on the hold shelf.",
       "quote": "If you are a North Haven resident interested in our homebound delivery program, you can call us at (203) 239-5803 to register.",
       "url": "https://www.northhavenlibrary.net/homebound-delivery",
       "date_read": "2027-01-01",
-      "details": "North Haven residents may register by phone for home delivery."
+      "details": "North Haven residents may register by phone for home delivery.",
+      "additional_sources": [
+        {
+          "quote": "To schedule a delivery, library items must currently be available, on the shelf in our library, or already on our hold shelf for you.",
+          "url": "https://www.northhavenlibrary.net/homebound-delivery",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "One delivery or pick up can be scheduled per week.",
+          "url": "https://www.northhavenlibrary.net/homebound-delivery",
+          "date_read": "2027-01-01"
+        }
+      ]
     }
   ],
   "pages_read": [

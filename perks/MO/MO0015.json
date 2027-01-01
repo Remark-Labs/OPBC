@@ -90,14 +90,21 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "delivery_and_pickup",
       "name": "Homebound Services",
       "limits": "Every two weeks.",
       "restrictions": "Within Kirksville city limits for individual residents.",
       "details": "Volunteers deliver materials to Kirksville residents and local nursing homes and care facilities.",
       "quote": "The homebound service also delivers to local nursing homes and care facilities.",
       "url": "https://www.adairco.org/digital-resources/homebound-services",
-      "date_read": "2027-01-01"
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Patrons living within the city limits of Kirksville may call the library for library materials.\nDelivery is every two weeks by library volunteers.",
+          "url": "https://www.adairco.org/digital-resources/homebound-services",
+          "date_read": "2027-01-01"
+        }
+      ]
     },
     {
       "type": "online_learning_and_tutoring",

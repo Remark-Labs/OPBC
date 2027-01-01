@@ -110,7 +110,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "borrowing_holds_and_fines",
+      "type": "delivery_and_pickup",
       "name": "Outdoor pickup locker",
       "limits": "unknown",
       "restrictions": "unknown",
@@ -118,6 +118,23 @@
       "quote": "• Outdoor Locker- These lockers are located outside BPL Downtown by the front door and are accessible anytime.",
       "url": "https://bentonvillelibrary.org/about-us/faqs",
       "date_read": "2027-01-01"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Community pickup locker",
+      "details": "Collect held items in a Bentonville Community Center locker.",
+      "limits": "Available when the community center is open.",
+      "restrictions": "unknown",
+      "quote": "• Community Locker- These lockers are located inside the Bentonville Community Center, at 1101 SW Citizens Circle and are available whenever the Community Center is open.",
+      "url": "https://bentonvillelibrary.org/about-us/faqs",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To place a hold on an item, log into your account, and select the item from the catalog. Click on the Place a Hold button. From there, you will be directed to answer some questions, including your preferred Pickup Location for your hold. Your three options are:",
+          "url": "https://bentonvillelibrary.org/about-us/faqs",
+          "date_read": "2027-01-01"
+        }
+      ]
     }
   ],
   "pages_read": [

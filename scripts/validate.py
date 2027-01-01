@@ -17,7 +17,7 @@ TYPES = set("""museum_and_attraction_passes park_passes library_of_things hotspo
 ebooks_and_audiobooks streaming_video_and_music newspapers_and_magazines online_learning_and_tutoring
 research_and_reference_databases makerspace_and_equipment rooms_and_spaces in_person_services
 local_discounts_and_partnerships seed_library interlibrary_loan public_computers_and_wifi
-document_services borrowing_holds_and_fines other""".split())
+document_services borrowing_holds_and_fines delivery_and_pickup accessible_reading_and_technology other""".split())
 
 
 def require(condition, message):

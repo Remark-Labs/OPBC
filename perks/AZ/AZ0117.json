@@ -150,14 +150,43 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "delivery_and_pickup",
       "name": "Home delivery",
       "details": "Free delivery and pickup of physical materials on the third Thursday of each month.",
       "quote": "If you’re a resident of Apache Junction or Gold Canyon and you don’t have easy access to the library building (due to disability, impairment, illness, or transportation limitations), you can receive physical library materials free to your door!\nIt’s Easy to Register\nContact Outreach Services at 480-474-5498 or email mcarbiener@apachejunctionaz.gov for information about Home Delivery Service. An application can be filled out over the phone or returned to the library in person, by mail or email. Download and print the application here. Or please fill out the Google form located here.\nHome Delivery Application\nIt’s Easy to Read, Listen, & Watch\nMaterials will be delivered and picked up monthly on every 3rd Thursday\nMaterials have a 4 week checkout period, plus 2 renewals",
       "limits": "Four weeks plus two renewals.",
       "restrictions": "Apache Junction or Gold Canyon residents with access barriers due to disability, impairment, illness or transportation.",
       "url": "https://www.ajpl.org/home-delivery-service/",
-      "date_read": "2027-01-01"
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Materials will be delivered and picked up monthly on every 3rd Thursday\nMaterials have a 4 week checkout period, plus 2 renewals\nMaterials in all formats are available including books (regular & large print), audiobooks (CDs & Playaways), and magazines",
+          "url": "https://www.ajpl.org/home-delivery-service/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Large-print collection",
+      "details": "Large-print books are available through the delivery service.",
+      "limits": "unknown",
+      "restrictions": "Apache Junction or Gold Canyon residents with access barriers due to disability, impairment, illness or transportation.",
+      "quote": "Materials in all formats are available including books (regular & large print), audiobooks (CDs & Playaways), and magazines",
+      "url": "https://www.ajpl.org/home-delivery-service/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "If you’re a resident of Apache Junction or Gold Canyon and you don’t have easy access to the library building (due to disability, impairment, illness, or transportation limitations), you can receive physical library materials free to your door!",
+          "url": "https://www.ajpl.org/home-delivery-service/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Materials will be delivered and picked up monthly on every 3rd Thursday\nMaterials have a 4 week checkout period, plus 2 renewals",
+          "url": "https://www.ajpl.org/home-delivery-service/",
+          "date_read": "2027-01-01"
+        }
+      ]
     }
   ],
   "pages_read": [

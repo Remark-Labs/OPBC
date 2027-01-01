@@ -130,14 +130,26 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "delivery_and_pickup",
       "name": "Home delivery",
       "limits": "15 items for four weeks",
       "restrictions": "Englewood residents with a card in good standing who cannot visit due to age, illness, accident or disability",
       "details": "Delivery and pickup of library materials",
       "quote": "Library staff work with participants to select and deliver materials to their homes on a regular basis.",
       "url": "https://www.englewoodco.gov/parks_recreation_library_golf/library/services/home_delivery_services.php",
-      "date_read": "2027-01-01"
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Home Delivery is designed for people who, due to age, illness, accident, or disability, are unable to visit the library in person.",
+          "url": "https://www.englewoodco.gov/parks_recreation_library_golf/library/services/home_delivery_services.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Participants will need to have an Englewood Public Library card in good standing and live within the city limits of Englewood, Colorado.\nHome Delivery Service allows for up to 15 items to be checked out per library card.\nCheck-out period is for four (4) weeks with the option to renew if there are no active holds on the selected item.\nMaterials to be returned will also be picked up during these visits.",
+          "url": "https://www.englewoodco.gov/parks_recreation_library_golf/library/services/home_delivery_services.php",
+          "date_read": "2027-01-01"
+        }
+      ]
     },
     {
       "type": "public_computers_and_wifi",

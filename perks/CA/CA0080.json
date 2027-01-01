@@ -97,14 +97,26 @@
       ]
     },
     {
-      "type": "other",
+      "type": "delivery_and_pickup",
       "name": "Homebound Delivery Service",
       "details": "Volunteers bring library selections to the home.",
-      "limits": "Ten items per month with monthly delivery.",
+      "limits": "Ten items per month, delivered monthly. No late fees. Borrowers are responsible for lost or damaged items.",
       "restrictions": "Approved Newport Beach residents unable to visit a branch.",
       "url": "https://www.newportbeachlibrary.org/services/homebound",
       "date_read": "2027-01-01",
-      "quote": "Homebound Delivery Service: We bring library books and other items to Newport Beach residents who cannot visit a branch."
+      "quote": "Homebound Delivery Service: We bring library books and other items to Newport Beach residents who cannot visit a branch.",
+      "additional_sources": [
+        {
+          "quote": "After you apply and are accepted, we match you with a trained volunteer helper. They will bring items to your front door once a month. Tell us what you like to read so we can pick items for you.",
+          "url": "https://www.newportbeachlibrary.org/services/homebound",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Deliveries are once a month at an arranged time. The volunteer will leave items at your front door and take back items that are due.\nFines and responsibility\nThere are no late fees for items from this program. You are responsible for any items that are lost or damaged.\nWhat you can borrow\nYou can borrow up to 10 items per month. Items include books (regular and large print), audiobooks, CDs, children’s books, and movies. Once you join, the delivery service handles your physical checkouts, but you can still use online library services with your card number.",
+          "url": "https://www.newportbeachlibrary.org/services/homebound",
+          "date_read": "2027-01-01"
+        }
+      ]
     },
     {
       "type": "public_computers_and_wifi",
@@ -135,6 +147,23 @@
       "url": "https://www.newportbeachlibrary.org/ebranch/databases",
       "date_read": "2027-01-01",
       "quote": "View current articles on the New York Times website. Register for an account with your email and use the library link provided to gain access."
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Large-print collection",
+      "details": "Homebound delivery includes large-print books.",
+      "limits": "Ten total items per month.",
+      "restrictions": "Approved Newport Beach residents unable to visit a branch.",
+      "quote": "You can borrow up to 10 items per month. Items include books (regular and large print), audiobooks, CDs, children’s books, and movies. Once you join, the delivery service handles your physical checkouts, but you can still use online library services with your card number.",
+      "url": "https://www.newportbeachlibrary.org/services/homebound",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Homebound Delivery Service: We bring library books and other items to Newport Beach residents who cannot visit a branch. To sign up, call (949) 717-3821 or use our contact form and say you want the homebound program.\nHow it works\nAfter you apply and are accepted, we match you with a trained volunteer helper. They will bring items to your front door once a month. Tell us what you like to read so we can pick items for you.",
+          "url": "https://www.newportbeachlibrary.org/services/homebound",
+          "date_read": "2027-01-01"
+        }
+      ]
     }
   ],
   "pages_read": [
