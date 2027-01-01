@@ -1,5 +1,29 @@
 # Decisions
 
+## 2027-01-01 · Kentucky programs and Elliott County
+
+- [Kentucky's consortium guide](https://kdla.ky.gov/Library-Support/directors-toolkit/Pages/StatewideConsortiums.aspx)
+  distinguishes the Virtual Library databases from Kentucky Libraries
+  Unbound. Both depend on participation. The [digital directory](https://kyunbound.overdrive.com/support/card)
+  names Floyd County. Preserve that excerpt for KY0033 while its local
+  website remains in the outage queue.
+- [Boone County](https://bcplundiscovered.org/changes-to-regional-library-partnerships/)
+  separates its January 1 withdrawal from SWON from the January 3 end
+  of reciprocal lending with Cincinnati and Hamilton County. Retain the
+  Ohio worker exception and the separate regional card rules. Recheck the
+  cutoff during the January 3 outage review.
+- Searched Kentucky State Parks, Kentucky library and state sites for park
+  passes and library checkout. [Kentucky State Parks](https://parks.ky.gov/info/faqs)
+  reports no general admission charge. The [Historical Society](https://history.ky.gov/khs-for-me/local-history-services/library-experience-pass-program)
+  and [Paul Sawyier](https://www.pspl.org/experience-pass) describe museum
+  and attraction passes. No qualifying regional or statewide park pass
+  surfaced in this review. Use `not_found` and keep the park FAQ excerpt.
+- Verified KY0029 under both names in the
+  [state directory](https://kdla.ky.gov/Library-Support/Pages/Public-Library-Directory.aspx)
+  and [association directory](https://kpla.org/public-library-directory/).
+  The state entry links only to a social profile. Independent searches by
+  both names, phone and city found no dedicated public service site.
+
 ## 2027-01-01 · Later-day retries for new worker reports
 
 - Reconciled 12 new failures against the logs for

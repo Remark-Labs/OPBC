@@ -7,10 +7,10 @@ The coordinator uses `--write` to refresh this report and the README together.
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
 | 1. Final library statuses | 771 | 8,478 | Missing files: 8,455. Provisional outages: 23. |
-| 2. Site coverage | 668 | 8,581 | 8,455 missing and 126 access reviews open. Outstanding retry days: 46. |
-| 3. Perk evidence | 10,620 perks checked | 8,455 systems and 152 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
+| 2. Site coverage | 669 | 8,580 | 8,455 missing and 125 access reviews open. Outstanding retry days: 46. |
+| 3. Perk evidence | 10,625 perks checked | 8,455 systems and 148 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
 | 4. Card fields | 794 systems | 8,455 systems | 1,166 quoted answers, 1,166 checked against archived text. 323 records have all six answers unknown. |
-| 5. State and DC records | 13 | 38 | Files: 13. Topics reviewed: 52/204. Supported benefits: 106. |
+| 5. State and DC records | 14 | 37 | Files: 14. Topics reviewed: 56/204. Supported benefits: 111. |
 | 6. Accuracy audits | 0 precision, 0 recall | 100 precision, 30 recall | Awaiting a complete sampling frame and independent reviews. |
 | 7. README | 2 fields | 2 fields | Counts and as-of date computed. Both measured figures pending. |
 
@@ -138,7 +138,6 @@ two later, distinct UTC retry days are documented.
 - ID0061 — `blocked_by_robots`
 - ID0064 — `no_website`
 - ID0073 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/ID0073.json))
-- KY0029 — `no_website`
 - KY0033 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/KY0033.json))
 - MO0011 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/MO0011.json))
 - MO0037 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/MO0037.json))
