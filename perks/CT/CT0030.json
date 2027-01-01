@@ -1,0 +1,130 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "quote": "Cornwall residents may obtain a free library card with proof of Cornwall residency.",
+      "url": "https://cornwalllibrary.org/digital-resources-collections/",
+      "date_read": "2027-01-01",
+      "details": "Free with proof of Cornwall residency."
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": {
+      "quote": "Your library card enables you to borrow from any library in Connecticut.",
+      "url": "https://cornwalllibrary.org/digital-resources-collections/",
+      "date_read": "2027-01-01",
+      "details": "Borrow from any Connecticut library."
+    },
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "A note to patrons: when requesting an interlibrary loan book from a library outside of our consortium, Autographics, please let us know.",
+      "url": "https://cornwalllibrary.org/",
+      "date_read": "2027-01-01",
+      "details": "Request books from outside the consortium."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive",
+      "limits": "unknown",
+      "restrictions": "Cornwall Library card.",
+      "quote": "With your Cornwall Library card, you may download Audiobooks and E-Books from OverDrive.",
+      "url": "https://cornwalllibrary.org/digital-resources-collections/",
+      "date_read": "2027-01-01",
+      "details": "Download e-books and audiobooks."
+    },
+    {
+      "type": "other",
+      "name": "hoopla",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "You can also explore additional digital offerings through Hoopla.",
+      "url": "https://cornwalllibrary.org/digital-resources-collections/",
+      "date_read": "2027-01-01",
+      "details": "Access additional digital offerings."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Internet computers",
+      "limits": "20 minutes when others are waiting.",
+      "restrictions": "unknown",
+      "quote": "The Library offers free use of three (3) public access computers connected to the Internet.",
+      "url": "https://cornwalllibrary.org/digital-resources-collections/",
+      "date_read": "2027-01-01",
+      "details": "Use three public internet computers for free."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Computer assistance",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Instruction or computer problem solving is offered by the librarians.",
+      "url": "https://cornwalllibrary.org/digital-resources-collections/",
+      "date_read": "2027-01-01",
+      "details": "Librarians provide computer instruction and troubleshooting."
+    },
+    {
+      "type": "document_services",
+      "name": "Fax service",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Library’s fax machine is available for our patrons’ use at a cost of $.15 for each page sent.",
+      "url": "https://cornwalllibrary.org/digital-resources-collections/",
+      "date_read": "2027-01-01",
+      "details": "Send faxes for $0.15 per page."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting room",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The room must be reserved in advance by contacting the Library Director.",
+      "url": "https://cornwalllibrary.org/digital-resources-collections/",
+      "date_read": "2027-01-01",
+      "details": "Reserve the meeting room in advance through the director."
+    },
+    {
+      "type": "other",
+      "name": "Video Eye",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Thanks to a very generous anonymous donor, the Library now offers a Video Eye, a reading and magnification device.",
+      "url": "https://cornwalllibrary.org/digital-resources-collections/",
+      "date_read": "2027-01-01",
+      "details": "Use a reading and magnification device."
+    },
+    {
+      "type": "document_services",
+      "name": "Photocopier",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Library’s Xerox copier is available for our patrons’ use.",
+      "url": "https://cornwalllibrary.org/printresources/",
+      "date_read": "2027-01-01",
+      "details": "Use a library copier."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://cornwalllibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://cornwalllibrary.org/digital-resources-collections/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://cornwalllibrary.org/printresources/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    }
+  ]
+}
