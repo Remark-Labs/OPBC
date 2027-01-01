@@ -1,5 +1,17 @@
 # Decisions
 
+## 2027-01-01 · Connecticut eGO and Waterford retries
+
+- Matched six systems by library and town in the state library's saved
+  [eGO directory](https://egoct.org/). The directory explicitly identifies
+  live participants. It lists Berlin-Peck, which cannot support an entry
+  for either East Berlin or Berlin Free Library.
+- Retain the previous local visits at Beacon Falls and Bethel. Only
+  Beacon Falls had a substantive local review. Keep Bethel's navigation
+  flag and the Hunt Library exclusion. Newtown, Sharon and Waterford
+  remain provisional. Waterford's two January 1 connection resets count
+  as the initial observation. No extra site requests for this update.
+
 ## 2027-01-01 · Repeated robots groups and partner evidence
 
 - The Python standard parser used by the coordinator missed a second

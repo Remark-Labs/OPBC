@@ -1,7 +1,8 @@
 {
-  "status": "site_unreachable",
+  "status": "done",
   "url": "https://www.hotchkisslibrary.org/robots.txt",
   "date_read": "2027-01-01",
-  "details": "Worker 1 recorded two attempts to read robots.txt on January 1 UTC. Both returned HTTP 500. No content was requested. Neither attempt counts as a later retry.",
-  "retries": []
+  "details": "Worker 1 recorded two attempts to read robots.txt on January 1 UTC. Both returned HTTP 500. No content was requested. Neither attempt counts as a later retry. The eGO directory confirms participation independently. Local access remains under review.",
+  "retries": [],
+  "local_status": "site_unreachable"
 }
