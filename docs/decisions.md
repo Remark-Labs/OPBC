@@ -992,3 +992,17 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - KY0040. The FAQ lists local work, study and property ownership alongside district residence but also specifies a fee for applicants living outside the district. Did not infer an exemption.
 - KY0042. Omitted an access code from the digital resource snapshot. The Chilton and Gale entries have identical generic descriptions that do not establish their specific benefits. Used the separate legal forms sentence on the adult resources page.
 - KY0044. The document services page quotes $0.10 per scanned page. The computer policy quotes $0.50 per transaction of up to five pages. Saved both passages and left the scan price unspecified.
+
+## Worker 2, 2027-01-01, sixth batch
+
+- CA0098. Deferred [Pomona](https://www.pomonaca.gov/government/departments/library). The robots request returned HTTP 403.
+- CA0101. Deferred [Redwood City](https://www.redwoodcity.org/departments/library/locations-and-hours). The robots request returned HTTP 403.
+- CA0117. Deferred [San Leandro](https://www.sanleandro.org/518/Library-Cards). The robots request returned HTTP 403.
+- CA0106. Salinas reports technical difficulties with the library site. A substantive city library page remains available and describes borrowing and remote access. Recorded only these confirmed benefits.
+- CA0100. Redondo Beach describes an advance $3 interlibrary loan fee, then limits it to nonresidents. Recorded only the confirmed nonresident charge. The same page both permits lender-approved renewals and disallows renewals, so left renewal terms unspecified.
+- CA0112 lists both limited eLibrary service for California residents and no eLibrary service outside San Diego County. Recorded physical borrowing for nonresidents and left their digital access unresolved.
+- CA0107. San Anselmo describes different hold policies for different state park passes. Left a general holds rule unspecified.
+- CA0116. The city library link redirects to cms6.revize.com, which disallows HTML for the crawler. No target HTML was requested.
+- CA0118. The catalog returned HTTP 403. The county library department documents services independently, so used only its public pages.
+- CA0120. San Mateo County has discontinued conventional interlibrary loan but explicitly offers LINK+. Recorded only LINK+.
+- CA0124. Santa Barbara gives different loan periods for parts of the Library of Things. Used the general page’s stated exceptions. Retained the temporary holiday closure on 3D printing.
