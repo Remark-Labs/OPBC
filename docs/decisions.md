@@ -1,5 +1,33 @@
 # Decisions
 
+## 2027-01-01 · Montana MT0014 through MT0003
+
+- Matched every Montana roster ID to a file. Of 84 systems, 64 have a
+  substantive local read and 19 need access review, including three
+  provisional outages. Only the remaining system has a documented
+  disposition without a local read or an open review.
+- [Liberty County](https://www.libertycountymt.gov/library) provides service
+  labels. Kept the review open and used only named MontanaLibrary2Go
+  membership. Robots endpoints at www.bozemanlibrary.org and
+  www.belgrademt.gov returned 403. Stopped without assuming an explicit
+  rule or outage. [Boulder](https://bouldermtcommunitylibrary.org/) and
+  its county both responded on second attempts. No outage assigned.
+- The [Butte library FAQ](https://buttepubliclibrary.blogspot.com/p/faq.html)
+  supplies the library name, address, local phone and county email.
+  Its [seed page](https://buttepubliclibrary.blogspot.com/p/community-garden.html)
+  requires no card. The packet waiver refers to an unspecified year.
+  Recorded no enduring quantity limit. [Cascade](https://cascademtwedsworthlibrary.org/about-us-policies/)
+  distinguishes daily device charges from the nonreturn cost.
+- [Billings](https://billingslibrary.org/326/How-to-get-a-card) allows online
+  starts with in-person completion. The regular out-of-state card costs
+  $60 annually. [Checkout Billings](https://billingslibrary.org/562/Checkout-Billings)
+  limits passes across the program. Quantities describe monthly releases,
+  not current stock. Omitted conflicting counts for lessons and languages.
+- Checked 220 excerpts in 44 compressed snapshots for 110 benefits and
+  supporting card rules. Omitted price-only rows in Broadus and Baker.
+  The [Big Timber room policy](https://bigtimberlibrary.org/about/room-policies)
+  distinguishes charges to organizers from free admission to meetings.
+
 ## 2027-01-01 · Montana MT0022 through MT0015
 
 - [Denton's listing](https://findalibrary.net/montana/denton/denton-public-library/)
