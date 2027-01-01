@@ -2419,6 +2419,32 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-01 · Worker 5 · Batch 24
+
+- MA0197 uses the collection lending statement, age and loan rules and named listings together. Combined two Blu-ray player models. The eCard eligibility text does not explicitly confirm online enrollment.
+- MA0198 remains pending after access to the municipal robots file was denied.
+- MA0206 pairs the common museum loan sentence with named pass listings. No admission terms inferred from availability links. Kept the state parking pass separate and excluded links to the BPL eCard without confirmed eligibility.
+- MA0207 links the Library of Things borrowing and return rules to the A–Z inventory. The museum page mentions its own pass but describes nonresident rules at other libraries. Left eligibility unknown. Online renewal alone does not establish online registration.
+- MA0213 omits the currently unavailable telescope, upcoming headset and ambiguous laptop listing. Combined hotspot loan, fine and geographic terms from three pages. Omitted BPL-only referrals.
+- MA0208 ties the annual SAILS fee only to out-of-state residents who neither work nor study in Massachusetts. The museum page explicitly offers reservations from other SAILS libraries without identifying venues.
+- MA0215 uses the specific $10 daily equipment and $5 returnable pass fines within the general $1–$10 range. Left unlisted equipment loan periods unknown. Excluded incomplete database descriptions and ferry redemption instructions.
+- MA0220 pairs the electronic resources statement with named listings without assigning individual login requirements. Used Wheeler’s specific Ancestry description. Boston Public Library eCard eligibility does not establish local online enrollment.
+- MA0209 distinguishes the free in-library 3D printer from the circulating printing pen. Omitted Card to Culture and Museums for All because the page explicitly says they are independent of the library.
+- MA0216 gives priority to the temporary eCard registration suspension over the generic signup text below it. Applied school vacation restrictions to passes and separate loan and fine exceptions for hotspots, adult puzzles and board games.
+- MA0221 includes the take-home brush lettering kit, telescope and puzzles. The other product descriptions do not explicitly state lending. Omitted resources with published credentials. Kept the 1946–2001 Cape Codder archive distinct from coverage beginning in 2005.
+- MA0222 uses the current library link on the town site. The library does not reserve its passes. The venues may require their own reservations.
+- MA0223 distinguishes online item renewal from in-person library card registration and renewal. Applied the pass FAQ to each named listing. Excluded services advertised only through a Boston Public Library eCard.
+- MA0210 uses the North Reading cardholder access sentence with the subject list. No individual remote privileges inferred from the icon legend. Omitted policy downloads and the external eCard form.
+- MA0226 distinguishes the $50 balance threshold for museum reservations from the requirement to clear fines before pickup. Excluded the dated 2026 seed season without a current offer.
+- MA0217 retains the separately published ten-title monthly limits for Libby and hoopla. Included fees for museum passes and outside-network loans alongside the general fine-free statement.
+- MA0211 applies the specific three-week, one-renewal hotspot policy over the general equipment period. Kept free card eligibility conditional on community certification. Excluded resources requiring a separate Boston Public Library eCard.
+- MA0227 uses the museum page for individual discounts and the two complete opening hoopla sentences for formats and monthly plays. Omitted account instructions. The card page describes uses without confirming eligibility.
+- MA0224 omits the always-free Beneski listing because no additional card benefit was stated. Left American Ancestors access location unknown because the adjacent restriction names Ancestry.com.
+- MA0228 uses the device-specific policy of seven or fourteen days for hotspots. The general loan table lists only seven. Used the literal over-18 requirement for equipment and omitted annual sponsorship costs from patron prices.
+- MA0212 uses the updated out-of-state shipping rule and the detailed hotspot policy. The eCard notice confirms immediate digital access without specifying a registration channel.
+- MA0229 omits HeritageQuest because its remote label conflicts with the general on-site rule. Excluded published credentials. Recorded the $4.50 out-of-state postage separately from free Commonwealth Catalog delivery.
+- MA0218 is still in progress. Oak Bluffs specifies a 600-second crawl delay. Continued other reviews between its requests.
+
 ## 2027-01-01 · Worker 5 · Batch 23
 
 - MA0175 lists future equipment alongside current tools. Excluded machines marked coming soon and used the badge rules with current equipment listings. In-library laptops are separate from circulating hotspots.
