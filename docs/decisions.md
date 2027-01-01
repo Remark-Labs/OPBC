@@ -622,3 +622,21 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - CA0054. Omitted Zip Books because the county explicitly suspended new requests despite retaining its description. The legal databases refer to a separate law library.
 - CA0055. The telescope page invites renewal requests while the general borrowing policy excludes all Library of Things renewals. Recorded the three-week loan only.
 - CA0057. Lincoln lists both 40 tickets and 10 streams per month for Kanopy. Left the general allowance unspecified. Both pages confirm unlimited children’s access.
+
+## 2027-01-01 · Worker 3, fourth batch
+
+- CO0116 · No dedicated public library link was confirmed. The school robots endpoint returned HTTP 200 twice, but no usable rules were captured. The response may have included Retry-After. Stopped on this host and deferred the record.
+- CO0113 and CO0115 · Each robots endpoint redirects to a Revize robots URL which returned HTTP 404. No robots rules were published at either destination.
+- CO0117 · The unusual items page has equipment names and images without a sentence confirming the loan of each item. Excluded those entries. Recorded the library’s explicit free printing terms.
+- CO0146 · The official state-hosted robots file returned HTTP 403. Stopped on this host and deferred the record.
+- CO0113 · Sterling prints a placeholder for weekly Freegal streaming hours. Only its confirmed limit of five song downloads per week is recorded.
+- CO0134 · The borrowing overview gives two weeks for magazines, while the loan policy gives one week. Omitted that period. Both sources agree on the 30-day interlibrary loan waiting period.
+- CO9014 · Two TLS errors prevented reading the town robots file. No content was requested. Stopped on this host and deferred the record.
+- CO9015 · The robots endpoint returned HTTP 200 with Retry-After, so the rules could not be verified. Stopped on this host and deferred the record.
+- HI0001 · The statewide system returned HTTP 403 for robots.txt. Stopped on this host and deferred the record.
+- MO0002 · The city robots request returned HTTP 403. Stopped on this host and deferred the record.
+- CO9023 · Custer County’s board page confirms the library but offers no perk evidence. Wetmore’s own robots rules block review.
+- CO9025 · The film allowance appears as a fragment under Kanopy. Omitted it because no complete sentence confirms the benefit.
+- DC0001 · The annual fee applies to applicants outside the service area. The geographic exceptions are listed separately. Did not generalize that fee to all nonresidents.
+- MO0001 · The local site describes statewide Wolfner service without a local participation statement. Excluded it and the copier title, which has no supporting sentence.
+- CO0145 · The temporary virtual card invitation does not explicitly identify an online registration method. Left online signup unknown.
