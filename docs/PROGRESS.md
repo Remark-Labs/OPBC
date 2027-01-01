@@ -6,10 +6,10 @@ The coordinator uses `--write` to refresh this report and the README together.
 
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
-| 1. Final library statuses | 498 | 8,751 | Missing files: 8,744. Provisional outages: 7. |
-| 2. Site coverage | 418 | 8,831 | 8,744 missing and 87 access reviews open. Outstanding retry days: 14. |
-| 3. Perk evidence | 5,636 perks checked | 8,744 systems and 160 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
-| 4. Card fields | 505 systems | 8,744 systems | 620 quoted answers, 620 checked against archived text. 262 records have all six answers unknown. |
+| 1. Final library statuses | 537 | 8,712 | Missing files: 8,703. Provisional outages: 9. |
+| 2. Site coverage | 455 | 8,794 | 8,703 missing and 91 access reviews open. Outstanding retry days: 18. |
+| 3. Perk evidence | 6,294 perks checked | 8,703 systems and 160 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
+| 4. Card fields | 546 systems | 8,703 systems | 701 quoted answers, 701 checked against archived text. 267 records have all six answers unknown. |
 | 5. State and DC records | 11 | 40 | Files: 11. Topics reviewed: 44/204. Supported benefits: 70. |
 | 6. Accuracy audits | 0 precision, 0 recall | 100 precision, 30 recall | Awaiting a complete sampling frame and independent reviews. |
 | 7. README | 2 fields | 2 fields | Counts and as-of date computed. Both measured figures pending. |
@@ -18,15 +18,15 @@ The coordinator uses `--write` to refresh this report and the README together.
 
 | Shard | Assigned | Files | Read | Missing files |
 | --- | ---: | ---: | ---: | ---: |
-| 1 | 1,548 | 75 | 71 | 1,473 |
+| 1 | 1,548 | 100 | 94 | 1,448 |
 | 2 | 1,536 | 100 | 76 | 1,436 |
 | 3 | 1,536 | 100 | 81 | 1,436 |
-| 4 | 1,549 | 55 | 49 | 1,494 |
+| 4 | 1,549 | 71 | 63 | 1,478 |
 | 5 | 1,537 | 100 | 67 | 1,437 |
 | 6 | 1,543 | 75 | 61 | 1,468 |
-| **All** | 9,249 | 505 | 405 | 8,744 |
+| **All** | 9,249 | 546 | 442 | 8,703 |
 
-`blocked_by_robots` 51 · `done` 399 · `no_website` 20 · `nothing_found` 28 · `site_unreachable` 7
+`blocked_by_robots` 51 · `done` 440 · `no_website` 20 · `nothing_found` 26 · `site_unreachable` 9
 
 ## Evidence checks
 
@@ -98,6 +98,8 @@ two later, distinct UTC retry days are documented.
 - CO9023 — `blocked_by_robots`
 - CT0010 — `nothing_found` — substantive read pending ([review](../data/reviews/CT0010.json))
 - CT0022 — `blocked_by_robots`
+- CT0082 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/CT0082.json))
+- CT0107 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/CT0107.json))
 - GA0002 — `blocked_by_robots`
 - GA0004 — `blocked_by_robots`
 - GA0005 — `blocked_by_robots`
@@ -121,9 +123,11 @@ two later, distinct UTC retry days are documented.
 - GA0045 — `blocked_by_robots`
 - GA0046 — `blocked_by_robots`
 - GA0048 — `blocked_by_robots`
-- SD0103 — `nothing_found` — substantive read pending ([review](../data/reviews/SD0103.json))
+- SD0081 — `done` — substantive read pending ([review](../data/reviews/SD0081.json))
+- SD0095 — `done` — substantive read pending ([review](../data/reviews/SD0095.json))
+- SD0103 — `done` — substantive read pending ([review](../data/reviews/SD0103.json))
 - SD0109 — `done` — substantive read pending ([review](../data/reviews/SD0109.json))
 - SD0118 — `done` — substantive read pending ([review](../data/reviews/SD0118.json))
-- SD0136 — `nothing_found` — substantive read pending ([review](../data/reviews/SD0136.json))
+- SD0136 — `done` — substantive read pending ([review](../data/reviews/SD0136.json))
 - SD0137 — `done` — substantive read pending ([review](../data/reviews/SD0137.json))
 - SD0154 — `nothing_found` — substantive read pending ([review](../data/reviews/SD0154.json))

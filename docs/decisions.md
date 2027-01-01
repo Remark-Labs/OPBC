@@ -1,5 +1,31 @@
 # Decisions
 
+## 2027-01-01 · South Dakota from Onida through Britton
+
+- Matched SD0101 through SD0079 against the service towns on library
+  and municipal pages. The [State Library's combination list](https://library.sd.gov/SDSL/combo.aspx)
+  identifies Sully Area and Doland. Only their public services count.
+  Redfield's stand-alone site disallows automated access. Its [city page](https://www.city.redfield-sd.com/departments/carnegie-library)
+  separately describes circulation, card costs and digital services.
+- The [current Platte site](https://platte.yoursdlibrary.org/) matches
+  the library name, phone and postal box. Its Libby description supplies
+  the evidence for downloads. The older blog's latest visible post dates
+  from 2013. Omit the older price and services pending current evidence.
+- Used the [consortium directory](https://southdakota.overdrive.com/support/card)
+  to confirm each named participant individually before assigning digital
+  partner access. Saved the membership row alongside the lending sentence.
+  Burke, Eureka, Lemmon, Presho, Bennett County and Wage Memorial have
+  confirmed digital services and still need local reviews. Retain their flags.
+- Leola states a card price without specifying the fee period or who
+  qualifies. Gregory distinguishes city from county residents. Avoid
+  inferring a price for nonresidents. Pierre's 3D printing page reports a
+  dollar minimum with ambiguous per-gram units, so quote the text and
+  report only the unambiguous minimum. Rides for Readers is a transit
+  benefit with a stated end date. It requires advance reservations.
+- The Connecticut batch reports two same-day timeouts each for CT0082 and
+  CT0107. Both remain provisional. Record January 1 as the initial day only.
+  No later-day credit is due until January 2 UTC at the earliest.
+
 ## 2027-01-01 · Separate price and policy evidence
 
 - A service page often establishes that a benefit exists while a separate
