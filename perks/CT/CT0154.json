@@ -1,0 +1,782 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "quote": "If you live in Stratford you may get a library card. Bring a form of identification that shows your Stratford, CT address (such as a driver’s license, lease or utility bill) to apply for a card at the Check-Out Desk. Children in 6th grade or lower must be accompanied by a parent or guardian.",
+      "url": "https://stratfordlibrary.org/borrowing/",
+      "date_read": "2027-01-01",
+      "details": "Stratford residents can apply with proof of address. Children through grade six must come with a parent or guardian."
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": {
+      "quote": "Use your current Stratford Library card to borrow and return books in any public library in Connecticut.",
+      "url": "https://stratfordlibrary.org/borrowing/",
+      "date_read": "2027-01-01",
+      "details": "Borrow and return books at any Connecticut public library."
+    },
+    "reciprocal": {
+      "quote": "Residents of other Connecticut towns are welcome to use the Stratford Library and borrow materials. Just bring your up-to-date library card from your hometown to register.",
+      "url": "https://stratfordlibrary.org/borrowing/",
+      "date_read": "2027-01-01",
+      "details": "Residents of other Connecticut towns can register to borrow with a current hometown card."
+    },
+    "online_signup": {
+      "quote": "If you’d like to apply online, you can and we’ll get back to you within 2 business days.",
+      "url": "https://stratfordlibrary.org/borrowing/",
+      "date_read": "2027-01-01",
+      "details": "Apply online for a response within two business days."
+    }
+  },
+  "perks": [
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Beardsley Zoo",
+      "limits": "One-day pass.",
+      "restrictions": "Return at the desk. Bring a library card to the venue.",
+      "quote": "Request a Museum or Zoo Pass at the Check Out Desk. Passes may be borrowed for 3 days. Passes must be returned at the desk (not in the book drop). When using a pass, you may be asked to present your library card, so bring it with you. Call 203-385-4160 for more information.",
+      "url": "https://stratfordlibrary.org/borrowing/museum-passes/",
+      "date_read": "2027-01-01",
+      "details": "Admission at $10 per person for up to six family members. Day events only. One pass per family.",
+      "additional_sources": [
+        {
+          "quote": "Beardsley Zoo – Bridgeport, CT 1 Day pass – limit one per family. Pass is valid for $10 admission per person, day events only, for up to 6 people in one family.",
+          "url": "https://stratfordlibrary.org/borrowing/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Bruce Museum",
+      "limits": "One-day pass.",
+      "restrictions": "Return at the desk. Bring a library card to the venue.",
+      "quote": "Request a Museum or Zoo Pass at the Check Out Desk. Passes may be borrowed for 3 days. Passes must be returned at the desk (not in the book drop). When using a pass, you may be asked to present your library card, so bring it with you. Call 203-385-4160 for more information.",
+      "url": "https://stratfordlibrary.org/borrowing/museum-passes/",
+      "date_read": "2027-01-01",
+      "details": "Admission for two adults and ten children under 18.",
+      "additional_sources": [
+        {
+          "quote": "Bruce Museum – Greenwich, CT 1 Day pass – Admits 2 adults and 10 children under 18",
+          "url": "https://stratfordlibrary.org/borrowing/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Connecticut Old State House",
+      "limits": "Three-day pass.",
+      "restrictions": "Return at the desk. Bring a library card to the venue.",
+      "quote": "Request a Museum or Zoo Pass at the Check Out Desk. Passes may be borrowed for 3 days. Passes must be returned at the desk (not in the book drop). When using a pass, you may be asked to present your library card, so bring it with you. Call 203-385-4160 for more information.",
+      "url": "https://stratfordlibrary.org/borrowing/museum-passes/",
+      "date_read": "2027-01-01",
+      "details": "Free admission for up to four visitors of any age.",
+      "additional_sources": [
+        {
+          "quote": "Connecticut Old State House – Hartford, CT 3 Day pass – free admission for any age, up to 4 people.",
+          "url": "https://stratfordlibrary.org/borrowing/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Connecticut Science Center",
+      "limits": "One-day pass.",
+      "restrictions": "Return at the desk. Bring a library card to the venue.",
+      "quote": "Request a Museum or Zoo Pass at the Check Out Desk. Passes may be borrowed for 3 days. Passes must be returned at the desk (not in the book drop). When using a pass, you may be asked to present your library card, so bring it with you. Call 203-385-4160 for more information.",
+      "url": "https://stratfordlibrary.org/borrowing/museum-passes/",
+      "date_read": "2027-01-01",
+      "details": "20% off general admission for up to four.",
+      "additional_sources": [
+        {
+          "quote": "Connecticut Science Center – Hartford, CT 1 Day pass – 20% off general admission for up to 4 people.",
+          "url": "https://stratfordlibrary.org/borrowing/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "park_passes",
+      "name": "CT State Parks & Historical Buildings",
+      "limits": "One-day pass.",
+      "restrictions": "Return at the desk. Bring a library card to the venue.",
+      "quote": "Request a Museum or Zoo Pass at the Check Out Desk. Passes may be borrowed for 3 days. Passes must be returned at the desk (not in the book drop). When using a pass, you may be asked to present your library card, so bring it with you. Call 203-385-4160 for more information.",
+      "url": "https://stratfordlibrary.org/borrowing/museum-passes/",
+      "date_read": "2027-01-01",
+      "details": "Admission to state park centers and historic buildings for two adults and four children 12 or younger.",
+      "additional_sources": [
+        {
+          "quote": "CT State Parks & Historical Buildings 1 Day pass – 2 adults / 4 children (12 years & under) Admission to centers and historic buildings including: Dinosaur State Park, For Trumbull State Park, Gillette Castle in East Haddam, and the Visitors Center in New London.",
+          "url": "https://stratfordlibrary.org/borrowing/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Discovery Science Center and Planetarium",
+      "limits": "Three-day pass.",
+      "restrictions": "Return at the desk. Bring a library card to the venue.",
+      "quote": "Request a Museum or Zoo Pass at the Check Out Desk. Passes may be borrowed for 3 days. Passes must be returned at the desk (not in the book drop). When using a pass, you may be asked to present your library card, so bring it with you. Call 203-385-4160 for more information.",
+      "url": "https://stratfordlibrary.org/borrowing/museum-passes/",
+      "date_read": "2027-01-01",
+      "details": "Up to four free children’s admissions with one paid adult.",
+      "additional_sources": [
+        {
+          "quote": "Discovery Science Center and Planetarium – Bridgeport, CT 3 Day pass – up to 4 free children’s admissions with 1 paid adult admission.",
+          "url": "https://stratfordlibrary.org/borrowing/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "everwonder Children’s Museum",
+      "limits": "Three-day pass.",
+      "restrictions": "Return at the desk. Bring a library card to the venue.",
+      "quote": "Request a Museum or Zoo Pass at the Check Out Desk. Passes may be borrowed for 3 days. Passes must be returned at the desk (not in the book drop). When using a pass, you may be asked to present your library card, so bring it with you. Call 203-385-4160 for more information.",
+      "url": "https://stratfordlibrary.org/borrowing/museum-passes/",
+      "date_read": "2027-01-01",
+      "details": "Half-price admission for up to two adults and four children.",
+      "additional_sources": [
+        {
+          "quote": "everwonder Children’s Museum – Newtown, CT 3 Day pass – 50% off admission for up to 2 adults and 4 children.",
+          "url": "https://stratfordlibrary.org/borrowing/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Florence Griswold Museum",
+      "limits": "Three-day pass.",
+      "restrictions": "Return at the desk. Bring a library card to the venue.",
+      "quote": "Request a Museum or Zoo Pass at the Check Out Desk. Passes may be borrowed for 3 days. Passes must be returned at the desk (not in the book drop). When using a pass, you may be asked to present your library card, so bring it with you. Call 203-385-4160 for more information.",
+      "url": "https://stratfordlibrary.org/borrowing/museum-passes/",
+      "date_read": "2027-01-01",
+      "details": "Admission for two adults and two children age 18 or younger. Wee Faerie Village costs an extra $5 per person for groups of four or more.",
+      "additional_sources": [
+        {
+          "quote": "Florence Griswold Museum – Old Lyme, CT 3 Day Pass – Admission for 2 adults / 2 children (18 & under). Wee Faerie Village event – surcharge $5 per person with groups of 4 or more people.",
+          "url": "https://stratfordlibrary.org/borrowing/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Wadsworth Atheneum Museum of Art",
+      "limits": "Three-day pass.",
+      "restrictions": "Return at the desk. Bring a library card to the venue.",
+      "quote": "Request a Museum or Zoo Pass at the Check Out Desk. Passes may be borrowed for 3 days. Passes must be returned at the desk (not in the book drop). When using a pass, you may be asked to present your library card, so bring it with you. Call 203-385-4160 for more information.",
+      "url": "https://stratfordlibrary.org/borrowing/museum-passes/",
+      "date_read": "2027-01-01",
+      "details": "Admission for two adults. Ages 17 and younger free. No ticketed programs, tours or other discounts.",
+      "additional_sources": [
+        {
+          "quote": "Wadsworth Atheneum Museum of Art – Hartford, CT 3 Day pass – Admission for 2 adults, ages 18 and up. Free admission for ages 17 & younger. Not valid for ticketed programs, tours, or with other discounts.",
+          "url": "https://stratfordlibrary.org/borrowing/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free borrowing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Stratford Library no longer charges daily late fees. However, you will be billed for the cost of lost or damaged items.",
+      "url": "https://stratfordlibrary.org/borrowing/",
+      "date_read": "2027-01-01",
+      "details": "No daily late fees. Lost and damaged items are billed."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "To renew items online, click here. Or call 203-385-4160.",
+      "url": "https://stratfordlibrary.org/borrowing/",
+      "date_read": "2027-01-01",
+      "details": "Renew items online or by phone."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "limits": "Five Instant borrows per month and five Flex borrows.",
+      "restrictions": "unknown",
+      "quote": "Hoopla – Our Ebooks, downloadable audiobooks, and digital comics for kids are available in Hoopla. You get 5 Instant borrows a month, from our always-available Instant Collection and 5 Flex borrows from our curated items that go out to one person at a time.",
+      "url": "https://stratfordlibrary.org/ebooks-for-kids/",
+      "date_read": "2027-01-01",
+      "details": "Borrow children’s e-books, downloadable audiobooks and comics."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "researchIT CT",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "ResearchIT CT – Search magazine, newspapers, journals, and more.",
+      "url": "https://stratfordlibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Search journals."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "researchIT CT",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "ResearchIT CT – Search magazine, newspapers, journals, and more.",
+      "url": "https://stratfordlibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Search newspapers and magazines."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "AtoZdatabases",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "A to Z Databases- Search for people, businesses, and jobs throughout the United States.",
+      "url": "https://stratfordlibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Look up people, businesses and jobs in the United States."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Connecticut Post",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Connecticut Post – Search or browse back issues of the Connecticut Post via Newsbank. Newspaper articles from 2001- now and web articles from 2015 – now.",
+      "url": "https://stratfordlibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Search newspaper articles since 2001 and web articles since 2015."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Consumer Reports (in the library)- Read product ratings and reviews before you shop.",
+      "url": "https://stratfordlibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Read product ratings and reviews at the library."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Freegal Music",
+      "limits": "Five song downloads per week.",
+      "restrictions": "Stratford card required.",
+      "quote": "Freegal – Stream music and create playlists with your Stratford Library card. You can also download up to 5 songs a week with your library card. The songs are yours to keep. Look for the Freegal app in the Apple App Store and Google Play.",
+      "url": "https://stratfordlibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Stream music, create playlists and keep song downloads."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "limits": "unknown",
+      "restrictions": "Stratford card required.",
+      "quote": "Hoopla – Instantly borrow free digital movies or tv episodes with your Stratford Library card.",
+      "url": "https://stratfordlibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Borrow movies and TV episodes for free."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "JobNow",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "JobNow! – Live job coaching to help you with your resume and interviewing skills. Submit your resume and receive constructive feedback.",
+      "url": "https://stratfordlibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Get live job coaching and résumé feedback."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Morningstar",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Morningstar provides a wealth of in-depth financial information, objective research, and insightful commentary. Use the “In library link” for use in the library and the “Remote Use Link” for access from home.",
+      "url": "https://stratfordlibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Access investment research remotely or at the library."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "NewsBank",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "NewsBank– Explore and stay informed on local and national topics, people, and events in areas such as business, health, education, jobs and careers, political and social issues and more. Features a wide variety of credible, vetted news sources spanning the U.S., including the Connecticut Post. Also available remotely 24/7 on any device.",
+      "url": "https://stratfordlibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Read local and national news remotely."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "NoveList Plus – Find your next great read!",
+      "url": "https://stratfordlibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Find reading suggestions."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive",
+      "limits": "unknown",
+      "restrictions": "Stratford card required.",
+      "quote": "OverDrive – Download free ebooks and eaudiobooks to your electronic device with your Stratford Library card.",
+      "url": "https://stratfordlibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Download free e-books and audiobooks."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Stratford Star",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Stratford Star – Search or browse the Stratford Star archive in Newsbank. Articles from 2000 – 2018 are available.",
+      "url": "https://stratfordlibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Search the 2000–2018 archive."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Transparent Language Online",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Language learners can build vocabulary, practice skills, and maintain what they have learned with Transparent Language Online, available anytime, anywhere in 110+ languages.",
+      "url": "https://stratfordlibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Practice skills in more than 110 languages."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Value Line",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Value Line offers research on companies, markets, industries, and economies for investors.",
+      "url": "https://stratfordlibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Research companies, markets and industries."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "60 minutes or 15 minutes for express. Request more time.",
+      "restrictions": "unknown",
+      "quote": "We have twelve 60 minute computers for walk-in use with a valid Stratford Library card or any up-to-date Connecticut town library card registered in our system. In addition there is a 15-minute express computers available on a first come, first serve basis, no library card required. Additional time is available upon request. Guest Passes for 60 minute computers are available at the Reference Desk.",
+      "url": "https://stratfordlibrary.org/tech-help/",
+      "date_read": "2027-01-01",
+      "details": "Use a walk-in computer with a registered Connecticut card or guest pass. Express use needs no card.",
+      "additional_sources": [
+        {
+          "quote": "60 minute and 15-minute express computers are available on a first come, first serve basis. We have both a flat-bed and multipage scanner for the public. Computer use and scanning are free. Printing costs $0.15 per page for black and white and $0.50 per page for color. You can print from our computers or print wirelessly. Learn more about wireless printing.",
+          "url": "https://stratfordlibrary.org/use-a-computer/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Chromebook",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Library also has Chromebooks and Hotspots that you can check out and take home.",
+      "url": "https://stratfordlibrary.org/tech-help/",
+      "date_read": "2027-01-01",
+      "details": "Check out a Chromebook for home use."
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Wi-Fi hotspot",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Library also has Chromebooks and Hotspots that you can check out and take home.",
+      "url": "https://stratfordlibrary.org/tech-help/",
+      "date_read": "2027-01-01",
+      "details": "Check out a hotspot for home use."
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Printing costs $0.15 per page for black and white and $0.50 per page for color. You can print from our computers or print wirelessly. Learn more about wireless printing.",
+      "url": "https://stratfordlibrary.org/tech-help/",
+      "date_read": "2027-01-01",
+      "details": "Print wirelessly or from library computers for $0.15 per black-and-white page or $0.50 per color page."
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "We have both a flat-bed and multipage scanner for the public. Images can be scanned in high resolution in either black-and-white or color and saved as PDF, TIFF, JPEG, PNG or Word files. You can print your scans, email them, or save them to a USB device. Scanning is free.",
+      "url": "https://stratfordlibrary.org/tech-help/",
+      "date_read": "2027-01-01",
+      "details": "Scan free to USB, email or print using flatbed or multipage scanners."
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "limits": "unknown",
+      "restrictions": "Domestic only.",
+      "quote": "Faxing is available for $1/page, domestic faxes only.",
+      "url": "https://stratfordlibrary.org/tech-help/",
+      "date_read": "2027-01-01",
+      "details": "Send faxes for $1 per page."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Charging stations",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Library has two charging stations on the main level and electrical outlets located at most tables and reading areas.",
+      "url": "https://stratfordlibrary.org/tech-help/",
+      "date_read": "2027-01-01",
+      "details": "Charge devices at two main-floor stations."
+    },
+    {
+      "type": "in_person_services",
+      "name": "One-on-One Tech Help",
+      "limits": "30 minutes.",
+      "restrictions": "No repair or troubleshooting for malfunctions.",
+      "quote": "The Stratford Library offers one-on-one technology tutoring appointments.",
+      "url": "https://stratfordlibrary.org/tech-help/",
+      "date_read": "2027-01-01",
+      "details": "Book individual technology tutoring.",
+      "additional_sources": [
+        {
+          "quote": "Need help with your laptop, iPad, Kindle, smartphone or other device? If you have a question that may extend beyond a few minutes, you can schedule a 30-minute appointment with our library staff to help you with your computer/tech questions. Call our desk at 203-385-4164 or email slaask@stratfordlibrary.org for available hours. We will help you to the best of our ability and help you find additional resources as well.",
+          "url": "https://stratfordlibrary.org/tech-help/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Librarians are instructors and cannot troubleshoot/fix malfunctioning devices or software.",
+          "url": "https://stratfordlibrary.org/tech-help/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "uCreate Space",
+      "limits": "unknown",
+      "restrictions": "Drop-in hours paused during setup.",
+      "quote": "The uCreate Space is Stratford Library’s makerspace–a hands-on center for learning, creating, and sharing, where people of all ages can gather to explore a mix of hi-tech and low-tech equipment.",
+      "url": "https://stratfordlibrary.org/ucreate/",
+      "date_read": "2027-01-01",
+      "details": "Schedule equipment use and tutorials.",
+      "additional_sources": [
+        {
+          "quote": "Pardon our progress! While the uCreate Team works to set up the Library’s brand-new makerspace, Open Hours are on hiatus. To schedule a tech tutorial and/or to reserve uCreate equipment for independent use during this time, please contact Chris at ucreate@stratfordlibrary.org. We’ll see you soon!",
+          "url": "https://stratfordlibrary.org/ucreate/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "3D printing",
+      "limits": "unknown",
+      "restrictions": "Grade six through adult. Complete beginner training and an individual session.",
+      "quote": "How to use: Sign up for one of our monthly 3D Printing for Beginners sessions for grade 6 – adult. Once you participate in a session, schedule a follow-up one-on-one session to complete your first 3D print and become 3D certified in the uCreate Space. Once certified, you may schedule time to 3D-print independently. Please note: 3D printing costs $2/hour (print time estimates can be determined prior to printing); if you supply your own filament, there is no cost. 3D doodlers are available during Open Hours or by reservation.",
+      "url": "https://stratfordlibrary.org/ucreate/",
+      "date_read": "2027-01-01",
+      "details": "Print independently after certification for $2 per hour, or free with your own filament."
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Cricut",
+      "limits": "unknown",
+      "restrictions": "Supply project materials.",
+      "quote": "To use a button maker or a Cricut, Contact Us to schedule a tutorial or make a reservation.",
+      "url": "https://stratfordlibrary.org/ucreate/",
+      "date_read": "2027-01-01",
+      "details": "Reserve cutting equipment or arrange a tutorial.",
+      "additional_sources": [
+        {
+          "quote": "Cricut machines: Cricut Maker & Cricut Venture – Electronic cutting machines that cut vinyl, paper, fabric & more. Use for scrapbooking, card-making, home décor, personalized gifts, and more. Also available: Cricut Heat Press and Cricut mug press. A limited supply of sample materials (cardstock, permanent vinyl, and heat transfer vinyl) is available for tutorials; please supply your own materials for projects.",
+          "url": "https://stratfordlibrary.org/ucreate/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Badge-a-Minit",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Badge-a-Minit Button Makers (2) – Make your own 2.25-inch or 1.25-inch badges with any design you choose. Please note that button-making costs $.25 per button.",
+      "url": "https://stratfordlibrary.org/ucreate/",
+      "date_read": "2027-01-01",
+      "details": "Make buttons for $0.25 each."
+    },
+    {
+      "type": "document_services",
+      "name": "Laminator",
+      "limits": "First come, first served.",
+      "restrictions": "unknown",
+      "quote": "How to use: To use the laminator, stop by the Adult Services desk any time during regular Library hours.",
+      "url": "https://stratfordlibrary.org/ucreate/",
+      "date_read": "2027-01-01",
+      "details": "Laminate documents up to 12.5 inches wide for $0.50 per sheet.",
+      "additional_sources": [
+        {
+          "quote": "Laminator – Capable of laminating documents up to 12.5 inches wide. Available at the Adult Services Desk–first come, first served. Please note that laminating costs $.50 per plastic sheet.",
+          "url": "https://stratfordlibrary.org/ucreate/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Meta Quest 3",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "NEW: Meta Quest 3 VR – Please call 203.385.4163 or email ucreate@stratfordlibrary.org to schedule a tutorial and/or independent use.",
+      "url": "https://stratfordlibrary.org/ucreate/",
+      "date_read": "2027-01-01",
+      "details": "Schedule a VR tutorial or independent use."
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Meta Quest 2",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Meta Quest 2 VR (x2) – Please call 203.385.4163 or email ucreate@stratfordlibrary.org to schedule a tutorial and/or independent use.",
+      "url": "https://stratfordlibrary.org/ucreate/",
+      "date_read": "2027-01-01",
+      "details": "Schedule a VR tutorial or independent use."
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Photoshop Elements",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Photoshop Elements & Elements Premiere software – Fix, enhance, and edit your photos. Contact Us (select “uCreate”) to reserve uCreate’s iMac (located in the Adult Computer Lab).",
+      "url": "https://stratfordlibrary.org/ucreate/",
+      "date_read": "2027-01-01",
+      "details": "Reserve an iMac for photo editing."
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Photo digitization",
+      "limits": "unknown",
+      "restrictions": "Provide a flash drive and submit large collections in stages.",
+      "quote": "Scan Photos/Slides/Negatives – Drop off your old photos, slides, and/or negatives and the uCreate Team will digitize them using uCreate’s CanoScan 9000F Mark II scanner. Please provide a flash drive to save your files to. To arrange drop-off, Contact Us (select “uCreate”) or email ucreate[at]stratfordlibrary.org directly. If your digitization project is sizable, we request that you drop off your photos/negatives/slides in stages.",
+      "url": "https://stratfordlibrary.org/ucreate/",
+      "date_read": "2027-01-01",
+      "details": "Have staff digitize photos, slides or negatives."
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "VHS-DVD Conversion",
+      "limits": "unknown",
+      "restrictions": "No Digital8 or copyrighted content.",
+      "quote": "VHS-DVD Conversion – Convert your VHS, VHS-C, and/or 8mm tapes (excluding the Digital8 format) to DVD or a flash drive via uCreate’s VIDBOX converter. Please complete the VHS-DVD Conversion Request form and drop off your items at the Adult Services desk once uCreate staff have confirmed your request; the uCreate Team will contact you again when your conversions are ready for pickup. The Library provides blank DVDs for $1 each or you can supply your own. Please note: Only non-copyrighted content can be converted.",
+      "url": "https://stratfordlibrary.org/ucreate/",
+      "date_read": "2027-01-01",
+      "details": "Convert VHS, VHS-C and 8 mm tapes to DVD or flash drive. Blank DVDs cost $1 each or supply your own."
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Ozobot Evo",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "To schedule a tech tutorial and/or to reserve uCreate equipment for independent use during this time, please contact Chris at ucreate@stratfordlibrary.org.",
+      "url": "https://stratfordlibrary.org/ucreate/",
+      "date_read": "2027-01-01",
+      "details": "Reserve Ozobot Evo for use in the makerspace.",
+      "additional_sources": [
+        {
+          "quote": "Ozobot Evo robots (6) – Learn the basics of coding through Ozobots’ color detection system.",
+          "url": "https://stratfordlibrary.org/ucreate/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Below is a comprehensive list of uCreate’s current technology offerings and services. To schedule use of any of the equipment listed (including first-time tutorials), contact Chris by emailing ucreate[at]stratfordlibrary.org or by calling the Library at 203.385.4163.",
+          "url": "https://stratfordlibrary.org/ucreate/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Sphero Bolt",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "To schedule a tech tutorial and/or to reserve uCreate equipment for independent use during this time, please contact Chris at ucreate@stratfordlibrary.org.",
+      "url": "https://stratfordlibrary.org/ucreate/",
+      "date_read": "2027-01-01",
+      "details": "Reserve Sphero Bolt for use in the makerspace.",
+      "additional_sources": [
+        {
+          "quote": "Sphero Bolt (2) – Hands-on fun that teaches coding and robotics!",
+          "url": "https://stratfordlibrary.org/ucreate/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Below is a comprehensive list of uCreate’s current technology offerings and services. To schedule use of any of the equipment listed (including first-time tutorials), contact Chris by emailing ucreate[at]stratfordlibrary.org or by calling the Library at 203.385.4163.",
+          "url": "https://stratfordlibrary.org/ucreate/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "littleBits circuits",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "To schedule a tech tutorial and/or to reserve uCreate equipment for independent use during this time, please contact Chris at ucreate@stratfordlibrary.org.",
+      "url": "https://stratfordlibrary.org/ucreate/",
+      "date_read": "2027-01-01",
+      "details": "Reserve littleBits circuits for use in the makerspace.",
+      "additional_sources": [
+        {
+          "quote": "littleBits circuits – a platform of easy-to-use electronic building blocks that allow you to invent anything, from your own remote controlled car, to a smart home device. The Bits snap together with magnets – no soldering, no wiring, no programming needed.",
+          "url": "https://stratfordlibrary.org/ucreate/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Below is a comprehensive list of uCreate’s current technology offerings and services. To schedule use of any of the equipment listed (including first-time tutorials), contact Chris by emailing ucreate[at]stratfordlibrary.org or by calling the Library at 203.385.4163.",
+          "url": "https://stratfordlibrary.org/ucreate/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Snap Circuits",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "To schedule a tech tutorial and/or to reserve uCreate equipment for independent use during this time, please contact Chris at ucreate@stratfordlibrary.org.",
+      "url": "https://stratfordlibrary.org/ucreate/",
+      "date_read": "2027-01-01",
+      "details": "Reserve Snap Circuits for use in the makerspace.",
+      "additional_sources": [
+        {
+          "quote": "Snap Circuits – By Elenco. Explore engineering, electronics, and circuitry concepts while having fun with these easy-to-use circuitry kits.",
+          "url": "https://stratfordlibrary.org/ucreate/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Below is a comprehensive list of uCreate’s current technology offerings and services. To schedule use of any of the equipment listed (including first-time tutorials), contact Chris by emailing ucreate[at]stratfordlibrary.org or by calling the Library at 203.385.4163.",
+          "url": "https://stratfordlibrary.org/ucreate/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Nintendo Switch",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "To schedule a tech tutorial and/or to reserve uCreate equipment for independent use during this time, please contact Chris at ucreate@stratfordlibrary.org.",
+      "url": "https://stratfordlibrary.org/ucreate/",
+      "date_read": "2027-01-01",
+      "details": "Reserve Nintendo Switch for use in the makerspace.",
+      "additional_sources": [
+        {
+          "quote": "Nintendo Switch (x2) and assorted digital and physical games; Nintendo Switch Online subscription. Available on a first-come, first-served basis during Open Hours or by reservation.",
+          "url": "https://stratfordlibrary.org/ucreate/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Below is a comprehensive list of uCreate’s current technology offerings and services. To schedule use of any of the equipment listed (including first-time tutorials), contact Chris by emailing ucreate[at]stratfordlibrary.org or by calling the Library at 203.385.4163.",
+          "url": "https://stratfordlibrary.org/ucreate/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Xbox One S",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "To schedule a tech tutorial and/or to reserve uCreate equipment for independent use during this time, please contact Chris at ucreate@stratfordlibrary.org.",
+      "url": "https://stratfordlibrary.org/ucreate/",
+      "date_read": "2027-01-01",
+      "details": "Reserve Xbox One S for use in the makerspace.",
+      "additional_sources": [
+        {
+          "quote": "Xbox One S and assorted digital and physical games; Xbox Game Pass Core subscription. Available on a first-come, first-served basis during Open Hours or by reservation.",
+          "url": "https://stratfordlibrary.org/ucreate/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Below is a comprehensive list of uCreate’s current technology offerings and services. To schedule use of any of the equipment listed (including first-time tutorials), contact Chris by emailing ucreate[at]stratfordlibrary.org or by calling the Library at 203.385.4163.",
+          "url": "https://stratfordlibrary.org/ucreate/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Tabletop games",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "To schedule a tech tutorial and/or to reserve uCreate equipment for independent use during this time, please contact Chris at ucreate@stratfordlibrary.org.",
+      "url": "https://stratfordlibrary.org/ucreate/",
+      "date_read": "2027-01-01",
+      "details": "Reserve Tabletop games for use in the makerspace.",
+      "additional_sources": [
+        {
+          "quote": "an assortment of tabletop games – Catan, Diplomacy, Pandemic, Poetry for Neanderthals, Zombie Dice, and more! Available on a first-come, first-served basis during Open Hours or by reservation.",
+          "url": "https://stratfordlibrary.org/ucreate/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Below is a comprehensive list of uCreate’s current technology offerings and services. To schedule use of any of the equipment listed (including first-time tutorials), contact Chris by emailing ucreate[at]stratfordlibrary.org or by calling the Library at 203.385.4163.",
+          "url": "https://stratfordlibrary.org/ucreate/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://stratfordlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://stratfordlibrary.org/borrowing/museum-passes/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://stratfordlibrary.org/borrowing/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://stratfordlibrary.org/ebooks-for-kids/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://stratfordlibrary.org/research/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://stratfordlibrary.org/tech-help/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://stratfordlibrary.org/ucreate/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://stratfordlibrary.org/use-a-computer/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
