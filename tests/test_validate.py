@@ -26,6 +26,23 @@ class RecordTests(unittest.TestCase):
         self.record.update(status="no_website", pages_read=[])
         check_record(self.record, self.folder)
 
+    def test_card_quotes_match_when_archived(self):
+        claim = dict(details="Free for residents", quote="Town residents pay no fee.",
+                     url=self.perk["url"], date_read=self.perk["date_read"])
+        self.record["card"]["residents"] = claim
+        with self.assertRaisesRegex(ValueError, "residents card quote missing"):
+            check_record(self.record, self.folder)
+        (self.folder / "things.txt.gz").write_bytes(
+            gzip.compress(b"Town residents\npay no fee. Borrow a drill for seven days."))
+        check_record(self.record, self.folder)
+        # A card-only citation can have a page entry without a snapshot.
+        self.record.update(status="nothing_found", perks=[])
+        self.record["pages_read"][0]["snapshot"] = None
+        check_record(self.record, self.folder)
+        claim["url"] = "https://library.example/other"
+        with self.assertRaisesRegex(ValueError, "source missing"):
+            check_record(self.record, self.folder)
+
     def test_bad_perk(self):
         for field, value in [("type", "tools"), ("url", ""), ("url", "not a link"),
                              ("quote", " "), ("quote", "Invented."), ("limits", None),

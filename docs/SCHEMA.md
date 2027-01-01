@@ -82,7 +82,10 @@ UTF-8 in `pages/<state>/<id>/<snapshot>`. Use a unique basename ending in
 `.txt.gz` per page, e.g. `2026-01-31-02.txt.gz`. Use JSON null for unsaved pages.
 Remove menus, scripts, footers, cookie notices and unrelated material.
 Save no credentials, private data or raw HTML. Reuse the same snapshot for all
-perks on that page. The validator collapses whitespace when matching quotes.
+perks on that page. Keep every quoted card sentence when trimming a saved
+page. The validator checks all quotes against that snapshot after normalizing
+whitespace. A page cited only for card rules can still have a null snapshot.
+Save its evidence when available so it can be checked offline.
 Reviewers still check that quotes are full sentences and support the claims.
 
 Run `python3 scripts/validate.py` from the project root. It checks local files

@@ -14,7 +14,7 @@ def counts(root):
     owner = {state: n for n in range(1, 7)
              for state in (root / f"shards/shard-{n}.txt").read_text().split()}
     total, seen, read, statuses = Counter(), Counter(), Counter(), Counter()
-    perks = known = all_unknown = 0
+    perks = known = archived = all_unknown = 0
     pending = []
     for lib in roster:
         state, key = lib["state"], lib["id"]
@@ -35,10 +35,12 @@ def counts(root):
             if not review.exists() or not check_review(load(review), status):
                 pending.append((key, status))
         perks += len(record["perks"])
-        claims = sum(value != "unknown" for value in record["card"].values())
-        known += claims
-        all_unknown += claims == 0
-    return total, seen, read, statuses, perks, known, all_unknown, pending
+        saved = {(p["url"], p["date_read"]) for p in record["pages_read"] if p.get("snapshot")}
+        answers = [v for v in record["card"].values() if v != "unknown"]
+        known += len(answers)
+        archived += sum((v["url"], v["date_read"]) in saved for v in answers)
+        all_unknown += not answers
+    return total, seen, read, statuses, perks, known, archived, all_unknown, pending
 
 
 def follow_up(root, key, status):
@@ -57,7 +59,7 @@ def follow_up(root, key, status):
 
 
 def render(root, day):
-    total, seen, read, statuses, perks, known, unknown, pending = counts(root)
+    total, seen, read, statuses, perks, known, archived, unknown, pending = counts(root)
     size, records, visited = total.total(), seen.total(), read.total()
     missing = size - records
     reviewed = records - len(pending)
@@ -79,7 +81,7 @@ def render(root, day):
         ("3. Perk evidence", f"{perks+benefits:,} perks checked", f"{missing:,} systems and {204-topics} state topics to review",
          "Final perk count unknown until collection ends. See evidence checks below."),
         ("4. Card fields", f"{records:,} systems", f"{missing:,} systems",
-         f"{known:,} quoted answers. {unknown:,} records have all six answers unknown."),
+         f"{known:,} quoted answers, {archived:,} checked against archived text. {unknown:,} records have all six answers unknown."),
         ("5. State and DC records", str(complete), str(51-complete),
          f"Files: {len(state_records)}. Topics reviewed: {topics}/204. Supported benefits: {benefits}."),
         ("6. Accuracy audits", "0 precision, 0 recall", "100 precision, 30 recall",
@@ -103,8 +105,8 @@ def render(root, day):
         f"| **All** | {size:,} | {records:,} | {visited:,} | {missing:,} |", "",
         " · ".join(f"`{s}` {statuses[s]:,}" for s in sorted(STATUSES)), "",
         "## Evidence checks", "",
-        "The offline validator runs before counting. It checks source URLs, dates and perk quotes",
-        "against saved text with whitespace normalized. A text match cannot establish that a claim",
+        "The offline validator checks source URLs and dates. It matches all perk quotes",
+        "and archived card quotes to saved text after normalizing whitespace. A match cannot establish that a claim",
         "is true. [Independent audits](ACCURACY.md) test meaning and missed benefits separately.",
         "A read requires a content page. Flagged title-only or navigation-only visits stay unread.",
         "A missing website, blocked visit or outage",

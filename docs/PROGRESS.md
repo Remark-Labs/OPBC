@@ -6,10 +6,10 @@ The coordinator uses `--write` to refresh this report and the README together.
 
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
-| 1. Final library statuses | 448 | 8,801 | Missing files: 8,794. Provisional outages: 7. |
-| 2. Site coverage | 373 | 8,876 | 8,794 missing and 82 access reviews open. Outstanding retry days: 14. |
-| 3. Perk evidence | 4,680 perks checked | 8,794 systems and 160 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
-| 4. Card fields | 455 systems | 8,794 systems | 532 quoted answers. 247 records have all six answers unknown. |
+| 1. Final library statuses | 473 | 8,776 | Missing files: 8,769. Provisional outages: 7. |
+| 2. Site coverage | 398 | 8,851 | 8,769 missing and 82 access reviews open. Outstanding retry days: 14. |
+| 3. Perk evidence | 5,220 perks checked | 8,769 systems and 160 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
+| 4. Card fields | 480 systems | 8,769 systems | 584 quoted answers, 584 checked against archived text. 252 records have all six answers unknown. |
 | 5. State and DC records | 11 | 40 | Files: 11. Topics reviewed: 44/204. Supported benefits: 70. |
 | 6. Accuracy audits | 0 precision, 0 recall | 100 precision, 30 recall | Awaiting a complete sampling frame and independent reviews. |
 | 7. README | 2 fields | 2 fields | Counts and as-of date computed. Both measured figures pending. |
@@ -19,19 +19,19 @@ The coordinator uses `--write` to refresh this report and the README together.
 | Shard | Assigned | Files | Read | Missing files |
 | --- | ---: | ---: | ---: | ---: |
 | 1 | 1,548 | 75 | 71 | 1,473 |
-| 2 | 1,536 | 75 | 51 | 1,461 |
+| 2 | 1,536 | 100 | 76 | 1,436 |
 | 3 | 1,536 | 75 | 60 | 1,461 |
 | 4 | 1,549 | 55 | 49 | 1,494 |
 | 5 | 1,537 | 100 | 67 | 1,437 |
 | 6 | 1,543 | 75 | 61 | 1,468 |
-| **All** | 9,249 | 455 | 359 | 8,794 |
+| **All** | 9,249 | 480 | 384 | 8,769 |
 
-`blocked_by_robots` 46 · `done` 354 · `no_website` 20 · `nothing_found` 28 · `site_unreachable` 7
+`blocked_by_robots` 46 · `done` 379 · `no_website` 20 · `nothing_found` 28 · `site_unreachable` 7
 
 ## Evidence checks
 
-The offline validator runs before counting. It checks source URLs, dates and perk quotes
-against saved text with whitespace normalized. A text match cannot establish that a claim
+The offline validator checks source URLs and dates. It matches all perk quotes
+and archived card quotes to saved text after normalizing whitespace. A match cannot establish that a claim
 is true. [Independent audits](ACCURACY.md) test meaning and missed benefits separately.
 A read requires a content page. Flagged title-only or navigation-only visits stay unread.
 A missing website, blocked visit or outage
