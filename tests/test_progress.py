@@ -39,6 +39,25 @@ class CoordinatorTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 check_state(record, folder)
 
+    def test_card_evidence_counts_by_page_and_date(self):
+        import json
+        from scripts.progress import counts
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for name in ("shards", "data", "perks/AK"):
+                (root / name).mkdir(parents=True)
+            for i in range(1, 7):
+                (root / f"shards/shard-{i}.txt").write_text("AK" if i == 2 else "")
+            (root / "data/libraries.json").write_text('[{"id":"AK0001","state":"AK"}]')
+            first = dict(url="https://library.example/", date_read="2025-02-28")
+            second = dict(first, date_read="2025-03-01")
+            record = dict(status="nothing_found", perks=[],
+                          card=dict(residents=first, statewide=second, reciprocal="unknown"),
+                          pages_read=[dict(first, snapshot="page.txt.gz"), dict(second, snapshot=None)])
+            (root / "perks/AK/AK0001.json").write_text(json.dumps(record))
+            self.assertEqual(counts(root)[5:8], (2, 1, 0))
+
     def test_flagged_read_and_retry_schedule(self):
         import json
         from scripts.progress import counts, follow_up

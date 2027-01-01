@@ -1,5 +1,20 @@
 # Decisions
 
+## 2027-01-01 · Card evidence in saved text
+
+- Seven card answers from AR0051, AR0060, AR0066, AR0076 and GA0026 were
+  missing from six saved pages. Trimming had preserved the perks and left
+  out the card paragraphs. Matched those passages to the original worker
+  text and restored them. The validator now checks every card answer
+  against its source snapshot when one exists.
+- Recovered 162 additional answers from 66 previously unsaved pages in
+  the workers' dated collections. Matched the source and exact text before
+  retaining excerpts. Daly City's online application quote now includes
+  the next sentence confirming the temporary number by email.
+- Report the number of archived card answers separately. An exact match
+  tests whether the evidence was retained. Live verification of meaning
+  and current wording belongs to the independent audit.
+
 ## 2027-01-01 · Arizona regional programs and access reviews
 
 - [Reading Arizona](https://www.mohavecountylibrary.us/reading-arizona/)

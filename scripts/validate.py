@@ -90,7 +90,11 @@ def check_record(record, directory):
         fields(claim, {"details", "quote", "url", "date_read"})
         text(claim["details"], key)
         text(claim["quote"], "card quote")
-        require(page_key(claim) in pages, f"{key} source missing from pages_read")
+        source = page_key(claim)
+        require(source in pages, f"{key} source missing from pages_read")
+        if pages[source] is not None:
+            require(" ".join(claim["quote"].split()) in pages[source],
+                    f"{key} card quote missing from snapshot")
     for perk in record["perks"]:
         fields(perk, {"type", "name", "details", "limits", "restrictions", "quote", "url", "date_read"})
         require(perk["type"] in TYPES, "unknown perk type")
