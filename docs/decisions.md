@@ -1,5 +1,21 @@
 # Decisions
 
+## 2027-01-01 · Alaska statewide benefits
+
+- The State Library confirms member-card use across the Alaska Library
+  Consortium and expressly limits state employee cards. Use that statement
+  for reciprocity. A shared discovery catalog alone cannot prove it.
+- Retain both regular digital borrowing through participating libraries and
+  the separate remote-resident program. The latter excludes people who can
+  obtain a public library card anywhere in Alaska. Reused the original Nome
+  snapshot for the regular program. The current State Library eligibility
+  statement is more specific than the older network member directory.
+- Reviewed the [park pass page](https://dnr.alaska.gov/parks/passes/) and
+  [fee FAQ](https://dnr.alaska.gov/parks/asp/feesfaq.htm), searched for Alaska
+  library park-pass loans and checked existing Alaska snapshots. The annual
+  parking decals are nontransferable. No source reviewed documented library
+  loans. Mark this topic `not_found` without ruling out other local programs.
+
 ## 2027-01-01 · South Dakota SD0126–SD0140
 
 - Reviewed 11 more roster systems from the end of shard 4. Matched Langford,
