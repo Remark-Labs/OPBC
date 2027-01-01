@@ -1,0 +1,556 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "RHCL district residents qualify.",
+      "quote": "You must live in the RHCL district, a nearby county, or in an area where we have a reciprocal agreement to get a library card.",
+      "url": "https://www.rhcl.org/get-a-card",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "People living in a nearby county or reciprocal area qualify.",
+      "quote": "You must live in the RHCL district, a nearby county, or in an area where we have a reciprocal agreement to get a library card.",
+      "url": "https://www.rhcl.org/get-a-card",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "St. Joseph Public Library and Mid-Continent Public Library.",
+      "quote": "We have reciprocal agreements with St. Joseph Public Library and Mid-Continent Public Library.",
+      "url": "https://www.rhcl.org/get-a-card",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": {
+      "details": "Online application for an E-Card.",
+      "quote": "For an E-Card, you can enter your information on the form found HERE.",
+      "url": "https://www.rhcl.org/get-a-card",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "research_and_reference_databases",
+      "name": "Digital Public Library of America",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Digital Public Library of America (DPLA) has exhibitions and primary source materials available in a digital format from libraries and museums across the US.",
+      "quote": "Digital Public Library of America (DPLA) has exhibitions and primary source materials available in a digital format from libraries and museums across the US.",
+      "url": "https://www.rhcl.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Library accounts",
+      "limits": "unknown",
+      "restrictions": "Full access requires photo ID and an in-person application.",
+      "details": "Free accounts. A lost first card may cost $1 to replace.",
+      "quote": "Library accounts are FREE, though you may be asked to pay a small fee of $1.00 for a replacement library card if you lose the first one issued to you.",
+      "url": "https://www.rhcl.org/get-a-card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "For a full-access library account you must present a picture ID to our service desk and fill out the application form for yourself or your children under 18 years old.",
+          "url": "https://www.rhcl.org/get-a-card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Any parent or guardian willing to sign and be financially responsible for an account for a child can apply for one.",
+          "url": "https://www.rhcl.org/get-a-card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "RHCL mobile app",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The RHCL mobile app includes a digital, scannable version of your library card.",
+      "quote": "The RHCL mobile app includes a digital, scannable version of your library card.",
+      "url": "https://www.rhcl.org/get-a-card",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Loan periods and limits",
+      "limits": "Two items on first in-person use, 50 total on a regular card. Special materials may have different limits.",
+      "restrictions": "unknown",
+      "details": "Most loans last 21 days.",
+      "quote": "Most things check out for 21 days (3 weeks).",
+      "url": "https://www.rhcl.org/get-a-card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "There are a few items that have shorter periods, like our Lucky Day collection of videos.",
+          "url": "https://www.rhcl.org/get-a-card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The first time you use your card in person there is a limit of 2 items.",
+          "url": "https://www.rhcl.org/get-a-card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "A regular card has a limit of 50 items total.",
+          "url": "https://www.rhcl.org/get-a-card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "There may be other limits on special materials, such as DVDs or kits, that vary by item type.",
+          "url": "https://www.rhcl.org/get-a-card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Bookmobile",
+      "limits": "28-day loans.",
+      "restrictions": "unknown",
+      "details": "Mobile library visits to schools or towns.",
+      "quote": "Bookmobile members have a 28 day (4 week) check out, because the bus only visits their town or school once a month.",
+      "url": "https://www.rhcl.org/get-a-card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Bookmobile accounts for schoolkids also have limits so that there are materials available for all the students during each visit.",
+          "url": "https://www.rhcl.org/get-a-card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Online renewals",
+      "limits": "unknown",
+      "restrictions": "Reservations, maximum loan duration and item rules can prevent renewal.",
+      "details": "Eligible titles can be renewed online.",
+      "quote": "On the right side there will be a RENEW button next to every title that is eligible for renewal.",
+      "url": "https://www.rhcl.org/get-a-card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Some items might not be renewable if they have reached the maximum time out, are on reserve for another member, or are set to not allow renewals.",
+          "url": "https://www.rhcl.org/get-a-card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Card renewal",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "You can also update your contact information and renew your library card before it expires.",
+      "quote": "You can also update your contact information and renew your library card before it expires.",
+      "url": "https://www.rhcl.org/get-a-card",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "One-on-one ebook assistance",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "We offer classes for people to learn how or make an appointment for one-on-one assistance.",
+      "quote": "We offer classes for people to learn how or make an appointment for one-on-one assistance.",
+      "url": "https://www.rhcl.org/get-a-card",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Passport assistance",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Help with passport applications.",
+      "quote": "We can help with passport applications we offer notary services.",
+      "url": "https://www.rhcl.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Notary",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Notary services.",
+      "quote": "We can help with passport applications we offer notary services.",
+      "url": "https://www.rhcl.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Distance-learning exam space",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "We can help provide a place for distance-learning exams.",
+      "quote": "We can help provide a place for distance-learning exams.",
+      "url": "https://www.rhcl.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "Library account in good standing.",
+      "details": "Ebooks and audio.",
+      "quote": "E-books, audio, and magazines are available using the Libby app.",
+      "url": "https://www.rhcl.org/digital-library",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To get started, you’ll need a library account in good standing, along with your library card number and PIN/password.",
+          "url": "https://www.rhcl.org/digital-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "Library account in good standing.",
+      "details": "Digital magazines.",
+      "quote": "E-books, audio, and magazines are available using the Libby app.",
+      "url": "https://www.rhcl.org/digital-library",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To get started, you’ll need a library account in good standing, along with your library card number and PIN/password.",
+          "url": "https://www.rhcl.org/digital-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Flipster",
+      "limits": "unknown",
+      "restrictions": "Library account in good standing.",
+      "details": "Digital magazines.",
+      "quote": "With access to the top digital magazines combined with an easy to use interface, Flipster offers users a unique reading experience that can be enjoyed anytime, anywhere.",
+      "url": "https://www.rhcl.org/digital-library",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To get started, you’ll need a library account in good standing, along with your library card number and PIN/password.",
+          "url": "https://www.rhcl.org/digital-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Freegal Music",
+      "limits": "Five hours of streaming and three song downloads per day.",
+      "restrictions": "Library account in good standing.",
+      "details": "Music streaming and downloads.",
+      "quote": "Freegal has streaming music for up to 5 hours per day and allows 3 songs per day to be downloaded to your device.",
+      "url": "https://www.rhcl.org/digital-library",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To get started, you’ll need a library account in good standing, along with your library card number and PIN/password.",
+          "url": "https://www.rhcl.org/digital-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "cloudLibrary",
+      "limits": "unknown",
+      "restrictions": "Library account in good standing.",
+      "details": "Stream movies, documentaries and TV.",
+      "quote": "CloudLibrary includes a link to streaming video of movies, documentaries, and television programs.",
+      "url": "https://www.rhcl.org/digital-library",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To get started, you’ll need a library account in good standing, along with your library card number and PIN/password.",
+          "url": "https://www.rhcl.org/digital-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Qello Concerts",
+      "limits": "Unlimited viewing for seven days.",
+      "restrictions": "Library account in good standing.",
+      "details": "Concerts via Libby.",
+      "quote": "Qello is a 7-day pass resource available through the LIBBY app.",
+      "url": "https://www.rhcl.org/digital-library",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To get started, you’ll need a library account in good standing, along with your library card number and PIN/password.",
+          "url": "https://www.rhcl.org/digital-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Log into Libby, go to EXTRAS, and get a pass that allows you to use Qello Concerts app for a week with unlimited viewing.",
+          "url": "https://www.rhcl.org/digital-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Online classes",
+      "limits": "unknown",
+      "restrictions": "Library account in good standing.",
+      "details": "Classes and practice resources.",
+      "quote": "Rolling Hills Library offers many online resources for you to take a class, practice your skills, or do research on a topic.",
+      "url": "https://www.rhcl.org/online-learning",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You will need a library account in good standing, your library card number, and your PIN/password to sign up or log in.",
+          "url": "https://www.rhcl.org/online-learning",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Cross-branch returns",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The Riverside Branch, Savannah Branch, and Bookmobile are all part of Rolling Hills Library and you are welcome to return materials to any of our branches.",
+      "quote": "The Riverside Branch, Savannah Branch, and Bookmobile are all part of Rolling Hills Library and you are welcome to return materials to any of our branches.",
+      "url": "https://www.rhcl.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Free wi-fi is available at both the Riverside and Savannah Branches.",
+      "quote": "Free wi-fi is available at both the Riverside and Savannah Branches.",
+      "url": "https://www.rhcl.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "Daily time limit.",
+      "restrictions": "unknown",
+      "details": "Use computers at either branch.",
+      "quote": "We have public access computers at both the Riverside Branch and Savannah Branch.",
+      "url": "https://www.rhcl.org/faq",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Computer time is limited per day in order to provide access for more users.",
+          "url": "https://www.rhcl.org/faq",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "Ten free prints per day, then $0.15 per page.",
+      "restrictions": "unknown",
+      "details": "Black-and-white or color printing.",
+      "quote": "Print documents from a library computer using the steps below.",
+      "url": "https://www.rhcl.org/printing",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Black and White & Color:\n10 Free prints per day\n$.15 per each additional page",
+          "url": "https://www.rhcl.org/printing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Mobile printing",
+      "limits": "Files available for 12 hours. Ten free prints per day, then $0.15 per page. Up to ten files per day. The library lists each file as “under 10MB, 100 pages”.",
+      "restrictions": "unknown",
+      "details": "Print from a mobile device.",
+      "quote": "Print from your mobile device without using our computers.",
+      "url": "https://www.rhcl.org/printing",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Files are available for 12 hours at self-serve print station in the branch.",
+          "url": "https://www.rhcl.org/printing",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Black and White & Color:\n10 Free prints per day\n$.15 per each additional page",
+          "url": "https://www.rhcl.org/printing",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Limits:\nMax 10 files per day\nEach under 10MB, 100 pages",
+          "url": "https://www.rhcl.org/printing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Copying",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Black-and-white copies cost $0.10 each and color copies cost $0.25 each.",
+      "quote": "Make copies of documents or other materials.",
+      "url": "https://www.rhcl.org/printing",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Black and White:\n$0.10 per copy\nColor:\n$0.25 per copy",
+          "url": "https://www.rhcl.org/printing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Free scanning to email.",
+      "quote": "Scan paper documents and send them directly your email.",
+      "url": "https://www.rhcl.org/printing",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Pricing:\nFree",
+          "url": "https://www.rhcl.org/printing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Faxing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Staff-assisted faxing costs $1 for the first page and $0.50 per additional page.",
+      "quote": "Send documents to a fax number with help from our library staff.",
+      "url": "https://www.rhcl.org/printing",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Pricing:\n$1.00 for the first page\n$0.50 per additional page",
+          "url": "https://www.rhcl.org/printing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting rooms",
+      "limits": "Book at least 2–3 days ahead.",
+      "restrictions": "No private party reservations. Library programs take priority.",
+      "details": "Commercial use costs $50 per day. Other uses are free.",
+      "quote": "The Rolling Hills Consolidated Library meeting rooms are made available for use by non-profit organizations, government agencies, and groups and individuals engaged in educational, civic, cultural, and intellectual activities.",
+      "url": "https://www.rhcl.org/room-reservations",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "These rooms are also used for library programs, which always take precedence over use by the public.",
+          "url": "https://www.rhcl.org/room-reservations",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Commercial use of a meeting room by a business or for-profit entity will require a $50.00 charge per day.",
+          "url": "https://www.rhcl.org/room-reservations",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "All other uses are free of charge.",
+          "url": "https://www.rhcl.org/room-reservations",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Some rooms are reserved for library use only and not available to be reserved by the public.",
+          "url": "https://www.rhcl.org/room-reservations",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "In order to reserve a room, you can do it yourself online, or call one of the library locations and a staff person will go through the process with you.",
+          "url": "https://www.rhcl.org/room-reservations",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "All rooms except study rooms must be booked at least 2-3 days in advance.",
+          "url": "https://www.rhcl.org/room-reservations",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The library no longer allows reservations for private parties such as birthdays or showers.",
+          "url": "https://www.rhcl.org/room-reservations",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study rooms",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "There are STUDY ROOMS at both locations as well as MEETING ROOMS.",
+      "quote": "There are STUDY ROOMS at both locations as well as MEETING ROOMS.",
+      "url": "https://www.rhcl.org/room-reservations",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Virtual rooms",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Virtual Rooms: You can reserve a virtual Zoom room at no charge to meet with family, friends, or for your community group or club.",
+      "quote": "Virtual Rooms: You can reserve a virtual Zoom room at no charge to meet with family, friends, or for your community group or club.",
+      "url": "https://www.rhcl.org/room-reservations",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.rhcl.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://www.rhcl.org/get-a-card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.rhcl.org/services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.rhcl.org/digital-library",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.rhcl.org/online-learning",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.rhcl.org/faq",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.rhcl.org/printing",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.rhcl.org/room-reservations",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}

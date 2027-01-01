@@ -1,0 +1,257 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Each branch has public computers to use during regular business hours.",
+      "quote": "Each branch has public computers to use during regular business hours.",
+      "url": "https://www.benton.lib.ms.us/library-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting rooms",
+      "limits": "unknown",
+      "restrictions": "Nonprofit functions.",
+      "details": "Meeting rooms available.",
+      "quote": "We have meeting rooms available for nonprofit functions.",
+      "url": "https://www.benton.lib.ms.us/library-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Faxing",
+      "limits": "unknown",
+      "restrictions": "No international faxes.",
+      "details": "Receive for $1. Sending costs $2 for the first page and $1 for each additional page.",
+      "quote": "Faxes are $1.00 to receive and $2.00 for the first page ($1.00 for each additional page) to send.",
+      "url": "https://www.benton.lib.ms.us/library-services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "No international faxes.",
+          "url": "https://www.benton.lib.ms.us/library-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Copying",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Black-and-white copies cost $0.25 and color copies cost $0.50.",
+      "quote": "Black and white copies are 25¢ each.",
+      "url": "https://www.benton.lib.ms.us/library-services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Color copies are 50¢ each.",
+          "url": "https://www.benton.lib.ms.us/library-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Scans are 25¢ per page.",
+      "quote": "Scans are 25¢ per page.",
+      "url": "https://www.benton.lib.ms.us/library-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Book drops",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "All library materials may be returned in book drop receptacles located on the front wall at each library branch.",
+      "quote": "All library materials may be returned in book drop receptacles located on the front wall at each library branch.",
+      "url": "https://www.benton.lib.ms.us/library-services/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Borrowing limits",
+      "limits": "Five items at a time. DVD loans last two days.",
+      "restrictions": "unknown",
+      "details": "Most materials circulate for 14 days. Overdue charges are $0.10 per day per item, capped at $2 per item with no patron cap.",
+      "quote": "The majority of items within the library’s collection may be borrowed for fourteen (14) days.",
+      "url": "https://www.benton.lib.ms.us/library-services/faq",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Library users may have up to 5 items checked out at any time.",
+          "url": "https://www.benton.lib.ms.us/library-services/faq",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "DVDs may be borrowed for two (2) days.",
+          "url": "https://www.benton.lib.ms.us/library-services/faq",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Overdue Materials:\n10¢ per day, per item for all library materials (maximum of $2.00 per item)",
+          "url": "https://www.benton.lib.ms.us/library-services/faq",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "There is no “per patron” maximum.",
+          "url": "https://www.benton.lib.ms.us/library-services/faq",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "limits": "Two 14-day renewals on standard loans. One two-day renewal for DVDs.",
+      "restrictions": "No renewals on holds or interlibrary loans.",
+      "details": "Renew in person or by phone.",
+      "quote": "Two fourteen (14) day renewals of items with standard loan periods are permitted, if the item is not reserved for another library user.",
+      "url": "https://www.benton.lib.ms.us/library-services/faq",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "DVDs have one two (2) day renewal period.",
+          "url": "https://www.benton.lib.ms.us/library-services/faq",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "There are not renewals on items with holds or ILL items.",
+          "url": "https://www.benton.lib.ms.us/library-services/faq",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Items may be renewed in either of our branches, or by calling either branch.",
+          "url": "https://www.benton.lib.ms.us/library-services/faq",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary Loan",
+      "limits": "No renewals.",
+      "restrictions": "unknown",
+      "details": "Request books, article copies or subject information.",
+      "quote": "Books not owned by our library system, photocopies of magazine articles, and information on a particular subject may be requested through the interlibrary loan service (ILL).",
+      "url": "https://www.benton.lib.ms.us/library-services/faq",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "There are not renewals on items with holds or ILL items.",
+          "url": "https://www.benton.lib.ms.us/library-services/faq",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MAGNOLIA",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "MAGNOLIA is a statewide consortium funded by the Mississippi Legislature which provides online research databases for publicly funded K-12 schools, public libraries, community college libraries, and university libraries in Mississippi.",
+      "quote": "MAGNOLIA is a statewide consortium funded by the Mississippi Legislature which provides online research databases for publicly funded K-12 schools, public libraries, community college libraries, and university libraries in Mississippi.",
+      "url": "https://www.benton.lib.ms.us/resources/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Library",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Learning Express offers the practice tests, exercises, skill-building courses, eBooks, and information you need to achieve the results you want—at school, at work, or in life.",
+      "quote": "Learning Express offers the practice tests, exercises, skill-building courses, eBooks, and information you need to achieve the results you want—at school, at work, or in life.",
+      "url": "https://www.benton.lib.ms.us/resources/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "details": "Free audiobooks and ebooks.",
+      "quote": "Borrow and enjoy audiobooks, eBooks, and more everywhere you have a screen–your computer, your phone, your car, even your TV.",
+      "url": "https://www.benton.lib.ms.us/resources/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "All you need is a library card.",
+          "url": "https://www.benton.lib.ms.us/resources/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "hoopla syncs across all your devices, so you can stream titles immediately or whenever you’re in the mood.",
+          "url": "https://www.benton.lib.ms.us/resources/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Most titles can also be downloaded to your phone or tablet.",
+          "url": "https://www.benton.lib.ms.us/resources/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "hoopla offers more content, in more places, than any other digital library platform and it’s all FREE thanks to your public library!",
+          "url": "https://www.benton.lib.ms.us/resources/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.benton.lib.ms.us/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.benton.lib.ms.us/library-services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.benton.lib.ms.us/library-services/faq",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.benton.lib.ms.us/resources",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.benton.lib.ms.us/resources/databases",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.benton.lib.ms.us/e-books",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.benton.lib.ms.us/resources/adults",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.benton.lib.ms.us/resources/kids",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}
