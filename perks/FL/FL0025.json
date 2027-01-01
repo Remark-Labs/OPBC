@@ -1,0 +1,573 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free for most Miami-Dade County residents. Bal Harbour Village, Miami Shores Village and Surfside residents can buy a card for $65 a year.",
+      "url": "https://mdpls.org/library-card",
+      "date_read": "2027-01-01",
+      "quote": "Library cards are free for most residents of Miami-Dade County, except for the municipalities of Bal Harbour Village, Miami Shores Village, and the Town of Surfside. Residents of these municipalities are eligible to purchase a library card for an annual fee of $65.00."
+    },
+    "non_residents": {
+      "details": "People living outside the county cannot purchase a card.",
+      "url": "https://mdpls.org/library-card",
+      "date_read": "2027-01-01",
+      "quote": "Due to the high demand for and increasing costs associated with the extensive online content we provide, especially eBooks and eAudiobooks, we no longer offer the option to purchase a Miami-Dade Public Library System library card to out-of-County residents."
+    },
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Residents of Hialeah, Homestead, North Miami and North Miami Beach qualify through reciprocal agreements.",
+      "url": "https://mdpls.org/library-card",
+      "date_read": "2027-01-01",
+      "quote": "We partner with the public libraries in Hialeah, Homestead, North Miami, and North Miami Beach through Reciprocal Borrowing Agreements to ensure residents of those cities are also eligible for a Miami-Dade Public Library System library card."
+    },
+    "online_signup": {
+      "details": "Submit an application online or visit a library.",
+      "url": "https://mdpls.org/library-card",
+      "date_read": "2027-01-01",
+      "quote": "You can apply for your library card by visiting any of our 50 library locations or conveniently submit your application online."
+    }
+  },
+  "perks": [
+    {
+      "type": "hotspots_and_devices",
+      "name": "Laptop loans",
+      "details": "Check out a laptop with a library card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mdpls.org/library-card",
+      "date_read": "2027-01-01",
+      "quote": "With your library card, you can check out books, eBooks, audiobooks, movies, music, and museum passes, borrow a laptop or Wi-Fi hotspot and much more – plus enjoy free access to tools and resources for lifelong learning!"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Wi-Fi hotspot loans",
+      "details": "Borrow a Wi-Fi hotspot with a library card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mdpls.org/library-card",
+      "date_read": "2027-01-01",
+      "quote": "With your library card, you can check out books, eBooks, audiobooks, movies, music, and museum passes, borrow a laptop or Wi-Fi hotspot and much more – plus enjoy free access to tools and resources for lifelong learning!"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum Pass Program",
+      "details": "Get free entry to participating attractions.",
+      "limits": "One pass at a time for one visit within seven days, generally up to a family of four. Venue-specific age limits and blackout dates may apply.",
+      "restrictions": "First come, first served in person. No reservations, renewals or replacements.",
+      "url": "https://mdpls.org/museum-pass",
+      "date_read": "2027-01-01",
+      "quote": "Passes cannot be reserved and are available for in-person checkout only on a first-come, first-served basis. Only one pass may be checked out at a time.",
+      "additional_sources": [
+        {
+          "quote": "Your free entry to art, culture, entertainment and so much more!",
+          "url": "https://mdpls.org/museum-pass",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Passes are good for one visit and up to a family of four.* Passes are valid for seven days after checkout and will remain on your account for the duration. They are not renewable and cannot be replaced if lost or stolen. Restrictions may apply including blackout dates or separate admission to special events/exhibits. A limited number of passes are available per branch. * Deering Estate family of four is two adults and two children ages 4‑14. * Fruit & Spice Park family of four is two adults and two children ages 6‑11. * Zoo Miami family of four is two adults and two children ages 3‑12.",
+          "url": "https://mdpls.org/museum-pass",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive",
+      "details": "Check out ebooks and digital audiobooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mdpls.org/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "Enjoy thousands of eBooks, eAudiobooks and digital magazines in our OverDrive collection! Search for, check out, request and read or listen to books and magazines at mdpls.overdrive.com or through the free Libby, by OverDrive app."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "OverDrive magazines",
+      "details": "Read digital magazines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mdpls.org/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "Enjoy thousands of eBooks, eAudiobooks and digital magazines in our OverDrive collection! Search for, check out, request and read or listen to books and magazines at mdpls.overdrive.com or through the free Libby, by OverDrive app."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Hoopla Digital books",
+      "details": "Borrow ebooks and audiobooks instantly with a library card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mdpls.org/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "Instantly borrow eBooks and audiobooks, 24/7 with your library card."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Hoopla Digital comics",
+      "details": "Borrow digital comics with a library card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mdpls.org/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "Instantly borrow comic books online, 24/7 with your library card."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Freegal",
+      "details": "Stream music and music videos without streaming limits.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mdpls.org/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "Access to about 16 million songs and music videos with unlimited streaming for all, including Sony Music’s catalog of legendary artists. There is no software to download, no DRM restrictions."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla Digital music",
+      "details": "Borrow music around the clock with a library card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mdpls.org/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "Instantly borrow music, 24/7 with your library card."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla Digital movies",
+      "details": "Borrow digital movies with a library card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mdpls.org/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "Instantly borrow digital movies, 24/7 with your library card."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Physical loans",
+      "details": "Borrow books, graphic novels, DVDs, CDs and audiobooks.",
+      "limits": "Up to 50 items at a time with a card in good standing.",
+      "restrictions": "unknown",
+      "url": "https://mdpls.org/borrowing",
+      "date_read": "2027-01-01",
+      "quote": "Library cardholders can borrow books, DVDs, audiobooks, CDs, graphic novels, video games, Wi-Fi hotspots, Chromebook laptops and more. In addition, our 24/7 Online Library offers eBooks, eAudiobooks, digital magazines, movies, music and more for download, streaming or viewing online.",
+      "additional_sources": [
+        {
+          "quote": "** Patrons with library cards in good standing can borrow up to 50 items at a time.",
+          "url": "https://mdpls.org/borrowing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Video games",
+      "details": "Check out video games.",
+      "limits": "Three games for 15 days. No automatic renewal.",
+      "restrictions": "unknown",
+      "url": "https://mdpls.org/borrowing",
+      "date_read": "2027-01-01",
+      "quote": "Library cardholders can borrow books, DVDs, audiobooks, CDs, graphic novels, video games, Wi-Fi hotspots, Chromebook laptops and more.",
+      "additional_sources": [
+        {
+          "quote": "Video Games 15 days 3",
+          "url": "https://mdpls.org/borrowing",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Mobile devices, laptops, museum passes, video games and materials needed to fill patron requests will not automatically renew and should be returned by the specified due date.",
+          "url": "https://mdpls.org/borrowing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds and branch transfers",
+      "details": "Request circulating items for delivery to any branch.",
+      "limits": "Up to 25 active holds, including at most three video game holds. Pickup within seven business days.",
+      "restrictions": "unknown",
+      "url": "https://mdpls.org/borrowing",
+      "date_read": "2027-01-01",
+      "quote": "Circulating materials not available at your branch library can be requested and delivered to any branch library.",
+      "additional_sources": [
+        {
+          "quote": "A notification will be sent when the item arrives at your pickup branch. It will be held for seven business days. Requests can be made in a branch library, by calling a branch library or through the online catalog. There is a limit of 25 active holds per library card and a maximum of three (3) video game holds per library card.",
+          "url": "https://mdpls.org/borrowing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Automatic renewals",
+      "details": "Eligible items renew automatically three days before the due date.",
+      "limits": "Up to three automatic renewals.",
+      "restrictions": "Excludes holds, mobile devices, laptops, museum passes and video games. Expired cards and fines above $20 prevent renewal.",
+      "url": "https://mdpls.org/borrowing",
+      "date_read": "2027-01-01",
+      "quote": "Items will be automatically renewed three days before the item is scheduled to be returned if there are no current hold requests from other customers. The maximum number of automatic renewals is three.",
+      "additional_sources": [
+        {
+          "quote": "Mobile devices, laptops, museum passes, video games and materials needed to fill patron requests will not automatically renew and should be returned by the specified due date.",
+          "url": "https://mdpls.org/borrowing",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Customers with expired library cards and/or fines of more than $20 will not be able to renew materials and will have their library card privileges temporarily suspended until the card is renewed and/or the fines are resolved.",
+          "url": "https://mdpls.org/borrowing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Book drops and mobile returns",
+      "details": "Return branch materials at any location, book drop or mobile library.",
+      "limits": "unknown",
+      "restrictions": "Interlibrary loans and Storytime Express kits require in-person desk returns.",
+      "url": "https://mdpls.org/borrowing",
+      "date_read": "2027-01-01",
+      "quote": "Library materials checked out at any branch library can be returned to any Miami‑Dade Public Library System location, book drop or mobile library.",
+      "additional_sources": [
+        {
+          "quote": "Interlibrary Loan items and Storytime Express kits must be returned in person to one of the public service desks at any branch library.",
+          "url": "https://mdpls.org/borrowing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Lost or damaged item replacements",
+      "details": "Supply an exact replacement matching the format and edition of a lost or damaged item.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mdpls.org/borrowing",
+      "date_read": "2027-01-01",
+      "quote": "The Library will accept replacements for a lost or damaged item with an exact match (format and edition)."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Use Internet-connected computers with Microsoft Office and USB ports.",
+      "limits": "60-minute sessions or 15 minutes on Express computers. UHealth Jackson Station kiosk allows one 15-minute session per person per day.",
+      "restrictions": "unknown",
+      "url": "https://mdpls.org/computers",
+      "date_read": "2027-01-01",
+      "quote": "With a library card, patrons are able to use library desktop computers and tablets/laptops. All computers and tablets/laptops have access to the Internet, Microsoft Office and USB ports. With tablets/laptops, a read‑only DVD drive is available to checkout.",
+      "additional_sources": [
+        {
+          "quote": "Computer sessions are available in 60-minute increments and in 15-minute increments on Express Computers.",
+          "url": "https://mdpls.org/computers",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Computer sessions at the UHealth | Jackson Station Library Kiosk are limited to one 15‑minute session per person per day.",
+          "url": "https://mdpls.org/computers",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Courtesy guest passes",
+      "details": "Show identification at the service desk for computer access without a card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mdpls.org/computers",
+      "date_read": "2027-01-01",
+      "quote": "Use of a computer is available with a library card. Those without a library card can sign up for one or present any form of identification at the service desk to obtain a courtesy guest pass."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "In-library tablets and laptops",
+      "details": "Use a tablet or laptop inside the branch.",
+      "limits": "Shut down 30 minutes before closing.",
+      "restrictions": "Library card required.",
+      "url": "https://mdpls.org/computers",
+      "date_read": "2027-01-01",
+      "quote": "Tablets/laptops are for in-library use only and shut down automatically 30 minutes prior to the branch closing.",
+      "additional_sources": [
+        {
+          "quote": "With a library card, patrons are able to use library desktop computers and tablets/laptops. All computers and tablets/laptops have access to the Internet, Microsoft Office and USB ports. With tablets/laptops, a read‑only DVD drive is available to checkout.",
+          "url": "https://mdpls.org/computers",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Scan to email or USB for free.",
+      "limits": "unknown",
+      "restrictions": "Not available at the UHealth Jackson Station Library Kiosk.",
+      "url": "https://mdpls.org/computers",
+      "date_read": "2027-01-01",
+      "quote": "All branches, except the UHealth | Jackson Station Library Kiosk, have at least one public computer station with a scanner that is free to use. Scanned documents or images can be emailed or saved to a USB flash drive."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Use free wireless Internet at every branch.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mdpls.org/computers",
+      "date_read": "2027-01-01",
+      "quote": "All branches offer free Wi‑Fi for visitors to use on their personal wireless‑enabled laptop or device."
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Print from library computers, tablets or laptops.",
+      "limits": "25 free combined print and copy pages each day, then 10 cents per page.",
+      "restrictions": "unknown",
+      "url": "https://mdpls.org/computers",
+      "date_read": "2027-01-01",
+      "quote": "All library computers, including tablets/laptops, are able to print.",
+      "additional_sources": [
+        {
+          "quote": "There is a free courtesy limit of 25 combined print/copy pages available per day.",
+          "url": "https://mdpls.org/computers",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Any print/copy pages beyond the 25-page limit are 10¢ per additional page.",
+          "url": "https://mdpls.org/computers",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Mobile Printing",
+      "details": "Submit documents remotely to participating branches.",
+      "limits": "25 free combined print and copy pages each day, then 10 cents per page.",
+      "restrictions": "unknown",
+      "url": "https://mdpls.org/computers",
+      "date_read": "2027-01-01",
+      "quote": "With the Mobile Printing service, patrons can submit documents to print from any internet-connected device to various branches, even from remote locations.",
+      "additional_sources": [
+        {
+          "quote": "There is a free courtesy limit of 25 combined print/copy pages available per day.",
+          "url": "https://mdpls.org/computers",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Any print/copy pages beyond the 25-page limit are 10¢ per additional page.",
+          "url": "https://mdpls.org/computers",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Photocopying",
+      "details": "Make copies at library locations except the UHealth Jackson Station Library Kiosk.",
+      "limits": "25 free combined print and copy pages each day, then 10 cents per page.",
+      "restrictions": "unknown",
+      "url": "https://mdpls.org/computers",
+      "date_read": "2027-01-01",
+      "quote": "Public access copy machines are available at all Miami‑Dade Public Library System locations﻿ except the ﻿UHealth | Jackson Station Library Kiosk.",
+      "additional_sources": [
+        {
+          "quote": "There is a free courtesy limit of 25 combined print/copy pages available per day.",
+          "url": "https://mdpls.org/computers",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Any print/copy pages beyond the 25-page limit are 10¢ per additional page.",
+          "url": "https://mdpls.org/computers",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Assisted Listening Devices",
+      "details": "Request sound amplification for library programs.",
+      "limits": "Notify the branch manager at least seven working days ahead.",
+      "restrictions": "unknown",
+      "url": "https://mdpls.org/assistive-services",
+      "date_read": "2027-01-01",
+      "quote": "Assisted Listening Devices (ALDs) are instruments designed to amplify sounds to make it easier for persons who are hearing‑impaired to enjoy a library program.",
+      "additional_sources": [
+        {
+          "quote": "To request a device, notify the Branch Manager a minimum of seven working days prior to the program.",
+          "url": "https://mdpls.org/assistive-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Connection Home Library Service",
+      "details": "Borrow books and other materials by mail.",
+      "limits": "unknown",
+      "restrictions": "People unable to visit due to disability or aging.",
+      "url": "https://mdpls.org/assistive-services",
+      "date_read": "2027-01-01",
+      "quote": "Connection Home Library Service loans books and other library materials by mail to persons who are unable to visit the library in person due to disabilities or conditions of aging."
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Florida Relay Service",
+      "details": "Reach library phone numbers through TTY or TDD with Florida Relay.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mdpls.org/assistive-services",
+      "date_read": "2027-01-01",
+      "quote": "All voice telephone numbers on this website may be reached by persons using TTY / TDD equipment by calling the Florida Relay Service at 7‑1‑1."
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Windows magnifier",
+      "details": "Magnify text on library computers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mdpls.org/assistive-services",
+      "date_read": "2027-01-01",
+      "quote": "All library computers are equipped with the Microsoft Windows Accessibility magnifier, which makes the computer screen more readable by creating a separate window that displays a magnified portion of the screen."
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Sign language interpreters",
+      "details": "Request interpretation at library events.",
+      "limits": "Notify the branch manager at least seven working days ahead.",
+      "restrictions": "unknown",
+      "url": "https://mdpls.org/assistive-services",
+      "date_read": "2027-01-01",
+      "quote": "Sign language interpreters are available upon request to translate at any library event or program. To arrange for an interpreter, notify the Branch Manager at least seven working days prior to the event or program."
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Braille & Talking Books Library",
+      "details": "Borrow audio and Braille books and magazines plus a player by mail for free.",
+      "limits": "unknown",
+      "restrictions": "Difficulty using print because of blindness or visual, physical or reading disabilities.",
+      "url": "https://mdpls.org/assistive-services",
+      "date_read": "2027-01-01",
+      "quote": "The Braille & Talking Books Library loans audio and Braille books and magazines, along with a player, free by mail to persons who have difficulty reading or using printed books and other materials because of blindness, or visual, physical or reading disabilities."
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "TDD",
+      "details": "Communicate with the library by keyboard using a telecommunications device for the deaf.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mdpls.org/assistive-services",
+      "date_read": "2027-01-01",
+      "quote": "Persons who are deaf or have hearing or speech disabilities may contact the Miami‑Dade Public Library System through a TDD, or Telecommunication Device for the Deaf. The TDD allows users to send text messages via a keyboard."
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Topaz",
+      "details": "Enlarge images and adjust contrast at equipped locations.",
+      "limits": "No printing from the device.",
+      "restrictions": "unknown",
+      "url": "https://mdpls.org/assistive-services",
+      "date_read": "2027-01-01",
+      "quote": "The Topaz uses a camera system combined with a television monitor to enlarge or magnify the size of an image for persons with visual disabilities. The Topaz also makes it possible to alter the contrast displayed on the screen, viewing the image as either black print on a white background or vice versa. It may be used to view books, pictures, maps, photographs, and handwritten letters. Copies cannot be printed from this device."
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Zoom Text Magnifier/Reader",
+      "details": "Enlarge and read screen contents aloud.",
+      "limits": "One computer per branch.",
+      "restrictions": "unknown",
+      "url": "https://mdpls.org/assistive-services",
+      "date_read": "2027-01-01",
+      "quote": "Zoom Text Magnifier/Reader is a magnification and reading software that makes computers accessible to users with low vision. Zoom Text Magnifier/Reader enlarges, enhances and reads aloud everything displayed on the computer screen.",
+      "additional_sources": [
+        {
+          "quote": "The Zoom Text Magnifier/Reader software is available on one computer at each branch.",
+          "url": "https://mdpls.org/assistive-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Request books, articles and audiovisual materials through other libraries.",
+      "limits": "Lender fees may apply with consent. Request renewals by phone two days before the due date.",
+      "restrictions": "Valid card and verified address. Excludes material published in the past year, locally owned reference works, digital content and full periodical issues.",
+      "url": "https://mdpls.org/interlibrary-loan",
+      "date_read": "2027-01-01",
+      "quote": "With a valid library card patrons can request books, articles and audiovisual materials from a vast network of libraries at no cost to them. We always try to find other libraries that lend their items for free; however, this is not always possible and loan charges may apply. Patrons will be notified through their online account if any charges apply. We will not proceed with the request until the patron notifies us that they accept responsibility for any charges.",
+      "additional_sources": [
+        {
+          "quote": "Please note that patrons with non-verified addresses are ineligible for the service.",
+          "url": "https://mdpls.org/interlibrary-loan",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "In order to comply with the American Library Association's National Interlibrary Loan Code, items published within the past 12 months, reference works owned by the Library System, eContent and whole issues of magazines or newspapers cannot be requested.",
+          "url": "https://mdpls.org/interlibrary-loan",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "There is no fee charged by the Miami‑Dade Public Library System for each filled Interlibrary Loan request; however, other lending libraries may charge a fee for the use of their materials. The patron is responsible for these fees. Patrons will be notified through their online accounts if any charges apply. The Library will not proceed with the request until the patron contacts the Interlibrary Loan office and agrees to accept responsibility for the charges, which will be added to the patron’s account and must be paid online or in person before the account's expiration date.",
+          "url": "https://mdpls.org/interlibrary-loan",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Patrons may request renewals by phone at 305‑375‑4068 two days before the due date. Renewal requests may or may not be granted by the lending library. Items that cannot be renewed must be returned immediately.",
+          "url": "https://mdpls.org/interlibrary-loan",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Interlibrary loan photocopies",
+      "details": "Receive photocopies by mail with no due date.",
+      "limits": "Additional charges may apply.",
+      "restrictions": "unknown",
+      "url": "https://mdpls.org/interlibrary-loan",
+      "date_read": "2027-01-01",
+      "quote": "Photocopies are not checked out and do not have a due date. Photocopies will be mailed to the patron's address. If an additional loan charge applies (see “Fees”), these charges will be added to the patron's account and must be paid online or in person before the account's annual expiration date."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.mdpls.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://mdpls.org/library-card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://mdpls.org/museum-pass",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://mdpls.org/ebooks",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://mdpls.org/borrowing",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://mdpls.org/computers",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://mdpls.org/assistive-services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://mdpls.org/interlibrary-loan",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}

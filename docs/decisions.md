@@ -1779,3 +1779,26 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - MS0024 · The collection policy lists possible examples only. The hotspot page explicitly ends hotspot lending. Chromebook eligibility is stated both as over 18 and as 18+, so the exact boundary is unresolved.
 - MS0029 · The FAQ excludes privileged nonresidents from Libby and hoopla ebook and digital audio access. Kept those exceptions. Each spring’s seed service is recurring and supply-limited.
 - MS0030 · The temporary card sentence directly follows the reciprocal card sentence without a space. Kept the complete statements separately, including the one-month period for temporary cards.
+
+## Worker 2, 2027-01-01, tenth batch
+
+- CA0259 and CA0265. Applied the existing Solano and Tulare county robots exclusions to their law library paths without new site requests.
+- CA0260. The electronic services page lists names only. The park pass description confirms the state parks benefit but does not specify regional admission terms.
+- CA0261. The general conduct policy says the library does not circulate books. The qualified borrower section separately describes an exception. Recorded only those terms and omitted database login instructions.
+- CA0267. Ventura lists both 20¢ and .20¢ for printing. Kept cash requirements and left the amount unresolved. The separate child support calculator has its own free printer.
+- CA0271. Deferred [Goleta and Santa Ynez Valley Libraries](https://www.goletavalleylibrary.org/) via the [City of Goleta](https://www.cityofgoleta.org/Home/Components/News/News/16461/). The robots endpoint returned HTTP 403.
+- CA0268. The workstation description limits Lexis to two forms collections. The About page separately documents remote access. Recorded both contexts and the shorter scope of telephone and email reference.
+- CA0270. The How Do I page is a list of navigation prompts. Used the separate card and product pages to confirm benefits.
+- CA0273. The Library of Things page reserves items and passes for permanent residents with a local card. Applied that rule even to the broadly worded state park offer. The card page describes online applications under Homebound Patrons.
+- FL0004. The two Libby descriptions give different lower bounds for the magazine collection. Omitted the count. Temporary cards allow remote database access but exclude Libby.
+- FL0005. The Local Wanderer page describes the pass program and reports technical issues without a resolution date. Marked current availability unknown. Omitted a separate January 2026 closure.
+- FL0001 pending. [Florida Department of State directory](https://dos.fl.gov/florida-public-libraries/) and [Marion County Public Library System](https://library.marionfl.org/home-library). The robots endpoint returned HTTP 403.
+- FL0003 pending. [Florida Department of State directory](https://dos.fl.gov/florida-public-libraries/) and [Jacksonville Public Library](https://jaxpubliclibrary.org/). The robots endpoint returned HTTP 403.
+- FL0019 pending. [Florida Department of State directory](https://dos.fl.gov/florida-public-libraries/) and [Clay County Public Library System](https://www.claycountygov.com/community/library). The robots endpoint returned HTTP 403.
+- FL0020 pending. [Florida Department of State directory](https://dos.fl.gov/florida-public-libraries/) and [Collier County Public Library](https://www.collierlibrary.org/). Both robots checks failed TLS verification.
+- FL0008. The interlibrary loan introduction describes free requests. The detailed policy allows lender fees. Kept the fee caveat and the five-request limit.
+- FL0013. The state directory’s /community/ page returned 404. The domain root redirected to the active /wp/ site identifying the Doreen Gauthier Lighthouse Point Library. Excluded the forthcoming geology kit.
+- FL0014. The former Ethel M. Gordon URL redirected to the Oakland Park Library page on the same city site. Recorded the unambiguous card requirements and omitted conflicting guidance about expired IDs.
+- FL0016. The city’s old .com robots URL redirected to the .gov host. Checked the HTTPS rules there before opening the library page. ABCmouse and Ancestry specify on-site access only.
+- FL0022. Miami Shores’ main library page returned navigation labels without usable links. Found the city’s Library Services and Get A Library Card pages by name. No form submissions.
+- FL0028. The home page prints “.15” for black-and-white copies and the rules say “.15 cents” for printing. Omitted the ambiguous black-and-white price and overdue fine figures.
