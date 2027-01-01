@@ -175,3 +175,16 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - CO0024 · The county host denied access to robots.txt with HTTP 403. I deferred the record.
 - CO0039 · The www.evld.org robots request returned HTTP 403. Stopped on that host and deferred the record.
 - CO0040 · The chamber directory lists Pines & Plains Libraries for Elbert County. Its robots file disallows ChatGPT-User on all paths.
+
+## Worker 2, 2027-01-01, second batch
+
+- AK0047. The catalog lists electronic resources but also displays a suspension message. Omitted electronic resources because access could not be confirmed without signing in.
+- AK0052. Nome’s policy lists a six-month temporary account for $20 without specifying nonresident eligibility. Left the nonresident fee unknown.
+- AK0055 and AK0065. Deferred access denials as in AK0040 and AK0020 respectively.
+- AK0070 and AK0072. Both branch URLs returned a title without service descriptions. File timestamps showed about 54 seconds between responses on a host with a 60-second crawl delay. Stopped requests to this host and added persistent per-host pacing for subsequent work.
+- AK0068. Two spaced connection attempts to the library domain timed out. Classified the library site as unreachable on that basis alone. The municipal directory returned 403 separately.
+- AK0075. Left pending because the possible website has an unresolved identity match.
+- AK0081. Deferred after an HTTP 403 on robots.txt, as for AK0020.
+- AK0113. The community contacts domain failed hostname verification twice. Its identity as the library’s own site was unconfirmed, so deferred without bypassing certificate checks.
+- AK0115. The redirected robots file returned HTTP 403. Deferred without viewing library content.
+- AK0116. No current official website identified. The April 2025 closure report does not establish permanent closure.
