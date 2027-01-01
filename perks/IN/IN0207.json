@@ -1,0 +1,985 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Borrowing privileges",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Receive immediate borrowing and online resource access after demonstrating eligibility and completing the application.",
+      "quote": "If you live, own property, teach or attend school in the Johnson County Public Library taxing district you are eligible to get a free library card. Residents of some Indiana library districts are eligible for a reciprocal borrowers card (see below for more information). Patrons who can demonstrate eligibility and complete the library card application will be issued a card immediately, and are entitled to full borrowing privileges and access to the library's online resources.",
+      "url": "https://www.pageafterpage.org/get-a-library-card",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "American Girl dolls",
+      "limits": "One per checkout.",
+      "restrictions": "unknown",
+      "details": "Borrow a doll kit with book, carrier and accessories.",
+      "quote": "Choose between eight (8) American Girl Dolls, limit one (1) doll per checkout. All kits include accessories, a book and carrier.",
+      "url": "https://www.pageafterpage.org/library-of-things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Board games",
+      "limits": "Three weeks.",
+      "restrictions": "unknown",
+      "details": "Borrow board games at any branch.",
+      "quote": "JCPL is delighted to offer a new collection of board games you can check out, take home and play with friends and family! Each of our branches has several popular board games available for three-week loan. Plan a family game night or gather friends and play in teams or tournament style (available for Three-Week checkout period)",
+      "url": "https://www.pageafterpage.org/library-of-things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "EnChroma glasses",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Each branch lends a pair of glasses for color blindness.",
+      "quote": "Enchroma glasses allow those who struggle with color blindness to experience life in full color. Each JCPL branch has a pair of Enchroma glasses to borrow",
+      "url": "https://www.pageafterpage.org/library-of-things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "seed_library",
+      "name": "Seed library",
+      "limits": "Five packets per family per week.",
+      "restrictions": "unknown",
+      "details": "Choose seeds to plant at home.",
+      "quote": "Try your hand at gardening with the new JCPL Seed Library. Choose five seed packets (per family) from more than 30 different types of seeds—from produce to flowers—each week to plant at home. Check out the Gardening Tool Bag to help you get started!",
+      "url": "https://www.pageafterpage.org/library-of-things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Gardening tool bag",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Check out tools to start a garden.",
+      "quote": "Try your hand at gardening with the new JCPL Seed Library. Choose five seed packets (per family) from more than 30 different types of seeds—from produce to flowers—each week to plant at home. Check out the Gardening Tool Bag to help you get started!",
+      "url": "https://www.pageafterpage.org/library-of-things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Launchpad",
+      "limits": "Three weeks.",
+      "restrictions": "unknown",
+      "details": "Borrow a preloaded children’s learning tablet.",
+      "quote": "JCPL offers Launchpads – 100% secure, kids-only learning tablets. The tablets are pre-loaded with super fun, age-appropriate learning programs that will keep kids busy and learning for hours! Launchpads are great for vacations or even just a fun way to pass the hours with entertaining learning (available for Three-Week checkout period)",
+      "url": "https://www.pageafterpage.org/library-of-things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Mobile hotspots",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Check out a portable internet connection.",
+      "quote": "Accessing the internet is easier than you might think with this portable device that you can use at school, home, work or even a coffee shop. Check out a JCPL Mobile Hot Spot for internet access at home or on-the-go!",
+      "url": "https://www.pageafterpage.org/library-of-things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Musical instruments",
+      "limits": "Three weeks.",
+      "restrictions": "unknown",
+      "details": "Borrow ukuleles, guitars, keyboards, drums and other instruments.",
+      "quote": "In addition to ukuleles, we now offer child and adult glockenspiels, a band-in-a-box, drum pads, acoustic guitars, electronic keyboards, karaoke machines, kalimba thumb piano and tongue drums. (All instruments available for Three-Week checkout period)",
+      "url": "https://www.pageafterpage.org/library-of-things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Outdoor games",
+      "limits": "Three weeks.",
+      "restrictions": "unknown",
+      "details": "Borrow outdoor games including bocce, croquet and pickleball.",
+      "quote": "Check out Bocce Ball, Corn Hole, Croquet, Jazzminton, Ladder Toss, Pickleball or Yard Dice (available for Three-Week checkout period)",
+      "url": "https://www.pageafterpage.org/library-of-things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "STEAM kits",
+      "limits": "Three weeks.",
+      "restrictions": "unknown",
+      "details": "Check out activity kits for all ages.",
+      "quote": "Check out our STEAM (Science, Technology, Engineering, Art, and Math) kits. All Ages will enjoy the building, discovering, creating, exploring and solving activities! (available for Three-Week checkout period)",
+      "url": "https://www.pageafterpage.org/library-of-things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Technology kits",
+      "limits": "Three weeks.",
+      "restrictions": "unknown",
+      "details": "Borrow media players, graphing calculator, laser level, portable PA, film digitizer and speakers.",
+      "quote": "Host an outdoor movie night with this portable LED projector kit that includes cables, remote and an instruction booklet. Borrow a DVD Player, a Blu-Ray Player, a DVD/CD Player, Graphing Calculator, Laser Level, Portable PA System, Wolverine 8mm and Super 8 Digitizer or Multimedia Speaker System. (available for Three-Week checkout period)",
+      "url": "https://www.pageafterpage.org/library-of-things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Tonieboxes",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow screen-free story and music players.",
+      "quote": "Check out Tonieboxes from JCPL’s Library of Things! Listen to songs and stories from your favorite movie, tv and book characters. Just pop a Tonie on top of the box for a screen-free adventure. It’s a great way for your children to use their imagination! Great for ages 3+.",
+      "url": "https://www.pageafterpage.org/library-of-things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Umbrellas",
+      "limits": "Three weeks.",
+      "restrictions": "unknown",
+      "details": "Check out an umbrella.",
+      "quote": "What do you do when it starts raining while you're at the Library? Check out a JCPL umbrella! (available for Three-Week checkout period)",
+      "url": "https://www.pageafterpage.org/library-of-things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "limits": "Five requests per week. Allow several weeks. No JCPL charge, but lending fees may apply.",
+      "restrictions": "Valid JCPL card, current address and phone required.",
+      "details": "Request materials not owned locally by phone, in person or online.",
+      "quote": "The Interlibrary Loan program is used by Johnson County Public Library cardholders seeking materials not owned by the library.\nItems may be requested by calling or visiting the reference desk at any JCPL Branch or clicking the link below.\nTO MAKE A REQUEST:\nHave a valid Johnson County Public Library (JCPL) card & provide your current address and phone number.\nHave the title and author (if applicable) for the item you would like.\nYou can make the request by phone or in person at any of our reference desks.\nIndicate the maximum charge you are willing to pay to get the material.\nPlease be willing to wait several weeks for delivery of the material.\n*Requests are limited to five (5) per week per patron.\nHOW MUCH DOES THE SERVICE COST YOU?\nJCPL does not charge our patrons for Interlibrary loan (ILL) service; the library takes care of all costs of processing, shipping, etc. as a service to our patrons.\nOther libraries may charge to lend materials to us, however and the patron is responsible for those charges.",
+      "url": "https://www.pageafterpage.org/interlibrary-loan",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "ABCmouse",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore an early learning curriculum with interactive books, games and Spanish activities.",
+      "quote": "ABCmouse\nWith more than 10,000 interactive books, educational games, puzzles, and other learning activities—including more than 1,200 of them in Spanish—the award-winning online curriculum of ABCmouse is an invaluable resource for young learners (ages 2-8+).",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Academic Search Complete",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search scholarly journals across academic disciplines.",
+      "quote": "Academic Search Complete\nThis scholarly collection provides full-text journal coverage for nearly all academic areas of study - including social sciences, humanities, education, computer sciences, engineering, physics, chemistry, language and linguistics, arts and literature, medical sciences, ethnic studies, etc. and nearly 4,000 full-text scholarly publications. Provided by INSPIRE.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "American Physical Society Journals",
+      "limits": "unknown",
+      "restrictions": "Onsite only.",
+      "details": "Access physics journals free.",
+      "quote": "American Physical Society Journals\nJournals from the American Physical Society are available for free, courtesy of the APS. *Accessible only within JCPL Branches.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "limits": "unknown",
+      "restrictions": "Onsite only.",
+      "details": "Research census and vital records.",
+      "quote": "Ancestry Library Edition\nDiscover your family history by searching census records from 1790 to 1940, birth, marriage and death records from around the world, voter registrations, military records, immigration paperwork and much more. New to genealogy? Get started with the helpful tutorials and downloadable forms. Accessible only at Johnson County Public Library branches.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "AtoZdatabases",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search for jobs, businesses, people and mailing leads.",
+      "quote": "AtoZdatabases\nFind a job, business, person or create mailing lists & sales leads. AtoZdatabases is an essential tool for your marketing campaign, helping you reach new movers and homeowners, as well as consumers by location, income, home value and interest.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Biography Reference Source",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search full-text biographies.",
+      "quote": "Biography Reference Source\nThis database offers a collection of full-text biographies and unique narrative biographies. The database includes coverage of several of the most popular and heavily-researched biographies and genres, including those contained within Biography Today and Biography (both dating back to the first issue published). Provided by INSPIRE.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business Source Complete",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research business subjects in peer-reviewed journals.",
+      "quote": "Business Source Complete\nIncludes premium full-text content and peer-reviewed business journals. It covers all disciplines of business, including marketing, management, accounting, banking, finance and more. Indexing and abstracts and full text are available back as far as 1886. Provided by INSPIRE.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Health Complete",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search consumer health information.",
+      "quote": "Consumer Health Complete\nA comprehensive resource for consumer-oriented health content, Consumer Health Complete is designed to support the information needs of patients and to foster an overall understanding of health-related topics. This resource provides content covering all key areas of health and wellness, from mainstream medicine to the many perspectives of complementary, holistic and integrated medicine. The multilingual health databases provide this information in 16 additional languages. Provided by INSPIRE.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Look up product buying advice.",
+      "quote": "Consumer Reports\nBrowse and search ConsumerReports.org, a buying advice tool that will ensure you get the best deal or product. You can use it to find reliable ratings and reviews for thousands of products and help you make the most of your time and money. You can also access money-saving advice and tips, buying guides, videos and more.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Creativebug",
+      "limits": "unknown",
+      "restrictions": "JCPL card and email required.",
+      "details": "Access over 1,000 art and craft video classes.",
+      "quote": "Creativebug For Libraries\nAn inspirational resource for DIY, crafters, and makers with more than 1,000 award-winning art and craft video classes taught by recognized design experts and artists. Sign up for your account using your JCPL card and an email address.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Driving-Tests.org",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Practice for Indiana driving tests free.",
+      "quote": "Driving-Tests.org\nProvides free Indiana BMV practice tests for car, motorcycle, and CDL licenses, online driver’s manuals and a FAQ section with detailed answers to over 100 BMV-related questions. All tests can be read aloud by ESL speakers, those with vision problems and those with such learning disabilities as dyslexia.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "EBSCO Management Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read business news and articles.",
+      "quote": "EBSCO Management Collection\nProvides access to news and articles on topics in business, banking, law, finance, management, advertising, human resources and more. Provided by INSPIRE.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ERIC",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search education research.",
+      "quote": "ERIC\nERIC, the Educational Resource Information Center, provides access to education literature and resources. The database provides access to information from journals included in the Current Index of Journals in Education and Resources in Education Index.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Educate Station Resource",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access preschool through fifth-grade homeschool resources.",
+      "quote": "Educate Station Resource\nEducate Station is a pre-K through 5th grade homeschool curriculum resource; search and browse printable worksheets by grade, subject, keywords, or standards.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Gale Courses",
+      "limits": "Six weeks. New sessions monthly.",
+      "restrictions": "Library card in good standing.",
+      "details": "Enroll free in online courses.",
+      "quote": "Gale Courses\nGale Courses offer a wide range of highly interactive courses that you can take entirely over the internet. As a library card holder in good standing, you are entitled to enroll at no cost. Courses run for six weeks and new sessions begin every month. All of our courses are led by expert instructors, many of whom are nationally known authors. Gale Courses are affordable, fun, fast, convenient, and geared just for you.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "GetSetUp",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use live and on-demand virtual classes designed for adults 55 and older.",
+      "quote": "GetSetUp\nThis online platform is designed for adults aged 55+ that makes learning, community engagement, and digital skills confidence accessible through JCPL. Access a wide variety of live and on-demand virtual classes for older adults, from technology and wellness to hobbies and entrepreneurship.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Business FullTEXT",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access full-text health business resources.",
+      "quote": "Health Business FullTEXT\nThis database provides full text coverage of nearly 130 well-known administrative journals such as H&HN: Hospitals & Health Networks, Health Management Technology, Modern Healthcare, and many others.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Source: Consumer Edition",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research consumer health information.",
+      "quote": "Health Source: Consumer Edition\nThis is the richest collection of consumer health information available to libraries worldwide. This resource provides access to nearly 300 full text, consumer health periodicals, including American Fitness, Better Nutrition, Fit Pregnancy, Harvard Health Letter, HealthFacts, Men's Health, Muscle & Fitness, Prevention, Vegetarian Times, and many others.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Source: Nursing/Academic Edition",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read scholarly health journals.",
+      "quote": "Health Source: Nursing/Academic Edition\nThis resource provides nearly 550 scholarly full text journals focusing on many medical disciplines.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse HelpNow",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Get live tutoring around the clock.",
+      "quote": "HelpNow\nNeed homework help? Connect with a live tutor 24/7.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "History Reference Source",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research history.",
+      "quote": "History Reference Source\nDesigned for secondary schools, public libraries, junior/community colleges and undergraduate research, this database features full text for thousands of primary source documents and informational texts. Provided by INSPIRE.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "INSPIRE",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use Indiana’s online library and encyclopedias.",
+      "quote": "INSPIRE\nIndiana's Virtual Online Library - includes encyclopedias, collections of academic articles, historic newspapers, and other online reference material.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Job & Career Accelerator",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use career and job search tools.",
+      "quote": "Job & Career Accelerator\nProvides an easy-to-use search tool with everything you need to find, apply for, and get hired into ideal positions. It delivers award-winning information on careers, skills and interest assessments to match individuals with ideal career paths.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Library",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use targeted learning centers.",
+      "quote": "Learning Express Library\nOrganized into targeted learning centers, LearningExpress Library supports those looking to improve core academic skills, find HiSET®, ACT®, SAT®, AP® practice tests, prepare for college, join the military, obtain occupational certification, find a job, change careers, become a U.S. citizen and much more. Provided by INSPIRE.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "LOTE4Kids",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read children’s books in world languages with English translations.",
+      "quote": "Lote4Kids\nLOTE4Kids is our online database of digital books in World Languages that allows children to enjoy the magic of books in LOTE (Languages Other Than English). Each book also comes with English translations to help children learn the language.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MAS Complete",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search school research materials.",
+      "quote": "MAS Complete\nThis comprehensive database, designed specifically for high school libraries, contains full text for more than 700 popular high school magazines.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MasterFILE Complete",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use a research database designed for public libraries.",
+      "quote": "MasterFILE Complete\nDesigned specifically for public libraries, MasterFILE™ Complete contains full text for nearly 2,300 periodicals covering general reference, business, health, education, general science, multicultural issues and much more.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Medline",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search medical information.",
+      "quote": "Medline\nMedline provides authoritative medical information on medicine, nursing, dentistry, veterinary medicine, the health care system, pre-clinical sciences, and much more.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Middle Search Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search full-text middle school materials.",
+      "quote": "Middle Search Plus\nMiddle Search® Plus contains full text for more than 140 popular, middle school magazines, as well as the Encyclopedia of Animals. All full text articles are assigned a reading level indicator (Lexiles).",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Military & Government Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read military and government periodicals.",
+      "quote": "Military & Government Collection\nProvides full text for nearly 300 journals and periodicals. The database also includes full text for 245 pamphlets and offers indexing and abstracts for nearly 400 titles.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newspapers.com",
+      "limits": "unknown",
+      "restrictions": "Onsite only.",
+      "details": "Search digitized Indiana newspapers.",
+      "quote": "Newspapers.com (available only at the library)\nSearch and browse digitized copies of the Franklin Evening Star (1912-1963) and the Daily Journal (1963-present), as well as other Central Indiana newspapers, courtesy of AIM Media and Newspapers.com. Only accessible at Johnson County Public Library branches; to be logged in, ask at the Reference Desk.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find reading recommendations.",
+      "quote": "NoveList\nNoveList is the secret to finding your next great read. Get read-alikes and reading recommendations from librarians and other trusted experts. Tell us what you're in the mood for and we'll give you the perfect book.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Points of View Reference Source",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Compare perspectives on research topics.",
+      "quote": "Points of View Reference Source\nContaining resources that present multiple sides of an issue, this database provides rich content that can help students assess and develop persuasive arguments and essays, better understand controversial issues and develop analytical thinking skills.Provided by INSPIRE.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Primary Search",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search full-text publications for young readers.",
+      "quote": "Primary Search\nPrimary Search contains full text for nearly 70 popular, elementary school magazines. All full text articles are assigned a Lexile reading level indicator.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ProDemand",
+      "limits": "unknown",
+      "restrictions": "Onsite only.",
+      "details": "Research car and truck repairs.",
+      "quote": "ProDemand Car and Truck Repair Information (available only at the library)\nMitchell's repair information for auto, trucks, and vans including wiring diagrams and vintage model data. Accessible only at Johnson County Public Library branch locations.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Professional Development Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research professional development.",
+      "quote": "Professional Development Collection\nThe Professional Development Collection includes full text for nearly 550 high quality education journals.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Read It!",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use reading resources for middle and high school students.",
+      "quote": "Read It!\nRead It!™ is designed for middle and high school students and anyone who has a basic foundation in English grammar and reading but needs adapted reading material for a variety of subjects. The customized articles and practice quizzes support ELL success and promote reading comprehension across a variety of school subjects and life skill areas. Read It! also offers resources to help build background knowledge, conduct research and improve study skills. Provided by INSPIRE.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Regional Business News",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read regional business news.",
+      "quote": "Regional Business News\nProvides comprehensive full text for regional U.S. business publications covering business, politics, and economics. Provided by INSPIRE.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Rosetta Stone",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Study level one in 30 languages. Remote access through INSPIRE.",
+      "quote": "Rosetta Stone\nAccess Level One language learning from the popular software series for 30 different languages including Spanish, French, German, Chinese and more. (To access Rosetta Stone outside the library, visit www.inspire.in.gov)",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Small Business Source",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research small business topics.",
+      "quote": "Small Business Source\nThis database offers exclusive full text for many top consumer small business reference books, as well as the necessary tools and instructions to address a wide-range of small business topics. In addition, it provides business videos, a help and advice section, and information on how to create business plans. Provided by INSPIRE.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "TOPICsearch",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research current events.",
+      "quote": "TOPICsearch\nThis current events database allows researchers to explore social, political & economic issues, scientific discoveries and other popular topics discussed in today's classrooms including controversial opinions and viewpoints.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Talpa Search",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Identify books using clues such as cover appearance.",
+      "quote": "Talpa Search\nWhat's that book? Know the cover of the book you read a long time ago but can't think of the title? Did someone recommend a book to you, but you're not sure of the title or author? Try searching Talpa!",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Transparent Language Online",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Learn languages through courses and activities.",
+      "quote": "Transparent Language Online\nTransparent Language Online offers the most comprehensive language-learning solution for libraries. With this flexible program, you can quickly and easily learn new languages using our wide variety of courses and activities. Includes Arabic, Chinese, ESL, French, Hindi, Japanese, Punjabi, Spanish and many more!",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "TumbleBooks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read narrated animated picture books.",
+      "quote": "Tumble Book Library\nTumbleBooks are animated, talking picture books which teach kids the joy of reading in a format they'll love. TumbleBooks are created by taking existing picture books, adding animation, sound, music and narration to produce an electronic picture book which you can read, or have read to you.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Book a Librarian",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Request a one-on-one research appointment by phone or online.",
+      "quote": "Librarians can provide in-depth, personalized, one-on-one research assistance on a topic of your choosing. Call your library branch or fill out the Book-a-Librarian form to request an appointment.",
+      "url": "https://www.pageafterpage.org/research-topics",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "park_passes",
+      "name": "Indiana State Parks",
+      "limits": "One week. First come, first served at all branches.",
+      "restrictions": "unknown",
+      "details": "Adventure Backpack includes guides and park access for everyone in one private family vehicle.",
+      "quote": "Check out the Adventure Backpack with a pass to access Indiana's state parks! The kit includes the guidebook \"Complete Guide to Indiana State Parks\", an Indiana Recreation Guide and the laminated pass.\nThe library's pass provides entrance to any Indiana state park for everyone accompanying the pass holder in a single, private family-type vehicle.",
+      "url": "https://www.pageafterpage.org/experience-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Check out a variety of passes to area attractions, museums and pools! These passes can be used for free or reduced admission and other benefits. All passes are available at all JCPL branches on a first-come first-served basis. Museum and Parks passes check out for one week. Pool passes check out for three days. Contact your branch for more information or to inquire about availability.",
+          "url": "https://www.pageafterpage.org/experience-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Adventure Backpack State Parks Pass",
+          "url": "https://www.pageafterpage.org/experience-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Conner Prairie",
+      "limits": "One week. First come, first served at all branches.",
+      "restrictions": "unknown",
+      "details": "Up to four free general admissions. Excludes festivals and events outside regular daytime hours.",
+      "quote": "The library's pass will provide up to four (4) free general admission tickets to Conner Prairie. The pass is not valid for admission to festivals or other events outside of regular, daytime hours.",
+      "url": "https://www.pageafterpage.org/experience-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Check out a variety of passes to area attractions, museums and pools! These passes can be used for free or reduced admission and other benefits. All passes are available at all JCPL branches on a first-come first-served basis. Museum and Parks passes check out for one week. Pool passes check out for three days. Contact your branch for more information or to inquire about availability.",
+          "url": "https://www.pageafterpage.org/experience-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Conner Prairie Museum Experience Center",
+          "url": "https://www.pageafterpage.org/experience-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Eiteljorg Museum",
+      "limits": "One week. First come, first served at all branches.",
+      "restrictions": "unknown",
+      "details": "Free admission for up to two adults and their children.",
+      "quote": "The library's pass provides free admission for up to 2 adults and their children.",
+      "url": "https://www.pageafterpage.org/experience-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Check out a variety of passes to area attractions, museums and pools! These passes can be used for free or reduced admission and other benefits. All passes are available at all JCPL branches on a first-come first-served basis. Museum and Parks passes check out for one week. Pool passes check out for three days. Contact your branch for more information or to inquire about availability.",
+          "url": "https://www.pageafterpage.org/experience-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Eiteljorg Museum of American Indians and Western Art",
+          "url": "https://www.pageafterpage.org/experience-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Franklin Family Aquatic Center",
+      "limits": "Three days. First come, first served at all branches.",
+      "restrictions": "unknown",
+      "details": "One free admission.",
+      "quote": "The library's pass provides free admission for one person.",
+      "url": "https://www.pageafterpage.org/experience-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Check out a variety of passes to area attractions, museums and pools! These passes can be used for free or reduced admission and other benefits. All passes are available at all JCPL branches on a first-come first-served basis. Museum and Parks passes check out for one week. Pool passes check out for three days. Contact your branch for more information or to inquire about availability.",
+          "url": "https://www.pageafterpage.org/experience-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Franklin Family Aquatic Center",
+          "url": "https://www.pageafterpage.org/experience-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Freedom Springs Aquatic Center",
+      "limits": "Three days. First come, first served at all branches.",
+      "restrictions": "unknown",
+      "details": "One free admission.",
+      "quote": "The library's pass provides free admission for one person.",
+      "url": "https://www.pageafterpage.org/experience-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Check out a variety of passes to area attractions, museums and pools! These passes can be used for free or reduced admission and other benefits. All passes are available at all JCPL branches on a first-come first-served basis. Museum and Parks passes check out for one week. Pool passes check out for three days. Contact your branch for more information or to inquire about availability.",
+          "url": "https://www.pageafterpage.org/experience-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Freedom Springs Aquatic Center",
+          "url": "https://www.pageafterpage.org/experience-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Indiana Historical Society",
+      "limits": "One week. First come, first served at all branches.",
+      "restrictions": "unknown",
+      "details": "Free admission to the Glick History Center for two adults and four children, free parking and market and cafe discounts.",
+      "quote": "Each pass provides free admission to the Eugene and Marilyn Glick History Center for two adults and four children, free parking, and discounts at the Basile History Market and the Stardust Cafe.",
+      "url": "https://www.pageafterpage.org/experience-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Check out a variety of passes to area attractions, museums and pools! These passes can be used for free or reduced admission and other benefits. All passes are available at all JCPL branches on a first-come first-served basis. Museum and Parks passes check out for one week. Pool passes check out for three days. Contact your branch for more information or to inquire about availability.",
+          "url": "https://www.pageafterpage.org/experience-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Indiana Historical Society",
+          "url": "https://www.pageafterpage.org/experience-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Indiana Medical History Museum",
+      "limits": "One week. First come, first served at all branches.",
+      "restrictions": "unknown",
+      "details": "Free admission for one adult and guest by appointment only.",
+      "quote": "The Indiana Medical History Museum pass provides free general admission for one adult and a guest.\nLearn more about the Indiana Medical History Museum\nOpen by appointment only",
+      "url": "https://www.pageafterpage.org/experience-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Check out a variety of passes to area attractions, museums and pools! These passes can be used for free or reduced admission and other benefits. All passes are available at all JCPL branches on a first-come first-served basis. Museum and Parks passes check out for one week. Pool passes check out for three days. Contact your branch for more information or to inquire about availability.",
+          "url": "https://www.pageafterpage.org/experience-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Indiana Medical History Museum",
+          "url": "https://www.pageafterpage.org/experience-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Indiana State Museum and Historic Sites",
+      "limits": "One week. First come, first served at all branches.",
+      "restrictions": "unknown",
+      "details": "Up to four free general admissions. Pass accepted at 12 historic sites. $5 validated parking and 10% off a new membership.",
+      "quote": "There are other benefits to checking out an Indiana State Museum pass. Your parking in the White River State Parking Garage will be validated at the flat rate of $5.00, and library patrons signing up for a new ISM membership will receive a 10% discount off the price of the membership.\nThe Indiana State Museum pass provides free general admission for up to 4 people.\n*This pass is now accepted at all 12 Historic Site locations around the state!",
+      "url": "https://www.pageafterpage.org/experience-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Check out a variety of passes to area attractions, museums and pools! These passes can be used for free or reduced admission and other benefits. All passes are available at all JCPL branches on a first-come first-served basis. Museum and Parks passes check out for one week. Pool passes check out for three days. Contact your branch for more information or to inquire about availability.",
+          "url": "https://www.pageafterpage.org/experience-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Indiana State Museum and Historic Sites",
+          "url": "https://www.pageafterpage.org/experience-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Indianapolis Motor Speedway Museum",
+      "limits": "One week. First come, first served at all branches.",
+      "restrictions": "unknown",
+      "details": "Half off general admission for the entire party.",
+      "quote": "The library's pass provides a 50% discount off your entire party's general admission to the Museum.",
+      "url": "https://www.pageafterpage.org/experience-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Check out a variety of passes to area attractions, museums and pools! These passes can be used for free or reduced admission and other benefits. All passes are available at all JCPL branches on a first-come first-served basis. Museum and Parks passes check out for one week. Pool passes check out for three days. Contact your branch for more information or to inquire about availability.",
+          "url": "https://www.pageafterpage.org/experience-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Indianapolis Motor Speedway Museum",
+          "url": "https://www.pageafterpage.org/experience-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Kurt Vonnegut Museum and Library",
+      "limits": "One week. First come, first served at all branches.",
+      "restrictions": "unknown",
+      "details": "Pass for two adults and children 18 and younger in the same household.",
+      "quote": "The Kurt Vonnegut Museum and Library is dedicated to championing the literary, artistic, and cultural contributions of the late writer, artist, and Indianapolis native Kurt Vonnegut, Jr. This museum pass is good for two adults and children 18 and under in the same household.",
+      "url": "https://www.pageafterpage.org/experience-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Check out a variety of passes to area attractions, museums and pools! These passes can be used for free or reduced admission and other benefits. All passes are available at all JCPL branches on a first-come first-served basis. Museum and Parks passes check out for one week. Pool passes check out for three days. Contact your branch for more information or to inquire about availability.",
+          "url": "https://www.pageafterpage.org/experience-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Kurt Vonnegut Museum and Library",
+          "url": "https://www.pageafterpage.org/experience-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "AtoZtheWorld",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research cultures in over 170 countries.",
+      "quote": "Discover the culture, custom, food, religion, language, maps and points of interest of 170+ countries of the world.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "FamilySearch",
+      "limits": "unknown",
+      "restrictions": "In-library access with free account.",
+      "details": "Explore family records through an affiliate library.",
+      "quote": "FamilySearch (available only at the library)\nJCPL is now a FamilySearch Affiliate Library. FamilySearch adds over 300 million free genealogical records and images online yearly from all over the world and manages the famous FamilySearch Library in Salt Lake City. It has amassed billions of birth, marriage, death, census, land and court records from more than 130 countries to help you discover and make family connections. All patrons visiting the site will receive a prompt to sign in with a free FamilySearch account using an existing Facebook, Apple, or Google account or can opt to create a username and password specifically for FamilySearch.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LinkedIn Learning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Watch video courses on software and business topics.",
+      "quote": "Access video tutorials in Microsoft Office, Photoshop, web design, business, marketing and much more.",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Value Line",
+      "limits": "Four simultaneous users.",
+      "restrictions": "unknown",
+      "details": "Use investment analysis and stock research.",
+      "quote": "This is your gateway to a powerful investment resource. Value Line provides access to a vault of investment research, approximately 3,500 stocks, data, expert analysis, and unbiased commentary with a time-tested and performance-proven Ranking System. It includes the The Value Line Investment Survey®— Small & Mid-Cap. Please be aware that there is a limit of four (4) simultaneous users. *Please clear the cache/cookies from your web browser before you sign back into Value Line to prevent an error.*",
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing and copying",
+      "limits": "Letter and legal copies $0.10 per page black and white or $0.25 color.",
+      "restrictions": "unknown",
+      "details": "Print wirelessly from home or mobile devices.",
+      "quote": "JCPL provides low-cost printing and copying as well as no-cost scanning and faxing. You can print documents from your home computer or mobile device to your Branch using our wireless printing service. Anything you create in the Library can be printed as well. Visit a Welcome Desk or here for the details.\nStandard Printing Costs:\nLetter (8 1/2\" x 11\") and legal (8 1/2\" x 14\") B&W copies: 10 cents/page\nLetter (8 1/2\" x 11\") and legal (8 1/2\" x 14\") Color copies: 25 cents/page",
+      "url": "https://www.pageafterpage.org/office-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning and faxing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Scan and fax free.",
+      "quote": "JCPL provides low-cost printing and copying as well as no-cost scanning and faxing. You can print documents from your home computer or mobile device to your Branch using our wireless printing service. Anything you create in the Library can be printed as well. Visit a Welcome Desk or here for the details.",
+      "url": "https://www.pageafterpage.org/office-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Notary",
+      "limits": "No legal advice or document drafting.",
+      "restrictions": "unknown",
+      "details": "Basic free notary services at four branches and the Library Services Center. Call ahead.",
+      "quote": "JCPL provides basic no-charge Notary Services at our Clark Pleasant, Franklin, Trafalgar and White River Branches and the Library Services Center. Please call ahead to make sure the certified staff member is available. Please note: JCPL notaries are not attorneys licensed to practice law in Indiana. JCPL notaries are not allowed to draft legal records, give advice on legal matters, including immigration, or charge a fee for those activities.",
+      "url": "https://www.pageafterpage.org/office-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use branch PCs and laptops. Guest passes available without a card.",
+      "quote": "All JCPL Branches have PCs and laptops that anyone can use. If you don’t have a Library card, stop at the Welcome Desk and ask for a guest pass. Each JCPL Branch offers free, wireless internet service. Simply connect your laptop or mobile device to our public network inside the Branch or from the parking lot. No password is required.",
+      "url": "https://www.pageafterpage.org/office-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Free wireless inside branches and in parking lots.",
+      "quote": "All JCPL Branches have PCs and laptops that anyone can use. If you don’t have a Library card, stop at the Welcome Desk and ask for a guest pass. Each JCPL Branch offers free, wireless internet service. Simply connect your laptop or mobile device to our public network inside the Branch or from the parking lot. No password is required.",
+      "url": "https://www.pageafterpage.org/office-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Office supplies",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use a paper cutter, hole punch and other supplies.",
+      "quote": "JCPL now offers you the office supplies you need to finish your project. If you need a paper cutter, a hole punch or just a paper clip, you will find it in our office supplies area.",
+      "url": "https://www.pageafterpage.org/office-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Lamination",
+      "limits": "unknown",
+      "restrictions": "Bring 3 or 5 mil pouches.",
+      "details": "Use a letter-size laminator.",
+      "quote": "JCPL now offers you the office supplies you need to finish your project. If you need a paper cutter, a hole punch or just a paper clip, you will find it in our office supplies area.\nNow Available:\nPaper cutter\nWriting utensils\nSticky notes\nStapler/staple remover\nRubber bands\nPaper clips\nWite-out\nHole punch\nLaminator*\n*Standard-size for laminating a regular 8.5 x 11 inch piece of paper; please supply your own 3 or 5 mil laminating pouches.",
+      "url": "https://www.pageafterpage.org/office-services",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.pageafterpage.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.pageafterpage.org/get-a-library-card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.pageafterpage.org/library-of-things",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.pageafterpage.org/articles-and-databases",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.pageafterpage.org/interlibrary-loan",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.pageafterpage.org/research-topics",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.pageafterpage.org/experience-passes",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.pageafterpage.org/office-services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}

@@ -1466,6 +1466,19 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-01 · Worker 5 · Batch 14
+
+- IN0169 used Dublin’s posted Evergreen circulation policy, amended in 2014. Excluded the recommendation tool requiring a different library’s card.
+- IN0182 the circulation policy links to a separate document. Used the website’s explicit Wowbrary hold statement and left card terms unknown.
+- IN0190 lists $130.68 in its FAQ and $145 on its card page. Both statements are archived. The fee and disputed extent of student access remain unconfirmed.
+- IN0191 lists four first-come study rooms in its FAQ and nine reservable rooms on the room page. Kept the reservation service confirmed on the services and room pages and omitted the disputed count.
+- IN0193 lists a park backpack and games on the Library of Things page without a sentence stating borrowing access. No separate pass or game claim. The replacement fee reads “$2.oo” and is left unknown.
+- IN0202 labels both nonresident and PLAC prices for 2026 only. Kept the original dated evidence and left current prices unconfirmed. The notary page explicitly suspends service.
+- IN0207 excluded the Rhythm! Discovery Center pass because the page explicitly states the museum is closed until relocation.
+- IN0203 quotes a nonresident fee dated 2021. Recorded annual availability and the original statement, leaving the current price unknown.
+- IN0188 used the explicit $1 per hour printing rate. The quarter-hour rounding line has ambiguous units and is not interpreted.
+- IN0195 omitted the seasonal seed library because the dedicated page reports it closed until spring 2027.
+
 ## 2027-01-01 · Worker 5 · Batch 13
 
 - IN0142 Marion’s video game count differs between the card table and circulation policy. Omitted the count and other table-only objects without service sentences. The late fee suspension is explicitly temporary. Museum names appeared as icons, so preserved only the cities in the lending sentence.
