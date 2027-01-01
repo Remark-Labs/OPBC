@@ -2228,3 +2228,24 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - FL0259. The cooperative homepage links to member libraries without describing a card benefit. Recorded nothing_found for the cooperative.
 - GU0001. The room form introduction describes requests subject to review. No booking or fee assumed. Scanning appears only in a heading.
 - IL0001. Kept self-paced reading logs with completion rewards. Omitted the announced app and lamination price list without a service sentence.
+
+## 2027-01-01 · Worker 3, thirteenth batch
+
+- NH0005 · Two separate requests to the Fuller Public Library robots endpoint timed out without a response. No content pages requested.
+- NH0024 · The town robots endpoint redirected to the site homepage. No readable robots policy was obtained. Stopped on this host and deferred the record.
+- NH0007 · The account page confirms 30-day provisional registration followed by ID verification. Preserved its two adjacent statements verbatim. Pass and equipment pages had headings without sentences confirming loan terms or availability.
+- NH0009 · The Hooksett robots response contained a Location header but returned HTTP 200 with explicit exclusions. Stopped without following the header.
+- NH0008 · Combined the individual newspaper listings with the NewsBank subscription to avoid duplicate reporting. Only the home delivery service explicitly waives late fees.
+- NH0010 · Kept the free card exception for nonresidents working in Hopkinton or Contoocook. The museum pass page confirms the offer but provides individual venues through an embedded document, which was skipped.
+- NH0012 · Kimball’s room booking and pass pages had no service sentences. The database page restricts both EBSCO and Ancestry to the library building.
+- NH0015 · The circulation, overdue and internet policies linked to PDFs. Kept the digital collection terms from the HTML text.
+- NH0014 · The detailed FAQ specifies full-time employment for a free nonresident card. Used that qualification alongside the separate reciprocal rule. Chromebook use is explicitly in-library. The mobile hotspot can be checked out.
+- NH0016 · The winter closure applies to lockers only. Staff still offer curbside holds. Special borrower cards cover garden tools and outdoor gear but exclude the main Library of Things collection and museum passes. Keene State College ID privileges also exclude museum passes.
+- NH0017 · A retry returned readable robots rules. Two subsequent homepage attempts timed out without content.
+- NH0018 · The teen page confirms homework help without specifying the delivery method. Kept it under other. The Sanborn school eligibility sentence does not specify students’ residence.
+- NH0019 · The passes page returned no descriptive text. Recorded only the separate borrowing and delivery terms confirmed by the library.
+- NH0022 · Preserved the admission offer and each venue’s listed terms, including passes held by Durham or Madbury. Omitted the John Hay Estate listing tied to 2025 and the June railway promotion.
+- NH0023 · The two-month food database trial has no confirmed current dates. Excluded it.
+- NH0025 · The circulation page says overdue fees are suspended but also lists specific fines. Omitted fine claims. The Castle in the Clouds text refers to 2025 and the Fairbanks age wording is unclear. Kept Fairbanks without inferring ticket counts.
+- NH0029 · The museum page repeats a general curbside notice in its footer. Used the library services page for pickup terms without assuming passes qualify.
+- NH0030 · Attraction prices and Library of Things items appeared only as lists without supporting sentences. Omitted both. Kept both the cardholder exemption and the nonresident notary fee without resolving their overlap.
