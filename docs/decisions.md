@@ -234,3 +234,14 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AZ0048. The Navajo County directory lists Whiteriver as a member. Included shared digital services explicitly offered to cardholders. The participating Culture Pass branch list omits Whiteriver, so no pass was recorded.
 - AZ0064. The card page and the digital collection page disagree about Kanopy and Kanopy Kids allowances. Both services are confirmed. Left the limits unknown.
 - AZ0086 and AZ0088. Each directory-listed host timed out twice while connecting for robots.txt. These were connection timeouts before an HTTP response, so the two-timeout rule applies. No content pages were read.
+
+## 2027-01-01 · Worker 1 · Second Connecticut batch
+
+- CT0032 lists printing charges as fractions of a cent. I did not interpret those figures as dollar amounts.
+- CT0037 directs cardholders to select Derby Public Library for hoopla through an explicit partnership. I retained the evidence under Derby Neck and reviewed Derby Public separately.
+- CT0040 advertised a Capstone summer promotion ending August 31, 2026. I omitted it because the stated access period had ended.
+- CT0045 returned HTTP 403 after the robots check. Left it pending without assigning an outage or robots status.
+- CT0046 describes a temporary expansion of hoopla borrowing without a confirmed end date. I left its current limit unknown.
+- CT0051 returned HTTP 403 on the home page after the robots check. I deferred it without assigning a status.
+- CT0039’s www address failed TLS verification on robots.txt. The separate official address at https://durhamlibrary.org/ passed certificate and robots checks. No certificate checks were disabled.
+- CT0049’s homepage gives hours and contact information and says “No library card required” without identifying a specific benefit. I recorded no perk or card eligibility claim.
