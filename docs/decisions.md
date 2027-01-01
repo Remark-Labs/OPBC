@@ -2809,3 +2809,17 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - MI0122. The library links to the general Michigan Activity Pass and hoopla sites and a regional OverDrive catalog. None of those pages names Pere Marquette, so they were logged as read without inferring local participation. The One Library Card page explicitly documents reciprocal use.
 - MI0116. The linked Suburban Library Cooperative directory explicitly names Fraser. Used complete service statements, including imperatives without terminal punctuation. Omitted label-only entries and incomplete descriptions.
 - MI0123. Genesee distinguishes online registration from nonresident card purchases. The free out-of-area option is conditional. Kept the MeLCat exclusion on paid nonresident cards and the in-branch restrictions on Ancestry and Candid. Classroom sets are borrowing privileges, distinct from themed kits.
+
+## Worker 2, 2027-01-01, sixteenth batch
+
+- IL0082. Carthage reports a move to 250 N 1st Street. The [library services page](https://www.carthagepubliclibrary.com/about-us---services.html) labels the nonresident fee current but dates it July 2023 through June 2024. Preserved the historical amount only.
+- IL0088. Centralia returned HTTP 429 on the notary service page with a one-hour retry interval. Stopped collection. The response does not establish an outage or a perk.
+- IL0083. Cary lists three STEAM kits per card on the borrowing page and three per family on the equipment page. Retained both quotes and left the quantity limit unresolved.
+- IL0085. Caseyville’s black and white copying price uses an ambiguous decimal with cents. Recorded the color price only.
+- IL0088. On restart used only the four previously successful interior pages and the homepage. Kept the host excluded from further requests.
+- IL0095. The Chenoa EBSCO page lists small-engine repairs under Small Business Reference Center. Omitted the conflicting listing.
+- IL0094. Chatsworth reports technical problems with the newspaper and yearbook archives. Recorded the fee-based USB copy option only.
+- IL0100. Chicago Ridge lists a three-week general take-home loan but specifies 90 days for hotspots. Used the item-specific term.
+- IL0104. The [city library page](https://cityofchristopher.org/library) lists service prices without a sentence establishing the benefit. Recorded nothing_found and omitted the price rows.
+- IL0106. The [Illinois L2 directory](https://librarylearning.org/willow-branch-township-library) confirms Willow Branch Township Library in Cisco and its website.
+- IL0107. Clarendon Hills explicitly limits button makers, the Brother sewing machine and Cricut to in-library use. Applied those exceptions to the general two-week borrowing rule.
