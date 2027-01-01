@@ -753,3 +753,18 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - CT0107 timed out twice while connecting to https://www.chboothlibrary.org/robots.txt. No HTTP response was received. I recorded site_unreachable after the second attempt.
 - CT0105 allowed reading at https://plnl.org/ after its robots check. The signup notice says registration must be finished at the library. I retained the surrounding sentences for context.
 - CT0111 describes the nonresident notary rate as “$5 free”. I left the fee unconfirmed. The statewide lending and return rules are complete sentences without terminal punctuation, which I preserved as published.
+
+## 2027-01-01 · Worker 3, fifth batch
+
+- MO0003 · Libby descriptions disagree about checkout periods and whether the allowance applies monthly or concurrently. Both confirm 15 holds. Omitted notary service because the appointment page also says it will be available soon.
+- MO0011 · Two connection failures prevented verification of the Wright County robots file. Stopped on this host and deferred the record.
+- MO0004 · Honored the general robots exclusions, including search and program listings. The separate OAI-SearchBot exclusion applies to search indexing. This requested review used OPBC and only the public service and card pages.
+- MO0006 and MO0007 · Omitted prices and services presented only as labels or fragments. Keller’s card information explicitly establishes paid photocopy access.
+- MO0010 · The STEAM and Memory Kit descriptions identify their contents without saying they circulate. The fishing invitation does not confirm checkout. Excluded all three.
+- MO0016 · Missouri 211 lists only a Facebook profile. No library webpage was identified on the city site or by name, address and county searches. Excluded the unrelated city discovery pages from pages_read and logged no_website for coordinator review.
+- MO0018 · The computer policy uses a complete unpunctuated sentence allowing visitors from outside the school district to request a pass. Preserved the full line. Fees and checkout periods appear only as table labels and values, so they remain unrecorded.
+- MO0019 · Preserved the complete imperative about checking out puzzles without adding punctuation. Equipment names in the Creation Station inventory alone do not establish separate take-home loans.
+- MO0021 · A $3 general card charge is stated without distinguishing residents and nonresidents. No amount assigned to the nonresident fee field.
+- MO0029 · The card price lacks a clear currency, period and residence category. Left the nonresident fee unknown. The Library of Things page explicitly says jigsaw puzzles are available at the desk. Kept its sentence without adding terminal punctuation.
+- MO0030 · The hotspot service ended in February 2026. Included the explicit statement confirming continued on-site computer and Wi-Fi access. Applied the city residence or property requirement only to hoopla.
+- MO0035 · Card fees and geographic eligibility are listed as table cells without complete sentences. Left card fields unknown. The digital collection and room pages provide separate evidence for limits on established services.

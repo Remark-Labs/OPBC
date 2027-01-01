@@ -1,0 +1,535 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free for Greene County residents, county property taxpayers and students living in university housing.",
+      "quote": "Library Cards are issued free of charge to residents of Greene County, Missouri, persons who pay property tax in Greene County, or students residing in university housing.",
+      "url": "https://www.thelibrary.org/right-sidebar/library-cards",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "US residents outside Greene County may purchase household cards.",
+      "quote": "Residents of the United States living outside of Greene County may pay an annual fee of $80 per household to obtain a Library card with the same checkout privileges, computer access and services that county residents enjoy.",
+      "url": "https://www.thelibrary.org/right-sidebar/library-cards",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": {
+      "details": "$80 USD annually per household for US residents outside Greene County.",
+      "quote": "Residents of the United States living outside of Greene County may pay an annual fee of $80 per household to obtain a Library card with the same checkout privileges, computer access and services that county residents enjoy.",
+      "url": "https://www.thelibrary.org/right-sidebar/library-cards",
+      "date_read": "2027-01-01"
+    },
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Apply online or in person.",
+      "quote": "You can apply for a library card in person or online.",
+      "url": "https://www.thelibrary.org/right-sidebar/library-cards",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use library computers with a library card.",
+      "quote": "In addition to borrowing materials, your card will let you use a library computer, download digital media and search electronic databases.",
+      "url": "https://www.thelibrary.org/right-sidebar/library-cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Online registration holds",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Place holds on physical materials immediately after online registration.",
+      "quote": "This method will allow you to immediately place physical materials on hold, access the Library's online databases and e-books, audiobooks, movies, music and magazines.",
+      "url": "https://www.thelibrary.org/right-sidebar/library-cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Account updates",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Update the account online, by phone or at a branch.",
+      "quote": "You may update your account online, or call or visit any branch library.",
+      "url": "https://www.thelibrary.org/right-sidebar/library-cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Discovery Center",
+      "limits": "One pass at a time. Repeat visits for seven days.",
+      "restrictions": "Adult card and photo ID. Under 15s need adult supervision.",
+      "details": "General admission for up to six including the named patron, with up to five children aged three or older.",
+      "quote": "Your pass admits up to 6 people, one of whom must be the Library user name on the pass, and no more than 5 children age 3 and older.",
+      "url": "https://www.thelibrary.org/right-sidebar/check-out-family-passes",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "History Museum on the Square",
+      "limits": "One pass at a time. Repeat visits for seven days.",
+      "restrictions": "Adult card and photo ID. Under 16s need adult supervision.",
+      "details": "General admission for up to six including the named patron, with up to five children aged four or older.",
+      "quote": "Your pass admits up to 6 people, one of whom must be the Library user named on the pass, and no more than five children age 4 and older.",
+      "url": "https://www.thelibrary.org/right-sidebar/check-out-family-passes",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Ebooks and audiobooks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Online registration gives immediate access.",
+      "quote": "This method will allow you to immediately place physical materials on hold, access the Library's online databases and e-books, audiobooks, movies, music and magazines.",
+      "url": "https://www.thelibrary.org/right-sidebar/library-cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Digital movies and music",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Online registration gives immediate access.",
+      "quote": "This method will allow you to immediately place physical materials on hold, access the Library's online databases and e-books, audiobooks, movies, music and magazines.",
+      "url": "https://www.thelibrary.org/right-sidebar/library-cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Digital magazines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Online registration gives immediate access.",
+      "quote": "This method will allow you to immediately place physical materials on hold, access the Library's online databases and e-books, audiobooks, movies, music and magazines.",
+      "url": "https://www.thelibrary.org/right-sidebar/library-cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Wi-Fi hotspots",
+      "limits": "Three weeks, up to ten devices. Renewal if no holds. Peak throttling after 50 GB per month.",
+      "restrictions": "Card in good standing. Late fee $1 per day. Service disabled five days overdue. Replacement $250.",
+      "details": "Request a hotspot through the catalog for pickup at any branch or the Mobile Library.",
+      "quote": "Library cardholders can request a Hot Spot to be delivered to any branch or Mobile Library through the Library's online catalog.",
+      "url": "https://www.thelibrary.org/standard-pages/hot-spots",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary Loan",
+      "limits": "15 active requests. Pickup within ten days. Lender sets loan and renewal terms.",
+      "restrictions": "Current card in good standing. Lenders in the contiguous US only.",
+      "details": "Request books at no fee, media or copies through Tipasa. Pick up at a branch, drive-up window or Mobile Library.",
+      "quote": "We may be able to borrow it from another library for you through the Library's Interlibrary Loan (ILL) service!",
+      "url": "https://www.thelibrary.org/standard-pages/interlibrary-loan",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Midtown Carnegie Branch Maker Space",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use equipment for the cost of materials.",
+      "quote": "The Midtown Carnegie Branch Library Maker Space is a space for lifelong learning that will inspire you to create and innovate, making your ideas a reality.",
+      "url": "https://www.thelibrary.org/maker-space",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Republic Branch Maker Space",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The Republic Branch Library Maker Space is a space for lifelong learning that inspires you to create and innovate, turning your ideas into reality.",
+      "quote": "The Republic Branch Library Maker Space is a space for lifelong learning that inspires you to create and innovate, turning your ideas into reality.",
+      "url": "https://www.thelibrary.org/maker-space",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Maker Space assistance",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Schedule individual help with making projects.",
+      "quote": "Maker Space staff will guide you through the making process, keeping safety and creative expression in mind.",
+      "url": "https://www.thelibrary.org/maker-space",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Access World News",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "Explore local, national, and international news on topics like business, health, education, jobs, politics, and more from credible sources worldwide, available 24/7 on any device.",
+      "quote": "Explore local, national, and international news on topics like business, health, education, jobs, politics, and more from credible sources worldwide, available 24/7 on any device.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "America's News",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "You can search a wide range of topics with the largest collection of full-text U.S. newspapers, including articles, obituaries, editorials, announcements, and more.",
+      "quote": "You can search a wide range of topics with the largest collection of full-text U.S. newspapers, including articles, obituaries, editorials, announcements, and more.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Middle Search Plus",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "Full text is available for popular middle school magazines.",
+      "quote": "Full text is available for popular middle school magazines.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Missouri Historical Newspapers",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "Select Missouri historical newspapers from 1800's to 1922.",
+      "quote": "Select Missouri historical newspapers from 1800's to 1922.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "St. Louis Post-Dispatch",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "Search current and archived issues with full-color newspaper pages, full-text articles and content only published online.",
+      "quote": "Search current and archived issues with full-color newspaper pages, full-text articles and content only published online.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "USA Today",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "Search current and archived issues of USA Today some with full-color newspaper pages, full-text articles Text from 1987-Current Images from 2006-Curent.",
+      "quote": "Search current and archived issues of USA Today some with full-color newspaper pages, full-text articles Text from 1987-Current Images from 2006-Curent.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "ASL - Learn American Sign Language with Mango",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "Mango Languages has partnered with ASL Inside, allowing patrons free access to all features offered by the ASL learning platform.",
+      "quote": "Mango Languages has partnered with ASL Inside, allowing patrons free access to all features offered by the ASL learning platform.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Creativebug",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "Enjoy videos on drawing, sewing, knitting, crocheting, quilting, baking and more.",
+      "quote": "Enjoy videos on drawing, sewing, knitting, crocheting, quilting, baking and more.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Library",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "The site also offers materials and courses to improve life, workplace and computer skills.",
+      "quote": "The site also offers materials and courses to improve life, workplace and computer skills.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "Mango makes learning a new language fast, easy and incredibly effective.",
+      "quote": "Mango makes learning a new language fast, easy and incredibly effective.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Gale Presents: Udemy",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "Gale Presents: Udemy is an online learning platform to help you improve work-related skills or further develop a personal interest.",
+      "quote": "Gale Presents: Udemy is an online learning platform to help you improve work-related skills or further develop a personal interest.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Auto Repair Source",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "Find repair information for all types of vehicles from 1974 to present.",
+      "quote": "Find repair information for all types of vehicles from 1974 to present.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Biography (Gale In Context)",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "Students of all ages will benefit from specially created portal pages with hand-picked high-interest resources.",
+      "quote": "Students of all ages will benefit from specially created portal pages with hand-picked high-interest resources.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Candid",
+      "limits": "unknown",
+      "restrictions": "Midtown only.",
+      "details": "This grantseeking research tool from Candid includes over 1.9 million nonprofit profiles, 304,000 funder profiles and 29 million grants.",
+      "quote": "This grantseeking research tool from Candid includes over 1.9 million nonprofit profiles, 304,000 funder profiles and 29 million grants.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Credo Reference",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "Search in hundreds of encyclopedias, dictionaries, thesauri, quotations, and subject-specific titles, as well as 200,000+ images and audio files, and nearly 200 videos.",
+      "quote": "Search in hundreds of encyclopedias, dictionaries, thesauri, quotations, and subject-specific titles, as well as 200,000+ images and audio files, and nearly 200 videos.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "CultureGrams Kids Edition",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "Experience the cultures of over 190 countries that includes maps, statistics, recipes, and in-depth information.",
+      "quote": "Experience the cultures of over 190 countries that includes maps, statistics, recipes, and in-depth information.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Digital Literacy",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "Articles explore cyberbullying, digital research skills, citizen journalism, and more.",
+      "quote": "Articles explore cyberbullying, digital research skills, citizen journalism, and more.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Entrepreneurial Studies Source",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "Search for books, scholarly articles, company profiles, and multimedia resources on the subject of entrepreneurship and small business ownership.",
+      "quote": "Search for books, scholarly articles, company profiles, and multimedia resources on the subject of entrepreneurship and small business ownership.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ferguson's Career Guidance Center",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "Ferguson’s Career Guidance Center is an award-winning reference database for lifelong career exploration and planning.",
+      "quote": "Ferguson’s Career Guidance Center is an award-winning reference database for lifelong career exploration and planning.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Financial Literacy",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "Financial Literacy is an online economics and personal finance resource specifically designed for students in grades 7–12, but can easily benefit adults.",
+      "quote": "Financial Literacy is an online economics and personal finance resource specifically designed for students in grades 7–12, but can easily benefit adults.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Funk & Wagnalls New World Encyclopedia",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "This database provides over 25,000 encyclopedic entries covering a variety of subject areas.",
+      "quote": "This database provides over 25,000 encyclopedic entries covering a variety of subject areas.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Legal Forms",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "Search and print legal forms for the state of Missouri.",
+      "quote": "Search and print legal forms for the state of Missouri.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Hobbies & Crafts Source",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "Find detailed how-to instructions, creative DIY ideas, and reference materials for a wide range of hobby and craft interests.",
+      "quote": "Find detailed how-to instructions, creative DIY ideas, and reference materials for a wide range of hobby and craft interests.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Home Improvement Source",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "Find detailed step-by-step instructions, expert articles, and visual resources for home repair, maintenance, and remodeling.",
+      "quote": "Find detailed step-by-step instructions, expert articles, and visual resources for home repair, maintenance, and remodeling.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MEDLINE",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "Created by the National Library of Medicine, MEDLINE provides authoritative medical citations covering topics like medicine, nursing, dentistry, veterinary medicine, and the health care system.",
+      "quote": "Created by the National Library of Medicine, MEDLINE provides authoritative medical citations covering topics like medicine, nursing, dentistry, veterinary medicine, and the health care system.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MasterFILE Premier",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "This database also contains full text of reference books, primary source documents and an image collection of over 510,000 photos, maps & flags.",
+      "quote": "This database also contains full text of reference books, primary source documents and an image collection of over 510,000 photos, maps & flags.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "Use this database to help you find information on thousands of adult and childrens fiction and nonfiction titles.",
+      "quote": "Use this database to help you find information on thousands of adult and childrens fiction and nonfiction titles.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList K-8",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "Novelist can help you locate fiction and nonfiction books for grades K to 8.",
+      "quote": "Novelist can help you locate fiction and nonfiction books for grades K to 8.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "PolicyMap",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "PolicyMap provides users with access to comprehensive mapping and data analytics tools.",
+      "quote": "PolicyMap provides users with access to comprehensive mapping and data analytics tools.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Professional Development Collection",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "This database also contains more than 200 educational reports.",
+      "quote": "This database also contains more than 200 educational reports.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Worldcat",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "Search for books and other materials owned by libraries worldwide.",
+      "quote": "Search for books and other materials owned by libraries worldwide.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "VetNow",
+      "limits": "unknown",
+      "restrictions": "Valid library card required for remote database access.",
+      "details": "Connect with a live navigator to get help determining your VA benefits, translating your resume for civilian jobs, building academic skills, and so much more!",
+      "quote": "Connect with a live navigator to get help determining your VA benefits, translating your resume for civilian jobs, building academic skills, and so much more!",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MedlinePlus",
+      "limits": "unknown",
+      "restrictions": "No library card required.",
+      "details": "MedlinePlus is a free online health information resource for patients and their families and friends.",
+      "quote": "MedlinePlus is a free online health information resource for patients and their families and friends.",
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.thelibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.thelibrary.org/right-sidebar/library-cards",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.thelibrary.org/right-sidebar/check-out-family-passes",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.thelibrary.org/left-sidebar/stream-%26-download",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.thelibrary.org/standard-pages/hot-spots",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.thelibrary.org/standard-pages/interlibrary-loan",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.thelibrary.org/maker-space",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.thelibrary.org/databases",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
