@@ -1,5 +1,29 @@
 # Decisions
 
+## 2027-01-01 · Shard 4 coverage from SD0125 down to SD0115
+
+- Matched Spearfish and Lead through their municipal sites. Confirmed Newell,
+  Keystone, Hill City, Hot Springs, Custer, Belle Fourche and Buffalo by
+  library name and service area. Use only pages for South Dakota. The
+  Northwest Regional Library name also appears in other states. No linked
+  policy attachments or forms were opened.
+- Edgemont's older domain now promotes affiliate content. Excluded it and
+  used the [library site](https://edgemontpubliclibrary.org/) listing its
+  Edgemont street address. Its OverDrive page describes digital books.
+  Generic app capabilities do not establish a local streaming subscription.
+- The [Deadwood directory](https://www.deadwood.com/business/non-profit/deadwood-public-library/)
+  links to a municipal site that returned HTTP 403 at robots.txt. Stopped
+  there. Retain only the pass documented by the [State Library roster](https://library.sd.gov/sdstateparks/participating.aspx)
+  and flag the local review as incomplete. For every local park pass, the
+  snapshot includes the library and town as well as the checkout sentence.
+- Preserve Spearfish's digital exclusion for nonresident cards and Hot
+  Springs' distinction between family and individual rates. Custer's video
+  limits distinguish people older and younger than 18 but omit age 18.
+- Worker 3 confirmed that Julesburg showed an image without service text.
+  Flagged CO0061 for further reading. This corrects the previous read count.
+- Logged AR0081 for retries after a connection reset and certificate failure.
+  Use the robots endpoint on the directory-listed host for the next check.
+
 ## 2027-01-01 · Connecticut and California evidence review
 
 - Removed author events at Long Ridge and a monthly genealogy club at
