@@ -1,0 +1,146 @@
+{
+  "coverage": {
+    "databases": "documented",
+    "park_passes": "not_found",
+    "shared_ebooks": "documented",
+    "reciprocal_cards": "documented"
+  },
+  "perks": [
+    {
+      "topic": "reciprocal_cards",
+      "type": "other",
+      "name": "Alaska Library Consortium",
+      "scope": "Member libraries of the Alaska Library Consortium",
+      "details": "Use an eligible library card across member libraries.",
+      "limits": "unknown",
+      "restrictions": "State employee cards are limited to Alaska State Library materials and Alaska’s Digital Library.",
+      "quote": "You may use your library card at all Alaska Library Consortium libraries; a list of member libraries is available on our Library Catalog homepage. NOTE: State employee cards may only be used to check out Alaska State Library materials and access Alaska’s Digital Library.",
+      "url": "https://lam.alaska.gov/librarycards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Statewide Library Electronic Doorway (SLED)",
+      "scope": "Alaska",
+      "details": "Access the SLED databases under the statewide license.",
+      "limits": "unknown",
+      "restrictions": "Alaska residents.",
+      "quote": "These resources are licensed for all Alaska residents.",
+      "url": "https://lam.alaska.gov/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "databases",
+      "type": "online_learning_and_tutoring",
+      "name": "Tutor.com",
+      "scope": "Alaska via SLED Live Homework Help",
+      "details": "Free online tutoring and independent study resources.",
+      "limits": "Live service closes on four listed holidays.",
+      "restrictions": "Alaska residents in the state. Tutoring serves K–12 and introductory college students.",
+      "quote": "Get online tutoring for subjects like math, English, and history. Work with a live tutor or use the resources to study independently, all at no charge to you!",
+      "url": "https://lam.alaska.gov/sled/homework/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "databases",
+      "type": "online_learning_and_tutoring",
+      "name": "Live Homework Help job assistance",
+      "scope": "Alaska via SLED",
+      "details": "Free job search, application, resume, cover letter, interview and unemployment application assistance.",
+      "limits": "unknown",
+      "restrictions": "Alaska residents within the state.",
+      "quote": "Live Homework Help also provides all Alaskans free help finding and applying online for a job, writing resumes and cover letters, interview prep and applying for unemployment assistance.",
+      "url": "https://lam.alaska.gov/sled/homework/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "Alaska Remote Resident Digital Library Program",
+      "scope": "Alaska residents outside public library service areas",
+      "details": "Free access to digital books and audiobooks through OverDrive or Libby after approval.",
+      "limits": "unknown",
+      "restrictions": "Applicants must be ineligible for any Alaska public library card and have email, a compatible device and internet access.",
+      "quote": "This program is for Alaska residents who cannot get a public library card anywhere in Alaska because they live outside a public library service area. Approved applicants will get free access to digital books, audiobooks, and magazines from the Alaska Digital Library using Overdrive or the Libby app.",
+      "url": "https://lam.alaska.gov/library-development/remote-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "newspapers_and_magazines",
+      "name": "Alaska Remote Resident Digital Library Program",
+      "scope": "Alaska residents outside public library service areas",
+      "details": "Free access to digital magazines through OverDrive or Libby after approval.",
+      "limits": "unknown",
+      "restrictions": "Applicants must be ineligible for any Alaska public library card and have email, a compatible device and internet access.",
+      "quote": "This program is for Alaska residents who cannot get a public library card anywhere in Alaska because they live outside a public library service area. Approved applicants will get free access to digital books, audiobooks, and magazines from the Alaska Digital Library using Overdrive or the Libby app.",
+      "url": "https://lam.alaska.gov/library-development/remote-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "Alaska Digital Library",
+      "scope": "Participating libraries in Alaska",
+      "details": "Borrow e-books and audiobooks from the shared digital collection for free.",
+      "limits": "unknown",
+      "restrictions": "Valid library card, PIN and internet-enabled device.",
+      "quote": "Previously known as Listen Alaska, the Alaska Digital Library (ADL) is a free service, provided by libraries around the state, that lets you borrow digital books and audiobooks from an online collection.",
+      "url": "https://www.nomealaska.org/1316/Alaska-Digital-Library",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://dnr.alaska.gov/parks/passes/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://dnr.alaska.gov/parks/asp/feesfaq.htm",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.aklib.net/databases/alaska-digital-library/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.aklib.net/partner-libraries-in-the-alaska-digital-library/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://lam.alaska.gov/sled/about",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://lam.alaska.gov/librarycards",
+      "date_read": "2027-01-01",
+      "snapshot": "ak-cards.txt.gz"
+    },
+    {
+      "url": "https://lam.alaska.gov/databases",
+      "date_read": "2027-01-01",
+      "snapshot": "ak-sled.txt.gz"
+    },
+    {
+      "url": "https://lam.alaska.gov/sled/homework/",
+      "date_read": "2027-01-01",
+      "snapshot": "ak-homework.txt.gz"
+    },
+    {
+      "url": "https://lam.alaska.gov/library-development/remote-digital-library/",
+      "date_read": "2027-01-01",
+      "snapshot": "ak-remote.txt.gz"
+    },
+    {
+      "url": "https://www.nomealaska.org/1316/Alaska-Digital-Library",
+      "date_read": "2027-01-01",
+      "snapshot": "ak-nome.txt.gz"
+    }
+  ]
+}
