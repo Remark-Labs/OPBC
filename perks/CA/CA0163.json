@@ -1,0 +1,886 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "New and replacement cards are free.",
+      "url": "https://benicialibrary.org/about/library-cards-2",
+      "date_read": "2027-01-01",
+      "quote": "New and replacement Library cards are free."
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": {
+      "details": "California residency required.",
+      "url": "https://benicialibrary.org/about/library-cards-2",
+      "date_read": "2027-01-01",
+      "quote": "Must be a California resident."
+    },
+    "reciprocal": {
+      "details": "Solano County and Benicia cards work in both systems.",
+      "url": "https://benicialibrary.org/about/library-cards-2",
+      "date_read": "2027-01-01",
+      "quote": "Solano County cards are valid in Benicia; and vice-versa."
+    },
+    "online_signup": {
+      "details": "Solano County residents can use an eCard remotely without first visiting the library.",
+      "url": "https://benicialibrary.org/about/library-cards-2",
+      "date_read": "2027-01-01",
+      "quote": "With your eCard, you have 24/7 access to the Solano Partner Libraries Consortium's virtual services. The eCard allows residents of Solano County to log in and use our electronic resources and place holds from home without first coming to the Library to get a card."
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "eCard holds",
+      "details": "Place holds on physical items with an eCard.",
+      "limits": "unknown",
+      "restrictions": "Convert to a physical card to check out physical items.",
+      "url": "https://benicialibrary.org/about/library-cards-2",
+      "date_read": "2027-01-01",
+      "quote": "The eCard does allow you to place holds on physical items. You will need to convert your eCard to a physical card to check out physical items."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Borrowing",
+      "details": "Most materials circulate for 21 days.",
+      "limits": "Up to 50 items.",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/about/library-cards-2",
+      "date_read": "2027-01-01",
+      "quote": "Most materials are loaned for 21 days. Tools are loaned for 7 days. Some materials from outside our system may have restricted due dates.",
+      "additional_sources": [
+        {
+          "quote": "A maximum of 50 items may be charged to one person.",
+          "url": "https://benicialibrary.org/about/library-cards-2",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Automatic renewals",
+      "details": "Eligible items renew automatically twice when there are no requests.",
+      "limits": "LINK+ items may renew once without a hold. Interlibrary loans require lender permission.",
+      "restrictions": "Tools, Things and special-permission loans are excluded.",
+      "url": "https://benicialibrary.org/about/library-cards-2",
+      "date_read": "2027-01-01",
+      "quote": "Materials will be automatically renewed 2 times, if allowed and not requested by another patron, except for these items: Tools, Things, and any items checked out by special permission which can't be renewed. Link+ items have one renewal if not on hold for another patron and ILL items can be renewed once with permission of the owning library. Call 707-746-4343 within 3 days of the due date to make arrangements."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "SPLASH returns",
+      "details": "Return books across SPLASH libraries.",
+      "limits": "unknown",
+      "restrictions": "Things and Tools excluded.",
+      "url": "https://benicialibrary.org/about/library-cards-2",
+      "date_read": "2027-01-01",
+      "quote": "You may return books from other SPLASH libraries to us and ours to other SPLASH libraries except for Things and Tools. They must be returned to the Benicia Public Library's Service Desk."
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Sewing and embroidery machine",
+      "details": "Use the Designer Topaz 40 in the library.",
+      "limits": "Up to two hours a day by reservation.",
+      "restrictions": "Bring your own supplies.",
+      "url": "https://benicialibrary.org/collections/thing-library",
+      "date_read": "2027-01-01",
+      "quote": "Use our IN-HOUSE Sewing/Embroidery Machine to create your next project! Reserve up to two hours per day to use the Designer Topaz 40. Time subject to availability, more details on this page under the \"Sewing and Embroidery Machine\" entry. Contact Julia Butler to make arrangements for Topaz sewing machine. Video tutorials on this machine.",
+      "additional_sources": [
+        {
+          "quote": "You will not check this machine out like our other Things and Tools, instead you will arrange a date and time for a two-hour window of use, IN THE LIBRARY. You will need to bring your own supplies. For more information and/or to book your time with this fancy embroidery sewing machine, please contact Julia Butler: jbutler@ci.benicia.ca.us .",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Thing Library",
+      "details": "Borrow nontraditional items.",
+      "limits": "Normally 21 days without renewals.",
+      "restrictions": "Pick up and return at the service desk during open hours.",
+      "url": "https://benicialibrary.org/collections/thing-library",
+      "date_read": "2027-01-01",
+      "quote": "Things check out for 21 days with no renewals. (Tools check out for 7 days with no renewals.) Things are listed in alphabetical order, and the image will link you to the closest match in the catalog. We may have even more Things, be sure to search the catalog!",
+      "additional_sources": [
+        {
+          "quote": "You will need to pick up and return these items to the Benicia Public Library's Customer Service Desk during open hours.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "park_passes",
+      "name": "California State Library Parks Pass",
+      "details": "Get free day entry at over 200 participating parks.",
+      "limits": "Seven days without renewal.",
+      "restrictions": "One passenger vehicle with capacity of nine or fewer, or one highway-licensed motorcycle.",
+      "url": "https://benicialibrary.org/collections/thing-library",
+      "date_read": "2027-01-01",
+      "quote": "This pass entitles the user to a free vehicle day-use entry for one passenger vehicle with capacity of nine people or less or one highway licensed motorcycle at over 200 participating state park units. The pass checks out for 7 days and cannot be renewed. You can place a hold or come in and find one on the shelf. There is no guarantee of availability for a planned trip. More info."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Park pass backpacks",
+      "details": "Borrow a park pass with binoculars and guides.",
+      "limits": "Seven days without renewal.",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/thing-library",
+      "date_read": "2027-01-01",
+      "quote": "The backpack(s) contains a pass which entitles the user to a free vehicle day-use entry for one passenger vehicle with capacity of nine people or less or one highway licensed motorcycle at over 200 participating state park units. The backpack checks out for 7 days and cannot be renewed. There is no guarantee of availability for a planned trip. More info.",
+      "additional_sources": [
+        {
+          "quote": "Backpack contains a parking pass, California Trees and Wildflowers folding pocket guide, California Wildlife folding pocket guide, a set of binoculars in pouch, a pouch with parks information, and a hand lens with compass. Backpack contents may vary.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Wi-Fi hotspot",
+      "details": "Place a hold or borrow a hotspot.",
+      "limits": "Three weeks without renewal.",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/thing-library",
+      "date_read": "2027-01-01",
+      "quote": "HotSpots can be put on hold and checked out for 3 weeks. They do not renew. More Info."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Discover & Go",
+      "details": "Print free museum tickets for the Bay Area and Sacramento.",
+      "limits": "unknown",
+      "restrictions": "eCards excluded.",
+      "url": "https://benicialibrary.org/collections/thing-library",
+      "date_read": "2027-01-01",
+      "quote": "Use the Discover & Go platform to print free tickets to dozens of Bay Area & Sacramento museums!",
+      "additional_sources": [
+        {
+          "quote": "eCards will not provide access to Discover & Go Museum Passes, Mango Languages, or Alexander Street Videos.",
+          "url": "https://benicialibrary.org/about/library-cards-2",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum Passes: Discover & Go allows you to reserve and print out free museum passes to many of the local museums in the Bay Area without the need to come to the Library. A full access library card is required to use Discover & Go. eCards will not provide access to passes.",
+          "url": "https://benicialibrary.org/collections/database",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Nintendo Switch",
+      "details": "Borrow a console and games.",
+      "limits": "Three weeks without renewal.",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/thing-library",
+      "date_read": "2027-01-01",
+      "quote": "Borrow a Nintendo Switch and Switch games from the library. Checks out for 3 weeks. No renewals."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Portable Blu-ray player",
+      "details": "Play discs and multimedia files.",
+      "limits": "21 days without renewal.",
+      "restrictions": "Pick up and return at the service desk.",
+      "url": "https://benicialibrary.org/collections/thing-library",
+      "date_read": "2027-01-01",
+      "quote": "Play your favorite Blu-rays, DVDs, CDs, or multimedia files with this portable Blu-ray DVD player. Comes with remote control, HDMI cable, and AV cable.",
+      "additional_sources": [
+        {
+          "quote": "You will need to pick up and return these items to the Benicia Public Library's Customer Service Desk during open hours.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Things check out for 21 days with no renewals.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Action camera",
+      "details": "Record 360-degree video.",
+      "limits": "21 days without renewal.",
+      "restrictions": "Pick up and return at the service desk.",
+      "url": "https://benicialibrary.org/collections/thing-library",
+      "date_read": "2027-01-01",
+      "quote": "AKASO 360 action camera captures fully immersive 360° video in stunning 5.7K clarity, ensuring you never miss the action. Unleash your creativity to record your adventures like never before.Advanced in-app stabilization algorithms smooth out shakes and jitters in your action for smooth footage. Unlock a new level of stabilization with 360° Horizon Lock. It keeps your footage level all the time, no matter how you flip or spin. The selfie stick automatically disappears from your footage like magic. Equipped with two massive 1/2\" 48MP sensors, AKASO 360 captures more pixels for sharper, clearer images, bringing your action to life. For the first time, our action camera captures the highest number of megapixels. Your photos have never been this sharp and clear! Let AI-powered tracking intelligently detect your subject and keep it centered in every frame for pro-level tracking shots. No need to plan every angle! Just hit record and choose the best angles later. Your footage will come out perfect for sharing in seconds. DNG8 RAW Photo Mode enhances image quality in dark environments, giving you greater dynamic range and editing flexibility.",
+      "additional_sources": [
+        {
+          "quote": "You will need to pick up and return these items to the Benicia Public Library's Customer Service Desk during open hours.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Things check out for 21 days with no renewals.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Camping chair",
+      "details": "Use a folding chair with mesh back.",
+      "limits": "21 days without renewal.",
+      "restrictions": "Pick up and return at the service desk.",
+      "url": "https://benicialibrary.org/collections/thing-library",
+      "date_read": "2027-01-01",
+      "quote": "Enjoy the outdoors with this large folding camp chair that features a mesh back. The chair features a built-in cup holder and beverage cooler pouch. The chair folds into a carrying bag for easy transport. The maximum weight is 225 pounds.",
+      "additional_sources": [
+        {
+          "quote": "You will need to pick up and return these items to the Benicia Public Library's Customer Service Desk during open hours.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Things check out for 21 days with no renewals.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Crochet hooks",
+      "details": "Borrow a bag of 22 hooks.",
+      "limits": "21 days without renewal.",
+      "restrictions": "Pick up and return at the service desk.",
+      "url": "https://benicialibrary.org/collections/thing-library",
+      "date_read": "2027-01-01",
+      "quote": "Bag contains 22 crochet hooks. Sizes are .60 mm, 75 mm, .85 mm, .90 mm, 1.0 mm, 1.10 mm, 1.25 mm, 1.40 mm, 1.50 mm, 1.60 mm, 1.75 mm, 1.90 mm, 2.0 mm, 2.5 mm, 3.0 mm, .35 mm, 4.0 mm, 4.5 mm, 5.0 mm, 6.0 mm, 6.5 mm.",
+      "additional_sources": [
+        {
+          "quote": "You will need to pick up and return these items to the Benicia Public Library's Customer Service Desk during open hours.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Things check out for 21 days with no renewals.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Knitting needles",
+      "details": "Borrow 14 pairs of knitting needles.",
+      "limits": "21 days without renewal.",
+      "restrictions": "Pick up and return at the service desk.",
+      "url": "https://benicialibrary.org/collections/thing-library",
+      "date_read": "2027-01-01",
+      "quote": "Kit contains 14 pairs of aluminum knitting needles. Sizes are 2mm, 2.5mm, 3mm, 3.5mm, 4mm, 4.5mm, 5mm, 5.5mm, 6mm, 6.5mm, 7mm, 8mm, 9mm, and 10mm.",
+      "additional_sources": [
+        {
+          "quote": "You will need to pick up and return these items to the Benicia Public Library's Customer Service Desk during open hours.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Things check out for 21 days with no renewals.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Projection screen",
+      "details": "Use a portable indoor or outdoor screen.",
+      "limits": "21 days without renewal.",
+      "restrictions": "Pick up and return at the service desk.",
+      "url": "https://benicialibrary.org/collections/thing-library",
+      "date_read": "2027-01-01",
+      "quote": "The portable movie projection screen works indoors and outdoors. It can be hung from the metal grommets using hooks or rope (not included). The screen is polyester fabric. The aspect ratio is 16:9 and provides 160-degree wide viewing angle.",
+      "additional_sources": [
+        {
+          "quote": "You will need to pick up and return these items to the Benicia Public Library's Customer Service Desk during open hours.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Things check out for 21 days with no renewals.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Radon detector",
+      "details": "Test a home for radon.",
+      "limits": "21 days without renewal.",
+      "restrictions": "Pick up and return at the service desk.",
+      "url": "https://benicialibrary.org/collections/thing-library",
+      "date_read": "2027-01-01",
+      "quote": "This radon detector allows residents to test their homes for this invisible, odorless, and tasteless radioactive gas. The California Department of Public Health Indoor Radon Program is increasing awareness to reduce the health risks associated with radon exposure. This detector uses pulsed ionization chamber technology. It is has a sensitivity of 18 CPH (count per hour) per 1 pCi/L. The results are updated every 10 minutes. The monitoring period can be set to 1 hour, 1 day, 1 week, 1 month, and 1 year. This detector does not have a mobile app or remote access.",
+      "additional_sources": [
+        {
+          "quote": "You will need to pick up and return these items to the Benicia Public Library's Customer Service Desk during open hours.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Things check out for 21 days with no renewals.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Record player",
+      "details": "Play records on a portable Bluetooth player.",
+      "limits": "21 days without renewal.",
+      "restrictions": "Pick up and return at the service desk.",
+      "url": "https://benicialibrary.org/collections/thing-library",
+      "date_read": "2027-01-01",
+      "quote": "This portable, suitcase-style Bluetooth record player supports three playback speeds: 33 1/3, 45, and 78 RPM.",
+      "additional_sources": [
+        {
+          "quote": "You will need to pick up and return these items to the Benicia Public Library's Customer Service Desk during open hours.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Things check out for 21 days with no renewals.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Sensory kit",
+      "details": "Explore sensory activities at home.",
+      "limits": "21 days without renewal.",
+      "restrictions": "Pick up and return at the service desk.",
+      "url": "https://benicialibrary.org/collections/thing-library",
+      "date_read": "2027-01-01",
+      "quote": "This sensory kit offers families and individuals the opportunity to explore sensory-friendly experiences at home. This curated kit aims to support sensory development and foster connections through play and exploration.",
+      "additional_sources": [
+        {
+          "quote": "You will need to pick up and return these items to the Benicia Public Library's Customer Service Desk during open hours.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Things check out for 21 days with no renewals.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Handheld sewing machine",
+      "details": "Sew a variety of fabrics.",
+      "limits": "21 days without renewal.",
+      "restrictions": "Pick up and return at the service desk.",
+      "url": "https://benicialibrary.org/collections/thing-library",
+      "date_read": "2027-01-01",
+      "quote": "This handheld sewing machine for beginners can sew a range of fabrics. The sewing machine is equipped with two speeds and thread tension adjustment. It is easy to change the thread and bobbin colors for different projects.",
+      "additional_sources": [
+        {
+          "quote": "You will need to pick up and return these items to the Benicia Public Library's Customer Service Desk during open hours.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Things check out for 21 days with no renewals.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Camping table",
+      "details": "Use a lightweight folding table.",
+      "limits": "21 days without renewal.",
+      "restrictions": "Pick up and return at the service desk.",
+      "url": "https://benicialibrary.org/collections/thing-library",
+      "date_read": "2027-01-01",
+      "quote": "The folding camping table features an aluminum tabletop and frame, making it lightweight, rust-resistant, and easy to clean. It folds compactly into a carrying bag ensuring portability for all your outdoor activities. The foldable camping table supports up to 55 pounds of weight providing stability without the risk of tipping. The tabletop is 22 x 16 inches and the table height is 16 inches.",
+      "additional_sources": [
+        {
+          "quote": "You will need to pick up and return these items to the Benicia Public Library's Customer Service Desk during open hours.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Things check out for 21 days with no renewals.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Tennis racket set",
+      "details": "Borrow oversized tennis rackets.",
+      "limits": "21 days without renewal.",
+      "restrictions": "Pick up and return at the service desk.",
+      "url": "https://benicialibrary.org/collections/thing-library",
+      "date_read": "2027-01-01",
+      "quote": "This tennis racket set includes rackets with an oversized tennis surface making it easier to catch the ball and more powerful to strike it. The non slip grip and shock absorption handle makes it pleasant to use.",
+      "additional_sources": [
+        {
+          "quote": "You will need to pick up and return these items to the Benicia Public Library's Customer Service Desk during open hours.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Things check out for 21 days with no renewals.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Projector",
+      "details": "Use a portable projector with a built-in DVD player.",
+      "limits": "21 days without renewal.",
+      "restrictions": "Pick up and return at the service desk.",
+      "url": "https://benicialibrary.org/collections/thing-library",
+      "date_read": "2027-01-01",
+      "quote": "Dxyiitoo model Pd-201 portable projector with built-in DVD player supports home theater viewing with a 1920 x 1080 resolution. The projector raises the brightness to 12000lm to make the picture brighter and improves the contrast ratio to 8000:1 to make the picture clearer. The projector increases the size of the projection screen to 250 inches. The projector can only be connected to a Bluetooth speaker, not a smartphone. It supports direct playback of CD, DVD, CD-R/RW, DVD-R/+R, DVD+RW/-RW, VCD, SVCD (but not Blu-ray DVD). The projector supports USB, Micro SD Card Port, HDMI 1 and 2, Audio, VGA, and AV.",
+      "additional_sources": [
+        {
+          "quote": "You will need to pick up and return these items to the Benicia Public Library's Customer Service Desk during open hours.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Things check out for 21 days with no renewals.",
+          "url": "https://benicialibrary.org/collections/thing-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Tool Library",
+      "details": "Borrow tools from the library.",
+      "limits": "Two at a time for seven days without renewals.",
+      "restrictions": "Age 18 or older. Sign a waiver and use the tools yourself.",
+      "url": "https://benicialibrary.org/collections/tool-library",
+      "date_read": "2027-01-01",
+      "quote": "Tools check out for 7 days with no renewals.",
+      "additional_sources": [
+        {
+          "quote": "You will need to sign a hold harmless form. You are expected to know how to safely use these tools and the borrower is the only one allowed to use the tools. While the City takes no responsibility for the work you do with these tools, we hope that borrowing these tools will help you save time and money.",
+          "url": "https://benicialibrary.org/collections/tool-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You must be 18 years old or older.",
+          "url": "https://benicialibrary.org/collections/tool-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Last disclaimer---you may only borrow TWO tools at a time. Thank you!",
+          "url": "https://benicialibrary.org/collections/tool-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive",
+      "details": "Download ebooks and digital audiobooks with a card number.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "Download eBooks and eAudiobooks to your computer here. You will need your library card number with no spaces. If you do not have a library card, get an eCard. If you're having trouble, visit the OverDrive Help Site."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "details": "Choose from more than 3,000 magazines in 19 languages.",
+      "limits": "Up to three weeks.",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "Download eMagazines. Choose from over 3,000 titles in 19 languages, many with up to 3 years in back issues, if available. Magazines check out for up to 3 weeks. Use Libby to view the Magazines."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "The Palace Project",
+      "details": "Access more than 100,000 ebooks and audiobooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "Through the Palace app or clicking this link here, library users have access to over 100,000 eBooks and eAudiobooks curated by the Digital Public Library of America and the California State Library. Users can access the Palace app on their preferred mobile device or tablet via download from the Apple or Google Play stores."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "details": "Stream films, documentaries and educational videos with a Benicia card.",
+      "limits": "15 tickets per month.",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "Kanopy is a video streaming service for quality, thoughtful entertainment. Find movies, documentaries, foreign films, classic cinema, independent films, Great Courses, educational videos, and films for kids that inspire, enrich, and entertain that can be enjoyed on your TV, mobile phone, tablets, and online. Must have a Benicia library card.",
+      "additional_sources": [
+        {
+          "quote": "You will receive 15 tickets a month. Each film will tell you how many tickets you need and how long you have to watch.",
+          "url": "https://benicialibrary.org/collections/ebooks",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "The Great Courses",
+      "details": "Watch self-paced learning videos through Kanopy.",
+      "limits": "30 days per series once started.",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "The Great Courses offers learning videos designed to help people to learn new skills at their own pace. All are taught from expert professors! Once you press play on any title in a series, you have access to the entire series for a 30-day window. Access Great Courses through Kanopy. You will receive 15 tickets a month. Each class series will tell you how many tickets you need and how long you have to watch."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "L.A. Theatre Works",
+      "details": "Listen to audio drama.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "Audio Drama: The L.A. Theatre Works Collections delivers some of the most significant dramatic literature of the 19th, 20th, and 21st centuries by leading actors from around the world, all from the curated archive of the nation’s premiere radio theatre company and recorded specifically for online listening."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Smithsonian Global Sound",
+      "details": "Explore folk, blues, soul and jazz music.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "Music Online: Smithsonian Global Sound for Libraries provides an extensive virtual encyclopedia of unique American folk, blues, soul, jazz, and protest songs, as well as a broad range of world music through partnership with Smithsonian Folkways Recordings."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Dance in Video",
+      "details": "Watch dance performances and instruction.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "Dance Online: Dance in Video presents an extensive collection of performances, instructional materials, documentaries, and interviews, showcasing high-caliber performances from the greatest dance companies and performers worldwide, spanning from traditional ballet to hip hop, street dance, and modern dance, offering a unique opportunity to study and analyze the fusion between styles.",
+      "additional_sources": [
+        {
+          "quote": "eCards will not provide access to Discover & Go Museum Passes, Mango Languages, or Alexander Street Videos.",
+          "url": "https://benicialibrary.org/about/library-cards-2",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Broadway On Demand",
+      "details": "Explore Broadway productions.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "The Broadway On Demand Collection takes viewers from behind the stage to the bright lights of Broadway through masterful plays, musicals, and dance performances, but it also provides a diverse range of unique behind-the-scenes series, documentaries, instructional videos, and more.",
+      "additional_sources": [
+        {
+          "quote": "eCards will not provide access to Discover & Go Museum Passes, Mango Languages, or Alexander Street Videos.",
+          "url": "https://benicialibrary.org/about/library-cards-2",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "National Theatre Collections",
+      "details": "Watch theater productions.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "National Theatre Collections provides contemporary video productions, modern reinterpretations of classics all featuring acclaimed actors and directors of the highest caliber along with exclusive behind-the-scenes archival content.",
+      "additional_sources": [
+        {
+          "quote": "eCards will not provide access to Discover & Go Museum Passes, Mango Languages, or Alexander Street Videos.",
+          "url": "https://benicialibrary.org/about/library-cards-2",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Theatre in Video",
+      "details": "Watch plays and documentaries.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "Theatre in Video offers access to hundreds of the world's most important plays, documentaries, and instructional materials, as well as interviews with prominent directors, designers, writers, and actors, providing an authentic behind-the-scenes look at various productions.",
+      "additional_sources": [
+        {
+          "quote": "eCards will not provide access to Discover & Go Museum Passes, Mango Languages, or Alexander Street Videos.",
+          "url": "https://benicialibrary.org/about/library-cards-2",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Classical Music in Video",
+      "details": "Watch classical performances.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "Classical Music in Video provide an extensive collection of influential performances and documentaries demonstrating the continuous development of classical music, spanning eras from canonical masters to modern composers.",
+      "additional_sources": [
+        {
+          "quote": "eCards will not provide access to Discover & Go Museum Passes, Mango Languages, or Alexander Street Videos.",
+          "url": "https://benicialibrary.org/about/library-cards-2",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Opera in Video",
+      "details": "Explore opera performances.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "Opera in Video offers a curated selection of the world's most significant opera performances, featuring top artists, conductors, and venues, providing a valuable resource for studying opera's rich canon.",
+      "additional_sources": [
+        {
+          "quote": "eCards will not provide access to Discover & Go Museum Passes, Mango Languages, or Alexander Street Videos.",
+          "url": "https://benicialibrary.org/about/library-cards-2",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Auto Repair Source",
+      "details": "Research automotive repair and maintenance.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/database",
+      "date_read": "2027-01-01",
+      "quote": "Automotive Repair: Powered by the automotive experts at MOTOR, Auto Repair Source provides the most accurate, authoritative and up-to-date service and repair information for thousands of domestic and imported vehicles. All content comes from the Original Equipment Manufacturers (OEM) and includes step-by-step repair information, diagrams, maintenance schedules, parts and labor estimates, service bulletins and recalls, and more. Auto Repair Source Tutorial by Niche Academy."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica School",
+      "details": "Research school subjects.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/database",
+      "date_read": "2027-01-01",
+      "quote": "Britannica School is the go-to site for learning more about any subject—for all grades and all reading abilities—offering thousands of up-to-date, curated, and curriculum-relevant articles, images, videos, audio clips, primary sources, maps, research tools, recommended Web sites, and three separate databases—Elementary, Middle, or High. Also in Espanol."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "CultureGrams",
+      "details": "Explore reports on countries.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/database",
+      "date_read": "2027-01-01",
+      "quote": "State, Country, and Provence Cultural Information: CultureGrams provides country reports that go beyond mere facts and figures to deliver a one-of-a-kind perspective on daily life and culture, including the background, customs, and lifestyles of the world's people. The reports are written and reviewed by in-country experts and are updated as new information becomes available, so you can be sure you are offering only the very best, most current information to staff and students. Users link to the reports via an engaging, map-based interface that can be accessed anywhere, anytime. Access World Edition, Kids Edition, States Edition, or Provence Edition. If using Student ID to log in BEN should be in ALL CAPS."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Interactive: Science",
+      "details": "Explore interactive science models.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/database",
+      "date_read": "2027-01-01",
+      "quote": "Science provides engaging, interactive models that bring science to life. While supporting high school curricula and university coursework, Gale Interactive: Science helps students better visualize and understand concepts in biology, chemistry, earth and space science. Students and instructors can manipulate and explore 3D models that are paired with reference and periodical content for further understanding."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Legal Information Reference Center",
+      "details": "Access legal reference materials.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/database",
+      "date_read": "2027-01-01",
+      "quote": "Legal Help: Legal Information Reference Center provides online full text for many of the top consumer legal reference books and thousands of legal forms. Includes NOLO legal books. Tutorial through Niche Academy Help Tutorial."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MasterFILE",
+      "details": "Search magazines, newspapers and journals.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/database",
+      "date_read": "2027-01-01",
+      "quote": "Magazine and Journal Articles: Search magazines, newspapers, and journal articles covering virtually every subject area of general interest; search and access reference books, primary source documents, photos, maps and flags."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "details": "Find reading recommendations.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/database",
+      "date_read": "2027-01-01",
+      "quote": "Book Help: NoveList Plus has reading recommendations for both fiction and narrative nonfiction, for all ages. Find read-alike titles, authors, and series. Find the next book in a series. Limit audio book searches by length of time. Offers appeal factors so you can find a book that fits “your style.” Find book reviews. Find reading lists and award winners. Plus reading levels for kids."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "TeachingBooks",
+      "details": "Find lesson plans and multimedia about books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/database",
+      "date_read": "2027-01-01",
+      "quote": "TeachingBooks.net is an online book database, assisting teachers, parents, students, and librarians with finding multimedia resources, lesson plans, and links to extend curriculum in the classroom around books.",
+      "additional_sources": [
+        {
+          "quote": "To access, you will need a Benicia Library card.",
+          "url": "https://benicialibrary.org/collections/database",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Job and Career Accelerator",
+      "details": "Develop resumes and cover letters and explore careers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/database",
+      "date_read": "2027-01-01",
+      "quote": "This database will help you create a resume and cover letter; learn which occupations are great matches for you based on your skills and interests; offset the cost of graduate school tuition with scholarships; help you transition as a veteran into a civilian occupation."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse HelpNow",
+      "details": "Get live tutoring, homework help and test preparation.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/database",
+      "date_read": "2027-01-01",
+      "quote": "HelpNow offers live tutor access for homework help, skills building, and test preparation. Connect directly with live tutors 24/7 in English and Spanish. Available through funding from the California State Library."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "California Digital Newspaper Collection",
+      "details": "Explore newspaper articles dating back to 1846.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/database",
+      "date_read": "2027-01-01",
+      "quote": "This collection contains 170,829 issues comprising 1,686,371 pages and 16,861,779 articles dating back to August 1846."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newspaper Archive",
+      "details": "Research family history and historical events.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/database",
+      "date_read": "2027-01-01",
+      "quote": "Explore your family history and discover key historical events with Newspaper Archive. Find newspaper articles, births, deaths, and more. Powerful search tools to help you ﬁnd exactly who or what you are looking for."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "details": "Study foreign languages and English.",
+      "limits": "unknown",
+      "restrictions": "Full-use card required. eCards excluded.",
+      "url": "https://benicialibrary.org/collections/database",
+      "date_read": "2027-01-01",
+      "quote": "Languages: Access 60 foreign language courses (basic and complete) and 17 English courses taught completely in the user’s native language. Aprendizaje de idiomas, incluye ingles para hispano hablantes. Benicia Library full use library card required. eCards will not provide access to Mango Languages. Help Page. If you have a Solano County Library Card, use this link."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Request items unavailable through SPLASH and LINK+.",
+      "limits": "unknown",
+      "restrictions": "Return items while awaiting renewal approval. Return overdue loans before making new requests.",
+      "url": "https://benicialibrary.org/about/interlibrary-loan",
+      "date_read": "2027-01-01",
+      "quote": "Interlibrary Loans are items that we cannot get from another SPLASH Library or through Link+.",
+      "additional_sources": [
+        {
+          "quote": "If a renewal is requested, the item must be returned to the Benicia Library pending approval by the owning library.",
+          "url": "https://benicialibrary.org/about/interlibrary-loan",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Overdue interlibrary loan items must be returned prior to new requests being processed.",
+          "url": "https://benicialibrary.org/about/interlibrary-loan",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "seed_library",
+      "name": "Benicia Community Seed Library",
+      "details": "Get seeds for free.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://benicialibrary.org/collections/seed-sharing-library",
+      "date_read": "2027-01-01",
+      "quote": "The Benicia Community Seed Library encourages community cooperation by providing free access to seeds for all."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.benicialibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://benicialibrary.org/about/library-cards-2",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://benicialibrary.org/collections/thing-library",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://benicialibrary.org/collections/tool-library",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://benicialibrary.org/collections/ebooks",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://benicialibrary.org/collections/database",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://benicialibrary.org/about/interlibrary-loan",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://benicialibrary.org/collections/seed-sharing-library",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}

@@ -1,0 +1,775 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": {
+      "details": "California residents can get a card with photo ID and proof of current address. A parent or legal guardian must accompany minors.",
+      "url": "https://ylpl.org/borrow/",
+      "date_read": "2027-01-01",
+      "quote": "Library cards are available to California residents, with a photo ID and proof of current address. Minors, under the age of 18, are required to have a parent or legal guardian present to be issued a library card."
+    },
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Apply online and pick up in the lobby after four business hours with picture ID and proof of address.",
+      "url": "https://ylpl.org/services/",
+      "date_read": "2027-01-01",
+      "quote": "Apply online, pick-up after 4 hours. Library cards can be picked up in the lobby after four business hours. Picture ID and proof of current address required."
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Online account",
+      "details": "Track due dates, holds and recent activity.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://ylpl.org/borrow/",
+      "date_read": "2027-01-01",
+      "quote": "By registering your account, you will be able to keep track of due dates, the status of your holds, view your recent activity, and more."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Physical borrowing",
+      "details": "Borrow physical items.",
+      "limits": "Ten at a time for the first 30 days, then 50.",
+      "restrictions": "unknown",
+      "url": "https://ylpl.org/borrow/",
+      "date_read": "2027-01-01",
+      "quote": "New library cards, for the first 30 days, may checkout 10 physical items at a time.",
+      "additional_sources": [
+        {
+          "quote": "After 30 days, library cards may checkout a total of 50 physical items at a time.",
+          "url": "https://ylpl.org/borrow/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fines and payments",
+      "details": "Pay fines in person or online. Digital items accrue no fines or fees.",
+      "limits": "Overdue fines are $0.20 per item per day.",
+      "restrictions": "unknown",
+      "url": "https://ylpl.org/borrow/",
+      "date_read": "2027-01-01",
+      "quote": "All fines are 20 cents per item, per day. Fines & fees can be paid by visiting the library in-person (cash, check, & credit card are accepted), or through the online payment system here. Digital items do not accrue fines or fees."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds",
+      "details": "Request items online and receive email or optional text alerts.",
+      "limits": "Up to 15 physical holds.",
+      "restrictions": "unknown",
+      "url": "https://ylpl.org/borrow/",
+      "date_read": "2027-01-01",
+      "quote": "You may place a hold on library material using our online catalog. When the item becomes available, you will be notified by email or by text if you signed up for the service at the Accounts Desk.",
+      "additional_sources": [
+        {
+          "quote": "A maximum of 15 physical holds may be placed at a time.",
+          "url": "https://ylpl.org/borrow/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Digital books",
+      "details": "Access digital books and audiobooks.",
+      "limits": "Ten digital checkouts and ten digital holds.",
+      "restrictions": "unknown",
+      "url": "https://ylpl.org/borrow/",
+      "date_read": "2027-01-01",
+      "quote": "Library cards may checkout 10 digital items at a time. A maximum of 10 holds may be placed on items in the digital library. To access digital books or digital audiobooks, please click here."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Due date reminders",
+      "details": "Receive courtesy email two days before items are due.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://ylpl.org/borrow/",
+      "date_read": "2027-01-01",
+      "quote": "Courtesy emails are sent 2 days before items are due."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Courtesy renewals",
+      "details": "Eligible items renew automatically three days before the due date.",
+      "limits": "Subject to renewal caps.",
+      "restrictions": "Excludes holds, Lucky Day materials, interlibrary loans, digital items and blocked accounts.",
+      "url": "https://ylpl.org/borrow/",
+      "date_read": "2027-01-01",
+      "quote": "Items checked out to your library account will renew automatically 3 days prior to the due date. If your account has email notifications enabled, you’ll receive an email 2 days prior to the due date.",
+      "additional_sources": [
+        {
+          "quote": "All eligible items will courtesy renew, except when: There is a hold on the item Items have reached their renewal limit They are Lucky Day Books, Lucky Day DVDs, Inter-Library Loans, Items that have a request They are digital items (eBooks, eAudiobooks) Your account is blocked due to any fines and fees on account",
+          "url": "https://ylpl.org/borrow/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Book drops",
+      "details": "Return materials outside around the clock.",
+      "limits": "unknown",
+      "restrictions": "Excludes records, CDs, kits and Library of Things items.",
+      "url": "https://ylpl.org/borrow/",
+      "date_read": "2027-01-01",
+      "quote": "You may return all library materials with a few exceptions [records, cds, kits, Library of Things] in the book drops outside the library 24 hours a day. Materials may also be returned inside during regular business hours through the automated check-in system by the front door."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Sewing machine",
+      "details": "Borrow a sewing machine.",
+      "limits": "One per card. Six weeks with two renewals.",
+      "restrictions": "Yorba Linda card in good standing.",
+      "url": "https://ylpl.org/things/",
+      "date_read": "2027-01-01",
+      "quote": "Patrons with a Yorba Linda Public Library card in good standing can check out a sewing machine.",
+      "additional_sources": [
+        {
+          "quote": "Sewing machines check out for six (6) weeks and are renewable two (2) times.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Only one sewing machine can be checked out at a time per card.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Knitting kit",
+      "details": "Borrow a knitting kit.",
+      "limits": "One per card. Six weeks with two renewals.",
+      "restrictions": "Yorba Linda card in good standing.",
+      "url": "https://ylpl.org/things/",
+      "date_read": "2027-01-01",
+      "quote": "Patrons with a Yorba Linda Public Library card in good standing can check out a knitting kit.",
+      "additional_sources": [
+        {
+          "quote": "Knitting kits check out for six (6) weeks and are renewable two (2) times.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Only one knitting kit can be checked out at a time per card.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Crochet kit",
+      "details": "Borrow a crochet kit.",
+      "limits": "One per card. Six weeks with two renewals.",
+      "restrictions": "Yorba Linda card in good standing.",
+      "url": "https://ylpl.org/things/",
+      "date_read": "2027-01-01",
+      "quote": "Patrons with a Yorba Linda Public Library card in good standing can check out a crochet kit.",
+      "additional_sources": [
+        {
+          "quote": "Crochet kits check out for six (6) weeks and are renewable two (2) times.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Only one crochet kit can be checked out at a time per card.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Calligraphy kits",
+      "details": "Borrow calligraphy kits.",
+      "limits": "One per card. Three weeks with up to four renewals.",
+      "restrictions": "Yorba Linda card in good standing.",
+      "url": "https://ylpl.org/things/",
+      "date_read": "2027-01-01",
+      "quote": "Patrons with a Yorba Linda Public Library card in good standing can check out a calligraphy kit or watercolor calligraphy Kit.",
+      "additional_sources": [
+        {
+          "quote": "Kits check out for three (3) weeks and are renewable four (4) times.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Only one kit can be checked out at a time per card.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "park_passes",
+      "name": "California State Library Parks Pass",
+      "details": "Borrow a vehicle day-use pass for one car at over 200 parks.",
+      "limits": "One per card. Three weeks with up to four renewals.",
+      "restrictions": "Yorba Linda card in good standing.",
+      "url": "https://ylpl.org/things/",
+      "date_read": "2027-01-01",
+      "quote": "Patrons with an active Yorba Linda Public Library card and have a library account in good standing may check out a Parks Pass.",
+      "additional_sources": [
+        {
+          "quote": "Parks passes check out for three weeks and are renewable four (4) times. Parks Passes can be reserved and will be held for 6 days. To check the status of the Parks Pass, please visit the Library’s online catalog.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Only one Parks Pass can be checked out at a time, per card.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Through a partnership with California State Parks, the California State Library Parks Pass program has provided library jurisdictions with vehicle day use passes for circulation. The passes are valid at over 200 parks for one car’s access and are a physical hangtag.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Musical instrument",
+      "details": "Borrow a musical instrument.",
+      "limits": "One per card. Six weeks with two renewals.",
+      "restrictions": "Yorba Linda card in good standing.",
+      "url": "https://ylpl.org/things/",
+      "date_read": "2027-01-01",
+      "quote": "Patrons with a Yorba Linda Public Library card in good standing can check out a musical instrument.",
+      "additional_sources": [
+        {
+          "quote": "Instruments check out for six (6) weeks and are renewable two (2) times.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Only one musical instrument can be checked out at a time per card.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Record player",
+      "details": "Borrow a record player.",
+      "limits": "One per card. Three weeks with up to four renewals.",
+      "restrictions": "Yorba Linda card in good standing.",
+      "url": "https://ylpl.org/things/",
+      "date_read": "2027-01-01",
+      "quote": "Patrons with a Yorba Linda Public Library card in good standing can check out a record player.",
+      "additional_sources": [
+        {
+          "quote": "Record players check out for three (3) weeks and are renewable four (4) times.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Only one record player can be checked out at a time per card.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Chromebook or Chromebook kit",
+      "details": "Borrow a Chromebook or Chromebook kit.",
+      "limits": "One per card. Three weeks with up to four renewals.",
+      "restrictions": "Yorba Linda card in good standing.",
+      "url": "https://ylpl.org/things/",
+      "date_read": "2027-01-01",
+      "quote": "Patrons with a Yorba Linda Public Library card in good standing, can check out a Chromebook or a Chromebook kit.",
+      "additional_sources": [
+        {
+          "quote": "Chromebooks can check out for three (3) weeks and are renewable up to four (4) times.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Only one Chromebook or Chromebook kit can be checked out at a time, per card.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Birdwatching kit",
+      "details": "Borrow a birdwatching kit.",
+      "limits": "One per card. Three weeks with up to four renewals.",
+      "restrictions": "Yorba Linda card in good standing.",
+      "url": "https://ylpl.org/things/",
+      "date_read": "2027-01-01",
+      "quote": "Patrons with a valid Yorba Linda Public Library card, in good standing, can check out a kit.",
+      "additional_sources": [
+        {
+          "quote": "Kits check out for three (3) weeks and are renewable four (4) times.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Only one birdwatching kit can be checked out at a time, per library card.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Bug identification kit",
+      "details": "Borrow a bug identification kit.",
+      "limits": "One per card. Three weeks with up to four renewals.",
+      "restrictions": "Yorba Linda card in good standing.",
+      "url": "https://ylpl.org/things/",
+      "date_read": "2027-01-01",
+      "quote": "Patrons with a valid Yorba Linda Public Library card, in good standing, can check out a kit.",
+      "additional_sources": [
+        {
+          "quote": "Kits check out for three (3) weeks and are renewable four (4) times.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Only one bug identification kit can be checked out at a time, per library card.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Stargazing kit",
+      "details": "Borrow a stargazing kit.",
+      "limits": "One per card. Three weeks with up to four renewals.",
+      "restrictions": "Yorba Linda card in good standing.",
+      "url": "https://ylpl.org/things/",
+      "date_read": "2027-01-01",
+      "quote": "Patrons with a valid Yorba Linda Public Library card, in good standing, can check out a kit.",
+      "additional_sources": [
+        {
+          "quote": "Kits check out for three (3) weeks and are renewable four (4) times.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Only one stargazing kit can be checked out at a time, per library card.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Wi-Fi hotspot",
+      "details": "Borrow a Wi-Fi hotspot.",
+      "limits": "One per card. Ten days with up to four renewals.",
+      "restrictions": "Yorba Linda card in good standing.",
+      "url": "https://ylpl.org/things/",
+      "date_read": "2027-01-01",
+      "quote": "Patrons with a Yorba Linda Public Library card in good standing can check out a hotspot.",
+      "additional_sources": [
+        {
+          "quote": "Hotspots can be checked out for ten (10) days and are renewable up to four (4) times.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Only one hotspot can be checked out at a time, per card.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Memory & Activity Care Kit",
+      "details": "Borrow a Memory & Activity Care Kit.",
+      "limits": "One per card. Three weeks with up to four renewals.",
+      "restrictions": "Yorba Linda card in good standing.",
+      "url": "https://ylpl.org/things/",
+      "date_read": "2027-01-01",
+      "quote": "Patrons with a Yorba Linda Public Library card in good standing can check out a kit.",
+      "additional_sources": [
+        {
+          "quote": "Memory & Activity Care Kits check out for three (3) weeks and are renewable four (4) times.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Only one Memory & Activity Care Kit can be checked out at a time, per library card.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Projector",
+      "details": "Borrow a projector.",
+      "limits": "One per card. Three weeks with up to four renewals.",
+      "restrictions": "Yorba Linda card in good standing.",
+      "url": "https://ylpl.org/things/",
+      "date_read": "2027-01-01",
+      "quote": "Patrons with a Yorba Linda Public Library card in good standing can check out a projector.",
+      "additional_sources": [
+        {
+          "quote": "Projectors can be checked out for three (3) weeks and are renewable up to four (4) times.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Only one projector can be checked out at a time per card.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Telescope",
+      "details": "Borrow a telescope.",
+      "limits": "One per card. Three weeks with up to four renewals.",
+      "restrictions": "Yorba Linda card in good standing.",
+      "url": "https://ylpl.org/things/",
+      "date_read": "2027-01-01",
+      "quote": "Patrons with a Yorba Linda Public Library card in good standing can check out a telescope.",
+      "additional_sources": [
+        {
+          "quote": "Telescopes can be checked out for three (3) weeks and are renewable up to four (4) times.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Only one telescope can be checked out at a time per card.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "C-Pen Reader 2 Kit",
+      "details": "Borrow a C-Pen Reader 2 Kit.",
+      "limits": "One per card. Three weeks with up to four renewals.",
+      "restrictions": "Yorba Linda card in good standing.",
+      "url": "https://ylpl.org/things/",
+      "date_read": "2027-01-01",
+      "quote": "Patrons with a valid Yorba Linda Public Library card, in good standing, can check out a kit.",
+      "additional_sources": [
+        {
+          "quote": "Kits check out for three (3) weeks and are renewable four (4) times.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Only one C-Pen Reader Kit can be checked out at a time, per library card.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Storytime To Go kit",
+      "details": "Borrow a Storytime To Go kit.",
+      "limits": "One per card. Three weeks with up to four renewals.",
+      "restrictions": "Yorba Linda card in good standing.",
+      "url": "https://ylpl.org/things/",
+      "date_read": "2027-01-01",
+      "quote": "Patrons with a Yorba Linda Public Library card in good standing can check out a storytime kit.",
+      "additional_sources": [
+        {
+          "quote": "Storytime To Go Kits check out for three (3) weeks and are renewable four (4) times.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Only one storytime kit can be checked out at a time per card.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "S.T.E.A.M. to Go Kit",
+      "details": "Borrow a S.T.E.A.M. to Go Kit.",
+      "limits": "One per card. Three weeks with up to four renewals.",
+      "restrictions": "Yorba Linda card in good standing.",
+      "url": "https://ylpl.org/things/",
+      "date_read": "2027-01-01",
+      "quote": "Patrons with a Yorba Linda Public Library card in good standing can check out a S.T.E.A.M. to Go Kit.",
+      "additional_sources": [
+        {
+          "quote": "S.T.E.A.M. to Go Kits check out for three (3) weeks and are renewable four (4) times.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Only one S.T.E.A.M. to Go Kit can be checked out at a time per card.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Video games",
+      "details": "Borrow video games.",
+      "limits": "15 per card for three weeks with four renewals.",
+      "restrictions": "Card in good standing. Mature games require age 18 or older.",
+      "url": "https://ylpl.org/things/",
+      "date_read": "2027-01-01",
+      "quote": "Patrons with an active Yorba Linda Public Library card and who are in good standing can check out video games rated C through T.",
+      "additional_sources": [
+        {
+          "quote": "Video games check out for three (3) weeks and are renewable four (4) times.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Fifteen (15) video games can be checked out at a time per card.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Patrons 18 and older with a Yorba Linda Public Library card in good standing can check out a Mature video games.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Board and lawn games",
+      "details": "Borrow board and lawn games.",
+      "limits": "15 per card for three weeks with four renewals.",
+      "restrictions": "Card in good standing.",
+      "url": "https://ylpl.org/things/",
+      "date_read": "2027-01-01",
+      "quote": "Patrons with an active Yorba Linda Public Library card and who is in good standing can check out a board game.",
+      "additional_sources": [
+        {
+          "quote": "Board games/lawn games check out for three (3) weeks and are renewable four (4) times.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Fifteen (15) board games/lawn games can be checked out at a time per card.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Vinyl records",
+      "details": "Borrow vinyl records.",
+      "limits": "15 per card for three weeks with four renewals.",
+      "restrictions": "Card in good standing.",
+      "url": "https://ylpl.org/things/",
+      "date_read": "2027-01-01",
+      "quote": "Patrons with an active Yorba Linda Public Library card and who are in good standing can check out a vinyl records.",
+      "additional_sources": [
+        {
+          "quote": "Vinyl records check out for three (3) weeks and are renewable four (4) times.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "15 vinyl records can be checked out at a time per card.",
+          "url": "https://ylpl.org/things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "seed_library",
+      "name": "Yorba Linda Grows",
+      "details": "Borrow seeds from the seed library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://ylpl.org/things/",
+      "date_read": "2027-01-01",
+      "quote": "The Yorba Linda Public Library is proud to offer Yorba Linda Grows: A Seed Lending Library."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "details": "Read online with a designated access code.",
+      "limits": "Generate a new code after 72 hours.",
+      "restrictions": "unknown",
+      "url": "https://ylpl.org/digital-library/",
+      "date_read": "2027-01-01",
+      "quote": "Access is good for a 72 hour period with the designated code provided. After 72 hours, a new access code will need to be generated."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "National Geographic Kids",
+      "details": "Access National Geographic Kids through the California State Library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://ylpl.org/digital-library/",
+      "date_read": "2027-01-01",
+      "quote": "Additional online resources provided through the California State Library — including Gale Presents: National Geographic Kids, Gale in Context: Environmental Studies, and Gale Interactive: Science — can be accessed here."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Environmental Studies",
+      "details": "Access Gale In Context: Environmental Studies through the California State Library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://ylpl.org/digital-library/",
+      "date_read": "2027-01-01",
+      "quote": "Additional online resources provided through the California State Library — including Gale Presents: National Geographic Kids, Gale in Context: Environmental Studies, and Gale Interactive: Science — can be accessed here."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Interactive: Science",
+      "details": "Access Gale Interactive: Science through the California State Library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://ylpl.org/digital-library/",
+      "date_read": "2027-01-01",
+      "quote": "Additional online resources provided through the California State Library — including Gale Presents: National Geographic Kids, Gale in Context: Environmental Studies, and Gale Interactive: Science — can be accessed here."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study rooms",
+      "details": "Reserve study rooms on the upper and lower levels.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://ylpl.org/services/",
+      "date_read": "2027-01-01",
+      "quote": "Study rooms on the upper and lower levels are available by reservation."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Use library computers with a valid card.",
+      "limits": "Two hours per day.",
+      "restrictions": "unknown",
+      "url": "https://ylpl.org/services/",
+      "date_read": "2027-01-01",
+      "quote": "Two hours of use per day with a valid library card. Printing costs: $0.15 per black & white, $0.50 per color page. $1 & $5 bills, nickels, dimes, quarters only."
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Print in black and white or color.",
+      "limits": "$0.15 per black-and-white page or $0.50 per color page.",
+      "restrictions": "unknown",
+      "url": "https://ylpl.org/services/",
+      "date_read": "2027-01-01",
+      "quote": "Two hours of use per day with a valid library card. Printing costs: $0.15 per black & white, $0.50 per color page. $1 & $5 bills, nickels, dimes, quarters only."
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Hold Pickup Lockers",
+      "details": "Collect holds from outdoor lockers around the clock.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://ylpl.org/services/",
+      "date_read": "2027-01-01",
+      "quote": "Now offering self-service Hold Pickup Lockers located outside by our book returns. Accessible 24/7, this pick-up option allows you to collect holds at your convenience."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Self-service pickup",
+      "details": "Collect holds in the lobby and use self-checkout.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://ylpl.org/services/",
+      "date_read": "2027-01-01",
+      "quote": "Self-service holds pick-up is available in the lobby by borrower’s last name. Use our new self-checkout machines for contactless checkout."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Event rentals",
+      "details": "Rent the Community Room or Olinda Conference Room.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://ylpl.org/services/",
+      "date_read": "2027-01-01",
+      "quote": "Facility rentals are available for both small and large events in the Community Room and the Olinda Conference Room."
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Homebound Reader Service",
+      "details": "Receive library materials by mail.",
+      "limits": "Five items per bag for six weeks. Renew if no one is waiting.",
+      "restrictions": "Qualifying homebound Yorba Linda residents with a card. A card may be issued on approval.",
+      "url": "https://ylpl.org/homebound-reader-service/",
+      "date_read": "2027-01-01",
+      "quote": "Unable to visit the library? Then let the library come to you! The Homebound Reader Service allows qualifying homebound Yorba Linda residents to receive library materials straight to their door.",
+      "additional_sources": [
+        {
+          "quote": "To be eligible for Homebound Reader Services, you must live in the City of Yorba Linda, be temporarily or permanently homebound, lack transportation or are unable to physically visit the library, and have a Yorba Linda Public Library card. If you do not have an active library card, one will be issued to you upon approval.",
+          "url": "https://ylpl.org/homebound-reader-service/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "A librarian will prepare a mailing package of requested items to be mailed to the reader. A maximum of five items per bag can be mailed. Please note that there may be a delay on newer, more popular items.",
+          "url": "https://ylpl.org/homebound-reader-service/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Readers may receive a new bag as soon as the current one is returned. The check-out period for each item is 6 weeks. The items can be renewed if no one is waiting for them.",
+          "url": "https://ylpl.org/homebound-reader-service/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://ylpl.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://ylpl.org/librarycard/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://ylpl.org/borrow/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://ylpl.org/things/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://ylpl.org/digital-library/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://ylpl.org/services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://ylpl.org/homebound-reader-service/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://ylpl.org/passports/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}

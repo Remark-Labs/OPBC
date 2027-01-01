@@ -1,0 +1,336 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": {
+      "details": "California residents may apply for a free card.",
+      "url": "https://tolibrary.org/borrower-services",
+      "date_read": "2027-01-01",
+      "quote": "Welcome to the Thousand Oaks Library! California residents may apply for a library card at no cost."
+    },
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Apply online for a 90-day digital card. Apply in person with photo ID showing current residence for full borrowing. Minors need a parent or legal guardian present.",
+      "url": "https://tolibrary.org/borrower-services",
+      "date_read": "2027-01-01",
+      "quote": "To get a library card, complete an online application for a 90-day Digital Card or apply in person at the Library for a card with full borrowing privileges. Please present a valid photo ID that shows your current residential address for a full-access library card. Applicants under 18 must be accompanied by a parent or legal guardian."
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Library card renewal",
+      "details": "Renew the card every three years.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tolibrary.org/borrower-services",
+      "date_read": "2027-01-01",
+      "quote": "Library cards must be renewed every three years so the Library can send notices promptly."
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Designated pickup",
+      "details": "Homebound patrons can designate a friend or neighbor for pickups and returns.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tolibrary.org/borrower-services",
+      "date_read": "2027-01-01",
+      "quote": "Homebound library patrons may designate a friend or neighbor to pick up and return library materials. To arrange this service, contact the Circulation Services at either library location."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Ask a Librarian",
+      "details": "Ask about accounts, events and online resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tolibrary.org/index.php?section=services",
+      "date_read": "2027-01-01",
+      "quote": "Ask a Librarian about your library account, library events, online resources, and other frequently asked questions."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Automatic renewals",
+      "details": "Most items may renew automatically twice for half the initial loan period.",
+      "limits": "unknown",
+      "restrictions": "No renewal for Book Club in a Box, interlibrary loans or items held for another patron.",
+      "url": "https://tolibrary.org/borrowing-limits",
+      "date_read": "2027-01-01",
+      "quote": "Most circulating materials may be auto-renewed two times for half the original circulation period. Items cannot be renewed if they are Book Club in a Box, Interlibrary Loan items, or held for another person. See Ask a Librarian FAQ for more information."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free borrowing",
+      "details": "No overdue fines. Lost and damaged item charges still apply.",
+      "limits": "Billed items incur replacement cost plus a $3 processing fee.",
+      "restrictions": "unknown",
+      "url": "https://tolibrary.org/borrowing-limits",
+      "date_read": "2027-01-01",
+      "quote": "While the Libraries are now fine-free, patrons remain responsible for fees charged for lost or damaged items. Depending on the items, items not returned within 4 or 10 days of their due date will go to billed status, and patrons will be billed for the item’s replacement cost plus a $3 processing fee. The account will be blocked for any billed items or fines over $20."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Account limits",
+      "details": "Place holds and check out materials.",
+      "limits": "Ten holds and 50 loans overall.",
+      "restrictions": "unknown",
+      "url": "https://tolibrary.org/borrowing-limits",
+      "date_read": "2027-01-01",
+      "quote": "e There is an overall limit of 10 holds and 50 items checked out per account, regardless of item type."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Library of Things",
+      "details": "Check out nontraditional items with a library card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tolibrary.org/library-of-things",
+      "date_read": "2027-01-01",
+      "quote": "A Collection of non-traditional library items - all available to check out with a library card. Explore the collection and discover your new Thing to borrow!"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Wi-Fi hotspot",
+      "details": "Borrow a Wi-Fi hotspot.",
+      "limits": "Subject to a combined limit of two.",
+      "restrictions": "Age 18 or older.",
+      "url": "https://tolibrary.org/borrowing-limits",
+      "date_read": "2027-01-01",
+      "quote": "c A maximum of 2 of any combination of each category - Wifi Hotspot, Laptop Kit, Dungeons & Dragons Kit, Ghost Hunting Kit, Parks Pass, Cooktop Kit, Books T.O. Your Door, Book Club in a Box, Book & Movie in a Box, and DIY Energy Savings Kit, DVD Player, Kobo eReader, Home Repair Kit - may be checked out by patrons age 18 or older except for Dungeons & Dragons Kit."
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Laptop kit",
+      "details": "Borrow a Laptop kit.",
+      "limits": "Subject to a combined limit of two.",
+      "restrictions": "Age 18 or older.",
+      "url": "https://tolibrary.org/borrowing-limits",
+      "date_read": "2027-01-01",
+      "quote": "c A maximum of 2 of any combination of each category - Wifi Hotspot, Laptop Kit, Dungeons & Dragons Kit, Ghost Hunting Kit, Parks Pass, Cooktop Kit, Books T.O. Your Door, Book Club in a Box, Book & Movie in a Box, and DIY Energy Savings Kit, DVD Player, Kobo eReader, Home Repair Kit - may be checked out by patrons age 18 or older except for Dungeons & Dragons Kit."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Dungeons & Dragons kit",
+      "details": "Borrow a Dungeons & Dragons kit.",
+      "limits": "Subject to a combined limit of two.",
+      "restrictions": "Exempt from the listed age 18 requirement.",
+      "url": "https://tolibrary.org/borrowing-limits",
+      "date_read": "2027-01-01",
+      "quote": "c A maximum of 2 of any combination of each category - Wifi Hotspot, Laptop Kit, Dungeons & Dragons Kit, Ghost Hunting Kit, Parks Pass, Cooktop Kit, Books T.O. Your Door, Book Club in a Box, Book & Movie in a Box, and DIY Energy Savings Kit, DVD Player, Kobo eReader, Home Repair Kit - may be checked out by patrons age 18 or older except for Dungeons & Dragons Kit."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Ghost hunting kit",
+      "details": "Borrow a Ghost hunting kit.",
+      "limits": "Subject to a combined limit of two.",
+      "restrictions": "Age 18 or older.",
+      "url": "https://tolibrary.org/borrowing-limits",
+      "date_read": "2027-01-01",
+      "quote": "c A maximum of 2 of any combination of each category - Wifi Hotspot, Laptop Kit, Dungeons & Dragons Kit, Ghost Hunting Kit, Parks Pass, Cooktop Kit, Books T.O. Your Door, Book Club in a Box, Book & Movie in a Box, and DIY Energy Savings Kit, DVD Player, Kobo eReader, Home Repair Kit - may be checked out by patrons age 18 or older except for Dungeons & Dragons Kit."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Cooktop kit",
+      "details": "Borrow a Cooktop kit.",
+      "limits": "Subject to a combined limit of two.",
+      "restrictions": "Age 18 or older.",
+      "url": "https://tolibrary.org/borrowing-limits",
+      "date_read": "2027-01-01",
+      "quote": "c A maximum of 2 of any combination of each category - Wifi Hotspot, Laptop Kit, Dungeons & Dragons Kit, Ghost Hunting Kit, Parks Pass, Cooktop Kit, Books T.O. Your Door, Book Club in a Box, Book & Movie in a Box, and DIY Energy Savings Kit, DVD Player, Kobo eReader, Home Repair Kit - may be checked out by patrons age 18 or older except for Dungeons & Dragons Kit."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Book Club in a Box",
+      "details": "Borrow a Book Club in a Box.",
+      "limits": "Subject to a combined limit of two.",
+      "restrictions": "Age 18 or older.",
+      "url": "https://tolibrary.org/borrowing-limits",
+      "date_read": "2027-01-01",
+      "quote": "c A maximum of 2 of any combination of each category - Wifi Hotspot, Laptop Kit, Dungeons & Dragons Kit, Ghost Hunting Kit, Parks Pass, Cooktop Kit, Books T.O. Your Door, Book Club in a Box, Book & Movie in a Box, and DIY Energy Savings Kit, DVD Player, Kobo eReader, Home Repair Kit - may be checked out by patrons age 18 or older except for Dungeons & Dragons Kit."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Book & Movie in a Box",
+      "details": "Borrow a Book & Movie in a Box.",
+      "limits": "Subject to a combined limit of two.",
+      "restrictions": "Age 18 or older.",
+      "url": "https://tolibrary.org/borrowing-limits",
+      "date_read": "2027-01-01",
+      "quote": "c A maximum of 2 of any combination of each category - Wifi Hotspot, Laptop Kit, Dungeons & Dragons Kit, Ghost Hunting Kit, Parks Pass, Cooktop Kit, Books T.O. Your Door, Book Club in a Box, Book & Movie in a Box, and DIY Energy Savings Kit, DVD Player, Kobo eReader, Home Repair Kit - may be checked out by patrons age 18 or older except for Dungeons & Dragons Kit."
+    },
+    {
+      "type": "library_of_things",
+      "name": "DIY Energy Savings Kit",
+      "details": "Borrow a DIY Energy Savings Kit.",
+      "limits": "Subject to a combined limit of two.",
+      "restrictions": "Age 18 or older.",
+      "url": "https://tolibrary.org/borrowing-limits",
+      "date_read": "2027-01-01",
+      "quote": "c A maximum of 2 of any combination of each category - Wifi Hotspot, Laptop Kit, Dungeons & Dragons Kit, Ghost Hunting Kit, Parks Pass, Cooktop Kit, Books T.O. Your Door, Book Club in a Box, Book & Movie in a Box, and DIY Energy Savings Kit, DVD Player, Kobo eReader, Home Repair Kit - may be checked out by patrons age 18 or older except for Dungeons & Dragons Kit."
+    },
+    {
+      "type": "library_of_things",
+      "name": "DVD player",
+      "details": "Borrow a DVD player.",
+      "limits": "Subject to a combined limit of two.",
+      "restrictions": "Age 18 or older.",
+      "url": "https://tolibrary.org/borrowing-limits",
+      "date_read": "2027-01-01",
+      "quote": "c A maximum of 2 of any combination of each category - Wifi Hotspot, Laptop Kit, Dungeons & Dragons Kit, Ghost Hunting Kit, Parks Pass, Cooktop Kit, Books T.O. Your Door, Book Club in a Box, Book & Movie in a Box, and DIY Energy Savings Kit, DVD Player, Kobo eReader, Home Repair Kit - may be checked out by patrons age 18 or older except for Dungeons & Dragons Kit."
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Kobo eReader",
+      "details": "Borrow a Kobo eReader.",
+      "limits": "Subject to a combined limit of two.",
+      "restrictions": "Age 18 or older.",
+      "url": "https://tolibrary.org/borrowing-limits",
+      "date_read": "2027-01-01",
+      "quote": "c A maximum of 2 of any combination of each category - Wifi Hotspot, Laptop Kit, Dungeons & Dragons Kit, Ghost Hunting Kit, Parks Pass, Cooktop Kit, Books T.O. Your Door, Book Club in a Box, Book & Movie in a Box, and DIY Energy Savings Kit, DVD Player, Kobo eReader, Home Repair Kit - may be checked out by patrons age 18 or older except for Dungeons & Dragons Kit."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Home repair kit",
+      "details": "Borrow a Home repair kit.",
+      "limits": "Subject to a combined limit of two.",
+      "restrictions": "Age 18 or older.",
+      "url": "https://tolibrary.org/borrowing-limits",
+      "date_read": "2027-01-01",
+      "quote": "c A maximum of 2 of any combination of each category - Wifi Hotspot, Laptop Kit, Dungeons & Dragons Kit, Ghost Hunting Kit, Parks Pass, Cooktop Kit, Books T.O. Your Door, Book Club in a Box, Book & Movie in a Box, and DIY Energy Savings Kit, DVD Player, Kobo eReader, Home Repair Kit - may be checked out by patrons age 18 or older except for Dungeons & Dragons Kit."
+    },
+    {
+      "type": "document_services",
+      "name": "Wireless printing",
+      "details": "Send a print job to either library.",
+      "limits": "No self-service access on scheduled holiday closures.",
+      "restrictions": "Self-service access requires age 18+, a valid card, charges below $20, orientation, ID and a signed agreement.",
+      "url": "https://tolibrary.org/self-service-access",
+      "date_read": "2027-01-01",
+      "quote": "If you’re in a pinch and need to print something but your printer is acting up, don’t worry! You can easily send your print job to either Library. Planning to pick up a hold or return materials before your vacation? The Grant R. Brimhall Library Lockers are here to help with that! Need to grab a quiet corner to focus on your studies or have an early meeting? With the Self-Service Access program, approved visitors can come into the Newbury Park Library lobby before it officially opens. We’ve got you covered!",
+      "additional_sources": [
+        {
+          "quote": "Self-Service Access Hours will not be available on scheduled holiday closures. Please check the Library Calendars; or follow us on Facebook or Instagram for holiday or special event closures.",
+          "url": "https://tolibrary.org/self-service-access",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Hold a valid Thousand Oaks Library card. Library-related charges must be under $20. Must be 18 years of age or older.",
+          "url": "https://tolibrary.org/self-service-access",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "STEP 2: Complete Self-Service Access Online Orientation in Niche Academy. Note the online orientation code at the end of this online learning module. STEP 3: Bring your library card , photo ID , and the online orientation code to the Circulation Desk. STEP 4: Sign the user agreement to activate the Self-Service Access on your account. A copy of the agreement will be provided to you in print and via email.",
+          "url": "https://tolibrary.org/self-service-access",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Grant R. Brimhall Library lockers",
+      "details": "Collect holds or return materials using lockers.",
+      "limits": "No self-service access on scheduled holiday closures.",
+      "restrictions": "Self-service access requires age 18+, a valid card, charges below $20, orientation, ID and a signed agreement.",
+      "url": "https://tolibrary.org/self-service-access",
+      "date_read": "2027-01-01",
+      "quote": "If you’re in a pinch and need to print something but your printer is acting up, don’t worry! You can easily send your print job to either Library. Planning to pick up a hold or return materials before your vacation? The Grant R. Brimhall Library Lockers are here to help with that! Need to grab a quiet corner to focus on your studies or have an early meeting? With the Self-Service Access program, approved visitors can come into the Newbury Park Library lobby before it officially opens. We’ve got you covered!",
+      "additional_sources": [
+        {
+          "quote": "Self-Service Access Hours will not be available on scheduled holiday closures. Please check the Library Calendars; or follow us on Facebook or Instagram for holiday or special event closures.",
+          "url": "https://tolibrary.org/self-service-access",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Hold a valid Thousand Oaks Library card. Library-related charges must be under $20. Must be 18 years of age or older.",
+          "url": "https://tolibrary.org/self-service-access",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "STEP 2: Complete Self-Service Access Online Orientation in Niche Academy. Note the online orientation code at the end of this online learning module. STEP 3: Bring your library card , photo ID , and the online orientation code to the Circulation Desk. STEP 4: Sign the user agreement to activate the Self-Service Access on your account. A copy of the agreement will be provided to you in print and via email.",
+          "url": "https://tolibrary.org/self-service-access",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Newbury Park self-service access",
+      "details": "Enter the lobby before regular opening hours.",
+      "limits": "No self-service access on scheduled holiday closures.",
+      "restrictions": "Self-service access requires age 18+, a valid card, charges below $20, orientation, ID and a signed agreement.",
+      "url": "https://tolibrary.org/self-service-access",
+      "date_read": "2027-01-01",
+      "quote": "If you’re in a pinch and need to print something but your printer is acting up, don’t worry! You can easily send your print job to either Library. Planning to pick up a hold or return materials before your vacation? The Grant R. Brimhall Library Lockers are here to help with that! Need to grab a quiet corner to focus on your studies or have an early meeting? With the Self-Service Access program, approved visitors can come into the Newbury Park Library lobby before it officially opens. We’ve got you covered!",
+      "additional_sources": [
+        {
+          "quote": "Self-Service Access Hours will not be available on scheduled holiday closures. Please check the Library Calendars; or follow us on Facebook or Instagram for holiday or special event closures.",
+          "url": "https://tolibrary.org/self-service-access",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Hold a valid Thousand Oaks Library card. Library-related charges must be under $20. Must be 18 years of age or older.",
+          "url": "https://tolibrary.org/self-service-access",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "STEP 2: Complete Self-Service Access Online Orientation in Niche Academy. Note the online orientation code at the end of this online learning module. STEP 3: Bring your library card , photo ID , and the online orientation code to the Circulation Desk. STEP 4: Sign the user agreement to activate the Self-Service Access on your account. A copy of the agreement will be provided to you in print and via email.",
+          "url": "https://tolibrary.org/self-service-access",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "T.O. Library App",
+      "details": "Manage holds and check out items by smartphone.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tolibrary.org/library-app",
+      "date_read": "2027-01-01",
+      "quote": "Browse the library's collections, place and manage holds. Check out with your smartphone when you visit the library. You can even manage multiple linked accounts for your whole family! Best of all, since the app stores your library card's barcode, you'll never be without your card again."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://tolibrary.org/index.php",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://tolibrary.org/borrower-services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://tolibrary.org/index.php?section=services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://tolibrary.org/index.php?section=vlibrary",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://tolibrary.org/borrowing-limits",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://tolibrary.org/library-of-things",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://tolibrary.org/self-service-access",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://tolibrary.org/library-app",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
