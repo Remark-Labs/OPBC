@@ -1,5 +1,11 @@
 # Decisions
 
+## 2027-01-01 · Minnesota regional borrowing and access reviews through PR #220
+
+- Continued shard 4 in reverse roster order at Lake Agassiz, Great River and East Central. Checked 315 local and 25 regional excerpts against the saved pages. The 12 regional entries preserve separate MNLINK limits of 15, 25 and 20 active requests respectively. Great River restricts digital borrowing to its six counties. Lake Agassiz includes specific North Dakota cards for physical borrowing. Its registration policy supplies the East Grand Forks exception to the county summary. East Central lists a separate fee for Taylors Falls.
+- Verified the named partner evidence for twelve systems in PR #219. Kept all twelve outside the local read count. Four Michigan homepages exclude covered crawlers. For MI0380 the confirmed exclusion applies to the BookSystems catalog. The separate main domain has no cached disallow. Refusals, HTML in place of rules and AZ0154’s closed TLS connections remain unresolved.
+- MA0193, MI0375, IL0384 and IL0385 each have one initial failure day. The earliest retry dates are January 2 and 3 UTC. MA0189 has a directory and separate searches supporting the missing website. NJ0066 returned titles only. IL0383 supplied readable municipal text but no specific service, so kept its substantive negative result.
+
 ## 2027-01-01 · Kansas statewide and regional access
 
 - Documented 71 database and learning benefits, 16 shared digital and
