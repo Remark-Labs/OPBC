@@ -1098,3 +1098,15 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - CA0118. The catalog returned HTTP 403. The county library department documents services independently, so used only its public pages.
 - CA0120. San Mateo County has discontinued conventional interlibrary loan but explicitly offers LINK+. Recorded only LINK+.
 - CA0124. Santa Barbara gives different loan periods for parts of the Library of Things. Used the general page’s stated exceptions. Retained the temporary holiday closure on 3D printing.
+
+## 2027-01-01 · Worker 3, seventh batch
+
+- MO0062 · Missouri Evergreen identifies raycountylibrary.missouri.org as the official site. Both robots requests timed out before an HTTP response. Recorded site_unreachable and read no content.
+- MO0071 · The robots response carried a Retry-After header. No library content requested. Stopped on this host and deferred the record.
+- MO0067 · The copy and computer links redirected to an authentication route. No redirect was followed. Recorded only public card-page benefits. A nonresident exclusion from interlibrary loan does not establish eligibility for others.
+- MO0068 · Fax amounts differ between two service listings and use inconsistent cent notation. Recorded availability without normalizing a price. The interlibrary loan answer is a fragment, so omitted that benefit.
+- MO0072, MO0073, MO0076 and MO0079 · Each directory-matched robots endpoint timed out twice during connection. Recorded site_unreachable without requesting content.
+- MO0084, MO0085, MO0087, MO0088 and MO0089 · Both connection attempts to each robots endpoint timed out without an HTTP response. Recorded the attempted addresses in the worker log.
+- MO0078 · The [policies](https://brentwoodlibrarymo.org/policies) limit meeting rooms to nonprofits with a $10 out-of-district charge. The [booking page](https://brentwoodlibrarymo.org/meetingrooms) describes different free-use terms and $25 hourly rates for for-profit groups and non-cardholders. Left the disputed terms unknown. Used the detailed passport acceptance page for current restrictions and processing charge.
+- MO0082 · The local card policy is a DocumentCenter attachment. Skipped it. The online resource page states the Crystal City reciprocal agreement directly.
+- MO0090 · The service page says wireless printing is unavailable and also describes the SPOT remote print service. Recorded the named service with its specific submission and pickup steps. No direct wireless printing claim.
