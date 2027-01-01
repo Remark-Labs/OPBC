@@ -1,5 +1,28 @@
 # Decisions
 
+## 2027-01-01 · Michigan and Illinois partner evidence through #154
+
+- Matched 35 libraries to partner listings and verified 202 new excerpts
+  against 64 trimmed snapshots. Added 48 benefits. Retained every previous
+  card answer, benefit and page. No requests to excluded local sites.
+- Five Michigan collections explicitly list 16 partner collections each.
+  [Grand Rapids](https://grpl.overdrive.com/support/card) has its own
+  collection. Did not extend the agreement to it. The
+  [Mideastern Michigan](https://mmlc.overdrive.com/support/card) directory
+  names Almont but lacks magazine evidence. Omitted that format.
+- The [SHARE directory](https://share.illinoisheartland.org/connect/member-libraries)
+  confirms membership by name and city. The [consortium](https://share.illinoisheartland.org/about)
+  describes ordering for delivery to the home library. Applied those terms
+  to 15 confirmed members. At Christopher the municipal page supplied only
+  prices. Kept the visit but reopened substantive review, reducing the
+  local read count by one.
+- Matched 13 [Museum Adventure Pass participants](https://www.museumadventure.org/libraries/)
+  with room for both that directory and the [program rules](https://www.museumadventure.org/about/).
+  The seven-day family limit and variable admission terms are program-wide.
+  Calumet City and Broadview still need two later retry days each.
+  Stopped at the 403 robots response for swanlibraries.net. No inference
+  about Cicero digital borrowing from that listing.
+
 ## 2027-01-01 · Montana MT0014 through MT0003
 
 - Matched every Montana roster ID to a file. Of 84 systems, 64 have a

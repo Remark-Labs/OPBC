@@ -73,6 +73,33 @@
       "url": "https://ashleypubliclibrary.org/services/",
       "date_read": "2027-01-01",
       "quote": "The Ashley Public Library is fine-free. No daily overdue fines are charged for materials returned after their due date. Patrons are responsible for returning library materials and may be charged for lost or damaged items in accordance with the Library’s Fine-Free Policy."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "SHARE",
+      "details": "Order materials at the library or from a computer or mobile device for delivery to the home library.",
+      "limits": "unknown",
+      "restrictions": "Patrons of SHARE member libraries.",
+      "quote": "The size of the consortium means that our patrons have access to over 8.2 million items, which they can order from their home library, their home computer, or their mobile device, and have delivered within days to their home library via the IHLS Functional 5-Day Delivery.",
+      "url": "https://share.illinoisheartland.org/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Member Libraries | SHARE",
+          "url": "https://share.illinoisheartland.org/connect/member-libraries",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "ASHP Ashley Public Library District ZCA 70 North Second Street PO Box 246, Ashley, IL 62808 618-485-2295 Monday: 6:00pm - 8:00pm",
+          "url": "https://share.illinoisheartland.org/connect/member-libraries",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "What this means is that member libraries share the cost of maintaining an expensive, but highly necessary technology, that makes the end-user’s experience more enjoyable. All of those services that patrons have come to expect—hold lists, speedy checkouts, and online catalogs—happen because of this technology. During our last fiscal year, SHARE members filled 1.6 million interlibrary loan requests, a feat made possible because we are committed to Sharing Heartland's Available Resources Equally (SHARE).",
+          "url": "https://share.illinoisheartland.org/about",
+          "date_read": "2027-01-01"
+        }
+      ]
     }
   ],
   "pages_read": [
@@ -90,6 +117,16 @@
       "url": "https://ashleypubliclibrary.org/services/",
       "date_read": "2027-01-01",
       "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://share.illinoisheartland.org/connect/member-libraries",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-share.txt.gz"
+    },
+    {
+      "url": "https://share.illinoisheartland.org/about",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-shareabout.txt.gz"
     }
   ]
 }
