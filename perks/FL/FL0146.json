@@ -1,0 +1,77 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting room reservations",
+      "details": "Find and reserve library meeting rooms online.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sumtercountyfl.gov/90/Library-Services",
+      "date_read": "2027-01-01",
+      "quote": "Library Meeting Room Reservations - Find and reserve a library meeting room online."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Request books from another library online.",
+      "limits": "Four requests and checkouts combined. No renewals. Late fines of $1 per day per item.",
+      "restrictions": "Books published more than one year ago only. Only the original requester can use the loan.",
+      "url": "https://www.sumtercountyfl.gov/837/Interlibrary-Loan",
+      "date_read": "2027-01-01",
+      "quote": "Interlibrary loans are materials loaned to library patrons from other libraries. They are not a primary tool of collection development but can be used to expand the range of materials available to patrons.",
+      "additional_sources": [
+        {
+          "quote": "Based on the varying lending rules that affect format availability, the Sumter County Library System will only submit requests for books. Based on the varying lending rules that affect recent publication availability, requested items must also have a date of publication that is older than 1 year in order to be submitted.",
+          "url": "https://www.sumtercountyfl.gov/837/Interlibrary-Loan",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Patrons are limited to a maximum of 4 items requested and checked out at a time. Interlibrary loans have varying due dates with no renewal to ensure timely return to the lending library. Late fines on interlibrary loans are assessed at $1 per day per item.",
+          "url": "https://www.sumtercountyfl.gov/837/Interlibrary-Loan",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Interlibrary loans are only available to the patron that originally requested the item. If another patron requests the item, another interlibrary loan request must be submitted.",
+          "url": "https://www.sumtercountyfl.gov/837/Interlibrary-Loan",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Interlibrary loans may be requested online. See below for detailed instructions on placing requests through the online form.",
+          "url": "https://www.sumtercountyfl.gov/837/Interlibrary-Loan",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.sumtercountyfl.gov/90/Library-Services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://www.sumtercountyfl.gov/853/About-the-Library",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.sumtercountyfl.gov/837/Interlibrary-Loan",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.sumtercountyfl.gov/850/Meeting-Rooms-for-Public-Reservations",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}

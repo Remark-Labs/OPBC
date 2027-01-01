@@ -2181,3 +2181,19 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - NY0030. Ancestry is expressly in-library only. HeritageQuest has separate on-site and remote links. The Craftsy post establishes access via Libby, but the seven-day duration appears only in the heading. The adventure pass is a link label alone.
 - NY0031. Cattaraugus mixes dollar notation with the word cents for some fax, printing and laminating rates. I kept those prices in the quotes without resolving the conflicting units. The card issuance sentence does not specify residency, price or enrollment options.
 - Batch 9 scope review. I removed scheduled clubs, classes, group programs and other event listings before commit. Individual appointments, drop-in public services, independent reading tools and take-home kits remain. System benefits include each local membership sentence. The refreshed totals also reflect the coordinator’s removal of the scheduled Southworth book club from NY0002.
+
+## Worker 2, 2027-01-01, twelfth batch
+
+- FL0127. Excluded Henry B. Plant Museum, Palm Harbor Museum and Safford House Museum during the posted closures or pass suspensions. The listed $100 rate is for residents of nonmember cities within Pinellas County. No out-of-county rate inferred.
+- FL0133. The homepage confirms individual appointments and craft kits. Robots disallow the FAQ path, so card and computer details remain unknown.
+- FL0147 pending. [Florida Department of State directory](https://dos.fl.gov/florida-public-libraries/) and [Three Rivers Regional Library System](http://3riverslibrary.com/). Two attempts to obtain the HTTPS robots file failed to establish a connection. No content requested.
+- FL0149 pending. [Florida Department of State directory](https://dos.fl.gov/florida-public-libraries/) and [New River Public Library Cooperative](https://www.newriverlibrary.org/). The directory host redirected to nrplc.org, where robots.txt returned HTTP 403.
+- FL0146. Used the county library pages only. The linked catalog host disallows automated access for GPTBot. No catalog requests were made beyond robots.txt.
+- FL0249 pending. [Florida Department of State directory](https://dos.fl.gov/florida-public-libraries/) and [Lake Park Public Library](https://www.lakeparkflorida.gov/government/departments/lake-park-public-library/contact-us/partners/library-cooperatives). Robots check returned HTTP 403.
+- FL0250 pending. [Florida Department of State directory](https://dos.fl.gov/florida-public-libraries/) and [Lake Worth Beach Public Library](https://lakeworthbeachfl.gov/library). The library homepage returned HTTP 403 after robots review. Stopped on the access restriction.
+- FL0257 pending. [Florida Department of State directory](https://dos.fl.gov/florida-public-libraries/) and [Helen B. Hoffman Plantation Library](https://www.plantation.org/government/departments/helen-b-hoffman-plantation-library). HTTP 403 on robots check.
+- FL0258 pending. [Florida Department of State directory](https://dos.fl.gov/florida-public-libraries/) and [Charlotte County Public Library](https://charlottefl.ent.sirsi.net/client/en_US/libraries). The listed catalog returned HTTP 403 on its homepage. Stopped on the access restriction.
+- FL0254 and FL0255. Excluded activity listings and product headings without a supporting sentence. Santa Rosa’s interlibrary loan exclusion retains the years printed on its page.
+- FL0259. The cooperative homepage links to member libraries without describing a card benefit. Recorded nothing_found for the cooperative.
+- GU0001. The room form introduction describes requests subject to review. No booking or fee assumed. Scanning appears only in a heading.
+- IL0001. Kept self-paced reading logs with completion rewards. Omitted the announced app and lamination price list without a service sentence.
