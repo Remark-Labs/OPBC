@@ -1,5 +1,18 @@
 # Decisions
 
+## 2027-01-01 · Connecticut and California evidence review
+
+- Removed author events at Long Ridge and a monthly genealogy club at
+  Hagaman. Kept the independently documented reading space and genealogy
+  database. A recorded performance available on demand remains in scope.
+- Recovered copies of the actual sentences for wireless access and scanning
+  at Essex, and printing at Cromwell, from existing snapshots. Cromwell
+  writes its charges as fractional cents. Preserve the wording without
+  inferring a dollar amount or silently correcting the unit.
+- Alpine County's brief Project Gutenberg quotation omitted the format and
+  card requirement. Expanded it to include the adjacent source text stating
+  which books are offered and that a card is unnecessary. No new site reads.
+
 ## 2027-01-01 · Alaska site searches and Arizona follow-up
 
 - Independently searched for 11 Alaska systems previously marked `no_website`.
