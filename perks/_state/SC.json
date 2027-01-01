@@ -1858,6 +1858,37 @@
           "date_read": "2027-01-01"
         }
       ]
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "other",
+      "name": "Georgetown County card for Horry residents",
+      "scope": "Horry County residents applying in Georgetown County.",
+      "details": "Apply for a Georgetown County library card.",
+      "limits": "unknown",
+      "restrictions": "Horry County Library card in good standing and required identification.",
+      "quote": "Library Cards for Horry County Residents\nHorry County residents may obtain a Library Card if:\nThe patron has an Horry County Library Card in good standing\nThe patron provides identification required for Library Cards",
+      "url": "https://www.gtcountysc.gov/192/Getting-a-Library-Card",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "other",
+      "name": "Greenville County reciprocal card",
+      "scope": "Residents of Anderson, Laurens, Pickens and Spartanburg counties applying in Greenville County.",
+      "details": "Free card with annual updates.",
+      "limits": "No interlibrary loans, museum or park passes, downloads, streaming or meeting room reservations. Walk-in meeting space use only.",
+      "restrictions": "Photo ID, address proof and verification of home county library membership in good standing.",
+      "quote": "No late fees! Download or stream audiobooks, eBooks, comics, magazines, movies, music, and TV shows with your Adult or Unrestricted Minor library card. These services also feature offerings in Spanish. Not available to patrons holding Reciprocal (residents of surrounding counties) cards.",
+      "url": "https://www.greenvillelibrary.org/download-stream",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "+ Reciprocal Counties\nFor: Residents of Anderson, Laurens, Pickens, or Spartanburg County\nCost: Free\nRequired: Photo ID, proof of address, verification of home county library membership in good standing\nCheckout limits if found to be in good standing with home Library System: Standard with the following exceptions:\nCannot Access\nInterlibrary Loan\nMuseum & Park Passes\nDownload & Streaming Services\nReserve a Meeting Room (available on walk-in basis only)\nCard update: Every year",
+          "url": "https://www.greenvillelibrary.org/get-a-card",
+          "date_read": "2027-01-01"
+        }
+      ]
     }
   ],
   "pages_read": [
@@ -1955,6 +1986,21 @@
       "url": "https://www.yclibrary.org/library-cards",
       "date_read": "2027-01-01",
       "snapshot": "sc40-cards.txt.gz"
+    },
+    {
+      "url": "https://www.gtcountysc.gov/192/Getting-a-Library-Card",
+      "date_read": "2027-01-01",
+      "snapshot": "sc20-card.txt.gz"
+    },
+    {
+      "url": "https://www.greenvillelibrary.org/get-a-card",
+      "date_read": "2027-01-01",
+      "snapshot": "sc21-card.txt.gz"
+    },
+    {
+      "url": "https://www.greenvillelibrary.org/download-stream",
+      "date_read": "2027-01-01",
+      "snapshot": "sc21-dig.txt.gz"
     }
   ]
 }
