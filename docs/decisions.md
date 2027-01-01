@@ -1,5 +1,32 @@
 # Decisions
 
+## 2027-01-01 · Shard 4 coordinator coverage
+
+- The worker stopped after 14 unmerged Alabama drafts. Work down from
+  South Dakota's highest ID in a separate checkout. Keep worker drafts and
+  the worker log untouched. Record coordinator coverage in this section and
+  count all merged files through the progress report.
+- [South Dakota's combination library list](https://library.sd.gov/SDSL/combo.aspx)
+  confirms shared public facilities. Only include services offered to the
+  public. Lower Brule explicitly permits public loans and Sinte Gleska serves
+  Todd County citizens. Woksape Tipi exposed class support only, so flag it for
+  public service review. Sisseton listed service names without evidence sentences.
+- SD0160 remains pending. The state list and [tribal directory](https://sdtribalrelations.sd.gov/tribes/Yankton-Sioux-Tribe.aspx)
+  identify Ihanktonwan. The directory detail page returned an access challenge
+  and searches for Marty and the library name did not confirm a public site.
+- Use the [City of Tea](https://www.teasd.com/community/library) for SD0161.
+  It gives card fees in list fragments only. Preserve those rows in the snapshot
+  but leave card claims unknown until a sentence supports them. The Harrisburg
+  city page states an annual fee without supplying an amount. North Sioux
+  City's standing policy takes precedence over an expired September promotion.
+- Matched Piedmont Valley, North Sioux City, Hudson, Bison and Siouxland to
+  their own library pages. Harrisburg and Springfield have municipal sources
+  linked in their records. The Siouxland site wraps public text in a form
+  element. Extracting the static text recovered the card policy without
+  interacting with the form. Keep a single entry per source URL and day.
+- AR0010 in the Arkansas batch has two same-day TLS failures. Open its
+  coordinator review with zero qualifying later retries.
+
 ## 2027-01-01 · Vermont, New Hampshire and Rhode Island
 
 - Preserve the regional boundaries of Vermont HomeCard and New Hampshire's
