@@ -1,0 +1,811 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "District residents can obtain a free card with photo ID and proof of residence. A parent must accompany applicants under 18.",
+      "url": "https://www.frankfortlibrary.org/borrow/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "quote": "Residents of Frankfort Public Library District may obtain a free library card at the library’s circulation desk. Applicants must show a picture ID and proof of residency. Anyone under the age of 18 must be accompanied by a parent when applying for a card."
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Register for a digital card to access ebooks and online resources. Visit in person for a physical card.",
+      "url": "https://www.frankfortlibrary.org/borrow/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "quote": "New! Get Your Online Frankfort Library Card Register for your digital FPLD library card today to access eBooks & online resources. Please visit the Library to get your Frankfort Public Library District card. See requirements below."
+    }
+  },
+  "perks": [
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum Adventure Pass",
+      "details": "Get passes in person, first come, first served.",
+      "limits": "One per family per week. No reservations.",
+      "restrictions": "FPLD cardholders in good standing.",
+      "url": "https://www.frankfortlibrary.org/borrow/museum-passes/",
+      "date_read": "2027-01-01",
+      "quote": "FPLD has a limited number of Museum Adventure Passes available to its cardholders on a first come, first serve basis. 1 pass is available per week per family with cards in good standing. Museums include the Brookfield Zoo, Children’s Museum in Oak Lawn, and the Chicago Botanic Garden. Passes cannot be reserved and can only be checked out in person."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Explore More Illinois",
+      "details": "Get discounts at museums, performing arts centers and park districts.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/borrow/museum-passes/",
+      "date_read": "2027-01-01",
+      "quote": "Explore More Illinois is a cultural pass program that provides discounts at museums, visual and performing arts centers, park districts, and more around the state. Use it to find fun and educational places to go on a free afternoon or for a little getaway."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Hoopla",
+      "details": "Borrow digital books, audiobooks and comics instantly.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/borrow/digital-collection/",
+      "date_read": "2027-01-01",
+      "quote": "Hoopla is a groundbreaking digital media service that allows you to instantly borrow Movies, Music, Audiobooks, eBooks, Comics and TV shows to enjoy on your computer, tablet, or phone – and even your TV! With no waiting, titles can be streamed immediately, or downloaded to phones or tablets for offline enjoyment later. hoopla has over 500,000 titles to choose from, with more being added daily. Sponsored by the Friends of the Frankfort Library."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla streaming",
+      "details": "Stream films, television and music without waiting.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/borrow/digital-collection/",
+      "date_read": "2027-01-01",
+      "quote": "Hoopla is a groundbreaking digital media service that allows you to instantly borrow Movies, Music, Audiobooks, eBooks, Comics and TV shows to enjoy on your computer, tablet, or phone – and even your TV! With no waiting, titles can be streamed immediately, or downloaded to phones or tablets for offline enjoyment later. hoopla has over 500,000 titles to choose from, with more being added daily. Sponsored by the Friends of the Frankfort Library."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Inkie.org Library",
+      "details": "Access Illinois ebooks via BiblioBoard.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/borrow/digital-collection/",
+      "date_read": "2027-01-01",
+      "quote": "Inkie.org Library Exclusive content by Illinois authors, creators, and communities. Collections include the Indie Illinois e-book collection and the RAILS Community Collections multimedia anthologies. Access the Inkie.org Library through the Biblioboard app."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Read ebooks and listen to audiobooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/borrow/digital-collection/",
+      "date_read": "2027-01-01",
+      "quote": "Libby, by MediaOnDemand MediaOnDemand makes over 72,000 titles available to your mobile device, computer, or eReader. The collection includes eBooks, eAudiobooks and magazines."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby magazines",
+      "details": "Access digital magazines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/borrow/digital-collection/",
+      "date_read": "2027-01-01",
+      "quote": "Libby, by MediaOnDemand MediaOnDemand makes over 72,000 titles available to your mobile device, computer, or eReader. The collection includes eBooks, eAudiobooks and magazines."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Palace Project",
+      "details": "Borrow ebooks and audiobooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/borrow/digital-collection/",
+      "date_read": "2027-01-01",
+      "quote": "Browse thousands of ebooks and audiobooks in The Palace Project. Titles are provided by eRead Illinois, a cooperative program expanding access to digital titles for Illinois residents."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Stud finder",
+      "details": "Borrow from the Library of Things.",
+      "limits": "Most items circulate for two weeks without renewal.",
+      "restrictions": "FPLD cardholders only.",
+      "url": "https://www.frankfortlibrary.org/borrow/library-of-things/",
+      "date_read": "2027-01-01",
+      "quote": "The Frankfort Public Library District has a new collection of non-traditional circulating items. These include both our general collection and Youth Services Steam Kits. Doing a home improvement project and need a stud finder or laser level? Traveling and need a sound machine to sleep soundly? Now you can check one out from the Library!",
+      "additional_sources": [
+        {
+          "quote": "Most Library of Things items may be checked out for 2 weeks with no renewals from the Library’s Circulation Desk. Library of Things items are limited to FPLD cardholders only.",
+          "url": "https://www.frankfortlibrary.org/borrow/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Laser level",
+      "details": "Borrow from the Library of Things.",
+      "limits": "Most items circulate for two weeks without renewal.",
+      "restrictions": "FPLD cardholders only.",
+      "url": "https://www.frankfortlibrary.org/borrow/library-of-things/",
+      "date_read": "2027-01-01",
+      "quote": "The Frankfort Public Library District has a new collection of non-traditional circulating items. These include both our general collection and Youth Services Steam Kits. Doing a home improvement project and need a stud finder or laser level? Traveling and need a sound machine to sleep soundly? Now you can check one out from the Library!",
+      "additional_sources": [
+        {
+          "quote": "Most Library of Things items may be checked out for 2 weeks with no renewals from the Library’s Circulation Desk. Library of Things items are limited to FPLD cardholders only.",
+          "url": "https://www.frankfortlibrary.org/borrow/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Sound machine",
+      "details": "Borrow from the Library of Things.",
+      "limits": "Most items circulate for two weeks without renewal.",
+      "restrictions": "FPLD cardholders only.",
+      "url": "https://www.frankfortlibrary.org/borrow/library-of-things/",
+      "date_read": "2027-01-01",
+      "quote": "The Frankfort Public Library District has a new collection of non-traditional circulating items. These include both our general collection and Youth Services Steam Kits. Doing a home improvement project and need a stud finder or laser level? Traveling and need a sound machine to sleep soundly? Now you can check one out from the Library!",
+      "additional_sources": [
+        {
+          "quote": "Most Library of Things items may be checked out for 2 weeks with no renewals from the Library’s Circulation Desk. Library of Things items are limited to FPLD cardholders only.",
+          "url": "https://www.frankfortlibrary.org/borrow/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Youth Services STEAM kits",
+      "details": "Borrow from the Library of Things.",
+      "limits": "Most items circulate for two weeks without renewal.",
+      "restrictions": "FPLD cardholders only.",
+      "url": "https://www.frankfortlibrary.org/borrow/library-of-things/",
+      "date_read": "2027-01-01",
+      "quote": "The Frankfort Public Library District has a new collection of non-traditional circulating items. These include both our general collection and Youth Services Steam Kits. Doing a home improvement project and need a stud finder or laser level? Traveling and need a sound machine to sleep soundly? Now you can check one out from the Library!",
+      "additional_sources": [
+        {
+          "quote": "Most Library of Things items may be checked out for 2 weeks with no renewals from the Library’s Circulation Desk. Library of Things items are limited to FPLD cardholders only.",
+          "url": "https://www.frankfortlibrary.org/borrow/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Memory Care Kits",
+      "details": "Borrow from the Library of Things.",
+      "limits": "Most items circulate for two weeks without renewal.",
+      "restrictions": "FPLD cardholders only.",
+      "url": "https://www.frankfortlibrary.org/borrow/library-of-things/",
+      "date_read": "2027-01-01",
+      "quote": "In the Library of Things collection we also have Memory Care Kits to promote memory for Alzheimers or Dementia patients and their caregivers. These include puzzles, games, fidgets, music players, CDS, picture books, mazes, aquapaint, and caregiver books.",
+      "additional_sources": [
+        {
+          "quote": "Most Library of Things items may be checked out for 2 weeks with no renewals from the Library’s Circulation Desk. Library of Things items are limited to FPLD cardholders only.",
+          "url": "https://www.frankfortlibrary.org/borrow/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Academic Search Complete",
+      "details": "Search full-text academic journals.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Academic Search Complete Providing access to 5,740 active full-text journals, Academic Search Complete is a multidisciplinary database supporting high-level research in the key areas of academic study."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "AGRICOLA",
+      "details": "Find agricultural literature.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "AGRICOLA From the National Agricultural Library. Contains citations about all aspects of agriculture and related fields. Includes: journal articles, monographs, proceedings, theses, patents, translations, audiovisual materials, computer software, and technical reports."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Alt HealthWatch",
+      "details": "Research complementary health topics.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Alt HealthWatch Provides information on complementary, holistic, and integrated approaches to healthcare and wellness. Sources include journals (some peer-reviewed) and reports."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Biography Reference eBook Collection",
+      "details": "Read biographies.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Biography Reference eBook Collection A companion to the Biography Reference Source database, this encompasses a rich selection of biographic titles, covering popular and important figures in business, film, history, music, politics, sports and more."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Book Collection: Nonfiction",
+      "details": "Find nonfiction titles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Book Collection: Nonfiction Designed for public libraries, thousands of books cover core subject areas as well as information on careers, health, sports, adventure, technology, life skills and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Health Ultimate",
+      "details": "Research consumer health.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Consumer Health Ultimate Consumer Health Ultimate provides the latest, most accurate, reliable and easy-to-understand health and wellness content on topics ranging from mental health to public health to holistic medicine. The database offers expanded collections of e-books and videos covering exercise, nutrition, communicable diseases, child and teen health, and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports",
+      "details": "Compare products using reviews.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Consumer Reports Get expert, unbiased advice and reviews on consumer products. Get information on 3,000 electronics, appliances, home & garden, baby gear, and food products including over 80 cars, trucks, SUVs and minivans each year. Find out which products are the best buys and the worst performers."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Creativebug",
+      "details": "Watch arts and crafts tutorials.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Creativebug Creativebug offers art and craft video tutorials taught by recognized design experts and artists. Enjoy award-winning, high-quality instructional videos on drawing, painting, sewing, knitting, crochet, quilting, jewelry making, baking, crafts for kids, and more. New classes added daily. Creativebug delivers expert instruction and inspiration straight to your favorite device so you can learn at your own pace – anytime and anywhere."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "EBSCO eBooks 6-8 Subscription Collection",
+      "details": "Read school ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "EBSCO eBooks 6-8 Subscription Collection This e-book collection supports a quality learning experience for K-8 students across all subject areas taught in elementary and middle schools."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "EBSCO eBooks Business Subscription Collection",
+      "details": "Read business ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "EBSCO eBooks Business Subscription Collection Equip students and faculty with access to thousands of e-books dedicated to the study of business."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "EBSCO eBooks Cricket Media Subscription Collection",
+      "details": "Access digital literacy materials for younger readers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "EBSCO eBooks Cricket Media Subscription Collection Build strong literacy skills in students from pre-K to 8th grade by offering digital access to award-winning, short-form fiction and nonfiction titles."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "EBSCO eBooks Diversity & Ethnic Studies Subscription Collection",
+      "details": "Read ebooks about diversity and ethnic studies.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "EBSCO eBooks Diversity & Ethnic Studies Subscription Collection This groundbreaking collection includes over 6,000 high-quality e-books on the topic of diversity, equity, and inclusion."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "EBSCO eBooks High School Subscription Collection",
+      "details": "Access high school ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "EBSCO eBooks High School Subscription Collection Give students, educators, and administrators on-the-go access to popular e-books. This robust collection includes a selection of classic literary works, important historical documents, and general reference materials."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "EBSCO eBooks K-5 Subscription Collection",
+      "details": "Find elementary school ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "EBSCO eBooks K-5 Subscription Collection This e-book collection supports a quality learning experience for K-8 students across all subject areas taught in elementary and middle schools."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Educate Station",
+      "details": "Access a pre-K through fifth-grade curriculum.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Educate Station Educate Station has a full curriculum for grades Pre-K through Fifth Grade, presented in a recommended learning sequence of printable worksheet packets that simulates a full school year."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ethnic Diversity Source",
+      "details": "Research ethnic groups in America.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Ethnic Diversity Source This full-text database is a dedicated resource covering the culture, traditions, social treatment and lived experiences of diƯerent ethnic groups in America."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora for Elementary Schools",
+      "details": "Research elementary school subjects.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Explora for Elementary Schools Get results for elementary school research on nearly all school subjects. Features full-text articles from more than 70 popular magazines. Lexile reading levels are included for all articles."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora Public Libraries",
+      "details": "Explore topics for general research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Explora Public Libraries Simple search, easy topic overviews, and a mobile-friendly interface. Read about current topics, and get results from all of our EBSCO databases in one search."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "FamilySearch",
+      "details": "Search family history with expanded access inside the library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "FamilySearch Frankfort Public Library is now a LDS affiliate library. It's always free to search familysearch.org, but you get access to 30% more content while searching from inside the library."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Frankfort Area Obituary Index",
+      "details": "Search local obituary records.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Frankfort Area Obituary Index An index maintained by the Library and the Frankfort Area Historical Society. Data entry began in June of 2013. The index is anticipated to hold approximately 7,000 obituaries from various earlier newspaper publications from the surrounding area."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Gale Presents: Udemy",
+      "details": "Study business, technology and design.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Gale Presents: Udemy Learn and improve skills across business, tech, design, and more. Includes 10,000+ on-demand video courses in multiple languages. In addition to your FPLD library card, patrons will need to set up an account using your email to access Udemy."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Source: Consumer Edition",
+      "details": "Research fitness, nutrition and other health topics.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Health Source: Consumer Edition Subjects include fitness, nutrition, diabetes, aging, women's health, children's health, and more. Information comes from magazines, books, Clinical Reference System reports, and pamphlets."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Source: Nursing/Academic Edition",
+      "details": "Access academic health information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Health Source: Nursing/Academic Edition Provides researchers, allied health professionals, nurses, and medical educators access to scholarly journals on many medical disciplines. Provides indexing, abstracts, and full text for hundreds of nursing and allied health journals, many of which are peer reviewed."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "History Reference eBook Subscription",
+      "details": "Read historical reference ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "History Reference eBook Subscription A companion to the History Reference Source database, this contains a rich selection of historical titles, covering global topics from the ancient world through today."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "History Reference Ultimate",
+      "details": "Research history from ancient to modern times.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "History Reference Ultimate Covering ancient to modern times, History Reference Ultimate is a versatile research database for students, teachers and history buffs. It offers a rich collection of full-text magazines, journals, e-books, primary source documents and videos to enhance teaching and learning about topics in U.S. and world history, human geography, sociology, economics and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Hobbies & Crafts Source",
+      "details": "Research crafts and hobbies.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Hobbies & Crafts Source Subject areas include arts & crafts; games & electronics; models; needlework; outdoors & nature; and scrapbooking & paper craft."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Home Improvement Source",
+      "details": "Find maintenance and remodeling information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Home Improvement Source Includes maintenance, remodeling, electrical work, plumbing, wood projects, outdoor improvements, decorating, home & garden, etc. Includes more than 130 reference books."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Library",
+      "details": "Practice computer and career skills.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "LearningExpress Library Includes a Computer Skills Center, Job and Career Accelerator Center and multiple resources for students including PrepSTEP for college and high school students. Tools include: practice tests, interactive tutorials, e-books, articles, and flashcards."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "LGBTQ+ Source",
+      "details": "Research LGBTQ+ studies.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "LGBTQ+ Source LGBTQ+ Source is the definitive database for LGBTQ+ studies. It provides scholarly and popular LGBTQ+ publications in full text, plus historically important primary sources, including monographs, magazines, newspapers, and videos. It also includes a specialized LGBTQ+ thesaurus containing thousands of terms."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Literary Reference eBook Subscription",
+      "details": "Read literary reference ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Literary Reference eBook Subscription Contains a broad range of literary-related subjects with selections including literary criticism, study guides, and classics such as Emma, Dracula, and Frankenstein."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Literary Reference Ultimate",
+      "details": "Research English language arts.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Literary Reference Ultimate Literary Reference Ultimate is the all-in-one database for English Language Arts. It includes an extensive full-text collection of popular literary magazines, journals, videos, e-books and literary works — including poems, short fiction and critical analyses — as well as resources for film studies, journalism and theater studies."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "MAS Reference eBook Subscription",
+      "details": "Read general reference ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "MAS Reference eBook Subscription This encompasses a rich selection of titles covering a broad range of general reference subjects, including biography, careers, language arts, literature, government, math, science, current events, and social-emotional health."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MasterFILE Complete",
+      "details": "Access magazines and reference books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "MasterFILE Complete Broad collection of popular full-text magazines and reference books. Magazines include People, Better Homes and Gardens, TIME, and Newsweek. Covers subjects including business, health, education, fitness, sports and leisure, personal finance, general science, multicultural issues, DIY, and fashion. Also includes photos, maps, and flags."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MasterFILE Reference eBook Collection",
+      "details": "Research general topics.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "MasterFILE Reference eBook Collection Contains reference books covering a broad range of general reference subjects, including biography, history, architecture, literature, cooking, health and wellness, science, self-help, religion, current events, sports, travel and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Middle Search Plus",
+      "details": "Find middle school reference materials.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Middle Search Plus Magazines and reference books for middle school students. Includes thousands of biographies and primary source documents. Subjects include history, current events, science, sports, and biographies. Also includes photos, maps, and flags."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newspaper Source Plus",
+      "details": "Search newspapers and newswires.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Newspaper Source Plus Includes millions of articles from newspapers, newswires, and news magazines. Offers television and radio transcripts and ongoing daily updates from popular news sources. Newspapers include St. Louis Post-Dispatch, The Washington Post, USA Today, and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "details": "Find fiction and nonfiction reading suggestions.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "NoveList Plus Contains information on over 260,000 fiction and readable nonfiction titles. Features lists of award-winning books, book discussion guides, Read-a-Like recommendations, and complete series information. Also includes reader ratings and reviews. Create your own reading wish list."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus K-8",
+      "details": "Find books by age, awards and subject.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "NoveList Plus K-8 Find just the right book by subject, age, awards won, books made into movies, and much more. Read reviews and learn about the author. Create your own reading wish list. Includes tools for teachers such as Lexile levels and Common Core standards."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Points of View Reference Source",
+      "details": "Compare perspectives on current issues.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Points of View Reference Source Presents multiple sides of over 500 issues. Helps students assess and develop persuasive arguments and essays, better understand controversial issues, and develop analytical thinking skills."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "ProCitizen",
+      "details": "Study for the naturalization test.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "ProCitizen To become a naturalized U.S. citizen, you must take the naturalization test. This course will help you prepare for the civics, reading, and writing portions of the test. Using your computer or mobile device, enjoy free access to a series of 100 informative videos, plus practice exercises and quizzes, which will help you learn everything you need to know to successfully pass the naturalization test."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Pronunciator",
+      "details": "Learn languages with self-directed lessons.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Pronunciator Pronunciator is a fun way to learn any of 315 languages with self-directed lessons, live teachers, movies, music, and more. Pronunciator offers Personalized Language Courses; this innovative new approach lets you customize your learning experience based on your interests, your occupation (any of 60!), your learning goals, age, available time, and more. Each custom course features a PDF study guide and even personalized audio lessons."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Psychology and Behavioral Sciences Collection",
+      "details": "Research psychology and behavioral science.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Psychology and Behavioral Sciences Collection Covers a broad range of subjects in the fields of psychology, behavioral sciences, and related disciplines. For psychologists, counselors, researchers, and students."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Reference Solutions",
+      "details": "Search business and residential data.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Reference Solutions Find industry and residential information for 14 million U.S. businesses and 205 million residents. Contains verified data and is updated monthly."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Science Reference eBook Subscription",
+      "details": "Read science reference ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Science Reference eBook Subscription This encompasses a rich selection of titles covering science, technology, engineering, and mathematics."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Science Reference Source",
+      "details": "Search full-text science periodicals and reference works.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Science Reference Source Provides full text for hundreds of science magazines, journals, reference books and high-quality videos. The database also contains science experiments, curriculum-aligned lesson plans, and a vast image collection."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Science Reference Ultimate",
+      "details": "Research science topics.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Science Reference Ultimate A high-quality science reference tool from EBSCO that covers biology, chemistry, physics, the life sciences and more. This valuable resource contains reliable magazine articles, reference books, lesson plans, science experiments, images, videos and more. It provides a safe, trustworthy environment for you to look up facts and information to help you write research papers, complete class projects or simply satisfy your love of learning."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Small Business Source",
+      "details": "Find guidance on starting and operating businesses.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Small Business Source Covers all aspects of starting and operating a business. Includes information on accounting, human resources, management, marketing, tax, and more. State-specific information included."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "WorldCat",
+      "details": "Request materials outside SWAN.",
+      "limits": "Free in Illinois for FPLD cardholders. $5 out-of-state shipping.",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "WorldCat Find and request library items from outside of SWAN. In-state materials can be requested by FPLD cardholders for free. Out-of-state materials have a $5 charge to cover shipping. If you need help requesting an item, call (815) 534-6173"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Chicago Tribune",
+      "details": "Read the digital newspaper.",
+      "limits": "72 hours with a login or 24 hours anonymously.",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "quote": "Chicago Tribune (Digital Newspaper) Full, unlimited access to the Chicago Tribune digital newspaper. Create a login for 72 hour access or browse anonymously for 24 hour access. When the access runs out, you will need to use this link to renew access."
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Mobile hotspots",
+      "details": "Borrow a hotspot for home use.",
+      "limits": "No renewals. $1 per day overdue.",
+      "restrictions": "FPLD cardholders.",
+      "url": "https://www.frankfortlibrary.org/borrow/borrow-renew-request/",
+      "date_read": "2027-01-01",
+      "quote": "FPLD Cardholders can checkout Mobile Hotspots for home use. For more information, call the Circulation Desk at (815) 469-2423.",
+      "additional_sources": [
+        {
+          "quote": "Two renewals are allowed for all items except for Magazines, Playaway Launchpads/Playviews, Videogames, Library of Things Items, and items on hold for other Frankfort Library Patrons. Hotspots, videogames, magazines, and Library of Things items do not renew. Renewals on interlibrary loan items are up to the discretion of the lending library. Please note that Videogames, Playaway Launchpads/Playviews, and Mobile Hotspots have a $1.00 per day overdue fine.",
+          "url": "https://www.frankfortlibrary.org/borrow/borrow-renew-request/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "details": "Renew eligible items up to twice.",
+      "limits": "Exclusions apply. Interlibrary loan renewals depend on the lending library.",
+      "restrictions": "unknown",
+      "url": "https://www.frankfortlibrary.org/borrow/borrow-renew-request/",
+      "date_read": "2027-01-01",
+      "quote": "Two renewals are allowed for all items except for Magazines, Playaway Launchpads/Playviews, Videogames, Library of Things Items, and items on hold for other Frankfort Library Patrons. Hotspots, videogames, magazines, and Library of Things items do not renew. Renewals on interlibrary loan items are up to the discretion of the lending library."
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Brother sewing machines",
+      "details": "Use sewing machines with quilting and walking feet.",
+      "limits": "By appointment, subject to availability. Appointments temporarily closed December 18–January 3.",
+      "restrictions": "FPLD cardholders.",
+      "url": "https://www.frankfortlibrary.org/service/the-lab/",
+      "date_read": "2027-01-01",
+      "quote": "We have four Brother sewing machines with a variety of accessories, including a walking foot and a quilting foot.",
+      "additional_sources": [
+        {
+          "quote": "The Frankfort Public Library District (FPLD) houses a Lab space with crafting equipment that is used for library programs and patron projects. FPLD cardholders who wish to use the Lab equipment may request an appointment using the form below.",
+          "url": "https://www.frankfortlibrary.org/service/the-lab/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Only Frankfort Public Library District cardholders may submit requests to use the Lab.",
+          "url": "https://www.frankfortlibrary.org/service/the-lab/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Appointments will be scheduled based on the availability of staff and equipment.",
+          "url": "https://www.frankfortlibrary.org/service/the-lab/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Lab Appointments are temporarily closed (12/18-1/3).",
+          "url": "https://www.frankfortlibrary.org/service/the-lab/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Silhouette Cameo 5",
+      "details": "Cut digital designs from vinyl or cardstock.",
+      "limits": "By appointment, subject to availability. Appointments temporarily closed December 18–January 3.",
+      "restrictions": "FPLD cardholders.",
+      "url": "https://www.frankfortlibrary.org/service/the-lab/",
+      "date_read": "2027-01-01",
+      "quote": "We have two Silhouette Cameo 5 cutting machines that can be used to cut digitally created designs from a variety of materials including vinyl and cardstock. You can download the Basic Silhouette design software at Silhouette Studio.",
+      "additional_sources": [
+        {
+          "quote": "The Frankfort Public Library District (FPLD) houses a Lab space with crafting equipment that is used for library programs and patron projects. FPLD cardholders who wish to use the Lab equipment may request an appointment using the form below.",
+          "url": "https://www.frankfortlibrary.org/service/the-lab/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Only Frankfort Public Library District cardholders may submit requests to use the Lab.",
+          "url": "https://www.frankfortlibrary.org/service/the-lab/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Appointments will be scheduled based on the availability of staff and equipment.",
+          "url": "https://www.frankfortlibrary.org/service/the-lab/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Lab Appointments are temporarily closed (12/18-1/3).",
+          "url": "https://www.frankfortlibrary.org/service/the-lab/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.frankfortlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.frankfortlibrary.org/borrow/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.frankfortlibrary.org/borrow/museum-passes/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.frankfortlibrary.org/borrow/digital-collection/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.frankfortlibrary.org/borrow/library-of-things/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.frankfortlibrary.org/learning/library-databases-a-z/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.frankfortlibrary.org/borrow/borrow-renew-request/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.frankfortlibrary.org/service/the-lab/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}

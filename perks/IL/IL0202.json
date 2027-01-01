@@ -1,0 +1,897 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "District residents qualify. Adult cards do not expire.",
+      "url": "https://gpld.org/get-a-library-card",
+      "date_read": "2027-01-01",
+      "quote": "Residents of Geneva Public Library District are entitled to a library card. Adult library cards have no expiration date. To see what Library District you are a part of, search your address using the Illinois Public Library Service Area Populations map."
+    },
+    "non_residents": {
+      "details": "Nonresident property owners may apply with photo ID, a current property tax bill and signatures of all owners. Nonresidents in the Geneva Public School District may obtain a card for a fee.",
+      "url": "https://gpld.org/get-a-library-card",
+      "date_read": "2027-01-01",
+      "quote": "Property owners who do not reside within the Library District may apply for a card with photo ID and a current property tax bill. All property owners must sign the application. You can receive an application from the Lobby Desk on the first floor. Geneva Business Owners A business card may be issued to any business, non-profit organization, or governmental agency located within the Geneva Public Library District. Geneva business owners, or employees authorized by the Geneva business owner, who lease a commercial property can apply for a Geneva Public Library District card by bringing in a photo ID and one of the following to the Lobby Desk on the first floor: • Current business lease • Current business utility bill • Business checkbook The card is good for one year from the issue date. Non-Residents Non-residents of the Library District who live within the Geneva Public School District can obtain a card for a determined fee."
+    },
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Online applications available for adults and via parent or guardian for minors. In-person verification may be needed.",
+      "url": "https://gpld.org/get-a-library-card",
+      "date_read": "2027-01-01",
+      "quote": "Residents of Geneva Public Library District are entitled to a library card. Adult library cards have no expiration date. To see what Library District you are a part of, search your address using the Illinois Public Library Service Area Populations map. To apply online, simply fill out our online application form. If you would prefer to apply in person, or cannot be verified via our online service, feel free to stop by the Lobby desk with a photo ID and one piece of identification that verifies your identity and residence. We accept the following documents containing your name and address as verification: • Driver's license (if the address on the license is current this is all you need) • Current utility bill • Current property bill • Printed check or current bank statement • Real estate papers or lease We highly recommend that all family members get their own cards. This will give you easier access to eResources, programs, and materials, plus it ensures you get your fair share of services that are limited to one per card. When you sign up, you can choose to link family members’ cards, which allows members of your family to pick up holds and check out items for one another. Minor Residents (Ages 0-17) Anyone under 18 years of age can apply for a Library card. A parent or legal guardian may apply online on behalf of their child via our online application form. If you'd prefer to apply in person, or if the parent/guardian's identity can't be verified via our online service, simply stop by the Lobby desk on the first floor of the library. The parent/guardian must be present at the time of application and must provide an acceptable form of ID as detailed in our Adult Residents section. Minor resident library cards expire on the minor’s 18th birthday."
+    }
+  },
+  "perks": [
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum Adventure Pass",
+      "details": "Check out attraction passes at the Kids Landing desk.",
+      "limits": "One per family every seven days, first come, first served.",
+      "restrictions": "GPLD library card required.",
+      "url": "https://gpld.org/museum-pass-programs",
+      "date_read": "2027-01-01",
+      "quote": "Stop by the Kids Landing Desk on the first floor to check out a Museum Adventure Pass using your GPLD library card. • Libraries have a limited number of passes for each participating organization, and are available on a first-come, first-served basis. Passes cannot be reserved or checked out online or on the phone. •One Museum Adventure Pass may be checked out per family, per loan period. The loan period is seven days, and will expire after the date printed on the pass. • Admission offers vary per museum. Check out the complete list of program guidelines at the Museum Adventure Program website or give us a call for more information!",
+      "additional_sources": [
+        {
+          "quote": "You can use your library card to receive admission or a special discount at participating Chicago area cultural destinations, including museums, zoos, aquariums, gardens, historical societies, park districts and more. Admission offers vary per museum. Check out the complete list of program guidelines at the Museum Adventure Program website or give us a call for more information!",
+          "url": "https://gpld.org/museum-pass-programs",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Explore More Illinois",
+      "details": "Obtain free or discounted cultural attraction tickets online.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/museum-pass-programs",
+      "date_read": "2027-01-01",
+      "quote": "Explore More Illinois is a free service that provides instant online access to free and discounted tickets to museums, science centers, sporting events, zoos, park districts, theatres, and other fun and local cultural venues."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Borrow digital books, comics and audiobooks.",
+      "limits": "Seven, 14 or 21 days.",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/elibrary",
+      "date_read": "2027-01-01",
+      "quote": "Visit Libby provided by OverDrive, and log in with your library card to check out eBooks and eMagazines. You can choose to borrow eBook, eComics, and eMagazines via Libby for 7, 14, or 21 days.",
+      "additional_sources": [
+        {
+          "quote": "Visit Libby provided by OverDrive, and log in with your library card to check out eAudiobooks. You can choose to borrow eAudiobooks via Libby for 7, 14, or 21 days.",
+          "url": "https://gpld.org/elibrary",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby magazines",
+      "details": "Read digital magazines.",
+      "limits": "Seven, 14 or 21 days.",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/elibrary",
+      "date_read": "2027-01-01",
+      "quote": "Visit Libby provided by OverDrive, and log in with your library card to check out eBooks and eMagazines. You can choose to borrow eBook, eComics, and eMagazines via Libby for 7, 14, or 21 days."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Hoopla",
+      "details": "Borrow digital books, comics and audiobooks.",
+      "limits": "Seven titles monthly across formats. Loans last 21 days.",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/elibrary",
+      "date_read": "2027-01-01",
+      "quote": "Sign up for Hoopla and borrow up to 7 titles per month. You can borrow eBooks & eComics via Hoopla for 21 days.",
+      "additional_sources": [
+        {
+          "quote": "Sign up for Hoopla and borrow up to 7 titles per month. You can borrow eAudiobooks via Hoopla for 21 days.",
+          "url": "https://gpld.org/elibrary",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla streaming",
+      "details": "Stream music and movies.",
+      "limits": "Seven titles monthly across formats. Seven-day loans.",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/elibrary",
+      "date_read": "2027-01-01",
+      "quote": "Listen to music on your tablet, smartphone, or computer. Sign up for Hoopla and borrow up to 7 items per month. You can stream music that you borrow via Hoopla for 7 days.",
+      "additional_sources": [
+        {
+          "quote": "Watch streaming video at home or on the go. Sign up for Hoopla and borrow up to 7 items per month. You can stream movies that you borrow via Hoopla for 7 days.",
+          "url": "https://gpld.org/elibrary",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "details": "Stream movies and television.",
+      "limits": "Up to ten movies per month. Three-day loans.",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/elibrary",
+      "date_read": "2027-01-01",
+      "quote": "Sign up for Kanopy and watch up to 10 movies per month. You can borrow movies and tv shows via Kanopy for 3 days."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Puzzles",
+      "details": "Borrow from open browsing shelves.",
+      "limits": "Three weeks with two possible renewals. Pick up and return at GPLD.",
+      "restrictions": "All patrons can borrow. Holds limited to GPLD cardholders.",
+      "url": "https://gpld.org/library-of-things",
+      "date_read": "2027-01-01",
+      "quote": "Library of Things items on our browsing shelves, such as our puzzles and board games, are available for all patrons to check out. Items in our locked storage may only be checked out of the library by GPLD cardholders. All Library of Things items may only be placed on hold by GPLD cardholders, and can only be picked up/returned at GPLD. All Library of Things items check out for 3 weeks, with the possibility of 2 renewals."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Board games",
+      "details": "Borrow from open browsing shelves.",
+      "limits": "Three weeks with two possible renewals. Pick up and return at GPLD.",
+      "restrictions": "All patrons can borrow. Holds limited to GPLD cardholders.",
+      "url": "https://gpld.org/library-of-things",
+      "date_read": "2027-01-01",
+      "quote": "Library of Things items on our browsing shelves, such as our puzzles and board games, are available for all patrons to check out. Items in our locked storage may only be checked out of the library by GPLD cardholders. All Library of Things items may only be placed on hold by GPLD cardholders, and can only be picked up/returned at GPLD. All Library of Things items check out for 3 weeks, with the possibility of 2 renewals."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Library of Things purchase suggestions",
+      "details": "Suggest a purchase and receive a hold if the library buys it.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/library-of-things",
+      "date_read": "2027-01-01",
+      "quote": "You may suggest an item to be purchased and added to our Library of Things collection. If we purchase your requested item, a hold will be placed on it for you."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Access Science",
+      "details": "Explore science reference articles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Access Science AccessScience is an authoritative and dynamic online resource that contains incisively written, high-quality educational material covering all major scientific disciplines. An acclaimed gateway to scientific knowledge, AccessScience is continually expanding the ways it can demonstrate and explain core, trustworthy scientific information that inspires and guides users to deeper knowledge."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Agricola",
+      "details": "Find agricultural citations.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Agricola Containing bibliographic records from the U.S. Department of Agriculture's National Agricultural Library, AGRICOLA provides millions of citations relating to the field of agriculture. Citations are comprised of journal articles, book chapters, theses, patents, software, audiovisual materials and technical reports to support agricultural research."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Alt HealthWatch",
+      "details": "Research alternative health topics.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Alt HealthWatch Alt Healthwatch is a full-text alternative health research database focused on complementary, holistic and integrated approaches to health care and wellness. It offers the latest information about the evolving practice of holistic medicine and therapies."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "AtoZdatabases",
+      "details": "Research people and businesses.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "AtoZdatabases Search for people and businesses, conduct market research and discover business opportunities."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Auto Repair Source",
+      "details": "Look up auto service and repair information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Auto Repair Source Powered by the automotive experts at MOTOR, Auto Repair Source provides service and repair information for thousands of domestic and imported vehicles. All content comes from the Original Equipment Manufacturers (OEM) and includes step-by-step repair information, diagrams, maintenance schedules, parts and labor estimates, service bulletins and recalls."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Biography Reference Ultimate",
+      "details": "Read biographical profiles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Biography Reference Ultimate This biographical database offers the in-depth profiles from Current Biography and World Authors, the periodical coverage of Biography Index and the specialist content of Junior Authors & Illustrators. It provides full-text articles, images and abstracts from today’s leading magazines and journals."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Book Collection: Nonfiction",
+      "details": "Search nonfiction books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Book Collection: Nonfiction Book Collection: Nonfiction is a cross-curricular database providing abstracts and searchable full text for thousands of popular nonfiction books. Designed for public libraries, it covers core subject areas as well as information on careers, health, sports, adventure, technology, life skills and more."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "BookFlix",
+      "details": "Pair video stories and nonfiction ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "BookFlix BookFlix pairs classic fictional video storybooks from Weston Woods with nonfiction eBooks from Scholastic."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business Source Complete",
+      "details": "Search business journals.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Business Source Complete Business Source Complete features full text and searchable cited references for top journals covering a variety of business disciplines."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Chicago Community Coverage",
+      "details": "Explore local news.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Chicago Community Coverage Explore and stay informed on local topics, people and events in areas such as business, health, education, jobs and careers, political and social issues and more. Features a wide variety of credible, vetted news sources spanning the Chicago area including the Chicago Sun-Times, Daily Herald and Kane County Chronicle. Available remotely 24/7 on any device."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Chicago Daily News Historical Archive",
+      "details": "Research Geneva history in historical newspapers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Chicago Daily News Historical Archive Research Geneva history through the Chicago Daily News Historical Archive Collection with coverage from 1875-1978. Primary source information to examine events, issues and daily life in the context of the historical period, featuring archived full newspaper pages. Available remotely 24/7 on any device."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Chicago Sun-Times",
+      "details": "Read Chicago news coverage.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Chicago Sun-Times Explore Chicago history through local news, events and people with the Chicago Sun-Times Collection. Search current and archived issues with full-color newspaper pages, full-text articles and content only published online. Available remotely 24/7 on any device."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Health Complete",
+      "details": "Research consumer health.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Consumer Health Complete Consumer Health Complete supports the information needs of patients and fosters an overall understanding of health-related topics. This resource provides content covering all key areas of health and wellness, from mainstream medicine to the many perspectives of complementary and holistic medicine."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Creativebug",
+      "details": "Watch arts and crafts classes.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Creativebug View thousands of award-winning art & craft video classes taught by recognized design experts and artists."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Daily Herald",
+      "details": "Explore suburban news archives.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Daily Herald Explore Arlington Heights and suburban area history through local news, events and people with the Daily Herald Collection. Search current and archived issues with full-color newspaper pages, full-text articles and content only published online. Available remotely 24/7 on any device."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eBook Diversity & Ethnic Studies Collection",
+      "details": "Read ebooks on diversity and ethnic studies.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "eBook Diversity & Ethnic Studies Collection This groundbreaking collection includes thousands of high-quality e-books assessed by EBSCO Collection Development Librarians on the topic of diversity, equity, and inclusion."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eBook High School Collection",
+      "details": "Read high school ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "eBook High School Collection This robust collection includes a selection of classic literary works, important historical documents and general reference materials."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eBook Public Library Collection",
+      "details": "Read ebooks for younger readers and adults.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "eBook Public Library Collection This general reference e-book collection features titles for both adults and juveniles, as well as best-selling and recommended titles from leading publishers."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eBooks 6 - 8 Collection",
+      "details": "Access middle school ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "eBooks 6 - 8 Collection This multidisciplinary subscription collection offers unlimited user access to thousands of juvenile fiction and non-fiction e-books. These e-books support a quality learning experience for students in grades 6-8, across a wide range of academic subjects."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eBooks Business Subscription Collection",
+      "details": "Read ebooks on business topics.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "eBooks Business Subscription Collection From conducting business research to helping students understand general business concepts, this collection offers the in-demand titles your library needs."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eBooks Cricket Media Collection",
+      "details": "Access digital books for young readers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "eBooks Cricket Media Collection This unique e-book collection explores a wide range of subjects to help young readers from pre-K to 8th grade explore and expand their worlds."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eBooks K - 5 Collection",
+      "details": "Explore elementary school ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "eBooks K - 5 Collection This multidisciplinary subscription collection offers unlimited user access to thousands of juvenile fiction and non-fiction e-books. These e-books support a quality learning experience for K-5 students across a wide range of academic subjects."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Educate Station",
+      "details": "Use weekly and monthly lesson plans.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Educate Station Educate Station offers weekly and monthly lesson plans for teachers and home school parents of students in per-kindergarten through 5th grade."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Education Resources Information Center (ERIC)",
+      "details": "Find education research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Education Resources Information Center (ERIC) ERIC (Education Resources Information Center) is an authoritative database of indexed and full-text education literature and resources. Sponsored by the Institute of Education Sciences of the U.S. Department of Education, it is an essential tool for education researchers of all kinds."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ethnic Diversity Source",
+      "details": "Research ethnic groups and cultural history.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Ethnic Diversity Source This full-text database is a dedicated resource covering the culture, traditions, social treatment and lived experiences of different ethnic groups in America. It provides full text from a growing list of sources including peer-reviewed journals, magazines, newspapers, e-books, biographies and primary source documents."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ferguson's Career Guidance Center",
+      "details": "Research occupations and internships.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Ferguson's Career Guidance Center Ferguson's Career Guidance Center provides information on jobs, industry overviews, internships and scholarships."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Fiero Code",
+      "details": "Learn to code online.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Fiero Code Fiero Code is a comprehensive online platform designed to teach coding from the ground up. With a curriculum that spans HTML, CSS, JavaScript, Python, SQL, and block-based coding with Scratch, it's geared towards turning beginners into proficient coders."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "FirstSearch",
+      "details": "Search general and specialist research collections.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "FirstSearch OCLC's FirstSearch provides online access to an extensive collection of general and specialized databases covering a wide range of subject areas. Features links to abstracts, articles, indexes, reviews, and full text of works such as dissertations, journals, reports, and conference proceedings and papers."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Presents: National Geographic Magazine 1888-1994",
+      "details": "Explore National Geographic resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Gale Presents: National Geographic Magazine 1888-1994 National Geographic Virtual Library brings the National Geographic Society to the library in a cross-searchable platform that fits the way today's students and patrons conduct their research."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Gale Presents: Udemy",
+      "details": "Take online courses.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Gale Presents: Udemy Gale Presents: Udemy offers more than 10,000 high-quality, on-demand video courses taught by world-class instructors across 75 categories for upskilling in the areas of business, technology, and design."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Source: Consumer Edition",
+      "details": "Find consumer health information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Health Source: Consumer Edition This rich collection of consumer health information provides access to full-text consumer health magazines. It also includes searchable full text for current health pamphlets."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Source: Nursing/Academic Edition",
+      "details": "Research nursing and academic health topics.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Health Source: Nursing/Academic Edition Health Source: Nursing/Academic Edition is a trusted full-text database covering nursing and allied health topics, including pediatric nursing, critical care, mental health, nursing management, medical law and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "HeritageQuest Online",
+      "details": "Explore family history.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "HeritageQuest Online Discover the amazing history of you with HeritageQuest Online. With more than 4.4 billion records, it delivers an essential collection of genealogical and historical sources—with coverage dating back to the 1700s—that can help people find their ancestors and discover a place’s past."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Hobbies & Crafts Source",
+      "details": "Read instructions for hobbies and crafts.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Hobbies & Crafts Source Hobbies & Crafts Source is a DIY database of leading full-text hobby and craft magazines, hobby profiles, recipes and videos to inspire creativity and nurture extra-curricular interests."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Home Improvement Source",
+      "details": "Find home improvement information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Home Improvement Source Through a collection of comprehensive full-text content, this database provides detailed, user-friendly “how-to” information covering a variety of do-it-yourself home improvement and repair projects."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "JobNow!",
+      "details": "Get live job coaching and resume assistance.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "JobNow! Provides live job coaching, resume assistance, practice interviews and more to job seekers."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Library",
+      "details": "Prepare for tests and practice skills.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "LearningExpress Library LearningExpress Library is an easy-to-use online test prep resource that helps people improve their core academic skills, earn a high school equivalency, prepare for college, join the military, obtain occupational certification, change careers, become a U.S. citizen and much more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Legal Information Source",
+      "details": "Find legal reference materials.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Legal Information Source Legal Information Source is an online database designed to assist the general public in legal matters of all kinds. It includes exclusive full text for many top consumer legal reference books, as well as thousands of legal forms."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "LGBTQ+ Source",
+      "details": "Research LGBTQ+ issues.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "LGBTQ+ Source LGBTQ+ Source is the definitive database for LGBTQ+ studies. It provides scholarly and popular LGBTQ+ publications in full text, plus historically important primary sources, including monographs, magazines, newspapers and videos. It also includes a specialized LGBTQ+ thesaurus containing thousands of terms."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Library & Information Science Source",
+      "details": "Search library and information science publications.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Library & Information Science Source Library & Information Science Source stands as the premier full-text database for studies in library and information science. Housing a collection of 322 active full-text journals, a substantial portion of which undergo peer review, this database encompasses a broad spectrum of related topics, such as librarianship, classification, information management, and the history of library studies."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "details": "Study languages online.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Mango Languages Many languages are offered in online courses from beginner to advanced."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MAS Complete",
+      "details": "Find high school research resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "MAS Complete Designed for high school libraries, MAS Complete is a research database that contains full text for hundreds of popular magazines and e-books covering news, politics, science, sports, culture and more. It also includes thousands of full-text primary source documents and videos from the Associated Press."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MasterFile Complete",
+      "details": "Search general reference materials.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "MasterFile Complete MasterFILE Complete offers the largest collection of popular full-text magazines, reference books and other highly-regarded sources from the world's leading publishers. Covering virtually every general interest subject area, it also includes an extensive collection of photos, maps and flags."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Middle Search Plus",
+      "details": "Find middle school research materials.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Middle Search Plus Designed for middle school libraries, Middle Search Plus is a full-text database providing popular middle school magazines and reference books. Covering subjects such as history, current events, science and sports, it also includes thousands of biographies and primary source documents, plus over a million photos, maps and flags."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Morningstar",
+      "details": "Research investments.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Morningstar Morningstar provides investors with up-to-date information on over 10,000 stocks, 24,000 mutual funds, and over 850 Exchange Traded Funds."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newsbank Kane County Chronicle",
+      "details": "Search local newspaper articles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Newsbank Kane County Chronicle Search full-text articles on local news, issues, events, people and more from current and archived issues of the Kane County Chronicle. Also available remotely 24/7 on any device."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newspaper Source Plus",
+      "details": "Search full-text news coverage.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Newspaper Source Plus Newspaper Source Plus provides a full-text digital collection of the world's major news content. It includes millions of articles from newspapers and newswires and offers television and radio transcripts and ongoing daily updates from popular news sources."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Novelist Plus",
+      "details": "Discover fiction and nonfiction books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Novelist Plus Discover great books to read, both fiction and non-fiction."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Points of View Reference Center",
+      "details": "Compare viewpoints on controversial topics.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Points of View Reference Center This database contains resources that present multiple sides of an issue. Its rich content can help students better understand controversial issues and develop analytical thinking skills."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "PressReader",
+      "details": "Read newspapers and magazines from around the world.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "PressReader Expand your world with unlimited access to over 7,000 of the most popular magazines and newspapers from around the globe, including Time, US Today, and National Geographic."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Primary Search",
+      "details": "Search elementary school research materials.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Primary Search Primary Search is a full-text database of carefully curated content for elementary school libraries. It includes full text for the most popular children's magazines, e-books, and easy-to-read encyclopedic entries written specifically for kids."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Professional Development Collection",
+      "details": "Research professional development.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Professional Development Collection Professional Development Collection includes full text for high-quality education journals and reports."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Psychology & Behavioral Sciences Collection",
+      "details": "Research psychology and behavior.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Psychology & Behavioral Sciences Collection Psychology & Behavioral Sciences Collection is an essential full-text database for psychologists, counselors, researchers and students. It provides hundreds of full-text psychology journals, including many indexed in APA PsycInfo. It offers particularly strong coverage in child and adolescent psychology and counseling."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Record Information Services",
+      "details": "Search Illinois business and property records.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Record Information Services Search for Illinois new businesses, foreclosures & auctions and real estate transactions."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Regional Business News",
+      "details": "Read regional business news.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Regional Business News Regional Business News provides full-text regional business publications for the United States and Canadian provinces. Users can search newspapers, magazines and other resources from trusted news sources."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Religion & Philosophy Collection",
+      "details": "Research religion and philosophy.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Religion & Philosophy Collection Religion & Philosophy Collection is an essential full-text database for theology and philosophy research. It includes hundreds of full-text journals and magazines covering many religious and philosophical topics, including world religions, religious history, political philosophy and philosophy of language."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Science Reference Source",
+      "details": "Find science reference materials.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Science Reference Source Science Reference Source contains full text for hundreds of science magazines, journals, encyclopedias, reference books and a vast collection of images."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Small Business Source",
+      "details": "Find resources for small businesses.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Small Business Source Small Business Source offers exclusive full text for many top consumer small business reference books, as well as tools to understand and address a wide variety of small business topics. The database includes business videos, case studies, help and advice, a start-up kit and tips for writing business plans."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Small Engine Repair Source",
+      "details": "Look up small engine repair information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Small Engine Repair Source This reference database provides detailed, user-friendly repair guides for all manner of small engines, from motorcycles and ATVs to generators and outdoor power equipment."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Vocational & Career Collection",
+      "details": "Explore vocational and career information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Vocational & Career Collection This database provides full-text coverage for trade and industry-related periodicals and is designed to meet various vocational and technical research needs."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "WorldCat",
+      "details": "Search library collections.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "WorldCat WorldCat.org is a unique destination, representing the world’s largest library community on the web. It’s the only site where anyone can explore billions of items from a global network of thousands of library locations in a single search."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "details": "Explore genealogical records.",
+      "limits": "unknown",
+      "restrictions": "Library use only.",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Ancestry Library Edition (In Library Use Only) ProQuest has partnered with Ancestry.com to create Ancestry® Library Edition, one of the most important genealogical collections available today. It has unparalleled coverage of the United States and the United Kingdom, including census, vital, church, court, and immigration records, as well as record collections from Canada, Europe, Australia and other areas of the world. Only available for use in the library."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "FamilySearch",
+      "details": "Access additional images and indexes.",
+      "limits": "unknown",
+      "restrictions": "Free account used inside the library.",
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Access over 350 million restricted images and name indexes when you log into your free FamilySearch account within the library."
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "3D printing",
+      "details": "Request a print from an STL or OBJ model.",
+      "limits": "$0.10 per gram. One active request per person. No cash.",
+      "restrictions": "GPLD cardholders only.",
+      "url": "https://gpld.org/3d-printing",
+      "date_read": "2027-01-01",
+      "quote": "Create a 3D model or object you would like us to print. Step 2: Save your work in .STL or .OBJ format. Step 3: Fill out and submit the Submit a Job Form. Step 4: The Library will print your item.",
+      "additional_sources": [
+        {
+          "quote": "You may submit one print request at a time per person. This service is available for GPLD cardholders only.",
+          "url": "https://gpld.org/3d-printing",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Prints Cost: $.10 per gram. You may pay for your print online at gpld.org by signing into MY ACCOUNT. The fee will be displayed in the ‘Fines’ tab. You may also pay for your print in the Library at a self-checkout station, via the card reader. We do not accept cash at this time.",
+          "url": "https://gpld.org/3d-printing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Print locally or remotely.",
+      "limits": "$0.10 per side for color or black and white.",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/scan-copy-fax-print",
+      "date_read": "2027-01-01",
+      "quote": "Print from inside or outside the library. Use the computers on the second floor for printing, or send documents to our Wireless Printing Page from any device wherever you are. Pay for and pick up your print jobs from our Print Release Station on the second floor of the Library. Please note that our printer is only able to print out documents on letter (8.5 x 11\") and legal (8.5 x 14\") paper. You must use paper provided by the Library.",
+      "additional_sources": [
+        {
+          "quote": "B&W and Color print jobs are $.10 per side. You may pay with either cash or card.",
+          "url": "https://gpld.org/scan-copy-fax-print",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Copying",
+      "details": "Use a public copier on the first or second floor.",
+      "limits": "$0.10 per page.",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/scan-copy-fax-print",
+      "date_read": "2027-01-01",
+      "quote": "A copier is available for public use next to our Lobby Desk on the first floor, and at our Print Release Station on the second floor. Copy Cost: $.10 per page, payable by either cash or card."
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Scan to USB, email, print or fax.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/scan-copy-fax-print",
+      "date_read": "2027-01-01",
+      "quote": "A scanner is available for public use on the second floor near the public computers. Files Can Be: Saved to a USB Drive Emailed Printed Faxed"
+    },
+    {
+      "type": "document_services",
+      "name": "Faxing",
+      "details": "Fax scanned documents from the second floor.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://gpld.org/scan-copy-fax-print",
+      "date_read": "2027-01-01",
+      "quote": "A scanner is available for public use on the second floor near the public computers. Files Can Be: Saved to a USB Drive Emailed Printed Faxed"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.gpld.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://gpld.org/get-a-library-card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://gpld.org/museum-pass-programs",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://gpld.org/elibrary",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://gpld.org/library-of-things",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://gpld.org/databases",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://gpld.org/3d-printing",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://gpld.org/scan-copy-fax-print",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
