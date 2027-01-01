@@ -79,6 +79,21 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-01 · Worker 5
+
+- AR0002: The state directory's county host did not resolve. The current county host returned HTTP 403 for robots.txt. Stopped there and deferred the record because no robots directive or site outage was established.
+- AR0004: The state directory lists the regional office in Hope, while the roster lists Prescott. The office has no onsite service and no URL listed. Keep pending until the system site is verified.
+- AR0003: The FAQ lists nonresident fees as fragments without a complete supporting sentence. Left both nonresident fields unknown.
+- AR0005: Deferred because a member catalog does not establish a system-wide website. AR0006: Excluded September 2026 discounts because the offer period has ended.
+- AR0002 resolved: The same state entry lists a separate library catalog. Its robots.txt explicitly disallows /polaris/, the catalog landing page. Recorded blocked_by_robots without opening it.
+- AR0004 resolved: The [Prescott directory entry](https://findalibrary.net/arkansas/prescott/southwest-arkansas-regional-library/) matches the roster and reports no identified website. The state directory also lists none for the regional office, and a search by exact system name produced no public system site.
+- AR0005 resolved: The Mid-Arkansas site names the Malvern member and describes shared regional services. Scoped the online card claim to Malvern-Hot Spring County.
+- AR0007: The [state board report](https://media.ark.org/statelibrary/ASL-Board-packet-20261113.pdf#page=4) confirms the move from Mountain View to Calico Rock. The state entry has no website and an inconsistent system label. No separate regional website surfaced in a search by name and both locations. Did not substitute White County or a branch site.
+- AR0024: The services page requires local residency but also quotes an out-of-county fee. Preserved the stated USD 25 fee and left nonresident eligibility and payment frequency unconfirmed.
+- AR0008: The www host worked after the bare domain reset the connection. Left reciprocity unknown because the Gateway description omits a verb in the fee statement and does not specify participating counties.
+- AR0010: Both attempts to connect to the state-listed www.cocolib.org failed during TLS negotiation. No HTTP response or robots policy was received. Recorded a provisional outage for later coordinator review.
+- AR0013 and AR0015: The directory links to headquarters libraries for these systems. Recorded only benefits stated by those locations.
+
 ## 2027-01-01 · Worker 1 · CT0001–CT0027
 
 - Andover's municipal library page returned HTTP 403 after the robots check. Leave CT0001 pending because this response establishes neither an outage nor a robots disallow.
