@@ -1,5 +1,23 @@
 # Decisions
 
+## 2027-01-01 · Arkansas programs
+
+- Traveler's access page requires Arkansas residency, physical presence in
+  the state and device location services. Retain these limits on each named
+  resource. Keep the source spelling of Pronunciator in the quote and the
+  service's canonical name from the heading. The subject page repeats many
+  entries. Count each documented service once.
+- The Arkansas Digital Library Consortium and Arkansas Library 2 Go are
+  separate shared collections. Membership boundaries apply. The Gateway
+  policy at Pine Bluff/Jefferson County establishes reciprocal borrowing for
+  eligible cardholders at participating libraries. It does not promise
+  access to all databases or participation by all Arkansas libraries.
+- Checked the [state parks directory](https://www.arkansas.com/state-parks)
+  and [the state's explanation of free entry](https://www.arkansas.com/plan-your-trip/plan/trip-ideas-itineraries/arkansas-state-parks-offer-one-of-a-kind-affordable),
+  searched for card-based passes, and reviewed existing Arkansas snapshots
+  for park loans. Free general admission is available to the public.
+  No library-specific park pass was documented in this review.
+
 ## 2027-01-01 · Shard 4 coverage from SD0125 down to SD0115
 
 - Matched Spearfish and Lead through their municipal sites. Confirmed Newell,
