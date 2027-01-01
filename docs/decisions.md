@@ -2241,6 +2241,34 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-01 · Worker 5 · Batch 21
+
+- MA0125 distinguishes walk-in museum borrowing for nonresidents from advance reservations for residents. The seed library appears only in navigation.
+- MA0126 uses the explicit fine waiver over the older fee table and the specific one-week, nonrenewable Things policy over general automatic renewals. Separate Boston and Trial Court credentials are identified where applicable.
+- MA0124 and MA0129 are provisional outages after two failed TLS connections each to the directory-listed sites. Hardwick’s town directory also confirms the Paige domain. No attempt to bypass TLS verification.
+- MA0127 omitted four admission and parking entries presented only as short noun phrases without a supporting sentence. The three retained passes have explicit terms stated in sentences.
+- MA0128 omits the conflicting computer counts in the FAQ and technology page. Both support a two-hour daily cap. Special Collections research continues during renovations with intermittent access. The Museum of Printing accepts the library card directly.
+- MA0145 is a temporary Lakeville site during migration. Recorded services described in text. Omitted individual digital platforms shown only as linked images and item names in the PDF catalog.
+- IN0220 and IN0230 already have coordinator records for Indiana Digital Library access. Removed the outdated pending labels while retaining the local robots findings.
+- MA0131 matched the current Hinsdale Public Library site by name, town and state after the older municipal path returned 404. GPTBot is barred across the new site.
+- MA0130 names Libby without specifying formats in the accessible card text. Used other for that benefit. The technology page confirms two-week loans without naming devices.
+- MA0146 interprets the published “wone-year” as one year for the $15 out-of-state card. Kept the source typo in the quotation. No item names or borrowing terms were readable on the Library of Things page.
+- MA0147 pairs the pass reservation sentence with each current listing. The site says most passes can be booked a week ahead, so no individual advance booking guarantee was inferred. Omitted PDF policies.
+- MA0132 groups singular and plural jigsaw puzzle listings together. The additional evidence for each item is its inventory entry. Omitted unconfirmed fee rules and treated the eCard as temporary.
+- MA0144 does not treat the reference to online applications during a past closure as current signup. The Computers and WiFi heading alone did not establish Wi-Fi access. Omitted details from a recommendation form without service text.
+- MA0148 excludes ProQuest because the Lawrence page calls for confirmation after a change in statewide access. Kept separate archive date ranges for The Eagle-Tribune in one entry and distinguished digital-only MVLC access from physical cards.
+- MA0149 omits the catalog-only Library of Things link. Recorded unlimited Kanopy Kids plays separately from general Kanopy streaming. The site does not establish the terms for getting a Lee card.
+- MA0133 retains both distinct digital resource URLs in pages read and counts their shared services once. In-building genealogy access requires library computers or Wi-Fi. No museum brochure downloaded.
+- MA0151 distinguishes the removable $50 overdue hotspot charge from loss or damage costs. Used the specific hotspot terms over general loan rules. Saved only the access sentence for The Berkshire Eagle and omitted sign-in details.
+- MA0134 is pending after Holland returned HTTP 403 on the municipal library page. The response did not establish an outage or a robots prohibition.
+- MA0150 pairs pass entries with complete loan policy sentences. Excluded the fragment listing document services and avoided the linked policy files.
+- MA0153 pairs listed Gale resources with the card-access sentence and funding reduction notice. No claim about which discontinued services were lost. The New Salem pass specifies group size but no price.
+- MA0135 omits a movie count because the stated total conflicts with the subtotals. Used explicit device and Things policies. Omitted the telescope because the guide and general policy differ on loan duration. The museum page supplied no pass sentence.
+- MA0154 uses the database access sentence with named entries and marks asterisked databases as Lexington-only for home access. Excluded hypothetical examples of Things and deduplicated repeat subject listings. Study rooms are distinct from meeting rooms closed to outside groups.
+- MA0136 excludes the closed seasonal maze. HeritageQuest is listed as restored for one year without a confirmed end date.
+- MA0139 excludes the future summer aquarium pass and unpriced venue descriptions without admission terms. Used the museum pass page independently of inconsistent exhibit dates.
+- MA0138 distinguishes physical borrowing and passes from eCard access. Omitted headline-only WiFi and photocopying claims and computers announced as coming soon.
+
 ## 2027-01-01 · Worker 5 · Batch 20
 
 - MA0108 uses the municipal library description. The combined printer, scanner and copier has a nominal cost with no amount specified. Omitted the linked policy documents.

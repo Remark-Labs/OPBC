@@ -1,0 +1,993 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free with proof of Haverhill residency.",
+      "quote": "Library cards are issued from the Main Desk. You must show proof of Haverhill residency. See the Get a Library Card page for more.\nDoes it cost anything to get a library card?\nLibrary cards are issued free of charge to Haverhill residents.",
+      "url": "https://haverhillpl.org/library-faq/",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Haverhill property owners and municipal employees are also eligible.",
+      "quote": "You must be a Haverhill resident, Haverhill property owner, or municipal employee to receive a Haverhill Public Library card.",
+      "url": "https://haverhillpl.org/library-card-application/",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Valid at 36 MVLC libraries. Massachusetts residents can create accounts at most other libraries in the state with this card and proof of address.",
+      "quote": "Your card is good at 36 libraries in the Merrimack Valley Library Consortium. Massachusetts residents can also create a library account at most other libraries in the state of Massachusetts with your Haverhill library card and proof of address.",
+      "url": "https://haverhillpl.org/library-faq/",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": {
+      "details": "Apply online for a mailed card. Children 12 and younger must come in with a parent or legal guardian.",
+      "quote": "If you cannot make it in to the library, fill out the form below and we will mail your library card to you to confirm residency.\nChildren 12 and under must come in to the library with a parent or legal guardian to create a library card.",
+      "url": "https://haverhillpl.org/library-card-application/",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum passes",
+      "limits": "Five monthly per patron, with a two-per-month limit for popular museums.",
+      "restrictions": "Card number required.",
+      "details": "Reserve online or by phone for a specific date.",
+      "quote": "Reserve your museum pass below or call (978) 373-1586 x603 to have a librarian help you. You will need your library card number to make your reservation. Each library patron may reserve no more than 5 passes per month. Our most popular museums, including the New England Aquarium, Boston Children’s Museum, and Museum of Science, have a limit of 2 per month. Passes are date specific and must be used on the day for which they were reserved.",
+      "url": "https://haverhillpl.org/museum-passes/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "local_discounts_and_partnerships",
+      "name": "Museum of Printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Free admission by showing the Haverhill library card at the door.",
+      "quote": "Receive free admission to Haverhill’s own Museum of Printing by showing your Haverhill Public Library card at the door! Find more information about the Museum of Printing here.",
+      "url": "https://haverhillpl.org/museum-passes/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "Two hours daily.",
+      "restrictions": "Library card required.",
+      "details": "First come, first served. Internet, Microsoft Office and color printing.",
+      "quote": "Patrons may log on to a library computer with a Library Card. Computers are available on a first come, first served basis for up to two (2) hours per day. All computer users agree to follow the library’s Acceptable Use Internet Policy.\nAll PCs can access the Internet, are loaded with Microsoft Office, have USB 2.0 ports and headphone jacks, and are networked to color laser printing @$.25/page. We offer basic printing services and unfortunately cannot accommodate personal printer paper or stationery. If you need to use custom paper, we recommend visiting a full-service printer, such as Staples or Haverhill Print Cafe. Printing and copying will be capped at 100 pages per person daily. 2 self service scanners are also available, including one flatbed scanner.",
+      "url": "https://haverhillpl.org/technology-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Patrons will need a library card to log on to the computers. Users may sign up 2 times a day for a 50 minute slot. (Total time = 2 hours/day)\nIf no one is waiting, you may extend the sessions 20 minutes in 10 min. increments.",
+          "url": "https://haverhillpl.org/library-faq/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "Printing and copying capped at 100 pages per person daily.",
+      "restrictions": "unknown",
+      "details": "Color laser printing costs $0.25 per page. No personal paper.",
+      "quote": "All PCs can access the Internet, are loaded with Microsoft Office, have USB 2.0 ports and headphone jacks, and are networked to color laser printing @$.25/page. We offer basic printing services and unfortunately cannot accommodate personal printer paper or stationery. If you need to use custom paper, we recommend visiting a full-service printer, such as Staples or Haverhill Print Cafe. Printing and copying will be capped at 100 pages per person daily. 2 self service scanners are also available, including one flatbed scanner.",
+      "url": "https://haverhillpl.org/technology-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Two self-service scanners, including a flatbed.",
+      "quote": "All PCs can access the Internet, are loaded with Microsoft Office, have USB 2.0 ports and headphone jacks, and are networked to color laser printing @$.25/page. We offer basic printing services and unfortunately cannot accommodate personal printer paper or stationery. If you need to use custom paper, we recommend visiting a full-service printer, such as Staples or Haverhill Print Cafe. Printing and copying will be capped at 100 pages per person daily. 2 self service scanners are also available, including one flatbed scanner.",
+      "url": "https://haverhillpl.org/technology-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Princh",
+      "limits": "100 pages per person daily.",
+      "restrictions": "unknown",
+      "details": "Print remotely or in person from a phone, tablet or laptop. Black and white or color costs $0.25 per page.",
+      "quote": "Wireless printing is available at the Haverhill Public Library through Princh. With our new solution it is now possible to easily and securely print from a mobile phone, tablet, or laptop, both remotely and at the library.",
+      "url": "https://haverhillpl.org/technology-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Proceed to the Print Release Terminal to pay for and finalize your print job. Printing is $.25 per page (B&W or Color)\nPrinting will be capped at 100 pages per person daily.",
+          "url": "https://haverhillpl.org/technology-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Unsecured access throughout the library.",
+      "quote": "Wireless Wifi access is available throughout the library on an unsecured network.",
+      "url": "https://haverhillpl.org/technology-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Technology help",
+      "limits": "30-minute appointment.",
+      "restrictions": "unknown",
+      "details": "Reference staff help with tablets and digital services.",
+      "quote": "Do you need help with your tablet? Are you having trouble setting up Overdrive or Kanopy? Sign up for a 30 minute appointment with a member of our Reference Staff and we can assist you!",
+      "url": "https://haverhillpl.org/technology-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Special Collections research",
+      "limits": "Up to 30 minutes and 10 pages of copies for personal use.",
+      "restrictions": "unknown",
+      "details": "Staff research continues during renovations with intermittent access. The $10 charge is waived for Haverhill cardholders.",
+      "quote": "We can attempt to find a specific information about a person, business, place, or event, such as dates, addresses, or associated names, but we do not have the capacity to compile a comprehensive summary about your research subject.\nPlease note: Special Collections has a standard charge of $10 for research requests, which includes up to 30 minutes of staff time to work on the request. This service includes up to 10 pages of copies for personal use only. We do our best to fill requests in a timely manner, though Special Collections has limited hours and staffing. We are generally unable to respond to requests Friday through Sunday or after hours.\nPlease fill out the form below to submit a research question. You do not need a Haverhill Public Library card to submit a request, though the $10 charge is waived for current HPL cardholders.",
+      "url": "https://haverhillpl.org/special-collections/research-requests/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Special Collections closed on May 1, 2026, for the first phase of the Haverhill Public Library renovation project. The Special Collections Department continues to provide research services during the closure. Please see Special Collections News for more information.\n***UPDATE*** We are experiencing a disruption of service due to the building renovation. We have intermittent access to our phone, email, and technology (such as scanners and microfilm readers).",
+          "url": "https://haverhillpl.org/special-collections/research-requests/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The $10 research charge is waived for Haverhill Public Library cardholders. Please enter your card number above.",
+          "url": "https://haverhillpl.org/special-collections/research-requests/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Proxy pickup",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Collect another patron’s hold with their card or card number.",
+      "quote": "To pick up holds you need the library card or the library card number that it is reserved under. This includes if you are a parent picking up a hold on your child’s library card. You can save the card number on your phone, store it in our mobile app, or have the card holder call ahead with the card number and tell a librarian that you are coming to pick it up. If you have any questions, please call the Circulation Desk 978-373-1586 x603.",
+      "url": "https://haverhillpl.org/library-faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "DVDs",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Seven days and one renewal if there are no holds.",
+      "quote": "No. DVDs can be checked out for 7 days, and can be renewed one time as long as no holds are on the item.",
+      "url": "https://haverhillpl.org/library-faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free borrowing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Exceptions include lost and damaged items, laptop and hotspot late fees and fines from consortium libraries.",
+      "quote": "We are fine free! Lost and Damaged item fees, as well as Laptop and Hotspot late fees, will still apply as will fines applied from other libraries in our consortium.",
+      "url": "https://haverhillpl.org/library-faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "US sending costs $3 for the first page per destination and $1 for each additional page. Receive for $1 per page.",
+      "quote": "Yes! The library Information and Reference Department will fax documents anywhere in the U.S. at a cost of $3.00 for the 1st page, and $1.00 for each additional page (charge applies for each location to which we fax). We also receive faxes for $1.00 per page. For more information, see our fax page, where we also recommend several local fax services that are available to you.",
+      "url": "https://haverhillpl.org/library-faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Photocopying",
+      "limits": "Printing and copying capped at 100 pages per person daily.",
+      "restrictions": "unknown",
+      "details": "Two copiers. Black and white $0.15 per page and color $0.25.",
+      "quote": "Yes! We have two photocopiers, located on the first floor near the Reference Desk. Color copies are $.25 per page, black and white copies are $.15 per page.",
+      "url": "https://haverhillpl.org/library-faq/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "All PCs can access the Internet, are loaded with Microsoft Office, have USB 2.0 ports and headphone jacks, and are networked to color laser printing @$.25/page. We offer basic printing services and unfortunately cannot accommodate personal printer paper or stationery. If you need to use custom paper, we recommend visiting a full-service printer, such as Staples or Haverhill Print Cafe. Printing and copying will be capped at 100 pages per person daily. 2 self service scanners are also available, including one flatbed scanner.",
+          "url": "https://haverhillpl.org/technology-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting rooms",
+      "limits": "unknown",
+      "restrictions": "Nonprofit groups open to the public.",
+      "details": "Check availability and reserve online.",
+      "quote": "You may view our calendar to see when our meeting rooms are free for you to reserve. Please keep in mind that any group wanting to use a meeting room must be non-profit and open to the public. Click here to reserve a room. Please contact the Main Desk (978-373-1586 x603) with any questions.",
+      "url": "https://haverhillpl.org/library-faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Tax forms",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Available on the first floor January through April and in reference binders for photocopying the rest of the year.",
+      "quote": "Do you have tax forms?\nYes! On the first floor from January to April each year. During the remainder of the year, forms are in binders in the reference section and must be photocopied.",
+      "url": "https://haverhillpl.org/library-faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Laptop power",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use an outlet for power without connecting to phone or Ethernet jacks.",
+      "quote": "You may plug your laptop into an electrical outlet for power, but for security and safety reasons, you may NOT plug your laptop into a telephone jack or ethernet connection.",
+      "url": "https://haverhillpl.org/library-faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "MVLC requests",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Ask staff to request materials from other libraries. Massachusetts books usually arrive in two to four weeks.",
+      "quote": "Please ask a librarian to look up a title (978-373-1586 x608), to show you how to use the online catalog, or to request items from other libraries in the Merrimack Valley Library Consortium. We can also request items from other libraries for you! Most libraries in the state of Massachusetts are linked and we can get books for you within two to four weeks.",
+      "url": "https://haverhillpl.org/library-faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Purchase suggestions",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Reasonable recommendations get priority for titles the library lacks.",
+      "quote": "Yes! If we do NOT own the book, we may consider it for purchase. We appreciate patron recommendations and place reasonable patron requests at a priority. Alternatively, we can request items, even videos and DVDs, from other libraries!",
+      "url": "https://haverhillpl.org/library-faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Encyclopedias",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Older editions circulate.",
+      "quote": "Current encyclopedias are located in the Reference area. Older editions are available for checkout. Please ask a librarian for assistance if you do not find enough information in an encyclopedia.",
+      "url": "https://haverhillpl.org/library-faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Card renewal",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Renew remotely or in person with proof of address every three years.",
+      "quote": "Library cards need to be renewed every 3 years. To do this you can show proof of Haverhill address in person at the library, or renew it remotely through our automated system – find more information about this option here.",
+      "url": "https://haverhillpl.org/library-card-application/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Loan renewal",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Renew by phone or through MVLC Mobile.",
+      "quote": "To renew by phone, please call (978) 373-1586 x603. Or use our mobile app – MVLC Mobile.",
+      "url": "https://haverhillpl.org/library-faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "MVLC Mobile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Free mobile app.",
+      "quote": "Or download our free app – MVLC Mobile.",
+      "url": "https://haverhillpl.org/library-faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Catalog help",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Staff can look up a title or teach catalog use.",
+      "quote": "Not anymore! But please ask a librarian to look up a title for you or to show you how to use the online catalog.",
+      "url": "https://haverhillpl.org/library-faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "New England Aquarium",
+      "limits": "Two per month within a five-pass monthly total.",
+      "restrictions": "Card number required.",
+      "details": "Reserve for a specific date.",
+      "quote": "Reserve your museum pass below or call (978) 373-1586 x603 to have a librarian help you. You will need your library card number to make your reservation. Each library patron may reserve no more than 5 passes per month. Our most popular museums, including the New England Aquarium, Boston Children’s Museum, and Museum of Science, have a limit of 2 per month. Passes are date specific and must be used on the day for which they were reserved.",
+      "url": "https://haverhillpl.org/museum-passes/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Boston Children’s Museum",
+      "limits": "Two per month within a five-pass monthly total.",
+      "restrictions": "Card number required.",
+      "details": "Reserve for a specific date.",
+      "quote": "Reserve your museum pass below or call (978) 373-1586 x603 to have a librarian help you. You will need your library card number to make your reservation. Each library patron may reserve no more than 5 passes per month. Our most popular museums, including the New England Aquarium, Boston Children’s Museum, and Museum of Science, have a limit of 2 per month. Passes are date specific and must be used on the day for which they were reserved.",
+      "url": "https://haverhillpl.org/museum-passes/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum of Science",
+      "limits": "Two per month within a five-pass monthly total.",
+      "restrictions": "Card number required.",
+      "details": "Reserve for a specific date.",
+      "quote": "Reserve your museum pass below or call (978) 373-1586 x603 to have a librarian help you. You will need your library card number to make your reservation. Each library patron may reserve no more than 5 passes per month. Our most popular museums, including the New England Aquarium, Boston Children’s Museum, and Museum of Science, have a limit of 2 per month. Passes are date specific and must be used on the day for which they were reserved.",
+      "url": "https://haverhillpl.org/museum-passes/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Laptop",
+      "limits": "One for seven days without renewal.",
+      "restrictions": "Haverhill card in good standing.",
+      "details": "Reserve online or by phone. Check out in person and return to circulation staff. Late fee $5 daily. Lost or damaged fee $250.",
+      "quote": "The Haverhill Public Library has several different types of electronic devices that can be checked out by patrons. These include laptops, hotspots, Rokus, and an external disc drive. These items must be checked out in-person, most circulate for seven (7) days, and they cannot be renewed. Patrons assume all responsibility for these items while in their possession, including any replacement or damage costs, and have a late fee of $5 per day. Patrons can reserve a device through the online catalog or by calling the library (978) 373-1586 x603. DO NOT return devices in the book drop or automated return, please return to a staff person at the Circulation Desk during open hours.",
+      "url": "https://haverhillpl.org/technology-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "One laptop and one hotspot may be checked out to anyone with a Haverhill Public Library card in good standing. These items circulate for 7 days and, if returned late, a $5 fee per day will be charged to the patron’s account. Lost and damaged fees will also apply: $250 for a lost/damaged laptop, and $89 for a lost/damaged hotspot. By checking out these materials, a patron is solely responsible for any and all fees and fines.",
+          "url": "https://haverhillpl.org/library-faq/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Hotspot",
+      "limits": "One for seven days without renewal.",
+      "restrictions": "Haverhill card in good standing.",
+      "details": "Reserve online or by phone. Check out in person and return to circulation staff. Late fee $5 daily. Lost or damaged fee $89.",
+      "quote": "The Haverhill Public Library has several different types of electronic devices that can be checked out by patrons. These include laptops, hotspots, Rokus, and an external disc drive. These items must be checked out in-person, most circulate for seven (7) days, and they cannot be renewed. Patrons assume all responsibility for these items while in their possession, including any replacement or damage costs, and have a late fee of $5 per day. Patrons can reserve a device through the online catalog or by calling the library (978) 373-1586 x603. DO NOT return devices in the book drop or automated return, please return to a staff person at the Circulation Desk during open hours.",
+      "url": "https://haverhillpl.org/technology-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "One laptop and one hotspot may be checked out to anyone with a Haverhill Public Library card in good standing. These items circulate for 7 days and, if returned late, a $5 fee per day will be charged to the patron’s account. Lost and damaged fees will also apply: $250 for a lost/damaged laptop, and $89 for a lost/damaged hotspot. By checking out these materials, a patron is solely responsible for any and all fees and fines.",
+          "url": "https://haverhillpl.org/library-faq/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Roku",
+      "limits": "No renewals.",
+      "restrictions": "unknown",
+      "details": "Reserve online or by phone. Check out in person and return to circulation staff. Late fee $5 daily.",
+      "quote": "The Haverhill Public Library has several different types of electronic devices that can be checked out by patrons. These include laptops, hotspots, Rokus, and an external disc drive. These items must be checked out in-person, most circulate for seven (7) days, and they cannot be renewed. Patrons assume all responsibility for these items while in their possession, including any replacement or damage costs, and have a late fee of $5 per day. Patrons can reserve a device through the online catalog or by calling the library (978) 373-1586 x603. DO NOT return devices in the book drop or automated return, please return to a staff person at the Circulation Desk during open hours.",
+      "url": "https://haverhillpl.org/technology-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "External disc drive",
+      "limits": "No renewals.",
+      "restrictions": "unknown",
+      "details": "Reserve online or by phone. Check out in person and return to circulation staff. Late fee $5 daily.",
+      "quote": "The Haverhill Public Library has several different types of electronic devices that can be checked out by patrons. These include laptops, hotspots, Rokus, and an external disc drive. These items must be checked out in-person, most circulate for seven (7) days, and they cannot be renewed. Patrons assume all responsibility for these items while in their possession, including any replacement or damage costs, and have a late fee of $5 per day. Patrons can reserve a device through the online catalog or by calling the library (978) 373-1586 x603. DO NOT return devices in the book drop or automated return, please return to a staff person at the Circulation Desk during open hours.",
+      "url": "https://haverhillpl.org/technology-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "AtoZdatabases",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search businesses, people, jobs and sales leads.",
+      "quote": "AtoZdatabases\nSearch businesses, people, mailing lists, sales leads, jobs and more!",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Library",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore articles, primary sources and multimedia.",
+      "quote": "Encyclopedia Britannica: Library\nDiscover encyclopedia articles, multimedia, primary sources, e-books, and other learning resources.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context Opposing Viewpoints",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research social issues.",
+      "quote": "Gale in Context: Opposing Viewpoints\nThis premier online resource covers today's hottest social issues, from capital punishment to immigration to marijuana. This cross-curricular resource supports science, social studies, current events, and language arts classes. Informed, differing views help learners develop critical-thinking skills and draw their own conclusions.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Statewide databases",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search topics including diversity studies and fine arts with a Haverhill card.",
+      "quote": "Statewide Databases\nAccess all statewide databases available with your Haverhill Public Library card. Topics include Diversity Studies, Pop Culture Studies, Fine Arts, and more.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Chilton Library",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Look up vehicle maintenance and repairs.",
+      "quote": "Chilton Library\nGet all the details on vehicle maintenance and repairs.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find similar authors and series from home.",
+      "quote": "NoveList [from home]\nDiscover read-alikes for all of your favorite authors and series.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Commonwealth Catalog",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Request materials from Massachusetts libraries outside MVLC.",
+      "quote": "Commonwealth Catalog\nRequest materials from Massachusetts libraries outside of MVLC.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "WorldCat",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Request books unavailable in Massachusetts.",
+      "quote": "WorldCat [ from home ]\nRequest books that aren’t available at Massachusetts libraries.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Author Alerts",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Receive texts or email when MVLC orders new work by selected authors and performers.",
+      "quote": "Author Alerts\nGet notified by email or text when any member library of the MVLC orders new titles by your favorite authors or performers!",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Cypress Resume",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Create a resume.",
+      "quote": "Cypress Resume Creator\nCypress Resume is the simplest, most effective tool for resume creation on the market today. Specifically designed for job seekers skittish about writing Cypress Resume allows anyone to create a professional resume in a matter of minutes.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Vocations and Careers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research vocational topics in periodicals.",
+      "quote": "Gale Onefile: Vocations and Careers\nThis resource provides current and applicable periodical content to aid in career and vocational research -- from general career guides to highly specialized industry journals.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse JobNow",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Get live online job search help.",
+      "quote": "JobNow\nJobNow, powered by Brainfuse, provides live interactive online help combined with online resources to guide you through the necessary tasks to get a job.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Brainfuse VetNow",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Resources and navigators for veterans and their families.",
+      "quote": "VetNow\nBrainfuse VetNow was carefully developed with veterans and their families in mind. Brainfuse carefully scrutinizes resources and rigorously screens our navigators to ensure veterans get the help they need, when they need it.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MassHire",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search jobs and explore training.",
+      "quote": "MassHire\nSearch and apply for jobs, explore career and training opportunities online and in person.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research product safety and quality online.",
+      "quote": "Consumer Reports [from home]\nResearch the safety and quality of cars, electronics, and more.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Copies of Consumer Reports are located in the Reference Collection and the Magazine Room. The Haverhill Library also subscribes to an online version of Consumer Reports and can be found under Digital Resources.",
+          "url": "https://haverhillpl.org/library-faq/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Freegal",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Stream music and keep up to five free downloads weekly.",
+      "quote": "Freegal\nDownload up to five free songs a week to keep forever, and also stream music from your computer or mobile devices.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Hoopla",
+      "limits": "Six items per month.",
+      "restrictions": "unknown",
+      "details": "Borrow audiobooks free.",
+      "quote": "Hoopla\nBorrow movies, TV shows, music, and audiobooks for free!\nCheck out limit set to 6 items per month!",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla",
+      "limits": "Six items per month.",
+      "restrictions": "unknown",
+      "details": "Borrow movies, TV and music free.",
+      "quote": "Hoopla\nBorrow movies, TV shows, music, and audiobooks for free!\nCheck out limit set to 6 items per month!",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "limits": "Ten films monthly with three days per film.",
+      "restrictions": "unknown",
+      "details": "Watch films and The Great Courses.",
+      "quote": "Kanopy\nOn-demand streaming video platform with more than 30,000 films, plus The Great Courses! Watch up to 10 films per month with 3 days to watch each film and they can be accessed by any device",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow ebooks and audiobooks.",
+      "quote": "Libby\nBorrow ebooks, audiobooks, and magazines to read on your phone or tablet using the Libby app by OverDrive.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow magazines.",
+      "quote": "Libby\nBorrow ebooks, audiobooks, and magazines to read on your phone or tablet using the Libby app by OverDrive.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Excel Adult High School",
+      "limits": "unknown",
+      "restrictions": "Massachusetts residents age 19 and older.",
+      "details": "Earn an accredited high school diploma online with tutoring.",
+      "quote": "Excel Adult High School\nExcel Adult High School offers the opportunity for Massachusetts residents age 19+ to earn an accredited high school diploma, fully online! Students can access courses 24/7 and can finish the program in lest time with transfer credits. Ongoing support from instructors and success coaches is available through an online tutoring program.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Teacher Reference Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research continuing education and curriculum development.",
+      "quote": "Teacher Reference Center [ from home ]\nLearn more about continuing education and curriculum development.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "American Ancestors",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find historical family records with a Haverhill card.",
+      "quote": "American Ancestors\nA national center for family, history, heritage, and culture. Find historical family records, including less commonly available types such as probate and archdiocese records. Access with your Haverhill Public Library card number.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Nursing and Allied Health",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research nursing and allied health.",
+      "quote": "Gale: Nursing and Allied Health Collection (OneFile)\nUpdated daily, this resource will help nursing professionals already working in the field, as well as students pursuing a nursing-focused curriculum.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Practice conversations in over 70 languages.",
+      "quote": "Mango Languages\nMango prepares learners for realistic conversations and communication in over 70 world languages.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "LOTE4Kids",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Digital picture books in 65 or more languages with English translations.",
+      "quote": "LOTE4KIds\nLOTE4Kids is a digital collection of picture books that kids can now enjoy in 65+ languages, with English translations. Login using your library card number, find a book in your language, and enjoy!",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Eagle-Tribune",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Remote full-text coverage back to 2008.",
+      "quote": "Eagle-Tribune\nSearch full-text articles on local news, issues, events, people and more from current and archived issues (going back to 2008) of The Eagle-Tribune. Also available remotely 24/7 on any device.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "America’s News",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore local and national news.",
+      "quote": "America's News\nExplore and stay informed on local and national topics, people and events in areas such as business, health, education, jobs and careers, political and social issues and more. Features a wide variety of credible, vetted news sources spanning the U.S., including The Sun, USA TODAY, and more. Also available remotely 24/7 on any device.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Boston Herald Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search current and archived coverage.",
+      "quote": "Boston Herald Collection\nExplore Boston history through local news, events and people with the Boston Herald Collection. Search current and archived issues with full-color newspaper pages, full-text articles and content only published online. Also available remotely 24/7 on any device. 1991-Current.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "USA TODAY Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search current and archived coverage.",
+      "quote": "USA TODAY Collection\nExplore US history through local news, events and people with the USA TODAY Collection. Search current and archived issues with full-color newspaper pages, full-text articles and content only published online. Also available remotely 24/7 on any device. 1987-Current.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "GreenFILE",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research human impact on the environment.",
+      "quote": "GreenFile [ from home ]\nA free research database covering all aspects of human impact to the environment. Its collection of scholarly, government and general-interest titles includes content on global warming, green building, pollution, sustainable agriculture, renewable energy, recycling, and more.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "LISTA",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access library and information science indexes and abstracts.",
+      "quote": "Library, Information Science and Technology Abstracts [ from home ]\nA free research database for library and information science studies. LISTA provides indexing and abstracting for hundreds of key journals, books, research reports.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Candid Foundation Directory",
+      "limits": "unknown",
+      "restrictions": "In library only.",
+      "details": "Find nonprofit funding.",
+      "quote": "Candid Foundation Directory [from Library only]\nUse Candid Foundation Directory to find funding for your nonprofit.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Candid GuideStar",
+      "limits": "unknown",
+      "restrictions": "In library only.",
+      "details": "Look up nonprofit data.",
+      "quote": "Candid GuideStar [from Library only]\nUse Candid to look up a nonprofit and access the most complete data available.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search full-text coverage through ProQuest US Newsstream from 1980 forward.",
+      "quote": "US Newsstream - ProQuest\nUS Newsstream enables users to search current and extensive backfiles of U.S. news content and features top newspapers, wires, broadcast transcripts, blogs, and news sites in full-text format.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "• The New York Times (backfile from 1980 forward)",
+          "url": "https://haverhillpl.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Wall Street Journal",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search full-text coverage through ProQuest US Newsstream from 1984 forward.",
+      "quote": "US Newsstream - ProQuest\nUS Newsstream enables users to search current and extensive backfiles of U.S. news content and features top newspapers, wires, broadcast transcripts, blogs, and news sites in full-text format.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "• The Wall Street Journal (from 1984 forward)",
+          "url": "https://haverhillpl.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Washington Post",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search full-text coverage through ProQuest US Newsstream from 1987 forward.",
+      "quote": "US Newsstream - ProQuest\nUS Newsstream enables users to search current and extensive backfiles of U.S. news content and features top newspapers, wires, broadcast transcripts, blogs, and news sites in full-text format.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "• Washington Post (from 1987 forward)",
+          "url": "https://haverhillpl.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Los Angeles Times",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search full-text coverage through ProQuest US Newsstream from 1985 forward.",
+      "quote": "US Newsstream - ProQuest\nUS Newsstream enables users to search current and extensive backfiles of U.S. news content and features top newspapers, wires, broadcast transcripts, blogs, and news sites in full-text format.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "• Los Angeles Times (from 1985 forward)",
+          "url": "https://haverhillpl.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Chicago Tribune",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search full-text coverage through ProQuest US Newsstream from 1985 forward.",
+      "quote": "US Newsstream - ProQuest\nUS Newsstream enables users to search current and extensive backfiles of U.S. news content and features top newspapers, wires, broadcast transcripts, blogs, and news sites in full-text format.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "• Chicago Tribune (from 1985 forward)",
+          "url": "https://haverhillpl.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Boston Globe",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search full-text coverage through ProQuest US Newsstream from 1980 forward.",
+      "quote": "US Newsstream - ProQuest\nUS Newsstream enables users to search current and extensive backfiles of U.S. news content and features top newspapers, wires, broadcast transcripts, blogs, and news sites in full-text format.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "• The Boston Globe (from 1980 forward)",
+          "url": "https://haverhillpl.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newsday",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search full-text coverage through ProQuest US Newsstream from 1995 forward.",
+      "quote": "US Newsstream - ProQuest\nUS Newsstream enables users to search current and extensive backfiles of U.S. news content and features top newspapers, wires, broadcast transcripts, blogs, and news sites in full-text format.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "• Newsday (from 1995 forward)",
+          "url": "https://haverhillpl.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Wall Street Journal Online",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search full-text coverage through ProQuest US Newsstream.",
+      "quote": "US Newsstream - ProQuest\nUS Newsstream enables users to search current and extensive backfiles of U.S. news content and features top newspapers, wires, broadcast transcripts, blogs, and news sites in full-text format.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "• The Wall Street Journal Online",
+          "url": "https://haverhillpl.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "ProPublica",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search full-text coverage through ProQuest US Newsstream.",
+      "quote": "US Newsstream - ProQuest\nUS Newsstream enables users to search current and extensive backfiles of U.S. news content and features top newspapers, wires, broadcast transcripts, blogs, and news sites in full-text format.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "• ProPublica",
+          "url": "https://haverhillpl.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Huffington Post",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search full-text coverage through ProQuest US Newsstream.",
+      "quote": "US Newsstream - ProQuest\nUS Newsstream enables users to search current and extensive backfiles of U.S. news content and features top newspapers, wires, broadcast transcripts, blogs, and news sites in full-text format.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "• Huffington Post",
+          "url": "https://haverhillpl.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "CNN Newswires",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search full-text coverage through ProQuest US Newsstream.",
+      "quote": "US Newsstream - ProQuest\nUS Newsstream enables users to search current and extensive backfiles of U.S. news content and features top newspapers, wires, broadcast transcripts, blogs, and news sites in full-text format.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "• CNN Newswires",
+          "url": "https://haverhillpl.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Politico",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search full-text coverage through ProQuest US Newsstream.",
+      "quote": "US Newsstream - ProQuest\nUS Newsstream enables users to search current and extensive backfiles of U.S. news content and features top newspapers, wires, broadcast transcripts, blogs, and news sites in full-text format.",
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "• Politico",
+          "url": "https://haverhillpl.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://haverhillpl.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://haverhillpl.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://haverhillpl.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://haverhillpl.org/technology-services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://haverhillpl.org/special-collections/research-requests/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://haverhillpl.org/policies/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://haverhillpl.org/library-faq/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://haverhillpl.org/library-card-application/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
