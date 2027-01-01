@@ -3430,3 +3430,18 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - MI0234. The borrowing page had labels only. The adult and student pages support remote resources and interlibrary borrowing. Kept descriptive names where product names were absent.
 - MI0237. The home delivery announcement is broader than the outreach page. Applied the latter’s eligibility conditions, monthly frequency and 20-item limit. The digital library index confirms online databases but does not name providers.
 - MI0239. The card policy includes Munising Public School District residents in Schoolcraft County. Used that broader eligibility. The current homepage lists Libby for magazines, so omitted the 2017 circulation policy’s Zinio reference. The MeLCat page is a placeholder and the circulation policy documents the service. Omitted ambiguous fractional-cent fees.
+
+### Shard 3 · New Hampshire · Batch 19
+
+- NH0179 excludes the aquarium coupon with 2026 summer dates. Dover lists a magazine exception in its loan table alongside a general renewal rule. Both are preserved.
+- NH0180 lists several pass discounts and digital products in fragments. Only the general museum pass statement is recorded. The digital directory also displays credentials, which are excluded from saved evidence.
+- NH0181 reimburses qualifying museum admission after a visit. I grouped the reimbursement with attraction passes and retained the receipt, funding and eligibility conditions.
+- NH0182 says Mango access expires on January 1, 2027. The replacement provider is unnamed. Neither is counted.
+- NH0187 · Enfield’s municipal library page returned HTTP 403 after an allowed robots review. Stopped on this host and deferred the record.
+- NH0188 prints fractional cents in its copy price rows. Preserved the wording without converting it to a dollar amount.
+- NH0189 lists different counts of desktop computers on its homepage and services page. Used the services page, which distinguishes the on-site laptop from the desktops.
+- NH0194 treats New England museum and exhibit reimbursement as an admission benefit. The library card link returned 404. An offer to set up a downloadable books account by email does not establish general online card registration.
+- NH0198 confirms Freedom cardholders may borrow at Effingham. No reverse arrangement was inferred.
+- NH0200 lists fractional cents for some printing and fax charges. Kept the prices verbatim without correcting the units.
+- NH0202 uses only the town page naming Gilmanton Corner Public Library. Iron Works and Year-Round are separate libraries.
+- NH0206 welcomes visitors regardless of residence, which does not establish card eligibility. Only the explicitly named park pass was counted.
