@@ -1,5 +1,27 @@
 # Decisions
 
+## 2027-01-01 · Partner evidence after #203–205
+
+- Added 74 benefits across 26 Illinois, Massachusetts and Michigan records.
+  Macomb, Manhattan-Elwood and Holland now have partner evidence while
+  local access remains unresolved. Preserved every prior local disposition,
+  source URL, initial date and retry list. No local reads were added.
+- Matched the shorter Marengo and Manhattan names to museum pass listings
+  by town and street address. Woodlands omits “Public” from the only
+  Tekonsha township system in the directory and roster. Its cooperative
+  pages did not expose a usable member list, so the direct digital
+  collection listing supports the borrowing claim. Counted the Traverse
+  Area listing once for the system.
+- Kept the Massachusetts parking passes specific to the three participating
+  libraries named by the state in this batch. Recorded CW MARS eligibility
+  and borrowing limits at the libraries stating them. Adams distinguishes
+  card acceptance from access to its own databases. Added both Illinois
+  digital collections at the regional level.
+- Checked 375 local excerpts on 49 saved texts and 32 regional excerpts
+  on seven more. Checked cached access rules for all 52 local page entries
+  and the seven new regional entries. Outages still require later-day
+  retries even when consortium services are available.
+
 ## 2027-01-01 · Iowa and checkpoint counts through #205
 
 - Checked 43 literal excerpts for 22 Iowa entries and reviewed cached
