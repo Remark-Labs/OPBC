@@ -1,5 +1,38 @@
 # Decisions
 
+## 2027-01-01 · Illinois benefits and regional collection checks
+
+- [Morrison-Talbott](https://waterloolibrary.org/illinois-reliable-information-sources/)
+  describes free IRIS database access for Illinois residents and the
+  barcode required when traveling out of state. Used the platform name
+  confirmed by [Stinson](https://stinsonlibrary.org/databases/).
+  The Secretary of State robots endpoint timed out. Illinois Heartland
+  and Find It Illinois failed certificate checks. Stopped at each failure
+  and respected exclusions at Galesburg, Normal, Orland Park and Lincoln.
+- [Schmaling](https://www.schmaling.lib.il.us/eread-illinois) distinguishes
+  Palace for participating RAILS and non-SHARE Heartland libraries from
+  cloudLibrary for participating SHARE libraries. [Princeton](https://princetonpl.org/e-books/)
+  documents the move off Boundless. BiblioBoard has separate statewide
+  eligibility without a card.
+- [Oak Park](https://www.oppl.org/about/policies/reciprocal-borrowing/)
+  identifies participating libraries as the boundary for reciprocal
+  borrowing. Preserved the electronic resource exclusion at Atwood-Hammond.
+  A reciprocal card alone does not establish digital access.
+- Park benefits include [Oak Park district passes](https://www.oppl.org/use-your-library/museum-passes/)
+  and [John Mosser's Galesburg discounts](https://johnmosserpubliclibrary.com/).
+  No statewide park entry entitlement inferred. For Explore More Illinois,
+  [Park Forest](https://www.pfpl.org/explore-more-illinois-0) allows three
+  reservations while [Forest Park](https://www.fppl.org/exploremoreillinois/)
+  allows two. Kept each limit with the issuing library.
+- Matched six Illinois systems and two from New Hampshire batch 131 by name
+  on the archived OverDrive rosters. The Digital Library of Illinois uses
+  Arcola Public Library for the only matching Arcola system in the state.
+  The [Arlington Heights collection](https://ahmlil.overdrive.com/support/card)
+  listed magazines only. Preserved six confirmed local exclusions,
+  Assumption's contact-only visit and Tarbell's title-only visit. None
+  counts as a substantive read. The Annawan archive has a recorded robots
+  404. All other state source URLs passed offline checks against saved rules.
+
 ## 2027-01-01 · Illinois access review after PR #128
 
 - Rechecked the [worker directory matches](workers/2.md). Altona had no
