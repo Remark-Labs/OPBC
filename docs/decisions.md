@@ -1,5 +1,27 @@
 # Decisions
 
+## 2027-01-01 · Shard 4 from Rapid City through Presho
+
+- [Rapid City](https://rapidcitylibrary.org/library-card) identifies its
+  Pennington County service area. Its [fee schedule](https://rapidcitylibrary.org/lending-and-fees-policy)
+  states the nonresident price in a table row. Retain the schedule but
+  leave the fee field unknown pending a sentence. The schedule also lists
+  stricter restrictions on equipment, pass loans and nonresident borrowing
+  in rows. Do not interpret missing restrictions as unrestricted access.
+  The FAQ and makerspace disagree on lamination width, so omit the width.
+- Confirmed Dewey County in Timber Lake and Tripp County in Winner on
+  their library sites. [Mobridge](https://mobridge.org/mobridge-library)
+  links A.H. Brown. The [State Library](https://library.sd.gov/SDSL/combo.aspx)
+  confirms Faith's combined facility. Only its public services count.
+  Omit school-only policies, bare lists of equipment and linked attachments.
+- The [park pass directory](https://library.sd.gov/sdstateparks/participating.aspx)
+  names Rapid City, Dewey County, Lemmon and Tripp County individually.
+  Keep Lemmon open for a local read. Both hostnames failed certificate
+  verification. The [city](https://www.lemmonsd.com/city-of-lemmon)
+  provides contact details. [Presho](https://cityofpresho.com/links/)
+  provides a checkout restriction and a social link. Keep that review
+  open too. Never treat a failed TLS check as permission to bypass it.
+
 ## 2027-01-01 · Arkansas card and lending policies
 
 - Reused four libraries’ public policy and service pages read during the
