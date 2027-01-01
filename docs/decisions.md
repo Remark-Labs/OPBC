@@ -574,6 +574,19 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-01 · Worker 5 · Batch 6
+
+- ID0027 defines resident and nonresident cards and states the term options before the fee schedule. Preserved that contiguous evidence for the card fields. The separate service price list has no supporting perk sentences.
+- ID0040 served only a page title. No service sentence or link was accessible without running site code. Flagged for follow-up and excluded from read totals.
+- ID0050 lists education kit limits as fragments without a sentence stating the benefit. Omitted the kits. Recorded yard games from the explicit checkout sentence.
+- ID0064 has no public URL in the state directory. Searches for the library in Prairie, Elmore County did not identify a service site. Excluded the similarly named Prairie River system in Lapwai.
+- ID0051 states that technology is available to take home with some on-site exceptions. Used the checkout periods and locations from its Technology Kits section for laptops and hotspots, excluding the separate In-House Technology list.
+- ID0055 reports that Lapwai is closed for repairs. Omitted its on-site facilities, including the seed library, while retaining the district’s mobile and homebound services.
+- ID0056 describes over 400 digital periodicals on the checkout page and over 500 magazines on the collection page. Used the supported lower bound and explicit unlimited checkout rule.
+- ID0069 publishes new nonresident pricing effective January 2, 2027. Preserved both schedules and recorded the transition date. No prices were inferred for the meeting rooms.
+- ID0073 had two DNS failures at the exact host listed by the state. No alternate official URL was confirmed. Recorded a provisional outage, distinct from the HTTP 403 responses at other libraries.
+- ID0063 labels its household rates as 2026 prices and states that it evaluates rates every January. Preserved the dated figures but left the 2027 household price unknown.
+
 ## 2027-01-01 · Worker 5 · Batch 5
 
 - GA0050 gives conflicting rules for requesting media from other systems. Recorded only the circulating books covered by both FAQ answers. The annual out-of-state fee appears only in a list fragment, so the amount remains unknown.

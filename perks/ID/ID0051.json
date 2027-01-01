@@ -1,0 +1,584 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Lewiston residents qualify for a free card with photo ID showing the current address or photo ID and mail with the current address.",
+      "quote": "Don’t have a library card yet? Any resident of Lewiston is eligible for a free library card! To get a card, bring a photo ID with your current address or a photo ID and a piece of mail with your current address.",
+      "url": "https://www.lewistonlibrary.org/625/Using-the-Library",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Visitors may be issued temporary cards.",
+      "quote": "Temporary cards and computer guest passes may be issued for those visiting the area.",
+      "url": "https://www.lewistonlibrary.org/625/Using-the-Library",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow ebooks and audiobooks, including Idaho partner collections for Valnet cardholders.",
+      "quote": "Libby is an online platform for you to borrow e-books and audiobooks to enjoy on any of your devices. Download the Libby App for easy access on your smartphone, tablet, or Kindle. Log in using your library card number and never worry about due dates again!\nValnet library card holders have access to library collections across Idaho through Partner Libraries! Hundreds of thousands of books, all on your Libby Shelf whenever you want. For more information on how to access these collections, watch this short Tutorial.",
+      "url": "https://www.lewistonlibrary.org/365/eBooks-Movies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Libraries Linking Idaho",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Idaho residents can search free full-text articles and reference materials.",
+      "quote": "The LiLI Databases (LiLI-D) provide full-text reference materials in the form of electronic articles from magazines, professional journals, newspapers, encyclopedias, reference books and more. LiLI tools are free to all Idaho residents.",
+      "url": "https://www.lewistonlibrary.org/243/Research",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Sign in to patron computers with a card number.",
+      "quote": "A library card is required to borrow library items and will give you free access to a variety of library resources including Libby, Lili.org, and other online databases. You can also use your new library card number to log into the library’s patron computers.",
+      "url": "https://www.lewistonlibrary.org/625/Using-the-Library",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Computer guest passes",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Visitors may receive guest passes.",
+      "quote": "Temporary cards and computer guest passes may be issued for those visiting the area.",
+      "url": "https://www.lewistonlibrary.org/625/Using-the-Library",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Renew online in Valnet, over the phone or at the library with a card.",
+      "quote": "You may renew materials online through your Valnet account; over the phone at 208-798-2525; or at the library with your library card.",
+      "url": "https://www.lewistonlibrary.org/625/Using-the-Library",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Place, check or cancel holds online or by phone, including items at other locations.",
+      "quote": "If the material you need is already checked out or at another location, the item can be placed on Hold. You may place a hold request, check the status of your hold, or cancel your hold online through your Valnet account or by calling the library where a staff member will be happy to assist you.",
+      "url": "https://www.lewistonlibrary.org/625/Using-the-Library",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Hold notifications",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Receive email, text or phone notification when holds arrive.",
+      "quote": "Once your hold is available, you will be notified by email, text message, or phone. Please make sure your contact information and notification preference is updated in your account.",
+      "url": "https://www.lewistonlibrary.org/625/Using-the-Library",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Book drops",
+      "limits": "unknown",
+      "restrictions": "No discs at Rosauers.",
+      "details": "Return books inside, on 5th Street or at Rosauers.",
+      "quote": "Patrons can return books to any of our book drop locations both inside or outside of the library:\nIn-library at any of the 1st Floor help desks.\nOn the outer wall of the 5th Street side of the building.\nIn the Rosauers parking lot at 332 Thain Road.\nPlease do not leave discs (DVDs, Audiobooks, etc.) in the Rosauers Book Drop.",
+      "url": "https://www.lewistonlibrary.org/625/Using-the-Library",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Reference assistance",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Ask staff for reference help without a card.",
+      "quote": "We encourage patrons to seek the assistance of library staff in finding answers and solutions to reference questions. A valid library card is NOT required to receive reference help; however, a valid card is needed to check out items from the library. Staff is prohibited from performing tasks of a personal business nature, such as giving tax advice, conducting business on behalf of the patron, recommending a medical practitioner or attorney, etc.",
+      "url": "https://www.lewistonlibrary.org/625/Using-the-Library",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Curbside pickup",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Request items by phone or through a library account for curbside delivery.",
+      "quote": "Library users may put items on hold through their library account or call the library to request items. We will bring your items out to you when you arrive to pick them up. No contact necessary!",
+      "url": "https://www.lewistonlibrary.org/625/Using-the-Library",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Book Club Kits",
+      "limits": "Two bags for 42 days. Holds allowed.",
+      "restrictions": "unknown",
+      "details": "Get books in multiple formats with a reading questionnaire.",
+      "quote": "These fun kits are split between Child, Teen and Adult books, and each one has multiple books in different formats, as well as a reading questionnaire.",
+      "url": "https://www.lewistonlibrary.org/828/Library-of-Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Checkout Period: 42 Days\nCheckout Limit: 2 Bags\nHolds Allowed: Yes",
+          "url": "https://www.lewistonlibrary.org/828/Library-of-Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Education, games and technology",
+      "limits": "Varies by kit.",
+      "restrictions": "Some technology is limited to in-library use.",
+      "details": "Borrow resources for learning, work and play.",
+      "quote": "We have dozens of resources for learning, playing, and working. While some technology can only be used in our library, everything else is available to bring home to experience on your own.",
+      "url": "https://www.lewistonlibrary.org/828/Library-of-Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Checkout Period/Checkout Limit/Hold Limit: Varies by Kit",
+          "url": "https://www.lewistonlibrary.org/828/Library-of-Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Forest Bound Kits",
+      "limits": "14 days. Checkout and hold limits vary by kit.",
+      "restrictions": "unknown",
+      "details": "Borrow outdoor adventure kits with tools and books.",
+      "quote": "These kits, created through grant funding, are outfitted with every tool, book, license and resource you need to get started with any outdoor adventure you want.",
+      "url": "https://www.lewistonlibrary.org/828/Library-of-Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Checkout Period: 14 Days\nCheckout Limit/Holds Allowed: Varies by Kit",
+          "url": "https://www.lewistonlibrary.org/828/Library-of-Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Makery Craft Kits",
+      "limits": "Six kits.",
+      "restrictions": "In-library use only. No holds.",
+      "details": "Use craft materials or beginner kits for embroidery, crochet and card making.",
+      "quote": "The Makery is a creative space where patrons can come to collaborate, learn, and make! Craft materials are available for patron use or you can check out one of our beginner Craft Kits to learn embroidery, crochet, card making, and more.",
+      "url": "https://www.lewistonlibrary.org/828/Library-of-Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Checkout Period: Time in Library\nCheckout Limit: 6 Kits\nHolds Allowed: No",
+          "url": "https://www.lewistonlibrary.org/828/Library-of-Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Memory Care Kits",
+      "limits": "Six kits for 28 days. Holds allowed.",
+      "restrictions": "unknown",
+      "details": "Borrow activities, images and sensory materials designed for people with memory issues.",
+      "quote": "Our Memory Care Kits are specifically designed for people suffering memory issues or other disorders. Activities, images and sensory items in these kits help stimulate memory and can help caretakers or family members gain a better understanding of what their loved one is going through.",
+      "url": "https://www.lewistonlibrary.org/828/Library-of-Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Checkout Period: 28 Days\nCheckout Limit: 6 Kits\nHolds Allowed: Yes",
+          "url": "https://www.lewistonlibrary.org/828/Library-of-Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Quiet room",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use a quiet room with filtered lighting.",
+      "quote": "Whether an adult or child needs something to hold or a place to stay, we have you covered. Kits, toys, and an entire quiet room with filtered lighting are just a few of our available resources for sensitive patrons.",
+      "url": "https://www.lewistonlibrary.org/828/Library-of-Things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Sensory-friendly kits and toys",
+      "limits": "Six kits. Holds allowed.",
+      "restrictions": "In-library use only.",
+      "details": "Use sensory resources at the library.",
+      "quote": "Whether an adult or child needs something to hold or a place to stay, we have you covered. Kits, toys, and an entire quiet room with filtered lighting are just a few of our available resources for sensitive patrons.",
+      "url": "https://www.lewistonlibrary.org/828/Library-of-Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Checkout Period: Time in Library\nCheckout Limit: 6 Kits\nHolds Allowed: Yes",
+          "url": "https://www.lewistonlibrary.org/828/Library-of-Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Adult learning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find computer and job skills resources.",
+      "quote": "Find a list of online adult learning resources. From learning about computers for the first time, to building your skills for a new job, and learning a new language, our adult learning page has something for everyone to continue lifelong learning.",
+      "url": "https://www.lewistonlibrary.org/158/E-Library",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Recursos para Hispanohablantes",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find resources for Spanish speakers.",
+      "quote": "Encuentra recursos para hispanohablantes.",
+      "url": "https://www.lewistonlibrary.org/158/E-Library",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Virtual library tour",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore the library layout and artifacts online.",
+      "quote": "Walk through the shelves of Lewiston Library like you're actually there! Learn about different artifacts and Points of Interest, learn our layout, and find things you didn't know we had!",
+      "url": "https://www.lewistonlibrary.org/158/E-Library",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Youth resources",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find tutorials and college preparation resources.",
+      "quote": "Find a wide variety of digital resources for children and teens. From databases to tutorials to college prep, there is something here for youth of any age.",
+      "url": "https://www.lewistonlibrary.org/158/E-Library",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Notary services",
+      "limits": "unknown",
+      "restrictions": "Appointment required.",
+      "details": "Limited notary services.",
+      "quote": "The library offers limited notary services by appointment only.",
+      "url": "https://www.lewistonlibrary.org/159/Services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing, scanning and copying",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use library computers or send mobile print jobs for pickup.",
+      "quote": "At the Lewiston City Library you can print, scan, or copy documents, photos, boarding passes, web pages, and more from our library computers. You can also send a mobile print request from your cell phone, tablet, or home computer and come to the library to pick it up.",
+      "url": "https://www.lewistonlibrary.org/159/Services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "HomeBound Service",
+      "limits": "unknown",
+      "restrictions": "Lewiston residents unable to visit the library.",
+      "details": "Volunteers deliver requested or staff-selected materials.",
+      "quote": "Homebound Service is available to any Lewiston resident unable to visit the library. Library staff selects materials based upon an individual’s interest, or a reader’s specific request, and a library volunteer delivers the materials to the reader’s home.",
+      "url": "https://www.lewistonlibrary.org/159/Services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Request books unavailable in the library system.",
+      "quote": "ILL is invaluable for library patrons who can't find the book they need within their library system. While there are some restrictions, most books from other libraries are only a form away from being in your hands!",
+      "url": "https://www.lewistonlibrary.org/159/Services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Lewiston Library On the Go",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The outreach vehicle carries 400 books, laptops and tablets.",
+      "quote": "Our Outreach Vehicle is filled up and making the rounds! It carries 400 books, 14 laptops and tablets, free Wi-Fi and tons of programs. Check the schedule every month to stay up-to-date on planned stops and special events, click on the interactive map to get directions, and watch our slideshow as On the Go continues to help the community!",
+      "url": "https://www.lewistonlibrary.org/159/Services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Mobile Wi-Fi",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The outreach vehicle offers free Wi-Fi.",
+      "quote": "Our Outreach Vehicle is filled up and making the rounds! It carries 400 books, 14 laptops and tablets, free Wi-Fi and tons of programs. Check the schedule every month to stay up-to-date on planned stops and special events, click on the interactive map to get directions, and watch our slideshow as On the Go continues to help the community!",
+      "url": "https://www.lewistonlibrary.org/159/Services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Room reservations",
+      "limits": "unknown",
+      "restrictions": "Must be at least 18 to reserve.",
+      "details": "Reserve rooms and spaces for public use.",
+      "quote": "The Lewiston City Library has a variety of rooms and spaces available for public use. To reserve a room, follow the link for you selected room and submit the reservation request form. Must be 18 years or older to reserve a room.",
+      "url": "https://www.lewistonlibrary.org/159/Services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Idaho Talking Book Service",
+      "limits": "unknown",
+      "restrictions": "Idaho residents unable to read standard print, hold a book or turn pages due to a temporary or permanent physical limitation.",
+      "details": "Borrow audiobooks for free.",
+      "quote": "Don’t let a physical limitation stop you from reading! Audio books and magazines can be loaned free to any Idaho resident who is unable to read standard print, hold a book, or turn pages due to a temporary or permanent physical limitation. This is a free service brought to you by the Idaho Commission for Libraries (ICFL).",
+      "url": "https://www.lewistonlibrary.org/159/Services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Idaho Talking Book Service",
+      "limits": "unknown",
+      "restrictions": "Idaho residents unable to read standard print, hold a book or turn pages due to a temporary or permanent physical limitation.",
+      "details": "Borrow magazines for free.",
+      "quote": "Don’t let a physical limitation stop you from reading! Audio books and magazines can be loaned free to any Idaho resident who is unable to read standard print, hold a book, or turn pages due to a temporary or permanent physical limitation. This is a free service brought to you by the Idaho Commission for Libraries (ICFL).",
+      "url": "https://www.lewistonlibrary.org/159/Services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Valnet Library Catalog",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Browse the physical collection and manage account details.",
+      "quote": "Browse the library’s physical collection and manage your account details in the Valnet Library Catalog. Log in using your library card number and explore what the library has to offer. Not finding what you need at the Lewiston City Library? Look through the physical collections of any of the 48 other Valnet member libraries and request a hold for an item to be sent to you.",
+      "url": "https://www.lewistonlibrary.org/365/eBooks-Movies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "limits": "Five monthly borrows and additional Bonus Borrows content in the final seven days.",
+      "restrictions": "Lewiston residents with a library card.",
+      "details": "Borrow audiobooks at no cost.",
+      "quote": "Lewiston residents can read, listen, and watch for free with a library card! Just go to Hoopladigital.com or download the app on your smart device, sign up, and start borrowing! Items include Music, Movies, Audiobooks and more!\nAll accounts are given 5 borrows a month, with additional Bonus Borrows content available in the last 7 days of the month. Borrow a Bingepass for multiple items at once for a longer period! Stream titles on your device, or download them for offline use!",
+      "url": "https://www.lewistonlibrary.org/365/eBooks-Movies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "limits": "Five monthly borrows and additional Bonus Borrows content in the final seven days.",
+      "restrictions": "Lewiston residents with a library card.",
+      "details": "Stream or download movies and music for free.",
+      "quote": "Lewiston residents can read, listen, and watch for free with a library card! Just go to Hoopladigital.com or download the app on your smart device, sign up, and start borrowing! Items include Music, Movies, Audiobooks and more!\nAll accounts are given 5 borrows a month, with additional Bonus Borrows content available in the last 7 days of the month. Borrow a Bingepass for multiple items at once for a longer period! Stream titles on your device, or download them for offline use!",
+      "url": "https://www.lewistonlibrary.org/365/eBooks-Movies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Digital Public Library of America",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore images, texts, video and sound from across the US.",
+      "quote": "Discover 49,883,271 images, texts, videos, and sounds from across the United States, including banned books, special events and exhibitions, even artwork.",
+      "url": "https://www.lewistonlibrary.org/365/eBooks-Movies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Internet Archive",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find free digital books.",
+      "quote": "Internet Archive is a non-profit library of millions of free books, movies, software, music, websites, and more.",
+      "url": "https://www.lewistonlibrary.org/365/eBooks-Movies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Internet Archive",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find free movies and music.",
+      "quote": "Internet Archive is a non-profit library of millions of free books, movies, software, music, websites, and more.",
+      "url": "https://www.lewistonlibrary.org/365/eBooks-Movies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "limits": "Up to three years of back issues.",
+      "restrictions": "Lewiston residents.",
+      "details": "Borrow magazines or subscribe to new issue alerts.",
+      "quote": "Lewiston residents: Libby now has Magazines available for checkout! With thousands of magazines to choose from, subscribe to your favorite mags to be notified of new issues, or read up to 3 years of back issues!",
+      "url": "https://www.lewistonlibrary.org/365/eBooks-Movies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "EBSCOhost E-book Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Browse full-text ebooks for all ages.",
+      "quote": "Browse EBSCO’s database of full-text ebooks for all ages. This database includes a full range of genres including adult fiction and non-fiction, young adult and children’s materials.",
+      "url": "https://www.lewistonlibrary.org/365/eBooks-Movies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find fiction recommendations and series information.",
+      "quote": "Find fiction reading recommendations for all ages. Search by book title, author, genre, or key plot points. Find information about a book series and discussion guides for book groups.",
+      "url": "https://www.lewistonlibrary.org/365/eBooks-Movies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList K-8 Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find fiction recommendations for grades K–8.",
+      "quote": "For readers in Grades K-8, find fiction reading recommendations by book titles, author, genre, series, or key plot points. Ready-to-go read-alike lists for popular titles.",
+      "url": "https://www.lewistonlibrary.org/365/eBooks-Movies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Bookworm",
+      "limits": "Monthly.",
+      "restrictions": "Parents of children receiving My First Books.",
+      "details": "Monthly early literacy newsletter with activities.",
+      "quote": "This early literacy newsletter is sent home to the parents of children receiving My First Books each month, and contains age-appropriate literacy information and activities.",
+      "url": "https://www.lewistonlibrary.org/365/eBooks-Movies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business, investing and career resources",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find small business, investing and job search resources.",
+      "quote": "Find resources for small businesses, learn how to invest your money, and get help with your job search.",
+      "url": "https://www.lewistonlibrary.org/243/Research",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Government and law resources",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find government and legal information.",
+      "quote": "Find helpful links to federal, state, and local government and legal information.",
+      "url": "https://www.lewistonlibrary.org/243/Research",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health and medicine resources",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find health information from medical journals and experts.",
+      "quote": "Find a wide variety of health information from medical journals to national health experts.",
+      "url": "https://www.lewistonlibrary.org/243/Research",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "History and genealogy databases",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access databases for history and genealogy research.",
+      "quote": "Learn about the Tsceminicum Club Local & Idaho History Room. Access a number of helpful databases for your historical and genealogical research.",
+      "url": "https://www.lewistonlibrary.org/243/Research",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Technology kits",
+      "limits": "One kit of each listed type for 14 days. Holds allowed.",
+      "restrictions": "unknown",
+      "details": "Borrow Mintbook laptops and mobile hotspots.",
+      "quote": "We have all sorts of specialized resources, everything from learning music to computers, gaming to rock polishing.",
+      "url": "https://www.lewistonlibrary.org/864/Education-Gaming-Technology",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "We have dozens of resources for learning, playing, and working. While some technology can only be used in our library, everything else is available to bring home to experience on your own.",
+          "url": "https://www.lewistonlibrary.org/828/Library-of-Things",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Technology Kits\nMintbook Laptops\nCheckout Period: 14 Days\nCheckout Limit: 1 Kit\nHolds Allowed: Yes\nLocation: All Help Desks",
+          "url": "https://www.lewistonlibrary.org/864/Education-Gaming-Technology",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Mobile Hotspots\nCheckout Period: 14 Days\nCheckout Limit: 1 Kit\nHolds Allowed: Yes\nLocation: 5th Street Desk",
+          "url": "https://www.lewistonlibrary.org/864/Education-Gaming-Technology",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.lewistonlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.lewistonlibrary.org/625/Using-the-Library",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.lewistonlibrary.org/828/Library-of-Things",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.lewistonlibrary.org/158/E-Library",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.lewistonlibrary.org/159/Services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.lewistonlibrary.org/365/eBooks-Movies",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.lewistonlibrary.org/243/Research",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.lewistonlibrary.org/864/Education-Gaming-Technology",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
