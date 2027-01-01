@@ -1,0 +1,42 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Andover Newspaper Archives",
+      "limits": "Not all years are available.",
+      "restrictions": "unknown",
+      "quote": "Click here to go to the Andover Newspaper Archives. We have finally uploaded them to the New York State Archives.",
+      "url": "https://www.andoverfreelibrary.org/andover-newspaper-archives/",
+      "date_read": "2027-01-01",
+      "details": "Access the local newspaper archive uploaded to the New York State Archives.",
+      "additional_sources": [
+        {
+          "quote": "Please note that our Newspaper Archives are just starting to be created. Not all years are available yet. If you have a specific request or if you would like to help, please contact the Library.",
+          "url": "https://www.andoverfreelibrary.org/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.andoverfreelibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://www.andoverfreelibrary.org/andover-newspaper-archives/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    }
+  ]
+}

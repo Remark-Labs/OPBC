@@ -1,0 +1,82 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "quote": "Stream movies, tv and documentaries free with your library card.",
+      "url": "https://belfastpubliclibrary.org/",
+      "date_read": "2027-01-01",
+      "details": "Stream movies, television and documentaries for free."
+    },
+    {
+      "type": "other",
+      "name": "Belfast Book Box",
+      "limits": "Return books and box at month end. Two consecutive missed pickups without notice suspend participation.",
+      "restrictions": "unknown",
+      "quote": "Click here to sign up for the Belfast Book Box program, which will provide you with a carefully curated box of library books, snacks, and other fun surprises every month!",
+      "url": "https://belfastpubliclibrary.org/book-box/",
+      "date_read": "2027-01-01",
+      "details": "Monthly selection of library books, snacks and surprises.",
+      "additional_sources": [
+        {
+          "quote": "Boxes are ready the first week of each new month for pick-up. At the end of the month, simply return the books and your box (but keep all the swag!).",
+          "url": "https://belfastpubliclibrary.org/book-box/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "If you can not pick up your box, please call, email or message us to let us know ahead of time, we can pause you for that month. If you don’t pick up for two months in a row without notifying us, we will remove your name from the program until you contact us to be added back on.",
+          "url": "https://belfastpubliclibrary.org/book-box/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Take-and-make craft kit",
+      "limits": "Basic craft supplies are not included.",
+      "restrictions": "unknown",
+      "quote": "Each month, stop in the Annex to pick up a free take-and-make craft kit! Every kit comes with all materials needed besides basic craft supplies (think scissors, a glue stick, etc.) and an easy to follow instruction sheet. We post on our Facebook page when a new kit is ready.",
+      "url": "https://belfastpubliclibrary.org/crafts/",
+      "date_read": "2027-01-01",
+      "details": "Pick up a free monthly kit and instructions at the Annex."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://belfastpubliclibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://belfastpubliclibrary.org/book-box/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://belfastpubliclibrary.org/crafts/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://belfastpubliclibrary.org/library-policies-forms/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://belfastpubliclibrary.org/programs/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}
