@@ -1,2 +1,35 @@
-# OPBC
-The OPBC (Open Patron Benefits Census) is an open census of what a public library card gets you, at public libraries across the United States: museum passes, tools, streaming, e-books, classes and more. Each benefit links to the library page it came from. Find your library and see what you're missing. A project of Remark Labs.
+# Open Patron Benefits Census
+
+A Remark Labs project documenting what a public library card gets you in the
+United States. The census covers benefits such as museum passes, borrowed tools,
+streaming, classes and research databases. Each published benefit needs a
+verbatim sentence and a link to its source.
+
+**Starting coverage on 2027-01-01 — 9,249 library systems listed, 0 libraries
+read, 0 perks documented.** No library websites have been surveyed for this
+initial release. An absent record means the library has yet to be reviewed.
+For subsequent progress, see the [worker logs](docs/workers/). Count libraries
+with nonempty `pages_read` as read, separately from attempts that found no site
+or could not access one.
+
+The [roster](data/libraries.json) is a JSON array sorted by IMLS identifier,
+with one library per line. It includes every FY 2024 administrative entity in
+the 50 states, DC and participating territories. A system can have many outlets.
+**IMLS supplies no website addresses.** A null website requires research before
+assigning a status. See [sources and reproduction](docs/SOURCES.md).
+
+## Contributing
+
+1. Read the [worker instructions](docs/WORKERS.md), [record format](docs/SCHEMA.md)
+   and [15 perk types](data/taxonomy.json).
+2. Work in your assigned [shard](shards/). Keep quoted evidence and source
+   snapshots together. Document judgment calls in [decisions](docs/decisions.md).
+3. Run the same offline checks as the pull request workflow using Python 3.11+
+   with no external packages.
+
+```sh
+python3 -m unittest discover -s tests
+python3 scripts/validate.py
+```
+
+Submit changes by pull request. Never push directly to main.

@@ -1,0 +1,142 @@
+"""Offline census checks. Run from any directory with Python 3.11+."""
+import gzip
+import json
+import sys
+from collections import Counter
+from datetime import date
+from pathlib import Path
+from urllib.parse import urlsplit
+
+ROOT = Path(__file__).resolve().parents[1]
+CARD = {"residents", "non_residents", "non_resident_fee", "statewide", "reciprocal", "online_signup"}
+STATUSES = {"done", "no_website", "site_unreachable", "blocked_by_robots", "nothing_found"}
+TYPES = set("""museum_and_attraction_passes park_passes library_of_things hotspots_and_devices
+ebooks_and_audiobooks streaming_video_and_music newspapers_and_magazines online_learning_and_tutoring
+research_and_reference_databases makerspace_and_equipment rooms_and_spaces in_person_services
+local_discounts_and_partnerships seed_library other""".split())
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def unique_object(pairs):
+    obj = dict(pairs)
+    require(len(obj) == len(pairs), "duplicate JSON key")
+    return obj
+
+
+def load(path):
+    return json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=unique_object)
+
+
+def fields(obj, expected):
+    require(isinstance(obj, dict), "expected an object")
+    diff = obj.keys() ^ set(expected)
+    require(not diff, f"missing or unexpected fields: {sorted(diff)}")
+
+
+def text(value, label):
+    require(isinstance(value, str) and value.strip(), f"expected nonblank {label}")
+
+
+def page_key(obj):
+    url, day = obj["url"], obj["date_read"]
+    text(url, "url")
+    parsed = urlsplit(url)
+    require(parsed.scheme in {"http", "https"} and parsed.hostname and not parsed.username
+            and not any(c.isspace() for c in url), f"invalid source URL: {url}")
+    text(day, "date_read")
+    require(date.fromisoformat(day).isoformat() == day, "expected YYYY-MM-DD")
+    return url, day
+
+
+def check_record(record, directory):
+    fields(record, {"status", "card", "perks", "pages_read"})
+    status = record["status"]
+    require(status in STATUSES, "invalid status")
+    require(isinstance(record["perks"], list), "perks must be an array")
+    require(bool(record["perks"]) == (status == "done"), "only done has one or more perks")
+    require(isinstance(record["pages_read"], list), "pages_read must be an array")
+    pages = {}
+    for page in record["pages_read"]:
+        fields(page, {"url", "date_read", "snapshot"})
+        key = page_key(page)
+        require(key not in pages, "duplicate page and date")
+        snapshot = page["snapshot"]
+        if snapshot is not None:
+            text(snapshot, "snapshot")
+            require(Path(snapshot).name == snapshot and snapshot.endswith(".txt.gz"),
+                    "expected .txt.gz basename")
+            path = directory / snapshot
+            require(path.resolve().is_relative_to(directory.resolve()) and not path.is_symlink(),
+                    "unsafe snapshot path")
+            with gzip.open(path, "rt", encoding="utf-8") as source:
+                snapshot = " ".join(source.read().split())
+            require(snapshot, "empty snapshot")
+        pages[key] = snapshot
+    require(status != "nothing_found" or pages, "nothing_found needs pages read")
+    require(status != "no_website" or not pages, "no_website cannot have pages read")
+
+    fields(record["card"], CARD)
+    for key, claim in record["card"].items():
+        if claim == "unknown":
+            continue
+        fields(claim, {"details", "quote", "url", "date_read"})
+        text(claim["details"], key)
+        text(claim["quote"], "card quote")
+        require(page_key(claim) in pages, f"{key} source missing from pages_read")
+    for perk in record["perks"]:
+        fields(perk, {"type", "name", "details", "limits", "restrictions", "quote", "url", "date_read"})
+        require(perk["type"] in TYPES, "unknown perk type")
+        for key in ("name", "details", "limits", "restrictions", "quote"):
+            text(perk[key], key)
+        body = pages.get(page_key(perk))
+        require(body, "perk needs a matching page and snapshot")
+        require(" ".join(perk["quote"].split()) in body, "quote missing from snapshot")
+
+
+def validate(root):
+    taxonomy = load(root / "data/taxonomy.json")
+    fields(taxonomy, TYPES)
+    for entry in taxonomy.values():
+        fields(entry, {"definition", "examples", "services"})
+        text(entry["definition"], "definition")
+        for k in ("examples", "services"):
+            require(isinstance(entry[k], list) and entry[k], f"expected {k}")
+            for value in entry[k]:
+                text(value, k)
+    libraries = load(root / "data/libraries.json")
+    states = {lib["id"]: lib["state"] for lib in libraries}
+    require(len(libraries) == len(states) == 9249 and list(states) == sorted(states),
+            "expected 9,249 unique, sorted library IDs")
+    assignments = Counter()
+    for i in range(1, 7):
+        codes = (root / f"shards/shard-{i}.txt").read_text().splitlines()
+        require(codes, f"empty shard {i}")
+        assignments.update(codes)
+    require(assignments == Counter(set(states.values())), "shards must partition all jurisdictions")
+
+    errors = []
+    count = 0
+    for path in sorted((root / "perks").rglob("*")):
+        if path.is_dir() and not path.is_symlink():
+            continue
+        try:
+            state = states.get(path.stem)
+            require(state and path == root / "perks" / state / f"{path.stem}.json"
+                    and not path.is_symlink(), "expected perks/<state>/<id>.json from roster")
+            check_record(load(path), root / "pages" / state / path.stem)
+            count += 1
+        except (ValueError, TypeError, OSError, EOFError) as exc:
+            errors.append(f"{path.relative_to(root)}: {exc}")
+    require(not errors, "\n".join(errors))
+    print(f"{len(states)} libraries, {count} records validated")
+
+
+if __name__ == "__main__":
+    try:
+        validate(ROOT)
+    except (ValueError, TypeError, OSError) as exc:
+        sys.exit(str(exc))

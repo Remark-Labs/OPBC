@@ -1,0 +1,89 @@
+# OPBC record format
+
+Use one UTF-8 JSON object in `perks/<state>/<id>.json`, e.g. `perks/AK/AK0001.json`.
+Copy the uppercase state and exact FSCSKEY from the roster. The path identifies
+the library. All fields shown below are required. Do not add fields or duplicate
+keys. No file means unprocessed.
+
+**A null roster website means IMLS did not collect a URL.** Identify the official
+site from a trustworthy public directory or government source and match name,
+city and state before reading it. Never bulk-label missing survey URLs as
+`no_website`. If identity is unresolved, leave it pending and flag the ID in
+your worker log.
+
+## Example
+
+This fictional example shows the complete structure. It is not census data.
+
+```json
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free for town residents",
+      "quote": "Town residents can get a free library card.",
+      "url": "https://library.example/cards",
+      "date_read": "2026-01-31"
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "library_of_things",
+      "name": "Drill",
+      "details": "Tool loan",
+      "limits": "Seven days",
+      "restrictions": "Adult cardholders",
+      "quote": "Adult cardholders can borrow a drill for seven days.",
+      "url": "https://library.example/tools",
+      "date_read": "2026-01-31"
+    }
+  ],
+  "pages_read": [
+    {"url": "https://library.example/cards", "date_read": "2026-01-31", "snapshot": null},
+    {"url": "https://library.example/tools", "date_read": "2026-01-31", "snapshot": "tools.txt.gz"}
+  ]
+}
+```
+
+## Status and evidence
+
+- `done` requires at least one supported perk. All other statuses require `perks: []`.
+- `no_website` means no public library site could be identified after checking reliable sources. Use an empty page list and all six card values set to `"unknown"`.
+- `site_unreachable` means a known site was down or timed out twice.
+- `blocked_by_robots` means robots rules prevented the review.
+- `nothing_found` requires at least one page read and no supported perks. It does not assert that a library offers none.
+
+Use the literal string `"unknown"` for each unsupported card fact. Otherwise
+provide an object with nonblank details, an exact supporting sentence, the
+HTTP(S) page URL and UTC reading date (YYYY-MM-DD). Include fee amount,
+currency and period when stated. A negative claim also requires evidence.
+
+Each perk field is a nonblank string. Choose a [taxonomy](../data/taxonomy.json)
+key for `type` and use canonical service spelling for `name` when available.
+Classify by the benefit actually described. For instance, use Libby under
+magazines for magazine access. Record distinct supported benefits separately.
+Avoid duplicates across pages. Use `other` only for an explicitly supported
+benefit outside the named types. Use `"unknown"` for unstated limits or
+restrictions. Omit a perk if the page provides no supporting sentence.
+Quote the sentence verbatim without adding quotation marks to the value.
+
+## Pages and snapshots
+
+List each successfully read content page once per URL and UTC date, including
+pages without findings. Exclude robots files, failed requests and redirects.
+Every citation must match a page by URL and date. For every page supporting a
+perk, save the main text (including the exact sentence) as gzip-compressed
+UTF-8 in `pages/<state>/<id>/<snapshot>`. Use a unique basename ending in
+`.txt.gz` per page, e.g. `2026-01-31-02.txt.gz`. Use JSON null for unsaved pages.
+Remove menus, scripts, footers, cookie notices and unrelated material.
+Save no credentials, private data or raw HTML. Reuse the same snapshot for all
+perks on that page. The validator collapses whitespace when matching quotes.
+Reviewers still check that quotes are full sentences and support the claims.
+
+Run `python3 scripts/validate.py` from the project root. It checks local files
+only and does not contact library sites.

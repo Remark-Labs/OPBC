@@ -1,0 +1,50 @@
+"""Rebuild the FY 2024 roster and worker assignments from the IMLS ZIP."""
+import csv
+import hashlib
+import io
+import json
+import sys
+from collections import Counter
+from pathlib import Path
+from zipfile import ZipFile
+
+ROOT = Path(__file__).resolve().parents[1]
+SHA256 = "73910b723f23d5ab6a45d472195621d5733a26c79e089494ae1e45f908bbbb8c"
+
+
+def count(value):
+    return int(value) if value and int(value) >= 0 else None
+
+
+def build(archive):
+    if hashlib.sha256(archive.read_bytes()).hexdigest() != SHA256:
+        raise ValueError("IMLS archive changed. Review source and field mapping before updating.")
+    with ZipFile(archive) as source:
+        raw = source.read("CSV/PLS_FY24_AE_pud24i.csv")
+    rows = csv.DictReader(io.StringIO(raw.decode("cp1252"), newline=""))
+    libraries = [
+        dict(id=r["FSCSKEY"], name=r["LIBNAME"], state=r["STABR"],
+             city=r["CITY"], county=r["CNTY"], website=None,
+             population_served=count(r["POPU_LSA"]), branches=count(r["BRANLIB"]))
+        for r in rows
+    ]
+    libraries.sort(key=lambda lib: lib["id"])
+    if len(libraries) != 9249 or len({lib["id"] for lib in libraries}) != len(libraries):
+        raise ValueError("Unexpected row count or duplicate library key")
+    lines = (json.dumps(lib, ensure_ascii=False) for lib in libraries)
+    (ROOT / "data/libraries.json").write_text("[\n" + ",\n".join(lines) + "\n]\n", encoding="utf-8")
+
+    counts = Counter(lib["state"] for lib in libraries)
+    groups = [[] for _ in range(6)]
+    loads = [0] * len(groups)
+    for state in sorted(counts, key=lambda code: (-counts[code], code)):
+        i = loads.index(min(loads))
+        groups[i].append(state)
+        loads[i] += counts[state]
+    for i, group in enumerate(groups, 1):
+        (ROOT / f"shards/shard-{i}.txt").write_text("\n".join(sorted(group)) + "\n")
+        print(i, loads[i - 1], *sorted(group))
+
+
+if __name__ == "__main__":
+    build(Path(sys.argv[1]))
