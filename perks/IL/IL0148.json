@@ -1,5 +1,5 @@
 {
-  "status": "blocked_by_robots",
+  "status": "done",
   "card": {
     "residents": "unknown",
     "non_residents": "unknown",
@@ -8,6 +8,119 @@
     "reciprocal": "unknown",
     "online_signup": "unknown"
   },
-  "perks": [],
-  "pages_read": []
+  "perks": [
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive",
+      "details": "Borrow e-books and audiobooks and place holds through Digital Library of Illinois.",
+      "limits": "unknown",
+      "restrictions": "Participating library card.",
+      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+      "url": "https://dlil.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Support - Digital Library of Illinois - OverDrive",
+          "url": "https://dlil.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "EBOOKS",
+          "url": "https://dlil.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "AUDIOBOOKS",
+          "url": "https://dlil.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
+          "url": "https://dlil.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Duquoin Public Library",
+          "url": "https://dlil.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "OverDrive",
+      "details": "Access digital magazines through Digital Library of Illinois.",
+      "limits": "unknown",
+      "restrictions": "Participating library card.",
+      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+      "url": "https://dlil.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Support - Digital Library of Illinois - OverDrive",
+          "url": "https://dlil.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Magazines",
+          "url": "https://dlil.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
+          "url": "https://dlil.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Duquoin Public Library",
+          "url": "https://dlil.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "SHARE",
+      "details": "Order materials at the library or from a computer or mobile device for delivery to the home library.",
+      "limits": "unknown",
+      "restrictions": "Patrons of SHARE member libraries.",
+      "quote": "The size of the consortium means that our patrons have access to over 8.2 million items, which they can order from their home library, their home computer, or their mobile device, and have delivered within days to their home library via the IHLS Functional 5-Day Delivery.",
+      "url": "https://share.illinoisheartland.org/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Member Libraries | SHARE",
+          "url": "https://share.illinoisheartland.org/connect/member-libraries",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "DQUP Du Quoin Public Library ZCA 28 South Washington Street, Duquoin, IL 62832 618-542-5045 Monday: 10:00am - 6:00pm",
+          "url": "https://share.illinoisheartland.org/connect/member-libraries",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "What this means is that member libraries share the cost of maintaining an expensive, but highly necessary technology, that makes the end-user’s experience more enjoyable. All of those services that patrons have come to expect—hold lists, speedy checkouts, and online catalogs—happen because of this technology. During our last fiscal year, SHARE members filled 1.6 million interlibrary loan requests, a feat made possible because we are committed to Sharing Heartland's Available Resources Equally (SHARE).",
+          "url": "https://share.illinoisheartland.org/about",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://dlil.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-dlil.txt.gz"
+    },
+    {
+      "url": "https://share.illinoisheartland.org/connect/member-libraries",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-share.txt.gz"
+    },
+    {
+      "url": "https://share.illinoisheartland.org/about",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-shareabout.txt.gz"
+    }
+  ]
 }
