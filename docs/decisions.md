@@ -78,3 +78,13 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0033. The chamber lists a social profile for both library entries. No public library website was identified in the directory checks.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
+
+## 2027-01-01 · Worker 1 · CT0001–CT0027
+
+- Andover's municipal library page returned HTTP 403 after the robots check. Leave CT0001 pending because this response establishes neither an outage nor a robots disallow.
+- The [Connecticut directory](https://portal.ct.gov/SOTS/Register-Manual/Section-IX/Public-Libraries-of-Connecticut) explicitly lists East Berlin Library Association and Berlin Free Library Association as having no website. I found no official library sites for those two associations. I recorded `no_website` for CT0006 and CT0008 and kept Berlin-Peck Memorial separate.
+- CT0005 and CT0010 had no qualifying sentence on the pages read. Beacon Falls listed passes without explaining a specific benefit in the available text. Bethel’s virtual resources and adult services pages exposed navigation only. Their `nothing_found` records describe the limits of this review.
+- CT0015 has the same directory URL as Blackstone, a different library. [Branford’s history](https://www.branford-ct.gov/355/Willoughby-Wallace-Memorial-Library) confirms the Stony Creek location. Use the matching Willoughby Wallace site instead.
+- CT0024’s card policy says every resident may apply, while the borrowing guide specifies age five and older. Recorded the fee and proof requirements from the policy and left the minimum age unresolved.
+- CT0026’s museum page lists a coupon expiring in 2014. Retained the general pass policy and omitted that coupon.
+- CT0027 returned HTTP 403. As with CT0001, I deferred the library without assigning an outage or robots status.
