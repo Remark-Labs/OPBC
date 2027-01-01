@@ -1,5 +1,23 @@
 # Decisions
 
+## 2027-01-01 · California benefit review and access counts
+
+- Cross-checked the [state COMPASS description](https://ocpsc.ca.gov/compass-the-california-online-media-program-for-access-and-student-success/)
+  against the [Commerce public library guide](https://www.commerceca.gov/298/Student-Research-Databases).
+  Record named student products under their own names and keep the student
+  eligibility. No remote state-employee subscriptions were generalized to
+  public cardholders. The newspaper offer comes from Calaveras County.
+- Alameda Free Library documents the statewide park vehicle rules and
+  local loan periods. Kern County distinguishes Palace loans from its other
+  collections. Scope reciprocal cards to the partners each source names.
+  For Larkspur the evidence supports only incoming Marin County cards.
+- Reused archived public library passages with their original dates.
+  Stopped at the state parks robots exclusion and Placer's robots denial.
+- Reconciled the new [shard 5 log](workers/5.md) with the coverage counts.
+  Buhl's title-only responses stay open. Greater Clarks Hill needs two later
+  retry days. Its reported split prevents attributing either successor's
+  benefits to the entire survey system.
+
 ## 2027-01-01 · South Dakota from Onida through Britton
 
 - Matched SD0101 through SD0079 against the service towns on library
