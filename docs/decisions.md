@@ -1,5 +1,26 @@
 # Decisions
 
+## 2027-01-01 · Minnesota from Windom through Edgerton
+
+- Continued shard 4 in reverse order, matching all 16 systems by name
+  and location to the Plum Creek collection. Counted five local reads.
+  Windom, Westbrook and Wabasso publish library services on their city
+  pages. Nobles County and Redwood Falls publish their own terms.
+  The other 11 library sites exclude collection. Kept each review open
+  even where partners documented benefits.
+- Used eight address-matched CareerForce listings only for the job
+  resources and connections described at each library. Lake Benton's
+  phone listings differ, but the street address, town and ZIP agree.
+  Did not infer that every location provides individual coaching.
+- Added four regional entries to Minnesota. Kept the 14-day digital
+  loan term and card recognition specific to Redwood Falls. The site
+  mentions a nonresident fee without giving its amount. Left that amount
+  unknown. The Nobles County park page had a survey and map links without
+  a borrowing statement, so no local park pass was recorded.
+- Checked 213 local excerpts against 37 saved texts and reviewed cached
+  access rules for 41 page entries. The 94 local benefits and four regional
+  entries are part of the first pass and do not count toward the audits.
+
 ## 2027-01-01 · Illinois and Michigan reviews after #198 and #199
 
 - Preserved Eau Claire's reciprocal terms for Sodus (MI0312) and added

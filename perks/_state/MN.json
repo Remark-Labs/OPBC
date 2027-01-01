@@ -1999,6 +1999,54 @@
       "quote": "OverDrive/Libby\nFind ebooks, eAudiobooks, eVideos and more! Read & listen on your computer or download the Libby app for Android & iOS. We continue to evaluate other platforms but at this time do not plan to add Hoopla to our list of service providers. OverDrive/Libby access is limited to SELCO region customers. Kanopy access is limited to those who live in Olmsted County.\nFor the best digital experience, we recommend downloading and using the Libby app.\nThe Rochester Public Library has a sharing relationship with the digital collections of SELCO and Traverse Des Sioux Libraries. Visiting users are only able to see and check-out available titles. Holds are not able to be placed on shared collections.",
       "url": "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/",
       "date_read": "2027-01-01"
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "scope": "Plum Creek cardholders as documented by Nobles County Library.",
+      "details": "Free ebook, audiobook and comic borrowing.",
+      "limits": "unknown",
+      "restrictions": "Plum Creek library card.",
+      "quote": "hoopla\nBorrow free movies, TV shows, audiobooks, ebooks\ncomic books and music from our library!\nAll you need is a Plum Creek library card.",
+      "url": "https://nclibrary.org/ebooks-main/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "scope": "Plum Creek digital collection as documented by Redwood Falls.",
+      "details": "Free ebooks and audiobooks through OverDrive. Downloaded titles can be read offline.",
+      "limits": "14 days.",
+      "restrictions": "Valid library card and internet connection to borrow.",
+      "quote": "With Overdrive, you can borrow and enjoy free eBooks and eAudiobooks from your library’s digital collection. All you need to get started is internet connection and your library card.\nGet started with Libby\nStep 1 – Install the Libby app from your device’s app store.\nStep 2 – Open the app and find your library. You can search by library name, city, or zip code. (Plum Creek)\nStep 3 – Browse your library’s collection and borrow a title. When prompted to sign in, you’ll need a valid library card.\nStep 4 – Borrowed title appears on your shelf and downloads to the app automatically when you’re connected to Wi-Fi, so you can read them when you’re offline.\nFrom your shelf, tap loans (at the top of the screen). From there, you can:\nTap Read With . . to choose where you’d like to read the book (Kindle or Libby), then finish sending to Kindle or start reading in Libby.\nTap Open in Libby to start reading or listening in the app.\nTap Manage Loan to see options like Renew and Return.\nLending period is 14 days.",
+      "url": "https://redwoodfallslibrary.org/how-do-i/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "borrowing_holds_and_fines",
+      "name": "Regional card recognition",
+      "scope": "Redwood Falls Public Library, Plum Creek Library System.",
+      "details": "Use a valid regional card from home or apply for a fee-based nonresident or temporary card.",
+      "limits": "unknown",
+      "restrictions": "Patrons living outside the Plum Creek Library System.",
+      "quote": "Patrons living outside the Plum Creek Library System may use a valid regional library card from their own community, or they may apply for nonresident or temporary library cards, which are available for a fee. Please contact the library at 507-616-7420 for more information.",
+      "url": "https://redwoodfallslibrary.org/get-a-library-card/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "interlibrary_loan",
+      "name": "Plum Creek resource sharing",
+      "scope": "Plum Creek Library System in southwestern Minnesota, as documented by Wabasso.",
+      "details": "Wabasso provides access to other member libraries’ collections.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Wabasso Library also offers access to the collections of 26 other public libraries operating in the Plum Creek Library System (PCLS), which is a federated regional public library system that covers southwestern Minnesota. This region was the setting of Laura Ingalls Wilder's classic book “On the Banks of Plum Creek,” from which the System takes its name. The 26 member public libraries of PCLS share resources, programs, personnel and technical innovations. By working together as a team, the libraries of Plum Creek are able to achieve common goals as well as meet the needs of their individual communities.",
+      "url": "https://wabasso.org/library/",
+      "date_read": "2027-01-01"
     }
   ],
   "pages_read": [
@@ -2086,6 +2134,26 @@
       "url": "https://tds.overdrive.com/support/card",
       "date_read": "2027-01-01",
       "snapshot": "mn-tds.txt.gz"
+    },
+    {
+      "url": "https://nclibrary.org/ebooks-main/",
+      "date_read": "2027-01-01",
+      "snapshot": "mn060e.txt.gz"
+    },
+    {
+      "url": "https://redwoodfallslibrary.org/how-do-i/",
+      "date_read": "2027-01-01",
+      "snapshot": "mn061q.txt.gz"
+    },
+    {
+      "url": "https://redwoodfallslibrary.org/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "snapshot": "mn061c.txt.gz"
+    },
+    {
+      "url": "https://wabasso.org/library/",
+      "date_read": "2027-01-01",
+      "snapshot": "mn065m.txt.gz"
     }
   ]
 }
