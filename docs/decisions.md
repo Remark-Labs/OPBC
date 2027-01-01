@@ -2050,3 +2050,27 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - FL0091. The help page lists ten Libby items and the ebooks page lists fifteen. Retained both sources and the agreed 14-day period. The simultaneous checkout limit is unknown.
 - FL0094. The directory catalog showed only a loading screen. Used the matching city library pages on www.altamonte.org after checking that host’s rules. The city explicitly describes free three-year cards for city residents and extends membership to Seminole County residents without specifying the county fee there.
 - FL0118. The [USCRI entry](https://uscricrd.ucresourcecenter.org/directory/47657) matches Citrus Springs Memorial Library at 1826 W Country Club Blvd., Citrus Springs, FL, and states “No website available”. The state public library directory lists Citrus County Library System separately. No independent site could be identified.
+
+### Shard 6 · Michigan starting at MI0015
+
+- MI0015. Used the full database descriptions in place of truncated digital previews. The Library of Things page states the general checkout terms separately from the individual item descriptions. Saved both passages for each item.
+- MI0016. Excluded the Wi-Fi password. The nonresident fee has separate senior and reciprocal exemptions.
+- MI0017. The library distinguishes its resident-only digital accounts from the Michigan eLibrary collection. Kept the statewide service separate. Omitted a store identifier and print code.
+- MI0018, MI0021, MI0023, MI0024 and MI0034. The shared robots check excluded the homepage. No library content requested.
+- MI0025. Recorded computers and internet. The Activity Pass announcement gave no sentence describing an admission benefit.
+- MI0026 and MI0027. The Briggs Public Library directory listing matches Briggs District Library by Saint Johns street address and phone. The Benton Harbor site identifies the renamed Mamie L. Yarbrough Benton Harbor Public Library.
+- MI0032. Discarded a namesake homepage with Alabama service links. The [Superiorland Library Cooperative](https://superiorlandlibrary.org/libraries/) identifies the Michigan system at 411 South Sophie Street and links to the City of Bessemer.
+- MI0019. Both connections timed out before an HTTP response at https://www.baldwinlib.org/robots.txt. Applied the two-timeout rule, with no content read. MI0020 reset both connections. Deferred because a connection reset could reflect access filtering.
+- MI0022. Certificate hostname mismatch on both robots requests. Left pending without bypassing TLS validation.
+- MI0032. The city page offers catalog, OverDrive and card-form links only. No benefit sentence. Flag for incomplete local evidence.
+- MI0026. The makerspace page describes open hours or training while the room policy requires training and a signed agreement. Preserved both passages. The card membership fee has no stated period.
+- MI0027. The services page directs reciprocal borrowers to their own libraries for Libby and hoopla, so this does not establish local access. The checkout table alone gives no complete benefit sentence.
+- MI0036. The Library Network directory search matched Blair Memorial Library at 416 North Main in Clawson. Its directory host returned 403 for robots. Independent search identified the City of Clawson library page. The city robots file excludes GPTBot. No page read on either host.
+- MI0033. Two DNS failures at www.betsievalleydistrictlibrary.org. The public library’s indexed Ploud homepage matches the Thompsonville system and excludes all paths via robots. Recorded the explicit restriction without requesting content.
+- MI0028. The policy preview confirms both resident and nonresident cards. The subsequent conditions were truncated, so fees remain unknown.
+- MI0029. The Library of Things path is explicitly disallowed and was not requested. The homepage separately documents hotspot loans. Only permitted pages may supply additional terms.
+- MI0030. Preserved the general home-library guidance alongside work and property eligibility. The $125 annual local-only card is explicitly for people outside the TLN service area.
+- MI0031. The library lists students, workers and property owners as qualifying while also requiring proof of district residence. Kept both statements. Omitted bare service names, rates and loan tables without a supporting service sentence.
+- MI0035. The free fax allowance has no explicit period. Kept the daily limit only for black-and-white pages. The Library of Things policy covers three categories, with the inventory saved alongside the complete checkout rule.
+- MI0037. Excluded the unavailable accessibility workstation and a class signup code. Preserved the separate reservation deadlines for interpreter and amplification services.
+- MI0039 and MI0041. The MAP links redirect to a statewide page that does not name either system. No local pass benefit inferred. MI0040 independently documents pass checkout on the library homepage. MI0041 lists cake pans as upcoming and fax and lamination as rates only.
