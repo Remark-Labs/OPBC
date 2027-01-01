@@ -1466,3 +1466,22 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - CA0196. The fee options apply when free-card documentation requirements are not met. Kept the qualifying property owner and rental documentation in the supporting passage.
 - CA0207. Omitted Zip Books because Victorville says funding has been exhausted and new requests are closed.
 - Worker 2 offline robots review. The earlier OPBC and wildcard review missed named crawler exclusions now covered by scripts/robots.py. Removed 369 previously committed perks and discarded 143 draft perks. Removed 112 snapshots across both groups. The expanded check supersedes prior collection notes for AK0016, CA0036, CA0044, CA0061, CA0074, CA0080, CA0083, CA0092, CA0105, CA0127, CA0133, CA0136, CA0142, CA0194, CA0198, CA0199, CA0209 and CA0211. All are blocked_by_robots. CA0019 retains 20 perks from the permitted library domain after removing four from the excluded city site. No new requests were made to the excluded hosts after detection. The new checker also applies the longest delay across all groups, so previous pauses based on OPBC and wildcard groups alone may have been shorter on some hosts.
+
+## 2027-01-01 · Worker 3, ninth batch
+
+- MO0119 · The declaration “We offer the following services” continues into a list. Preserved the introduction together with its uninterrupted list for each directly named service. Did not infer take-home devices or online registration.
+- MO0121, MO0123 and MO0127 · Two connection attempts per robots endpoint timed out without HTTP. Recorded site_unreachable.
+- MO0122 · The www host redirected robots to bocolib.com, which returned HTTP 404 for robots.txt. Applied the project minimum delay to the canonical host.
+- MO0124 and MO0126 · The repository checker found explicit GPTBot exclusions on both sites. No content pages requested.
+- MO0125 · The home page links to the bare domain. Checked both hosts separately. Each specifies a 20-second delay.
+- MO0128 · Kept the eligibility statements with their county lists. The online application is offered alongside branch signup. Out-of-area applicants must apply in person. Did not treat this as statewide eligibility.
+- MO0130 · The city's robots endpoint returned HTTP 404. Applied the project minimum delay to the library’s municipal pages.
+- MO0132, MO0137, MO0138 and MO0143 · The repository checker returned GPTBot exclusions on each library’s host. No content pages requested.
+- MO0140 · Marshall timed out twice during the connection to its robots endpoint. No HTTP response on either attempt.
+- MO0145 · Clarence’s robots file explicitly disallows GPTBot. No content pages requested.
+- MO0147 · Jefferson County returned HTTP 404 for robots.txt. Applied the project minimum delay.
+- MO0125 · The meeting, newspaper and tutoring URLs lead to external reservation, barcode or provider pages. Did not follow those redirects. The passport redirect returned to the already checked www host. The eCard terms concern online collections only.
+- MO0130 · Chaffee lists photocopy and fax prices and public access computers as labels without a supporting service sentence. No supported perks on the three pages read. Recorded nothing_found.
+- MO0151, MO0160, MO0162, MO0164 and MO0166 · Robots rules disallow GPTBot. No content pages requested.
+- MO0141 · Preserved the St. James nonresident rate table with its eligibility statement. The printing page lists copying in a heading only, so only printing is recorded.
+- MO0147 · The Library of Things page lists items without a sentence stating that they can be borrowed. No individual item loans were inferred. The computer page gives both 16 and 18 as age thresholds for visitors without a card, so that threshold remains unknown. The eCard closure applies specifically to new eCard applications.
