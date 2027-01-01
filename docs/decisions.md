@@ -1,5 +1,21 @@
 # Decisions
 
+## 2027-01-01 · Clarendon through Cherokee
+
+- The state library directory identifies Cherokee County Library in
+  Gaffney. Its robots file excludes GPTBot from all paths, so no local
+  content was requested. Retain the local exclusion alongside the
+  independent Jasmine Digital Library and SCLENDS membership evidence.
+  Chesterfield's public pages left card eligibility and fees unspecified.
+- Chester's borrowing guidelines document free use by property owners,
+  employees and SCLENDS patrons. Retain these exceptions alongside the
+  $25 annual out-of-county rate. Clarendon lists a limited card for
+  Sumter County residents without specifying whether it costs the same
+  as the general $10 two-year card. No reverse agreement inferred.
+- Keep the Clarendon state park pass loan period and attraction details
+  local. Do not generalize those checkout terms statewide. Read only
+  public text. Omit sign-in credentials, forms and calendar material.
+
 ## 2027-01-01 · South Carolina systems SC0018 through SC0014
 
 - Read five systems in descending order using the state directory and the
