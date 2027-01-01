@@ -1,5 +1,26 @@
 # Decisions
 
+## 2027-01-01 · South Dakota, Avon through Alcester
+
+- Matched 33 systems by town, local public service pages and the named
+  [digital consortium](https://southdakota.overdrive.com/support/card) and
+  [park pass](https://library.sd.gov/sdstateparks/participating.aspx) lists.
+  Only the public service of joint libraries is included. The bookmobile
+  explains the roster address discrepancy and explicitly serves both
+  Hamlin and Codington counties. SD0075 and SD0160 still lack sufficient
+  evidence for a local status or a named program benefit.
+- Keep seven local reviews open. Avon, Dell Rapids and Lennox returned
+  directory or navigation text without usable policies. Menno excluded the
+  page. Brookings and Vermillion did not yield usable robots files. The
+  Milbank library certificate expired. Excluded a namesake site describing
+  Crittenden and Corinth in Kentucky. None of those seven systems counts
+  as a local read.
+- Preserve [Yankton's](https://cityofyankton.org/departments_services/yankton_community_library/about_the_library/library_faqs.php)
+  local services separately from its city, county and out-of-county
+  registration rules. [Watertown](https://www.watertownsd.gov/185/Get-a-Library-Card)
+  only showed 2026 prices. Keep the current fee unknown. Where local sources
+  only list service names, retain no claim from those labels alone.
+
 ## 2027-01-01 · Partner benefits and local access reviews
 
 - Matched seven Alaska systems by name in both the [Alaska Library

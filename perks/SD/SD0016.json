@@ -1,0 +1,96 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "The library registers patrons at their first visit without requiring a card.",
+      "quote": "Library Card not needed, patrons are entered in a system at their first visit!",
+      "url": "https://www.irenesd.com/city-services-utilities",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Digital loans from the Black Hills Library Digital Consortium and Siouxland Libraries with a South Dakota Digital Consortium card.",
+      "quote": "You can use your South Dakota Digital Consortium card to borrow titles from these partner libraries:\nBlack Hills Library Digital Consortium\nSiouxland Libraries",
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "South Dakota Titles To Go",
+      "details": "Borrow e-books and audiobooks from the South Dakota consortium on a personal device.",
+      "limits": "Automatic return on the due date.",
+      "restrictions": "Local card from a participating library.",
+      "quote": "South Dakota Titles to Go, provided by OverDrive and facilitated by the state library, gives participating public library patrons the ability to check out a variety of audiobooks and ebooks to their personal device. Titles are automatically returned when due.\nParticipating libraries sign participation agreements with OverDrive, which manages all billing and financial aspects directly with the participating library.\nList of Member Libraries\nAccess to the South Dakota Titles To Go library collection is granted to users through their own local libraries. If your local library is a member of the South Dakota Titles To Go consortium, your local library card will give you access.",
+      "url": "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Irene School/Community Library",
+          "url": "https://southdakota.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby reciprocal lending",
+      "details": "Borrow digital titles from the Black Hills Library Digital Consortium and Siouxland Libraries.",
+      "limits": "unknown",
+      "restrictions": "South Dakota Digital Consortium card.",
+      "quote": "You can use your South Dakota Digital Consortium card to borrow titles from these partner libraries:\nBlack Hills Library Digital Consortium\nSiouxland Libraries",
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Irene School/Community Library",
+          "url": "https://southdakota.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "park_passes",
+      "name": "Check Out South Dakota State Parks",
+      "details": "Borrow a state park pass free of charge.",
+      "limits": "Up to three days.",
+      "restrictions": "unknown",
+      "quote": "Library patrons can check out a state park pass from a participating library, free of charge, for up to three days.",
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Irene-Wakonda School / Irene Public Library\nIrene",
+          "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.irenesd.com/city-services-utilities",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sd16-city.txt.gz"
+    },
+    {
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sd-consortium.txt.gz"
+    },
+    {
+      "url": "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sd-titles.txt.gz"
+    },
+    {
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sdparks-local.txt.gz"
+    }
+  ]
+}
