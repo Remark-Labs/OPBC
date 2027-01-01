@@ -66,3 +66,15 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
   collection name and avoid presenting a future Libby migration as current.
 - The Maine government robots endpoint returned 403. No content was collected
   from that host. Program operators and participating libraries provided evidence.
+
+## Worker 2, 2027-01-01
+
+- AK0001. The [Alaska Library Network directory](https://www.aklib.net/testtable/) identifies anchorpointlibrary.com for Anchor Point Public Library in Anchor Point, AK. Repeated DNS lookups failed when requesting robots.txt over HTTPS and HTTP. Recorded `site_unreachable` because the library has a listed address.
+- AK0007. The borough lists Big Lake Public Library in Wasilla and links to its branch page. After the 60-second crawl delay, the page returned HTTP 200 with a title but no readable service text or navigation. Recorded `nothing_found` without inferring that services are absent.
+- AK0011. The Chiniak community directory says “Website to come soon.” Its links point to a social profile and a credentialed catalog. Treated these as directory entries, not a public library website.
+- AK0017. The legacy city URLs returned 404. The [municipal sitemap](https://www.craigak.com/sitemap.xml) led to the current library pages. The visitor deposit is refundable under stated conditions, so it is included under visitor eligibility and the fee remains unknown.
+- AK0020. HTTP 403 on the municipal robots file does not establish an explicit disallow rule or an outage. Deferred for coordinator review.
+- AK0032 and AK0038. Deferred after HTTP 403 at robots.txt, as for AK0020. No library pages requested.
+- AK0033. The chamber lists a social profile for both library entries. No public library website was identified in the directory checks.
+- AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
+- AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
