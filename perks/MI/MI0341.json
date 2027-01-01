@@ -1,0 +1,104 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Applicants must complete a form and present a valid driver’s license or Michigan ID. Under 18 requires signed parent or guardian consent.",
+      "quote": "All borrowers must have a valid library card to borrow library materials. Patrons must fill out an application form to register for a library card. A library card will be issued upon presentation of valid identification in the form of a Driver’s License or Michigan ID card from the Office of the secretary of State.\nPatrons under the age of 18 must have a parent or guardian give their signed consent on the application form before a card can be issued to them. By signing, the parent/guardian agrees to be legally responsible for any accrued fines/fees assessed to the minor child.",
+      "url": "https://mullett-townshipmi.gov/library/",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Seasonal visitors with verifiable local contact information receive a three-month card.",
+      "quote": "A temporary three (3) month card will be issued to seasonal visitors who provide verifiable local contact information.",
+      "url": "https://mullett-townshipmi.gov/library/",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "rooms_and_spaces",
+      "name": "Library facility",
+      "details": "Use the library during business hours.",
+      "quote": "The Topinabee Public Library is open to all for general use of the facility. The building may not be used by any group or individual when the library is not open for business. The building may be used by the Friends of the Library after hours on approval of the Library Board and with a member of the staff or board present.",
+      "limits": "unknown",
+      "restrictions": "Open to all.",
+      "url": "https://mullett-townshipmi.gov/library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Circulating materials",
+      "details": "Borrow circulating items.",
+      "quote": "All library materials which circulate will be loaned for a two (2) week period.",
+      "limits": "Two weeks.",
+      "restrictions": "Valid library card required.",
+      "url": "https://mullett-townshipmi.gov/library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://mullett-townshipmi.gov/library/",
+          "date_read": "2027-01-01",
+          "quote": "All borrowers must have a valid library card to borrow library materials. Patrons must fill out an application form to register for a library card. A library card will be issued upon presentation of valid identification in the form of a Driver’s License or Michigan ID card from the Office of the secretary of State."
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "details": "Renew at circulation, by phone or online.",
+      "quote": "All items may be renewed at the circulation desk, by phone or online. Renewals are acceptable for all items not on reserve by another patron.",
+      "limits": "unknown",
+      "restrictions": "No renewals on items reserved by someone else.",
+      "url": "https://mullett-townshipmi.gov/library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Reserves",
+      "details": "Reserve circulating items and receive availability notices by phone or email.",
+      "quote": "A reservation may be placed on any circulating item. When the item becomes available the patron will be notified by phone or email.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mullett-townshipmi.gov/library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary Loan",
+      "details": "Borrow materials from another library.",
+      "quote": "Inter-Library Loans\nInter-library loans are due on the date indicated by the lending library. Limits Ten (10) items per card total. Patrons holding temporary cards may borrow three (3) items total.",
+      "limits": "Lending library sets the due date.",
+      "restrictions": "unknown",
+      "url": "https://mullett-townshipmi.gov/library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Temporary card borrowing",
+      "details": "Borrow with a temporary card.",
+      "quote": "Inter-library loans are due on the date indicated by the lending library. Limits Ten (10) items per card total. Patrons holding temporary cards may borrow three (3) items total.",
+      "limits": "Three items total on a three-month card.",
+      "restrictions": "Seasonal visitors with verifiable local contact information.",
+      "url": "https://mullett-townshipmi.gov/library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://mullett-townshipmi.gov/library/",
+          "date_read": "2027-01-01",
+          "quote": "A temporary three (3) month card will be issued to seasonal visitors who provide verifiable local contact information."
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://mullett-townshipmi.gov/library/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    }
+  ]
+}

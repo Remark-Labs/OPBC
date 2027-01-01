@@ -1,0 +1,761 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Residents and taxpayers can register at circulation with an application, photo ID and proof of eligibility. Resident children 5–17 must be present with a parent or legal guardian.",
+      "quote": "Any St. Clair Shores resident or taxpayer is eligible to register for a library card. To obtain a card, bring the following to the circulation desk inside the building:\nA completed application\nPhoto ID (driver's license, driver's permit, state ID, passport)\nProof of residency or taxpayer status\nProof of Residency\nAdditional proof is not required if your picture ID already identifies your St. Clair Shores residence. Proof of residency or taxpayer status may be any of the following current documents indicating your name: a tax receipt, lease agreement, rent receipt, property transfer affidavit, mortgage/closing statement, automobile registration, or utility bill.\nCards for Minors\nChildren, ages 5-17, residing in St. Clair Shores are eligible for a library card. A parent or legal guardian* must be present with the child when submitting the library card application.\nThe parent or legal guardian must also sign the application regarding permission for access to unfiltered internet and is responsible for all materials checked out under their children's cards.\n*Legal guardians must provide proper ID and court-appointed guardianship documents.",
+      "url": "https://www.scsmi.net/1172/Library-Cards",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "People living outside the Suburban Library Cooperative may purchase a borrower card.",
+      "quote": "People living outside the Suburban Library Cooperative (see About Us) can purchase a borrower's card for $200. Please see the circulation desk for more information.",
+      "url": "https://www.scsmi.net/1172/Library-Cards",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": {
+      "details": "$200 outside the Suburban Library Cooperative. Period unknown.",
+      "quote": "People living outside the Suburban Library Cooperative (see About Us) can purchase a borrower's card for $200. Please see the circulation desk for more information.",
+      "url": "https://www.scsmi.net/1172/Library-Cards",
+      "date_read": "2027-01-01"
+    },
+    "statewide": {
+      "details": "Request a MILibraryCard sticker at circulation to use selected materials and services at participating libraries statewide.",
+      "quote": "The St. Clair Shores Public Library is a participant in the MILibraryCard program, a statewide borrowing program. Patrons may request an identifying sticker for their card from the Circulation Desk in order to visit and have access to certain materials and services at this list of libraries.",
+      "url": "https://www.scsmi.net/1172/Library-Cards",
+      "date_read": "2027-01-01"
+    },
+    "reciprocal": {
+      "details": "Reciprocal borrowing at all Suburban Library Cooperative libraries.",
+      "quote": "St. Clair Shores Public Library patrons are eligible to borrow materials from any library within the Suburban Library Cooperative, and patrons from those libraries are welcome to borrow materials from our library.",
+      "url": "https://www.scsmi.net/1172/Library-Cards",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Card renewal",
+      "details": "Bring the expired card, current identification and proof of residency if required.",
+      "quote": "Library cards periodically expire and require renewal. To renew your Library card, please bring your card, current ID, and if required (see \"Get a Library Card\"), proof of residency to the library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.scsmi.net/1172/Library-Cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Replacement cards",
+      "details": "Replace a lost card with a new application.",
+      "quote": "If you lose your card, you may obtain a replacement for $2. A new application must be submitted (see \"Get a Library Card\").",
+      "limits": "$2.",
+      "restrictions": "unknown",
+      "url": "https://www.scsmi.net/1172/Library-Cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Checkout with ID",
+      "details": "Use current identification instead of a library card to borrow materials.",
+      "quote": "Patrons must provide their library cards or current, unexpired identification when borrowing materials or requesting information about their accounts.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.scsmi.net/1172/Library-Cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Suburban Library Cooperative",
+      "details": "Borrow at any library in the cooperative.",
+      "quote": "St. Clair Shores Public Library patrons are eligible to borrow materials from any library within the Suburban Library Cooperative, and patrons from those libraries are welcome to borrow materials from our library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.scsmi.net/1172/Library-Cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "MeLCat",
+      "details": "Request titles beyond local and cooperative collections for free.",
+      "quote": "The St. Clair Shores Public Library is a member of MeLCat (the Michigan eLibrary Catalog). Patrons are encouraged to use this free inter-library loan service to gain access to innumerable titles beyond what is offered by our collection or the local cooperative.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.scsmi.net/1172/Library-Cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "MILibraryCard",
+      "details": "Visit participating libraries to use selected materials and services.",
+      "quote": "The St. Clair Shores Public Library is a participant in the MILibraryCard program, a statewide borrowing program. Patrons may request an identifying sticker for their card from the Circulation Desk in order to visit and have access to certain materials and services at this list of libraries.",
+      "limits": "unknown",
+      "restrictions": "Request an identifying sticker from circulation.",
+      "url": "https://www.scsmi.net/1172/Library-Cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "details": "Renew locally owned items without reserves.",
+      "quote": "Items owned by our library, excluding new fiction/nonfiction, can be renewed two times, provided there are no reserves on the material.",
+      "limits": "Twice.",
+      "restrictions": "Excludes new fiction and nonfiction.",
+      "url": "https://www.scsmi.net/1172/Library-Cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Book drop",
+      "details": "Return materials when the library is closed for check-in as of the last business day.",
+      "quote": "Items in the book drop are checked in using the last business day's date.\nUnless otherwise marked, items may be returned in the book drop.\nThe book drop is open when the library is closed.",
+      "limits": "unknown",
+      "restrictions": "Unless marked otherwise.",
+      "url": "https://www.scsmi.net/1172/Library-Cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Michigan Activity Pass",
+      "details": "Visit participating cultural destinations at a discount.",
+      "quote": "Michigan Activity Pass\nMichigan Activity Pass\nMAP provides Michigan library cardholders the opportunity to discover and explore participating cultural destinations, parks, campgrounds and recreation areas in the state at a discounted rate.",
+      "limits": "unknown",
+      "restrictions": "Michigan library cardholders.",
+      "url": "https://www.scsmi.net/1185/Services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "park_passes",
+      "name": "Michigan Activity Pass",
+      "details": "Receive discounts at participating parks, campgrounds and recreation areas.",
+      "quote": "Michigan Activity Pass\nMichigan Activity Pass\nMAP provides Michigan library cardholders the opportunity to discover and explore participating cultural destinations, parks, campgrounds and recreation areas in the state at a discounted rate.",
+      "limits": "unknown",
+      "restrictions": "Michigan library cardholders.",
+      "url": "https://www.scsmi.net/1185/Services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study rooms",
+      "details": "Reserve in advance online, by phone or in person.",
+      "quote": "The St. Clair Shores Public Library has study rooms available for the public. Guidelines for the use of those rooms are as follows:\nStudy rooms are available to those who are at least 18 years of age.\nPatrons acknowledge these rooms are not soundproof and the purpose of these rooms are for study purposes and quiet collaboration. Devices should be kept at a minimum volume to avoid disturbing others.\nActivities must be non-profit only. For-profit activities such as sales may not take place in the study rooms.\nTutoring is not allowed in the study rooms.\nStudy rooms are available for reservation in advance. Reservations can be done online, by phone, or in-person.\nA maximum of four people may use each room at any given time.",
+      "limits": "Four people per room.",
+      "restrictions": "Ages 18 and up for nonprofit study or quiet collaboration. No tutoring.",
+      "url": "https://www.scsmi.net/1185/Services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Purchase internet computer printouts at circulation.",
+      "quote": "Internet Computer Printing\n$0.15 per black and white page ($0.30 for double-sided)\n$0.50 per color page ($1.00 for double-sided)\nCash or check only\n8.5\" x 11\" size only\nNonrefundable\nA local cooperative library card or $2.00 internet pass is required\nPrintouts and passes may be purchased at the Circulation Desk",
+      "limits": "15¢ black and white, 50¢ color. Double-sided 30¢ or $1.",
+      "restrictions": "Local cooperative card or $2 internet pass required. Letter size, cash or check.",
+      "url": "https://www.scsmi.net/1185/Services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Mobile printing",
+      "details": "Release mobile print jobs at circulation after payment.",
+      "quote": "Mobile Printing\n$0.15 per black and white page ($0.30 for double-sided)\n$0.50 per color page ($1.00 for double-sided)\nCash or check only\n8.5\" x 11\" size only\nNonrefundable\nPrint requests are saved in a queue at the Circulation Desk and released on payment\nPrint requests are saved for 24 hours",
+      "limits": "24 hours in queue. 15¢ black and white, 50¢ color. Double-sided 30¢ or $1.",
+      "restrictions": "Letter size, cash or check.",
+      "url": "https://www.scsmi.net/1185/Services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Copying",
+      "details": "Use the library copy machines.",
+      "quote": "Materials must be in smooth, faxable condition (free of curls, wrinkles, folds, tears, staples, paperclips, glue, or tape). Cardboard, newspaper, and fabric may not be faxed. The patron is responsible for providing a faxable copy of their material; copy machines are available.",
+      "limits": "15¢ black and white, 50¢ color. Double-sided 30¢ or $1.",
+      "restrictions": "Cash only. Letter or legal size.",
+      "url": "https://www.scsmi.net/1185/Services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://www.scsmi.net/1185/Services",
+          "date_read": "2027-01-01",
+          "quote": "Copy Machine\n$0.15 per black and white page ($0.30 for double-sided)\n$0.50 per color page ($1.00 for double-sided)\nCash only -- dollar bills, quarters, dimes, or nickels\nChange can be made at the circulation desk for bills no larger than $20\n8.5\" x 11\" or 8.5\" x 14\" sizes offered\nNonrefundable"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Fax service",
+      "details": "Send domestic faxes and receive incoming faxes.",
+      "quote": "Fees for completed fax services are nonrefundable.\nThe library's premade cover sheet is required for each fax.\nEach telephone number counts as a separate fax request.\nOnly three attempts will be made to send each fax.\nOnly single-sided documents may be faxed.\nMaterials must be in smooth, faxable condition (free of curls, wrinkles, folds, tears, staples, paperclips, glue, or tape). Cardboard, newspaper, and fabric may not be faxed. The patron is responsible for providing a faxable copy of their material; copy machines are available.\nIncoming faxes will be held for 48 hours and then shredded.\nNo international faxing",
+      "limits": "$2 outgoing including cover sheet or $2 first incoming page, then $1 per extra page. Incoming faxes held 48 hours.",
+      "restrictions": "Single-sided documents only. Cash or check. Service ends 30 minutes before closing.",
+      "url": "https://www.scsmi.net/1185/Services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://www.scsmi.net/1185/Services",
+          "date_read": "2027-01-01",
+          "quote": "Fees\nOutgoing:\n$2 for service, including premade cover sheet\n$1 each additional page\nTransmission Report\nComplimentary to confirm the fax was sent\nIncoming\n$2 for the first page\n$1 each additional page\nCash or check only. Checks made payable to the St. Clair Shores Public Library or SCSPL."
+        },
+        {
+          "url": "https://www.scsmi.net/1185/Services",
+          "date_read": "2027-01-01",
+          "quote": "Fax services will be available until 30 minutes before library's closing."
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Connect throughout the library building.",
+      "quote": "The library provides wireless internet access anywhere in the building; please properly configure your laptop.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.scsmi.net/1185/Services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Cricut Maker 3",
+      "details": "Use through the library’s makerspace.",
+      "quote": "A Makerspace is a community workspace that offers access to tools for various arts.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.scsmi.net/1185/Services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://www.scsmi.net/1185/Services",
+          "date_read": "2027-01-01",
+          "quote": "Cricut Maker 3"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Cricut Joy",
+      "details": "Use through the library’s makerspace.",
+      "quote": "A Makerspace is a community workspace that offers access to tools for various arts.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.scsmi.net/1185/Services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://www.scsmi.net/1185/Services",
+          "date_read": "2027-01-01",
+          "quote": "Cricut Joy"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Button Maker",
+      "details": "Use through the library’s makerspace.",
+      "quote": "A Makerspace is a community workspace that offers access to tools for various arts.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.scsmi.net/1185/Services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://www.scsmi.net/1185/Services",
+          "date_read": "2027-01-01",
+          "quote": "Button Maker"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Brother SE2000 Combo Sewing and Embroidery Machine",
+      "details": "Use through the library’s makerspace.",
+      "quote": "A Makerspace is a community workspace that offers access to tools for various arts.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.scsmi.net/1185/Services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://www.scsmi.net/1185/Services",
+          "date_read": "2027-01-01",
+          "quote": "Brother SE2000 Combo Sewing and Embroidery Machine"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Heat Press",
+      "details": "Use through the library’s makerspace.",
+      "quote": "A Makerspace is a community workspace that offers access to tools for various arts.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.scsmi.net/1185/Services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://www.scsmi.net/1185/Services",
+          "date_read": "2027-01-01",
+          "quote": "Heat Press"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Mug Press",
+      "details": "Use through the library’s makerspace.",
+      "quote": "A Makerspace is a community workspace that offers access to tools for various arts.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.scsmi.net/1185/Services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://www.scsmi.net/1185/Services",
+          "date_read": "2027-01-01",
+          "quote": "Mug Press"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "3d Pens",
+      "details": "Use through the library’s makerspace.",
+      "quote": "A Makerspace is a community workspace that offers access to tools for various arts.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.scsmi.net/1185/Services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://www.scsmi.net/1185/Services",
+          "date_read": "2027-01-01",
+          "quote": "3d Pens"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "3d Printer- Bambu Lab X1 Carbon with AMS",
+      "details": "Use through the library’s makerspace.",
+      "quote": "A Makerspace is a community workspace that offers access to tools for various arts.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.scsmi.net/1185/Services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://www.scsmi.net/1185/Services",
+          "date_read": "2027-01-01",
+          "quote": "3d Printer- Bambu Lab X1 Carbon with AMS"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Makedo",
+      "details": "Use through the library’s makerspace.",
+      "quote": "A Makerspace is a community workspace that offers access to tools for various arts.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.scsmi.net/1185/Services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://www.scsmi.net/1185/Services",
+          "date_read": "2027-01-01",
+          "quote": "Makedo"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "LittleBits STEAM Pack",
+      "details": "Use through the library’s makerspace.",
+      "quote": "A Makerspace is a community workspace that offers access to tools for various arts.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.scsmi.net/1185/Services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://www.scsmi.net/1185/Services",
+          "date_read": "2027-01-01",
+          "quote": "LittleBits STEAM Pack"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Sphero Mini",
+      "details": "Use through the library’s makerspace.",
+      "quote": "A Makerspace is a community workspace that offers access to tools for various arts.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.scsmi.net/1185/Services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://www.scsmi.net/1185/Services",
+          "date_read": "2027-01-01",
+          "quote": "Sphero Mini"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Sphero Indi",
+      "details": "Use through the library’s makerspace.",
+      "quote": "A Makerspace is a community workspace that offers access to tools for various arts.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.scsmi.net/1185/Services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://www.scsmi.net/1185/Services",
+          "date_read": "2027-01-01",
+          "quote": "Sphero Indi"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Download OverDrive e-books and audiobooks for offline use with no late fees.",
+      "quote": "Overdrive/Libby\nOverdrive allows you to check out and download ebooks and digital audiobooks with your library card through the Midwest Collaborative for Library Services. You can also get the Libby app through your app store to access it on a phone or tablet.\nLibby App Install Guide (PDF)\nLibby Account:\nCheckup up to 10 books/audiobooks at a time\nSeven holds per account\nUnlimited access to eMagazines\nNew titles added monthly\nNo late fees ever\nAvailable anywhere with internet access\nDownload books/audiobooks to your device for offline access",
+      "limits": "Ten books or audiobooks at a time and seven holds per account.",
+      "restrictions": "Library card required.",
+      "url": "https://www.scsmi.net/1179/Online-Resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "details": "Read digital magazines.",
+      "quote": "You can access various media using the following sites with your library card.\nOverdrive/Libby\nOverdrive allows you to check out and download ebooks and digital audiobooks with your library card through the Midwest Collaborative for Library Services. You can also get the Libby app through your app store to access it on a phone or tablet.\nLibby App Install Guide (PDF)\nLibby Account:\nCheckup up to 10 books/audiobooks at a time\nSeven holds per account\nUnlimited access to eMagazines",
+      "limits": "Unlimited.",
+      "restrictions": "Library card required.",
+      "url": "https://www.scsmi.net/1179/Online-Resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "details": "Borrow digital books, audiobooks and comics without waiting.",
+      "quote": "Hoopla\nHoopla is a digital media service that allows you to borrow movies, music, audiobooks, ebooks, comics, and TV shows to enjoy on your computer, tablet, phone, or TV. It is available online at www.hoopladigital.com and as an app for smartphones and tablets in the App Store, Google Play Store and Amazon App Zone.\nHoopla Account:\n5 checkouts per month\nNo hold lines or waitlist\nGet 7 day guest access to content collections with a single loan using Binge Pass\n21 day checkout for Audiobooks, Comics, and eBooks\n7 day checkout for music\n2-3 day checkout for movies and TV shows",
+      "limits": "Five monthly checkouts across hoopla. Books, audio and comics for 21 days.",
+      "restrictions": "Library card required.",
+      "url": "https://www.scsmi.net/1179/Online-Resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://www.scsmi.net/1179/Online-Resources",
+          "date_read": "2027-01-01",
+          "quote": "You can access various media using the following sites with your library card."
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "details": "Borrow movies, music and television without waiting.",
+      "quote": "Hoopla\nHoopla is a digital media service that allows you to borrow movies, music, audiobooks, ebooks, comics, and TV shows to enjoy on your computer, tablet, phone, or TV. It is available online at www.hoopladigital.com and as an app for smartphones and tablets in the App Store, Google Play Store and Amazon App Zone.\nHoopla Account:\n5 checkouts per month\nNo hold lines or waitlist\nGet 7 day guest access to content collections with a single loan using Binge Pass\n21 day checkout for Audiobooks, Comics, and eBooks\n7 day checkout for music\n2-3 day checkout for movies and TV shows",
+      "limits": "Five monthly checkouts across hoopla. Music seven days and video two to three days.",
+      "restrictions": "Library card required.",
+      "url": "https://www.scsmi.net/1179/Online-Resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://www.scsmi.net/1179/Online-Resources",
+          "date_read": "2027-01-01",
+          "quote": "You can access various media using the following sites with your library card."
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "hoopla BingePass",
+      "details": "Access a content collection with a single loan.",
+      "quote": "Hoopla\nHoopla is a digital media service that allows you to borrow movies, music, audiobooks, ebooks, comics, and TV shows to enjoy on your computer, tablet, phone, or TV. It is available online at www.hoopladigital.com and as an app for smartphones and tablets in the App Store, Google Play Store and Amazon App Zone.\nHoopla Account:\n5 checkouts per month\nNo hold lines or waitlist\nGet 7 day guest access to content collections with a single loan using Binge Pass",
+      "limits": "Seven days.",
+      "restrictions": "Library card required.",
+      "url": "https://www.scsmi.net/1179/Online-Resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://www.scsmi.net/1179/Online-Resources",
+          "date_read": "2027-01-01",
+          "quote": "You can access various media using the following sites with your library card."
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Comics Plus",
+      "details": "Read digital comics, graphic novels, manga and picture books with no late fees or waits.",
+      "quote": "Comics Plus\nComics Plus from LibraryPass gives you unlimited access to thousands of digital comics, graphic novels, manga, and picture books from dozens of publishers. No wait lists; no borrowing limits; no late fees.",
+      "limits": "Unlimited.",
+      "restrictions": "unknown",
+      "url": "https://www.scsmi.net/1179/Online-Resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Transparent Language Online",
+      "details": "Learn over 110 languages with typing and writing activities.",
+      "quote": "Transparent Language Online\nLearn over 110 different languages with Transparent Language Online with activities to teach typing and writing in a foreign language.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.scsmi.net/1179/Online-Resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Local History Digital Collection",
+      "details": "Explore regional transportation, waterways, military, genealogy and local history archives.",
+      "quote": "Digital Archives\nLocal History Digital Collection contains archives for regional transportation, waterways, military affairs, local history and genealogy.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.scsmi.net/1179/Online-Resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Student library access",
+      "details": "Students can use school ID numbers for access and enhance access for print borrowing.",
+      "quote": "To ensure that the K-12 students in the St. Clair Shores Public Library service area have access to resources critical for success in school, the library is partnering with local school districts to ensure every student has a library card. Students will be given access by using the student’s school ID number.\nStudents attending school in St. Clair Shores are encouraged to enhance their access so they can check out print materials and more. A library card application with a parent or guardian signature and school ID is required for those living outside of St. Clair Shores but attending in the district.",
+      "limits": "unknown",
+      "restrictions": "Out-of-city students attending in the district need a guardian-signed application and school ID for enhanced access.",
+      "url": "https://www.scsmi.net/1237/Virtual-Library-Cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Homework help",
+      "details": "Get homework assistance and reference resources.",
+      "quote": "What Students and Teachers Get\nThe Library Board has worked hard to make policies educator-friendly so that library resources are integrated into classroom instruction whenever possible. Our goal is for every student to become a lifelong, educated consumer of quality information for success in school and in life.Students and teachers will have access to:\nElectronic reference sources and homework help, including encyclopedias, that can be used for writing school papers",
+      "limits": "unknown",
+      "restrictions": "Students and teachers.",
+      "url": "https://www.scsmi.net/1237/Virtual-Library-Cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Student e-books",
+      "details": "Read digital books.",
+      "quote": "What Students and Teachers Get\nThe Library Board has worked hard to make policies educator-friendly so that library resources are integrated into classroom instruction whenever possible. Our goal is for every student to become a lifelong, educated consumer of quality information for success in school and in life.Students and teachers will have access to:\nElectronic reference sources and homework help, including encyclopedias, that can be used for writing school papers\neBooks",
+      "limits": "unknown",
+      "restrictions": "Students and teachers.",
+      "url": "https://www.scsmi.net/1237/Virtual-Library-Cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Student e-magazines",
+      "details": "Read over 90 digital magazine titles.",
+      "quote": "What Students and Teachers Get\nThe Library Board has worked hard to make policies educator-friendly so that library resources are integrated into classroom instruction whenever possible. Our goal is for every student to become a lifelong, educated consumer of quality information for success in school and in life.Students and teachers will have access to:\nElectronic reference sources and homework help, including encyclopedias, that can be used for writing school papers\neBooks\neMagazines (over 90 popular titles)",
+      "limits": "unknown",
+      "restrictions": "Students and teachers.",
+      "url": "https://www.scsmi.net/1237/Virtual-Library-Cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Resource help",
+      "details": "Ask for help by phone, email or in person.",
+      "quote": "Additional resource help is provided by phone, email, or in person.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.scsmi.net/1237/Virtual-Library-Cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Book Club Kits",
+      "details": "Request ten print copies and a discussion guide, with large type and audio copies when available.",
+      "quote": "The St. Clair Shores Public Library makes things one step easier with our Book Club Kits, which is available to all St. Clair Shores Public Library or other Suburban Library Cooperative cardholders.\nWe have over 50 popular fiction and nonfiction titles to choose from and we add new titles every year. Our kits come with 10 regular print copies of a book, and a discussion guide. If a Large Type copy and an audio copy are available for the title one copy of each is also included.\nA kit can be requested online through the online catalog, over the phone, or in person with a Librarian. Kits can be checked for six weeks and can be picked up at the SCS Library or any other library in the cooperative. You can also make multiple reservations in advance to cut down on the monthly scramble. We do advise having the hold available for pickup a few days before your meeting so that your hold is ready for you.",
+      "limits": "Six weeks. Held for pickup for seven days after notification.",
+      "restrictions": "St. Clair Shores or other Suburban Library Cooperative cardholders.",
+      "url": "https://www.scsmi.net/1218/Adult-Services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://www.scsmi.net/1218/Adult-Services",
+          "date_read": "2027-01-01",
+          "quote": "Note: Once your hold is ready for pickup, the library will send you a hold pickup notification. The kit will stay on hold behind the Circulation Desk under your name for seven days after you receive the notification for your convenience."
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Book Bundles",
+      "details": "Request books selected for a child’s interests.",
+      "quote": "Book Bundle Request Form\nPlease fill out this form completely and the Youth Services Librarians will pull books that match your child’s interests. This process may take up to 72 hours. Each Book Bundle will include Easy Books, Beginning Readers, and Non-Fiction, where available. When your Book Bundle is ready you will be notified and you can arrange to pick it up inside the library or via the curbside service.",
+      "limits": "Allow up to 72 hours.",
+      "restrictions": "unknown",
+      "url": "https://www.scsmi.net/1191/Youth-Services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Curbside pickup",
+      "details": "Arrange curbside pickup of a completed book bundle.",
+      "quote": "Please fill out this form completely and the Youth Services Librarians will pull books that match your child’s interests. This process may take up to 72 hours. Each Book Bundle will include Easy Books, Beginning Readers, and Non-Fiction, where available. When your Book Bundle is ready you will be notified and you can arrange to pick it up inside the library or via the curbside service.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.scsmi.net/1191/Youth-Services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Take & Make",
+      "details": "Pick up children’s craft supplies and instructions outside the library.",
+      "quote": "From September to May, fun \"Take & Make\" craft bags are available for children. Every kit includes instructions and supplies needed to create the craft(s) (aside from things like scissors). Bags will be placed in a bin outside of the Library and are available while supplies last during regular library hours.",
+      "limits": "September to May during regular hours while supplies last.",
+      "restrictions": "Children.",
+      "url": "https://www.scsmi.net/1191/Youth-Services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "details": "Find full-text genealogy resources.",
+      "quote": "ANCESTRY LIBRARY EDITION\n• This database offers full-text information on genealogy resources",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.libcoop.net/menu/scs/alpha.html",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports",
+      "details": "Access subscription product review content.",
+      "quote": "CONSUMER REPORTS.ORG\n• Access subscription-level content for from the website of this leading consumer products review magazine",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.libcoop.net/menu/scs/alpha.html",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "GetSetUp",
+      "details": "Take free interactive online classes in fitness, technology and cooking.",
+      "quote": "GET SET UP\n• MDHHS has partnered with GetSetUp to offer free, interactive, online classes in fitness, technology, cooking, and so much more",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.libcoop.net/menu/scs/alpha.html",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Legal Information Source",
+      "details": "Search over 12,800 state-specific legal forms by topic.",
+      "quote": "LEGAL INFORMATION\nSOURCE\n• Search over 12,800 state-specific legal forms by topic including Adoption, Bankruptcy, Name Changes, and more",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.libcoop.net/menu/scs/alpha.html",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "The Making of Modern Michigan",
+      "details": "Explore historical photographs, papers, oral histories and genealogy materials.",
+      "quote": "THE MAKING OF MODERN MICHIGAN\n• Michigan's unique heritage is represented through photographs, family papers, oral histories, genealogical materials and much more from local history collections around the state",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.libcoop.net/menu/scs/alpha.html",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Michigan Driving Permit Practice Tests",
+      "details": "Use free driver practice tests and handbooks.",
+      "quote": "MICHIGAN DRIVING PERMIT PRACTICE TESTS\n• This free DMV permit practice database offers services such as practice exams, handbooks, and frequently asked questions pertaining to obtaining your drivers license",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.libcoop.net/menu/scs/alpha.html",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList K-8 Plus",
+      "details": "Find books by age, reading level or subject.",
+      "quote": "NOVELIST K-8 PLUS\n• Find just the right book by subject, books made into movies, age, awards won, Lexile Reading levels, Common Core standards",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.libcoop.net/menu/scs/alpha.html",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Turfgrass Information File",
+      "details": "Research turfgrass materials.",
+      "quote": "TURFGRASS INFORMATION FILE (TGIF)\n• This combined collection is recognized as the most extensive public collection of turfgrass material in existence",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.libcoop.net/menu/scs/alpha.html",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Tutor.com",
+      "details": "Connect with screened tutors for live homework help.",
+      "quote": "TUTOR.COM\n• Live Homework Help is a service that connects students of all ages with professionally screened tutors",
+      "limits": "unknown",
+      "restrictions": "Students of all ages.",
+      "url": "https://www.libcoop.net/menu/scs/alpha.html",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "World Book Early Learning",
+      "details": "Learn about colors and numbers through early elementary activities.",
+      "quote": "WORLD BOOK EARLY LEARNING\n• Early elementary: Follow Trek and Taffy the cat around the world learning about colors, numbers and other fun things",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.libcoop.net/menu/scs/alpha.html",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.scsmi.net/1173/Library",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.scsmi.net/1172/Library-Cards",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.scsmi.net/1185/Services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.scsmi.net/1179/Online-Resources",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.scsmi.net/1237/Virtual-Library-Cards",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.scsmi.net/1218/Adult-Services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.scsmi.net/1191/Youth-Services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.libcoop.net/menu/scs/alpha.html",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}

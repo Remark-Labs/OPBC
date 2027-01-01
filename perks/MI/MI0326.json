@@ -1,0 +1,305 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Phone renewals",
+      "details": "Call the library to renew items.",
+      "quote": "Do not use this form to renew items, please call us instead.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sturgis-library.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Use the library’s computers without a library card.",
+      "quote": "Computers are available to everyone, even if you don't have a library card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sturgis-library.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Fax service",
+      "details": "Fax documents.",
+      "quote": "Faxing is $1 per page.",
+      "limits": "$1 per page.",
+      "restrictions": "unknown",
+      "url": "https://www.sturgis-library.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Connect to free wireless internet.",
+      "quote": "Enjoy free Wi-Fi.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sturgis-library.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Résumé printing",
+      "details": "Print résumés free of charge.",
+      "quote": "We print resumes for free!",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sturgis-library.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Book and media borrowing",
+      "details": "Access books, movies and other media with a library card.",
+      "quote": "Book Borrowing,\nInter-Library Loans\nSign up for a library card to have access to our catalog of books, movies and other media. You will also have the ability to loan from other libraries through MeL.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sturgis-library.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "MeLCat",
+      "details": "Borrow materials from other libraries through MeL.",
+      "quote": "Inter-Library Loans\nSign up for a library card to have access to our catalog of books, movies and other media. You will also have the ability to loan from other libraries through MeL.",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "url": "https://www.sturgis-library.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Take and Make",
+      "details": "Pick up a craft kit, including options for children.",
+      "quote": "Take and Make\nCome into the library and get a kit with everything you need to do a cool craft! Provided by Cyndi. We also have crafts for kids, provided by Miss Michelle.\n*when available",
+      "limits": "unknown",
+      "restrictions": "When available.",
+      "url": "https://www.sturgis-library.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "History Room",
+      "details": "Consult yearbooks, city directories and a cemetery index.",
+      "quote": "History Room\nOur history room contains old books regarding the history of Sturgis - including year books, city directory, and the cemetery index. These books may not be checked out.",
+      "limits": "unknown",
+      "restrictions": "Books do not circulate.",
+      "url": "https://www.sturgis-library.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Children’s Library",
+      "details": "Use a separate children’s area with books, tables and computers.",
+      "quote": "Children's Library\nA place where kids can be kids. The children's library is a separate area with books, tables and computers. This way both children and adults can equally enjoy the library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sturgis-library.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Art gallery",
+      "details": "View a collection of local artwork on the swinging wall.",
+      "quote": "Art Gallery\nLocal artists are showcased on our swinging wall gallery. Visit the library to admire their beautiful artwork!",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sturgis-library.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study and reading areas",
+      "details": "Use reading and study nooks and booths.",
+      "quote": "Study and Reading Areas\nRecently renovated areas, nooks and booths are perfect for reading or studying.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sturgis-library.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "details": "Stream audiobooks, comics and e-books.",
+      "quote": "Hoopla is a web and mobile library media streaming platform for audio books, comics, e-books, movies, music, and TV.",
+      "limits": "Five items per person per month across hoopla.",
+      "restrictions": "unknown",
+      "url": "https://www.sturgis-library.org/digital-media",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://www.sturgis-library.org/digital-media",
+          "date_read": "2027-01-01",
+          "quote": "ATTENTION: We've doubled the monthly budget and reduced monthly check-outs per person to 5 items. This will provide better access for more patrons. Thank you!\nLearn more about Hoopla here:"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "details": "Stream movies, music and television.",
+      "quote": "Hoopla is a web and mobile library media streaming platform for audio books, comics, e-books, movies, music, and TV.",
+      "limits": "Five items per person per month across hoopla.",
+      "restrictions": "unknown",
+      "url": "https://www.sturgis-library.org/digital-media",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://www.sturgis-library.org/digital-media",
+          "date_read": "2027-01-01",
+          "quote": "ATTENTION: We've doubled the monthly budget and reduced monthly check-outs per person to 5 items. This will provide better access for more patrons. Thank you!\nLearn more about Hoopla here:"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Read on a smartphone or tablet through OverDrive.",
+      "quote": "Call the library to authorize your Overdrive account, then enjoy services provided by Overdrive.\nOverdrive\nLibby App\nUse the Libby App for reading on your smartphone or tablet.",
+      "limits": "unknown",
+      "restrictions": "Call the library to authorize the OverDrive account.",
+      "url": "https://www.sturgis-library.org/digital-media",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://www.sturgis-library.org/website-links",
+          "date_read": "2027-01-01",
+          "quote": "Libby App: Download to read books on your mobile device - see also Help with Libby App."
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Southwest Michigan Digital Library",
+      "details": "Read on a computer or in a web browser.",
+      "quote": "Southwest Michigan Digital Library\nUse the SMDL for reading on your computer or internet browser.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sturgis-library.org/digital-media",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Michigan eLibrary",
+      "details": "Use a free online research library.",
+      "quote": "Michigan eLibrary: Free online research library for Michigan Residents.",
+      "limits": "unknown",
+      "restrictions": "Michigan residents.",
+      "url": "https://www.sturgis-library.org/website-links",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "StuDoc",
+      "details": "Share college notes and study guides through a student knowledge exchange.",
+      "quote": "StuDoc: A student-to-student knowledge exchange platform where students can share\nknowledge, college notes, and study guides.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sturgis-library.org/website-links",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "1,000 Books Before 1st Grade",
+      "details": "Earn badges and free books every 100 books logged, then a certificate and gift at 1,000.",
+      "quote": "For every 100 books logged your child will earn an online badge. Then come to the library to choose a free book, and they can move their name up on our reading program chart. When they reach 1000 books they will have earned a certificate and a very special surprise gift!",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sturgis-library.org/general-4",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://www.sturgis-library.org/general-4",
+          "date_read": "2027-01-01",
+          "quote": "Follow the directions on the READsquared website to sign in, then record each book you read to your child or each book your child reads to you--you can even read the same book multiple times. Paper reading logs are also available. Download them below to print or stop by the library.\n1,000 Books Before 1st Grade"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "300 Books Before 3rd Grade",
+      "details": "Earn badges and free books every 50 books logged, then a certificate and gift at 300.",
+      "quote": "For every 50 books logged your child will earn an online badge. Then come to the library to choose a free book, and they can move their name up on our reading program chart. When they reach 300 books they will have earned a certificate and a very special surprise gift!",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sturgis-library.org/general-4",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://www.sturgis-library.org/general-4",
+          "date_read": "2027-01-01",
+          "quote": "300 Books Before 3rd Grade"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "StoryWalk",
+      "details": "Read a picture book on an outdoor path.",
+      "quote": "Sturgis District Library has been happy to bring StoryWalk® to our community. This outdoor display is an exciting new way to share a picture book. Children can practice reading skills and spend time in one of the many beautiful parks in the area.\nStoryWalk® was created by Anne Ferguson (a disease prevention specialist) of Montpelier, VT and developed in collaboration with the Kellogg-Hubbard Library. Pages from a children's book are laminated and inserted into special display units, which are installed along an outdoor path. As you stroll down the trail, you're directed to the next page in the story.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sturgis-library.org/general-4",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "PoetryWalk",
+      "details": "Explore a collaboration between local students and artists.",
+      "quote": "StoryWalk® inspired SDL to create PoetryWalk as a way to showcase the creative skills of community members of all ages. It is a collaboration between local students and artists; a celebration of language, emotion, visual art, and community. Across all cultures throughout history, people have used poetry and art to understand and communicate ideas about the world, about their lives, and about their emotions. Each year we select a variety of poems submitted by students from grades 3-12 and local artists volunteer to create illustrations. The poem and the illustration are then displayed together along a walking trail in a local park.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sturgis-library.org/general-4",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.sturgis-library.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://www.sturgis-library.org/services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.sturgis-library.org/digital-media",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.sturgis-library.org/about-the-library",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.sturgis-library.org/website-links",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.sturgis-library.org/library-policies",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.sturgis-library.org/general-4",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    }
+  ]
+}

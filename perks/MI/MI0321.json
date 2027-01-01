@@ -1,0 +1,465 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "delivery_and_pickup",
+      "name": "Curbside pickup",
+      "details": "Request circulating materials for curbside pickup.",
+      "quote": "Yes! Curbside service is available by request and can be used to borrow circulating library materials.\nUnfortunately, newspapers are not considered circulating items and are not available through curbside.",
+      "limits": "unknown",
+      "restrictions": "Newspapers excluded. Call the branch to schedule.",
+      "url": "https://stclaircountylibrary.org/faq",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://stclaircountylibrary.org/faq",
+          "date_read": "2027-01-01",
+          "quote": "Request items through the catalog or call your local branch to have staff put materials on hold for you.\nYou'll receive an automated phone call or email when your requested materials are available.\nPlease call the branch holding your materials to schedule a pickup time."
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Digital books",
+      "details": "Access e-books and audiobooks online with a library card.",
+      "quote": "Don't forget - your library card also provides access to a number of online resources including eBooks, magazines, audiobooks, and databases.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Digital magazines",
+      "details": "Read magazines online with a library card.",
+      "quote": "Don't forget - your library card also provides access to a number of online resources including eBooks, magazines, audiobooks, and databases.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Online databases",
+      "details": "Use online databases with a library card.",
+      "quote": "Don't forget - your library card also provides access to a number of online resources including eBooks, magazines, audiobooks, and databases.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds",
+      "details": "Request materials online or by phone and receive phone or email notifications.",
+      "quote": "Request items through the catalog or call your local branch to have staff put materials on hold for you.\nYou'll receive an automated phone call or email when your requested materials are available.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Bookmobile",
+      "details": "Check out books, movies and video games and get a library card on the mobile branch.",
+      "quote": "BOOKMOBILE\nThe St. Clair County Library Bookmobile is our branch on wheels!\nThe bookmobile offers traditional library services like checking out books, movies, video games and more, as well as issuing library cards.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Local history and genealogy",
+      "details": "Research local history online and in branch collections.",
+      "quote": "LOCAL HISTORY & GENEALOGY\nSCCLS maintains various historical and genealogical resources both physically and online. Some resources are held at local branches, but the Michigan Room, located in the lower level of the Main Library, is the most extensive collection in the system.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Michigan Room",
+      "details": "Consult the main library’s historical collection. Call ahead for space and staff availability.",
+      "quote": "SCCLS maintains various historical and genealogical resources both physically and online. Some resources are held at local branches, but the Michigan Room, located in the lower level of the Main Library, is the most extensive collection in the system.\nGeneral hours for the Michigan Room are Monday – Friday 9 a.m. to 12 p.m. and 2 p.m. to 5 p.m.\nTo ensure space and staff are available, please call (810) 987-7323 ahead of your visit.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Notary public",
+      "details": "Get free notary service at all branches.",
+      "quote": "SCCLS offers Notary Public Services at all branches, free of charge.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Tech Drop-Ins",
+      "details": "Book basic technology help with a librarian.",
+      "quote": "TECH DROP-INS\nBook time with a librarian to help with your basic technology questions.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "SCCLS Creation Station",
+      "details": "Request a staff-printed 3D object.",
+      "quote": "SCCLS CREATION STATION\nPrint 3D items on demand.\nSubmit your request\nStaff will print\nItem is ready for pickup within two weeks\nTo request a print, please complete and submit this form: 3D Print Request Form SCCLS Creation Station",
+      "limits": "Ready for pickup within two weeks.",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Use public computers at all locations.",
+      "quote": "SCCLS offers computers for public use and Wi-Fi at all locations.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Connect to Wi-Fi at all locations.",
+      "quote": "SCCLS offers computers for public use and Wi-Fi at all locations.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Wi-Fi hotspots",
+      "details": "Check out a Wi-Fi hotspot.",
+      "quote": "Wi-Fi hotspots are also available for checkout.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Print at any branch.",
+      "quote": "Printing and scanning services are available at all branches.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Scan at any branch.",
+      "quote": "Printing and scanning services are available at all branches.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Children’s resources",
+      "details": "Use physical and digital learning resources for children and caregivers.",
+      "quote": "SCCLS offers collections and programming specific to the needs of children across the county.\nBoth physical and digital resources are available to support children and their caregivers in learning and development.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Digital music and movies",
+      "details": "Access digital music and movies with a library card.",
+      "quote": "An SCCLS library card allows access to:\nBooks, movies, and more at any SCCLS location\nDigital books, audiobooks, magazines, music, & movies",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Local borrowing",
+      "details": "Access books and movies at all locations with a library card.",
+      "quote": "An SCCLS library card allows access to:\nBooks, movies, and more at any SCCLS location",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Library of Things",
+      "details": "Borrow tools, instruments, gaming consoles, outdoor gear and more without a charge or deposit.",
+      "quote": "With our Library of Things, your SCCLS library card gives you access to a wide variety of nontraditional entertaining and useful items, intended to support the educational, recreational, and informational needs of our community. Looking to complete a DIY project around the house, explore a new crafting hobby, or host a backyard game night? We may have exactly what you need.\nHere are some examples of what you can borrow:\nHobbies & Entertainment: Metal detectors, record players, gaming consoles, musical instruments, and karaoke machines.\nOutdoor Activities: snowshoes & trekking poles, sleds, umbrellas, yard games, tents, coolers, and camping chairs\nPractical Tools: Handy equipment like post drivers, collapsible wagons, leaf blowers, and battery chargers",
+      "limits": "Five items at once for two weeks without renewal.",
+      "restrictions": "SCCLS cardholders age 18 or older in good standing. Return directly to staff at the borrowing branch.",
+      "url": "https://stclaircountylibrary.org/news/list/SCCLS-Announces-New-Collection-the-Library-of-Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://stclaircountylibrary.org/news/list/SCCLS-Announces-New-Collection-the-Library-of-Things",
+          "date_read": "2027-01-01",
+          "quote": "Borrowing is an exclusive perk for St. Clair County Library System cardholders with an account in good standing. Our collection is available only to SCCLS cardholders aged 18 and older."
+        },
+        {
+          "url": "https://stclaircountylibrary.org/news/list/SCCLS-Announces-New-Collection-the-Library-of-Things",
+          "date_read": "2027-01-01",
+          "quote": "There is absolutely no charge or deposit required to check out these items. However, borrowers are solely responsible for the materials and will be billed for the repair or replacement cost associated with any damage or loss, excluding normal wear and tear. The Library maintains a list of replacement costs, available upon request."
+        },
+        {
+          "url": "https://stclaircountylibrary.org/news/list/SCCLS-Announces-New-Collection-the-Library-of-Things",
+          "date_read": "2027-01-01",
+          "quote": "Library of Things items check out for exactly two (2) weeks. Please note that there are no renewals available for these items at this time."
+        },
+        {
+          "url": "https://stclaircountylibrary.org/news/list/SCCLS-Announces-New-Collection-the-Library-of-Things",
+          "date_read": "2027-01-01",
+          "quote": "Patrons may have up to five (5) Library of Things items checked out at the same time."
+        },
+        {
+          "url": "https://stclaircountylibrary.org/news/list/SCCLS-Announces-New-Collection-the-Library-of-Things",
+          "date_read": "2027-01-01",
+          "quote": "Right now, the physical collection is housed at our main branch in Port Huron, but items can be sent to any branch for you to pick up. Several of our interested branches are also currently building their own collections!"
+        },
+        {
+          "url": "https://stclaircountylibrary.org/news/list/SCCLS-Announces-New-Collection-the-Library-of-Things",
+          "date_read": "2027-01-01",
+          "quote": "All items must be returned directly to library staff from the exact St. Clair County Library System branch where the item was borrowed. Items may not be returned via book drops or left outside any library facility."
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "details": "Research family history in the library.",
+      "quote": "Ancestry Library Edition\nIn-library use only. The world's largest online family history resource.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/search_and_media",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Comics Plus",
+      "details": "Read digital comics, manga and graphic novels for children, teens and adults.",
+      "quote": "Comics Plus - Childrens\nAccess to thousands of digital comics, graphic novels, and manga from a variety of library-friendly publishers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/search_and_media",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://stclaircountylibrary.org/search_and_media",
+          "date_read": "2027-01-01",
+          "quote": "Comics Plus - Teens\nAccess to thousands of digital comics, graphic novels, and manga from a variety of library-friendly publishers."
+        },
+        {
+          "url": "https://stclaircountylibrary.org/search_and_media",
+          "date_read": "2027-01-01",
+          "quote": "Comics Plus - Adults\nAccess to thousands of digital comics, graphic novels, and manga from a variety of library-friendly publishers."
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Gale Courses",
+      "details": "Enroll in free online courses with a library card.",
+      "quote": "Gale Courses\nWide range of free, interactive, online courses. Enroll with your library card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/search_and_media",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "LOTE4Kids",
+      "details": "Access over 4,000 picture books in more than 65 languages.",
+      "quote": "LOTE4Kids\nProvides access to over 4,000 picture books in over 65 languages.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/search_and_media",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "details": "Practice conversation in more than 70 languages.",
+      "quote": "Mango Languages\nPrepare for realistic conversation in over 70 world languages.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/search_and_media",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Michigan Historical Newspapers",
+      "details": "Explore historical newspapers from 1872 onward.",
+      "quote": "Michigan Historical Newspapers\nAccess to historical Michigan newspapers, 1872 - present.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/search_and_media",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Niche Academy",
+      "details": "Watch tutorials on research, social media and databases.",
+      "quote": "Niche Academy\nNiche Academy offers online tutorials on topics such as research, social media, and databases offered by the library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/search_and_media",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "The Times Herald Archive",
+      "details": "Search full-text articles from 2003 onward.",
+      "quote": "The Times Herald Archive\nFull-text archive of articles from The Times Herald, 2003 - present.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/search_and_media",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "U.S. Midwest Newsstream",
+      "details": "Access full-text regional news archives dating to the 1980s.",
+      "quote": "U.S. Midwest Newsstream\nFull-text archive of regional news articles, 1980s - present.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/search_and_media",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Library for Assistive Media and Talking Books",
+      "details": "Receive Braille, large print, descriptive videos and audio materials.",
+      "quote": "Eligible residents of St. Clair County, Huron, Sanilac or Tuscola Counties may receive Braille, large print, descriptive videos and audio materials through the St. Clair County Library for Assistive Media and Talking Books.",
+      "limits": "unknown",
+      "restrictions": "Eligible residents of St. Clair, Huron, Sanilac or Tuscola counties with certified print disabilities.",
+      "url": "https://stclaircountylibrary.org/services/list/lamtb",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://stclaircountylibrary.org/services/list/lamtb",
+          "date_read": "2027-01-01",
+          "quote": "Residents of all ages in St. Clair, Huron, Sanilac and Tuscola Counties and some schools and medical facilities are eligible for LAMTB services if they have difficulty reading standard printed materials because of one or more of the following:\n• Blind persons.\n• Persons whose visual disability, with correction and regardless of optical measurement, is certified as preventing the reading of standard printed material.\n• Persons certified as unable to read or unable to use standard printed material as a result of physical limitations.\n• Persons certified by competent authority as having a perceptual or reading disability and unable to read printed works to substantially the same degree as a person without an impairment or disability.\nApplications for service must include certification by an appropriate authority, such as social workers, rehabilitation therapists, and professionals in various fields related to health care."
+        }
+      ]
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Braille embossing",
+      "details": "Request Braille printing, free for patrons in Huron, Sanilac, St. Clair and Tuscola counties.",
+      "quote": "The Blue Water League of the Blind helped fund the purchase of a HumanWare 120 Juliet braille embosser. This printer can produce text in braille for hospitals, schools, businesses, or any interested party. This service is free for any patron in Huron, Sanilac, St. Clair, or Tuscola Counties. Please contact LAMTB if you need items Brailled.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/services/list/lamtb",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "BARD",
+      "details": "Find accessible titles through Braille and Audio Reading Download.",
+      "quote": "Talking Book Topics (TBT) lists a selection of titles recently added to the NLS collection and available through a network of cooperating libraries or the Braille and Audio Reading Download (BARD) service.\nPatrons can also learn about the latest titles added to BARD through the “Recently added books and magazines” link on the BARD website or the “Recently added to BARD” feature on the “Get Books” tab on the BARD Mobile app.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/services/list/lamtb",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Home Connections",
+      "details": "Receive books and audiobooks at home for free with personalized reading suggestions.",
+      "quote": "The lending period for all items through the homebound program is 7 weeks. The service is free to qualified St. Clair County residents. Materials are sent in purple mailbags. Just flip the pre‐stamped mail card so our address shows, and mail it back.\nWhat Materials Can I Check Out?\nWe can deliver books (large or regular print, paperbacks and audio books) right to your home. Here are just a few examples you can choose from: New Fiction ● New Non‐Fiction Mysteries ● Biographies ● Classics Poetry ● Inspirational ● Art Humor ● Romances ● Large Print Westerns ● Cook Books Adventure ● History",
+      "limits": "Seven weeks.",
+      "restrictions": "Qualified St. Clair County residents unable to visit the library. Application required.",
+      "url": "https://stclaircountylibrary.org/services/list/home_connections",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://stclaircountylibrary.org/services/list/home_connections",
+          "date_read": "2027-01-01",
+          "quote": "The St. Clair County Library System is pleased to offer the Home Connections Program. This program provides services to residents who are unable to get to the library because of:\nLong term illness\nRecovery from surgery or illness of 6 weeks or longer\nNon‐driver status\nPhysical challenge\nProblems getting out in the winter\nBenefits of Homebound Services\nLonger lending periods\nDelivered right to your door\nPersonal reader advisory service to help find new authors"
+        },
+        {
+          "url": "https://stclaircountylibrary.org/services",
+          "date_read": "2027-01-01",
+          "quote": "We offer specialized programs including Talking Books and Home Connections. Applications are required for these services."
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "1,000 Books Before Kindergarten",
+      "details": "Track reading with young children before kindergarten through Beanstack.",
+      "quote": "\"1,000 Books Before Kindergarten\" is a widespread challenge to read one thousand books (any books; repeats are okay) to your newborn, infant, and/or toddler before they begin kindergarten—and we're kicking off our own challenge! Log each book you read into the Beanstack tracker to earn some milestone rewards, including a backpack just in time for school. Each branch will also have a backdrop available upon request to take commemorative photos at each milestone.\nRemember: 1,000 is just a number. The real goal is to build reading aloud into your regular routine, then let the magic of storytelling do the rest. Happy reading!\nNote: If you've already made an SCCLS Beanstack account for the library's summer reading program. You do not need to create a new one. Just select the 1,000 Books Before Kindergarten challenge from your home page.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://stclaircountylibrary.org/news/list/1000-Books-Before-Kindergarten",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://stclaircountylibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://stclaircountylibrary.org/faq",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://stclaircountylibrary.org/services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://stclaircountylibrary.org/news/list/SCCLS-Announces-New-Collection-the-Library-of-Things",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://stclaircountylibrary.org/search_and_media",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://stclaircountylibrary.org/services/list/lamtb",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://stclaircountylibrary.org/services/list/home_connections",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://stclaircountylibrary.org/news/list/1000-Books-Before-Kindergarten",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}

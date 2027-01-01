@@ -1,0 +1,743 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Residents within Tecumseh Public School District boundaries register and present proof of residence at pickup for a two-year card.",
+      "quote": "The Tecumseh District Library is pleased to serve residents within the Tecumseh Public School District boundaries, specifically the City of Tecumseh and portions of Adrian, Franklin, Macon, Raisin, Ridgeway and Tecumseh townships.\nResidents of these communities must complete a registration form and present proof of residence at the time of pick-up to receive a Tecumseh District Library card.\nA Resident Card is valid for two years.",
+      "url": "https://tecumsehlibrary.org/library-card-application/",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Outside the service area, register and show valid ID at pickup.",
+      "quote": "Patrons residing outside the Tecumseh District Library service area may obtain a Non-Resident library card at a rate determined by the Tecumseh District Library Board of Trustees. The current price of a Non-Resident card is $25.00 for 6 months or $50.00 for 1 year.\nNon-Residents must complete a registration form and present a valid I.D. at the time of pick-up to receive a Tecumseh District Library card.",
+      "url": "https://tecumsehlibrary.org/library-card-application/",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": {
+      "details": "$25 for six months or $50 for one year.",
+      "quote": "Patrons residing outside the Tecumseh District Library service area may obtain a Non-Resident library card at a rate determined by the Tecumseh District Library Board of Trustees. The current price of a Non-Resident card is $25.00 for 6 months or $50.00 for 1 year.",
+      "url": "https://tecumsehlibrary.org/library-card-application/",
+      "date_read": "2027-01-01"
+    },
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Apply online and pick up the card after processing.",
+      "quote": "Review the requirements below, and click on the link to complete the card application. Please allow three business days for processing. The cards will be available for pick-up 10 days, after which they will be deleted.\nClick here to complete the library card application.",
+      "url": "https://tecumsehlibrary.org/library-card-application/",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "in_person_services",
+      "name": "Notary public",
+      "details": "Obtain notarization by appointment or as availability allows.",
+      "quote": "The Tecumseh District Library offers Notary Public Services.\nThis service costs $1.00 for cardholders and $2.00 for non-cardholders. Appointments can be made with our Supervisor of Circulation Services, Sonja Downey. Walk-ins are welcome based on the availability of our notary. Appointments are encouraged.",
+      "limits": "$1 for cardholders and $2 for others.",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Books and media",
+      "details": "Borrow books, magazines, audiobooks, DVDs, games and other media.",
+      "quote": "The following library resources are available to borrow with a valid library card:\nTRADITIONAL MATERIALS\nBooks: Fiction and Non-Fiction\nLarge Print Books: Fiction and Non-Fiction\nMagazines\nNewspapers\nAudiobooks: CD, Read-alongs\nMusic CDs\nDVDs\nVideo Games\nPuppets",
+      "limits": "unknown",
+      "restrictions": "Valid library card required.",
+      "url": "https://tecumsehlibrary.org/library-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://tecumsehlibrary.org/library-services/",
+          "date_read": "2027-01-01",
+          "quote": "Most materials are checked out for 3 weeks, except Non-Traditional Materials and New DVDs (1 week)."
+        }
+      ]
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Large print books",
+      "details": "Borrow fiction and nonfiction in large print.",
+      "quote": "The following library resources are available to borrow with a valid library card:\nTRADITIONAL MATERIALS\nBooks: Fiction and Non-Fiction\nLarge Print Books: Fiction and Non-Fiction",
+      "limits": "unknown",
+      "restrictions": "Valid library card required.",
+      "url": "https://tecumsehlibrary.org/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Mobile hotspots",
+      "details": "Reserve a hotspot and return it inside at circulation.",
+      "quote": "Any patron over 18 can check out a mobile Hotspot. The Hotspots have a lending period of two weeks and cannot be renewed. A fee of $5 per day will be assessed for late returns. Hotspots must be returned inside the library to a staff member at the Circulation Desk. You can reserve them just like books.",
+      "limits": "Two weeks, no renewals, $5 per day late.",
+      "restrictions": "Patrons over 18.",
+      "url": "https://tecumsehlibrary.org/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Library of Things",
+      "details": "Borrow musical instruments, tools, STEM kits, binoculars and other equipment.",
+      "quote": "LIBRARY OF THINGS\nThis collection contains items such as a guitar, carpet drying fan, ukulele, radon detector, binoculars, sewing machine, energy meters, CD/DVD Player, cordless drill, paper shredder, light therapy lamp, STEM kits, board games, and more. These items check out for 2 weeks.",
+      "limits": "Two weeks, $5 per day late.",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/library-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://tecumsehlibrary.org/library-services/",
+          "date_read": "2027-01-01",
+          "quote": "Library of Things and Mobile Hotspots items accrue a late fee of $5 per day."
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Relax and Read",
+      "details": "Visit Hidden Lake Gardens for free.",
+      "quote": "RELAX AND READ PASSES\nPatrons can check out one pass per card. The pass will grant you one entry free of charge to Hidden Lake Gardens.",
+      "limits": "One pass per card and one admission per pass.",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "details": "Renew traditional items online, by telephone or in person.",
+      "quote": "Traditional Materials may be renewed for one additional loan period as long as the following conditions are met:\nItem has not been reserved by another patron.\nPatron requesting renewal has no outstanding late fees or obligations to the library.\nRenewal of items may be done online through your library account, by telephone, or in person at the library.\nNon-Traditional Materials may not be renewed.",
+      "limits": "One additional loan period.",
+      "restrictions": "No reservation by another patron or outstanding fees or obligations.",
+      "url": "https://tecumsehlibrary.org/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Take-Read-Return",
+      "details": "Borrow donated paperbacks without a card or fixed due date.",
+      "quote": "TAKE-READ-RETURN\nA small collection of donated paperback books is available to borrow without a library card. These items can be read without a specific return due date. They are often used by patrons who are traveling and visitors to the Tecumseh area.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Take-Make-Return",
+      "details": "Borrow donated jigsaw puzzles without a card or fixed due date.",
+      "quote": "TAKE-MAKE-RETURN\nA small collection of donated jigsaw puzzles is available to borrow without a library card. These puzzles can be taken from the library and enjoyed without a specific return due date.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Use public computers with a valid card free of obligations or buy a $5 day pass without a valid card.",
+      "quote": "Tecumseh District Library has computers available for public use. Users must have a valid TDL card free of obligations (no overdues or fines). Check-in is at the Reference desk.\nWe do not have a user time limit for our public computers (with a valid TLD library card). They shut down 15 minutes before closing.\nPeople without a valid card may purchase a guest pass for $5. This pass is good for the entire day.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Express computers",
+      "details": "Use a computer for printing without a card.",
+      "quote": "Those needing a computer just for printing purposes may use one of our two Express computers. A card is not required; the computer has a 20 minute time limit.",
+      "limits": "20 minutes.",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Connect inside the library or use free outdoor Wi-Fi on library grounds.",
+      "quote": "Wifi is available to all in the library building. No passcode is needed.",
+      "limits": "Outdoor access from 7 am to 10 pm daily.",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/library-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://tecumsehlibrary.org/digital-resources/",
+          "date_read": "2027-01-01",
+          "quote": "Free Wi-Fi access is available in our parking lot and throughout our grounds every day from 7:00 am to 10:00 pm."
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "AWE Early Literacy Computer",
+      "details": "Use the early literacy computer at the library.",
+      "quote": "The following resources are available for use within the library:\nPublic Computer Use",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/library-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://tecumsehlibrary.org/library-services/",
+          "date_read": "2027-01-01",
+          "quote": "AWE Early Literacy Computer"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Photocopies",
+      "details": "Copy documents in black and white or color.",
+      "quote": "The following resources are available for use within the library:",
+      "limits": "Per page, cardholders pay 10¢ or 50¢ respectively and others pay 20¢ or 75¢.",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/library-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://tecumsehlibrary.org/library-services/",
+          "date_read": "2027-01-01",
+          "quote": "Photocopies\nBlack and white:\n10 cents per page for cardholders\n20 cents per page for non-cardholders\nColor:\n​50 cents per page for cardholders\n​75 cents per page for non-cardholders​"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Fax machine",
+      "details": "Send and receive faxes.",
+      "quote": "The following resources are available for use within the library:",
+      "limits": "Sending costs 50¢ per page for cardholders and $1 for others. Receiving costs 50¢ per page.",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/library-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://tecumsehlibrary.org/library-services/",
+          "date_read": "2027-01-01",
+          "quote": "Fax machine:\nTo send: ​\n50 cents per page for cardholders\n$1.00 per page for non-cardholders\nTo receive:\n50 cents per page for cardholders and non-cardholders"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "OverDrive",
+      "details": "Browse videos in the digital collection.",
+      "quote": "You can browse our OverDrive collection of ebooks, audiobooks, magazines, and videos on your computer or download the Libby app.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Read e-books and listen to audiobooks through OverDrive.",
+      "quote": "Libby is the new app to enjoy ebooks, audiobooks, and magazines from OverDrive.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "details": "Read OverDrive magazines.",
+      "quote": "Libby is the new app to enjoy ebooks, audiobooks, and magazines from OverDrive.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "details": "Learn languages online with over 70 languages and dialects.",
+      "quote": "Mango\nOnline language learning software. Over 70 languages and dialects to choose from.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Craft & Hobby",
+      "details": "Use self-paced video tutorials in 20 creative areas.",
+      "quote": "Craft & Hobby\nUnlock your creative potential with video-on-demand learning designed for the craft and hobby space. Learn at your own pace with step-by-step tutorials in 20 different creative areas of interest. All you need is your library card barcode!",
+      "limits": "unknown",
+      "restrictions": "Library card barcode required.",
+      "url": "https://tecumsehlibrary.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Educate Station",
+      "details": "Get weekly homeschool curriculum and worksheets at no charge.",
+      "quote": "Educate Station\nsupports homeschool families with weekly curriculum and worksheets, at no cost.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "details": "Borrow e-books, audiobooks and comics.",
+      "quote": "Hoopla is a service provided by the Tecumseh District Library to library card holders. You can borrow and then instantly download or stream dynamic content including eBooks, audiobooks, comics, music, movies, and TV. Hoopla content is accessed via the Hoopla website, or Hoopla’s Android or iOS mobile apps. Simple to access and use. No waiting. No hassles.",
+      "limits": "Five items per calendar month across hoopla.",
+      "restrictions": "Library cardholders.",
+      "url": "https://tecumsehlibrary.org/hoopla-digital-materials/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://tecumsehlibrary.org/hoopla-digital-materials/",
+          "date_read": "2027-01-01",
+          "quote": "Our subscription with Hoopla allows you to borrow up to 5 items per month. That number will re-set at the beginning of each calendar month."
+        },
+        {
+          "url": "https://tecumsehlibrary.org/hoopla-digital-materials/",
+          "date_read": "2027-01-01",
+          "quote": "Most Movies and TV episodes are available for 72 hours (3 days) from the time you borrow the title. Some publishers limit the borrow time to 48 hours (2 days). Most Music albums are available for 7 days from the time you borrow the title. Most Audiobooks, Comics, and eBooks are available for 21 days from the time you borrow the title. Returns are managed automatically by the Hoopla website and / or mobile app."
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "details": "Stream or download music, movies and TV.",
+      "quote": "Hoopla is a service provided by the Tecumseh District Library to library card holders. You can borrow and then instantly download or stream dynamic content including eBooks, audiobooks, comics, music, movies, and TV. Hoopla content is accessed via the Hoopla website, or Hoopla’s Android or iOS mobile apps. Simple to access and use. No waiting. No hassles.",
+      "limits": "Five items per calendar month across hoopla.",
+      "restrictions": "Library cardholders.",
+      "url": "https://tecumsehlibrary.org/hoopla-digital-materials/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://tecumsehlibrary.org/hoopla-digital-materials/",
+          "date_read": "2027-01-01",
+          "quote": "Our subscription with Hoopla allows you to borrow up to 5 items per month. That number will re-set at the beginning of each calendar month."
+        },
+        {
+          "url": "https://tecumsehlibrary.org/hoopla-digital-materials/",
+          "date_read": "2027-01-01",
+          "quote": "Most Movies and TV episodes are available for 72 hours (3 days) from the time you borrow the title. Some publishers limit the borrow time to 48 hours (2 days). Most Music albums are available for 7 days from the time you borrow the title. Most Audiobooks, Comics, and eBooks are available for 21 days from the time you borrow the title. Returns are managed automatically by the Hoopla website and / or mobile app."
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "MeLCat",
+      "details": "Request materials through a Michigan network of over 400 libraries.",
+      "quote": "Can’t find what you’re looking for at Tecumseh District Library? Try using MeLCat, a system of over 400 libraries across the state of Michigan. Click on the link below to get started.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/melcat/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://tecumsehlibrary.org/library-services/",
+          "date_read": "2027-01-01",
+          "quote": "Loan periods for interlibrary loan (MelCat) materials are established by the library lending the material."
+        },
+        {
+          "url": "https://tecumsehlibrary.org/library-services/",
+          "date_read": "2027-01-01",
+          "quote": "Renewal of interlibrary loan (MelCat) materials is at the discretion of the lending library and not Tecumseh District Library."
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Homebound delivery",
+      "details": "Receive library materials at home.",
+      "quote": "Tecumseh District Library provides homebound delivery service for any patron who presents a resident or non-resident card and is unable to visit the library due to physical issues, medical concerns, or temporary illness or injury.",
+      "limits": "unknown",
+      "restrictions": "Resident or nonresident cardholders unable to visit for physical or medical reasons, including temporary illness or injury.",
+      "url": "https://tecumsehlibrary.org/outreach-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports",
+      "details": "Access ratings, reviews and product comparisons.",
+      "quote": "Consumer Reports Online\nGet unlimited access to articles and blog posts, as well as video, slide shows and other multimedia features – on the website, on the mobile site, and on our smartphone apps. Access includes ratings, reviews, expert buying advice, product comparisons, consumer user reviews, and product video clips for over 7,000 products including electronics, appliances, home & garden, cars, baby gear, and food products.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eBook Public Library Collection",
+      "details": "Read fiction and nonfiction for children, teens and adults online.",
+      "quote": "eBook Public Library Collection\nThis is a resource with over 44,000 eBooks available at all levels – children, young adult, and adult in both fiction and nonfiction. Options include reading online in PDF format, EPUB or as a download to a desktop and certain devices after creating a free account.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "details": "Find recommendations, reading guides and series information.",
+      "quote": "NoveList Plus\nContains information on over 260,000 fiction and readable nonfiction titles. Features lists of award-winning books, book discussion guides, Read-a-Like recommendations, and complete series information. Also includes reader ratings and reviews. Create your own reading wish list.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "What Should I Read Next?",
+      "details": "Search for reading suggestions by title and author.",
+      "quote": "What Should I Read Next?\nFeaturing recommended fiction and nonfiction titles for all age levels, this database will provide you with suggestions for new books to read. Search by title and author to discover your next reading adventure.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "WorldCat",
+      "details": "Locate books, CDs and videos at libraries worldwide.",
+      "quote": "WorldCat\nSearch the collections of libraries in your community and thousands more around the world. You can search for popular books, music CDs and videos—all of the physical items you’re used to getting from libraries. WorldCat.org lets you find an item of interest and then locate a library near you that owns it.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Auto Repair Source",
+      "details": "Look up vehicle repairs, estimates and recalls.",
+      "quote": "Auto Repair Source\nRepair information and schedules, diagrams, parts and labor estimates, service alerts, and recalls. Covers thousands of domestic and imported vehicles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Small Engine Repair Reference Center",
+      "details": "Consult illustrated repair and maintenance guides.",
+      "quote": "Small Engine Repair Reference Center\nRepair guides for small engines and routine maintenance (tune-ups, brake service, etc.). Also includes guides on extensive repairs such as engine and transmission disassembly. Coverage includes lawn mowers, motorcycles, tractors, and snowmobiles. More than 450 full text reference books with photos and illustrations, information on more than 25 years of engine models, and coverage of more than 90,000 repairs.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "details": "Search census, vital and military records.",
+      "quote": "Ancestry Library Edition\nThis resource is the most comprehensive, international genealogical information available online with billions of indexed names in over 9,000 collections. It includes a vast selection of U.S. federal and state census data, birth, marriage and death records, military records, Social Security death records, immigration lists and probate records. Ancestry is only available inside the Library. You may access it from the public computer stations or by connecting to the WiFi and using your laptop or smart device.",
+      "limits": "unknown",
+      "restrictions": "In the library only.",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MyHeritage Library Edition",
+      "details": "Search historical records and family trees.",
+      "quote": "MyHeritage Library Edition\nFamily history resource including more than 6 billion historical ​records from the United States, Europe, Latin America, and other regions. Includes the full USA federal census (1790-1940); census of England and Wales (1841-1901); U.S. World War II Army Enlistment as well as records of Union and Confederate Civil War soldiers. Over 2 billion family trees.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "AtoZDatabases",
+      "details": "Research businesses and employment listings.",
+      "quote": "AtoZDatabases\nDetailed information on 30 million businesses and executives and 2 million new businesses. Includes data on over 200 million residents as well as new movers/homeowners. Special features include a background and criminal history search. Information provided on U. S. healthcare professionals. Includes a jobs database and email marketing.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eBook Business Collection",
+      "details": "Read online or download business e-books.",
+      "quote": "eBook Business Collection\nA key resource for academic and business school libraries. You may access the full text of these eBooks from your computer, or download titles to most popular portable devices.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Regional Business News",
+      "details": "Research regional newspapers and broadcast transcripts.",
+      "quote": "Regional Business News\nRegional business publications for the United States and Canadian provinces from 1990. Includes newspapers, radio and television news transcripts, trade publications, magazines, and newswires.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Small Business Reference Center",
+      "details": "Research starting and running a business.",
+      "quote": "Small Business Reference Center\nCovers all aspects of starting and operating a business. Includes information on accounting, finance, human resources, management, marketing, tax, and more. State-specific information included.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Academic Search Complete",
+      "details": "Find scholarly research across disciplines.",
+      "quote": "Academic Search Complete\nDesigned for academic institutions. Comprehensive, multi-disciplinary resource of scholarly research. Coverage on a wide range of topics. Includes peer-reviewed full text resources for STEM research. Social sciences and the humanities also covered.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica School",
+      "details": "Find school research materials and primary sources.",
+      "quote": "Britannica School\nContains resources at the appropriate learning and skill level including primary sources in subjects such as people, countries, science, animals, current events, and biographies.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eBook Academic Collection",
+      "details": "Read online or download academic titles.",
+      "quote": "eBook Academic Collection\nThousands of titles ranging from literary criticism to health, mathematics, sports, and religion. You may access the full text of these eBooks from your computer, or download titles to most popular portable devices.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Education Source",
+      "details": "Research education from early childhood through higher education.",
+      "quote": "Education Source\nProvides scholarly research for education students, professionals, and policy makers. Covers all levels of education from early childhood to higher education. Covers specialties such as multilingual education, health education, and testing.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "History Reference Center",
+      "details": "Explore historical documents, maps and biographies.",
+      "quote": "History Reference Center\nDocuments, photos, maps, film, and video from leading history journals. Also includes biographies of historical figures.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Humanities Source",
+      "details": "Research the humanities.",
+      "quote": "Humanities Source\nCovers literary, scholarly, and creative thought. This is ideal for students, researchers, and educators interested in the humanities.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Literary Reference Center",
+      "details": "Find literary criticism, author information and short stories.",
+      "quote": "Literary Reference Center\nIncludes over 14,000 short stories and 54,000+ poems. Covers information on thousands of authors and their works. Topics include: plot summaries, literary criticism, book reviews, novels, and author interviews.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Poetry & Short Story Reference Center",
+      "details": "Find poems, stories and literary essays.",
+      "quote": "Poetry & Short Story Reference Center\nHundreds of thousands of poems, as well as short stories, biographies, and essays. Topics include the poetic forms, movements, and techniques.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Tutor.com",
+      "details": "Get free tutoring, paper review, test preparation and career support.",
+      "quote": "Tutor.com\nOnline tutoring, homework help, paper review, practices quizzes, test prep, and career support, all free with your library card.",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Alt HealthWatch",
+      "details": "Research complementary and holistic health.",
+      "quote": "Alt HealthWatch\nProvides information on complementary, holistic, and integrated approaches to healthcare and wellness. Sources include journals (some peer-reviewed) and reports.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Source: Consumer Edition",
+      "details": "Read consumer health information.",
+      "quote": "Health Source: Consumer Edition\nSubjects include fitness, nutrition, diabetes, aging, women’s health, children’s health, and more. Information comes from magazines, books, Clinical Reference System reports and pamphlets.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Source: Nursing/Academic Edition",
+      "details": "Research nursing and medical journals.",
+      "quote": "Health Source: Nursing/Academic Edition\nProvides researchers, allied health professionals, nurses, and medical educators access to scholarly journals on many medical disciplines. Covers indexing, abstracts and full text for hundreds of nursing and allied health journals, many of which are peer-reviewed.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Physicians’ Desk Reference",
+      "details": "Search drug reference information.",
+      "quote": "Physicians’ Desk Reference (PDR)\nThe PDR is the most recognized drug information reference source in the U.S. The searcher can type in the drug name or browse a list of drugs.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Legal Information Reference Center",
+      "details": "Search state-specific legal forms.",
+      "quote": "Legal Information Reference Center\nSearch over 12,800 state-specific legal forms by topic including Adoption, Bankruptcy, Name Changes, and more. A majority of the full text legal reference books provided through NOLO.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Michigan Legal Help",
+      "details": "Read civil legal articles and self-representation toolkits.",
+      "quote": "Michigan Legal Help\nThis website was created to help people who have to handle simple civil legal problems without a lawyer. There are articles you can read to learn about a specific area of the law and toolkits to help you prepare to represent yourself in court. Some forms are completed automatically once you answer simple questions. The Michigan Legal Help website does not provide legal advice, and it is not a substitute for having a lawyer.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "AGRICOLA",
+      "details": "Find agricultural research citations.",
+      "quote": "Agricola\nFrom the National Agricultural Library, it contains citations about all aspects of agriculture and related fields. Includes: journal articles, monographs, proceedings, theses, patents, translations, audiovisual materials, computer software, and technical reports. Coverage: 1970 – current.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Applied Science & Technology Source",
+      "details": "Research applied science and computing.",
+      "quote": "Applied Science & Technology Source\nBroad coverage of research and development within the applied sciences and computing disciplines. Content derives from leading trade journals, professional and technical society publications, and conference proceedings.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "National Geographic",
+      "details": "Explore free maps, photos, videos and articles.",
+      "quote": "National Geographic\nProvides free maps, photographs, videos and daily news stories, as well as articles and features about animals, the environment and cultures.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Psychology and Behavioral Sciences Collection",
+      "details": "Research psychology and related disciplines.",
+      "quote": "Psychology and Behavorial Sciences Collection\nCovers a broad range of subjects in the fields of psychology, behavioral sciences, and related disciplines for psychologists, counselors, researchers, and students.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Science Reference Center",
+      "details": "Find science reference materials and biographies.",
+      "quote": "Science Reference Center\nContains material from science encyclopedias, reference books, periodicals, and other sources. More than 4,000 full text, full-length biographies. Includes: biology, chemistry, earth & space science, the environment, health & medicine, history of science, life science, physics, science & society, science as inquiry, and wildlife.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Library",
+      "details": "Take practice tests with scoring and answer explanations.",
+      "quote": "LearningExpress Library\nProvides a completely interactive online learning platform of practice tests and tutorial course series designed to help patrons, students and adult learners succeed on the academic or licensing tests they must pass. Get immediate scoring, complete answer explanations and an individualized analysis of your results.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://tecumsehlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://tecumsehlibrary.org/library-services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://tecumsehlibrary.org/library-card-application/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://tecumsehlibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://tecumsehlibrary.org/hoopla-digital-materials/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://tecumsehlibrary.org/melcat/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://tecumsehlibrary.org/outreach-services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://tecumsehlibrary.org/digital-reference-resources/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
