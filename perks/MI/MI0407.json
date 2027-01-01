@@ -1,0 +1,339 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free for Alanson village and Littlefield, Friendship, Little Traverse, Pleasantview and Readmond township residents with ID or address proof and signed in-person registration. Under 16 requires parent or guardian consent and signature.",
+      "quote": "Residents of the following municipalities are eligible for cards at the Alanson Area Public Library free of charge:\nVillage of Alanson\nLittlefield Township\nFriendship Township\nLittle Traverse Township\nPleasantview Township\nReadmond Township\nIn order to get a card, some form of identification/proof of address is required. A driver’s license is preferred, but the library will accept a piece of non-personal mail as proof of residence. The registration form must be filled out at the library. No cards will be issued until the patron has a signed registration form. If members of the same household wish to have individual cards, each member must fill out and sign a form.\nApplicants under 16 years of age must have a parent or guardian give their consent on the application form before a new card can be issued. The parent or guardian must sign the form with the minor, and the parent or guardian assumes responsibility for any lost or damaged materials on the minor’s card.",
+      "url": "https://alansonlibrary.org/getting-a-library-card/",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "An annual fee covers all services including consortium and statewide interlibrary loan.",
+      "quote": "If an individual patron resides outside the above townships, there is a $40.00 annual fee to use the library. This fee encompasses all library services, including Inter-Library Loan through our consortium partners and the MeL statewide library catalog.\nSeniors (60 and over) who live out of our service area may obtain an Alanson Area Public Library card for $25.00 per year.",
+      "url": "https://alansonlibrary.org/getting-a-library-card/",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": {
+      "details": "$40 per year or $25 per year at age 60 and older.",
+      "quote": "If an individual patron resides outside the above townships, there is a $40.00 annual fee to use the library. This fee encompasses all library services, including Inter-Library Loan through our consortium partners and the MeL statewide library catalog.\nSeniors (60 and over) who live out of our service area may obtain an Alanson Area Public Library card for $25.00 per year.",
+      "url": "https://alansonlibrary.org/getting-a-library-card/",
+      "date_read": "2027-01-01"
+    },
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Registration must be completed and signed at the library.",
+      "quote": "In order to get a card, some form of identification/proof of address is required. A driver’s license is preferred, but the library will accept a piece of non-personal mail as proof of residence. The registration form must be filled out at the library. No cards will be issued until the patron has a signed registration form. If members of the same household wish to have individual cards, each member must fill out and sign a form.",
+      "url": "https://alansonlibrary.org/getting-a-library-card/",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Online catalog",
+      "details": "Search for books and movies and renew loans through your account.",
+      "quote": "Looking for a book, movie, or other item? Find it in our catalog.\nRenew your items and request items from another library from your account.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://alansonlibrary.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary Loan",
+      "details": "Request items from another library through your account.",
+      "quote": "Renew your items and request items from another library from your account.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://alansonlibrary.org/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://alansonlibrary.org/getting-a-library-card/",
+          "date_read": "2027-01-01",
+          "quote": "If an individual patron resides outside the above townships, there is a $40.00 annual fee to use the library. This fee encompasses all library services, including Inter-Library Loan through our consortium partners and the MeL statewide library catalog."
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Online printing payments",
+      "details": "Pay for printing through a patron account.",
+      "quote": "Current Patrons: Pay for printing and fines from your account.",
+      "limits": "$5 minimum payment.",
+      "restrictions": "Current patrons.",
+      "url": "https://alansonlibrary.org/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://alansonlibrary.org/payment/",
+          "date_read": "2027-01-01",
+          "quote": "Current Patrons: Pay for printing and fines from your account.\n($5 minimum payment)"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Nonresident card renewal",
+      "details": "Pay renewal fees online and call the library to renew.",
+      "quote": "Current Patrons: Pay nonresident library card renewal fees online\n1. Click this link or scan the QR code\n2. Select payment amount ($40 regular fee; $25 adults 60+)\n3. Once you have completed the transaction, call the library at 231-548-5465\nto let us know that you have paid so we can renew your account.",
+      "limits": "$40 regular or $25 for adults 60 and older.",
+      "restrictions": "Current nonresident patrons.",
+      "url": "https://alansonlibrary.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Resident card renewal",
+      "details": "Renew after verifying information and clearing unpaid fines and bills.",
+      "quote": "All resident library cards expire after 1 year. In order to renew privileges, patrons must verify their information and must clear all outstanding fines and bills.",
+      "limits": "Resident cards expire after one year.",
+      "restrictions": "unknown",
+      "url": "https://alansonlibrary.org/getting-a-library-card/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Loan periods",
+      "details": "Borrow most materials for three weeks.",
+      "quote": "Loan Periods: Most materials may be checked out by the patron for three (3) weeks, and then renewed for another three weeks, as long as there are no holds on the item. Magazines may be taken home as long as the library staff is notified.",
+      "limits": "One additional three-week renewal.",
+      "restrictions": "No holds for renewal.",
+      "url": "https://alansonlibrary.org/getting-a-library-card/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Magazines",
+      "details": "Take magazines home after notifying staff.",
+      "quote": "Loan Periods: Most materials may be checked out by the patron for three (3) weeks, and then renewed for another three weeks, as long as there are no holds on the item. Magazines may be taken home as long as the library staff is notified.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://alansonlibrary.org/getting-a-library-card/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Card replacement",
+      "details": "Replace a lost card or have a forgotten card looked up with identification.",
+      "quote": "Lost or Forgotten Cards: If a patron loses a card, there is a $2.00 fee to obtain a replacement. If the patron has forgotten the card and wishes to borrow, the record may be looked up as long as proper identification is presented.",
+      "limits": "Replacement costs $2.",
+      "restrictions": "unknown",
+      "url": "https://alansonlibrary.org/getting-a-library-card/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds",
+      "details": "Collect reserved books from the hold desk.",
+      "quote": "Books will be held at the Hold desk for 10 days. After that time, the hold will be removed and the book will be returned to its original location or given to the next patron on the hold list. Patrons may not check out more than ten Music CD’s at a time from other libraries.",
+      "limits": "10 days.",
+      "restrictions": "unknown",
+      "url": "https://alansonlibrary.org/getting-a-library-card/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Use computers first come, first served or join the waiting list.",
+      "quote": "Reservation/Time Limits. The Public Use Computers are available on a first-come-first-served basis. If all Public Use Computers are in use, patrons may add their name to a reservation list. Public Use Computers are limited to one hour sessions. If no one is waiting, the User may continue use the terminal for additional 15 minutes sessions up to the 2 hour per day maximum.\nAuthorization for Computer Use. All Users must agree to and accept this Computer Use and Internet Policy in order to use any Public Use Computer or access the Library’s wireless network.",
+      "limits": "One hour with 15-minute extensions if nobody is waiting. Two hours daily maximum. Shutdown 15 minutes before closing.",
+      "restrictions": "Accept use policy. Minors need signed internet consent.",
+      "url": "https://alansonlibrary.org/computers-internet-and-printing/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://alansonlibrary.org/computers-internet-and-printing/",
+          "date_read": "2027-01-01",
+          "quote": "Closing Time. Internet terminals will shut down 15 minutes prior to closing."
+        },
+        {
+          "url": "https://alansonlibrary.org/computers-internet-and-printing/",
+          "date_read": "2027-01-01",
+          "quote": "Access for Patrons Under 18 years of Age. Patrons under 18 years of age wishing to access the Library’s Internet must have an internet consent form signed by a parent or guardian. Parents or guardians are responsible for monitoring the use of the minor’s Internet use. Michigan law prohibits minors from accessing obscene matter or sexually explicit matter that is harmful to minors. As a result, Library Staff will also monitor use by minors less than 18 years of age."
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Access the library wireless network.",
+      "quote": "Authorization for Computer Use. All Users must agree to and accept this Computer Use and Internet Policy in order to use any Public Use Computer or access the Library’s wireless network.",
+      "limits": "unknown",
+      "restrictions": "Accept use policy. Minors need signed internet consent.",
+      "url": "https://alansonlibrary.org/computers-internet-and-printing/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://alansonlibrary.org/computers-internet-and-printing/",
+          "date_read": "2027-01-01",
+          "quote": "Access for Patrons Under 18 years of Age. Patrons under 18 years of age wishing to access the Library’s Internet must have an internet consent form signed by a parent or guardian. Parents or guardians are responsible for monitoring the use of the minor’s Internet use. Michigan law prohibits minors from accessing obscene matter or sexually explicit matter that is harmful to minors. As a result, Library Staff will also monitor use by minors less than 18 years of age."
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Computer assistance",
+      "details": "Request basic help starting a computer.",
+      "quote": "Staff Assistance. Library staff provides limited assistance for basic start-up procedures. Several circulating books on Web searching are available. However, the Library cannot guarantee that Internet-trained staff will be available to assist users at all times the Library is open. Because of the many different applications available on the Internet, staff may not be able to provide specialized or technical knowledge about a particular application.",
+      "limits": "unknown",
+      "restrictions": "Assistance is limited.",
+      "url": "https://alansonlibrary.org/computers-internet-and-printing/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Print from library computers and collect from circulation.",
+      "quote": "Printing. Printing is available from computers at a cost of $.20 per one-sided page for black and white copies and $.40 per one-sided page for color copies. These print jobs will be directed to the Circulation Desk and all print jobs must be paid for before obtaining the copies.",
+      "limits": "20¢ black and white or 40¢ color per single-sided page.",
+      "restrictions": "Payment required before collection.",
+      "url": "https://alansonlibrary.org/computers-internet-and-printing/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive",
+      "details": "Borrow e-books and audiobooks and place holds through Great Lakes Digital Libraries.",
+      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+      "limits": "unknown",
+      "restrictions": "Participating library card required.",
+      "url": "https://gldl.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://gldl.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "Support - Great Lakes Digital Libraries - OverDrive"
+        },
+        {
+          "url": "https://gldl.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "EBOOKS"
+        },
+        {
+          "url": "https://gldl.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "AUDIOBOOKS"
+        },
+        {
+          "url": "https://gldl.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card."
+        },
+        {
+          "url": "https://gldl.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "Alanson Area Public Library"
+        },
+        {
+          "url": "https://gldl.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "MAGAZINES"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "OverDrive",
+      "details": "Read digital magazines through Great Lakes Digital Libraries.",
+      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+      "limits": "unknown",
+      "restrictions": "Participating library card required.",
+      "url": "https://gldl.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://gldl.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "Support - Great Lakes Digital Libraries - OverDrive"
+        },
+        {
+          "url": "https://gldl.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "EBOOKS"
+        },
+        {
+          "url": "https://gldl.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "AUDIOBOOKS"
+        },
+        {
+          "url": "https://gldl.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card."
+        },
+        {
+          "url": "https://gldl.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "Alanson Area Public Library"
+        },
+        {
+          "url": "https://gldl.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "MAGAZINES"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive partner borrowing",
+      "details": "Borrow titles from the 16 listed partner collections.",
+      "quote": "You can use your Great Lakes Digital Libraries card to borrow titles from these partner libraries:\nBay County Library System\nClinton-Macomb Public Library\nDownload Destination\nGenesee District Library\nJackson District Library\nLakeland Digital Library\nMetro Net Library Consortium\nMideastern Michigan Library Cooperative\nMidwest Collaborative for Library Services\nSouthwest Michigan Digital Library\nSt. Clair County Library System\nSuburban Library Cooperative\nTraverse Area District Library\nUp North Digital Collection\nWhite Pine Library Cooperative\nWoodlands Downloadable Library",
+      "limits": "unknown",
+      "restrictions": "Great Lakes Digital Libraries card.",
+      "url": "https://gldl.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://gldl.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list."
+        },
+        {
+          "url": "https://gldl.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card."
+        },
+        {
+          "url": "https://gldl.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "Alanson Area Public Library"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://alansonlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://alansonlibrary.org/getting-a-library-card/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://alansonlibrary.org/our-service-area/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://alansonlibrary.org/computers-internet-and-printing/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://alansonlibrary.org/payment/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://gldl.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    }
+  ]
+}
