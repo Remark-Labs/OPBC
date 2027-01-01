@@ -1,0 +1,646 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "The library offers free cards.",
+      "url": "https://www.ssfca.gov/Departments/Library/Your-Library-Card",
+      "date_read": "2027-01-01",
+      "quote": "The South San Francisco Public Library is pleased to offer you a free library card!"
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": {
+      "details": "Adults need current ID and proof of a California residential address.",
+      "url": "https://www.ssfca.gov/Departments/Library/Your-Library-Card",
+      "date_read": "2027-01-01",
+      "quote": "Adults: Current ID and proof of residential address(PDF, 216KB) in California are required."
+    },
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "interlibrary_loan",
+      "name": "Community college borrowing",
+      "details": "Access local community college materials unavailable in the library catalog.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Your-Library-Card",
+      "date_read": "2027-01-01",
+      "quote": "If you don't see a title you are looking for in our catalog, you may be able to get it from one of the local Community Colleges. The San Mateo County Community College District (SMCCCD) no longer shares an online catalog with the Peninsula Library System, but as members of the community you can still access their materials. For more information on borrowing SMCCCD materials, please click here."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Shoutbomb",
+      "details": "Get text notices for holds and due dates and renew items by text.",
+      "limits": "unknown",
+      "restrictions": "Carrier messaging charges may apply.",
+      "url": "https://www.ssfca.gov/Departments/Library/Your-Library-Card",
+      "date_read": "2027-01-01",
+      "quote": "Sign up for this free service and receive updates on item holds ready to be checked out, overdue notices, and courtesy notices for items that will be due in two days. You can even renew items with a quick text.",
+      "additional_sources": [
+        {
+          "quote": "Please note: Text message notifications are provided by shoutbomb, LLC. While this is a free service offered by the Library, you may incur per-message charges depending on your wireless plan. Please contact your wireless provider for more details.",
+          "url": "https://www.ssfca.gov/Departments/Library/Your-Library-Card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Teacher Card",
+      "details": "Request longer classroom loans and borrow up to 50 items.",
+      "limits": "unknown",
+      "restrictions": "Teachers, homeschool educators and day care providers living or working in the service area with a personal card in good standing.",
+      "url": "https://www.ssfca.gov/Departments/Library/Your-Library-Card",
+      "date_read": "2027-01-01",
+      "quote": "Request longer loan periods on selected materials used in the classroom.",
+      "additional_sources": [
+        {
+          "quote": "The South San Francisco Public Library offers Teacher Library Cards(PDF, 686KB) to teachers in our community. If you are a teacher, home school educator or day care provider living or working in our service area, and you have a personal library card in good standing, you are eligible for a Teacher Card.",
+          "url": "https://www.ssfca.gov/Departments/Library/Your-Library-Card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "No fines on material used in the classroom. Check out up to fifty items.",
+          "url": "https://www.ssfca.gov/Departments/Library/Your-Library-Card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Data Axle Reference Solutions",
+      "details": "Research businesses and search for jobs.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "Data Axle Reference Solutions: Search for jobs, research U.S. businesses, create marketing and small business plans, locate specific people and more"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "My Jobs Library",
+      "details": "Use job search and career tools.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "My Jobs Library: Access job search tools, career assistance, local labor market information, résumé assistance and much more."
+    },
+    {
+      "type": "in_person_services",
+      "name": "JobTrain",
+      "details": "Get job search and résumé development help.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "Job Train - SSF Career Center: Receive job search and resume development assistance. Job Train Career Center is located at Magnolia Center, 601 Grand Ave."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Hoopla",
+      "details": "Download eBooks and audiobooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "Download ebooks and audiobooks or stream TV shows, movies or music."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla",
+      "details": "Stream television, movies and music.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "Download ebooks and audiobooks or stream TV shows, movies or music."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby comics",
+      "details": "Access over 4,000 comics and graphic novels.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "Access over 4,000 of the best comics and graphic novels with the Libby app."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "National Geographic Library",
+      "details": "Explore the magazine archive from 1888 to 1994.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "Access an archive of National Geographic magazine from 1888-1994, along with a cross-searchable collection of books, maps, images, and videos."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Palace Project",
+      "details": "Find and read digital books in a web browser.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "Palace Project now has an online web catalog where you can search, find books and read in your web browser."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Internet Archive",
+      "details": "Browse local photographs and oral histories.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "Internet Archive: Browse the SSF History Collection including photographs, oral histories, the The Enterprise Journal, and more, digitized through the California Revealed Project."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "US Historical Business Search",
+      "details": "Research past business occupants and industry trends.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "US Historical Business Search: U.S. Historical Businesses from Reference Solutions is a collection of 397 million entries with dates going back to 1997. Examine industry trends, research the previous business occupants of an address, and see snapshots of how a specific company has evolved through the years."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Academic Search Complete",
+      "details": "Search thousands of academic journals.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "Academic Search Complete: Search thousands of academic journals at once on a broad range of disciplines."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "America History and Life",
+      "details": "Research history and culture.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "America History & Life: This research database of full-text articles covers the history and culture of the United States and Canada from prehistory to the present and includes hundreds of full-text history journals and books."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora",
+      "details": "Search general reference databases together.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "Explora for Public Libraries: Search multiple databases at once covering general interest topics, business resources, literary reference, news articles, Consumer Reports, and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "World History",
+      "details": "Search full-text history journals and books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "World History: This research database of full-text articles covers the history and culture of the world from prehistory to the present and includes hundreds of full-text history journals and books."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Homework CA",
+      "details": "Get free 24-hour online tutoring for K–12 students.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "Homework CA - Access free online 24/7 tutoring for K-12 students with Tutor.com, provided by the California State Library. Students will have access to over 250+ tutoring subjects and a host of test prep materials provided by The Princeton Review."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora for students",
+      "details": "Search multiple databases for school research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "Explora - Students can search multiple databases at once for elementary school research (grades K-5). All full-text articles included are assigned a reading level indicator (Lexiles)."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica School",
+      "details": "Explore encyclopedia articles and primary sources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "Britannica School - Discover encyclopedia articles, multimedia, primary sources, games, and other learning resources that support student research and reinforce curriculum standards."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "California Mission eBooks",
+      "details": "Read about California missions.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "CA Mission e-books - Access informational e-books about all of the California missions."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "National Geographic Kids",
+      "details": "Explore science, nature and culture.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "National Geographic Kids - Explore amazing adventures in science, nature, culture, archaeology, and space."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Craft and Hobby",
+      "details": "Take online craft classes by video.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "Craft & Hobby: Explore in-depth online instructional videos and classes that span 22 different categories. All you need is your SSF Library card beginning with '29048.'"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "US Healthcare Provider Search",
+      "details": "Find doctors and dentists and review their specialties.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "US Healthcare Provider Search: Search for a medical professional in U.S. Healthcare from Reference Solutions with 2.7 million detailed physician, surgeon and dentist records. This data provides practice specific information such as the professional's state of licensing, medical school attended, and primary specialty."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Bay Area Newspaper Collection",
+      "details": "Read Bay Area newspapers through NewsBank for free.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "Bay Area Newspaper Collection: Enjoy free access to Bay Area newspapers through our NewsBank subscription. Publications include San Jose Mercury News, San Mateo Times, Pacifica Tribune and more."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "San Francisco Chronicle text",
+      "details": "Search newspaper text from 1985 onward.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "San Francisco Chronicle Collection - Text only (1985 - Present): Enjoy free access to San Francisco Chronicle text articles through our NewsBank subscription."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "San Francisco Chronicle images",
+      "details": "Read page images from 2017 onward.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "San Francisco Chronicle Collection - Full image (2017 - Present): Enjoy free access to the FULL image version of the San Francisco Chronicle through our NewsBank subscription."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "San Mateo Daily Journal",
+      "details": "Read the paper from 2000 onward.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "San Mateo Daily Journal (2000 - Present): Enjoy free access to San Mateo Daily Journal through our NewsBank subscription."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "World News Research Collection",
+      "details": "Read newspapers from around the world for free.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "World News Research Collection: Enjoy free access to newspapers from around the world."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newspaper Source Plus",
+      "details": "Access full-text articles from over 1,200 publications.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "Ebsco Newspaper Source Plus is a collection of over 1200 publications providing full-text articles."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "details": "Get complimentary online access.",
+      "limits": "Reactivate remote access every 72 hours.",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "quote": "Enjoy complimentary unlimited access to NYTimes.com.",
+      "additional_sources": [
+        {
+          "quote": "Register or log into your account from home/outside the library. Please note: you need to reactivate this code every 72 hours.",
+          "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study rooms",
+      "details": "Reserve study and meeting rooms for adults, teens or children.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Reservations",
+      "date_read": "2027-01-01",
+      "quote": "The Library has two adult, two teen and two children's meeting/study rooms available for reservation. Visit the following link for information about each space and to reserve the room."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Community Learning Center",
+      "details": "Use classrooms, a computer lab or a creative center.",
+      "limits": "unknown",
+      "restrictions": "Local nonprofits serving a South San Francisco audience with public meetings or programs.",
+      "url": "https://www.ssfca.gov/Departments/Library/Reservations",
+      "date_read": "2027-01-01",
+      "quote": "The Community Learning Center has four spaces available for use by local non-profit organizations targeting a South San Francisco audience to hold meetings or programs that are open to the public. The spaces include a small classroom with 20 seats, a large classroom with 24 seats and 10 computers, a computer lab with 20 computers, and the creative center for children's activities for up to 25 children ages 3-12. To reserve a space, review the usage policy and complete an application online."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Computers and Wi-Fi",
+      "details": "Use public computers with Microsoft Office and connect to free wireless internet.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Services",
+      "date_read": "2027-01-01",
+      "quote": "All three library facilities offer computers with Microsoft Office and internet access for public use. Additionally, free Wi-Fi is available in all library facilities."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Laptop station",
+      "details": "Borrow a Dell laptop or Chromebook at Main Library.",
+      "limits": "unknown",
+      "restrictions": "Library card required. On-site use only.",
+      "url": "https://www.ssfca.gov/Departments/Library/Services",
+      "date_read": "2027-01-01",
+      "quote": "Main Library has a laptop checkout station, which includes 10 Dell laptops and 10 Chromebooks for use within the library. You must have a library card to checkout a laptop."
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Print in black and white or color.",
+      "limits": "15 cents for black and white and 35 cents for color.",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Services",
+      "date_read": "2027-01-01",
+      "quote": "Both libraries offer printing in both black & white and color.",
+      "additional_sources": [
+        {
+          "quote": "The cost to print black and white is $.15 a page. The cost to print color is $.35 a page.",
+          "url": "https://www.ssfca.gov/Departments/Library/Services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Mobile printing",
+      "details": "Send jobs by email or from a personal device for pickup.",
+      "limits": "15 cents for black and white and 35 cents for color.",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Services",
+      "date_read": "2027-01-01",
+      "quote": "You can print from email, from your mobile device, or from your laptop or home desktop, and pick up your prints at the library.",
+      "additional_sources": [
+        {
+          "quote": "The cost to print black and white is $.15 a page. The cost to print color is $.35 a page.",
+          "url": "https://www.ssfca.gov/Departments/Library/Services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Photocopying",
+      "details": "Make black-and-white or color copies.",
+      "limits": "15 cents for black and white and 35 cents for color.",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Services",
+      "date_read": "2027-01-01",
+      "quote": "Both libraries have a black & white and color copy machine.",
+      "additional_sources": [
+        {
+          "quote": "The cost for black & white is $.15 a page. The cost for color is $.35 a page.",
+          "url": "https://www.ssfca.gov/Departments/Library/Services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Scan at the Main Library with a personal USB drive.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Services",
+      "date_read": "2027-01-01",
+      "quote": "The Main Library offers a scanning station. Please bring your own USB or Flash Drive."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Out-of-county interlibrary loan",
+      "details": "Request materials from cooperating libraries nationwide.",
+      "limits": "Nonrefundable fee due at request, $7 per item for residents and $9 for nonresidents.",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Services",
+      "date_read": "2027-01-01",
+      "quote": "South San Francisco Public Library offers out-of-county inter-library loan services (ILL) to our library patrons. The goal of the South San Francisco Public Library Inter-Library Loan Service is to provide patrons with access to books/materials at libraries nationwide that cooperate with us.",
+      "additional_sources": [
+        {
+          "quote": "The inter-library loan fee (non-refundable) is payable at time of request. The fee is $7.00 per item for South San Francisco residents and $9.00 per item for non-residents.",
+          "url": "https://www.ssfca.gov/Departments/Library/Services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Know-How Kits",
+      "details": "Use themed activities to support adults with developmental disabilities at home.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Services",
+      "date_read": "2027-01-01",
+      "quote": "Know-How Kits aid caregivers and families with engaging adult learners with developmental disabilities at home. The Know-How Kits are theme based and provide tools, activities and games to teach independent living skills, money management, healthy eating, problem solving, time management, reading and writing. Visit the Main Library to checkout a kit."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Fitness trackers",
+      "details": "Borrow activity trackers from Main for home use.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Services",
+      "date_read": "2027-01-01",
+      "quote": "The main library has a collection of wearable fitness and activity trackers that you can check out and use at home."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Discover & Go",
+      "details": "Get free or discounted museum and cultural admission.",
+      "limits": "Two reservations at a time.",
+      "restrictions": "Age 16 or older with a valid city card. No electronic or institutional cards.",
+      "url": "https://www.ssfca.gov/Departments/Library/Services",
+      "date_read": "2027-01-01",
+      "quote": "Discover & Go provides free or discounted access to museums and other cultural and educational institutions and attractions, such as the Asian Art Museum, California Academy of Sciences, California Historical Society, and even the Napa Valley Wine Train. As a South San Francisco Library card holder, you have access to numerous museums and cultural institutions throughout the Bay Area. The Discover & Go service is made possible by the Friends of the Library.",
+      "additional_sources": [
+        {
+          "quote": "You must have a valid South San Francisco Library card. Your library card number must start with '29048'. You must be at least 16 years old You may not use an e-Card or institutional card You may have up to 2 reservations at a time You may cancel a reservation only if you have not already printed the admission pass The pass is for use only by the person named and only on the date specified. No photocopies are allowed. Valid ID is required",
+          "url": "https://www.ssfca.gov/Departments/Library/Services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "park_passes",
+      "name": "California State Parks Pass",
+      "details": "Borrow a state park day-use pass.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Services",
+      "date_read": "2027-01-01",
+      "quote": "Day use passes are available for checkout at library locations throughout San Mateo County. CA State Parks Passes are available thanks to a collaboration between the California State Library and California State Parks."
+    },
+    {
+      "type": "park_passes",
+      "name": "San Mateo County Parks Pass",
+      "details": "Borrow a county park day-use pass.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Services",
+      "date_read": "2027-01-01",
+      "quote": "Day use passes are available for checkout at library locations throughout San Mateo County. SMC Parks Passes are available thanks to San Mateo County Parks Foundation."
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Accessible workstations",
+      "details": "Use screen readers, magnification, video relay webcams and speech recognition.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Services",
+      "date_read": "2027-01-01",
+      "quote": "The Library provides reserved computer stations with Zoom Text magnification software, Purple Video Relay Service webcams for video calls, Dragon Naturally Speaking voice to text software, and Window-Eyes screen reader. These stations also have webcams, scanners, and optional enlarged keyboards and mice."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Accessibility assistance",
+      "details": "Get assistance reaching materials and request sign language interpretation.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Services",
+      "date_read": "2027-01-01",
+      "quote": "Other services for patrons include staff assistance in reaching library materials, and sign language interpretation or other accommodations for library programs. Accommodations at library programs can be arranged by completing the Public Library Accommodation Request Form(PDF, 102KB)."
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Discovery Center",
+      "details": "Use STEM equipment including 3D printers and sewing machines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Services/Discovery-Center",
+      "date_read": "2027-01-01",
+      "quote": "Experiment with a variety of STEM tools and games including 3D printers, sewing machines, and more."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Project Read",
+      "details": "Access one-to-one literacy tutoring and money management training for adults and families.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Services/Literacy-Services",
+      "date_read": "2027-01-01",
+      "quote": "The mission of Project Read is to assist adults and their families to reach their literacy and financial education goals through one-on-one tutoring, money management training, family activities and more. Project Read serves the communities of Colma, Daly City, San Bruno, and South San Francisco."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Community Room",
+      "details": "Use games, puzzles and sewing machines in the Community Room when it is not booked for a program.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Services/Adults-Seniors",
+      "date_read": "2027-01-01",
+      "quote": "The Community Room is open during Library operating hours, unless booked for a program. This space is open to all ages, but we have resources available with older adults in mind: brain games, board games, puzzles, coloring books, sewing machines and more! Located on the second floor near the Youth Library and Makerspace."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Get Healthy U TV",
+      "details": "Watch fitness programming through Hoopla.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Services/Adults-Seniors",
+      "date_read": "2027-01-01",
+      "quote": "Hoopla Digital provides access to resources such as Get Healthy U TV (strength, cardio, kickboxing, barre, bodyweight, low impact, yoga, and more) and Puzzle Palace (sudoku, crossword, and word games)."
+    },
+    {
+      "type": "other",
+      "name": "Puzzle Palace",
+      "details": "Access sudoku, crosswords and word games through Hoopla.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssfca.gov/Departments/Library/Services/Adults-Seniors",
+      "date_read": "2027-01-01",
+      "quote": "Hoopla Digital provides access to resources such as Get Healthy U TV (strength, cardio, kickboxing, barre, bodyweight, low impact, yoga, and more) and Puzzle Palace (sudoku, crossword, and word games)."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.ssfca.gov/library",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.ssfca.gov/Departments/Library/Your-Library-Card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.ssfca.gov/Departments/Library/Online-Library",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.ssfca.gov/Departments/Library/Reservations",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.ssfca.gov/Departments/Library/Services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.ssfca.gov/Departments/Library/Services/Discovery-Center",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.ssfca.gov/Departments/Library/Services/Literacy-Services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.ssfca.gov/Departments/Library/Services/Adults-Seniors",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
