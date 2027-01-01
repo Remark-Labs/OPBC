@@ -1,0 +1,119 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Remote ebook and audiobook access.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://ogdenroselibrary.org/services-and-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Access e-books, audiobooks, and other digital content from anywhere with Libby/OverDrive."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Digital magazines",
+      "details": "Borrow digital magazines and read offline.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://ogdenroselibrary.org/services-and-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Browse, borrow, and enjoy audiobooks, eBooks, and digital magazines. Read materials with Wi-Fi or mobile data, or download them for offline use and read them anytime, anywhere."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Community Room",
+      "details": "Reserve for meetings or events for $40 with a $50 deposit refundable if rules are followed and no damage occurs.",
+      "limits": "Capacity 50. Popcorn machine costs $15 plus popcorn.",
+      "restrictions": "Adult sponsor required for groups with minors.",
+      "url": "https://ogdenroselibrary.org/community-room-reservation/",
+      "date_read": "2027-01-01",
+      "quote": "Plan your meeting or event in our Community Room.",
+      "additional_sources": [
+        {
+          "quote": "Maximum occupancy is 50 persons.",
+          "url": "https://ogdenroselibrary.org/community-room-reservation/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "An adult sponsor must be present for all groups with members under 18 years of age.",
+          "url": "https://ogdenroselibrary.org/community-room-reservation/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "A popcorn machine is available for an additional fee of $15 plus the cost of popcorn.",
+          "url": "https://ogdenroselibrary.org/community-room-reservation/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Fees Rental Fee: $40.00 Deposit: $50.00 (refundable if all policies are followed and no damage occurs)",
+          "url": "https://ogdenroselibrary.org/community-room-reservation/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Gaming lounge",
+      "details": "Check out games and controllers at the front desk.",
+      "limits": "30 minutes, extendable if nobody waits. Closes 30 minutes before the library.",
+      "restrictions": "Age nine or older, local card in good standing and agreement to the gaming policy.",
+      "url": "https://ogdenroselibrary.org/gaming-area-policy/",
+      "date_read": "2027-01-01",
+      "quote": "Users must have a valid Ogden Rose Public Library patron card that is in good standing, and age 9 or older. Game playing will be limited to 30 minutes (½ hour). If no one is waiting to use the system, play may continue. Anyone using the gaming systems must be willing to end the game when requested by staff. Users will check out the games, controllers, and other accessories on their cards at the front desk. No outside game will be played without permission.",
+      "additional_sources": [
+        {
+          "quote": "Users must read and agree to the Gaming Area Policy before gaining access to the systems.",
+          "url": "https://ogdenroselibrary.org/gaming-area-policy/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The gaming lounge can be used during normal library hours, unless a special program or event is scheduled to take place which would interrupt access to the gaming area. In these instances, postings will be made to notify patrons. The gaming area will close 30 minutes (½ hour) before the library closes. At this time, all games and equipment must be returned to the front desk and gaming area cleared of any trash and personal belongings. Failure to keep the gaming area clean of debris will result in revocation of gaming privileges. (Added November 2025).",
+          "url": "https://ogdenroselibrary.org/gaming-area-policy/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://ogdenroselibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://ogdenroselibrary.org/services-and-resources/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://ogdenroselibrary.org/community-room-reservation/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://ogdenroselibrary.org/gaming-area-policy/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://ogdenroselibrary.org/catalog/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://ogdenroselibrary.org/about-the-library/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}
