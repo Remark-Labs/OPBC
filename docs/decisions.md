@@ -1,5 +1,25 @@
 # Decisions
 
+## 2027-01-01 · Michigan statewide and regional programs
+
+- [Michigan eLibrary](https://mel.org/welcome) states that the statewide
+  Libby nonfiction collection cannot be accessed with a library card.
+  Record the phone-based route and account assistance separately from
+  the regional card networks. No form was submitted. The state portal
+  returned 403 for its robots check. MeL's own [FY 2027 renewal notice](https://mel.org/blogs/system)
+  and public library guides document the research offerings.
+- Compared every [OverDrive partner list](https://metronet.overdrive.com/support/card)
+  with the set of collection names. Each of 17 sources names exactly the
+  other 16. Archive all 17 lists together for one digital borrowing
+  benefit. [MeLCat](https://mel.org/help/melcat-help) distinguishes
+  delivery to a participating library from in-person borrowing at
+  libraries that opt into Visiting Patron. Keep those programs separate.
+- [Michigan Activity Pass](https://miactivitypass.org/about-map/) covers
+  both parks and cultural destinations. The [FAQ](https://miactivitypass.org/faq/)
+  allows advance reservations and describes the seven-day use window
+  relative to the date reserved. Preserve its wording without picking
+  an unstated start date. Each destination sets its own discount.
+
 ## 2027-01-01 · Michigan and Indiana access review
 
 - Matched 13 Michigan systems against named OverDrive membership rows.
