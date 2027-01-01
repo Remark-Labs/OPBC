@@ -96,13 +96,29 @@ def check_record(record, directory):
             require(" ".join(claim["quote"].split()) in pages[source],
                     f"{key} card quote missing from snapshot")
     for perk in record["perks"]:
-        fields(perk, {"type", "name", "details", "limits", "restrictions", "quote", "url", "date_read"})
+        required = {"type", "name", "details", "limits", "restrictions", "quote", "url", "date_read"}
+        require(isinstance(perk, dict), "expected perk object")
+        if "additional_sources" in perk:
+            required.add("additional_sources")
+        fields(perk, required)
         require(perk["type"] in TYPES, "unknown perk type")
         for key in ("name", "details", "limits", "restrictions", "quote"):
             text(perk[key], key)
-        body = pages.get(page_key(perk))
-        require(body, "perk needs a matching page and snapshot")
-        require(" ".join(perk["quote"].split()) in body, "quote missing from snapshot")
+        extra = perk.get("additional_sources", [])
+        require(isinstance(extra, list) and ("additional_sources" not in perk or extra),
+                "additional_sources must be a nonempty list when supplied")
+        seen = set()
+        for citation in [perk, *extra]:
+            if citation is not perk:
+                fields(citation, {"quote", "url", "date_read"})
+                text(citation["quote"], "additional source quote")
+            key = page_key(citation)
+            body = pages.get(key)
+            require(body, "perk needs a matching page and snapshot")
+            quote = " ".join(citation["quote"].split())
+            require(quote in body, "quote missing from snapshot")
+            require((key, quote) not in seen, "duplicate citation")
+            seen.add((key, quote))
 
 
 def check_state(record, directory):

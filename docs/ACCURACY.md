@@ -14,9 +14,11 @@ inaccessible sites and records with no claims. Do not substitute easier sites.
 ## Precision
 
 Reopen each distinct cited source using the same access rules as collection.
-For each perk and each supported card answer, check whether the sentence is
+For every perk, including all entries in `additional_sources`, and every
+supported card answer, check whether each quoted passage is
 present verbatim and whether it supports every substantive part of the claim.
-Record both checks, page, date and any discrepancies. Report confirmed claims
+Record both checks, page, date and any discrepancies. Count each perk once,
+requiring all its cited evidence to pass. Report confirmed claims
 divided by all sampled claims, retaining unverifiable claims in the denominator
 and breaking them out separately. List libraries with zero claims separately.
 Keep the original evidence before correcting mistakes.

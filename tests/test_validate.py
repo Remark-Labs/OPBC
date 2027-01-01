@@ -43,6 +43,25 @@ class RecordTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "source missing"):
             check_record(self.record, self.folder)
 
+    def test_additional_perk_sources(self):
+        fee = dict(url="https://library.example/fees", date_read=self.perk["date_read"],
+                   quote="Replacement blades cost $5.")
+        (self.folder / "fees.txt.gz").write_bytes(gzip.compress(fee["quote"].encode()))
+        page = dict(url=fee["url"], date_read=fee["date_read"], snapshot="fees.txt.gz")
+        self.record["pages_read"].append(page)
+        self.perk["additional_sources"] = [fee]
+        check_record(self.record, self.folder)
+        original = {k: self.perk[k] for k in fee}
+        for invalid in [None, [], fee, [fee, fee], [original], [dict(fee, quote=" ")],
+                        [dict(fee, quote="Free blades.")], [dict(fee, url=self.perk["url"])],
+                        [dict(fee, date_read="2025-01-01")], [{"quote": fee["quote"]}]]:
+            with self.subTest(extra=invalid), self.assertRaises(ValueError):
+                check_record({**self.record, "perks": [
+                    {**self.perk, "additional_sources": invalid}]}, self.folder)
+        page["snapshot"] = None
+        with self.assertRaisesRegex(ValueError, "snapshot"):
+            check_record(self.record, self.folder)
+
     def test_bad_perk(self):
         for field, value in [("type", "tools"), ("url", ""), ("url", "not a link"),
                              ("quote", " "), ("quote", "Invented."), ("limits", None),
