@@ -369,6 +369,13 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-01 · Worker 5 · Batch 4
+
+- GA0023 redirects its robots file to webgen1files1.revize.com, which disallows the target path. GA0024 describes eligibility as over 18 for some equipment and 18 or older for hotspots. Preserved that distinction.
+- GA0025 calls its $50 room fee nonrefundable but later describes refunds with advance notice. Recorded the amount without interpreting the refund terms.
+- GA0037 returned HTML instead of a readable robots policy. Deferred without classifying this as either a robots prohibition or an outage.
+- GA0047’s old directory host serves unrelated travel and gambling content. Excluded it from the library evidence. The Towns County community resource handbook identifies mountainlibrary.com for this system.
+
 ## 2027-01-01 · Worker 5 · Batch 3
 
 - AR0044. The Bella Vista robots redirect points to a path disallowed by the hosting provider. Stopped before opening that path. AR0081. County and state listings both identify the same host. Two failed connections prevented access before any HTTP response.
