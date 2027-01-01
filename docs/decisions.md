@@ -1,5 +1,21 @@
 # Decisions
 
+## 2027-01-01 · Kentucky access and event review
+
+- The [state directory](https://kdla.ky.gov/Library-Support/Pages/Public-Library-Directory.aspx)
+  identifies the systems and their cities. Match Butler, Johnson and Lee
+  counties to the named [Kentucky Libraries Unbound members](https://kyunbound.overdrive.com/support/card).
+  [Lexington's own OverDrive collection](https://lexpublib.overdrive.com/support/card)
+  lists Beaumont, Tates Creek and the other Lexington locations. A mobile
+  number prompt alone does not establish full local card registration.
+- Keep all four local reviews open. Preserve Lee's explicit robots exclusion.
+  A 403 response for the others does not establish an exclusion or an outage.
+  Knott County stays pending. Flag Magoffin County because a page on its
+  catalog describes a different library in New Jersey.
+- Removed the Lewis County book club and general technology classes from
+  KY0065. Neither describes an independent on-demand service. Retained
+  requestable visits and tours, recorded programs and one-on-one help.
+
 ## 2027-01-01 · Missouri, Ray County through Howard County
 
 - Worker 3 logged two connection timeouts on January 1 for ten systems.
