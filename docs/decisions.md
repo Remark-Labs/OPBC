@@ -1,5 +1,30 @@
 # Decisions
 
+## 2027-01-01 · South Dakota from Bowdle through Chamberlain
+
+- Matched Kimball Centennial Library to the city's Kimball Library listing
+  by telephone number. Lake Andes uses Carnegie in its local name and the
+  park directory. The consortium and the roster use Lake Andes Public Library.
+- [Aberdeen](https://www.aberdeen.sd.us/749/Getting-a-Library-Card)
+  separates out-of-county physical borrowing from free electronic access
+  for certain neighboring counties. A draft quote cut off at the initials
+  in K.O. Lee. Restored the full sentence and checked for similar short
+  quotes ending in initials or common abbreviated titles.
+- [White Lake](https://whitelake.yoursdlibrary.org/library-info/)
+  requires no card for local borrowing. The digital service requires an
+  access code and account. A late charge is separate from a card price.
+- At [Cozard](https://cozardlibrary.org/services/) the service sentence
+  introduces a list. Retained the continuous text through each cited item.
+  Omitted links to forms and did not infer eligibility from headings.
+- Bowdle, Howard and Parkston have robots exclusions. Plankinton's city
+  directory gives contact details only. Verified named benefits through
+  the [park program](https://library.sd.gov/sdstateparks/participating.aspx),
+  digital consortium or archive partner. Flagged all four for local review.
+- Kept SD0075 open. The [state list](https://library.sd.gov/SDSL/combo.aspx)
+  confirms a public combination library in Woonsocket. Its directory
+  returned no usable entry and then an access challenge. The NNLM result
+  was in Rhode Island. There is insufficient evidence for a website status.
+
 ## 2027-01-01 · California benefit review and access counts
 
 - Cross-checked the [state COMPASS description](https://ocpsc.ca.gov/compass-the-california-online-media-program-for-access-and-student-success/)
