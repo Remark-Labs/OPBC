@@ -1188,3 +1188,7 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 ### Worker 6 · Kentucky robots correction
 
 - KY0008, KY0010, KY0016, KY0034, KY0039, KY0048, KY0069, KY0072 and KY0074. The initial parser used only the first wildcard group. A second wildcard group disallows all paths on each host. The named crawler exceptions do not apply to OPBC. Rechecked cached rules against every locally collected URL in the shard, discarded 409 perks and 58 snapshots, and changed these nine records to blocked_by_robots. This supersedes the previous extraction notes for these IDs. No repeat requests were made to the affected sites. The collection check now combines matching groups and tests wildcard paths before making requests.
+
+## 2027-01-01 · Worker 3, robots corrections
+
+- CO0144, MO0048 and MO0058 · The cached rules for [Delta County](https://www.deltalibraries.org/robots.txt), [Cape Girardeau](https://www.capelibrary.org/robots.txt) and [North Kansas City](https://www.nkcpl.org/robots.txt) each contain a second wildcard group with `Disallow: /`. It covers every recorded URL on those hosts. Removed 72 perks, all card claims, 24 page entries and 21 snapshots. The three records now have status `blocked_by_robots`. This supersedes the earlier MO0048 interpretation. No new requests were made to these sites during the audit.
