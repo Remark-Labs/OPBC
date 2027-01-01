@@ -1,5 +1,30 @@
 # Decisions
 
+## 2027-01-01 · Montana public systems MT0807 through MT0801
+
+- [Woodenlegs](https://woodenlegslibrary.com/about) explicitly serves the
+  Northern Cheyenne community as a public library. [IMLS](https://www.imls.gov/grants/awarded/nae-250426-ols-21)
+  identifies Rocky Boy Community Library at Stone Child in Box Elder as
+  both public and academic. Include the two public survey systems. Exclude
+  student services and grant proposals. The [participant list](https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29)
+  establishes institution-level participation. Rocky Boy's community card
+  eligibility is unknown. Stop on Retry-After at its robots endpoint.
+- [Whitefish](https://whitefishlibrary.org/2011.-library-card-policy)
+  describes a free card and a limited temporary card. It does not describe
+  a nonresident class. [Hearst](https://www.hearstfreelibrary.org/about)
+  accepts a Montana address. Its [services page](https://www.hearstfreelibrary.org/services)
+  mixes fractional prices with cent signs. Keep printing and copying
+  prices unknown. A hotspot label alone falls short of a service sentence.
+- The [Clancy directory](https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1572)
+  identifies North Jefferson County. Two timeouts reading its robots file
+  today establish an initial failure only. Schedule two later UTC days.
+  The [Joliet directory](https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=722)
+  points to a site that returned no readable text. Leave both local
+  reviews open with only the named consortium benefits. The
+  [Winifred town page](https://www.townofwinifred.com/library) matches
+  the [survey library in the state directory](https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1591)
+  by name and mailing address despite the nickname in the heading.
+
 ## 2027-01-01 · Florida event exclusions
 
 - Removed 12 entries from FL0046, FL0048, FL0056, FL0058, FL0065,
