@@ -1,0 +1,607 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free for two years with proof of address.",
+      "quote": "Library cards are available free of charge to all Brookline residents. Your resident card is good for two years.Proof of address is required (tax bill, license, car registration, etc.)",
+      "url": "https://brooklinelibrarynh.org/using_your_library/your_library/get_a_library_card/index.php",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Non-residents employed, owning property, or attending school in Brookline can get a library card free of charge as long as they are part of the Brookline community.",
+      "quote": "Non-residents employed, owning property, or attending school in Brookline can get a library card free of charge as long as they are part of the Brookline community.",
+      "url": "https://brooklinelibrarynh.org/using_your_library/your_library/get_a_library_card/index.php",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": {
+      "details": "$50 per year or $25 for three months for temporary residents. Some nonresidents qualify for free cards.",
+      "quote": "Non-residents can purchase a card for $50/year. Non-residents employed, owning property, or attending school in Brookline can get a library card free of charge as long as they are part of the Brookline community. Temporary residents may get a card for $25 for a three month period.",
+      "url": "https://brooklinelibrarynh.org/using_your_library/your_library/get_a_library_card/index.php",
+      "date_read": "2027-01-01"
+    },
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "limits": "Three weeks, no renewal.",
+      "restrictions": "unknown",
+      "details": "Requests from other New Hampshire libraries.",
+      "quote": "Looking for something we don't have?Interlibrary Loan searchHere you can search other New Hampshire libraries' holdings.",
+      "url": "https://brooklinelibrarynh.org/using_your_library/your_library/interlibrary_loan/index.php",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "When you find something you want, please write down the information and call, email, or visit us.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/your_library/interlibrary_loan/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "We will be happy to complete the request for you and notify you when your item is here at the Brookline Public Library.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/your_library/interlibrary_loan/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Interlibrary loan items are checked out for 3 weeks and cannot be renewed.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/your_library/borrowing_policy/index.php",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Book and audiobook loans",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Three weeks, two renewals unless reserved. New books cannot be renewed.",
+      "quote": "Books, magazines and audio books are checked out for 3 weeks and can be renewed twice, online or by phone, unless another patron has reserved them.",
+      "url": "https://brooklinelibrarynh.org/using_your_library/your_library/borrowing_policy/index.php",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Books and audio books are checked out for 3 weeks and can be renewed twice, online or by phone, unless another patron has reserved them.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/your_library/get_a_library_card/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "New books cannot be renewed.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/your_library/get_a_library_card/index.php",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "DVD loans",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "DVDs are checked out for 3 weeks and can be renewed twice unless another patron has reserved them (limit of 10 per person).",
+      "quote": "DVDs are checked out for 3 weeks and can be renewed twice unless another patron has reserved them (limit of 10 per person).",
+      "url": "https://brooklinelibrarynh.org/using_your_library/your_library/borrowing_policy/index.php",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "No overdue fines for books",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Please note: Fines for overdue books were eliminated in April of 2016.",
+      "quote": "Please note: Fines for overdue books were eliminated in April of 2016.",
+      "url": "https://brooklinelibrarynh.org/using_your_library/your_library/borrowing_policy/index.php",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Patrons with overdue items that cannot be renewed will not be allowed to check out any more items until the overdue materials are returned or paid for, if lost.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/your_library/borrowing_policy/index.php",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Library of Things",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Library of Things items check out for one week and may be renewed twice.",
+      "quote": "Library of Things items check out for one week and may be renewed twice.",
+      "url": "https://brooklinelibrarynh.org/using_your_library/your_library/get_a_library_card/index.php",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Free ebooks and audiobooks.",
+      "quote": "Borrow ebooks, audiobooks, magazines, and more for free from your local library with Libby, the library reading app.",
+      "url": "https://brooklinelibrarynh.org/using_your_library/other_services/libby_ebooks/index.php",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Free magazines.",
+      "quote": "Borrow ebooks, audiobooks, magazines, and more for free from your local library with Libby, the library reading app.",
+      "url": "https://brooklinelibrarynh.org/using_your_library/other_services/libby_ebooks/index.php",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Children's Museum of NH",
+      "limits": "Up to two museums at a time.",
+      "restrictions": "Pick up at library.",
+      "details": "This pass allows 50% off admission for up to four (4) people.",
+      "quote": "This pass allows 50% off admission for up to four (4) people.",
+      "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Please note that all passes require you to come to the library to pick them up.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Thanks to the Friends of the Brookline Public Library, we have a variety of museum passes for patron use.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You may take out passes for up to two museums at the same time.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Children's Museum of NH",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Currier Museum of Art",
+      "limits": "Up to two museums at a time.",
+      "restrictions": "Pick up at library.",
+      "details": "This pass allows 50% off general admission for 2 adults (18 years or over). All youth family members (ages 13-17) are admitted free with accompanying adults.",
+      "quote": "This pass allows 50% off general admission for 2 adults (18 years or over). All youth family members (ages 13-17) are admitted free with accompanying adults.",
+      "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Please note that all passes require you to come to the library to pick them up.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Thanks to the Friends of the Brookline Public Library, we have a variety of museum passes for patron use.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You may take out passes for up to two museums at the same time.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Currier Museum of Art",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Ecotarium",
+      "limits": "Up to two museums at a time.",
+      "restrictions": "Pick up at library.",
+      "details": "This pass allows 50% off admission for 2 adults and 2 kids.",
+      "quote": "This pass allows 50% off admission for 2 adults and 2 kids.",
+      "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Please note that all passes require you to come to the library to pick them up.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Thanks to the Friends of the Brookline Public Library, we have a variety of museum passes for patron use.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You may take out passes for up to two museums at the same time.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Ecotarium",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Isabella Stewart Gardner Museum",
+      "limits": "Up to two museums at a time.",
+      "restrictions": "Pick up at library.",
+      "details": "This pass allows up to four adults admission for $5 each.",
+      "quote": "This pass allows up to four adults admission for $5 each.",
+      "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Please note that all passes require you to come to the library to pick them up.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Thanks to the Friends of the Brookline Public Library, we have a variety of museum passes for patron use.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You may take out passes for up to two museums at the same time.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Isabella Stewart Gardner Museum",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum of Fine Arts",
+      "limits": "Up to two museums at a time.",
+      "restrictions": "Pick up at library.",
+      "details": "$10 off admission per person either general or special exhibition. Up to 2 adults and 4 children (ages 7-17: $10 off for special exhibition only).",
+      "quote": "$10 off admission per person either general or special exhibition. Up to 2 adults and 4 children (ages 7-17: $10 off for special exhibition only).",
+      "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Please note that all passes require you to come to the library to pick them up.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Thanks to the Friends of the Brookline Public Library, we have a variety of museum passes for patron use.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You may take out passes for up to two museums at the same time.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum of Fine Arts",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum of Science",
+      "limits": "Up to two museums at a time.",
+      "restrictions": "Pick up at library.",
+      "details": "Each pass admits up to 4 people for 50% off per person general admission.",
+      "quote": "Each pass admits up to 4 people for 50% off per person general admission.",
+      "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Please note that all passes require you to come to the library to pick them up.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Thanks to the Friends of the Brookline Public Library, we have a variety of museum passes for patron use.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You may take out passes for up to two museums at the same time.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum of Science",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "New England Botanic Garden",
+      "limits": "Up to two museums at a time.",
+      "restrictions": "Pick up at library.",
+      "details": "each pass admits up to two (2) people visiting together at 50% off.",
+      "quote": "each pass admits up to two (2) people visiting together at 50% off.",
+      "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Please note that all passes require you to come to the library to pick them up.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Thanks to the Friends of the Brookline Public Library, we have a variety of museum passes for patron use.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You may take out passes for up to two museums at the same time.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "New England Botanic Garden",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "park_passes",
+      "name": "NH State Parks",
+      "limits": "unknown",
+      "restrictions": "Pick up at library.",
+      "details": "Each pass admits 2 adults and 4 children free. FREE to all day-use parks on day listed only. Exceptions: NOT valid at Hampton Beach – South Beach, Wallis Sands, Cannon Mountain Aerial Tramway, or the Flume Gorge. NOT valid for camping, or parking meters.",
+      "quote": "Each pass admits 2 adults and 4 children free. FREE to all day-use parks on day listed only. Exceptions: NOT valid at Hampton Beach – South Beach, Wallis Sands, Cannon Mountain Aerial Tramway, or the Flume Gorge. NOT valid for camping, or parking meters.",
+      "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Please note that all passes require you to come to the library to pick them up.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Thanks to the Friends of the Brookline Public Library, we have a variety of museum passes for patron use.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You may take out passes for up to two museums at the same time.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "NH State Parks",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Seacoast Science Center",
+      "limits": "Up to two museums at a time.",
+      "restrictions": "Pick up at library.",
+      "details": "Each pass admits 2 adults and up to 4 children or grandchildren at 50% off regular admission.",
+      "quote": "Each pass admits 2 adults and up to 4 children or grandchildren at 50% off regular admission.",
+      "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Please note that all passes require you to come to the library to pick them up.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Thanks to the Friends of the Brookline Public Library, we have a variety of museum passes for patron use.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You may take out passes for up to two museums at the same time.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Seacoast Science Center",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "SEE Science Center",
+      "limits": "Up to two museums at a time.",
+      "restrictions": "Pick up at library.",
+      "details": "Each pass admits up to 8 people at 50% off regular admission.",
+      "quote": "Each pass admits up to 8 people at 50% off regular admission.",
+      "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Please note that all passes require you to come to the library to pick them up.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Thanks to the Friends of the Brookline Public Library, we have a variety of museum passes for patron use.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You may take out passes for up to two museums at the same time.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "SEE Science Center",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "USS Constitution Museum",
+      "limits": "Up to two museums at a time.",
+      "restrictions": "Pick up at library.",
+      "details": "Admission for up to 5 people free of charge. The ship has free admittance on a first come, first serve basis.\n**Please be aware there are security requirements, See website for details.",
+      "quote": "Admission for up to 5 people free of charge. The ship has free admittance on a first come, first serve basis.\n**Please be aware there are security requirements, See website for details.",
+      "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Please note that all passes require you to come to the library to pick them up.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Thanks to the Friends of the Brookline Public Library, we have a variety of museum passes for patron use.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You may take out passes for up to two museums at the same time.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "USS Constitution Museum",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Zoo New England",
+      "limits": "Up to two museums at a time.",
+      "restrictions": "Pick up at library.",
+      "details": "Pass admits up to 6 people at $9 per adult and $6 per child to either location. Under age 2 is free. Not valid for Boston Lights or ZooLights.",
+      "quote": "Pass admits up to 6 people at $9 per adult and $6 per child to either location. Under age 2 is free. Not valid for Boston Lights or ZooLights.",
+      "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Please note that all passes require you to come to the library to pick them up.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Thanks to the Friends of the Brookline Public Library, we have a variety of museum passes for patron use.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You may take out passes for up to two museums at the same time.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Zoo New England",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Franklin Park Zoo",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Stone Zoo",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "New England Quilt Museum",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "We now have passes to the New England Quilt Museum at 18 Shattuck Street, Lowell, MA",
+      "quote": "We now have passes to the New England Quilt Museum at 18 Shattuck Street, Lowell, MA",
+      "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Please note that all passes require you to come to the library to pick them up.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Thanks to the Friends of the Brookline Public Library, we have a variety of museum passes for patron use.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You may take out passes for up to two museums at the same time.",
+          "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Sign up for kanopy using your library card for movies and more for families, kids and adults!",
+      "quote": "Sign up for kanopy using your library card for movies and more for families, kids and adults!",
+      "url": "https://brooklinelibrarynh.org/using_your_library/other_services/kanopy_streaming/index.php",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://brooklinelibrarynh.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://brooklinelibrarynh.org/using_your_library/your_library/get_a_library_card/index.php",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://brooklinelibrarynh.org/using_your_library/your_library/interlibrary_loan/index.php",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://brooklinelibrarynh.org/using_your_library/your_library/borrowing_policy/index.php",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://brooklinelibrarynh.org/using_your_library/other_services/libby_ebooks/index.php",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://brooklinelibrarynh.org/using_your_library/other_services/museum_passes/index.php",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://brooklinelibrarynh.org/using_your_library/other_services/kanopy_streaming/index.php",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://brooklinelibrarynh.org/using_your_library/other_services/library_of_things/index.php",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}

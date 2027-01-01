@@ -1,0 +1,748 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Magazines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Library cardholders may check out books, magazines, audiobooks, DVDs, games, puzzles, puppets, STEAM activity kits, and more.",
+      "quote": "Library cardholders may check out books, magazines, audiobooks, DVDs, games, puzzles, puppets, STEAM activity kits, and more.",
+      "url": "https://www.chesterfieldlibrary.org/library-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Games",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Library cardholders may check out books, magazines, audiobooks, DVDs, games, puzzles, puppets, STEAM activity kits, and more.",
+      "quote": "Library cardholders may check out books, magazines, audiobooks, DVDs, games, puzzles, puppets, STEAM activity kits, and more.",
+      "url": "https://www.chesterfieldlibrary.org/library-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Puzzles",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Library cardholders may check out books, magazines, audiobooks, DVDs, games, puzzles, puppets, STEAM activity kits, and more.",
+      "quote": "Library cardholders may check out books, magazines, audiobooks, DVDs, games, puzzles, puppets, STEAM activity kits, and more.",
+      "url": "https://www.chesterfieldlibrary.org/library-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Puppets",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Library cardholders may check out books, magazines, audiobooks, DVDs, games, puzzles, puppets, STEAM activity kits, and more.",
+      "quote": "Library cardholders may check out books, magazines, audiobooks, DVDs, games, puzzles, puppets, STEAM activity kits, and more.",
+      "url": "https://www.chesterfieldlibrary.org/library-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "STEAM activity kits",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Library cardholders may check out books, magazines, audiobooks, DVDs, games, puzzles, puppets, STEAM activity kits, and more.",
+      "quote": "Library cardholders may check out books, magazines, audiobooks, DVDs, games, puzzles, puppets, STEAM activity kits, and more.",
+      "url": "https://www.chesterfieldlibrary.org/library-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Cardholders can ask a librarian to request books and media from other libraries.",
+      "quote": "Cardholders can ask a librarian to request books and media from other libraries.",
+      "url": "https://www.chesterfieldlibrary.org/library-services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Requests typically arrive within one to two weeks if they are available.",
+          "url": "https://www.chesterfieldlibrary.org/library-services",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "We also assist book clubs, public and private, in procuring books through our Inter-Library Loan (ILL) program.",
+          "url": "https://www.chesterfieldlibrary.org/library-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "unknown",
+      "restrictions": "Written parental permission is required for persons under 13 years of age.",
+      "details": "Library users may use our computers provided they abide by our Internet Policy.",
+      "quote": "Library users may use our computers provided they abide by our Internet Policy.",
+      "url": "https://www.chesterfieldlibrary.org/library-services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Written parental permission is required for persons under 13 years of age.",
+          "url": "https://www.chesterfieldlibrary.org/library-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Wi-Fi is available at all hours in the library.",
+      "quote": "Wi-Fi is available at all hours in the library.",
+      "url": "https://www.chesterfieldlibrary.org/library-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Charging station",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "A cellphone charging station and grounded outlets are also available for visitor use inside the library.",
+      "quote": "A cellphone charging station and grounded outlets are also available for visitor use inside the library.",
+      "url": "https://www.chesterfieldlibrary.org/library-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The cost for printing and copying is 10¢ per page for black & white and 25¢ per page for color.",
+      "quote": "Printing (from library computers) and copying are available to library users.",
+      "url": "https://www.chesterfieldlibrary.org/library-services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The cost for printing and copying is 10¢ per page for black & white and 25¢ per page for color.",
+          "url": "https://www.chesterfieldlibrary.org/library-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Copying",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The cost for printing and copying is 10¢ per page for black & white and 25¢ per page for color.",
+      "quote": "Printing (from library computers) and copying are available to library users.",
+      "url": "https://www.chesterfieldlibrary.org/library-services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The cost for printing and copying is 10¢ per page for black & white and 25¢ per page for color.",
+          "url": "https://www.chesterfieldlibrary.org/library-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The cost for the first page of a fax is $1.00, additional pages are 10¢ per page.",
+      "quote": "We also have a fax machine available.",
+      "url": "https://www.chesterfieldlibrary.org/library-services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The cost for the first page of a fax is $1.00, additional pages are 10¢ per page.",
+          "url": "https://www.chesterfieldlibrary.org/library-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Work tables",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "We have multiple work tables and seating options.",
+      "quote": "We have multiple work tables and seating options.",
+      "url": "https://www.chesterfieldlibrary.org/library-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Children’s and teen areas",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "We have a children's area and a teen area.",
+      "quote": "We have a children's area and a teen area.",
+      "url": "https://www.chesterfieldlibrary.org/library-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry.com",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access on library computers. Remote access terms conflict.",
+      "quote": "Cardholders can access ancestry.com on library computers.",
+      "url": "https://www.chesterfieldlibrary.org/library-services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Ancestry.com is available for use only from library computers.",
+          "url": "https://www.chesterfieldlibrary.org/digital-resources",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Our patrons can now access Ancestry.com for free from anywhere with an internet connection when they first authenticate through the library's catalog.",
+          "url": "https://www.chesterfieldlibrary.org/digital-resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Research assistance",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Librarians are available to help you with your research questions.",
+      "quote": "Librarians are available to help you with your research questions.",
+      "url": "https://www.chesterfieldlibrary.org/library-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Public meeting space",
+      "limits": "unknown",
+      "restrictions": "Residents or local groups.",
+      "details": "Any resident or local group may make use of our two work table areas for public meetings.",
+      "quote": "Any resident or local group may make use of our two work table areas for public meetings.",
+      "url": "https://www.chesterfieldlibrary.org/library-services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Please contact the Director if you wish to reserve these areas during business hours.",
+          "url": "https://www.chesterfieldlibrary.org/library-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "A reader’s advisory service that provides information and resources on more than 100,000 titles, and 75,000 full-text reviews to help locate the best in fiction.",
+      "quote": "A reader’s advisory service that provides information and resources on more than 100,000 titles, and 75,000 full-text reviews to help locate the best in fiction.",
+      "url": "https://www.chesterfieldlibrary.org/digital-resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "An extensive collection of digital resources is available, free of charge, to Chesterfield Library patrons, some (NoveList and Ancestry) via the New Hampshire State Library.",
+          "url": "https://www.chesterfieldlibrary.org/digital-resources",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "NoveList",
+          "url": "https://www.chesterfieldlibrary.org/digital-resources",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "We have a great solution called NoveList.",
+          "url": "https://www.chesterfieldlibrary.org/novelist",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "It helps readers of all ages find books that match their reading level and interests.",
+          "url": "https://www.chesterfieldlibrary.org/novelist",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Use it to find read-alikes for your favorite titles and authors.",
+          "url": "https://www.chesterfieldlibrary.org/novelist",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList K-8",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "A reader’s advisory service that specifically targets children and young adults.",
+      "quote": "A reader’s advisory service that specifically targets children and young adults.",
+      "url": "https://www.chesterfieldlibrary.org/digital-resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "An extensive collection of digital resources is available, free of charge, to Chesterfield Library patrons, some (NoveList and Ancestry) via the New Hampshire State Library.",
+          "url": "https://www.chesterfieldlibrary.org/digital-resources",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "NoveList K-8",
+          "url": "https://www.chesterfieldlibrary.org/digital-resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Same as NoveList but also includes non-fiction.",
+      "quote": "Same as NoveList but also includes non-fiction.",
+      "url": "https://www.chesterfieldlibrary.org/digital-resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "An extensive collection of digital resources is available, free of charge, to Chesterfield Library patrons, some (NoveList and Ancestry) via the New Hampshire State Library.",
+          "url": "https://www.chesterfieldlibrary.org/digital-resources",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "NoveList Plus",
+          "url": "https://www.chesterfieldlibrary.org/digital-resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "arXiv",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "arXiv.orgarXiv is a free distribution service and an open-access archive for 1,917,791 scholarly articles in the fields of physics, mathematics, computer science, quantitative biology, quantitative finance, statistics, electrical engineering and systems science, and economics.",
+      "quote": "arXiv.orgarXiv is a free distribution service and an open-access archive for 1,917,791 scholarly articles in the fields of physics, mathematics, computer science, quantitative biology, quantitative finance, statistics, electrical engineering and systems science, and economics.",
+      "url": "https://www.chesterfieldlibrary.org/digital-resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "An extensive collection of digital resources is available, free of charge, to Chesterfield Library patrons, some (NoveList and Ancestry) via the New Hampshire State Library.",
+          "url": "https://www.chesterfieldlibrary.org/digital-resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Census Bureau",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The Census Bureau is the leading source of quality data about the nation's people and economy.",
+      "quote": "The Census Bureau is the leading source of quality data about the nation's people and economy.",
+      "url": "https://www.chesterfieldlibrary.org/digital-resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "An extensive collection of digital resources is available, free of charge, to Chesterfield Library patrons, some (NoveList and Ancestry) via the New Hampshire State Library.",
+          "url": "https://www.chesterfieldlibrary.org/digital-resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Data USA",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Data USA is an open data platform, website, and visualization engine of public US Government data.",
+      "quote": "Data USA is an open data platform, website, and visualization engine of public US Government data.",
+      "url": "https://www.chesterfieldlibrary.org/digital-resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "An extensive collection of digital resources is available, free of charge, to Chesterfield Library patrons, some (NoveList and Ancestry) via the New Hampshire State Library.",
+          "url": "https://www.chesterfieldlibrary.org/digital-resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Digital Library of America",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Digital Library of America provides free educational materials (such as primary sources), family research resources, scholarly resources, and lifelong learning materials.",
+      "quote": "Digital Library of America provides free educational materials (such as primary sources), family research resources, scholarly resources, and lifelong learning materials.",
+      "url": "https://www.chesterfieldlibrary.org/digital-resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "An extensive collection of digital resources is available, free of charge, to Chesterfield Library patrons, some (NoveList and Ancestry) via the New Hampshire State Library.",
+          "url": "https://www.chesterfieldlibrary.org/digital-resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "DOAB",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "DOAB is a community-driven discovery service that indexes and provides access to scholarly, peer-reviewed open access books and helps users to find trusted open access book publishers.",
+      "quote": "DOAB is a community-driven discovery service that indexes and provides access to scholarly, peer-reviewed open access books and helps users to find trusted open access book publishers.",
+      "url": "https://www.chesterfieldlibrary.org/digital-resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "An extensive collection of digital resources is available, free of charge, to Chesterfield Library patrons, some (NoveList and Ancestry) via the New Hampshire State Library.",
+          "url": "https://www.chesterfieldlibrary.org/digital-resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Directory of Open Access Journals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "This independent database contains over 16 500 peer-reviewed open access journals covering all areas of science, technology, medicine, social sciences, arts and humanities.",
+      "quote": "This independent database contains over 16 500 peer-reviewed open access journals covering all areas of science, technology, medicine, social sciences, arts and humanities.",
+      "url": "https://www.chesterfieldlibrary.org/digital-resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "An extensive collection of digital resources is available, free of charge, to Chesterfield Library patrons, some (NoveList and Ancestry) via the New Hampshire State Library.",
+          "url": "https://www.chesterfieldlibrary.org/digital-resources",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Directory of Open Access Journals",
+          "url": "https://www.chesterfieldlibrary.org/digital-resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ERIC",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Contains citations and abstracts from over 980 educational and education related journals as well as full-text of more than 2,200 digests.",
+      "quote": "Contains citations and abstracts from over 980 educational and education related journals as well as full-text of more than 2,200 digests.",
+      "url": "https://www.chesterfieldlibrary.org/digital-resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "An extensive collection of digital resources is available, free of charge, to Chesterfield Library patrons, some (NoveList and Ancestry) via the New Hampshire State Library.",
+          "url": "https://www.chesterfieldlibrary.org/digital-resources",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "ERIC",
+          "url": "https://www.chesterfieldlibrary.org/digital-resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Europeana",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Europeana works with thousands of European archives, libraries and museums to share cultural heritage for enjoyment, education and research.",
+      "quote": "Europeana works with thousands of European archives, libraries and museums to share cultural heritage for enjoyment, education and research.",
+      "url": "https://www.chesterfieldlibrary.org/digital-resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "An extensive collection of digital resources is available, free of charge, to Chesterfield Library patrons, some (NoveList and Ancestry) via the New Hampshire State Library.",
+          "url": "https://www.chesterfieldlibrary.org/digital-resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "HathiTrust",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "HathiTrust is a not-for-profit collaborative of academic and research libraries preserving 17+ million digitized items.",
+      "quote": "HathiTrust is a not-for-profit collaborative of academic and research libraries preserving 17+ million digitized items.",
+      "url": "https://www.chesterfieldlibrary.org/digital-resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "An extensive collection of digital resources is available, free of charge, to Chesterfield Library patrons, some (NoveList and Ancestry) via the New Hampshire State Library.",
+          "url": "https://www.chesterfieldlibrary.org/digital-resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Library of Congress",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The Library of Congress is the largest library in the world, with millions of books, recordings, photographs, newspapers, maps and manuscripts in its collections.",
+      "quote": "The Library of Congress is the largest library in the world, with millions of books, recordings, photographs, newspapers, maps and manuscripts in its collections.",
+      "url": "https://www.chesterfieldlibrary.org/digital-resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "An extensive collection of digital resources is available, free of charge, to Chesterfield Library patrons, some (NoveList and Ancestry) via the New Hampshire State Library.",
+          "url": "https://www.chesterfieldlibrary.org/digital-resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MedlinePlus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "MedlinePlus is an online health information resource for patients and their families and friends.",
+      "quote": "MedlinePlus is an online health information resource for patients and their families and friends.",
+      "url": "https://www.chesterfieldlibrary.org/digital-resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "An extensive collection of digital resources is available, free of charge, to Chesterfield Library patrons, some (NoveList and Ancestry) via the New Hampshire State Library.",
+          "url": "https://www.chesterfieldlibrary.org/digital-resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "PubMed",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "PubMed® comprises more than 32 million citations for biomedical literature from MEDLINE, life science journals, and online books.",
+      "quote": "PubMed® comprises more than 32 million citations for biomedical literature from MEDLINE, life science journals, and online books.",
+      "url": "https://www.chesterfieldlibrary.org/digital-resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "An extensive collection of digital resources is available, free of charge, to Chesterfield Library patrons, some (NoveList and Ancestry) via the New Hampshire State Library.",
+          "url": "https://www.chesterfieldlibrary.org/digital-resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Science.gov",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Science.gov is a gateway to U.S. government science information.",
+      "quote": "Science.gov is a gateway to U.S. government science information.",
+      "url": "https://www.chesterfieldlibrary.org/digital-resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "An extensive collection of digital resources is available, free of charge, to Chesterfield Library patrons, some (NoveList and Ancestry) via the New Hampshire State Library.",
+          "url": "https://www.chesterfieldlibrary.org/digital-resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "HeritageQuest Online",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "HeritageQuest Online is a genealogical and historical source for more than 60 countries, with coverage dating back as early as the 1700s.",
+      "quote": "HeritageQuest Online is a genealogical and historical source for more than 60 countries, with coverage dating back as early as the 1700s.",
+      "url": "https://www.chesterfieldlibrary.org/digital-resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "An extensive collection of digital resources is available, free of charge, to Chesterfield Library patrons, some (NoveList and Ancestry) via the New Hampshire State Library.",
+          "url": "https://www.chesterfieldlibrary.org/digital-resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "New Hampshire City and Town Annual Reports",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "New Hampshire City and Town Annual Reports is a free digital repository of all 234 towns' annual reports.",
+      "quote": "New Hampshire City and Town Annual Reports is a free digital repository of all 234 towns' annual reports.",
+      "url": "https://www.chesterfieldlibrary.org/digital-resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "An extensive collection of digital resources is available, free of charge, to Chesterfield Library patrons, some (NoveList and Ancestry) via the New Hampshire State Library.",
+          "url": "https://www.chesterfieldlibrary.org/digital-resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "limits": "Like physical library materials, digital titles are borrowed for either 7 or 14 days.",
+      "restrictions": "Please note: You'll need a 14-digit barcode Library card number.",
+      "details": "There are currently over 15,000 audiobooks and over 19,000 eBooks available in multiple formats and compatible with a variety of devices.",
+      "quote": "There are currently over 15,000 audiobooks and over 19,000 eBooks available in multiple formats and compatible with a variety of devices.",
+      "url": "https://www.chesterfieldlibrary.org/libby",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "As a patron of the Chesterfield Library, you have access to The NH Downloadable Books (aka Libby)!",
+          "url": "https://www.chesterfieldlibrary.org/libby",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Like physical library materials, digital titles are borrowed for either 7 or 14 days.",
+          "url": "https://www.chesterfieldlibrary.org/libby",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Materials are returned automatically at the end of the lending period, and there are no late fees.",
+          "url": "https://www.chesterfieldlibrary.org/libby",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note: You'll need a 14-digit barcode Library card number.",
+          "url": "https://www.chesterfieldlibrary.org/libby",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "limits": "Like physical library materials, digital titles are borrowed for either 7 or 14 days.",
+      "restrictions": "Please note: You'll need a 14-digit barcode Library card number.",
+      "details": "In addition, there are almost 5,700 magazines!",
+      "quote": "In addition, there are almost 5,700 magazines!",
+      "url": "https://www.chesterfieldlibrary.org/libby",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "As a patron of the Chesterfield Library, you have access to The NH Downloadable Books (aka Libby)!",
+          "url": "https://www.chesterfieldlibrary.org/libby",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Like physical library materials, digital titles are borrowed for either 7 or 14 days.",
+          "url": "https://www.chesterfieldlibrary.org/libby",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Materials are returned automatically at the end of the lending period, and there are no late fees.",
+          "url": "https://www.chesterfieldlibrary.org/libby",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note: You'll need a 14-digit barcode Library card number.",
+          "url": "https://www.chesterfieldlibrary.org/libby",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Digital magazines are always available and do not require a waiting period.",
+          "url": "https://www.chesterfieldlibrary.org/libby",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "limits": "25 tickets per month, no carryover.",
+      "restrictions": "Library card required.",
+      "details": "You can now access Kanopy using your Chesterfield Public Library card!",
+      "quote": "You can now access Kanopy using your Chesterfield Public Library card!",
+      "url": "https://www.chesterfieldlibrary.org/kanopy",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "With an expertly curated collection of films, documentaries, TV shows for children and adults, and The Great Courses, we’re pleased to bring this streaming service to our community.",
+          "url": "https://www.chesterfieldlibrary.org/kanopy",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "-Viewers begin each month with 25 tickets that can be used to watch videos labeled with a ticket value and viewing access period.",
+          "url": "https://www.chesterfieldlibrary.org/kanopy",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "-Tickets reset on the first of each month, they do not carry over from month to month.",
+          "url": "https://www.chesterfieldlibrary.org/kanopy",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Creativebug",
+      "limits": "Unlimited access.",
+      "restrictions": "Library card required.",
+      "details": "Online art and craft classes.",
+      "quote": "You can now access Creativebug with your library card!",
+      "url": "https://www.chesterfieldlibrary.org/creativebug",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "It is an easy-to-use, high-quality online art & craft education resource used by libraries around the world.",
+          "url": "https://www.chesterfieldlibrary.org/creativebug",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Patrons have unlimited access to thousands of classes for every skill level.",
+          "url": "https://www.chesterfieldlibrary.org/creativebug",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.chesterfieldlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.chesterfieldlibrary.org/library-services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.chesterfieldlibrary.org/policies",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.chesterfieldlibrary.org/digital-resources",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.chesterfieldlibrary.org/libby",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.chesterfieldlibrary.org/kanopy",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.chesterfieldlibrary.org/creativebug",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.chesterfieldlibrary.org/novelist",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
