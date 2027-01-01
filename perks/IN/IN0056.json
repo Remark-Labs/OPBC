@@ -1,0 +1,82 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby and Hoopla",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access ebooks and audio through the apps.",
+      "quote": "Download the Libby and Hoopla apps for access to ebooks, audios and more!",
+      "url": "https://www.bell.lib.in.us/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "limits": "unknown",
+      "restrictions": "Email address and library card number required.",
+      "details": "Learn languages free at any age.",
+      "quote": "Mango Languages is an award-winning language learning platform designed to make learning a new language engaging, interactive, and accessible for all ages.\nClick the logo to get signed up! You need an email address and a library card number.",
+      "url": "https://www.bell.lib.in.us/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Learn a new language with Mango, an interactive app for all ages! FREE!!!",
+          "url": "https://www.bell.lib.in.us/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Free wireless internet around the clock.",
+      "quote": "FREE WIFI available 24/7 Just look for mentonewlan to join the network.",
+      "url": "https://www.bell.lib.in.us/online-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Internet hotspots",
+      "limits": "unknown",
+      "restrictions": "Reciprocal and PLAC cards excluded.",
+      "details": "Four hotspot units available for checkout.",
+      "quote": "We have 4 Internet hotspot units available for check-out.\n(Reciprocal and PLAC card holders are not eligible).",
+      "url": "https://www.bell.lib.in.us/online-services",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.bell.lib.in.us/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://www.bell.lib.in.us/online-services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.bell.lib.in.us/policies-1",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.bell.lib.in.us/genealogy-1",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}

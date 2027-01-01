@@ -897,6 +897,20 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-01 · Worker 5 · Batch 9
+
+- IN0045 names its Library of Things without a lending statement and shows curbside service only as a footer label. Omitted both. Kept the imperative borrowing sentences for Hoopla and OverDrive as printed without terminal punctuation.
+- IN0039 timed out twice while connecting to the listed host before any HTTP response. No robots server error or denial was returned. Logged the outage for later independent review.
+- IN0038 used direct service statements on the home and branch pages. Skipped service labels with no explanatory sentence, including the homebound delivery label. The linked policy was a PDF.
+- IN0047 uses the current IN.gov policy and rental page. The book fine is written as “.05 CENT” per item per day, so left the amount unresolved. The digital links page lists names only.
+- IN0048 repeats its Libby description under Abdo Encyclopedia, so omitted Abdo. The price list alone did not establish a media transfer service.
+- IN0049 describes different 3D printer models on the same page. Recorded the supported printing terms without asserting a model. The inventory date accompanies the Library of Things examples.
+- IN0040 lists several physical services with no explanatory sentence. Excluded those labels. Recorded the stated fine-free policy and separately documented lost and damaged material fees.
+- IN0050 states free digital access and marks each provider’s requirements. Paired the access sentence with the corresponding entry. Kept both New York Times access statements. Excluded the Indianapolis museum discount referral. The seven directly listed passes have separate group limits.
+- IN0059 Syracuse’s undated FAQ lists $82 per year. Used the explicit August 1, 2026 fee schedule ($86 annually) for the standard rate. Omitted township-specific temporary subsidies and made no claim that a card with exactly $10 outstanding can borrow.
+- IN0061 Culver describes meeting rooms generally for groups of five or more, while its reservation page offers the small room to individuals too. Left minimum occupancy unconfirmed. Did not interpret copy prices printed with both dollar and cent units.
+- Offline robots audit follow-up for worker 5. Of the 23 hosts without archived policies in the initial review, six have logged 404 responses and ten have HTTP 200 logs without the full body. Seven had no matching response in the retained run logs. No historical rules inferred from partial logs or new requests.
+
 ## 2027-01-01 · Worker 5 · Batch 8
 
 - IN0007 introduces its online database list with a sentence confirming access. Kept the sentence and list together. Individual card or computer requirements remain unknown because the page does not assign them by resource.
