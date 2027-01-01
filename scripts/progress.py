@@ -1,0 +1,123 @@
+"""Compute the coordinator's checkpoint report from the current checkout, offline."""
+import argparse
+from collections import Counter
+from datetime import datetime, timezone
+
+if __package__:
+    from .validate import ROOT, STATUSES, check_review, load, validate
+else:
+    from validate import ROOT, STATUSES, check_review, load, validate
+
+
+def counts(root):
+    roster = load(root / "data/libraries.json")
+    owner = {state: n for n in range(1, 7)
+             for state in (root / f"shards/shard-{n}.txt").read_text().split()}
+    total, seen, read, statuses = Counter(), Counter(), Counter(), Counter()
+    perks = known = all_unknown = 0
+    pending = []
+    for lib in roster:
+        state, key = lib["state"], lib["id"]
+        shard = owner[state]
+        total[shard] += 1
+        path = root / "perks" / state / f"{key}.json"
+        if not path.exists():
+            continue
+        record = load(path)
+        status = record["status"]
+        seen[shard] += 1
+        statuses[status] += 1
+        if record["pages_read"]:
+            read[shard] += 1
+        if status not in ("done", "nothing_found"):
+            review = root / "data/reviews" / path.name
+            if not review.exists() or not check_review(load(review), status):
+                pending.append((key, status))
+        perks += len(record["perks"])
+        claims = sum(value != "unknown" for value in record["card"].values())
+        known += claims
+        all_unknown += claims == 0
+    return total, seen, read, statuses, perks, known, all_unknown, pending
+
+
+def render(root, day):
+    total, seen, read, statuses, perks, known, unknown, pending = counts(root)
+    size, records, visited = total.total(), seen.total(), read.total()
+    missing = size - records
+    reviewed = records - len(pending)
+    final = records - sum(status == "site_unreachable" for _, status in pending)
+    state_records = [load(path) for path in (root / "perks/_state").glob("*.json")]
+    complete = sum("pending" not in r["coverage"].values() for r in state_records)
+    benefits = sum(len(r["perks"]) for r in state_records)
+    topics = sum(v != "pending" for r in state_records for v in r["coverage"].values())
+    rows = [
+        ("1. Final library statuses", f"{final:,}", f"{size-final:,}",
+         f"{missing:,} missing files and {records-final:,} provisional outages."),
+        ("2. Site coverage", f"{reviewed:,}", f"{size-reviewed:,}",
+         f"{missing:,} missing and {len(pending):,} access or site-discovery reviews open."),
+        ("3. Perk evidence", f"{perks:,} perks checked", f"{missing:,} systems to collect",
+         "Final perk count unknown until collection ends. See evidence checks below."),
+        ("4. Card fields", f"{records:,} systems", f"{missing:,} systems",
+         f"{known:,} quoted answers. {unknown:,} records have all six answers unknown."),
+        ("5. State and DC records", str(complete), str(51-complete),
+         f"{len(state_records)} files, {topics}/204 topics reviewed, {benefits} supported benefits."),
+        ("6. Accuracy audits", "0 precision, 0 recall", "100 precision, 30 recall",
+         "Awaiting a complete sampling frame and independent reviews."),
+        ("7. README", "2 fields", "2 fields",
+         "Counts and as-of date computed. Both measured figures pending."),
+    ]
+    lines = [
+        "# Checkpoint 1 progress", "",
+        f"Data as of **{day} UTC**. Checkpoint open. Counts reflect this repository snapshot only.",
+        "Run `python3 scripts/progress.py` on the latest main to recount without changing files.",
+        "The coordinator uses `--write` to refresh this report and the README together.", "",
+        "| Condition | Done | Remaining | Blocker or detail |",
+        "| --- | ---: | ---: | --- |",
+        *(" | ".join(("", *row, "")).strip() for row in rows), "",
+        "## Library records by shard", "",
+        "| Shard | Assigned | Files | Read | Missing files |",
+        "| --- | ---: | ---: | ---: | ---: |",
+        *(f"| {i} | {total[i]:,} | {seen[i]:,} | {read[i]:,} | {total[i]-seen[i]:,} |"
+          for i in sorted(total)),
+        f"| **All** | {size:,} | {records:,} | {visited:,} | {missing:,} |", "",
+        " · ".join(f"`{s}` {statuses[s]:,}" for s in sorted(STATUSES)), "",
+        "## Evidence checks", "",
+        "The offline validator runs before counting. It checks source URLs, dates and perk quotes",
+        "against saved text with whitespace normalized. A text match cannot establish that a claim",
+        "is true. [Independent audits](ACCURACY.md) test meaning and missed benefits separately.",
+        "A read requires a recorded content page. A missing website, blocked visit or outage",
+        "requires individual site review. Outages also remain provisional for condition 1 until",
+        "two later, distinct UTC retry days are documented.", "",
+        "## Coordinator follow-up", "",
+        *([f"- {key} — `{status}`" for key, status in pending] or ["No access exceptions recorded yet."]),
+        "",
+    ]
+    summary = f"""**Data as of {day} UTC** · {size:,} systems listed · {records:,} records · {visited:,} libraries read · {perks:,} local perks documented.
+
+State and DC research covers {topics} of 204 topics with {benefits} documented benefits.
+
+Precision and recall are **not yet measured**. See the [audit plan](docs/ACCURACY.md)
+and [checkpoint counts](docs/PROGRESS.md). Missing records are pending. A record
+counts as read when it lists at least one content page. Access failures are
+tracked separately from successful reviews."""
+    return "\n".join(lines), summary
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--write", action="store_true", help="update PROGRESS.md and README.md")
+    args = parser.parse_args()
+    validate(ROOT)
+    report, summary = render(ROOT, datetime.now(timezone.utc).date())
+    print(report)
+    if args.write:
+        readme = ROOT / "README.md"
+        prefix, rest = readme.read_text().split("<!-- coverage:start -->")
+        _, suffix = rest.split("<!-- coverage:end -->")
+        readme.write_text(prefix + "<!-- coverage:start -->\n" + summary
+                          + "\n<!-- coverage:end -->" + suffix)
+        (ROOT / "docs/PROGRESS.md").write_text(report)
+
+
+if __name__ == "__main__":
+    main()

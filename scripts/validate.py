@@ -3,11 +3,14 @@ import gzip
 import json
 import sys
 from collections import Counter
-from datetime import date
+from datetime import date, datetime, timezone
 from pathlib import Path
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
+JURISDICTIONS = set("""AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI
+MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY""".split())
+TOPICS = {"databases", "park_passes", "shared_ebooks", "reciprocal_cards"}
 CARD = {"residents", "non_residents", "non_resident_fee", "statewide", "reciprocal", "online_signup"}
 STATUSES = {"done", "no_website", "site_unreachable", "blocked_by_robots", "nothing_found"}
 TYPES = set("""museum_and_attraction_passes park_passes library_of_things hotspots_and_devices
@@ -97,6 +100,46 @@ def check_record(record, directory):
         require(" ".join(perk["quote"].split()) in body, "quote missing from snapshot")
 
 
+def check_state(record, directory):
+    fields(record, {"coverage", "perks", "pages_read"})
+    fields(record["coverage"], TOPICS)
+    require(isinstance(record["perks"], list) and record["perks"], "expected state benefits")
+    require(all(v in {"documented", "not_found", "pending"} for v in record["coverage"].values()),
+            "invalid topic disposition")
+    stripped = []
+    topics = set()
+    for perk in record["perks"]:
+        require(isinstance(perk, dict) and "topic" in perk and "scope" in perk,
+                "state perks require topic and scope")
+        text(perk["scope"], "program scope")
+        topics.add(perk["topic"])
+        stripped.append({k: v for k, v in perk.items() if k not in {"topic", "scope"}})
+    require(topics == {k for k, v in record["coverage"].items() if v == "documented"},
+            "documented topics must match state perks")
+    check_record(dict(status="done", card=dict.fromkeys(CARD, "unknown"),
+                      perks=stripped, pages_read=record["pages_read"]), directory)
+
+
+def check_review(review, status):
+    fields(review, {"status", "url", "date_read", "details", "retries"})
+    require(review["status"] == status and status in {"site_unreachable", "no_website"},
+            "review must match a site exception")
+    _, initial = page_key(review)
+    text(review["details"], "initial evidence")
+    require(isinstance(review["retries"], list), "expected retry list")
+    today = datetime.now(timezone.utc).date().isoformat()
+    require(initial <= today, "future review")
+    previous = initial
+    for attempt in review["retries"]:
+        fields(attempt, {"url", "date_read", "details"})
+        _, day = page_key(attempt)
+        text(attempt["details"], "failure observed")
+        require(status == "site_unreachable" and previous < day <= today,
+                "retries require distinct later days in chronological order")
+        previous = day
+    return status == "no_website" or len(review["retries"]) >= 2
+
+
 def validate(root):
     taxonomy = load(root / "data/taxonomy.json")
     fields(taxonomy, TYPES)
@@ -124,6 +167,11 @@ def validate(root):
         if path.is_dir() and not path.is_symlink():
             continue
         try:
+            if path.parent == root / "perks/_state":
+                require(path.stem in JURISDICTIONS and path.suffix == ".json"
+                        and not path.is_symlink(), "invalid state record path")
+                check_state(load(path), root / "pages/_state" / path.stem)
+                continue
             state = states.get(path.stem)
             require(state and path == root / "perks" / state / f"{path.stem}.json"
                     and not path.is_symlink(), "expected perks/<state>/<id>.json from roster")
@@ -131,6 +179,11 @@ def validate(root):
             count += 1
         except (ValueError, TypeError, OSError, EOFError) as exc:
             errors.append(f"{path.relative_to(root)}: {exc}")
+    for path in sorted((root / "data/reviews").glob("*.json")):
+        state = states.get(path.stem)
+        require(state and not path.is_symlink(), "invalid review path")
+        record = load(root / "perks" / state / path.name)
+        check_review(load(path), record["status"])
     require(not errors, "\n".join(errors))
     print(f"{len(states)} libraries, {count} records validated")
 

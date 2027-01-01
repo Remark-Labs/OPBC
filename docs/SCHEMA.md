@@ -87,3 +87,29 @@ Reviewers still check that quotes are full sentences and support the claims.
 
 Run `python3 scripts/validate.py` from the project root. It checks local files
 only and does not contact library sites.
+
+## Coordinator records
+
+Use `perks/_state/<code>.json` for the 50 states and DC, with snapshots in
+`pages/_state/<code>/`. Required keys are `coverage`, `perks` and `pages_read`.
+Coverage maps each of `databases`, `park_passes`, `shared_ebooks` and
+`reciprocal_cards` to `pending`, `documented` or `not_found`. Only use
+`not_found` after reviewing relevant official sources and logging the search.
+It means no supported offer was found. Never infer that no program exists.
+Keep incomplete files pending until all four topics have been reviewed.
+
+Use the same page and perk fields as local records. Add `topic` (one coverage
+key) and `scope` (the geographic or participating-library boundary) to each
+state perk. Every documented topic needs a perk. Assign regional benefits only
+to participating areas. Do not propagate state benefits to local files.
+
+For access exceptions the coordinator maintains `data/reviews/<id>.json`.
+Include the matching `status`, source `url`, initial `date_read`, `details` and
+`retries`. For verified `no_website`, cite an authoritative directory, detail
+the independent checks and use an empty retry list. For `site_unreachable`,
+use the failed official URL and record failures as objects with `url`,
+`date_read` and `details`, at most one retry entry per subsequent UTC day.
+Never count a rate limit, challenge or robots denial as an outage. If recovered,
+replace the provisional record with the actual review and remove the exception
+file in the same PR. Git history preserves prior attempts. Blocked sites remain
+open for review without circumventing restrictions.
