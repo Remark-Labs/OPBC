@@ -1,0 +1,488 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free in person with valid photo ID and proof of a Washington County address.",
+      "quote": "Getting a card is simple. Stop by the library at 333 West Main Street in Springfield with a valid photo ID and proof of your Washington County address. It takes about five minutes and it’s completely free.",
+      "url": "https://wcplky.org/your-library-card-is-the-coolest-card-in-your-wallet/",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Replacement cards",
+      "details": "Replace a lost card for $5.",
+      "quote": "Lost cards happen. Stop by the library and we’ll issue you a new one for a $5.00 fee.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/library-card/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "details": "Staff send and receive faxes free at the front desk.",
+      "quote": "Need to send or receive a fax? All fax machine operation is handled by authorized library staff — just bring your documents to the front desk and we’ll take it from there.\nFaxes received on your behalf are held for one week before being discarded. You’ll need to come in to pick them up.\nLibrary Fax: (859) 336-0256\nFax Service\nOutgoing fax (per page)\nFree\nIncoming fax\nFree\nHold period for received faxes\n1 week",
+      "limits": "Held for one week.",
+      "restrictions": "Incoming faxes must be picked up in person.",
+      "url": "https://wcplky.org/services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Photocopying",
+      "details": "Self-service letter copies cost $0.20 per side in black and white or $0.25 in color.",
+      "quote": "Send and receive faxes or make black and white and color copies right here at the library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Photocopying\nB&W copy (per side, letter)\n$0.20\nColor copy (per side, letter)\n$0.25\nPhotocopier\nSelf-service",
+          "url": "https://wcplky.org/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary Loan",
+      "details": "Request unavailable materials including books, DVDs, audiobooks and CDs free of charge.",
+      "quote": "Through Interlibrary Loan (ILL), we can borrow materials on your behalf from libraries across the country — efficiently and at no cost to you.\nView ILL Policy & Request Form\nValid library card required — Active WCPL card in good standing with no overdue materials or outstanding fines. Available for in-state, public libraries only.\nNot Limited to Books — Request books, DVDs, audiobooks, and CDs through interlibrary loan\nAny unavailable item — Patrons may request any item not currently available to them at WCPL.\nDue dates set by lending library — Return dates and renewal eligibility are determined by the lending library, not WCPL.\nLost or damaged items — May carry a processing fee in addition to replacement cost, as set by the lending library.",
+      "limits": "Lender determines due dates and renewals.",
+      "restrictions": "In-state public libraries only. Active WCPL card in good standing without overdue items or fines.",
+      "url": "https://wcplky.org/services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Bookmobile",
+      "details": "Request a visit to a home, business or organization in Washington County.",
+      "quote": "Can’t make it to the library? The WCPL Bookmobile brings books, resources, and library services directly to neighborhoods, businesses, and organizations throughout Washington County.\nInterested in having the Bookmobile visit your area, business, home, or organization? Reach out to our Outreach Coordinator to get scheduled.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Genealogy collection",
+      "details": "Research local history using newspapers, cemetery records, microfilm and family histories.",
+      "quote": "Washington County Public Library is home to one of the region’s most comprehensive genealogy collections — including local histories, newspapers, cemetery records, microfilm, periodicals, family histories, obituaries, and Kentucky history books.\nMaterials are non-circulating and available for in-library use only. No eating or drinking is permitted in the genealogy area. A microfilm reader-printer and photocopier are available — standard copying charges apply.",
+      "limits": "unknown",
+      "restrictions": "In-library use only.",
+      "url": "https://wcplky.org/services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Microfilm reader-printer",
+      "details": "Print from microfilm in the genealogy area at standard copying rates.",
+      "quote": "Materials are non-circulating and available for in-library use only. No eating or drinking is permitted in the genealogy area. A microfilm reader-printer and photocopier are available — standard copying charges apply.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Librista",
+      "details": "Reserve books, DVDs, audiobooks and CDs using the free app and a library card. Staff call when ready.",
+      "quote": "Skip the trip and reserve your next read right from your phone. The free Librista app lets you browse and reserve books, DVDs, audiobooks, and CDs (up to 15 items total) using your WCPL library card. We’ll call you when your items are ready for pickup.",
+      "limits": "15 items total.",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting room",
+      "details": "Meeting space during library hours for community members and organizations.",
+      "quote": "Need a space to meet, collaborate, or host a small group? WCPL’s meeting room is available to community members and organizations during regular library hours.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Free computer use during library hours.",
+      "quote": "Free public computers and WiFi are available to all patrons during library hours. Whether you need to check email, complete an application, or get some work done — we’ve got a spot for you.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Free wireless internet during library hours.",
+      "quote": "Free public computers and WiFi are available to all patrons during library hours. Whether you need to check email, complete an application, or get some work done — we’ve got a spot for you.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Coffee station",
+      "details": "Self-service coffee with free basics and small charges for extras.",
+      "quote": "Grab a cup on us. Our self-serve coffee station is available all day, no charge for the basics, small fees for extras.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Borrow e-books and audiobooks with a library card.",
+      "quote": "Libby\nBorrow eBooks and audiobooks instantly. Download the free app and sign in with your library card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Freegal Music",
+      "details": "Download songs to keep.",
+      "quote": "Freegal Music\nDownload up to 5 songs per week to keep forever. Access over 20 million tracks across 100+ countries.",
+      "limits": "Five songs per week.",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Kentucky Virtual Library",
+      "details": "Free encyclopedias, academic journals and research tools.",
+      "quote": "Access trusted encyclopedias, academic journals, newspapers, and research tools — free through WCPL and Kentucky Virtual Library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Kentucky Virtual Library",
+      "details": "Access newspapers for free.",
+      "quote": "Access trusted encyclopedias, academic journals, newspapers, and research tools — free through WCPL and Kentucky Virtual Library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "AllSides Media Bias Chart",
+      "details": "Compare perspectives and political leanings in news.",
+      "quote": "AllSides Media Bias Chart\nIdentify political leanings in the news and see multiple perspectives on every story. Think critically about the media.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Digital Learning",
+      "details": "Reference resources for children and adults.",
+      "quote": "Access trusted encyclopedias, academic journals, newspapers, and research tools — free through WCPL and Kentucky Virtual Library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Britannica Digital Learning\nComprehensive encyclopedia and reference for all ages — elementary through adult. Trusted, curriculum-aligned content.",
+          "url": "https://wcplky.org/resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "EBSCO Databases",
+      "details": "Research academic and general articles through KYVL.",
+      "quote": "Access trusted encyclopedias, academic journals, newspapers, and research tools — free through WCPL and Kentucky Virtual Library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "EBSCO Databases\nAcademic and general interest articles, peer-reviewed journals, and research tools for all education levels. Via KYVL.",
+          "url": "https://wcplky.org/resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Library",
+      "details": "Study for the GED, SAT, ACT and professional exams.",
+      "quote": "Whether you’re studying for the GED, preparing for a professional exam, or exploring a new career path, WCPL has the tools to help you get there.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "LearningExpress Library\nTest prep and skill-building for GED, SAT, ACT, PRAXIS, nursing, law enforcement, trades licensing, and more.",
+          "url": "https://wcplky.org/resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Job & Career Accelerator",
+      "details": "Explore careers, build résumés and search for jobs.",
+      "quote": "Whether you’re studying for the GED, preparing for a professional exam, or exploring a new career path, WCPL has the tools to help you get there.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Job & Career Accelerator\nCareer exploration, resume building, job search tools, and professional development. Part of LearningExpress.",
+          "url": "https://wcplky.org/resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Britannica Fundamentals",
+      "details": "Free early learning activities with a card.",
+      "quote": "WCPL and Kentucky Virtual Library offer a wide range of resources designed specifically for younger learners — from early readers through high school. All free with your library card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Britannica Fundamentals\nInteractive learning covering letters, numbers, shapes, colors, and early concepts. Via KYVL.",
+          "url": "https://wcplky.org/resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Escolar",
+      "details": "Spanish-language encyclopedia for young learners.",
+      "quote": "WCPL and Kentucky Virtual Library offer a wide range of resources designed specifically for younger learners — from early readers through high school. All free with your library card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Britannica Escolar\nSpanish-language encyclopedia resources for young learners. Via KYVL.",
+          "url": "https://wcplky.org/resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Scholastic GO!",
+      "details": "Curriculum-based research tools.",
+      "quote": "WCPL and Kentucky Virtual Library offer a wide range of resources designed specifically for younger learners — from early readers through high school. All free with your library card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Scholastic GO!\nCurriculum-aligned research tools trusted by teachers and students. Via KYVL.",
+          "url": "https://wcplky.org/resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "TumbleBookLibrary",
+      "details": "Animated picture books and read-alongs through KYVL with login.",
+      "quote": "WCPL and Kentucky Virtual Library offer a wide range of resources designed specifically for younger learners — from early readers through high school. All free with your library card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "TumbleBook Library\nAnimated talking picture books and read-alongs for early readers. Via KYVL — login required.",
+          "url": "https://wcplky.org/resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "TeenBookCloud",
+      "details": "Teen digital books, audiobooks and graphic novels through KYVL with login.",
+      "quote": "WCPL and Kentucky Virtual Library offer a wide range of resources designed specifically for younger learners — from early readers through high school. All free with your library card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "TeenBookCloud\neBooks, audiobooks, and graphic novels curated for teen readers. Via KYVL — login required.",
+          "url": "https://wcplky.org/resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress for Kids",
+      "details": "Homework help, skills practice and test prep.",
+      "quote": "WCPL and Kentucky Virtual Library offer a wide range of resources designed specifically for younger learners — from early readers through high school. All free with your library card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "LearningExpress for Kids\nHomework help, skill building, and test prep for younger students. Via KYVL.",
+          "url": "https://wcplky.org/resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Genealogy assistance",
+      "details": "On-site help with family history and lineage society research including DAR applications.",
+      "quote": "We’re also happy to help with Daughters of the American Revolution (DAR) applications and other lineage society research. Genealogy is a popular hobby, and we love digging into your family’s past for you — skeletons included.\nYou Don't Have to Search ALone\nMeet Your Genealogy Guides\nYou don’t have to navigate the records alone. Our dedicated on-site genealogist is here to help you find what you’re looking for — whether you know exactly what you need or aren’t sure where to begin.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/genealogy-research/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "HeritageQuest Online",
+      "details": "Research historical census records and family histories.",
+      "quote": "Whether you’re a seasoned researcher or just getting started, our genealogy department has the records, resources, and expertise to help you trace your roots. All materials are available for in-library use — no eating or drinking in the genealogy area to preserve the collection.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/genealogy-research/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Heritage Quest — historical census and family histories",
+          "url": "https://wcplky.org/genealogy-research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Kentucky Digital Library",
+      "details": "Explore shared digital archives.",
+      "quote": "Whether you’re a seasoned researcher or just getting started, our genealogy department has the records, resources, and expertise to help you trace your roots. All materials are available for in-library use — no eating or drinking in the genealogy area to preserve the collection.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/genealogy-research/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Kentucky Digital Library — shared digital archives",
+          "url": "https://wcplky.org/genealogy-research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Physical borrowing",
+      "details": "Borrow books, DVDs, audiobooks and magazines free with a card.",
+      "quote": "Your Washington County Public Library card is your key to thousands of physical books, DVDs, audiobooks, Tonie Figures, and magazines — all free to borrow. But it doesn’t stop there. Your card also unlocks digital resources like Libby, where you can borrow eBooks and audiobooks right from your phone or tablet. No late fees, no shipping, no cost.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/your-library-card-is-the-coolest-card-in-your-wallet/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Tonie Figures",
+      "details": "Borrow Tonie Figures for free with a library card.",
+      "quote": "Your Washington County Public Library card is your key to thousands of physical books, DVDs, audiobooks, Tonie Figures, and magazines — all free to borrow. But it doesn’t stop there. Your card also unlocks digital resources like Libby, where you can borrow eBooks and audiobooks right from your phone or tablet. No late fees, no shipping, no cost.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://wcplky.org/your-library-card-is-the-coolest-card-in-your-wallet/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "details": "Research genealogy with a library card.",
+      "quote": "With your library card you can access Ancestry for genealogy research, stream and download digital content, use our public computers and free WiFi, reserve our meeting spaces, and participate in programs and events throughout the year — many of them completely free.",
+      "limits": "unknown",
+      "restrictions": "In-library use only.",
+      "url": "https://wcplky.org/your-library-card-is-the-coolest-card-in-your-wallet/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Ancestry Library Edition — in-library access only",
+          "url": "https://wcplky.org/genealogy-research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://wcplky.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://wcplky.org/library-card/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://wcplky.org/services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://wcplky.org/resources/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://wcplky.org/bookmobile/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://wcplky.org/policies-procedures/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://wcplky.org/genealogy-research/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://wcplky.org/your-library-card-is-the-coolest-card-in-your-wallet/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
