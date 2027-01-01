@@ -1,5 +1,41 @@
 # Decisions
 
+## 2027-01-01 · Missing websites and partner evidence through #178
+
+- Corrected IL0167. The [directory entry](https://www.library.illinois.edu/inp/participant_results_wp.php?location=Morrison+and+Mary+Wiley+Library)
+  includes a website field missed on the first pass. The [library](https://www.elmwoodpubliclibrary.org/)
+  matches 206 W. Main Street, Elmwood, and the phone number. Checked
+  the website field directly and read the local policies and services.
+  [Family card eligibility](https://www.elmwoodpubliclibrary.org/services.html)
+  follows township boundaries. Recorded the waivers and left the
+  unpublished general fee unknown. The computer rules omit age ten.
+- Confirmed separate searches for three systems with no identified
+  site. [Central](https://librarylearning.org/central-public-library-district)
+  shares delivery with Evansville. [Citrus Springs](https://uscricrd.ucresourcecenter.org/directory/47657)
+  is separate from Citrus County. The [Michigan directory](https://publiclibraries.com/state/michigan/)
+  matches Maple Rapids by address and phone. Its old cooperative listing
+  returned 404 and searches found no replacement.
+- Matched 47 systems to named partners. Kept all 47 out of local
+  reads. Checked abbreviated names against town or system directories,
+  including Marcellus Township, Morton Township and St. Joseph in
+  Michigan. Chicopee's main library appears in CW MARS. The state
+  [ParksPass directory](https://www.mass.gov/info-details/find-where-you-can-borrow-a-parkspass)
+  names Chicopee, Chelsea and Clarksburg. In Florida, [NEFLIN](https://neflin.overdrive.com/support/card)
+  confirms four member systems and two regional benefits. Recorded
+  [SWFLN reciprocity](https://swfln.org/services/) only with explicit
+  membership. No further local requests to excluded hosts.
+- Opened seven outage logs from the dated worker reports. FL0020 and
+  FL0032 each failed certificate verification twice. FL0147 failed
+  twice before connecting. IL0210 and MI0223 timed out twice, MI0224
+  failed DNS twice and MA0069 returned HTTP 500 twice. Retain all
+  seven for two subsequent UTC dates, even with partner benefits.
+  All 81 provisional outages now have an initial report and zero later
+  retry days. Kept access denials separate from outages.
+- Matched all 603 excerpts in the 49 changed local records to saved
+  text and checked all 111 excerpts in the updated Florida record.
+  Reviewed cached robots rules for each source. The wider coordinator
+  cache covered 2,755 page entries with zero exclusions.
+
 ## 2027-01-01 · Florida statewide and regional review
 
 - Checked 94 verbatim passages in 31 compressed texts for 31 benefits.
@@ -3383,7 +3419,7 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 
 - IL0163. The About page confirms free Wi-Fi, fax and copying. The notary appears only in a heading. The children’s tracking sheets support independent reading.
 - IL0164. The homepage lists service labels and the Services page is an embedded calendar shell. Neither supplied full service sentences.
-- IL0167. The University of Illinois newspaper directory confirms the Elmwood street address and phone but lists no site. Searches by both name variants, address, phone and email found no public library site.
+- IL0167. The initial search missed the directory website field. The 2027-01-01 coordinator review above supersedes the initial missing-site result.
 - IL0168. The technology and circulation pages specify different maximum renewals for Chromebooks. Kept the agreed three-week term and left the renewal count out of the description.
 - IL0169. Omitted login instructions from El Paso’s newspaper and digital collection evidence.
 - IL0170. Book Walk and StoryQuest are self-guided activities available at any time. Omitted scheduled events and the list of services without sentences.
