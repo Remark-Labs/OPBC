@@ -2254,3 +2254,27 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - NH0025 · The circulation page says overdue fees are suspended but also lists specific fines. Omitted fine claims. The Castle in the Clouds text refers to 2025 and the Fairbanks age wording is unclear. Kept Fairbanks without inferring ticket counts.
 - NH0029 · The museum page repeats a general curbside notice in its footer. Used the library services page for pickup terms without assuming passes qualify.
 - NH0030 · Attraction prices and Library of Things items appeared only as lists without supporting sentences. Omitted both. Kept both the cardholder exemption and the nonresident notary fee without resolving their overlap.
+
+### Shard 6 · Michigan starting at MI0042
+
+- MI0042. The FAQ gives seven hoopla items per month while Borrowing Updates gives five. Both passages are saved. Left the numerical limit unknown. No conflicting rate was selected.
+- MI0043. Neighboring cards require an in-person visit for physical access. Applied the geographic restriction to Libby, hoopla and Kanopy only.
+- MI0047. The township library page confirms the Burlington address and hours but only says activities are coming soon. Flag for incomplete local evidence.
+- MI0048, MI0049, MI0051 and MI0054. The shared robots defaults exclude the homepage for GPTBot. No content requested.
+- MI0053. A directory associated White Pine with whitepinelibrary.org, but that library is in Stanton. Used the [Ontonagon County directory](https://ontonagoncounty.org/county-information/libraries/) and [Carp Lake Township](https://www.carplaketwp.org/general-resources) for the White Pine system.
+- MI0053. The township library section has the directory phone number, hours and a catalog prompt only. The township and cooperative show different street numbers. No service sentence. Flag for incomplete local evidence.
+- MI0044. The Brown City site uses both Public and District and describes the district transition. The FAQ and contact block give different street numbers. The contact block matches the directory.
+- MI0045. Retained the high school ID rule and temporary digital access statement. The reciprocal library list ended mid-sentence. No reciprocal terms inferred.
+- MI0050. A school site link to the library information page returned 404. Used the same school's indexed /library-about.php address under its permitted robots rules. No district eligibility or nonresident fee inferred from the first-card price.
+- MI0060. The shared robots check excluded all paths for OPBCResearch. No content requested.
+- MI0052. Excluded a class enrollment code. The location page contained hours and no benefit sentence. Its local working copy was overwritten during collection, so the successful read log supplies its URL and the snapshot remains null. All cited pages were retained.
+- MI0055. Preserved the library's unusual fractional-cent wording for copying and faxing in the quotes. No assumed dollar conversions. Local history links and the obituary request form alone do not document a benefit.
+- MI0056. The general fee schedule says hotspot replacement charges apply after one week. The hotspot page says five days. Saved both and left the charge date unresolved. The Patron Point preview ends mid-sentence.
+- MI0057. The service page explicitly rules out fax service. Kept scan-to-email and the local teacher hold service. The home page's standalone rate table did not establish individual equipment loans.
+- MI0058. Central Lake lists equipment and digital platforms by name only. No benefit sentence on the homepage or services page. Flag for incomplete local evidence.
+- MI0061. Charlotte describes all Beyond Books items as adult-account loans. Kept the general checkout terms with the individual descriptions. Used the separate two-kit rules for STEM and Launchpads. Excluded the Consumer Reports form.
+- MI0062. Chase Township describes the library and its services directly. The linked Ploud site's robots check did not establish permission. Kept only the township evidence.
+- MI0063. Cheboygan lists the Library of Things categories on its homepage. The first linked catalog list returned HTTP 403 after the robots delay. Stopped catalog requests and made no item-level claims.
+- MI0064. Retained the October 2021 date on River Rapids collection examples. Used descriptive names for school resources where service logos had no readable names. Excluded general external web directories.
+- MI0065. The Clinton Township FAQ does not give the annual family fee amount. Its early phased reopening fine waiver does not establish a current fine policy.
+- MI0066. Coleman states a general $10 refundable deposit and has a separate image caption saying no deposit is needed. Preserved both passages without guessing which item is exempt. No rental agreements or policy files opened.
