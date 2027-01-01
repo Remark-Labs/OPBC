@@ -1,0 +1,830 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Apply online, then bring the mailed postcard and approved identification to any branch.",
+      "quote": "You may complete an online library card application and a confirmation postcard will be mailed to you. If you apply online, please bring your postcard along with an approved form of identification (listed below) to any branch to receive a library card.",
+      "url": "https://loganlibrary.org/get-a-library-card/",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Provisional borrowing",
+      "details": "Check out items while waiting for address verification after in-person registration.",
+      "quote": "You may also register in the library using a valid form of identification and a postcard will be mailed to verify your current address. You may check out 2 items at a time until the postcard is received and shown to one of our staff members.",
+      "limits": "Two items at a time until showing the postcard.",
+      "restrictions": "Valid identification required.",
+      "url": "https://loganlibrary.org/get-a-library-card/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Card replacement",
+      "details": "Replace a lost or damaged card at any branch for $1.",
+      "quote": "To replace a lost or damaged card, bring a valid form of identification to any branch and a new card will be issued to you for a $1. To report a stolen card, be sure to get in touch with us as soon as possible.",
+      "limits": "unknown",
+      "restrictions": "Bring valid identification.",
+      "url": "https://loganlibrary.org/get-a-library-card/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Item requests",
+      "details": "Request items outside the collection online or by phone.",
+      "quote": "If you want an item we don’t have, don’t fret! We can probably get it for you.\nHead over to the item requests page to let us know, or give us a call and we’ll fill it out for you.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://loganlibrary.org/using-the-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free borrowing",
+      "details": "No overdue fines.",
+      "quote": "We are a fine-free library!\nPlease note: this does not extend to lost or damaged items. Give us a call if you know you won’t be able to bring an item back on time so you don’t get charged a lost item fee.",
+      "limits": "unknown",
+      "restrictions": "Lost and damaged items are excluded.",
+      "url": "https://loganlibrary.org/using-the-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Automatic renewal",
+      "details": "Eligible items renew automatically. Check status online, by phone or in person.",
+      "quote": "If items are eligible to renew they renew automatically, but there are many ways you can check the status of your items:\nFrom your online account.\nOver the telephone at (270) 726-6129.\nIn person at any library location.\nNumber of Renewals\nBooks, Audiobooks and Non Fiction DVDs: 2 times\n7-day DVDs: 1 time",
+      "limits": "Two renewals for books, audiobooks and nonfiction DVDs. One for seven-day DVDs.",
+      "restrictions": "unknown",
+      "url": "https://loganlibrary.org/using-the-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Due date notifications",
+      "details": "Receive new due dates by email or text.",
+      "quote": "If your account is set up for communications, you will receive an email or text message letting you know the new due date.",
+      "limits": "unknown",
+      "restrictions": "Account communications must be enabled.",
+      "url": "https://loganlibrary.org/using-the-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "100-foot Tape Measurer",
+      "details": "Borrow through the Library of Things and reserve in the catalog.",
+      "quote": "The Library of Things is a collection of tools you may only need once every couple of years and can’t justify purchasing, new hobbies you want to try before committing to a purchase, and other items you don’t use enough to own.\nItems are available to all adult patrons in good standing and can be checked out for two weeks, just like our books.\nVisit our catalog to see what is currently available and reserve an item: Go to Browse, then use the All Forms drop-menu to select Things Lib.",
+      "limits": "Two weeks.",
+      "restrictions": "Adult patrons in good standing.",
+      "url": "https://loganlibrary.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "100-foot Tape Measurer",
+          "url": "https://loganlibrary.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Action Camera",
+      "details": "Borrow through the Library of Things and reserve in the catalog.",
+      "quote": "The Library of Things is a collection of tools you may only need once every couple of years and can’t justify purchasing, new hobbies you want to try before committing to a purchase, and other items you don’t use enough to own.\nItems are available to all adult patrons in good standing and can be checked out for two weeks, just like our books.\nVisit our catalog to see what is currently available and reserve an item: Go to Browse, then use the All Forms drop-menu to select Things Lib.",
+      "limits": "Two weeks.",
+      "restrictions": "Adult patrons in good standing.",
+      "url": "https://loganlibrary.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Action Camera",
+          "url": "https://loganlibrary.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Blood Pressure Monitor",
+      "details": "Borrow through the Library of Things and reserve in the catalog.",
+      "quote": "The Library of Things is a collection of tools you may only need once every couple of years and can’t justify purchasing, new hobbies you want to try before committing to a purchase, and other items you don’t use enough to own.\nItems are available to all adult patrons in good standing and can be checked out for two weeks, just like our books.\nVisit our catalog to see what is currently available and reserve an item: Go to Browse, then use the All Forms drop-menu to select Things Lib.",
+      "limits": "Two weeks.",
+      "restrictions": "Adult patrons in good standing.",
+      "url": "https://loganlibrary.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Blood Pressure Monitor",
+          "url": "https://loganlibrary.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Cassette Tape Player",
+      "details": "Borrow through the Library of Things and reserve in the catalog.",
+      "quote": "The Library of Things is a collection of tools you may only need once every couple of years and can’t justify purchasing, new hobbies you want to try before committing to a purchase, and other items you don’t use enough to own.\nItems are available to all adult patrons in good standing and can be checked out for two weeks, just like our books.\nVisit our catalog to see what is currently available and reserve an item: Go to Browse, then use the All Forms drop-menu to select Things Lib.",
+      "limits": "Two weeks.",
+      "restrictions": "Adult patrons in good standing.",
+      "url": "https://loganlibrary.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Cassette Tape Player",
+          "url": "https://loganlibrary.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Disc Golf Set",
+      "details": "Borrow through the Library of Things and reserve in the catalog.",
+      "quote": "The Library of Things is a collection of tools you may only need once every couple of years and can’t justify purchasing, new hobbies you want to try before committing to a purchase, and other items you don’t use enough to own.\nItems are available to all adult patrons in good standing and can be checked out for two weeks, just like our books.\nVisit our catalog to see what is currently available and reserve an item: Go to Browse, then use the All Forms drop-menu to select Things Lib.",
+      "limits": "Two weeks.",
+      "restrictions": "Adult patrons in good standing.",
+      "url": "https://loganlibrary.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Disc Golf Set",
+          "url": "https://loganlibrary.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Drill, 1/2″",
+      "details": "Borrow through the Library of Things and reserve in the catalog.",
+      "quote": "The Library of Things is a collection of tools you may only need once every couple of years and can’t justify purchasing, new hobbies you want to try before committing to a purchase, and other items you don’t use enough to own.\nItems are available to all adult patrons in good standing and can be checked out for two weeks, just like our books.\nVisit our catalog to see what is currently available and reserve an item: Go to Browse, then use the All Forms drop-menu to select Things Lib.",
+      "limits": "Two weeks.",
+      "restrictions": "Adult patrons in good standing.",
+      "url": "https://loganlibrary.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Drill, 1/2″",
+          "url": "https://loganlibrary.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Film & Slide Scanner",
+      "details": "Borrow through the Library of Things and reserve in the catalog.",
+      "quote": "The Library of Things is a collection of tools you may only need once every couple of years and can’t justify purchasing, new hobbies you want to try before committing to a purchase, and other items you don’t use enough to own.\nItems are available to all adult patrons in good standing and can be checked out for two weeks, just like our books.\nVisit our catalog to see what is currently available and reserve an item: Go to Browse, then use the All Forms drop-menu to select Things Lib.",
+      "limits": "Two weeks.",
+      "restrictions": "Adult patrons in good standing.",
+      "url": "https://loganlibrary.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Film & Slide Scanner",
+          "url": "https://loganlibrary.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Floppy Disk Reader",
+      "details": "Borrow through the Library of Things and reserve in the catalog.",
+      "quote": "The Library of Things is a collection of tools you may only need once every couple of years and can’t justify purchasing, new hobbies you want to try before committing to a purchase, and other items you don’t use enough to own.\nItems are available to all adult patrons in good standing and can be checked out for two weeks, just like our books.\nVisit our catalog to see what is currently available and reserve an item: Go to Browse, then use the All Forms drop-menu to select Things Lib.",
+      "limits": "Two weeks.",
+      "restrictions": "Adult patrons in good standing.",
+      "url": "https://loganlibrary.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Floppy Disk Reader",
+          "url": "https://loganlibrary.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Impact, 1/4″",
+      "details": "Borrow through the Library of Things and reserve in the catalog.",
+      "quote": "The Library of Things is a collection of tools you may only need once every couple of years and can’t justify purchasing, new hobbies you want to try before committing to a purchase, and other items you don’t use enough to own.\nItems are available to all adult patrons in good standing and can be checked out for two weeks, just like our books.\nVisit our catalog to see what is currently available and reserve an item: Go to Browse, then use the All Forms drop-menu to select Things Lib.",
+      "limits": "Two weeks.",
+      "restrictions": "Adult patrons in good standing.",
+      "url": "https://loganlibrary.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Impact, 1/4″",
+          "url": "https://loganlibrary.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Jumpstarter",
+      "details": "Borrow through the Library of Things and reserve in the catalog.",
+      "quote": "The Library of Things is a collection of tools you may only need once every couple of years and can’t justify purchasing, new hobbies you want to try before committing to a purchase, and other items you don’t use enough to own.\nItems are available to all adult patrons in good standing and can be checked out for two weeks, just like our books.\nVisit our catalog to see what is currently available and reserve an item: Go to Browse, then use the All Forms drop-menu to select Things Lib.",
+      "limits": "Two weeks.",
+      "restrictions": "Adult patrons in good standing.",
+      "url": "https://loganlibrary.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Jumpstarter",
+          "url": "https://loganlibrary.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Laser Level",
+      "details": "Borrow through the Library of Things and reserve in the catalog.",
+      "quote": "The Library of Things is a collection of tools you may only need once every couple of years and can’t justify purchasing, new hobbies you want to try before committing to a purchase, and other items you don’t use enough to own.\nItems are available to all adult patrons in good standing and can be checked out for two weeks, just like our books.\nVisit our catalog to see what is currently available and reserve an item: Go to Browse, then use the All Forms drop-menu to select Things Lib.",
+      "limits": "Two weeks.",
+      "restrictions": "Adult patrons in good standing.",
+      "url": "https://loganlibrary.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Laser Level",
+          "url": "https://loganlibrary.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Leaf Blower",
+      "details": "Borrow through the Library of Things and reserve in the catalog.",
+      "quote": "The Library of Things is a collection of tools you may only need once every couple of years and can’t justify purchasing, new hobbies you want to try before committing to a purchase, and other items you don’t use enough to own.\nItems are available to all adult patrons in good standing and can be checked out for two weeks, just like our books.\nVisit our catalog to see what is currently available and reserve an item: Go to Browse, then use the All Forms drop-menu to select Things Lib.",
+      "limits": "Two weeks.",
+      "restrictions": "Adult patrons in good standing.",
+      "url": "https://loganlibrary.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Leaf Blower",
+          "url": "https://loganlibrary.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Measuring Wheel",
+      "details": "Borrow through the Library of Things and reserve in the catalog.",
+      "quote": "The Library of Things is a collection of tools you may only need once every couple of years and can’t justify purchasing, new hobbies you want to try before committing to a purchase, and other items you don’t use enough to own.\nItems are available to all adult patrons in good standing and can be checked out for two weeks, just like our books.\nVisit our catalog to see what is currently available and reserve an item: Go to Browse, then use the All Forms drop-menu to select Things Lib.",
+      "limits": "Two weeks.",
+      "restrictions": "Adult patrons in good standing.",
+      "url": "https://loganlibrary.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Measuring Wheel",
+          "url": "https://loganlibrary.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Metal Detector",
+      "details": "Borrow through the Library of Things and reserve in the catalog.",
+      "quote": "The Library of Things is a collection of tools you may only need once every couple of years and can’t justify purchasing, new hobbies you want to try before committing to a purchase, and other items you don’t use enough to own.\nItems are available to all adult patrons in good standing and can be checked out for two weeks, just like our books.\nVisit our catalog to see what is currently available and reserve an item: Go to Browse, then use the All Forms drop-menu to select Things Lib.",
+      "limits": "Two weeks.",
+      "restrictions": "Adult patrons in good standing.",
+      "url": "https://loganlibrary.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Metal Detector",
+          "url": "https://loganlibrary.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Multi Tester",
+      "details": "Borrow through the Library of Things and reserve in the catalog.",
+      "quote": "The Library of Things is a collection of tools you may only need once every couple of years and can’t justify purchasing, new hobbies you want to try before committing to a purchase, and other items you don’t use enough to own.\nItems are available to all adult patrons in good standing and can be checked out for two weeks, just like our books.\nVisit our catalog to see what is currently available and reserve an item: Go to Browse, then use the All Forms drop-menu to select Things Lib.",
+      "limits": "Two weeks.",
+      "restrictions": "Adult patrons in good standing.",
+      "url": "https://loganlibrary.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Multi Tester",
+          "url": "https://loganlibrary.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Pickleball Set",
+      "details": "Borrow through the Library of Things and reserve in the catalog.",
+      "quote": "The Library of Things is a collection of tools you may only need once every couple of years and can’t justify purchasing, new hobbies you want to try before committing to a purchase, and other items you don’t use enough to own.\nItems are available to all adult patrons in good standing and can be checked out for two weeks, just like our books.\nVisit our catalog to see what is currently available and reserve an item: Go to Browse, then use the All Forms drop-menu to select Things Lib.",
+      "limits": "Two weeks.",
+      "restrictions": "Adult patrons in good standing.",
+      "url": "https://loganlibrary.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Pickleball Set",
+          "url": "https://loganlibrary.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Post Driver",
+      "details": "Borrow through the Library of Things and reserve in the catalog.",
+      "quote": "The Library of Things is a collection of tools you may only need once every couple of years and can’t justify purchasing, new hobbies you want to try before committing to a purchase, and other items you don’t use enough to own.\nItems are available to all adult patrons in good standing and can be checked out for two weeks, just like our books.\nVisit our catalog to see what is currently available and reserve an item: Go to Browse, then use the All Forms drop-menu to select Things Lib.",
+      "limits": "Two weeks.",
+      "restrictions": "Adult patrons in good standing.",
+      "url": "https://loganlibrary.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Post Driver",
+          "url": "https://loganlibrary.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Post Hole Digger",
+      "details": "Borrow through the Library of Things and reserve in the catalog.",
+      "quote": "The Library of Things is a collection of tools you may only need once every couple of years and can’t justify purchasing, new hobbies you want to try before committing to a purchase, and other items you don’t use enough to own.\nItems are available to all adult patrons in good standing and can be checked out for two weeks, just like our books.\nVisit our catalog to see what is currently available and reserve an item: Go to Browse, then use the All Forms drop-menu to select Things Lib.",
+      "limits": "Two weeks.",
+      "restrictions": "Adult patrons in good standing.",
+      "url": "https://loganlibrary.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Post Hole Digger",
+          "url": "https://loganlibrary.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Power Meter Plug",
+      "details": "Borrow through the Library of Things and reserve in the catalog.",
+      "quote": "The Library of Things is a collection of tools you may only need once every couple of years and can’t justify purchasing, new hobbies you want to try before committing to a purchase, and other items you don’t use enough to own.\nItems are available to all adult patrons in good standing and can be checked out for two weeks, just like our books.\nVisit our catalog to see what is currently available and reserve an item: Go to Browse, then use the All Forms drop-menu to select Things Lib.",
+      "limits": "Two weeks.",
+      "restrictions": "Adult patrons in good standing.",
+      "url": "https://loganlibrary.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Power Meter Plug",
+          "url": "https://loganlibrary.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Stud Finder",
+      "details": "Borrow through the Library of Things and reserve in the catalog.",
+      "quote": "The Library of Things is a collection of tools you may only need once every couple of years and can’t justify purchasing, new hobbies you want to try before committing to a purchase, and other items you don’t use enough to own.\nItems are available to all adult patrons in good standing and can be checked out for two weeks, just like our books.\nVisit our catalog to see what is currently available and reserve an item: Go to Browse, then use the All Forms drop-menu to select Things Lib.",
+      "limits": "Two weeks.",
+      "restrictions": "Adult patrons in good standing.",
+      "url": "https://loganlibrary.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Stud Finder",
+          "url": "https://loganlibrary.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Vehicle Code Reader",
+      "details": "Borrow through the Library of Things and reserve in the catalog.",
+      "quote": "The Library of Things is a collection of tools you may only need once every couple of years and can’t justify purchasing, new hobbies you want to try before committing to a purchase, and other items you don’t use enough to own.\nItems are available to all adult patrons in good standing and can be checked out for two weeks, just like our books.\nVisit our catalog to see what is currently available and reserve an item: Go to Browse, then use the All Forms drop-menu to select Things Lib.",
+      "limits": "Two weeks.",
+      "restrictions": "Adult patrons in good standing.",
+      "url": "https://loganlibrary.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Vehicle Code Reader",
+          "url": "https://loganlibrary.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Voltage Tester",
+      "details": "Borrow through the Library of Things and reserve in the catalog.",
+      "quote": "The Library of Things is a collection of tools you may only need once every couple of years and can’t justify purchasing, new hobbies you want to try before committing to a purchase, and other items you don’t use enough to own.\nItems are available to all adult patrons in good standing and can be checked out for two weeks, just like our books.\nVisit our catalog to see what is currently available and reserve an item: Go to Browse, then use the All Forms drop-menu to select Things Lib.",
+      "limits": "Two weeks.",
+      "restrictions": "Adult patrons in good standing.",
+      "url": "https://loganlibrary.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Voltage Tester",
+          "url": "https://loganlibrary.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Walkie Talkies",
+      "details": "Borrow through the Library of Things and reserve in the catalog.",
+      "quote": "The Library of Things is a collection of tools you may only need once every couple of years and can’t justify purchasing, new hobbies you want to try before committing to a purchase, and other items you don’t use enough to own.\nItems are available to all adult patrons in good standing and can be checked out for two weeks, just like our books.\nVisit our catalog to see what is currently available and reserve an item: Go to Browse, then use the All Forms drop-menu to select Things Lib.",
+      "limits": "Two weeks.",
+      "restrictions": "Adult patrons in good standing.",
+      "url": "https://loganlibrary.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Walkie Talkies",
+          "url": "https://loganlibrary.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Spare Tool Batteries",
+      "details": "Borrow through the Library of Things and reserve in the catalog.",
+      "quote": "The Library of Things is a collection of tools you may only need once every couple of years and can’t justify purchasing, new hobbies you want to try before committing to a purchase, and other items you don’t use enough to own.\nItems are available to all adult patrons in good standing and can be checked out for two weeks, just like our books.\nVisit our catalog to see what is currently available and reserve an item: Go to Browse, then use the All Forms drop-menu to select Things Lib.",
+      "limits": "Two weeks.",
+      "restrictions": "Adult patrons in good standing.",
+      "url": "https://loganlibrary.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Spare Tool Batteries",
+          "url": "https://loganlibrary.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Mobile Library",
+      "details": "Home delivery with returns at a branch, by arrangement or on the porch for contactless service.",
+      "quote": "The Mobile Library is our revamped home delivery service! Let us bring learning and entertainment directly to you.\nWho can use the Mobile Library delivery service?\nThe goal is to reach anyone who has difficulty getting to the physical buildings for ANY reason—if it would help you, it is for you—and is open to anyone who lives in Logan County.\nWhat if I don’t have a library card?\nLet us know when you apply or call us at 270-726-6129 and we will walk you through the process.\nHow often will you stop at my house?\nCurrently, we are running each route every other week. This is subject to change as we build our audience, but current home delivery folks will be the first to know.\nHow do I return items?\nHome delivery can be returned by leaving the tote it was delivered in on your porch, if you registered for contactless delivery; by returning them at any branch; or by setting up a time with the Mobile Librarian when they contact you about delivery.",
+      "limits": "One tote every other week, subject to route changes. Usual limits of ten DVDs and 99 books apply.",
+      "restrictions": "Logan County residents. Free if items returned in usable condition.",
+      "url": "https://loganlibrary.org/mobile-library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Each delivery will be a single tote that can be as full as we can get it and still seal the lid. You can request specific items by filling out the card that comes in your delivery tote or giving us a call at 270-726-6129. Please note that it may take several deliveries to get you specific items. Our normal checkout limits— 10 DVDs, 99 books—still apply.",
+          "url": "https://loganlibrary.org/mobile-library/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The Mobile Library service is completely free if all items are returned in usable condition. Damaged and lost items are charged the same as they would be with in-person checkouts.",
+          "url": "https://loganlibrary.org/mobile-library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Mobile Library selections",
+      "details": "Librarians select items based on the interest card.",
+      "quote": "The Mobile Library is not set up for browsing at this time. Please fill out the interest card in as much detail as possible and our librarians will pick out a selection that suits your interests.",
+      "limits": "unknown",
+      "restrictions": "No browsing on the vehicle.",
+      "url": "https://loganlibrary.org/mobile-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Borrow OverDrive e-books and audiobooks without late fees.",
+      "quote": "Check out ebooks, audiobooks, and magazines with Overdrive! All you need is a library card.\nNo late fees, no monthly limits. There are limited copies of each book, so please note that there may be wait times for popular titles.\nTry out the Libby app on your phone for easy checkouts.",
+      "limits": "No monthly limit.",
+      "restrictions": "Library card required. Popular titles may have waits.",
+      "url": "https://loganlibrary.org/reading-digital-check-outs/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "details": "Borrow OverDrive magazines without late fees.",
+      "quote": "Check out ebooks, audiobooks, and magazines with Overdrive! All you need is a library card.\nNo late fees, no monthly limits. There are limited copies of each book, so please note that there may be wait times for popular titles.\nTry out the Libby app on your phone for easy checkouts.",
+      "limits": "No monthly limit.",
+      "restrictions": "Library card required.",
+      "url": "https://loganlibrary.org/reading-digital-check-outs/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "details": "Borrow audiobooks, e-books and comics without waiting or late fees.",
+      "quote": "Hoopla allows you to borrow movies, music, audiobooks, ebooks, comics and TV shows to enjoy on your computer, tablet, or phone – and even your TV! With no waiting, titles can be streamed immediately. Choose from hundreds of thousands of titles, with more added daily.\nItems can be downloaded on the mobile app and returned automatically, so there are never late fees.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://loganlibrary.org/reading-digital-check-outs/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "details": "Stream movies, music and television immediately without late fees.",
+      "quote": "Hoopla allows you to borrow movies, music, audiobooks, ebooks, comics and TV shows to enjoy on your computer, tablet, or phone – and even your TV! With no waiting, titles can be streamed immediately. Choose from hundreds of thousands of titles, with more added daily.\nItems can be downloaded on the mobile app and returned automatically, so there are never late fees.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://loganlibrary.org/reading-digital-check-outs/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "details": "Stream films and documentaries for free.",
+      "quote": "Stream films and documentaries through Kanopy for free. Library cardholders can sign up to start streaming films instantly by visiting loganlibrary.kanopy.com. Films can be streamed from any computer, television, mobile device or platform by downloading the Kanopy app for iOS, Android, AppleTV, Chromecast, or Roku. Check out limit: 12 videos per month.",
+      "limits": "12 videos per month.",
+      "restrictions": "Library cardholders.",
+      "url": "https://loganlibrary.org/reading-digital-check-outs/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "ReaderZone",
+      "details": "Record reading progress and earn badges.",
+      "quote": "ReaderZone Participants can log the books, e-books, etc they’ve read and earn fun badges along the way. The app is easily accessible for parents to track their child’s progress along with teachers and librarians, to give the child individualized assistance for their specific needs. Challenges vary by age group — when goals are met, prizes are awarded based on the challenge. Register with code 699ff to join our reading challenges.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://loganlibrary.org/reading-digital-check-outs/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList",
+      "details": "Find authors and titles by topic or similar authors.",
+      "quote": "NoveList is an electronic readers’ advisory resource that assists readers in finding new authors and titles, with books grouped by topic and similar authors. For all ages.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://loganlibrary.org/reading-digital-check-outs/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "TumbleBookLibrary",
+      "details": "Read and listen to children’s storybooks online.",
+      "quote": "Browse Tumble Books online library of storybooks, games, and puzzles that encourage literacy with your child. Children can watch, listen, and read online or from an iPad device.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://loganlibrary.org/reading-digital-check-outs/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "TumbleBookLibrary",
+      "details": "Explore children’s literacy games and puzzles.",
+      "quote": "Browse Tumble Books online library of storybooks, games, and puzzles that encourage literacy with your child. Children can watch, listen, and read online or from an iPad device.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://loganlibrary.org/reading-digital-check-outs/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "details": "Explore over 70 languages and Little Pim for young learners.",
+      "quote": "Mango Languages\nOver 70 languages are at your fingertips, designed for the real world by real people. Also includes Little Pim for young learners.\nA few of the most popular languages:\nAmerican Sign Language\nLatin American Spanish\nBrazilian Portuguese\nFrench\nJapanese\nMandarin Chinese\nRussian\nGerman\nItalian\nLevantine Arabic\nand many, many more\nRegister with your library card",
+      "limits": "unknown",
+      "restrictions": "Register with a library card.",
+      "url": "https://loganlibrary.org/learning-research/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Candid",
+      "details": "Research grants and nonprofit organizations.",
+      "quote": "Candid\nResearch nonprofits and find funding, all in one place.\nEasily find grants and potential funders\n— Search more than 304,000 grantmakers, from local foundations to corporate sponsors\n— Discover funding opportunities for your nonprofit or project\nAccess data on 1.9+ million nonprofits\n— Research local nonprofits where you can donate, work, or volunteer\n— Seek out resources and services, like food banks or shelters\nIn-house use only in Russellville, Auburn, and Adairville through our internet connection.",
+      "limits": "unknown",
+      "restrictions": "On the library network in Russellville, Auburn or Adairville.",
+      "url": "https://loganlibrary.org/learning-research/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Candid Learning",
+      "details": "Access on-demand and live training on fundraising and nonprofit skills.",
+      "quote": "Candid Learning\nBoost your fundraising, social media marketing, and other nonprofit skills on your own schedule with on-demand courses or at live trainings with Candid Learning.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://loganlibrary.org/learning-research/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "ABCmouse",
+      "details": "Basic skills activities for ages two to six.",
+      "quote": "ABC Mouse\nABC Mouse is an award winning, online learning site for children ages 2 to 6, with fun activities to help your child learn basic skills that will help them succeed in school.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://loganlibrary.org/learning-research/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "EBSCOhost",
+      "details": "Search 27 databases for student research, teacher reference and small business information.",
+      "quote": "EBSCOhost\nEBSCOhost is a research platform containing 27 databases to aid student research, teacher reference, and small businesses, to name a few. For middle school and up.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://loganlibrary.org/learning-research/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Educate Station",
+      "details": "Free curriculum and worksheets through second grade.",
+      "quote": "Educate Station\nFree curriculum organized in weekly/monthly learning plans and worksheets to help you be prepared to teach your child through 2nd Grade in a variety of subjects. Full learning plans for English Language Arts, Math, Science, Social Studies, and Social-Emotional Learning.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://loganlibrary.org/learning-research/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Food America",
+      "details": "Explore American recipes and culinary history.",
+      "quote": "Food America\nHungry to learn about American cuisine? Learn about food from around the country with Food America. Explore thousands of recipes, hundreds of fascinating culture and ingredient articles, and essential culinary resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://loganlibrary.org/learning-research/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Library",
+      "details": "Use practice tests, skill courses and e-books.",
+      "quote": "LearningExpress Library\nFind practice tests, exercises, skill-building courses, eBooks, and the information you need to succeed at school, on the job, or in life.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://loganlibrary.org/learning-research/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale LegalForms",
+      "details": "Find Kentucky forms and create legal documents.",
+      "quote": "LegalForms\nTake the law into your own hands and create accurate, reliable legal documents with no hassle with Gale LegalForms. It offers Kentucky-specific “attorney forms” – officially approved forms used by law firms. Many forms and documents are available in Word and Adobe format so you only need to fill in the blanks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://loganlibrary.org/learning-research/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LingoLITE",
+      "details": "Learn vocabulary in 30 languages with native speaker audio.",
+      "quote": "LingoLITE\nLearn basic vocabulary in 30 languages, at home. Get started expanding your horizons. See and hear native speakers pronounce hundreds of words and phrases.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://loganlibrary.org/learning-research/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Maps Online",
+      "details": "Explore royalty-free downloadable maps.",
+      "quote": "Maps Online\nExplore the world’s most comprehensive collection of royalty-free downloadable maps for school reports, lesson plans, personal research, and business reports.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://loganlibrary.org/learning-research/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "The USA",
+      "details": "Research state symbols, economies, maps and parks.",
+      "quote": "The USA\nLearn about the United States, from state symbols and economies to maps and state parks. Perfect for school reports, teacher study plans, or just sating your curiosity.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://loganlibrary.org/learning-research/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "World Culture",
+      "details": "Research countries and cultures.",
+      "quote": "World Culture\nLearn about cultures from around the world through the world’s largest and most comprehensive database of country information, and gain the knowledge to be an informed global citizen.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://loganlibrary.org/learning-research/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "World Food",
+      "details": "Explore international recipes and food culture.",
+      "quote": "World Food\nExplore flavors from around the globe with the world’s largest collection of international recipes and global food culture.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://loganlibrary.org/learning-research/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "First five pages free, then $0.20 per page.",
+      "quote": "Printing\nFirst 5 pages are free, then 20 cents per page.\nAll prints are Letter sized only and black and white.",
+      "limits": "unknown",
+      "restrictions": "Black and white, letter size only.",
+      "url": "https://loganlibrary.org/printing-copies-fax/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Copying",
+      "details": "First five copies free. Additional letter pages cost $0.20 each. Legal and ledger also available.",
+      "quote": "Copying\nFirst 5 copies are free.\nLetter sheets, 20 cents per additional page.\nLegal sheet and Ledger copies are also available.\nAll copies are black and white.",
+      "limits": "unknown",
+      "restrictions": "Black and white only.",
+      "url": "https://loganlibrary.org/printing-copies-fax/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Outgoing fax",
+      "details": "Free faxing with staff or at a kiosk. Cover pages available on request.",
+      "quote": "Faxes sent from the library are free and can be sent by staff for immediate confirmation, or by yourself at our handy kiosk that will send you an email confirmation.\nCover pages are available upon request.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://loganlibrary.org/printing-copies-fax/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Incoming fax",
+      "details": "Receive faxes at the library.",
+      "quote": "Faxes can be sent to the library at 270-726-6127 and must be picked up within 7 days. Please make sure the sender includes a name when sending so we can make sure it gets to the correct person.",
+      "limits": "Pick up within seven days.",
+      "restrictions": "Include recipient name.",
+      "url": "https://loganlibrary.org/printing-copies-fax/",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://loganlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://loganlibrary.org/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://loganlibrary.org/using-the-library/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://loganlibrary.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://loganlibrary.org/mobile-library/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://loganlibrary.org/reading-digital-check-outs/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://loganlibrary.org/learning-research/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://loganlibrary.org/printing-copies-fax/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
