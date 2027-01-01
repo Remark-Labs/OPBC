@@ -1,5 +1,35 @@
 # Decisions
 
+## 2027-01-01 · Minnesota from Blue Earth through Tracy and Chichester review
+
+- Reviewed 12 more Minnesota systems in descending roster order, with 105
+  benefits. Matched the [Traverse des Sioux directory](https://www.tdslib.org/tds-members/find-your-library),
+  [SELCO](https://www.selco.info/find-a-library/), the city and library
+  pages and the named [Plum Creek members](https://plumcreeklibrary.overdrive.com/support/card).
+  Checked all 237 excerpts in these records and NH0163 against 41 saved
+  pages. Rechecked the cached robots policies for all 54 visits.
+- The Blue Earth city page links an application and policy files. Kept
+  registration and fees unknown. The OverDrive directory distinguishes
+  Blue Earth Community Library in Faribault County from Blue Earth County
+  Library. Elmore, Siverson and Tracy exclude a covered crawler.
+  Douglas County’s library host returned HTTP 403 for robots. Its county
+  page and [Viking directory](https://viking.lib.mn.us/find-your-library/)
+  agree on the Alexandria address. Kept all five local reviews open.
+- [Muir](https://winnebago.tdslib.org/muir-library-policies) allows up to
+  two book renewals. Its FAQ describes one automatic renewal. Recorded
+  both and kept the separate DVD limit. Removed access instructions from
+  the saved text. [Crosby](https://hallettlibrary.org/about/) describes
+  $20 annual nonresident access renewable each September.
+- [Meinders](https://meinderslibrary.com/faqs/) says both over $5 and
+  $5 or more for renewal blocks. The FAQ calls faxing free while the
+  About page mentions a fee. Kept both conflicts. The registration form
+  is available online. That alone does not confirm online issuance.
+- Used the [New Hampshire digital directory](https://nh.overdrive.com/support/card)
+  to confirm books and magazines for Chichester. Retained the town page
+  and marked its links-only visit incomplete. The catalog remains excluded.
+  Derry Public Library’s entry cannot establish membership for Taylor
+  Library in East Derry.
+
 ## 2027-01-01 · Illinois partner evidence and local access
 
 - Added 24 benefits at 14 libraries using 28 new snapshots. Checked all
