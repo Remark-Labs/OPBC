@@ -1,0 +1,80 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "E-books",
+      "details": "Check out e-books online.",
+      "quote": "To check out ebooks and put items on hold, visit here. You will need your library card number and pin to log in.",
+      "limits": "unknown",
+      "restrictions": "Library card number and PIN required.",
+      "url": "https://huachucacityaz.gov/town-departments/library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Online holds",
+      "details": "Place items on hold online.",
+      "quote": "To check out ebooks and put items on hold, visit here. You will need your library card number and pin to log in.",
+      "limits": "unknown",
+      "restrictions": "Library card number and PIN required.",
+      "url": "https://huachucacityaz.gov/town-departments/library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Culture Pass",
+      "details": "Free admission for two at participating cultural institutions.",
+      "quote": "A Culture Pass is free admission for two people at participating arts and cultural institutions. One pass = two free admissions.",
+      "limits": "One per household per week and two in 30 days. Use within seven days. No renewals, reservations or transfers.",
+      "restrictions": "Full-service card required. First come, first served. Most special events and exhibits excluded.",
+      "url": "https://www.bensonaz.gov/202/Culture-Passes",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "details": "Unlimited viewing of the county collections for documentaries, British TV and cinema, and easy watching.",
+      "quote": "The countywide Kanopy collection offers full access to Kanopy Kids, and unlimited viewing of three\ncollections geared toward adults. These collections feature documentaries, British TV & cinema, and an\n“Easy Watching” collection which includes a mix of vintage films and shows with wide appeal.",
+      "limits": "Unlimited within the three included collections.",
+      "restrictions": "Valid card from a public library in Cochise County.",
+      "url": "https://www.bensonaz.gov/270/Kanopy-and-Kanopy-Kids",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy Kids",
+      "details": "Full access to the children’s streaming collection.",
+      "quote": "The countywide Kanopy collection offers full access to Kanopy Kids, and unlimited viewing of three\ncollections geared toward adults. These collections feature documentaries, British TV & cinema, and an\n“Easy Watching” collection which includes a mix of vintage films and shows with wide appeal.",
+      "limits": "unknown",
+      "restrictions": "Valid card from a public library in Cochise County.",
+      "url": "https://www.bensonaz.gov/270/Kanopy-and-Kanopy-Kids",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://huachucacityaz.gov/town-departments/library/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://www.bensonaz.gov/202/Culture-Passes",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.bensonaz.gov/270/Kanopy-and-Kanopy-Kids",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    }
+  ]
+}
