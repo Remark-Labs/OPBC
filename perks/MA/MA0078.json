@@ -1,0 +1,513 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Visit with a driver’s license or photo ID and address proof. Applicant must be present.",
+      "quote": "Visit the library. If you’re helping someone else apply, such as your child, that person must also be present. Bring a driver’s license or a photo ID + proof of current address, such as a bill.",
+      "url": "https://dovertownlibrary.org/services/library-cards/",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": {
+      "details": "Massachusetts residents with verifiable addresses are eligible.",
+      "quote": "All Massachusetts residents with a verifiable address are eligible to get a library card at the Dover Town Library. You only need one library card within the Minuteman Library Network.",
+      "url": "https://dovertownlibrary.org/services/library-cards/",
+      "date_read": "2027-01-01"
+    },
+    "reciprocal": {
+      "details": "Borrow across the Minuteman Library Network.",
+      "quote": "You can use the library card to borrow materials from anywhere in the Minuteman Library Network, including digital materials through Overdrive. Other digital materials will vary depending on the town you live in.",
+      "url": "https://dovertownlibrary.org/services/library-cards/",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": {
+      "details": "Massachusetts residents with verifiable addresses may get eCards for digital materials and holds. Upgrade in person.",
+      "quote": "An eCard allows you to use digital materials and place holds before visiting the library to upgrade to a standard library card in person. All Massachusetts residents with a verifiable address are eligible to get an eCard.",
+      "url": "https://dovertownlibrary.org/services/library-cards/",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Children’s cards",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "No minimum age. Under 13 bring a parent or guardian.",
+      "quote": "There is no minimum age requirement. Children under the age of 13 must be accompanied by a parent or guardian when registering for a card.",
+      "url": "https://dovertownlibrary.org/services/library-cards/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Minuteman eCard",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use digital books and audio.",
+      "quote": "An eCard allows you to use digital materials and place holds before visiting the library to upgrade to a standard library card in person. All Massachusetts residents with a verifiable address are eligible to get an eCard.\nYou may use the eCard to:\nReserve items in the Minuteman catalog\nAccess ebooks and audio in Minuteman’s Digital Collections\nAccess your hometown’s digital collections if you live in a Minuteman town.\nYou may upgrade this eCard to a card with in-library borrowing privileges at your nearest Minuteman Library Network member Public Library.",
+      "url": "https://dovertownlibrary.org/services/library-cards/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "eCard holds",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Place holds before upgrading in person.",
+      "quote": "An eCard allows you to use digital materials and place holds before visiting the library to upgrade to a standard library card in person. All Massachusetts residents with a verifiable address are eligible to get an eCard.",
+      "url": "https://dovertownlibrary.org/services/library-cards/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow audiobooks.",
+      "quote": "Borrow digital video, music and audiobooks.",
+      "url": "https://dovertownlibrary.org/books-more/ebooks-audiobooks/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "hoopla",
+          "url": "https://dovertownlibrary.org/books-more/ebooks-audiobooks/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow video and music.",
+      "quote": "Borrow digital video, music and audiobooks.",
+      "url": "https://dovertownlibrary.org/books-more/ebooks-audiobooks/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "hoopla",
+          "url": "https://dovertownlibrary.org/books-more/ebooks-audiobooks/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find reading recommendations.",
+      "quote": "Not sure what to read next? Find read-a-likes, recommendations, and more, all curated by librarians and publishing insiders.",
+      "url": "https://dovertownlibrary.org/books-more/ebooks-audiobooks/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "NoveList",
+          "url": "https://dovertownlibrary.org/books-more/ebooks-audiobooks/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Eight first-come computers with Microsoft Office and internet access.",
+      "quote": "The Library is equipped with eight computers on the main floor, which are available on a first-come, first-served basis. These computers are equipped with essential software, including Microsoft Office for document creation and editing, Adobe PDF Reader for access to PDF files, and the added convenience of document scanning capabilities. Users can enjoy swift and efficient internet browsing with Mozilla Firefox, ensuring a seamless online experience.",
+      "url": "https://dovertownlibrary.org/services/computers-printing/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Scan documents on main-floor computers.",
+      "quote": "The Library is equipped with eight computers on the main floor, which are available on a first-come, first-served basis. These computers are equipped with essential software, including Microsoft Office for document creation and editing, Adobe PDF Reader for access to PDF files, and the added convenience of document scanning capabilities. Users can enjoy swift and efficient internet browsing with Mozilla Firefox, ensuring a seamless online experience.",
+      "url": "https://dovertownlibrary.org/services/computers-printing/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing and copying",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Black and white $0.10 per page and color $0.25.",
+      "quote": "The Library provides convenient services for printing and copying:\n$0.10 per black and white page\n$0.25 per color page",
+      "url": "https://dovertownlibrary.org/services/computers-printing/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Wireless access in the library and on adjacent grounds.",
+      "quote": "Wireless Internet access is available throughout the Library, with coverage extending to the grounds immediately surrounding the building.",
+      "url": "https://dovertownlibrary.org/services/computers-printing/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Door-to-Door",
+      "limits": "Temporary disability must last at least three weeks.",
+      "restrictions": "Homebound Dover residents.",
+      "details": "Staff or volunteers deliver and collect materials every three weeks. Request titles or a curated selection.",
+      "quote": "The DTL now offers home delivery of library materials for Dover residents who are homebound either temporarily or permanently, due to illness, accident, frailty, disability, or other mobility problems. Enjoy the library collection without having to visit the library building–from books and magazines, to DVDs and audiobooks.",
+      "url": "https://dovertownlibrary.org/services/homebound-delivery/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "What qualifies as homebound?\nDisability that permanently prevents patron from coming to the library\nDisability that temporarily prevents patron from coming to the library (Minimum 3 weeks)\nAge-related limitations in older adults",
+          "url": "https://dovertownlibrary.org/services/homebound-delivery/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Once the form is received, patrons will be contacted by the Program Coordinator. Every 3 weeks, items will be delivered to and picked up from homebound patrons’ homes by library staff members or COA volunteers. You can request specific titles or let us surprise you with a curated list of titles based on your interests. Read more about the DTL Door-to-Door program here.",
+          "url": "https://dovertownlibrary.org/services/homebound-delivery/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Headphones",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Available to borrow.",
+      "quote": "Expanding its commitment to meeting the diverse needs of our patrons, the Library offers a range of lending services beyond computer access. Visitors can borrow headphones for a more immersive and private experience, ensuring an undisturbed focus on their tasks. Additionally, the Library provides lending options for Chromebooks and iPads, empowering users with the flexibility to work on their projects or explore digital resources from various devices and locations. For those seeking connectivity beyond the Library walls, WiFi hotspots are also available for borrowing, enabling access to the internet from anywhere.",
+      "url": "https://dovertownlibrary.org/services/computers-printing/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Chromebooks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Available to borrow.",
+      "quote": "Expanding its commitment to meeting the diverse needs of our patrons, the Library offers a range of lending services beyond computer access. Visitors can borrow headphones for a more immersive and private experience, ensuring an undisturbed focus on their tasks. Additionally, the Library provides lending options for Chromebooks and iPads, empowering users with the flexibility to work on their projects or explore digital resources from various devices and locations. For those seeking connectivity beyond the Library walls, WiFi hotspots are also available for borrowing, enabling access to the internet from anywhere.",
+      "url": "https://dovertownlibrary.org/services/computers-printing/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "iPads",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Available to borrow.",
+      "quote": "Expanding its commitment to meeting the diverse needs of our patrons, the Library offers a range of lending services beyond computer access. Visitors can borrow headphones for a more immersive and private experience, ensuring an undisturbed focus on their tasks. Additionally, the Library provides lending options for Chromebooks and iPads, empowering users with the flexibility to work on their projects or explore digital resources from various devices and locations. For those seeking connectivity beyond the Library walls, WiFi hotspots are also available for borrowing, enabling access to the internet from anywhere.",
+      "url": "https://dovertownlibrary.org/services/computers-printing/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Wi-Fi hotspots",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Available to borrow.",
+      "quote": "Expanding its commitment to meeting the diverse needs of our patrons, the Library offers a range of lending services beyond computer access. Visitors can borrow headphones for a more immersive and private experience, ensuring an undisturbed focus on their tasks. Additionally, the Library provides lending options for Chromebooks and iPads, empowering users with the flexibility to work on their projects or explore digital resources from various devices and locations. For those seeking connectivity beyond the Library walls, WiFi hotspots are also available for borrowing, enabling access to the internet from anywhere.",
+      "url": "https://dovertownlibrary.org/services/computers-printing/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Academic OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search academic journals.",
+      "quote": "Contains 8,000 academic journals, the majority in full-text.",
+      "url": "https://dovertownlibrary.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Academic OneFile",
+          "url": "https://dovertownlibrary.org/books-more/research-tools/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Banker & Tradesman",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Follow regional real estate and financial news in the library.",
+      "quote": "In library use only. Keep abreast of significant real estate, banking and financial developments in Massachusetts and Rhode Island.",
+      "url": "https://dovertownlibrary.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Banker & Tradesman",
+          "url": "https://dovertownlibrary.org/books-more/research-tools/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Communications and Mass Media Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search communications journals.",
+      "quote": "This collection provides information from more than 100 journals focused on the communications field.",
+      "url": "https://dovertownlibrary.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Communications and Mass Media Collection",
+          "url": "https://dovertownlibrary.org/books-more/research-tools/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports Online",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find ratings, reviews and buying advice.",
+      "quote": "ConsumerReports.org provides ratings and reviews, recommendations and buying advice.",
+      "url": "https://dovertownlibrary.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Consumer Reports Online",
+          "url": "https://dovertownlibrary.org/books-more/research-tools/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Criminal Justice Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research criminal justice.",
+      "quote": "The Criminal Justice Collection database focuses on all aspects of the criminal justice field.",
+      "url": "https://dovertownlibrary.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Criminal Justice Collection",
+          "url": "https://dovertownlibrary.org/books-more/research-tools/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Culinary Arts Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research cooking and nutrition magazines.",
+      "quote": "The Culinary Arts Collection includes 150 of the major cooking and nutrition magazines from 1980 to present.",
+      "url": "https://dovertownlibrary.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Culinary Arts Collection",
+          "url": "https://dovertownlibrary.org/books-more/research-tools/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Economics and Theory",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research economics journals and magazines.",
+      "quote": "This collection provides academic journals and magazines focusing on topics in economics.",
+      "url": "https://dovertownlibrary.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Economics and Theory",
+          "url": "https://dovertownlibrary.org/books-more/research-tools/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale PowerSearch",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search Gale databases together.",
+      "quote": "Search all Gale resources at once with PowerSearch.",
+      "url": "https://dovertownlibrary.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Gale PowerSearch",
+          "url": "https://dovertownlibrary.org/books-more/research-tools/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Practice conversation skills.",
+      "quote": "Mango is designed to equip you with conversational abilities from the very start.",
+      "url": "https://dovertownlibrary.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Mango Languages",
+          "url": "https://dovertownlibrary.org/books-more/research-tools/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Military & Intelligence Database Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research government policy and effects of war.",
+      "quote": "Find articles on governmental policies, socioeconomics effects of war, and more.",
+      "url": "https://dovertownlibrary.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Military & Intelligence Database Collection",
+          "url": "https://dovertownlibrary.org/books-more/research-tools/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Psychology Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search psychology articles.",
+      "quote": "Find articles on personality, the human mind, memory, and more.",
+      "url": "https://dovertownlibrary.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Psychology Collection",
+          "url": "https://dovertownlibrary.org/books-more/research-tools/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Religion & Philosophy Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research religion and philosophy.",
+      "quote": "Research religions and philosophies of the world and how they impact our daily lives.",
+      "url": "https://dovertownlibrary.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Religion & Philosophy Collection",
+          "url": "https://dovertownlibrary.org/books-more/research-tools/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Science",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Follow scientific developments.",
+      "quote": "Access information on the latest developments across a range of scientific disciplines.",
+      "url": "https://dovertownlibrary.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Science",
+          "url": "https://dovertownlibrary.org/books-more/research-tools/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "The Great Courses",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Stream educational videos.",
+      "quote": "Video streaming service is brought to you by The Great Course.",
+      "url": "https://dovertownlibrary.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Great Courses",
+          "url": "https://dovertownlibrary.org/books-more/research-tools/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "U.S. History",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research US history.",
+      "quote": "Search balanced coverage of events in U.S. history.",
+      "url": "https://dovertownlibrary.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "U.S. History",
+          "url": "https://dovertownlibrary.org/books-more/research-tools/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://dovertownlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://dovertownlibrary.org/services/library-cards/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://dovertownlibrary.org/books-more/library-of-things/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://dovertownlibrary.org/books-more/ebooks-audiobooks/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://dovertownlibrary.org/services/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://dovertownlibrary.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://dovertownlibrary.org/services/computers-printing/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://dovertownlibrary.org/services/homebound-delivery/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
