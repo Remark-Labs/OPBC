@@ -1,5 +1,5 @@
 {
-  "status": "no_website",
+  "status": "done",
   "card": {
     "residents": "unknown",
     "non_residents": "unknown",
@@ -8,6 +8,118 @@
     "reciprocal": "unknown",
     "online_signup": "unknown"
   },
-  "perks": [],
-  "pages_read": []
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Item borrowing",
+      "details": "Stone County only. Check out materials with a library card.",
+      "limits": "Two items on the first checkout, then up to 25. Most loans last three weeks. Up to two DVDs per card for one week.",
+      "restrictions": "Return overdue material and pay outstanding fines before borrowing again.",
+      "quote": "First time card users may check out two items. When those have been returned, the patron may check out more than two items.\nPatrons may have no more than 25 items checked out at one time.\nAll library materials are checked out for three weeks, with the exception of DVD's which are checked out for one week. (No more than 2 DVD's per card please.)",
+      "url": "https://www.stonecountylibrary.com/policies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Phone renewals",
+      "details": "Stone County only. Renew loans by phone.",
+      "limits": "One additional three-week period.",
+      "restrictions": "No reservation by another patron.",
+      "quote": "Materials may be renewed one time for an additional three weeks provided they have not been reserved by another patron.\nMaterials may be renewed by phone. Please have your library card number ready when you call.",
+      "url": "https://www.stonecountylibrary.com/policies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Stone County only. Use library computers for internet access and word processing.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The library provides computers for public use. These may be used for internet access and word processing. The only charge associated with these computers is a charge of $.10 per page for printing.",
+      "url": "https://www.stonecountylibrary.com/policies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Stone County only. Print from library computers.",
+      "limits": "$0.10 per page.",
+      "restrictions": "unknown",
+      "quote": "The library provides computers for public use. These may be used for internet access and word processing. The only charge associated with these computers is a charge of $.10 per page for printing.",
+      "url": "https://www.stonecountylibrary.com/policies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Stone County only. Request access to the wireless network.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "We offer wireless access. This is password protected so you must ask for the password.",
+      "url": "https://www.stonecountylibrary.com/policies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Catalog terminals",
+      "details": "Stone County only. Use two dedicated catalog terminals.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "We have two computers for public access to the card catalog.",
+      "url": "https://www.stonecountylibrary.com/policies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Copying",
+      "details": "Stone County only. Use the public copier.",
+      "limits": "$0.25 per page.",
+      "restrictions": "unknown",
+      "quote": "We offer a copier for public use. These copies are $.25 per page",
+      "url": "https://www.stonecountylibrary.com/policies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Online reservations and renewals",
+      "details": "Stone County only. Reserve and renew books through the website.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Patrons may access our website at stonecountylibrary.com. There you will be able to find information about the library, access the card catalog, reserve and renew books, and look at announcements..",
+      "url": "https://www.stonecountylibrary.com/policies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Edith Lowe Conference Room",
+      "details": "Stone County only. Use the conference room.",
+      "limits": "unknown",
+      "restrictions": "Community groups.",
+      "quote": "The Edith Lowe Conference Room is available for use by community groups.",
+      "url": "https://www.stonecountylibrary.com/policies",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://library.arkansas.gov/facilities/white-river-regional-library-hq/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.stonecountylibrary.com/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.stonecountylibrary.com/about",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-wr-about.txt.gz"
+    },
+    {
+      "url": "https://www.stonecountylibrary.com/policies",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-wr-policies.txt.gz"
+    }
+  ]
 }
