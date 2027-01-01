@@ -2993,3 +2993,20 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - MI0146. The local card page states that applicants must live, work or attend school in Hazel Park. It lists nonresident prices only as a fee label. Left that fee unknown. The linked Kanopy host did not return a usable plain-text robots policy. No vendor content requested there. The local home page itself confirms Kanopy.
 - MI0147. The Alden resources introduction describes free access broadly. Used the specific per-page printing charges and separate free resume services.
 - MI0148. Henika’s pricing uses “under 50” and “over 50” pages per patron per day. No price inferred for exactly 50. The seed page gives March 1 as its specific 2027 opening date. Assistive Print Network supplies finished aids for daily tasks, without stating that patrons operate printers or that these are adapted reading devices.
+
+### Shard 3 · New Hampshire · Batch 17
+
+- NH0127 · Unity’s custom catalog greeting explicitly offers free Libby ebooks and audiobooks. A separate account notice says electronic access is suspended until issues are resolved. Preserved the notice with the offer and left access conditions unknown. Did not claim additional services from the generic catalog entries.
+- NH0134 · Warren’s history describes a reading room built in 1999 without current reservation terms. Its catalog link leads to sign-in and its policy is a PDF. Neither was opened.
+- NH0128 · The Friends of the Wakefield Libraries identify the separate lending library at Wakefield Corners but supply no lending terms or services beyond that description. The Friends link to Gafney applies to NH0129. No Gafney benefits attributed to NH0128.
+- NH0125 · The room calendar and the renewal and loan request forms do not state service terms in sentences. No forms were submitted. The general mission statement does not establish a room reservation benefit.
+- NH0132 · Walpole lists free research resources alongside its card services. Kept the library’s statement of access with each database without claiming that a card is the only way to use it.
+- NH0133 · Omitted the New England Aquarium summer 2026 coupon and the June railway promotion. The Museum of Science pass has an explicit January 31, 2027 expiration, retained with its terms.
+- NH0135 · The audiobook guide also discusses Amazon Prime. Omitted that separate subscription and used the library’s Libby guide for digital borrowing.
+- NH0138 · The town site disallows GPTBot. Used the separately permitted Webster catalog’s explicit renewal and reservation instructions. Omitted generic electronic listings because the catalog also reports suspended access.
+- NH0139 · Wentworth expressly discontinued porch service in November 2023. Kept the after-hours book drop and documented interlibrary loan only for the adult book group.
+- NH0146 · The New Hampshire historical record identifies Thayer in Ashuelot. The matching Main Street listings identify only a social page or no website. The independent website for Thayer in Braintree, Massachusetts belongs to a different library. Left card fields unknown and recorded no website. Did not access Facebook or the robots-denied directory at Library Technology Guides.
+- NH0142 · Bow’s nonresident fees are dated April 14, 2022. Preserved that date. The general pass rule allows one pass per institution per day except the Currier, while the Seacoast entry says two. Retained both statements and left the Seacoast limit unknown.
+- NH0143 · The town’s Wilmot Public Library page explicitly offers used books for donations and describes its local art gallery. Kept only those benefits. The separate library host disallows GPTBot, so no content was requested there.
+- NH0145 · The Conant museum’s online collection and appointments to view objects do not establish that the physical museum has reopened.
+- NH0150 · Bradford’s services link redirected to the card page already reviewed. Retained its $40 museum reimbursement per household separately from the named passes.
