@@ -1,0 +1,526 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Adult district residents can use the online application.",
+      "quote": "Complete the application below if you are:\nAt least 18 years old\nA resident in the Ada Community Library District. Please visit an Ada Community Library location if you would like a non-resident card.",
+      "url": "https://adalib.org/get-a-library-card/",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Visit a branch for a nonresident card.",
+      "quote": "Please visit an Ada Community Library location if you would like a non-resident card.",
+      "url": "https://adalib.org/get-a-library-card/",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": {
+      "details": "For families outside Ada and the other Lynx districts, $100 USD per year or $50 USD for six months.",
+      "quote": "If you live outside of our library district and aren’t in any of the other LYNX! Consortium library districts, you may buy nonresident cards that will cover your entire family for $100 a year or $50 for six months.",
+      "url": "https://adalib.org/faq/",
+      "date_read": "2027-01-01"
+    },
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Online application for district residents 18 and older.",
+      "quote": "Complete the application below if you are:\nAt least 18 years old\nA resident in the Ada Community Library District. Please visit an Ada Community Library location if you would like a non-resident card.",
+      "url": "https://adalib.org/get-a-library-card/",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Catalog holds",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Place holds and check your account online.",
+      "quote": "Access the library’s online catalog to search for items, place holds, or check your account.",
+      "url": "https://adalib.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow eBooks and audiobooks.",
+      "quote": "Borrow ebooks, audiobooks, and magazines to read on your phone or tablet using the Libby app by OverDrive. You can even send and read your borrowed ebooks to your Kindle ereader (U.S. only)! It’s free and easy to get started! Learn more at overdrive.com/apps/libby/.",
+      "url": "https://adalib.org/collections-info/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow digital magazines.",
+      "quote": "Borrow ebooks, audiobooks, and magazines to read on your phone or tablet using the Libby app by OverDrive. You can even send and read your borrowed ebooks to your Kindle ereader (U.S. only)! It’s free and easy to get started! Learn more at overdrive.com/apps/libby/.",
+      "url": "https://adalib.org/collections-info/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby partner libraries",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use an Ada card with 12 other Libby libraries.",
+      "quote": "Partner Libraries – Your Ada Community Library card works with 12 other Libby libraries. Simply log into your Libby account, search for a title, and tap the library card icon ( ) to view which library has an available copy.",
+      "url": "https://adalib.org/collections-info/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "ID8 OverDrive",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read or listen in a browser.",
+      "quote": "Access the ID8 OverDrive website to borrow, read, or listen to ebooks or audiobooks in your browser.",
+      "url": "https://adalib.org/collections-info/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Consumer Reports",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access issues and articles through EBSCOhost.",
+      "quote": "Just click on the link above to access Consumer Reports articles and issues via EBSCOhost.",
+      "url": "https://adalib.org/collections-info/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports Buying Guide",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research product and service ratings.",
+      "quote": "To get ratings and reviews on products and services, follow the link and access Consumer Reports Buying Guide via EBSCOhost.",
+      "url": "https://adalib.org/collections-info/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "PressReader",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read newspapers and magazines.",
+      "quote": "Choose from newspapers, magazines, books, and puzzles and more.",
+      "url": "https://adalib.org/collections-info/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "limits": "24-hour remote access token.",
+      "restrictions": "Remote access requires a library card and free New York Times account.",
+      "details": "Read on the library network or remotely.",
+      "quote": "Get full access to the New York Times while connected to our wireless network or public computers. Just log into the website with a free New York Times account. You can register for an account by clicking here.\nNot at the library? Get remote access to the New York Times website and app. Enter your library card here. You will receive a 24-hour access token. Then just log in with a free New York Times account.",
+      "url": "https://adalib.org/collections-info/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Wall Street Journal",
+      "limits": "Three days per activation.",
+      "restrictions": "unknown",
+      "details": "Read remotely with an account.",
+      "quote": "Access The Wall Street Journal from anywhere! Simply click here to create your account, and you can start using wsj.com immediately. Your access will be available for the next 3 days.",
+      "url": "https://adalib.org/collections-info/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Freegal",
+      "limits": "Unlimited streaming and three song downloads per week.",
+      "restrictions": "Library card number and PIN required.",
+      "details": "Stream music free and download songs.",
+      "quote": "Freegal® Music provides free unlimited music streaming as well as up to 3 free song downloads each week – all you need is your library card number and PIN.",
+      "url": "https://adalib.org/collections-info/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Stream films.",
+      "quote": "Kanopy offers over 30,000 films.",
+      "url": "https://adalib.org/collections-info/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Craftsy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access craft courses on a phone or tablet at any time.",
+      "quote": "Access 24/7 from your phone or tablet.",
+      "url": "https://adalib.org/collections-info/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Craftsy\nAn online resource for all creative makers, where you can find everything you need from basic instruction to advanced techniques. You can find it in the Libby app, under Extras or from your computer\nOver 1,300 courses in drawing, knitting, photography, quilting & more!\nExpert instructors",
+          "url": "https://adalib.org/collections-info/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "The New York Times Cooking",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access recipes and cooking tools.",
+      "quote": "Activate your access to New York Times Cooking. An inspiring cooking guide, innovative and interactive kitchen tool, and wide ranging recipe collection that helps home cooks of every level discover, save and organize the world’s best recipes, while also helping them become better, more competent cooks. Enter your library card here. You will receive a 24-hour access token. Then just log in with, or create, a free New York Times account..",
+      "url": "https://adalib.org/collections-info/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "The New York Times Games",
+      "limits": "24-hour token.",
+      "restrictions": "Library card and free New York Times account.",
+      "details": "Solve crossword and other puzzles.",
+      "quote": "Get access to New York Times Games! Solve the Crossword and other puzzles; including spelling be, letter boxed, sudoku and more. Enter your library card here. You will receive a 24-hour access token. Then just log in with, or create, a free New York Times account.",
+      "url": "https://adalib.org/collections-info/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "NewsBank – Access World News",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore and stay informed on local, national, and international topics, people and events in areas such as business, health, education, jobs and careers, political and social issues and more..",
+      "quote": "Explore and stay informed on local, national, and international topics, people and events in areas such as business, health, education, jobs and careers, political and social issues and more.",
+      "url": "https://adalib.org/collections-info/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "NewsBank – Idaho Press Collection – 1999 to Current",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore Nampa history through local news, events and people with The Idaho Press Collection.",
+      "quote": "Explore Nampa history through local news, events and people with The Idaho Press Collection. Search current and archived issues with full-color newspaper pages, full-text articles and content only published online.",
+      "url": "https://adalib.org/collections-info/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "NewsBank – Idaho Statesman Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore Boise history through local news, events, and people with the Idaho Statesman Collection.",
+      "quote": "Explore Boise history through local news, events, and people with the Idaho Statesman Collection. Search current and archived issues with full-color newspaper pages, full-text articles and content only published online.",
+      "url": "https://adalib.org/collections-info/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "NewsBank – Post Register Collection – 1992 to Current",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore Idaho Falls history through local news, events and people with The Post Register Collection.",
+      "quote": "Explore Idaho Falls history through local news, events and people with The Post Register Collection. Search current and archived issues with full-color newspaper pages, full-text articles and content only published online.",
+      "url": "https://adalib.org/collections-info/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "NewsBank – USA Today Collection – 1987 to Current",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore Boise history through local news, events and people with USA TODAY Collection.",
+      "quote": "Explore Boise history through local news, events and people with USA TODAY Collection. Search current and archived issues with full-color newspaper pages, full-text articles and content only published online. Also available remotely 24/7 on any device.",
+      "url": "https://adalib.org/collections-info/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "3D printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Schedule an appointment to try 3D printing at Victory.",
+      "quote": "Would you like to learn and try out 3D printing? Please schedule an appointment.",
+      "url": "https://adalib.org/services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "3D Printing\nLocation: Victory",
+          "url": "https://adalib.org/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Book a librarian",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Schedule individual research help at Star or Victory.",
+      "quote": "Ask a professional librarian for assistance with your research questions! Schedule an appointment for a one-on-one session.",
+      "url": "https://adalib.org/services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Book a librarian\nLocations: Star & Victory",
+          "url": "https://adalib.org/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Copying and printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "At all branches, black and white costs $0.10 per page and color costs $0.25 per side.",
+      "quote": "Prices are $0.10 per page for black and white and $0.25 per side for color.",
+      "url": "https://adalib.org/services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Copy & Print\nLocation: All Branches",
+          "url": "https://adalib.org/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Digital conversion",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Book equipment at Victory to convert older media to digital formats.",
+      "quote": "Have old media formats? Request an appointment to use our conversion equipment to save them in digital format.",
+      "url": "https://adalib.org/services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Digital Conversion\nLocation: Victory",
+          "url": "https://adalib.org/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Display cases",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Request space to display a collection at Lake Hazel or Victory.",
+      "quote": "Have a collection you would like to display and share at one of our locations? Fill out the request form and staff will contact you to select which month would be best for your items.",
+      "url": "https://adalib.org/services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Display Case Request Form\nLocations: Lake Hazel and Victory",
+          "url": "https://adalib.org/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Faxing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Fax at any branch for $0.50 per page.",
+      "quote": "Faxing is available at the library. The price is $0.50 per page.",
+      "url": "https://adalib.org/services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Fax\nLocation: All Branches",
+          "url": "https://adalib.org/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Recording studio",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Reserve the recording studio at Lake Hazel.",
+      "quote": "Reserve a time to use our recording studio made possible with support from Together Treasure Valley. Studio features a variety of equipment and Adobe Creative Suite. Compact but expandable for a band set-up or other larger space needs. Great for capturing oral history, podcasts, music and more.",
+      "url": "https://adalib.org/services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Recording Studio\nLocation: Lake Hazel",
+          "url": "https://adalib.org/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Room requests",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Request a room at Lake Hazel, Star or Victory.",
+      "quote": "Fill out the form to request the use of one of the library’s rooms.",
+      "url": "https://adalib.org/services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Request a Room\nLocation: Lake Hazel, Star, and Victory",
+          "url": "https://adalib.org/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Scan to email or a flash drive at no charge.",
+      "quote": "Scanning is free at the library. Scans may be saved to a flash drive or sent to an email address.",
+      "url": "https://adalib.org/services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Scan\nLocation: All Branches",
+          "url": "https://adalib.org/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Tech Coach",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Schedule individual technology help at Lake Hazel, Star or Victory.",
+      "quote": "Do you need help with computers or some other piece of technology? Schedule an appointment for a one-on-one session with a Tech Coach.",
+      "url": "https://adalib.org/services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Tech Coach\nLocation: Lake Hazel, Star, and Victory",
+          "url": "https://adalib.org/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Video conferencing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Reserve a monitor, webcam and speakerphone at Lake Hazel, Star or Victory.",
+      "quote": "Reserve a time to use our video conferencing equipment; including 27″ monitor, webcam, and speakerphone. Great for group meetings, telehealth appointments, use with the Ada County Sheriff’s Virtual Visitation system and more!",
+      "url": "https://adalib.org/services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Video Conferencing\nLocation: Lake Hazel, Star, and Victory",
+          "url": "https://adalib.org/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Gear Collection",
+      "limits": "14 days.",
+      "restrictions": "Pickup and return at most Lynx libraries.",
+      "details": "Check out gear for 14 days.",
+      "quote": "Unique items that can be checked-out for 14 days and can be picked up and returned at most LYNX libraries.",
+      "url": "https://adalib.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Ida renewals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Renew individual items or all items in the Ida app.",
+      "quote": "Open the Ida app, select My Account and click on Checkouts. You may then click the Renew All button at the top or select individual items to renew.",
+      "url": "https://adalib.org/faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan renewals",
+      "limits": "unknown",
+      "restrictions": "Requires lending library approval.",
+      "details": "Request a renewal before the due date.",
+      "quote": "Interlibrary loans may be renewed if approved by the lending library.",
+      "url": "https://adalib.org/faq/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To request a renewal for an interlibrary loan, call (208)362-0181 before the designated due date.",
+          "url": "https://adalib.org/faq/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Overdue fee waiver",
+      "limits": "unknown",
+      "restrictions": "Designated in-demand materials cost $1 per overdue day.",
+      "details": "Most district-owned items do not accrue overdue fees.",
+      "quote": "There are no overdue fees for most ACL district-owned items with the exception of certain identified in-demand materials. The fee on these items is $1.00/day.",
+      "url": "https://adalib.org/faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Due date reminders",
+      "limits": "unknown",
+      "restrictions": "Overdue items block account access until returned or paid for.",
+      "details": "Get reminders before and after the due date.",
+      "quote": "The library will continue to issue reminders when due dates are approaching and when an item is overdue. Once an item is past the due date, account access is blocked until it is returned or paid for if lost or damaged.",
+      "url": "https://adalib.org/faq/",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://adalib.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://adalib.org/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://adalib.org/collections-info/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://adalib.org/services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://adalib.org/library-policies/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://adalib.org/whats-happening-at-the-library/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://adalib.org/gear-collection/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://adalib.org/faq/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
