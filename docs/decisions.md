@@ -1,5 +1,24 @@
 # Decisions
 
+## 2027-01-01 · Minnesota from Faribault through Albert Lea
+
+- Matched MN0075 through MN0069 in descending order against the
+  [SELCO directory](https://www.selco.info/find-a-library/). Checked
+  the destination robots files for Faribault and Chatfield. All seven
+  systems received substantive local reads. Verified 277 excerpts from
+  41 snapshots and checked the cached rules for all 53 page entries.
+- Chatfield confirms available-only borrowing without holds from partner
+  collections. Its park passes cover vehicle entry for one week. The
+  page does not promise year-round availability. Counted the individual
+  Dodge Center loan items using the collection's free checkout and
+  waiver sentences with each exact item label.
+- Austin restricts hotspots and some electronic services to Mower County.
+  Albert Lea requires Freeborn County residency, age 18, a Minnesota ID,
+  a local card and an agreement for hotspots. Kept the $40 out-of-state
+  card fees separate from those benefits. Removed wireless setup details
+  from Austin's print snapshot. Application placeholders at Cannon Falls
+  and Dodge Center do not establish online registration.
+
 ## 2027-01-01 · Wisconsin state and regional programs
 
 - Recorded 73 benefits across all four topics. Combined the BadgerLink
