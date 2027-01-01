@@ -1,0 +1,860 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "quote": "Getting a Hartford Public Library (HPL) card is free for all Hartford residents.",
+      "url": "https://hplct.org/find-borrow/using-your-library/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "details": "All Hartford residents qualify for a free library card."
+    },
+    "non_residents": {
+      "quote": "Commuters may register their UConn ID to borrow physical books and use public computers.",
+      "url": "https://hplct.org/find-borrow/using-your-library/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "details": "UConn commuters can register a university ID to borrow physical books and use computers."
+    },
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "quote": "Per Connecticut reciprocity laws, you may use your hometown library card at HPL.",
+      "url": "https://hplct.org/find-borrow/using-your-library/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "details": "Register a hometown card with photo ID for physical materials only."
+    },
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "in_person_services",
+      "name": "The American Place",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The American Place connects newcomers with City services and resources to facilitate resettlement, education, and career transitions.",
+      "url": "https://hplct.org/",
+      "date_read": "2027-01-01",
+      "details": "Connect with city services for newcomers."
+    },
+    {
+      "type": "in_person_services",
+      "name": "ArtWalk",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "ArtWalk offers one of the largest and most stunning exhibition spaces in greater Hartford and the chance to view art in a magnificent setting in our city.",
+      "url": "https://hplct.org/",
+      "date_read": "2027-01-01",
+      "details": "View art exhibitions."
+    },
+    {
+      "type": "other",
+      "name": "Library on Wheels",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Library on Wheels brings literature, resources, and a sense of community to all neighborhoods in the city of Hartford.",
+      "url": "https://hplct.org/",
+      "date_read": "2027-01-01",
+      "details": "Mobile library service in Hartford neighborhoods."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Homelessness services",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Find programs, resources, and social services for anyone experiencing homelessness.",
+      "url": "https://hplct.org/",
+      "date_read": "2027-01-01",
+      "details": "Find programs and social services for people experiencing homelessness."
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "HPL Studios",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "HPL Studios is a modern recording and film production facility in the Downtown Library.",
+      "url": "https://hplct.org/",
+      "date_read": "2027-01-01",
+      "details": "Recording and film production facility at the Downtown Library."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "American Clock and Watch Museum",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use.",
+      "quote": "Pass admits two adults and three children free of charge.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "Pass admits two adults and three children free of charge."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Carousel Museum and Museum of Fire History",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use.",
+      "quote": "Pass admits four individuals for free.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "Pass admits four individuals for free."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Roaring Brook Nature Center",
+      "limits": "Reserve up to 60 days ahead. Maximum four free admissions per day.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use.",
+      "quote": "Pass provides one free admission with every paid admission to the Roaring Brook Nature Center.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "Pass provides one free admission with every paid admission to the Roaring Brook Nature Center."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Connecticut Forum",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use.",
+      "quote": "One free ticket to select Forums.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "One free ticket to select Forums."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Connecticut Museum of Culture and History",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use.",
+      "quote": "The pass admits up to two adults and four children free of charge.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "The pass admits up to two adults and four children free of charge."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Connecticut River Museum",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use.",
+      "quote": "The pass allows up to 2 adults and any children under the age of 18 free admission.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "The pass allows up to 2 adults and any children under the age of 18 free admission."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Connecticut Science Center",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use.",
+      "quote": "20% off general admission for up to four people.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "20% off general admission for up to four people."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Connecticut Trolley Museum",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use.",
+      "quote": "Pass admits admits up to six visitors at half off the admission price for one day.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "Pass admits admits up to six visitors at half off the admission price for one day."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Connecticut’s Old State House",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use. No special or after-hours events.",
+      "quote": "The pass is valid for general admission for up to four visitors.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "The pass is valid for general admission for up to four visitors."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Eric Carle Museum of Picture Book Art",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use.",
+      "quote": "Pass admits two adults and four children free of charge.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "Pass admits two adults and four children free of charge."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Eric Sloane Museum",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use. May to October.",
+      "quote": "Pass admits two adults and two children.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "Pass admits two adults and two children."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Florence Griswold Museum",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use. Cannot combine with other coupons or passes.",
+      "quote": "Pass admits two adults and two children under 12 years old for free.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "Pass admits two adults and two children under 12 years old for free."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Hartford Stage",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use.",
+      "quote": "Two free tickets to select performances.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "Two free tickets to select performances."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Hartford Symphony Orchestra",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use.",
+      "quote": "Two free tickets to select performances.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "Two free tickets to select performances."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Henry Whitfield State Museum",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use. May to October.",
+      "quote": "Pass admits two adults and two children free of charge.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "Pass admits two adults and two children free of charge."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Lutz Children’s Museum",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use.",
+      "quote": "Pass provides half-off the cost of admission for up to six people.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "Pass provides half-off the cost of admission for up to six people."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Mark Twain House & Museum",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use.",
+      "quote": "Buy up to three Living History Tour (Specialty House Tour) tickets at a discounted rate.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "Buy up to three Living History Tour (Specialty House Tour) tickets at a discounted rate."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "New Britain Museum of American Art",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use.",
+      "quote": "Pass admits four people free with no age restrictions; one adult must accompany children under the age of 16.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "Pass admits four people free with no age restrictions and one adult must accompany children under the age of 16."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "New Britain Youth Museum/Hungerford Nature Center",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use.",
+      "quote": "This pass provides four free admissions to the New Britain Youth Museum and/or the Hungerford Nature Center.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "This pass provides four free admissions to the New Britain Youth Museum and/or the Hungerford Nature Center."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "New England Air Museum",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use. Excludes group tours and home school program.",
+      "quote": "This pass will allow the pass holder and up to five visitors 50% off regular admission rates.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "This pass will allow the pass holder and up to five visitors 50% off regular admission rates."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Noah Webster House",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use. No special programs or events.",
+      "quote": "Admits up to two people for guided tours during regular museum hours (children under age 6 are admitted for free and all children must be accompanied by an adult).",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "Admits up to two people for guided tours during regular museum hours (children under age 6 are admitted for free and all children must be accompanied by an adult)."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Norman Rockwell Museum",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use.",
+      "quote": "Pass admits two people for a discounted rate of $10 each.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "Pass admits two people for a discounted rate of $10 each."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Old New-Gate Prison and Copper Mine",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use. May to October.",
+      "quote": "Pass admits two adults and two children free of charge.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "Pass admits two adults and two children free of charge."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Old Sturbridge Village",
+      "limits": "Reserve up to 60 days ahead. Once per day.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use.",
+      "quote": "50% off standard daytime admission for up to four individuals within their party.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "50% off standard daytime admission for up to four individuals within their party."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Prudence Crandall Museum",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use. May to October.",
+      "quote": "Pass admits two adults and two children free of charge.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "Pass admits two adults and two children free of charge."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Stowe Center for Literary Activism",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use. Free for Hartford residents only.",
+      "quote": "Free for Hartford residents only; children under 6 are free.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "Free for Hartford residents only and children under 6 are free."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "TheaterWorks",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use.",
+      "quote": "Two free tickets to a performance.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "Two free tickets to a performance."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Wadsworth Atheneum",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use.",
+      "quote": "Each pass provides up to one free general admission ($22 value) or up to two free Youth (12-17) general admission ($20 value) with the purchase of one Adult or Senior admission.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "Each pass provides up to one free general admission ($22 value) or up to two free Youth (12-17) general admission ($20 value) with the purchase of one Adult or Senior admission."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "White Memorial Conservation Center and Nature Museum",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use.",
+      "quote": "Family pass allows two adults and up to four children (under 6 years are free) to tour the grounds and museum for free.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "Family pass allows two adults and up to four children (under 6 years are free) to tour the grounds and museum for free."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "The Zoo in Forest Park & Education Center",
+      "limits": "Reserve up to 60 days ahead.",
+      "restrictions": "HPL adult or teen card for online reservations. Nonresidents may only borrow for same-day use.",
+      "quote": "Pass admits five people for free.",
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "details": "Pass admits five people for free."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Library of Things",
+      "limits": "One item per household for seven days, subject to exceptions.",
+      "restrictions": "Hartford residents can reserve through the catalog.",
+      "quote": "These items are all FREE to check out with your Library card!",
+      "url": "https://hplct.org/find-borrow/books-media-more/library-of-things/",
+      "date_read": "2027-01-01",
+      "details": "Free checkout with a library card."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "The American Place",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Free courses developed by The American Place at Hartford Public Library.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Free online courses."
+    },
+    {
+      "type": "other",
+      "name": "BiblioBoard",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "This self-publishing service allows library patrons to publish their own books as print-ready files or e-books.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Self-publish print-ready files and e-books."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "BiblioBoard",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "You can also read ebooks that have been published by others.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Read e-books published by others."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse Adult Learning Center",
+      "limits": "Tutors available around the clock.",
+      "restrictions": "Hartford card or Hartford Public School ID and PIN.",
+      "quote": "Study guides, practice tests, and online tutors for the GED, HiSET, and US Citizenship tests.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "GED, HiSET and citizenship test tutoring."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse Homework Help",
+      "limits": "unknown",
+      "restrictions": "Hartford card or Hartford Public School ID and PIN.",
+      "quote": "Live online tutors are available for students in grades K–12 and for basic college-level subjects.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Live tutoring for K–12 and basic college subjects."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Candid",
+      "limits": "unknown",
+      "restrictions": "In-library use only.",
+      "quote": "Find in-depth profiles of nonprofits and grant makers to identify potential funding opportunities and evaluate nonprofit organizations.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Research nonprofits and grant makers."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Chicago Tribune",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Includes the text of articles without photographs, etc.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Read newspaper articles without photographs."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Computer Skills",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Learn everything from how to use a mouse and keyboard to working with popular office software.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Learn basic computing and office software."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Connecticut Genealogy Index",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Basic index to birth, marriage, civil union, and death records from 1890s to 2010s (depending on the type of record).",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Search vital records."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Creativebug",
+      "limits": "unknown",
+      "restrictions": "Hartford card or Hartford Public School ID.",
+      "quote": "Learn a variety of crafts with step-by-step videos, patterns, templates, and recipes.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Craft videos, templates and instructions."
+    },
+    {
+      "type": "other",
+      "name": "Cypress Resume",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "A simple online resume and cover letter builder with no advertising or hidden fees.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Build resumes and cover letters."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "DigitalLearn.org",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Self-directed video tutorials in English and Spanish covering basic computer skills.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "English and Spanish computer tutorials."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "The Great Courses",
+      "limits": "Seven-day pass.",
+      "restrictions": "unknown",
+      "quote": "Experts deliver video lectures on academic subjects, cooking, health, hobbies, travel, and finance.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Watch expert video lectures."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Hartford Courant",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Search the Hartford Courant databases for current and historical articles, including obituaries.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Search current and historical articles."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "IndieFlix",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Streaming video collection that features classic movies, award-winning shorts, film festival favorites, and documentaries.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Stream movies and documentaries."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "limits": "15 tickets per month.",
+      "restrictions": "unknown",
+      "quote": "Use 15 tickets per month to watch movies, TV shows, and other videos.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Watch films, TV and other videos."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy Kids",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Animated movies and TV series, such as Sesame Street, for both recreational and educational viewing.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Watch animated films and TV."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Library",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Develop the skills needed in the job market.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Develop job skills."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Legal Information Source",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Legal information written for users without a legal background.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Legal information for general readers."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "eBooks, digital audiobooks, digital magazines, and streaming videos that can be used on a personal computer, smart phone, tablet, or Kindle e-reader.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Access digital books and audiobooks."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "eBooks, digital audiobooks, digital magazines, and streaming videos that can be used on a personal computer, smart phone, tablet, or Kindle e-reader.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Stream video."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Collection of over 5,000 magazines that can be downloaded and read on your phone or other smart device.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Download magazines."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Los Angeles Times",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Articles from the Los Angeles Times newspaper and website.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Access newspaper and website articles."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Magazine and Periodical Finder",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Search for magazine and periodical titles throughout the EBSCO databases.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Search EBSCO for periodicals."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MedlinePlus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Find reliable information about drugs and supplement, medical tests, and over a thousand diseases and health conditions.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Research medical topics."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Merck Manual",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Current information on numerous health topics, information on healthy living, and the latest health related news.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Look up health information."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Read The New York Times online, in the library or from home with your library card.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Read online at the library or from home with a library card."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "The Palace Project",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Access thousands of free ebooks and audiobooks from the Connecticut State Library using the Palace Project website or mobile app.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Free digital books and audiobooks."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Qello Concerts",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Streaming concerts and music documentaries.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Stream concerts and music documentaries."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Sanborn Fire Insurance Maps",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Sanborn Fire Insurance maps were published in the 19th and 20th centuries and provide detailed historical information on the property and buildings in a city.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Research historic properties."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Small Business Source",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Offers exclusive content from small business reference books.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Access small business reference books."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "The Beat",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Beat delivers commercial-free, curated music from artists who represent Hartford’s diverse communities.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Commercial-free music from Hartford artists."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "TumbleBookLibrary",
+      "limits": "unknown",
+      "restrictions": "Hartford library card.",
+      "quote": "(Accessible with Hartford Public Library card) Animated picture books which children and adults can either read or have read to them.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Read or listen to animated picture books."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Universal Class",
+      "limits": "Complete within six months.",
+      "restrictions": "unknown",
+      "quote": "Self-paced courses covering many personal and professional development areas, such as computer training, office skills, alternative medicine, and cake decorating.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Take self-paced courses."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Wall Street Journal",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Articles from the Wall Street Journal newspaper and website.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Access newspaper and website articles."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Washington Post",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Includes articles and videos from the newspaper and website.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Access articles and videos."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "World Book",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "An engaging, verified, and trustworthy digital resource for grades pre-K through high school.",
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "details": "Digital reference for pre-K through high school."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Automatic renewals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Items will automatically renew at midnight on their due date if no other customer has placed a hold on them.",
+      "url": "https://hplct.org/find-borrow/using-your-library/lending-policies-fees/",
+      "date_read": "2027-01-01",
+      "details": "Items automatically renew at midnight unless another patron has a hold."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free borrowing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "No Overdue Fines: We do not charge daily late fees.",
+      "url": "https://hplct.org/find-borrow/using-your-library/lending-policies-fees/",
+      "date_read": "2027-01-01",
+      "details": "No daily overdue fees."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Statewide returns",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Returns: Materials may be returned to any Hartford Public Library location or any public library in Connecticut.",
+      "url": "https://hplct.org/find-borrow/using-your-library/lending-policies-fees/",
+      "date_read": "2027-01-01",
+      "details": "Return materials at any Connecticut public library."
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "$1 daily.",
+      "restrictions": "unknown",
+      "quote": "Library Card Perk: Get $1.00 of free printing daily when using your library card!",
+      "url": "https://hplct.org/find-borrow/using-your-library/lending-policies-fees/",
+      "date_read": "2027-01-01",
+      "details": "Free printing with a library card."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "E-Card",
+      "limits": "Renew every two years.",
+      "restrictions": "No physical borrowing.",
+      "quote": "We can issue an E-Card for immediate access to library computers and online resources.",
+      "url": "https://hplct.org/find-borrow/using-your-library/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "details": "Immediate access to library computers and online resources."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Hold and overdue notices",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "We send notifications for holds and overdues via text or email.",
+      "url": "https://hplct.org/find-borrow/using-your-library/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "details": "Get text or email notifications."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://hplct.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://hplct.org/events-programs/community-arts/museum-attraction-passes/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://hplct.org/find-borrow/books-media-more/library-of-things/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://hplct.org/resource-library/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://hplct.org/research-learn/research/online-resources-2/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://hplct.org/find-borrow/using-your-library/lending-policies-fees/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://hplct.org/library-services/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://hplct.org/find-borrow/using-your-library/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}

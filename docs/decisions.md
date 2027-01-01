@@ -468,3 +468,15 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - CO0094 · The library card page directs patrons to notify staff for renewals while the policy says renewals are automatic unless held. Recorded the contact methods without promising automatic renewal. No type of home electronics is specified, so the record does not assume a computer or hotspot.
 - CO0110 · The homepage returned HTTP 403 after the robots check. Stopped on this host and deferred the record.
 - CO0102 · Only the city pages were read. The city’s conference room statement is a complete sentence without a final period, preserved verbatim. Omitted service labels such as faxing. The separate library host disallows ChatGPT-User.
+
+## 2027-01-01 · Worker 1 · Third Connecticut batch
+
+- CT0058’s town host returned HTTP 403 for robots.txt. I did not open the library page. The response did not supply a disallow rule, so I left the record pending.
+- CT0070 separates physical passes from digital reservations. I used each attraction’s own offer sentence and the loan rules for its listed pass format.
+- CT0072 has a free lending statement and a list of items. I kept items with descriptive sentences and omitted entries with only a label, a parts list or a question.
+- CT0073 lists two conflicting ticket counts for a Mark Twain House general tour. I recorded the separate Living History Tour discount and omitted the ambiguous general offer.
+- CT0078 permits the card and pass pages but disallows the technology page. I excluded that page and kept the documented benefits from the permitted pages.
+- CT0083’s homepage returned HTTP 403 after a successful robots check. I stopped without classifying it as an outage or a robots exclusion.
+- CT0046’s previously saved research page contained shared sign-in details. I removed the credential lines and their introduction while preserving the quoted research description. CT0062’s newspaper page provided only sign-in details and headings, so it has no snapshot or perk. No credentials were used.
+- CT0061 returns a meta refresh pointing to the same host. I left the library pending for review of the destination and excluded the redirect from evidence.
+- CT0068’s relative links initially resolved to nonexistent subdirectories. I used the town’s root-relative library paths, keeping the two failed requests out of pages_read.
