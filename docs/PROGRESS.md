@@ -6,11 +6,11 @@ The coordinator uses `--write` to refresh this report and the README together.
 
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
-| 1. Final library statuses | 3,064 | 6,185 | Missing files: 6,085. Provisional outages: 100. |
-| 2. Site coverage | 2,430 | 6,819 | 6,085 missing and 734 access reviews open. Outstanding retry days: 200. |
-| 3. Perk evidence | 55,335 perks checked | 6,085 systems and 72 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
-| 4. Card fields | 3,164 systems | 6,085 systems | 4,883 quoted answers, 4,883 checked against archived text. 1,460 records have all six answers unknown. |
-| 5. State and DC records | 33 | 18 | Files: 33. Topics reviewed: 132/204. Supported benefits: 1142. |
+| 1. Final library statuses | 3,070 | 6,179 | Missing files: 6,079. Provisional outages: 100. |
+| 2. Site coverage | 2,434 | 6,815 | 6,079 missing and 736 access reviews open. Outstanding retry days: 200. |
+| 3. Perk evidence | 55,423 perks checked | 6,079 systems and 72 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
+| 4. Card fields | 3,170 systems | 6,079 systems | 4,904 quoted answers, 4,904 checked against archived text. 1,460 records have all six answers unknown. |
+| 5. State and DC records | 33 | 18 | Files: 33. Topics reviewed: 132/204. Supported benefits: 1157. |
 | 6. Accuracy audits | 0 precision, 0 recall | 100 precision, 30 recall | Awaiting a complete sampling frame and independent reviews. |
 | 7. README | 2 fields | 2 fields | Counts and as-of date computed. Both measured figures pending. |
 
@@ -21,12 +21,12 @@ The coordinator uses `--write` to refresh this report and the README together.
 | 1 | 1,548 | 325 | 297 | 1,223 |
 | 2 | 1,536 | 699 | 494 | 837 |
 | 3 | 1,536 | 583 | 425 | 953 |
-| 4 | 1,549 | 376 | 287 | 1,173 |
+| 4 | 1,549 | 382 | 291 | 1,167 |
 | 5 | 1,537 | 590 | 475 | 947 |
 | 6 | 1,543 | 591 | 402 | 952 |
-| **All** | 9,249 | 3,164 | 2,380 | 6,085 |
+| **All** | 9,249 | 3,170 | 2,384 | 6,079 |
 
-`blocked_by_robots` 127 · `done` 2,925 · `no_website` 34 · `nothing_found` 52 · `site_unreachable` 26
+`blocked_by_robots` 127 · `done` 2,931 · `no_website` 34 · `nothing_found` 52 · `site_unreachable` 26
 
 ## Evidence checks
 
@@ -34,10 +34,10 @@ The offline validator checks source URLs and dates. It matches all perk quotes
 and archived card quotes to saved text after normalizing whitespace. A match cannot establish that a claim
 is true. [Independent audits](ACCURACY.md) test meaning and missed benefits separately.
 A read requires a content page. Flagged title-only or navigation-only visits stay unread.
-Partner evidence supports benefits for 572 systems without a substantive local read.
+Partner evidence supports benefits for 574 systems without a substantive local read.
 Of these, 19 have no identifiable local website,
 0 remained unreachable after retries and
-553 still need local review. These systems stay outside the read count.
+555 still need local review. These systems stay outside the read count.
 Of the 100 provisional outages, 74 have partner evidence.
 A missing website, blocked visit or outage
 requires individual site review. Outages also remain provisional for condition 1 until
@@ -546,6 +546,8 @@ two later, distinct UTC retry days are documented.
 - MI0376 — `done` — local site blocked by robots ([review](../data/reviews/MI0376.json))
 - MI0378 — `done` — local site blocked by robots ([review](../data/reviews/MI0378.json))
 - MI0380 — `done` — local site blocked by robots ([review](../data/reviews/MI0380.json))
+- MN0025 — `done` — substantive read pending ([review](../data/reviews/MN0025.json))
+- MN0028 — `done` — local site blocked by robots ([review](../data/reviews/MN0028.json))
 - MN0037 — `done` — local site blocked by robots ([review](../data/reviews/MN0037.json))
 - MN0038 — `done` — substantive read pending ([review](../data/reviews/MN0038.json))
 - MN0041 — `done` — substantive read pending ([review](../data/reviews/MN0041.json))
