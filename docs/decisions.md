@@ -1,5 +1,25 @@
 # Decisions
 
+## 2027-01-01 · Independent Arkansas site checks
+
+- Replaced two `no_website` entries after checking the system IDs against the
+  [survey directory](https://librarycardcatalog.com/systems/ar/). The directory
+  groups Prescott/Nevada County under AR0004 at the same street address as the
+  regional office. The [state office listing](https://library.arkansas.gov/facilities/southwest-arkansas-regional-library-hq-administration-office/)
+  and Nevada County Library publish the same telephone number. For AR0007,
+  [Stone County](https://www.stonecountylibrary.com/about) explicitly confirms
+  membership in White River Regional Library. Retain one record per system,
+  restricting every claim to the county that documents it.
+- Nevada County's FAQ and membership page both state that resident cards are
+  free. The services list has an unexplained $2 fee. Do not assign it to
+  nonresidents or replacements. The FAQ explicitly says there is no dedicated
+  meeting room. Retain use of shared space only. Device access alone does
+  not establish that a laptop or hotspot can be taken home.
+- For AR0061 and AR0063, cross-checked the state entries using name, city and
+  phone. [Lafayette County's local directory](https://www.lovelafco.com/destinations/arts.php)
+  also points back to the state listing. No separate public library sites
+  surfaced. Neither counts as a website read.
+
 ## 2027-01-01 · Alaska statewide benefits
 
 - The State Library confirms member-card use across the Alaska Library

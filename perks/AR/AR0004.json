@@ -1,13 +1,195 @@
 {
-  "status": "no_website",
+  "status": "done",
   "card": {
-    "residents": "unknown",
-    "non_residents": "unknown",
+    "residents": {
+      "details": "Nevada County residents get free cards.",
+      "quote": "If you’re a Nevada County, AR resident, Nevada County Library cards are FREE!",
+      "url": "https://prescottnevadacolibrary.com/about/faq/",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Nevada County may offer limited access or guest privileges to nonresidents.",
+      "quote": "Visitors and non-residents may be eligible for limited access or guest privileges depending on library policy.",
+      "url": "https://prescottnevadacolibrary.com/services/access-membership/",
+      "date_read": "2027-01-01"
+    },
     "non_resident_fee": "unknown",
     "statewide": "unknown",
     "reciprocal": "unknown",
     "online_signup": "unknown"
   },
-  "perks": [],
-  "pages_read": []
+  "perks": [
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Nevada County only. Request materials absent from the local collection through partner libraries.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "For materials not found in the local collection, the library also participates in interlibrary loan programs—helping patrons borrow from partner libraries across the state and beyond.",
+      "url": "https://prescottnevadacolibrary.com/services/access-membership/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Research and technology assistance",
+      "details": "Nevada County only. Staff help with research, reading suggestions, digital resources and technology.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Library staff are here to assist with everything from research and reading recommendations to digital resources and public technology access.",
+      "url": "https://prescottnevadacolibrary.com/services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Copying, faxing and scanning",
+      "details": "Nevada County only. Copy, fax or scan without a reservation.",
+      "limits": "Copies cost $0.25 per black and white page or $0.50 per color page. Scanning costs $0.50 per page.",
+      "restrictions": "unknown",
+      "quote": "Copy, fax, and scan services are available without a reservation.",
+      "url": "https://prescottnevadacolibrary.com/services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Nevada County only. Use library computers.",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "quote": "All patrons must have a LIBRARY CARD to access the computers.",
+      "url": "https://prescottnevadacolibrary.com/about/faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Overdue fine grace period",
+      "details": "Nevada County only. No fines on the first overdue day.",
+      "limits": "After that, $0.10 per day.",
+      "restrictions": "unknown",
+      "quote": "The first day an item is overdue, fines are not applied. After that, it is 10 cents a day.",
+      "url": "https://prescottnevadacolibrary.com/about/faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Mobile printing",
+      "details": "Nevada County only. Print from a tablet, PC or smartphone with or without a card.",
+      "limits": "Cash only. $0.25 per page for black and white or $0.50 for color.",
+      "restrictions": "unknown",
+      "quote": "Our printer is available for patron and non-patron use. Staff is more than happy to help anyone use the printer. You can print from your tablet, PC, or smartphone with just one click: Mobile and Remote Printing Available.",
+      "url": "https://prescottnevadacolibrary.com/about/faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Notary",
+      "details": "Nevada County only. Free notary service.",
+      "limits": "Call ahead to check availability.",
+      "restrictions": "Bring photo ID and sign in person before the notary.",
+      "quote": "There is no cost to use the library’s notary service.",
+      "url": "https://prescottnevadacolibrary.com/about/faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting space",
+      "details": "Nevada County only. Meet inside the library without a dedicated meeting room.",
+      "limits": "Quiet and privacy are not guaranteed.",
+      "restrictions": "unknown",
+      "quote": "At this time, we do not have any meeting rooms. However, you are welcome to hold a meeting inside the Library. Unfortunately, we cannot guarantee a quiet or private space.",
+      "url": "https://prescottnevadacolibrary.com/about/faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Purchase suggestions",
+      "details": "Nevada County only. Request additions to the collection through the catalog or staff.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "How can I request for an item to be added to the Library’s collection?\nWe have an option to request items on our Library Catalog!\nOnce you’ve logged in, simply go to “My Account”, where you’ll find a tab called “Reserves / Requests”. There you will find a form you can fill out to let us know if we’re missing something.\nInside the library, you can also ask the staff and we will be happy to take your requests.",
+      "url": "https://prescottnevadacolibrary.com/about/faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Online holds",
+      "details": "Nevada County only. Reserve items online.",
+      "limits": "unknown",
+      "restrictions": "Catalog account required.",
+      "quote": "Yes! To reserve an item online, you need to go to our Catalog and sign in to your account. From there, you can search for whichever item(s) you’re looking for. Once you click on it, it will bring up that item’s record in our system.",
+      "url": "https://prescottnevadacolibrary.com/about/faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Digital books",
+      "details": "Nevada County only. Download e-books and audiobooks.",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "quote": "Download eBooks, audiobooks, music, magazines, and videos instantly with your library card.",
+      "url": "https://prescottnevadacolibrary.com/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Digital magazines",
+      "details": "Nevada County only. Download magazines.",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "quote": "Download eBooks, audiobooks, music, magazines, and videos instantly with your library card.",
+      "url": "https://prescottnevadacolibrary.com/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Digital music and videos",
+      "details": "Nevada County only. Download music and videos.",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "quote": "Download eBooks, audiobooks, music, magazines, and videos instantly with your library card.",
+      "url": "https://prescottnevadacolibrary.com/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Nevada County only. Access wireless internet with a card.",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "quote": "Nevada County Library offers more than books—access computers, WiFi, printers, laptops, and hotspots with your card.",
+      "url": "https://prescottnevadacolibrary.com/",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://library.arkansas.gov/facilities/southwest-arkansas-regional-library-hq-administration-office/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://prescottnevadacolibrary.com/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-nv-home.txt.gz"
+    },
+    {
+      "url": "https://prescottnevadacolibrary.com/about/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://prescottnevadacolibrary.com/services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-nv-services.txt.gz"
+    },
+    {
+      "url": "https://prescottnevadacolibrary.com/services/access-membership/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-nv-access.txt.gz"
+    },
+    {
+      "url": "https://prescottnevadacolibrary.com/about/faq/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-nv-faq.txt.gz"
+    }
+  ]
 }
