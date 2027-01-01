@@ -1,5 +1,36 @@
 # Decisions
 
+## 2027-01-01 · Tennessee statewide and regional benefits
+
+- Reviewed all four topics. Verified 49 benefits and 129 quoted passages
+  in 12 snapshots. Checked robots for all 19 content pages. The TEL,
+  Tennessee State Parks and Nashville robots endpoints returned 403.
+  Knox County excluded the reader. No content requested from those sites.
+- [Lewis County](https://www.lewislibrary.com/books-more/tennessee-electronic-library/)
+  explicitly lists statewide Tennessee Electronic Library resources.
+  [Chester](https://chestercountylibrary.net/tn-electronic-library/) and
+  [Williamson](https://wcpltn.org/221/Databases-by-Title) confirm access.
+  Kept TEL’s full access sentence with each abbreviated resource entry.
+  Preserved the conflicting 2002 and 2010 starts for the current Tennessean
+  file. Ancestry access covers selected Tennessee records only.
+- [Tennessee READS](https://reads.overdrive.com/support/card) names the
+  participating libraries. Limited the 15-item loan rule and youth
+  restrictions to Macon County’s description. [Williamson County](https://wcpltn.org/438/Get-a-Library-Card-Account)
+  charges neighboring cardholders $25 a year from 2027 for optional
+  digital access. Its physical borrowing and device rules are separate.
+  [Washington County, Virginia](https://www.wcpl.net/about/policies/circulation-policy/)
+  names Bristol and Johnson County in Tennessee for reciprocal cards but
+  reserves its e-library for county residents.
+- [Chattanooga](https://chattlibrary.org/family-passes/) loans passes to
+  [Audubon Acres](https://www.chattanoogaaudubon.org/audubon-acres.html).
+  Its trails and recreation area qualify for park passes. This is a
+  regional sanctuary pass. No statewide park entry offer was verified.
+  Excluded ordinary free admission, nontransferable Smokies parking tags,
+  unrelated attractions and the aquarium’s prior-year partner roster.
+- Added the two January 1 timeouts for Lincoln Township, MI0198, to the
+  retry queue using the [shard 6 log](workers/6.md). The first follow-up
+  is due January 2 UTC. No additional attempt counted today.
+
 ## 2027-01-01 · Minnesota from Blue Earth through Tracy and Chichester review
 
 - Reviewed 12 more Minnesota systems in descending roster order, with 105
