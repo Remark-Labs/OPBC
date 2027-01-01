@@ -1,5 +1,34 @@
 # Decisions
 
+## 2027-01-01 · Twin Cities lending rules and library services
+
+- Continued stalled shard 4 in reverse roster order from MN0044 through
+  MN0035. Matched the county systems and Saint Paul through MELSA and
+  Columbia Heights through Anoka County. Seven files document 255 benefits.
+  Four systems have local content. Hennepin and Carver returned 403 for
+  robots. Columbia Heights redirected robots to an excluded host. Stopped
+  there and retained only county hold pickup for that affiliate. The two
+  failed connections to the Anoka directory address are superseded by
+  the working county site with the same service telephone.
+- Saint Paul quotes $60 annually for residents of four neighboring states.
+  It does not explicitly price cards for the four Minnesota exceptions.
+  Anoka explicitly includes those areas in its $60 fee. Ramsey County’s
+  possible $2 replacement fee says nothing about initial registration cost.
+  Recorded current local Libby terms separately from MELSA’s announced
+  February 1 changes. Preserved Dakota’s legacy Flash warning without
+  assuming the software works. Omitted bare service names and event listings.
+- Added 17 regional benefits, including Anoka and Dakota registration terms,
+  Ramsey lending limits and a Dakota park pass. Kept funding-specific remote
+  access conditional. Restored the in-library restriction adjacent to the
+  Duluth News Tribune Collection description at Ramsey County. Do not apply
+  that restriction to other libraries’ newspaper subscriptions.
+- Rechecked all 610 local excerpts against saved text and cached permissions.
+  Pinned the regional source to the prior commit when reusing local quotes
+  to avoid repeating three new Ramsey entries. Reconciled #213 and #214.
+  Walkerville has a reciprocal offer from Pentwater but only a local catalog
+  referral. Kept it unread. Left IL0363 and IL0370 with shard 2, including
+  the documented rate-limit pause on IL0363.
+
 ## 2027-01-01 · Illinois and Massachusetts partner reviews through #211
 
 - Added 69 local benefits across 27 records. Five previously deferred
