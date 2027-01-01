@@ -1,0 +1,220 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "California residents can apply for a free card.",
+      "url": "https://alhambralibrary.org/borrowing-renewals",
+      "date_read": "2027-01-01",
+      "quote": "Any California resident can apply for a free Library card."
+    },
+    "non_residents": {
+      "details": "Visitors from outside California can obtain a card for up to three months.",
+      "url": "https://alhambralibrary.org/borrowing-renewals",
+      "date_read": "2027-01-01",
+      "quote": "Visitor cards: Persons living outside the state of California can obtain a Visitor Card, valid for up to three months."
+    },
+    "non_resident_fee": "unknown",
+    "statewide": {
+      "details": "California residents can apply for a free card.",
+      "url": "https://alhambralibrary.org/borrowing-renewals",
+      "date_read": "2027-01-01",
+      "quote": "Any California resident can apply for a free Library card."
+    },
+    "reciprocal": {
+      "details": "Borrow from partner digital collections in Libby with the same card and PIN.",
+      "url": "https://alhambralibrary.org/ebooks-media",
+      "date_read": "2027-01-01",
+      "quote": "The Alhambra Library is also part of a reciprocal lending program where borrowers can use the same library card number and PIN in order to borrow from partner libraries' digital collections within Libby."
+    },
+    "online_signup": {
+      "details": "Apply online and complete the process at the library within two weeks.",
+      "url": "https://alhambralibrary.org/borrowing-renewals",
+      "date_read": "2027-01-01",
+      "quote": "Complete an online application (must visit the Library within 2 weeks to complete process)."
+    }
+  },
+  "perks": [
+    {
+      "type": "park_passes",
+      "name": "California State Library Parks Pass",
+      "details": "Free day entry at over 200 state parks.",
+      "limits": "One per card for 21 days. No renewals. $1 per day overdue.",
+      "restrictions": "Valid Alhambra card. One passenger vehicle seating nine or fewer or one highway-licensed motorcycle.",
+      "url": "https://alhambralibrary.org/parks-pass-program",
+      "date_read": "2027-01-01",
+      "quote": "The Alhambra Library has partnered with the California State Library in offering our library cardholders free vehicle day-use passes to over 200 participating state park units operated by the California State Parks and Nature Explorer Backpack Kits."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Nature Explorer Backpack Kit",
+      "details": "Park pass, binoculars, compass, magnifying glass and guides.",
+      "limits": "One per card for 21 days. No renewals. $1 per day overdue.",
+      "restrictions": "Valid Alhambra card.",
+      "url": "https://alhambralibrary.org/parks-pass-program",
+      "date_read": "2027-01-01",
+      "quote": "The backpacks include a Parks Pass, a luggage tag, a pair of binoculars, an orienteering compass, a magnifying glass, a California Trees & Wildflowers pocket guide, a California Wildlife pocket guide, and two leaflets of parks information."
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Wi-Fi hotspot",
+      "details": "Free hotspot kit.",
+      "limits": "Three weeks with one three-week renewal if unrequested. $1 per day overdue.",
+      "restrictions": "Age 18 or older, government photo ID, full-access card in good standing and signed agreement.",
+      "url": "https://alhambralibrary.org/hotspot-kit-checkout",
+      "date_read": "2027-01-01",
+      "quote": "The Alhambra Library offers Wi-Fi Hotspot Checkouts for free!"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Chromebook",
+      "details": "Free laptop loan.",
+      "limits": "Three weeks with one three-week renewal if unrequested. $1 per day overdue.",
+      "restrictions": "Age 18 or older, government photo ID, full-access card in good standing and signed agreement. Google account required.",
+      "url": "https://alhambralibrary.org/chromebook-checkout",
+      "date_read": "2027-01-01",
+      "quote": "The Alhambra Library offers Chromebook Laptop Checkouts for free!"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Stargazing Kit",
+      "details": "Telescope kit.",
+      "limits": "One per card for 21 days. No renewals. $1 per day overdue.",
+      "restrictions": "Age 18 or older, government photo ID, full-access card in good standing and signed agreement.",
+      "url": "https://alhambralibrary.org/stargazing-kits",
+      "date_read": "2027-01-01",
+      "quote": "The Alhambra Library has partnered with the California State Library in offering our library cardholders Stargazing Kits."
+    },
+    {
+      "type": "other",
+      "name": "Library to Your Door",
+      "details": "Free home delivery of eligible titles the library does not own.",
+      "limits": "One book a month. Return the prior book first. Six weeks with no renewal.",
+      "restrictions": "Card in good standing. Books at least one year old available new from Amazon under $50 before tax, or up to $75 for world languages. Format exclusions apply.",
+      "url": "https://alhambralibrary.org/library-your-door",
+      "date_read": "2027-01-01",
+      "quote": "A title is delivered to you free and directly from Amazon, which you return to the Library when you are done."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "details": "Audiobooks, ebooks and comics.",
+      "limits": "Five downloads per month.",
+      "restrictions": "Library card and email address.",
+      "url": "https://alhambralibrary.org/ebooks-media",
+      "date_read": "2027-01-01",
+      "quote": "Hoopla Digital offers audiobooks, eBooks, comics, movies, TV, magazines, and music available on your PC, tablet, eReader, and mobile device."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "details": "Films, TV and music.",
+      "limits": "Five downloads per month.",
+      "restrictions": "Library card and email address.",
+      "url": "https://alhambralibrary.org/ebooks-media",
+      "date_read": "2027-01-01",
+      "quote": "Hoopla Digital offers audiobooks, eBooks, comics, movies, TV, magazines, and music available on your PC, tablet, eReader, and mobile device."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "hoopla",
+      "details": "Magazines.",
+      "limits": "Five downloads per month.",
+      "restrictions": "Library card and email address.",
+      "url": "https://alhambralibrary.org/ebooks-media",
+      "date_read": "2027-01-01",
+      "quote": "Hoopla Digital offers audiobooks, eBooks, comics, movies, TV, magazines, and music available on your PC, tablet, eReader, and mobile device."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Ebooks and audiobooks.",
+      "limits": "Ten titles per month overall, including up to three cost-per-circulation titles subject to budget.",
+      "restrictions": "unknown",
+      "url": "https://alhambralibrary.org/ebooks-media",
+      "date_read": "2027-01-01",
+      "quote": "Browse our Libby collection of eBooks, digital audiobooks, and digital magazines."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "details": "Digital magazines.",
+      "limits": "Ten titles per month overall, including up to three cost-per-circulation titles subject to budget.",
+      "restrictions": "unknown",
+      "url": "https://alhambralibrary.org/ebooks-media",
+      "date_read": "2027-01-01",
+      "quote": "Browse our Libby collection of eBooks, digital audiobooks, and digital magazines."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "PressReader",
+      "details": "Over 7,000 newspapers and magazines.",
+      "limits": "Unlimited access.",
+      "restrictions": "unknown",
+      "url": "https://alhambralibrary.org/ebooks-media",
+      "date_read": "2027-01-01",
+      "quote": "Get unlimited access to more than 7,000 of the world’s top newspapers and magazines as soon as they’re available on shelves."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Scholastic BookFLIX",
+      "details": "Early reading skills practice.",
+      "limits": "unknown",
+      "restrictions": "Pre-K through grade 3.",
+      "url": "https://alhambralibrary.org/ebooks-media",
+      "date_read": "2027-01-01",
+      "quote": "This engaging resource helps early readers develop and practice essential reading skills, introducing students to a world of exploration and knowledge."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "details": "Most materials without a pending reserve or hold.",
+      "limits": "Two renewals.",
+      "restrictions": "unknown",
+      "url": "https://alhambralibrary.org/borrowing-renewals",
+      "date_read": "2027-01-01",
+      "quote": "Most items with no pending reserves or holds may be renewed two times."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://alhambralibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://alhambralibrary.org/borrowing-renewals",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://alhambralibrary.org/parks-pass-program",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://alhambralibrary.org/hotspot-kit-checkout",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://alhambralibrary.org/chromebook-checkout",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://alhambralibrary.org/stargazing-kits",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://alhambralibrary.org/library-your-door",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://alhambralibrary.org/ebooks-media",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}

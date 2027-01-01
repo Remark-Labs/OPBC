@@ -381,3 +381,11 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AZ0124. The city’s replacement library, information and services pages returned only navigation and titles. Search snippets were not used as quotes. The district’s Globe branch page links to digital resources and the Northstar page names Globe. Used district services only. The city pages still need review.
 - AZ0128. The library explicitly links to the district, Northstar and LearningExpress. Used local evidence for on-site services and the district’s linked resources for shared digital benefits. Removed access links from the snapshot.
 - AZ0114. The current city page confirms a Cochise County address for a free card. The bike page lists both three and five days. Only one renewal is consistent. The Benson county program pages also name Sierra Vista. No form was submitted.
+
+## Worker 2, 2027-01-01, third batch
+
+- AK0126. The tribal village site returned an untrusted certificate twice. Deferred because the library’s own address is unresolved.
+- AK0127. The municipal library listing refused access after robots permitted it. Deferred as for AK0040.
+- CA0006, CA0007, CA0009 and CA0010. Deferred three inaccessible robots files and one browser challenge. None confirmed a robots prohibition or a site outage.
+- CA0017, CA0020 and CA0023. Deferred HTTP 403 responses for robots.txt as above.
+- Refreshed the third batch using the new service categories and event exclusions from main. Recalculated cumulative counts after coordinator revisions to earlier Alaska records.
