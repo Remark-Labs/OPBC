@@ -1,5 +1,18 @@
 # Decisions
 
+## 2027-01-01 · Later-day retries for new worker reports
+
+- Reconciled 12 new failures against the logs for
+  [Connecticut](workers/1.md), [Missouri](workers/3.md),
+  [Idaho](workers/5.md) and [Kentucky](workers/6.md). All were on
+  robots.txt. Nine Missouri connections timed out, Oakley's hostname
+  did not resolve, Floyd County had no route to the host and Hotchkiss
+  returned HTTP 500. The reports establish an initial day only.
+- Keep the 23 current outages provisional. January 2 UTC is the earliest
+  first retry and January 3 the earliest second retry. A cluster of
+  connection failures may be local to the collector. Recheck the official
+  host and robots rules before reading any recovered site.
+
 ## 2027-01-01 · South Dakota, Avon through Alcester
 
 - Matched 33 systems by town, local public service pages and the named
