@@ -1,19 +1,84 @@
 {
-  "status": "nothing_found",
+  "status": "done",
   "card": {
     "residents": "unknown",
     "non_residents": "unknown",
     "non_resident_fee": "unknown",
     "statewide": "unknown",
-    "reciprocal": "unknown",
+    "reciprocal": {
+      "details": "Contact or visit a participating Colorado Libraries Collaborate library to register for borrowing there.",
+      "quote": "CLC allows cardholders from any participating library to borrow from any other participating library in the state, but it is not a single physical or digital card that can be used at any member library. Because registration is not centralized, you will need to visit or contact the participating library that you wish to borrow from in order to obtain a card and access their resources.",
+      "url": "https://www.coloradovirtuallibrary.org/csl-news/colorado-libraries-collaborate-faqs/",
+      "date_read": "2027-01-01"
+    },
     "online_signup": "unknown"
   },
-  "perks": [],
+  "perks": [
+    {
+      "type": "other",
+      "name": "Colorado Libraries Collaborate",
+      "details": "Borrow directly from other participating Colorado libraries for free.",
+      "limits": "Resource availability varies by issuing library.",
+      "restrictions": "Cardholders of a member library must register separately with the lending library.",
+      "quote": "CLC allows cardholders from any participating library to borrow from any other participating library in the state, but it is not a single physical or digital card that can be used at any member library. Because registration is not centralized, you will need to visit or contact the participating library that you wish to borrow from in order to obtain a card and access their resources.",
+      "url": "https://www.coloradovirtuallibrary.org/csl-news/colorado-libraries-collaborate-faqs/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Julesburg Public Library, Julesburg",
+          "url": "https://www.coloradovirtuallibrary.org/resource-sharing/clc-member-libraries/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Colorado Libraries Collaborate (CLC) is Colorado’s reciprocal borrowing program. It provides FREE access to library resources for library users of all CLC member libraries.",
+          "url": "https://www.coloradovirtuallibrary.org/resource-sharing/clc/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "A: Yes. Colorado is a local control state and it is up to the individual library to determine which resources are available to CLC borrowers.",
+          "url": "https://www.coloradovirtuallibrary.org/csl-news/colorado-libraries-collaborate-faqs/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Colorado Libraries Collaborate returns",
+      "details": "Return items at a different participating library.",
+      "limits": "unknown",
+      "restrictions": "Colorado Libraries Collaborate participants.",
+      "quote": "Material may be returned at a different participating library. Items should be returned via the Colorado courier service unless the returning or owning library is not on the courier route.",
+      "url": "https://www.coloradovirtuallibrary.org/csl-news/colorado-libraries-collaborate-faqs/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Julesburg Public Library, Julesburg",
+          "url": "https://www.coloradovirtuallibrary.org/resource-sharing/clc-member-libraries/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
   "pages_read": [
     {
       "url": "https://www.townofjulesburg.com/page/julesburg-public-library",
       "date_read": "2027-01-01",
       "snapshot": null
+    },
+    {
+      "url": "https://www.coloradovirtuallibrary.org/resource-sharing/clc-member-libraries/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-co-clc-members.txt.gz"
+    },
+    {
+      "url": "https://www.coloradovirtuallibrary.org/csl-news/colorado-libraries-collaborate-faqs/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-co-faq.txt.gz"
+    },
+    {
+      "url": "https://www.coloradovirtuallibrary.org/resource-sharing/clc/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-co-clc.txt.gz"
     }
   ]
 }

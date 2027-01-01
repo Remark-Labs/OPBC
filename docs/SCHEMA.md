@@ -137,9 +137,19 @@ flags a title-only, navigation-only or otherwise incomplete read. Reference the
 local page in `url` and describe the gap in `details`. A `done` flag applies when
 an official partner explicitly names this library and documents a benefit but
 the local site still needs review. General statewide availability is insufficient.
-The flagged record remains outside read counts
-and condition 2 until a substantive review replaces the flag. Keep the original
+An open flag excludes the record from read counts and condition 2. Keep the original
 worker file so another worker does not accidentally duplicate the investigation.
+
+If an official program names the system and confirms a benefit, preserve
+that benefit under `done` even when the local library has no website.
+For these partner-only records, include `local_status` in the coordinator
+review when the local result is known. Use `blocked_by_robots` for an
+explicit exclusion or `nothing_found` for an incomplete visit. Both stay
+open. Use `no_website` only after independently confirming the missing
+local site with the directory and search evidence described above. This
+resolves the local website question while keeping it outside the read count.
+A partner listing alone never establishes that a local website is missing.
+Keep the source naming the library and the service terms with the perk.
 
 ## Common service boundaries
 

@@ -1,5 +1,5 @@
 {
-  "status": "no_website",
+  "status": "done",
   "card": {
     "residents": "unknown",
     "non_residents": "unknown",
@@ -8,6 +8,50 @@
     "reciprocal": "unknown",
     "online_signup": "unknown"
   },
-  "perks": [],
-  "pages_read": []
+  "perks": [
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Alaska Digital Library",
+      "details": "Free digital books and audiobooks from the Alaska Digital Library.",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "quote": "Previously known as Listen Alaska, the Alaska Digital Library (ADL) is a free service, provided by libraries around the state, that lets you borrow digital books and audiobooks from an online collection.",
+      "url": "https://www.nomealaska.org/1316/Alaska-Digital-Library",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.\nBegin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
+          "url": "https://adl.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Hyder Public Library",
+          "url": "https://adl.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Hyder Public Library",
+          "url": "https://www.aklib.net/partner-libraries-in-the-alaska-digital-library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://adl.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-ak-adl-members.txt.gz"
+    },
+    {
+      "url": "https://www.aklib.net/partner-libraries-in-the-alaska-digital-library/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-ak-members.txt.gz"
+    },
+    {
+      "url": "https://www.nomealaska.org/1316/Alaska-Digital-Library",
+      "date_read": "2027-01-01",
+      "snapshot": "ak-nome.txt.gz"
+    }
+  ]
 }
