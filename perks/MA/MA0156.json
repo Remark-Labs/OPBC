@@ -1,0 +1,599 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Present photo ID and current address proof at Circulation.",
+      "quote": "Present a photo ID and proof of your current address at the Circulation Desk. Massachusetts residency is required to get your library card and some services are restricted to Lincoln residents only such as Research Tools, Hoopla, and Kanopy.",
+      "url": "https://lincolnpl.org/cards/",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Out-of-state workers, students, property owners and temporary residents in Massachusetts may qualify with documentation. Temporary resident cards expire within six months.",
+      "quote": "Out-of State Residents that work in Massachusetts, are students in Massachusetts, own property in Massachusetts or are living temporarily in Massachusetts may be issued a MLN card. Out-of state residents must provide identification showing their home address. Property owners must provide ID such as a tax bill or utility bill for their Massachusetts property. Students must verify their status with school identification and provide their permanent home address.\nTemporary Residents must show proof of their current address. They must also show proof of a permanent home address. These cards expire within 6 months of issue.",
+      "url": "https://lincolnpl.org/cards/",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": "unknown",
+    "statewide": {
+      "details": "Massachusetts residency required for standard cards. Some resources restricted to Lincoln residents.",
+      "quote": "Present a photo ID and proof of your current address at the Circulation Desk. Massachusetts residency is required to get your library card and some services are restricted to Lincoln residents only such as Research Tools, Hoopla, and Kanopy.",
+      "url": "https://lincolnpl.org/cards/",
+      "date_read": "2027-01-01"
+    },
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Register from home for a temporary number valid up to six months. Show ID in person to obtain a permanent card.",
+      "quote": "Save time by filling out the registration form at home. You will be issued a temporary library card number that is good for up to 6 months. Within that period, stop by with valid identification to be given your permanent card.",
+      "url": "https://lincolnpl.org/cards/",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Card renewal",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Renew a five-year Minuteman card online or at checkout.",
+      "quote": "Minuteman Library cards are valid for five years. Renew your library card online HERE. All Library cards can be renewed easily at the checkout desk by verbally confirming your information. If you have moved, you are required to notify Library staff.",
+      "url": "https://lincolnpl.org/cards/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Youth cards",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Children through grade eight may apply with a parent or guardian. Grade six through age 17 may apply independently with photo ID and address proof.",
+      "quote": "Children birth through grade 8 may receive a card when accompanied by a parent or legal guardian.\nThe signature of a parent or guardian is not required for anyone from Grade 6 through age 17 years if the applicant can provide a photo ID and proof of address. Otherwise, the parent or legal guardian must provide proof of identification and address and sign the teen’s application. The teen must be present at the time the card is issued.",
+      "url": "https://lincolnpl.org/cards/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Account management",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Review loans, renew, manage requests and pay fines after hours.",
+      "quote": "You can see what you have checked out, renew your materials, manage requests, and pay fines even when the library is closed.",
+      "url": "https://lincolnpl.org/cards/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Replacement card",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Free with photo ID.",
+      "quote": "There is no charge to replace a lost or damaged library card. Bring a photo ID to any Circulation Desk to receive a replacement card.",
+      "url": "https://lincolnpl.org/cards/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Automatic renewal",
+      "limits": "Unexpired card, no holds and renewals remaining.",
+      "restrictions": "unknown",
+      "details": "Eligible items renew two days before the due date with a courtesy email.",
+      "quote": "Renewals: The Minuteman Library Network provides automatic renewals under the following conditions:\nno other holds were placed on the item,\nthe item has not reached its maximum allowed renewals, and\nyour card is not expired.\nItems will automatically renew two days before the due date if the items are eligible at that time. You will get a courtesy email of which items have automatically renewed and which are due soon.",
+      "url": "https://lincolnpl.org/borrow/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Minuteman returns",
+      "limits": "Certain items including Things must return to the owning library.",
+      "restrictions": "unknown",
+      "details": "Return materials across Minuteman libraries.",
+      "quote": "Returns: Lincoln Library materials may be returned to any Minuteman Library Network Member (MLN) and vice versa. Some items (such as Library of Things collection) must be returned to the owning library.",
+      "url": "https://lincolnpl.org/borrow/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free circulation",
+      "limits": "Excludes Things, museum passes and interlibrary loans.",
+      "restrictions": "unknown",
+      "details": "Eligible Lincoln checkouts have no late fees. Replacement charges after 42 days overdue are waived on return.",
+      "quote": "The Lincoln Public Library does not charge late fees on overdue materials with the following exceptions:\nLibrary of Things Collection (Fee: $1/day)\nMuseum Passes (Fee: $1/day)\nInterlibrary Loans (Fee varies)\nIn order for an item to be eligible for fine free status, it must be checked out here at the Lincoln Public Library. A bill for the full replacement cost will be automatically generated by the Minuteman Network if an item is not returned 42 days after the due date. Once the item has been returned, any replacement fees will be waived.",
+      "url": "https://lincolnpl.org/borrow/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access materials from beyond the Minuteman network under separate terms.",
+      "quote": "Interlibrary Loan Materials: Please see the Interlibrary Loan page for items outside of the Minuteman Library Network. These items have special circumstances and cannot be treated as regular Minuteman Library Network materials.",
+      "url": "https://lincolnpl.org/borrow/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "limits": "unknown",
+      "restrictions": "Lincoln residents.",
+      "details": "Borrow digital audiobooks.",
+      "quote": "Borrow digital video, music and audiobooks. Access thousands of titles and watch on your smartphone, tablet or computer.",
+      "url": "https://lincolnpl.org/books-more/ebooks-audiobooks/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Hoopla",
+          "url": "https://lincolnpl.org/books-more/ebooks-audiobooks/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Present a photo ID and proof of your current address at the Circulation Desk. Massachusetts residency is required to get your library card and some services are restricted to Lincoln residents only such as Research Tools, Hoopla, and Kanopy.",
+          "url": "https://lincolnpl.org/cards/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "limits": "unknown",
+      "restrictions": "Lincoln residents.",
+      "details": "Borrow digital video and music.",
+      "quote": "Borrow digital video, music and audiobooks. Access thousands of titles and watch on your smartphone, tablet or computer.",
+      "url": "https://lincolnpl.org/books-more/ebooks-audiobooks/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Hoopla",
+          "url": "https://lincolnpl.org/books-more/ebooks-audiobooks/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Present a photo ID and proof of your current address at the Circulation Desk. Massachusetts residency is required to get your library card and some services are restricted to Lincoln residents only such as Research Tools, Hoopla, and Kanopy.",
+          "url": "https://lincolnpl.org/cards/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Weston Woods",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Watch video versions of new titles and classics.",
+      "quote": "Enjoy high quality video versions of favorite new titles as well as time-tested classics!",
+      "url": "https://lincolnpl.org/books-more/ebooks-audiobooks/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Weston Woods",
+          "url": "https://lincolnpl.org/books-more/ebooks-audiobooks/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "BookFlix",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore interactive literacy content.",
+      "quote": "An interactive literacy resource that builds a love of reading and learning - online!",
+      "url": "https://lincolnpl.org/books-more/ebooks-audiobooks/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Bookflix",
+          "url": "https://lincolnpl.org/books-more/ebooks-audiobooks/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "limits": "unknown",
+      "restrictions": "Lincoln residents.",
+      "details": "Access Kanopy as a Lincoln resident.",
+      "quote": "Present a photo ID and proof of your current address at the Circulation Desk. Massachusetts residency is required to get your library card and some services are restricted to Lincoln residents only such as Research Tools, Hoopla, and Kanopy.",
+      "url": "https://lincolnpl.org/cards/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Kanopy\nAn on-demand streaming video service that offers thousands of award-winning documentaries, training films and theatrical releases across diverse subjects and ...",
+          "url": "https://lincolnpl.org/books-more/ebooks-audiobooks/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Davis Farmland",
+      "limits": "Two passes per card per week. $1 per day late fee.",
+      "restrictions": "Minuteman card in good standing.",
+      "details": "Book a returnable pass.",
+      "quote": "Passes may be booked by anyone with a Minuteman Library Network card in good standing. Limit two passes per library card per week.\nAn overdue fine of $1.00 per day will be charged for passes that are returned after their due date.",
+      "url": "https://lincolnpl.org/services/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Museum Passes: Returnable passes must be returned by the due date. Returnable passes include Davis Farmland, Garden in the Woods, Historic New England, Mass State Parks (DCR), Museum of Russian Icons, and New England Botanical Garden at Tower Hill.",
+          "url": "https://lincolnpl.org/borrow/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Garden in the Woods",
+      "limits": "Two passes per card per week. $1 per day late fee.",
+      "restrictions": "Minuteman card in good standing.",
+      "details": "Book a returnable pass.",
+      "quote": "Passes may be booked by anyone with a Minuteman Library Network card in good standing. Limit two passes per library card per week.\nAn overdue fine of $1.00 per day will be charged for passes that are returned after their due date.",
+      "url": "https://lincolnpl.org/services/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Museum Passes: Returnable passes must be returned by the due date. Returnable passes include Davis Farmland, Garden in the Woods, Historic New England, Mass State Parks (DCR), Museum of Russian Icons, and New England Botanical Garden at Tower Hill.",
+          "url": "https://lincolnpl.org/borrow/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Historic New England",
+      "limits": "Two passes per card per week. $1 per day late fee.",
+      "restrictions": "Minuteman card in good standing.",
+      "details": "Book a returnable pass.",
+      "quote": "Passes may be booked by anyone with a Minuteman Library Network card in good standing. Limit two passes per library card per week.\nAn overdue fine of $1.00 per day will be charged for passes that are returned after their due date.",
+      "url": "https://lincolnpl.org/services/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Museum Passes: Returnable passes must be returned by the due date. Returnable passes include Davis Farmland, Garden in the Woods, Historic New England, Mass State Parks (DCR), Museum of Russian Icons, and New England Botanical Garden at Tower Hill.",
+          "url": "https://lincolnpl.org/borrow/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "park_passes",
+      "name": "Mass State Parks (DCR)",
+      "limits": "Two passes per card per week. $1 per day late fee.",
+      "restrictions": "Minuteman card in good standing.",
+      "details": "Book a returnable pass.",
+      "quote": "Passes may be booked by anyone with a Minuteman Library Network card in good standing. Limit two passes per library card per week.\nAn overdue fine of $1.00 per day will be charged for passes that are returned after their due date.",
+      "url": "https://lincolnpl.org/services/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Museum Passes: Returnable passes must be returned by the due date. Returnable passes include Davis Farmland, Garden in the Woods, Historic New England, Mass State Parks (DCR), Museum of Russian Icons, and New England Botanical Garden at Tower Hill.",
+          "url": "https://lincolnpl.org/borrow/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Did you know the Library has passes for Massachusetts State Parks?\nAvailable for checkout with your library card! Questions? Call the Reference Desk at 781-259-8465.",
+          "url": "https://lincolnpl.org/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum of Russian Icons",
+      "limits": "Two passes per card per week. $1 per day late fee.",
+      "restrictions": "Minuteman card in good standing.",
+      "details": "Book a returnable pass.",
+      "quote": "Passes may be booked by anyone with a Minuteman Library Network card in good standing. Limit two passes per library card per week.\nAn overdue fine of $1.00 per day will be charged for passes that are returned after their due date.",
+      "url": "https://lincolnpl.org/services/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Museum Passes: Returnable passes must be returned by the due date. Returnable passes include Davis Farmland, Garden in the Woods, Historic New England, Mass State Parks (DCR), Museum of Russian Icons, and New England Botanical Garden at Tower Hill.",
+          "url": "https://lincolnpl.org/borrow/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "New England Botanical Garden at Tower Hill",
+      "limits": "Two passes per card per week. $1 per day late fee.",
+      "restrictions": "Minuteman card in good standing.",
+      "details": "Book a returnable pass.",
+      "quote": "Passes may be booked by anyone with a Minuteman Library Network card in good standing. Limit two passes per library card per week.\nAn overdue fine of $1.00 per day will be charged for passes that are returned after their due date.",
+      "url": "https://lincolnpl.org/services/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Museum Passes: Returnable passes must be returned by the due date. Returnable passes include Davis Farmland, Garden in the Woods, Historic New England, Mass State Parks (DCR), Museum of Russian Icons, and New England Botanical Garden at Tower Hill.",
+          "url": "https://lincolnpl.org/borrow/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Boston Herald Collection",
+      "limits": "unknown",
+      "restrictions": "Lincoln residents for Research Tools.",
+      "details": "Research Boston history from 1991 onward.",
+      "quote": "Research Boston history through the Boston Herald Collection with coverage from 1991 through current.",
+      "url": "https://lincolnpl.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Boston Herald Collection",
+          "url": "https://lincolnpl.org/books-more/research-tools/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Present a photo ID and proof of your current address at the Circulation Desk. Massachusetts residency is required to get your library card and some services are restricted to Lincoln residents only such as Research Tools, Hoopla, and Kanopy.",
+          "url": "https://lincolnpl.org/cards/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Criminal Justice Collection",
+      "limits": "unknown",
+      "restrictions": "Lincoln residents for Research Tools.",
+      "details": "Research criminal justice.",
+      "quote": "The Criminal Justice Collection database focuses on all aspects of the criminal justice field.",
+      "url": "https://lincolnpl.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Criminal Justice Collection",
+          "url": "https://lincolnpl.org/books-more/research-tools/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Present a photo ID and proof of your current address at the Circulation Desk. Massachusetts residency is required to get your library card and some services are restricted to Lincoln residents only such as Research Tools, Hoopla, and Kanopy.",
+          "url": "https://lincolnpl.org/cards/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Power Search",
+      "limits": "unknown",
+      "restrictions": "Lincoln residents for Research Tools.",
+      "details": "Search Gale resources together.",
+      "quote": "Search all Gale resources at once with PowerSearch.",
+      "url": "https://lincolnpl.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Gale Power Search",
+          "url": "https://lincolnpl.org/books-more/research-tools/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Present a photo ID and proof of your current address at the Circulation Desk. Massachusetts residency is required to get your library card and some services are restricted to Lincoln residents only such as Research Tools, Hoopla, and Kanopy.",
+          "url": "https://lincolnpl.org/cards/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Lincoln Obituary Index",
+      "limits": "unknown",
+      "restrictions": "Lincoln residents for Research Tools.",
+      "details": "Locate obituaries in the collection.",
+      "quote": "Search here for the location of obituaries in the library's collection.",
+      "url": "https://lincolnpl.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Lincoln Obituary Index",
+          "url": "https://lincolnpl.org/books-more/research-tools/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Present a photo ID and proof of your current address at the Circulation Desk. Massachusetts residency is required to get your library card and some services are restricted to Lincoln residents only such as Research Tools, Hoopla, and Kanopy.",
+          "url": "https://lincolnpl.org/cards/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Little Pim",
+      "limits": "unknown",
+      "restrictions": "Lincoln residents for Research Tools.",
+      "details": "Early language learning for ages zero to five.",
+      "quote": "Little Pim, brought to you by Mango Languages, is designed for ages 0-5 through Little Pim's Entertainment Immersion Method.",
+      "url": "https://lincolnpl.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Little Pim Languages",
+          "url": "https://lincolnpl.org/books-more/research-tools/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Present a photo ID and proof of your current address at the Circulation Desk. Massachusetts residency is required to get your library card and some services are restricted to Lincoln residents only such as Research Tools, Hoopla, and Kanopy.",
+          "url": "https://lincolnpl.org/cards/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "limits": "unknown",
+      "restrictions": "Lincoln residents for Research Tools.",
+      "details": "Learn a language.",
+      "quote": "Learn a new langage!",
+      "url": "https://lincolnpl.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Mango Languages",
+          "url": "https://lincolnpl.org/books-more/research-tools/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Present a photo ID and proof of your current address at the Circulation Desk. Massachusetts residency is required to get your library card and some services are restricted to Lincoln residents only such as Research Tools, Hoopla, and Kanopy.",
+          "url": "https://lincolnpl.org/cards/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages – ASL Inside",
+      "limits": "unknown",
+      "restrictions": "Lincoln residents for Research Tools.",
+      "details": "Learn American Sign Language.",
+      "quote": "Learn American Sign Language!",
+      "url": "https://lincolnpl.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Mango Languages – ASL Inside",
+          "url": "https://lincolnpl.org/books-more/research-tools/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Present a photo ID and proof of your current address at the Circulation Desk. Massachusetts residency is required to get your library card and some services are restricted to Lincoln residents only such as Research Tools, Hoopla, and Kanopy.",
+          "url": "https://lincolnpl.org/cards/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "limits": "unknown",
+      "restrictions": "Lincoln residents for Research Tools.",
+      "details": "Access NYTimes.com free.",
+      "quote": "Enjoy free access to NYTimes.com.",
+      "url": "https://lincolnpl.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "New York Times",
+          "url": "https://lincolnpl.org/books-more/research-tools/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Present a photo ID and proof of your current address at the Circulation Desk. Massachusetts residency is required to get your library card and some services are restricted to Lincoln residents only such as Research Tools, Hoopla, and Kanopy.",
+          "url": "https://lincolnpl.org/cards/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "New York Times Cooking",
+      "limits": "unknown",
+      "restrictions": "Lincoln residents for Research Tools.",
+      "details": "Use New York Times Cooking.",
+      "quote": "Enjoy access to The New York Times Cooking, courtesy of Lincoln Public Library.",
+      "url": "https://lincolnpl.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "New York Times Cooking",
+          "url": "https://lincolnpl.org/books-more/research-tools/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Present a photo ID and proof of your current address at the Circulation Desk. Massachusetts residency is required to get your library card and some services are restricted to Lincoln residents only such as Research Tools, Hoopla, and Kanopy.",
+          "url": "https://lincolnpl.org/cards/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Lincoln Squirrel",
+      "limits": "In-library use only.",
+      "restrictions": "Lincoln residents for Research Tools.",
+      "details": "Ask the reference librarian for in-library access.",
+      "quote": "2016-current IN LIBRARY USE ONLY. See Reference Librarian for access.",
+      "url": "https://lincolnpl.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Lincoln Squirrel",
+          "url": "https://lincolnpl.org/books-more/research-tools/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Present a photo ID and proof of your current address at the Circulation Desk. Massachusetts residency is required to get your library card and some services are restricted to Lincoln residents only such as Research Tools, Hoopla, and Kanopy.",
+          "url": "https://lincolnpl.org/cards/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Wall Street Journal",
+      "limits": "unknown",
+      "restrictions": "Lincoln residents for Research Tools.",
+      "details": "Search full text from 1984 onward.",
+      "quote": "Search or browse the full text of the Wall Street Journal from 1984-Present.",
+      "url": "https://lincolnpl.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Wall Street Journal, 1984-current.",
+          "url": "https://lincolnpl.org/books-more/research-tools/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Present a photo ID and proof of your current address at the Circulation Desk. Massachusetts residency is required to get your library card and some services are restricted to Lincoln residents only such as Research Tools, Hoopla, and Kanopy.",
+          "url": "https://lincolnpl.org/cards/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://lincolnpl.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://lincolnpl.org/cards/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://lincolnpl.org/kids-teens/library-of-things/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://lincolnpl.org/books-more/ebooks-audiobooks/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://lincolnpl.org/services/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://lincolnpl.org/books-more/research-tools/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://lincolnpl.org/services/museum-passes/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://lincolnpl.org/borrow/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}

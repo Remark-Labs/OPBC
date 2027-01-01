@@ -1,0 +1,808 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Present legal identification and address proof.",
+      "quote": "Any Massachusetts resident or Marion property owner may apply for a library card by presenting a legal form of identification and proof of address.",
+      "url": "https://elizabethtaberlibrary.org/policies/",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Out-of-state visitors need legal ID. Tabor students can show student ID. Twelve months, ten items at once. Other SAILS libraries may not accept visitor cards.",
+      "quote": "Visitor cards are limited to 10 simultaneous checkouts per card and are only valid for 12 months. A visitor card may not be valid at other SAILS Network Libraries\nOut-of-state visitors may apply for a visitor card using a legal form of identification.\nOut-of-state Tabor Academy students may apply for a visitor card with their student ID.\nChildren who wish to register for a visitor card are subject to the same application policy as listed above.",
+      "url": "https://elizabethtaberlibrary.org/policies/",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": "unknown",
+    "statewide": {
+      "details": "Massachusetts residents and Marion property owners may apply.",
+      "quote": "Any Massachusetts resident or Marion property owner may apply for a library card by presenting a legal form of identification and proof of address.",
+      "url": "https://elizabethtaberlibrary.org/policies/",
+      "date_read": "2027-01-01"
+    },
+    "reciprocal": {
+      "details": "Access materials across the SAILS network.",
+      "quote": "The Elizabeth Taber Library is a member of the SAILS Library Network, a group of over 60 libraries in southern Massachusetts linked by a common computer database, a “computerized card catalog”. Your library card gives you access to materials in any library in the network, as well as its online databases.",
+      "url": "https://elizabethtaberlibrary.org/policies/",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Youth cards",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Under 14 requires a parent or guardian signature and documentation. Youth over 14 can apply independently with ID and address evidence.",
+      "quote": "A parent or legal guardian must display their identification and proof of address and sign the application when registering a child under the age of 14 for a library card.\nYouth over the age of 14 may apply for a library card without a parent/guardian present. A student ID will be accepted as long as it is accompanied by a valid proof of address such as a piece of mail with name and address on it. If this cannot be provided, a parent/guardian may supply their identification and proof of address.",
+      "url": "https://elizabethtaberlibrary.org/policies/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "SAILS databases",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use online databases with a library card.",
+      "quote": "The Elizabeth Taber Library is a member of the SAILS Library Network, a group of over 60 libraries in southern Massachusetts linked by a common computer database, a “computerized card catalog”. Your library card gives you access to materials in any library in the network, as well as its online databases.",
+      "url": "https://elizabethtaberlibrary.org/policies/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Standard loans",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Books, magazines and recordings circulate for two weeks, renewing two weeks automatically without a waiting borrower.",
+      "quote": "Books, magazines and sound recordings and CDs:\nCheck out for 2 weeks\nHave no limit to the number which may be taken out\nWill be automatically renewed 2 more weeks if no one else is waiting for them\nMost materials, with the exception of museum passes and wifi hotspots, are free of overdue fines, however, patrons will be charged for lost or damaged materials\nIf fines reach $10.00, card use is blocked at all SAILS libraries and for digital services such as Libby.\nMay be returned to any SAILS library",
+      "url": "https://elizabethtaberlibrary.org/policies/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free borrowing",
+      "limits": "Excludes museum passes and hotspots. Fines of $10 block SAILS and digital use.",
+      "restrictions": "unknown",
+      "details": "No late fees for most materials. Lost and damaged materials remain chargeable.",
+      "quote": "Most materials, with the exception of museum passes and wifi hotspots, are free of overdue fines, however, patrons will be charged for lost or damaged materials\nIf fines reach $10.00, card use is blocked at all SAILS libraries and for digital services such as Libby.",
+      "url": "https://elizabethtaberlibrary.org/policies/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Reference copies",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Copy reference materials when their condition allows.",
+      "quote": "Reference materials cannot be checked out; they are for use in the library. Copies can be made for materials if the condition of the materials allows.",
+      "url": "https://elizabethtaberlibrary.org/policies/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "SAILS transfers",
+      "limits": "Excludes reference and noncirculating materials and some passes.",
+      "restrictions": "unknown",
+      "details": "Place holds for delivery to a convenient library.",
+      "quote": "You may reserve (place a “hold”) on items in the Sails network catalog and have them sent to the library most convenient for your pick up.\nYou may not place holds on reference or non-circulating materials, and some libraries’ museum passes.",
+      "url": "https://elizabethtaberlibrary.org/policies/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting room",
+      "limits": "Two requests per month. Up to 15 people without tables or 8–10 with tables.",
+      "restrictions": "unknown",
+      "details": "Reserve by phone up to a month ahead.",
+      "quote": "To request the use of a meeting room, please call ahead of time, 508-748-1252. The library will not accept emailed requests. Patrons must provide contact information in order to reserve a room in advance.\nLibrary use of the meeting room space will supersede reservations, in these cases those with reservations will be contacted in advance.\nRoom reservations will not be held past 15 minutes in the case of a “no call no show.”\nMeeting room space or space accommodation for a group meeting at the library cannot be guaranteed without a reservation in advance.\nPatrons using the meeting room space without a reservation will vacate the meeting room when necessary to accommodate those with reservations made in advance.\nRequests cannot be made for more than a month in advance, this is to ensure as wide a use of the limited space as possible for our community.\nRequests for meeting room spaces are limited to two requests a month, after which patrons may use the space on a first come first serve basis.\nThe library meeting room space can safely accommodate up to 15 people without tables, 8-10 people with library folding tables in use.",
+      "url": "https://elizabethtaberlibrary.org/policies/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Home delivery",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Get free book delivery through the Council on Aging and request reading suggestions.",
+      "quote": "The Elizabeth Taber Library has free book delivery for those who need it, courtesy of the Council on Aging! Call the library to inquire or register for this service. Let us know what titles you are looking for or request some recommendations based on your reading preferences. Call the library to sign up or to have any questions about this service answered! 508-748-1252",
+      "url": "https://elizabethtaberlibrary.org/home-delivery/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "Access ends 15 minutes before closing.",
+      "restrictions": "unknown",
+      "details": "Use four computers free with a SAILS card or guest pass.",
+      "quote": "The Library has four public computers that are available to use until 15 minutes before closing. Access is free with your SAILS library card or a guest pass. Sessions are limited to forty-five minutes, but extensions are available based on demand. The Library also has a dedicated catalog computer for patrons to utilize the online catalog.",
+      "url": "https://elizabethtaberlibrary.org/computers-printing-faxing-scanning/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Internet\nAvailable in one hour increments by signing in with your library card or guest pass. Parents are responsible for their children’s use of the Internet; please supervise them. Wireless internet access is also available.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Print from library computers for $0.25 per page.",
+      "quote": "Printing is available from Library computers. Printing is $.25 a page.",
+      "url": "https://elizabethtaberlibrary.org/computers-printing-faxing-scanning/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Copying",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Single- or double-sided copies in color or black and white cost $0.25 per page.",
+      "quote": "The Library’s copy machine offers single and double-sided copying in color and black and white. Copying is $.25 a page.",
+      "url": "https://elizabethtaberlibrary.org/computers-printing-faxing-scanning/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Scan to email or USB free.",
+      "quote": "Using the copy machine to scan to an email or USB drive is free of charge.",
+      "url": "https://elizabethtaberlibrary.org/computers-printing-faxing-scanning/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Staff send faxes for $1 per page and provide receipts.",
+      "quote": "Faxing is available for $1.00 per page. Library staff operate the fax machine and provide a receipt upon the completion of a fax.",
+      "url": "https://elizabethtaberlibrary.org/computers-printing-faxing-scanning/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Lamination",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Laminate sheets up to 8.5 by 11 inches for $1 per page.",
+      "quote": "The Library can laminate sheets that are 8.5×11 and smaller. Laminating services are available for $1.00 per page.",
+      "url": "https://elizabethtaberlibrary.org/computers-printing-faxing-scanning/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Learn languages free with a Marion card.",
+      "quote": "Mango Language\nClick here to access the leading language learning app for free with your Marion Library Card",
+      "url": "https://elizabethtaberlibrary.org/e-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Little Pim",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Language learning for children.",
+      "quote": "Little Pim: Language Learning for Kids\nLittle Pim is the leading language teaching method designed just for children.",
+      "url": "https://elizabethtaberlibrary.org/e-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow ebooks and audiobooks free.",
+      "quote": "Borrow eBooks, audiobooks, magazines, and more for free from your local library with Libby, the library reading app.",
+      "url": "https://elizabethtaberlibrary.org/e-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow magazines free.",
+      "quote": "Borrow eBooks, audiobooks, magazines, and more for free from your local library with Libby, the library reading app.",
+      "url": "https://elizabethtaberlibrary.org/e-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Creativebug",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Watch arts and crafts classes.",
+      "quote": "Creative Bug\nAccess art and craft video classes taught by experts!",
+      "url": "https://elizabethtaberlibrary.org/e-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Stream documentaries, films and television with a library card.",
+      "quote": "Kanopy\nStream documentaries, movies, and TV shows all by signing in with your library card.",
+      "url": "https://elizabethtaberlibrary.org/e-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "PebbleGo",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore animals and biographies for grades K–2.",
+      "quote": "PebbleGo\nAccess animals and biographies modules designed for grades K-2",
+      "url": "https://elizabethtaberlibrary.org/e-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Games",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow free with a library card.",
+      "quote": "Our Library of Things is full of games, tools, and activities from a wide range of subjects that you can check out for free with your library card!",
+      "url": "https://elizabethtaberlibrary.org/library-of-things/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Tools",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow free with a library card.",
+      "quote": "Our Library of Things is full of games, tools, and activities from a wide range of subjects that you can check out for free with your library card!",
+      "url": "https://elizabethtaberlibrary.org/library-of-things/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Activity sets",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow free with a library card.",
+      "quote": "Our Library of Things is full of games, tools, and activities from a wide range of subjects that you can check out for free with your library card!",
+      "url": "https://elizabethtaberlibrary.org/library-of-things/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Ultimaker 3",
+      "limits": "Equipment unavailable first and last half hour.",
+      "restrictions": "Card and waiver for equipment use. Guardian signs through age 16.",
+      "details": "Request PLA prints for $1 per hour, up to six hours.",
+      "quote": "Submit a request for a 3-D print on our Ultimaker 3 printer using PLA filament. Prints cost $1 per hour and are limited to six hours.",
+      "url": "https://elizabethtaberlibrary.org/makerspace/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Designated equipment, tools, and supplies in the Makerspace are available at no charge to community members with a valid library card, generally on a first come, first served basis. The quantity of materials used by an individual patron may be limited at the Library staff’s discretion and availability of materials.\nThe Library reserves the right to charge for excessive quantities of materials and for fabrication services such as laser cutting or 3d printing; these quantities will be determined at the sole discretion of Library Staff based on the cost and availability of materials.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Makerspace equipment and materials are not available for use within the first half-hour of Library operating hours and the last half-hour of Library operating hours.\nUSERS\nAll Makerspace users must sign the Library Makerspace Waive, Release of Liability and Terms of Use Agreement (“Waiver”) before any Makerspace tools equipment or resources may be used.\nFor Makerspace patrons aged 16 and under, a parent or legal guardian must sign the Waiver.\nUse of cutting and heat tools by patrons under the age of 16 must be supervised by an adult (excluding Library staff) who has signed a waiver and been certified in any equipment used.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Users are expected to read the makerspace policy and must sign a waiver before using the equipment. Certain machines require additional certification. Certification can be obtained by viewing certification videos link below and confirming with staff.",
+          "url": "https://elizabethtaberlibrary.org/makerspace/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "3Doodler Start",
+      "limits": "Equipment unavailable first and last half hour.",
+      "restrictions": "Card and waiver for equipment use. Guardian signs through age 16.",
+      "details": "Use a 3D pen in the library from age six.",
+      "quote": "Use filament to create 3D designs all at the touch of a button. We have 3doodler Start pens designed for use by ages 6+ for in-library use and check out. We also have 3doodler Flow pens for ages 14+ for in-library use and circulation. Some filament is provided.",
+      "url": "https://elizabethtaberlibrary.org/makerspace/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Designated equipment, tools, and supplies in the Makerspace are available at no charge to community members with a valid library card, generally on a first come, first served basis. The quantity of materials used by an individual patron may be limited at the Library staff’s discretion and availability of materials.\nThe Library reserves the right to charge for excessive quantities of materials and for fabrication services such as laser cutting or 3d printing; these quantities will be determined at the sole discretion of Library Staff based on the cost and availability of materials.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Makerspace equipment and materials are not available for use within the first half-hour of Library operating hours and the last half-hour of Library operating hours.\nUSERS\nAll Makerspace users must sign the Library Makerspace Waive, Release of Liability and Terms of Use Agreement (“Waiver”) before any Makerspace tools equipment or resources may be used.\nFor Makerspace patrons aged 16 and under, a parent or legal guardian must sign the Waiver.\nUse of cutting and heat tools by patrons under the age of 16 must be supervised by an adult (excluding Library staff) who has signed a waiver and been certified in any equipment used.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Users are expected to read the makerspace policy and must sign a waiver before using the equipment. Certain machines require additional certification. Certification can be obtained by viewing certification videos link below and confirming with staff.",
+          "url": "https://elizabethtaberlibrary.org/makerspace/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "3Doodler Start",
+      "limits": "Equipment unavailable first and last half hour.",
+      "restrictions": "Card and waiver for equipment use. Guardian signs through age 16.",
+      "details": "Borrow a 3D pen from age six.",
+      "quote": "Use filament to create 3D designs all at the touch of a button. We have 3doodler Start pens designed for use by ages 6+ for in-library use and check out. We also have 3doodler Flow pens for ages 14+ for in-library use and circulation. Some filament is provided.",
+      "url": "https://elizabethtaberlibrary.org/makerspace/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Designated equipment, tools, and supplies in the Makerspace are available at no charge to community members with a valid library card, generally on a first come, first served basis. The quantity of materials used by an individual patron may be limited at the Library staff’s discretion and availability of materials.\nThe Library reserves the right to charge for excessive quantities of materials and for fabrication services such as laser cutting or 3d printing; these quantities will be determined at the sole discretion of Library Staff based on the cost and availability of materials.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Makerspace equipment and materials are not available for use within the first half-hour of Library operating hours and the last half-hour of Library operating hours.\nUSERS\nAll Makerspace users must sign the Library Makerspace Waive, Release of Liability and Terms of Use Agreement (“Waiver”) before any Makerspace tools equipment or resources may be used.\nFor Makerspace patrons aged 16 and under, a parent or legal guardian must sign the Waiver.\nUse of cutting and heat tools by patrons under the age of 16 must be supervised by an adult (excluding Library staff) who has signed a waiver and been certified in any equipment used.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Users are expected to read the makerspace policy and must sign a waiver before using the equipment. Certain machines require additional certification. Certification can be obtained by viewing certification videos link below and confirming with staff.",
+          "url": "https://elizabethtaberlibrary.org/makerspace/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "3Doodler Flow",
+      "limits": "Equipment unavailable first and last half hour.",
+      "restrictions": "Card and waiver for equipment use. Guardian signs through age 16.",
+      "details": "Use a 3D pen in the library from age 14.",
+      "quote": "Use filament to create 3D designs all at the touch of a button. We have 3doodler Start pens designed for use by ages 6+ for in-library use and check out. We also have 3doodler Flow pens for ages 14+ for in-library use and circulation. Some filament is provided.",
+      "url": "https://elizabethtaberlibrary.org/makerspace/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Designated equipment, tools, and supplies in the Makerspace are available at no charge to community members with a valid library card, generally on a first come, first served basis. The quantity of materials used by an individual patron may be limited at the Library staff’s discretion and availability of materials.\nThe Library reserves the right to charge for excessive quantities of materials and for fabrication services such as laser cutting or 3d printing; these quantities will be determined at the sole discretion of Library Staff based on the cost and availability of materials.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Makerspace equipment and materials are not available for use within the first half-hour of Library operating hours and the last half-hour of Library operating hours.\nUSERS\nAll Makerspace users must sign the Library Makerspace Waive, Release of Liability and Terms of Use Agreement (“Waiver”) before any Makerspace tools equipment or resources may be used.\nFor Makerspace patrons aged 16 and under, a parent or legal guardian must sign the Waiver.\nUse of cutting and heat tools by patrons under the age of 16 must be supervised by an adult (excluding Library staff) who has signed a waiver and been certified in any equipment used.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Users are expected to read the makerspace policy and must sign a waiver before using the equipment. Certain machines require additional certification. Certification can be obtained by viewing certification videos link below and confirming with staff.",
+          "url": "https://elizabethtaberlibrary.org/makerspace/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "3Doodler Flow",
+      "limits": "Equipment unavailable first and last half hour.",
+      "restrictions": "Card and waiver for equipment use. Guardian signs through age 16.",
+      "details": "Borrow a 3D pen from age 14.",
+      "quote": "Use filament to create 3D designs all at the touch of a button. We have 3doodler Start pens designed for use by ages 6+ for in-library use and check out. We also have 3doodler Flow pens for ages 14+ for in-library use and circulation. Some filament is provided.",
+      "url": "https://elizabethtaberlibrary.org/makerspace/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Designated equipment, tools, and supplies in the Makerspace are available at no charge to community members with a valid library card, generally on a first come, first served basis. The quantity of materials used by an individual patron may be limited at the Library staff’s discretion and availability of materials.\nThe Library reserves the right to charge for excessive quantities of materials and for fabrication services such as laser cutting or 3d printing; these quantities will be determined at the sole discretion of Library Staff based on the cost and availability of materials.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Makerspace equipment and materials are not available for use within the first half-hour of Library operating hours and the last half-hour of Library operating hours.\nUSERS\nAll Makerspace users must sign the Library Makerspace Waive, Release of Liability and Terms of Use Agreement (“Waiver”) before any Makerspace tools equipment or resources may be used.\nFor Makerspace patrons aged 16 and under, a parent or legal guardian must sign the Waiver.\nUse of cutting and heat tools by patrons under the age of 16 must be supervised by an adult (excluding Library staff) who has signed a waiver and been certified in any equipment used.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Users are expected to read the makerspace policy and must sign a waiver before using the equipment. Certain machines require additional certification. Certification can be obtained by viewing certification videos link below and confirming with staff.",
+          "url": "https://elizabethtaberlibrary.org/makerspace/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Button machine",
+      "limits": "Equipment unavailable first and last half hour.",
+      "restrictions": "Card and waiver for equipment use. Guardian signs through age 16.",
+      "details": "Make 1.5-inch buttons for the supply cost. Bulk pricing varies.",
+      "quote": "Make 1.5 inch buttons with our all metal button machine. Use the button maker at the Library for only the cost of button supplies. For mass quantity button production contact the library regarding pricing.",
+      "url": "https://elizabethtaberlibrary.org/makerspace/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Designated equipment, tools, and supplies in the Makerspace are available at no charge to community members with a valid library card, generally on a first come, first served basis. The quantity of materials used by an individual patron may be limited at the Library staff’s discretion and availability of materials.\nThe Library reserves the right to charge for excessive quantities of materials and for fabrication services such as laser cutting or 3d printing; these quantities will be determined at the sole discretion of Library Staff based on the cost and availability of materials.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Makerspace equipment and materials are not available for use within the first half-hour of Library operating hours and the last half-hour of Library operating hours.\nUSERS\nAll Makerspace users must sign the Library Makerspace Waive, Release of Liability and Terms of Use Agreement (“Waiver”) before any Makerspace tools equipment or resources may be used.\nFor Makerspace patrons aged 16 and under, a parent or legal guardian must sign the Waiver.\nUse of cutting and heat tools by patrons under the age of 16 must be supervised by an adult (excluding Library staff) who has signed a waiver and been certified in any equipment used.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Users are expected to read the makerspace policy and must sign a waiver before using the equipment. Certain machines require additional certification. Certification can be obtained by viewing certification videos link below and confirming with staff.",
+          "url": "https://elizabethtaberlibrary.org/makerspace/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Cover One",
+      "limits": "Equipment unavailable first and last half hour.",
+      "restrictions": "Card and waiver for equipment use. Guardian signs through age 16.",
+      "details": "Ask about pricing for book binding and repair.",
+      "quote": "COVER ONE MACHINE\nBook repair and book binding made easy! Contact the library for pricing regarding book binding and book repair projects.",
+      "url": "https://elizabethtaberlibrary.org/makerspace/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Designated equipment, tools, and supplies in the Makerspace are available at no charge to community members with a valid library card, generally on a first come, first served basis. The quantity of materials used by an individual patron may be limited at the Library staff’s discretion and availability of materials.\nThe Library reserves the right to charge for excessive quantities of materials and for fabrication services such as laser cutting or 3d printing; these quantities will be determined at the sole discretion of Library Staff based on the cost and availability of materials.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Makerspace equipment and materials are not available for use within the first half-hour of Library operating hours and the last half-hour of Library operating hours.\nUSERS\nAll Makerspace users must sign the Library Makerspace Waive, Release of Liability and Terms of Use Agreement (“Waiver”) before any Makerspace tools equipment or resources may be used.\nFor Makerspace patrons aged 16 and under, a parent or legal guardian must sign the Waiver.\nUse of cutting and heat tools by patrons under the age of 16 must be supervised by an adult (excluding Library staff) who has signed a waiver and been certified in any equipment used.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Users are expected to read the makerspace policy and must sign a waiver before using the equipment. Certain machines require additional certification. Certification can be obtained by viewing certification videos link below and confirming with staff.",
+          "url": "https://elizabethtaberlibrary.org/makerspace/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Cricut Maker 4",
+      "limits": "Equipment unavailable first and last half hour.",
+      "restrictions": "Card and waiver for equipment use. Guardian signs through age 16. Certification required.",
+      "details": "Cut designs on site with library or personal materials.",
+      "quote": "The Cricut Maker 4\nIs available for in library use and can cut on a 12×12 surface with a cutting mat or larger using Cricut smart materials. We have a limited selection of paper, cardstock, permanent vinyl, and heat transfer vinyl to use with this machine. You may also bring your own materials. We have a knife blade, scoring tool, pens, and a rotary blade to use with this machine. Use of this machine requires certification.",
+      "url": "https://elizabethtaberlibrary.org/makerspace/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Designated equipment, tools, and supplies in the Makerspace are available at no charge to community members with a valid library card, generally on a first come, first served basis. The quantity of materials used by an individual patron may be limited at the Library staff’s discretion and availability of materials.\nThe Library reserves the right to charge for excessive quantities of materials and for fabrication services such as laser cutting or 3d printing; these quantities will be determined at the sole discretion of Library Staff based on the cost and availability of materials.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Makerspace equipment and materials are not available for use within the first half-hour of Library operating hours and the last half-hour of Library operating hours.\nUSERS\nAll Makerspace users must sign the Library Makerspace Waive, Release of Liability and Terms of Use Agreement (“Waiver”) before any Makerspace tools equipment or resources may be used.\nFor Makerspace patrons aged 16 and under, a parent or legal guardian must sign the Waiver.\nUse of cutting and heat tools by patrons under the age of 16 must be supervised by an adult (excluding Library staff) who has signed a waiver and been certified in any equipment used.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Users are expected to read the makerspace policy and must sign a waiver before using the equipment. Certain machines require additional certification. Certification can be obtained by viewing certification videos link below and confirming with staff.",
+          "url": "https://elizabethtaberlibrary.org/makerspace/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Cricut Joy",
+      "limits": "Equipment unavailable first and last half hour.",
+      "restrictions": "Card and waiver for equipment use. Guardian signs through age 16.",
+      "details": "Borrow the cutter and accessories for two weeks. Return to the front desk.",
+      "quote": "The Cricut Joy\nCirculates for 2 weeks and includes a 5×12 cutting mat, a card mat, and cricut tools all in a handy carrying case. The Cricut Joy can be checked out for two weeks must be returned to the front desk of the library.",
+      "url": "https://elizabethtaberlibrary.org/makerspace/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Designated equipment, tools, and supplies in the Makerspace are available at no charge to community members with a valid library card, generally on a first come, first served basis. The quantity of materials used by an individual patron may be limited at the Library staff’s discretion and availability of materials.\nThe Library reserves the right to charge for excessive quantities of materials and for fabrication services such as laser cutting or 3d printing; these quantities will be determined at the sole discretion of Library Staff based on the cost and availability of materials.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Makerspace equipment and materials are not available for use within the first half-hour of Library operating hours and the last half-hour of Library operating hours.\nUSERS\nAll Makerspace users must sign the Library Makerspace Waive, Release of Liability and Terms of Use Agreement (“Waiver”) before any Makerspace tools equipment or resources may be used.\nFor Makerspace patrons aged 16 and under, a parent or legal guardian must sign the Waiver.\nUse of cutting and heat tools by patrons under the age of 16 must be supervised by an adult (excluding Library staff) who has signed a waiver and been certified in any equipment used.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Users are expected to read the makerspace policy and must sign a waiver before using the equipment. Certain machines require additional certification. Certification can be obtained by viewing certification videos link below and confirming with staff.",
+          "url": "https://elizabethtaberlibrary.org/makerspace/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Cricut Easy Press",
+      "limits": "Equipment unavailable first and last half hour.",
+      "restrictions": "Card and waiver for equipment use. Guardian signs through age 16. Certification required.",
+      "details": "Create heat-transfer designs on a nine-inch square surface.",
+      "quote": "Cricut Easy Press\nHeats and presses a 9×9 in square surface. Use heat transfer vinyl or sublimation products to create t-shirts, coasters, and more. Use of this machine requires certification.",
+      "url": "https://elizabethtaberlibrary.org/makerspace/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Designated equipment, tools, and supplies in the Makerspace are available at no charge to community members with a valid library card, generally on a first come, first served basis. The quantity of materials used by an individual patron may be limited at the Library staff’s discretion and availability of materials.\nThe Library reserves the right to charge for excessive quantities of materials and for fabrication services such as laser cutting or 3d printing; these quantities will be determined at the sole discretion of Library Staff based on the cost and availability of materials.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Makerspace equipment and materials are not available for use within the first half-hour of Library operating hours and the last half-hour of Library operating hours.\nUSERS\nAll Makerspace users must sign the Library Makerspace Waive, Release of Liability and Terms of Use Agreement (“Waiver”) before any Makerspace tools equipment or resources may be used.\nFor Makerspace patrons aged 16 and under, a parent or legal guardian must sign the Waiver.\nUse of cutting and heat tools by patrons under the age of 16 must be supervised by an adult (excluding Library staff) who has signed a waiver and been certified in any equipment used.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Users are expected to read the makerspace policy and must sign a waiver before using the equipment. Certain machines require additional certification. Certification can be obtained by viewing certification videos link below and confirming with staff.",
+          "url": "https://elizabethtaberlibrary.org/makerspace/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Cricut Mug Press",
+      "limits": "Equipment unavailable first and last half hour.",
+      "restrictions": "Card and waiver for equipment use. Guardian signs through age 16. Certification required.",
+      "details": "Customize coated 10, 12 or 15 oz mugs.",
+      "quote": "Cricut Mug Press\nCan be used to create custom sublimation mugs. You must have 10, 12, or 15 oz mugs treated with a sublimation coating. Use of this machine requires certification.",
+      "url": "https://elizabethtaberlibrary.org/makerspace/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Designated equipment, tools, and supplies in the Makerspace are available at no charge to community members with a valid library card, generally on a first come, first served basis. The quantity of materials used by an individual patron may be limited at the Library staff’s discretion and availability of materials.\nThe Library reserves the right to charge for excessive quantities of materials and for fabrication services such as laser cutting or 3d printing; these quantities will be determined at the sole discretion of Library Staff based on the cost and availability of materials.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Makerspace equipment and materials are not available for use within the first half-hour of Library operating hours and the last half-hour of Library operating hours.\nUSERS\nAll Makerspace users must sign the Library Makerspace Waive, Release of Liability and Terms of Use Agreement (“Waiver”) before any Makerspace tools equipment or resources may be used.\nFor Makerspace patrons aged 16 and under, a parent or legal guardian must sign the Waiver.\nUse of cutting and heat tools by patrons under the age of 16 must be supervised by an adult (excluding Library staff) who has signed a waiver and been certified in any equipment used.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Users are expected to read the makerspace policy and must sign a waiver before using the equipment. Certain machines require additional certification. Certification can be obtained by viewing certification videos link below and confirming with staff.",
+          "url": "https://elizabethtaberlibrary.org/makerspace/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Cricut Hat Press",
+      "limits": "Equipment unavailable first and last half hour.",
+      "restrictions": "Card and waiver for equipment use. Guardian signs through age 16. Certification required.",
+      "details": "Customize hats with vinyl or sublimation.",
+      "quote": "Cricut Hat Press\nMake custom hats with vinyl or sublimation. This press includes a hat form to help keep the shape of the hat. Use of this machine requires certification.",
+      "url": "https://elizabethtaberlibrary.org/makerspace/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Designated equipment, tools, and supplies in the Makerspace are available at no charge to community members with a valid library card, generally on a first come, first served basis. The quantity of materials used by an individual patron may be limited at the Library staff’s discretion and availability of materials.\nThe Library reserves the right to charge for excessive quantities of materials and for fabrication services such as laser cutting or 3d printing; these quantities will be determined at the sole discretion of Library Staff based on the cost and availability of materials.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Makerspace equipment and materials are not available for use within the first half-hour of Library operating hours and the last half-hour of Library operating hours.\nUSERS\nAll Makerspace users must sign the Library Makerspace Waive, Release of Liability and Terms of Use Agreement (“Waiver”) before any Makerspace tools equipment or resources may be used.\nFor Makerspace patrons aged 16 and under, a parent or legal guardian must sign the Waiver.\nUse of cutting and heat tools by patrons under the age of 16 must be supervised by an adult (excluding Library staff) who has signed a waiver and been certified in any equipment used.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Users are expected to read the makerspace policy and must sign a waiver before using the equipment. Certain machines require additional certification. Certification can be obtained by viewing certification videos link below and confirming with staff.",
+          "url": "https://elizabethtaberlibrary.org/makerspace/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Cuttlebug",
+      "limits": "Equipment unavailable first and last half hour.",
+      "restrictions": "Card and waiver for equipment use. Guardian signs through age 16.",
+      "details": "Use the embosser and die cutter on site.",
+      "quote": "Interested in cutting, but don’t want to learn the software to use the Cricut? Our Cuttlebug Embosser and Die cut machine is perfect for small size cuts of limited designs. This tool is available for in-library use.",
+      "url": "https://elizabethtaberlibrary.org/makerspace/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Designated equipment, tools, and supplies in the Makerspace are available at no charge to community members with a valid library card, generally on a first come, first served basis. The quantity of materials used by an individual patron may be limited at the Library staff’s discretion and availability of materials.\nThe Library reserves the right to charge for excessive quantities of materials and for fabrication services such as laser cutting or 3d printing; these quantities will be determined at the sole discretion of Library Staff based on the cost and availability of materials.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Makerspace equipment and materials are not available for use within the first half-hour of Library operating hours and the last half-hour of Library operating hours.\nUSERS\nAll Makerspace users must sign the Library Makerspace Waive, Release of Liability and Terms of Use Agreement (“Waiver”) before any Makerspace tools equipment or resources may be used.\nFor Makerspace patrons aged 16 and under, a parent or legal guardian must sign the Waiver.\nUse of cutting and heat tools by patrons under the age of 16 must be supervised by an adult (excluding Library staff) who has signed a waiver and been certified in any equipment used.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Users are expected to read the makerspace policy and must sign a waiver before using the equipment. Certain machines require additional certification. Certification can be obtained by viewing certification videos link below and confirming with staff.",
+          "url": "https://elizabethtaberlibrary.org/makerspace/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Brother PE900",
+      "limits": "Equipment unavailable first and last half hour.",
+      "restrictions": "Card and waiver for equipment use. Guardian signs through age 16. Certification required.",
+      "details": "Embroider a 5 by 7 area in the library.",
+      "quote": "Our Brother PE900 Embroidery Machine can embroider a 5×7 area and features 193 built in designs including 13 fonts, plus the option to upload and use your own embroidery design files wirelessly or via USB. This machine is available for in-library use. Use of this machine requires certification.",
+      "url": "https://elizabethtaberlibrary.org/makerspace/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Designated equipment, tools, and supplies in the Makerspace are available at no charge to community members with a valid library card, generally on a first come, first served basis. The quantity of materials used by an individual patron may be limited at the Library staff’s discretion and availability of materials.\nThe Library reserves the right to charge for excessive quantities of materials and for fabrication services such as laser cutting or 3d printing; these quantities will be determined at the sole discretion of Library Staff based on the cost and availability of materials.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Makerspace equipment and materials are not available for use within the first half-hour of Library operating hours and the last half-hour of Library operating hours.\nUSERS\nAll Makerspace users must sign the Library Makerspace Waive, Release of Liability and Terms of Use Agreement (“Waiver”) before any Makerspace tools equipment or resources may be used.\nFor Makerspace patrons aged 16 and under, a parent or legal guardian must sign the Waiver.\nUse of cutting and heat tools by patrons under the age of 16 must be supervised by an adult (excluding Library staff) who has signed a waiver and been certified in any equipment used.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Users are expected to read the makerspace policy and must sign a waiver before using the equipment. Certain machines require additional certification. Certification can be obtained by viewing certification videos link below and confirming with staff.",
+          "url": "https://elizabethtaberlibrary.org/makerspace/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Glowforge Aura",
+      "limits": "Equipment unavailable first and last half hour.",
+      "restrictions": "Card and waiver for equipment use. Guardian signs through age 16.",
+      "details": "Request fabrication at $0.25 per square inch. Three-hour limit.",
+      "quote": "Our Glowforge Aura craft laser equipped with a 10w diode laser. Cut and engrave acrylic, plywood, hardwood, leather, and more. This machine is for fabrication purposes only. Submit a laser cutting request and pay only the cost of the material (25 cents per square inch). Limited to 3 total hours cutting and engraving time.",
+      "url": "https://elizabethtaberlibrary.org/makerspace/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Designated equipment, tools, and supplies in the Makerspace are available at no charge to community members with a valid library card, generally on a first come, first served basis. The quantity of materials used by an individual patron may be limited at the Library staff’s discretion and availability of materials.\nThe Library reserves the right to charge for excessive quantities of materials and for fabrication services such as laser cutting or 3d printing; these quantities will be determined at the sole discretion of Library Staff based on the cost and availability of materials.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Makerspace equipment and materials are not available for use within the first half-hour of Library operating hours and the last half-hour of Library operating hours.\nUSERS\nAll Makerspace users must sign the Library Makerspace Waive, Release of Liability and Terms of Use Agreement (“Waiver”) before any Makerspace tools equipment or resources may be used.\nFor Makerspace patrons aged 16 and under, a parent or legal guardian must sign the Waiver.\nUse of cutting and heat tools by patrons under the age of 16 must be supervised by an adult (excluding Library staff) who has signed a waiver and been certified in any equipment used.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Users are expected to read the makerspace policy and must sign a waiver before using the equipment. Certain machines require additional certification. Certification can be obtained by viewing certification videos link below and confirming with staff.",
+          "url": "https://elizabethtaberlibrary.org/makerspace/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Brother GX37",
+      "limits": "Equipment unavailable first and last half hour.",
+      "restrictions": "Card and waiver for equipment use. Guardian signs through age 16. Certification required.",
+      "details": "Use a sewing machine on site.",
+      "quote": "We have two Brother GX37 sewing machines. One for circulation and one for in-library use. Our circulating sewing machines include (contents) and can be borrowed for a period of (2 weeks). The sewing machine must be returned to the front desk of the library. Use of this machine requires certification.",
+      "url": "https://elizabethtaberlibrary.org/makerspace/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Designated equipment, tools, and supplies in the Makerspace are available at no charge to community members with a valid library card, generally on a first come, first served basis. The quantity of materials used by an individual patron may be limited at the Library staff’s discretion and availability of materials.\nThe Library reserves the right to charge for excessive quantities of materials and for fabrication services such as laser cutting or 3d printing; these quantities will be determined at the sole discretion of Library Staff based on the cost and availability of materials.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Makerspace equipment and materials are not available for use within the first half-hour of Library operating hours and the last half-hour of Library operating hours.\nUSERS\nAll Makerspace users must sign the Library Makerspace Waive, Release of Liability and Terms of Use Agreement (“Waiver”) before any Makerspace tools equipment or resources may be used.\nFor Makerspace patrons aged 16 and under, a parent or legal guardian must sign the Waiver.\nUse of cutting and heat tools by patrons under the age of 16 must be supervised by an adult (excluding Library staff) who has signed a waiver and been certified in any equipment used.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Users are expected to read the makerspace policy and must sign a waiver before using the equipment. Certain machines require additional certification. Certification can be obtained by viewing certification videos link below and confirming with staff.",
+          "url": "https://elizabethtaberlibrary.org/makerspace/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Brother GX37",
+      "limits": "Equipment unavailable first and last half hour.",
+      "restrictions": "Card and waiver for equipment use. Guardian signs through age 16. Certification required.",
+      "details": "Borrow for two weeks and return at the front desk.",
+      "quote": "We have two Brother GX37 sewing machines. One for circulation and one for in-library use. Our circulating sewing machines include (contents) and can be borrowed for a period of (2 weeks). The sewing machine must be returned to the front desk of the library. Use of this machine requires certification.",
+      "url": "https://elizabethtaberlibrary.org/makerspace/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Designated equipment, tools, and supplies in the Makerspace are available at no charge to community members with a valid library card, generally on a first come, first served basis. The quantity of materials used by an individual patron may be limited at the Library staff’s discretion and availability of materials.\nThe Library reserves the right to charge for excessive quantities of materials and for fabrication services such as laser cutting or 3d printing; these quantities will be determined at the sole discretion of Library Staff based on the cost and availability of materials.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Makerspace equipment and materials are not available for use within the first half-hour of Library operating hours and the last half-hour of Library operating hours.\nUSERS\nAll Makerspace users must sign the Library Makerspace Waive, Release of Liability and Terms of Use Agreement (“Waiver”) before any Makerspace tools equipment or resources may be used.\nFor Makerspace patrons aged 16 and under, a parent or legal guardian must sign the Waiver.\nUse of cutting and heat tools by patrons under the age of 16 must be supervised by an adult (excluding Library staff) who has signed a waiver and been certified in any equipment used.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Users are expected to read the makerspace policy and must sign a waiver before using the equipment. Certain machines require additional certification. Certification can be obtained by viewing certification videos link below and confirming with staff.",
+          "url": "https://elizabethtaberlibrary.org/makerspace/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Supply pantry",
+      "limits": "Equipment unavailable first and last half hour.",
+      "restrictions": "Card and waiver for equipment use. Guardian signs through age 16.",
+      "details": "Use craft supplies free in reasonable quantities during open maker hours.",
+      "quote": "In addition to our makerspace tools, we have a variety of maker supplies including but not limited to knitting needles, crochet hooks, yarn, hot glue guns, popsicle sticks, jewelry and beading supplies, air dry clay, paint, paintbrushes, origami paper, construction paper, Exacto knives, paper punches, and so much more! Patrons can use these supplies at reasonable levels with no charge during open maker hours. Staff reserve the right to determine if supply use exceeds acceptable limits.",
+      "url": "https://elizabethtaberlibrary.org/makerspace/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Designated equipment, tools, and supplies in the Makerspace are available at no charge to community members with a valid library card, generally on a first come, first served basis. The quantity of materials used by an individual patron may be limited at the Library staff’s discretion and availability of materials.\nThe Library reserves the right to charge for excessive quantities of materials and for fabrication services such as laser cutting or 3d printing; these quantities will be determined at the sole discretion of Library Staff based on the cost and availability of materials.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Makerspace equipment and materials are not available for use within the first half-hour of Library operating hours and the last half-hour of Library operating hours.\nUSERS\nAll Makerspace users must sign the Library Makerspace Waive, Release of Liability and Terms of Use Agreement (“Waiver”) before any Makerspace tools equipment or resources may be used.\nFor Makerspace patrons aged 16 and under, a parent or legal guardian must sign the Waiver.\nUse of cutting and heat tools by patrons under the age of 16 must be supervised by an adult (excluding Library staff) who has signed a waiver and been certified in any equipment used.",
+          "url": "https://elizabethtaberlibrary.org/policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Users are expected to read the makerspace policy and must sign a waiver before using the equipment. Certain machines require additional certification. Certification can be obtained by viewing certification videos link below and confirming with staff.",
+          "url": "https://elizabethtaberlibrary.org/makerspace/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://elizabethtaberlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://elizabethtaberlibrary.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://elizabethtaberlibrary.org/e-resources",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://elizabethtaberlibrary.org/computers-printing-faxing-scanning/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://elizabethtaberlibrary.org/policies/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://elizabethtaberlibrary.org/e-resources/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://elizabethtaberlibrary.org/makerspace/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://elizabethtaberlibrary.org/home-delivery/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}

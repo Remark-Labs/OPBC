@@ -2313,6 +2313,29 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-01 · Worker 5 · Batch 22
+
+- MA0137 uses the FAQ’s starred local restrictions for three passes. Left online card enrollment unknown because the eCard link alone does not establish eligibility.
+- MA0140 had two connection resets before any HTTP response. MA0142 retains the former site’s move notice in pages_read and records the current host’s robots denial.
+- MA0155 retains material searches and free media access. Omitted internet, Gale and copying because the list lacks a complete sentence.
+- MA0141 excludes a museum pass heading with no descriptive sentence. Kept digital platform loan terms separate from the general circulation period.
+- MA0143 pairs listed kits with the explicit checkout sentence and one-week lending policy. The JFK Museum discount requires a card but no advance coupon. Omitted database entries with only a title and card requirement.
+- MA0156 retains out-of-state exceptions alongside the normal residency rule. Used the return policy to identify named passes. Skipped cut-off listings without a supporting sentence.
+- MA0158 applies the explicit out-of-state biennial fee and documented waiver rules separately from the general no-charge statement. Distinguished Boston eCard benefits from Storrs card access.
+- MA0159 omits resources explicitly discontinued after funding cuts. Full-use cards are required for museum passes. The two fax services have distinct pricing and limits.
+- MA0157 confirms an online consortium option for Massachusetts residents. The hometown library wording did not establish how an existing card would be accepted, so reciprocal terms remain unknown.
+- MA0162 does not normalize the ambiguous “.15 cents” printing rate to a dollar amount. Database page did not identify individual resources in its visible text.
+- MA0163 omits conflicting Reading Room computer counts and unrelated advertising in navigation. Kept the long-term Chromebook program separate from standard loans. Reciprocal borrowing has explicit decertification exceptions.
+- MA0168 cites both computer policies because sessions are listed as 45 minutes and one hour. No duration asserted. The age-14 card rule is unclear. Counted both e-resource URL variants toward eight pages, citing the content only once.
+- MA0164 records the JFK walk-up discount separately from reserved museum passes. The research index offered names and access links without service sentences.
+- MA0161 requires Friends membership for museum reservations. Used the detailed borrowing policy for the video game renewal exception. The Ask a Librarian link returned 404.
+- MA0170 omits children’s room loans during the posted rain-damage closure. Did not assert a fixed term where the Things page and borrowing table differ. Standardized Cape Cod Times using the provider description.
+- MA0165 omits contradictory DVD renewal terms. The Things inventory is paired with the policy specifying loan periods. Kept laptops under on-site computer access because the policy explicitly describes in-library use.
+- MA0171 restricts the quoted $5 annual nonresident rate to the specified young adults. No adult amount inferred. Museum checkout limits come from circulation policy. The pass page showed no venue information.
+- MA0172 leaves card terms unknown because the application link alone is insufficient. Excluded fax prices without a supporting service sentence.
+- MA0173 describes Boston Public Library eCards separately. Excluded benefits requiring that other card.
+- MA0174 offers a museum pass navigation link without an explanatory sentence on the pass page. Used the dedicated Globe article because the database listing repeats New York Times text under the Globe heading.
+
 ## 2027-01-01 · Worker 5 · Batch 21
 
 - MA0125 distinguishes walk-in museum borrowing for nonresidents from advance reservations for residents. The seed library appears only in navigation.
