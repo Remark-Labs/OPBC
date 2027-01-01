@@ -1,5 +1,25 @@
 # Decisions
 
+## 2027-01-01 · Wisconsin state and regional programs
+
+- Recorded 73 benefits across all four topics. Combined the BadgerLink
+  resident eligibility sentence with the individual catalog entries. Grouped
+  grade-level interfaces under their parent resources. Omitted unsupported
+  EBSCO Español. The statewide Consumer Reports magazine archive differs
+  from the Bridges ratings service. State historical records on Ancestry
+  do not establish remote access to the full Ancestry Library Edition.
+- Kept regional terms separate. A regular Milwaukee County card has wider
+  borrowing privileges than an MPL fee card. Aram, Brookfield and Butler
+  each describe different exceptions to free registration. The statewide
+  registration campaign alone does not establish universal reciprocity.
+- Omitted Bridges Udemy despite the card and apps pages. The resource
+  directory gives a December 31, 2026 cutoff and also confirms hoopla
+  ended. Kept the DNR pass limited to participating libraries. The bulk
+  purchase price for libraries is not a documented patron fee.
+- Checked 157 excerpts against 14 snapshots. Stopped at robots exclusions
+  for Monona, Prairie Lakes and South Central and a robots refusal at
+  IFLS. Used public member policies for the agreements they describe.
+
 ## 2027-01-01 · Michigan and Illinois access reviews after #190 and #191
 
 - Added 52 benefits from named partner collections for 20 systems. No

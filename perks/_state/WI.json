@@ -1,0 +1,1523 @@
+{
+  "coverage": {
+    "databases": "documented",
+    "park_passes": "documented",
+    "shared_ebooks": "documented",
+    "reciprocal_cards": "documented"
+  },
+  "perks": [
+    {
+      "topic": "park_passes",
+      "type": "park_passes",
+      "name": "Check Out Wisconsin State Parks At Your Library",
+      "scope": "Participating Wisconsin libraries.",
+      "details": "Borrow a vehicle admission pass for a Wisconsin state park, forest or recreation area that requires vehicle admission. An information kit may be included.",
+      "limits": "Day visit.",
+      "restrictions": "Library cardholders.",
+      "quote": "This program allows library cardholders to check out a Wisconsin state park and forest daily vehicle admission pass from participating libraries. Along with the day pass, the cardholder may receive an informational kit of state park system materials including maps, stickers, accessibility information and more. The program aims to expand new visitors' access to the Wisconsin State Park System.",
+      "url": "https://dnr.wisconsin.gov/topic/parks/library",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Check Out Wisconsin State Parks At Your Library program began in 2022 and has grown to include more than 150 libraries statewide. Passes are available to library patrons to check out for a day visit to any state park, forest or recreation area that requires vehicle admission. Here's the complete list of participating libraries by county.",
+          "url": "https://dnr.wisconsin.gov/topic/parks/library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "scope": "Wisconsin’s Digital Library, statewide.",
+      "details": "Free shared ebooks and audiobooks through Libby or the OverDrive website.",
+      "limits": "Ebooks and most audiobooks have 7, 14 or 21 day loans. Some high-demand titles are capped at 14 days. Up to 10 checkouts and 10 holds. Up to two Lucky Day titles for seven days. Renew near expiry when there are no holds, with no cap on eligible renewals.",
+      "restrictions": "Valid Wisconsin public library cardholders.",
+      "quote": "Wisconsin’s Digital Library was established in 2001 and is a shared, state-wide collection of ebooks, audiobooks, and magazines available for free to all valid Wisconsin public library card holders. The Libby app, https://libbyapp.com/library/wplc, is the preferred way to explore and use Wisconsin’s Digital Library, but users can still use the OverDrive site as well, https://wplc.overdrive.com/.",
+      "url": "https://wplc.info/about/projects/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Ebooks can be checked out for 7, 14, or 21 days.\nMost Audiobooks can be checked out for 7, 14 or 21 days.\nMagazines can be checked out for 7, 14, or 21 days.\nLucky Day titles can be checked out for 7 days; patrons can check out up to 2 Lucky Day titles at a time.\nCheckout maximum per patron is 10 items.\nRenewals are allowed a few days prior to a loan period expiring, provided there are no holds on the title. There is no limit on how many times a title can be renewed by a patron if it is eligible for renewal.\nHold maximum per patron is 10 titles.",
+          "url": "https://wplc.info/for-patrons/policy-faqs/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Why can some titles only be checked out for 14 days, instead of 21?\nIn order to reduce the holds and wait time for high-demand titles, there is a cap on the maximum amount of days those titles can be checked out. This helps the books circulate more quickly and fulfill holds more efficiently with the number of copies the library has.",
+          "url": "https://wplc.info/for-patrons/policy-faqs/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "scope": "Wisconsin’s Digital Library, statewide.",
+      "details": "Free digital magazines through Libby or the OverDrive website.",
+      "limits": "7, 14 or 21 days.",
+      "restrictions": "Valid Wisconsin public library cardholders.",
+      "quote": "Wisconsin’s Digital Library was established in 2001 and is a shared, state-wide collection of ebooks, audiobooks, and magazines available for free to all valid Wisconsin public library card holders. The Libby app, https://libbyapp.com/library/wplc, is the preferred way to explore and use Wisconsin’s Digital Library, but users can still use the OverDrive site as well, https://wplc.overdrive.com/.",
+      "url": "https://wplc.info/about/projects/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Magazines can be checked out for 7, 14, or 21 days.",
+          "url": "https://wplc.info/for-patrons/policy-faqs/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "borrowing_holds_and_fines",
+      "name": "Milwaukee County library card",
+      "scope": "All public libraries in Milwaukee County.",
+      "details": "County residents can get a card at any public library in the county and use it throughout the county.",
+      "limits": "Separate fee cards have narrower privileges.",
+      "restrictions": "County residents need photo ID and proof of current county address.",
+      "quote": "Your library card is good at all public libraries in Milwaukee County.",
+      "url": "https://mpl.org/library/library_card/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Residents of Milwaukee County can get a library card at any public library located in the county. You'll need to bring in a photo ID such as a driver's license that has your name, picture and current Milwaukee County address on it. If your photo ID does not have your current address on it, please bring an additional document (can be digital) which does, such as a lease, bill, or account statement.",
+          "url": "https://www.shorewoodlibrary.org/discover/get_a_card.php",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Residents of any other community may apply for a fee card. The cost of the fee card is $100 annually. Fee cards may be used at any Milwaukee Public Library to check out materials owned by the Milwaukee Public Library. Fee cards cannot be used for remote access of Milwaukee Public Library subscription databases.",
+          "url": "https://mpl.org/library/library_card/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "borrowing_holds_and_fines",
+      "name": "Milwaukee Public Library fee card",
+      "scope": "Milwaukee Public Library locations.",
+      "details": "Residents of other communities may apply for a $100 annual fee card.",
+      "limits": "Only Milwaukee Public Library materials at its own locations. No remote subscription database access.",
+      "restrictions": "unknown",
+      "quote": "Residents of any other community may apply for a fee card. The cost of the fee card is $100 annually. Fee cards may be used at any Milwaukee Public Library to check out materials owned by the Milwaukee Public Library. Fee cards cannot be used for remote access of Milwaukee Public Library subscription databases.",
+      "url": "https://mpl.org/library/library_card/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "borrowing_holds_and_fines",
+      "name": "Aram Public Library registration",
+      "scope": "Aram Public Library.",
+      "details": "Free for Wisconsin residents and Wisconsin property owners, except Milwaukee County residents.",
+      "limits": "Regular cards last two years. Special cards for Milwaukee County residents and nonresidents without Wisconsin property cost $50 for one year.",
+      "restrictions": "unknown",
+      "quote": "Library cards are free to all Wisconsin residents and to those who own property in the state of Wisconsin, except for those who live in Milwaukee County. For non-residents and those who do not have property in Wisconsin or for those who reside in Milwaukee County, the cost for a card is $50.00; these special cards expire one year from the date of purchase. (Regular cards expire every 2 years and can renewed at the adult services desk.)",
+      "url": "https://www.aramlibrary.org/site/borrowing/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "borrowing_holds_and_fines",
+      "name": "Brookfield Public Library registration",
+      "scope": "Brookfield Public Library.",
+      "details": "Free registration for Wisconsin residents outside Milwaukee County, excluding temporary residents of the City or Town of Brookfield. Special borrowing privileges may be available to those groups.",
+      "limits": "18 months.",
+      "restrictions": "Adults need photo ID and proof of current address.",
+      "quote": "As a member of the Bridges Library System and the CAFÉ automation consortium, the Brookfield Public Library will issue a library card at no cost to any Wisconsin resident who completes a registration form, except those residing in Milwaukee County or living temporarily in the City or Town of Brookfield. The card expires 18 months after issuance. To renew a card, a patron must provide the Library with photo identification that includes their name and address.\nTo meet the needs of individuals who live in Milwaukee County or living temporarily in the City or Town of Brookfield, the Brookfield Library may provide special borrowing privileges.\nTo register for a card, adult registrants must provide the Library with photo identification that includes their name and address. If the photo identification does not include their current address, the registrant must provide an additional form of identification that includes their name and current address, such as mail addressed to them at the current address postmarked within the past 90 days, a residential lease that is effective on the date of registration, a utility service statement dated within the past 90 days, a bank or credit union statement or check dated within the past 90 days, or a real estate tax bill dated within the past year. Electronic or physical proof of address is acceptable. Registrants may not use a post office box or private mailbox to achieve residency or for proof of address. The Library Director or designee may accept other proofs of address not listed in this policy at their sole discretion.",
+      "url": "https://www.ci.brookfield.wi.us/156/Library-Cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "borrowing_holds_and_fines",
+      "name": "Adjacent County Cards",
+      "scope": "Butler Public Library.",
+      "details": "Butler honors or issues cards for residents of member communities of the South Central and Prairie Lakes systems.",
+      "limits": "unknown",
+      "restrictions": "Registration requires photo ID and proof of current address. Children up to age 16 must be accompanied by a parent or legal guardian with identification and proof of address.",
+      "quote": "The Butler Library honors cards from adjacent county Library Systems per state statute2. The library therefore will honor/issue a valid library card to any resident of the member libraries in the South Central and Prairie Lakes systems.",
+      "url": "https://www.butler.lib.wi.us/circulation-policy/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To register for a library card, the applicant must present a valid photo ID and proof of current address. If an applicant’s photo ID does not have the current address, a utility bill or lease agreement may be presented as proof of residence.\nChildren up to 16 years of age must be accompanied by a parent or legal guardian presenting a valid photo ID and proof of current address1. Items checked out on a minor’s card are the responsibility of the parent or custodial guardian.",
+          "url": "https://www.butler.lib.wi.us/circulation-policy/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "borrowing_holds_and_fines",
+      "name": "Butler out-of-system cards",
+      "scope": "Butler Public Library.",
+      "details": "Milwaukee County residents and temporary Wisconsin residents from other states can request a card for $40 a year.",
+      "limits": "Milwaukee County residents employed in Butler can get a free card with photo ID, proof of current address and employment. Renew annually with employment proof. Current cardholders retiring from Butler employment can keep renewing free.",
+      "restrictions": "unknown",
+      "quote": "Residents of Milwaukee County may request a library card from the BPL, at a cost of $40 per year. See Out-of-System cards below.\nResidents of other states who are temporarily living in Wisconsin may request a library card from the BPL at a cost of $40 per year.",
+      "url": "https://www.butler.lib.wi.us/circulation-policy/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Individuals who work in Butler but live in Milwaukee County are eligible for a library card at no charge after presenting valid photo ID with proof of current address, and proof of employment (e.g., check stub, work identification card, business card, letter from company on letterhead). The card can be renewed annually with proof of employment. Individuals holding a current card at retirement from employment in Butler may continue to renew their Library card at no charge.",
+          "url": "https://www.butler.lib.wi.us/circulation-policy/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "borrowing_holds_and_fines",
+      "name": "CAFÉ library card",
+      "scope": "Bridges Library System, Waukesha and Jefferson counties.",
+      "details": "Free for residents of either county. Borrow, place holds, renew and return materials at all 24 libraries.",
+      "limits": "Renew in person every 18 months with photo ID and proof of residency.",
+      "restrictions": "Photo ID and proof of current address. For minors the system specifies a parent or guardian with ID and proof of residence. Age requirements vary by library.",
+      "quote": "CAFÉ library cards are free to any Waukesha or Jefferson County resident who presents photo identification and proof of current address. A CAFÉ library card may be used at any library in the Bridges Library System and provides access to a variety of digital resources. Residents under the age of eighteen are also eligible for a library card when accompanied by a parent or legal guardian presenting a picture ID and proof of current residency.",
+      "url": "https://bridgeslibrarysystem.org/library-resources/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Each library has different age requirements for getting a library card. Please check with your home library to learn more.\nWhere can I use my library card?\nYou can use your library card at your home library and at any of the 24 libraries in the Bridges Library System. This means you can check out materials, place holds, renew materials, drop off items, use computers, and more at all 24 libraries. You also have access to shared digital collections, such as Libby, Udemy, Ancestry, or Consumer Reports, with your library card.\nHow and when do I renew my library card?\nOur member libraries renew library cards every 18 months. When your card needs to be renewed, you will need to go into your library with photo identification and proof of residency, such as a driver’s license, checkbook, lease agreement, or utility bill.",
+          "url": "https://bridgeslibrarysystem.org/library-resources/get-a-library-card/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "borrowing_holds_and_fines",
+      "name": "CAFÉ temporary digital card",
+      "scope": "Bridges Library System, Waukesha and Jefferson counties.",
+      "details": "Online registration gives immediate access to Wisconsin’s Digital Library and databases.",
+      "limits": "30 days. Finish registration in person with picture ID and proof of residency during that period.",
+      "restrictions": "Jefferson or Waukesha County residents.",
+      "quote": "You can start your registration online to obtain a temporary library card. Your temporary library card number will be available immediately for accessing Libby/Wisconsin’s Digital Library and the library databases. Visit your library within one month to present a picture ID and proof of current residency in order to get your permanent card.",
+      "url": "https://bridgeslibrarysystem.org/library-resources/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "A library card is free to any resident of Jefferson or Waukesha counties. To receive a library card, you will need to provide a photo ID and proof of residency, such as a driver’s license, checkbook, lease agreement, or utility bill. You can also sign up online for a temporary digital card that lasts for 30 days, which you can use to access online resources. You will need to stop into the library to finish the registration process and get your permanent card within the 30 day period.",
+          "url": "https://bridgeslibrarysystem.org/library-resources/get-a-library-card/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "borrowing_holds_and_fines",
+      "name": "CAFÉ catalog and Libraries app",
+      "scope": "Bridges Library System, Waukesha and Jefferson counties.",
+      "details": "Search more than two million items across member libraries. The free app stores a digital card and supports holds and renewals.",
+      "limits": "unknown",
+      "restrictions": "Select a home library and enter the card number for account access.",
+      "quote": "Our CAFÉ (Catalog Access for Everyone) online library catalog offers patrons access to over 2 million items from all member libraries in one easy search.",
+      "url": "https://bridgeslibrarysystem.org/library-resources/library-catalog/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Yes! The CAFÉ Libraries app is free to download from the Apple or Google Play store. After you select your home library and enter your library card number, you can access your library account to place holds, renew your library items, or search the library catalog. It even stores a digital version of your library card. Find out more here.",
+          "url": "https://bridgeslibrarysystem.org/library-resources/get-a-library-card/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports",
+      "scope": "Bridges Library System, Waukesha and Jefferson counties.",
+      "details": "Product reviews and ratings for cars, appliances and electronics at home or in the library.",
+      "limits": "unknown",
+      "restrictions": "CAFÉ library card.",
+      "quote": "Consumer Reports: Access to product reviews and ratings on cars, appliances, electronics, and more.\nUse at Home\nUse in Library",
+      "url": "https://bridgeslibrarysystem.org/library-resources/digital-tools/research/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Find what you need with free, online research resources offered by your library and the Bridges Library System.\nAll you need is your CAFÉ library card to access a variety list of reading and entertainment apps, research websites, and other digital tools. Read an ebook, research your family tree, check out Consumer Reports, listen to an audiobook, and more!",
+          "url": "https://bridgeslibrarysystem.org/library-resources/digital-tools/research/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "With your library card from a Waukesha or Jefferson County library, you can use our full list of entertainment apps, research websites, and other digital tools.\nRead an ebook, research your family tree, check out Consumer Reports, listen to an audiobook, and more!",
+          "url": "https://bridgeslibrarysystem.org/library-resources/digital-tools/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Morningstar Investment Research Center",
+      "scope": "Bridges Library System, Waukesha and Jefferson counties.",
+      "details": "Research stocks, mutual funds and holdings at home or in the library.",
+      "limits": "unknown",
+      "restrictions": "CAFÉ library card.",
+      "quote": "Morningstar Investment Research Center: Find quality investment information on stocks or mutual funds, and research current or prospective holdings.\nUse at Home\nUse in Library",
+      "url": "https://bridgeslibrarysystem.org/library-resources/digital-tools/research/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Find what you need with free, online research resources offered by your library and the Bridges Library System.\nAll you need is your CAFÉ library card to access a variety list of reading and entertainment apps, research websites, and other digital tools. Read an ebook, research your family tree, check out Consumer Reports, listen to an audiobook, and more!",
+          "url": "https://bridgeslibrarysystem.org/library-resources/digital-tools/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "scope": "Bridges Library System, Waukesha and Jefferson counties.",
+      "details": "Genealogy and local history research.",
+      "limits": "In-library use listed.",
+      "restrictions": "CAFÉ library card.",
+      "quote": "AncestryLibrary: Comprehensive online source of information for conducting genealogical and local history research.\nUse in Library",
+      "url": "https://bridgeslibrarysystem.org/library-resources/digital-tools/research/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Find what you need with free, online research resources offered by your library and the Bridges Library System.\nAll you need is your CAFÉ library card to access a variety list of reading and entertainment apps, research websites, and other digital tools. Read an ebook, research your family tree, check out Consumer Reports, listen to an audiobook, and more!",
+          "url": "https://bridgeslibrarysystem.org/library-resources/digital-tools/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Cypress Resume",
+      "scope": "Bridges Library System, Waukesha and Jefferson counties.",
+      "details": "Build a résumé online in three steps.",
+      "limits": "unknown",
+      "restrictions": "CAFÉ library card.",
+      "quote": "Cypress Resume: Online resume builder that lets you create professional-quality resumes in three quick and simple steps.\nUse Cypress Resume",
+      "url": "https://bridgeslibrarysystem.org/library-resources/digital-tools/research/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Find what you need with free, online research resources offered by your library and the Bridges Library System.\nAll you need is your CAFÉ library card to access a variety list of reading and entertainment apps, research websites, and other digital tools. Read an ebook, research your family tree, check out Consumer Reports, listen to an audiobook, and more!",
+          "url": "https://bridgeslibrarysystem.org/library-resources/digital-tools/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "LawDepot",
+      "scope": "Bridges Library System, Waukesha and Jefferson counties.",
+      "details": "Create personalized legal documents online or through Libby.",
+      "limits": "Unlimited use for 30 days. Regain access after expiration with previous activity saved.",
+      "restrictions": "CAFÉ library card.",
+      "quote": "LawDepot: Features an extensive library of documents and legal resources with a wide range of legal needs. Allows patrons to create legal documents specific to their personal situations. Available through Libby/OverDrive or through a website.\nUse online\nUse the Libby app\nPlease note: Patrons will have unlimited access to LawDepot for 30 days. When the pass expires, you can regain access online or through the Libby app. Your previous activity will be saved.",
+      "url": "https://bridgeslibrarysystem.org/library-resources/digital-tools/research/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Find what you need with free, online research resources offered by your library and the Bridges Library System.\nAll you need is your CAFÉ library card to access a variety list of reading and entertainment apps, research websites, and other digital tools. Read an ebook, research your family tree, check out Consumer Reports, listen to an audiobook, and more!",
+          "url": "https://bridgeslibrarysystem.org/library-resources/digital-tools/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "scope": "Bridges Library System, Waukesha and Jefferson counties.",
+      "details": "Fiction and nonfiction recommendations, award lists and discussion guides at home or in the library.",
+      "limits": "unknown",
+      "restrictions": "CAFÉ library card.",
+      "quote": "NoveListPlus: Book recommendations for over 200,000 fiction and readable nonfiction titles, plus lists of award-winning books, book discussion guides, book talks, recommended reads and more.\nUse at Home\nUse in Library",
+      "url": "https://bridgeslibrarysystem.org/library-resources/digital-tools/research/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Find what you need with free, online research resources offered by your library and the Bridges Library System.\nAll you need is your CAFÉ library card to access a variety list of reading and entertainment apps, research websites, and other digital tools. Read an ebook, research your family tree, check out Consumer Reports, listen to an audiobook, and more!",
+          "url": "https://bridgeslibrarysystem.org/library-resources/digital-tools/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "WISCAT",
+      "scope": "Bridges Library System, Waukesha and Jefferson counties.",
+      "details": "Search holdings of Wisconsin libraries outside Bridges.",
+      "limits": "unknown",
+      "restrictions": "CAFÉ library card.",
+      "quote": "WISCAT: Search for library materials in Wisconsin libraries outside of the Bridges Library System.\nUse WISCAT",
+      "url": "https://bridgeslibrarysystem.org/library-resources/digital-tools/research/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Find what you need with free, online research resources offered by your library and the Bridges Library System.\nAll you need is your CAFÉ library card to access a variety list of reading and entertainment apps, research websites, and other digital tools. Read an ebook, research your family tree, check out Consumer Reports, listen to an audiobook, and more!",
+          "url": "https://bridgeslibrarysystem.org/library-resources/digital-tools/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Academic Search Premier",
+      "scope": "BadgerLink statewide.",
+      "details": "Search academic journals across multiple disciplines.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Academic Search Premier..\nMultidisciplinary database of academic journals for scholarly research\nFull-Text Database\nOver 2,000 active full-text, non-open access journals, most peer-reviewed\nMore than 75,000 videos from the Associated Press, updated monthly",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Advanced Placement Source",
+      "scope": "BadgerLink statewide.",
+      "details": "Full-text research for honors, Advanced Placement and International Baccalaureate courses.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Advanced Placement Source\nMultidisciplinary full-text research database for high school students enrolled in honors-level, Advanced Placement (AP) and International Baccalaureate (IB) courses\nFull-Text Database\nWide array of subject areas from the arts and multicultural studies to the STEM subjects\n4,600+ full-text academic journals and magazines dating back to 1985\nIncluded in Explora for Middle & High Schools",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Alt HealthWatch",
+      "scope": "BadgerLink statewide.",
+      "details": "Research on complementary, holistic and integrated health approaches.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Alt HealthWatch\nAlternative health research database focused on complementary, holistic, and integrated approaches to health care and wellness\nFull-Text Database\n40+ full-text international and often peer-reviewed journals\nSubjects include acupuncture, aromatherapy, childbirth, Chinese medicine, chiropractic, creative therapies, cross-cultural therapies, energy medicine, herbalism, homeopathy, mind-body medicine, naturopathy, nutrition, osteopathy, and more​",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "newspapers_and_magazines",
+      "name": "Archive of Wisconsin Newspapers",
+      "scope": "BadgerLink statewide.",
+      "details": "Full-text Wisconsin daily and weekly papers and historical newspapers from the 1800s and 1900s.",
+      "limits": "Recent coverage runs from 2005 to 60 days ago.",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Archive of Wisconsin Newspapers\nFull-text daily and weekly Wisconsin newspapers from 2005 to 60 days ago, plus newspapers from the 1800s and 1900s\nArchive of WI Newspapers Title List\nWisconsin Newspapers in BadgerLink Title List (includes titles from U.S. Newsstream, Archive of Wisconsin Newspapers, and Newspapers.com Library Edition World Collection)",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Britannica Escolar",
+      "scope": "BadgerLink statewide.",
+      "details": "Spanish encyclopedia with articles, images, maps, a dictionary and an atlas.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Britannica Escolar..\nEnciclopedia español para los estudiantes y educadores\nCompleta enciclopedia española - Complete Spanish encyclopedia\nIncluye artículos, imágenes , mapas, tablas , líneas de tiempo , así como un diccionario completo y atlas - Includes articles, images, maps, tables, timelines, as well as a complete dictionary and atlas",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Britannica Library",
+      "scope": "BadgerLink statewide.",
+      "details": "Daily updates across four levels for young children through adults.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Britannica Library\nComprehensive reference and learning resource for children and adults. This resource is ideal for public library patrons and does not replace Britannica School.\nFour distinct interfaces and reading levels in one site: Young Children, Children, Young Adults, and Reference Center\nContent updated daily",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Britannica School",
+      "scope": "BadgerLink statewide.",
+      "details": "Encyclopedia and learning materials with early elementary, elementary, middle and high school levels.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Britannica School\nIncludes Britannica School Early Elementary, Elementary, Middle, and High\nEvery article and image have a citation\nDouble-click on a word for definitions, pronunciations, and Spanish translation\nSwitch between levels to find the appropriately difficult article​",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Britannica School - Early Elementary\nLearning resource collection tailored to the unique needs of PreK-2 students and educators.\nArticles, images & videos for young learners\nAlso includes Britannica Fundamentals",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Britannica School - Elementary\nEncyclopedia articles with images, maps, games, and other learning materials for elementary school students and educators\nEvery article and image have a citation\nContains Atlas, Images & Videos\nDouble-click on a word for definitions, pronunciations, and Spanish translation\nSwitch between levels to find the appropriately difficult article",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Britannica School - High\nEncyclopedia articles with images, maps, games, and other learning materials for high school students and educators\nEvery article and image have a citation\nDouble-click on a word for definitions, pronunciations, and Spanish translation\nSwitch between levels to find the appropriately difficult article\nContains Atlas, Images & Videos",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Britannica School - Middle\nEncyclopedia articles with images, maps, games, and other learning materials for middle school students and educators\nEvery article and image have a citation\nDouble-click on a word for definitions, pronunciations, and Spanish translation\nSwitch between levels to find the appropriately difficult article\nContains Atlas, Images & Videos",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Business Source Premier",
+      "scope": "BadgerLink statewide.",
+      "details": "Business journals, profiles, reports and news.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Business Source Premier\nBusiness research database with full-text journals, profiles, reports, and related news\nFull-Text Database\nSearches Business Source Premier, Regional Business News, and Newswires\nCovers all business disciplines including marketing, management, accounting, finance, and economics\nNon-journal content includes company profiles, country economic reports, industry reports, market research, and SWOT analyses​, and more",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "ChiltonLibrary",
+      "scope": "BadgerLink statewide.",
+      "details": "Vehicle maintenance and repair instructions, troubleshooting and videos.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "ChiltonLibrary\nOEM repair, maintenance, and service information on most cars, trucks, vans, and SUVs. Provides step-by-step procedures, diagnostic and troubleshooting help, and a video library.",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Computers & Applied Sciences Complete",
+      "scope": "BadgerLink statewide.",
+      "details": "Full-text research on computing, technology and engineering.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Computers & Applied Sciences Complete\nComputing, technology, and engineering full-text research database\nFull-Text Database\nCovers the research and development spectrum of the computing and applied sciences disciplines",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Consumer Health Complete",
+      "scope": "BadgerLink statewide.",
+      "details": "Consumer health information on mainstream and holistic medicine.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Consumer Health Complete\nConsumer-oriented health content, from mainstream to holistic medicine\nFull-Text Database\n480 full-text magazines and journals\n640 full-text health reference books, e-books, and encyclopedias\nConsumer health pamphlets and leaflets from the CDC, FDA, NIH and others",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "newspapers_and_magazines",
+      "name": "Consumer Reports Magazine",
+      "scope": "BadgerLink statewide.",
+      "details": "Full-color magazine articles with product information, charts and images.",
+      "limits": "1991 to the current issue.",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Consumer Reports Magazine\nFull-text PDF version of the popular consumer magazine\nFind information on hundreds of consumer products\nArticles include images, graphs, and charts in full-color\nBrowse or search articles from 1991 to the current issue​",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Core Collections Complete",
+      "scope": "BadgerLink statewide.",
+      "details": "Search the children’s, middle and junior high, and senior high collections for reading and collection recommendations.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Core Collections Complete\nInterface search for Children's, Middle & Junior High, and Senior High Core Collections that includes reliable guides for collection development and maintenance, curriculum support, readers' advisory and general reference.\nSearches Children's, Middle & Junior High, and Senior High Core Collections\nFor libraries and educators serving readers in preschool through high school\nBook recommendations to assist with collection development and weeding",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Children's Core Collection..\nCollection development and curriculum support for anyone who works with children's books\nFor libraries and educators serving readers in preschool through sixth grade\nBook recommendations to assist with collection development and weeding\nMore than 49,000 fiction and nonfiction, story collections and picture books\nProfessional literature for children's librarians",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Middle & Junior High Core Collection\nCollection development and curriculum support for anyone who works with middle grade books\nFor libraries and educators serving readers in grades five through nine\nBook recommendations to assist with collection development and weeding\nMore than 30,000 fiction and nonfiction titles",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Senior High Core Collection\nCollection development and curriculum support for anyone who works with young adult literature collections\nFor libraries and educators serving readers in grades 9 through 12\nBook recommendations to assist with collection development and weeding\nMore than 30,000 fiction and nonfiction titles",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "EBSCO All Resources",
+      "scope": "BadgerLink statewide.",
+      "details": "Search BadgerLink EBSCO databases and specialized business and health groupings.",
+      "limits": "Additional subscriptions and profiles depend on account affiliation.",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "EBSCO All Resources..\nAccess point for all BadgerLink EBSCO databases, interfaces, and specialized profiles\nAdditional EBSCO subscriptions and profiles based upon account affiliation\nAccess point to EBSCOhost databases\nLinks to specialized groupings of databases by subject, i.e. Business or Health databases\nDirect access interfaces, i.e. History Reference Source, NoveList, Explora for Everyone, etc.",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "EBSCO Business Resources\nAccess point to all EBSCOhost business-specific databases\nSimultaneously searches Business Source Premier, Military & Government Collection, Newspaper Source Plus, and Regional Business News",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "EBSCO Health Resources\nAccess point to EBSCOhost health-specific databases\nSimultaneously searches Alt HealthWatch, Consumer Health Complete, Health Source - Consumer Edition, Health Source: Nursing/Academic Edition, and MEDLINE",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "EBSCO Education Resources",
+      "scope": "BadgerLink statewide.",
+      "details": "Find lesson plans, curriculum standards and professional development materials.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "EBSCO Education Resources\nLesson plans, curriculum standards, and other professional development resources for educators (previously named Explora Educator's Edition)\nHighlights content relevant to K-12 teachers\nSearches: Academic Search Premier, Education Source, ERIC, Professional Development Collection, and Teacher Reference Center\nIncludes information on state curriculum standards\nProvides easy access to lesson plans from ERIC and other resources",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "EBSCO Open Dissertations",
+      "scope": "BadgerLink statewide.",
+      "details": "Locate freely available electronic theses and dissertations.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "EBSCO Open Dissertations\nRecords to freely available electronic theses and dissertations\nRecords for more than 1.4 million electronic theses and dissertations from more than 320 universities around the word\nMany records contain links to the institutional repository and full-text\nCollaboration between EBSCO and BiblioLabs",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Education Source",
+      "scope": "BadgerLink statewide.",
+      "details": "Education research for students, professionals and policymakers.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Education Source\nResearch database designed for education students, professionals, and policymakers. Coverage spans all levels of education research and specialties such as multilingual education, health education, and testing.\nUpgrade from previously available Education Research Complete\nFull-Text Database\nUnique journals, full-text conference papers, video collection, and searchable cited references",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Educational Administration Abstracts",
+      "scope": "BadgerLink statewide.",
+      "details": "Citations on educational administration.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Educational Administration Abstracts\nCitations covering areas related to educational administration\nAbstracting & Indexing Database - How Do I Access Full Text Articles? (how-to article)\nTopics include educational leadership, educational management and educational research\nIncludes more than 87,500 citations and abstracts back to 1966",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "ERIC",
+      "scope": "BadgerLink statewide.",
+      "details": "Education literature citations and full-text resources.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "ERIC\nAuthoritative database of citations and full-text education literature and resources\nSponsored by the Institute of Education Sciences of the U.S. Department of Education\nMore than 1.6 million records and links to nearly 750,000 full-text documents\nJournal articles, books, conference papers, curriculum guides, dissertations, and policy papers",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "European Views of the Americas: 1493 to 1750",
+      "scope": "BadgerLink statewide.",
+      "details": "Citations for European works about the Americas.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "European Views of the Americas: 1493 to 1750\nCitations of European works that relate to the Americas\nAbstracting & Indexing Database - How Do I Access Full Text Articles? (how-to article)\nFrom the 6 volume set European Americana: A Chronological Guide to Works Printed in Europe Relating to the Americas\nMore than 32,000 citations covering the history of European exploration as well as portrayals of Native American peoples\nTopics covered include British colonies, commerce, discoveries, religious orders, pirates, and the Dutch and French in America",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Explora for Everyone",
+      "scope": "BadgerLink statewide.",
+      "details": "Search general-interest resources and filter full-text articles by reading level. Separate interfaces for elementary and secondary grades.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Explora for Everyone\nSearch interface for EBSCO's general information resources\nBrowse by Arts & Literature, Biography, Business & Careers, Current Events, Geography & Culture, Health, History & Social Science, and Science & Math\nSearches Academic Search Premier, Business Source Premier, Consumer Health Complete, Education Source, ERIC, GreenFILE, Health Source: Consumer Edition, History Reference Source, Literary Reference Source Plus, MAS Complete, MasterFILE Complete, Middle Search Plus, Military & Government Collection, Newspaper Source Plus, Professional Development Collection, Science Reference Source, and Teacher Reference Center.\nAlso includes the following eBook Collections: Consumer Health Reference eBook Collection, History Reference eBook Collection, Literary Reference eBook Collection, MAS Reference eBook Collection, MasterFILE Reference eBook Collection, Middle Search Reference eBook Collection, Science Reference eBook Collection\nFull-text articles are searchable by reading level indicator (Lexile) ​​",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Explora for Elementary Schools\nSearch interface for EBSCO's elementary school resources\nContent from children's magazines, encyclopedia entries, images, and reference eBooks\nDiscover popular topics and core subjects like animals, arts & music, biographies, geography, language arts, science & health, and social studies\nIncludes Primary Search, Primary Search Reference eBook Collection, Topic Overviews K-5",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Explora for Middle & High Schools\nSearch interface for EBSCO's middle and high school resources\nContent from popular magazines and reference eBooks, as well as primary sources, biographies, images, and more\nDiscover popular topics and core subjects like arts & music, biographies, business & government, current issues, geography, health, history, life skills, literature, sports, and STEM\nIncludes Advanced Placement Source, Consumer Health Complete, Funk & Wagnalls New World Encyclopedia, GreenFILE, Health Source: Consumer Edition, History Reference Source, Literary Reference Source Plus, MAS Complete, MasterFILE Complete, Middle Search Plus, Newspaper Source Plus, Science Reference Source, and Topic Overviews 6-12\nAlso includes: Consumer Health Reference eBook Collection, History Reference eBook Collection, Literary Reference eBook Collection, MAS Reference eBook Collection, MasterFILE Reference eBook Collection, Middle Search Reference eBook Collection, Science Reference eBook Collection",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "Explora reference ebook collections",
+      "scope": "BadgerLink statewide.",
+      "details": "Search reference ebooks on consumer health, history, literature and science plus the MAS, MasterFILE and Middle Search collections.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Explora for Everyone\nSearch interface for EBSCO's general information resources\nBrowse by Arts & Literature, Biography, Business & Careers, Current Events, Geography & Culture, Health, History & Social Science, and Science & Math\nSearches Academic Search Premier, Business Source Premier, Consumer Health Complete, Education Source, ERIC, GreenFILE, Health Source: Consumer Edition, History Reference Source, Literary Reference Source Plus, MAS Complete, MasterFILE Complete, Middle Search Plus, Military & Government Collection, Newspaper Source Plus, Professional Development Collection, Science Reference Source, and Teacher Reference Center.\nAlso includes the following eBook Collections: Consumer Health Reference eBook Collection, History Reference eBook Collection, Literary Reference eBook Collection, MAS Reference eBook Collection, MasterFILE Reference eBook Collection, Middle Search Reference eBook Collection, Science Reference eBook Collection\nFull-text articles are searchable by reading level indicator (Lexile) ​​",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Funk & Wagnalls New World Encyclopedia",
+      "scope": "BadgerLink statewide.",
+      "details": "Encyclopedia for students and adults.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Funk & Wagnalls New World Encyclopedia..\nEncyclopedia for students and adults\nOver 25,000 encyclopedia entries, including images; included in Explora for Middle & High Schools and Explora for Everyone",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "GreenFILE",
+      "scope": "BadgerLink statewide.",
+      "details": "Articles on human impact on the environment.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "GreenFILE..\nArticles covering all aspects of human impact on the environment\nIncludes scholarly, government, and general-interest titles\nContent covers global climate change, green building, pollution, sustainable practices, renewable energy, and recycling\nKey journals include: Agriculture, ecosystems & Environment, Conservation Biology, Forest Ecology & Management, International Journal of Green Energy, and Journal of Wildlife Management",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Health Source: Consumer Edition",
+      "scope": "BadgerLink statewide.",
+      "details": "Consumer health information.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Health Source: Consumer Edition..\nCollection of consumer health information\nFull-text consumer health magazines, health pamphlets, and reference books\nCovers many health topics including medical sciences, food science and nutrition, childcare, sports medicine, and general health",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Health Source: Nursing/Academic Edition",
+      "scope": "BadgerLink statewide.",
+      "details": "Full-text journals in medical disciplines.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Health Source: Nursing/Academic Edition\nFull-text journals focusing on many medical disciplines\nMore than 355 full-text journals including 287 peer-reviewed journals\nProvides researchers, allied health professionals, nurses, and medical educators with information on many medical disciplines\nFull-text journals include: Issues in Comprehensive Pediatric Nursing, Issues in Mental Health Nursing, Journal of Advanced Nursing, Journal of Nursing Management, Nursing Ethics, Nursing Inquiry and more!",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "HeritageQuest Online",
+      "scope": "BadgerLink statewide.",
+      "details": "Research family history with federal censuses, cemetery records, directories and military records.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "HeritageQuest Online\nComprehensive treasury of American genealogical sources\nCollection of genealogical and historical sources\nUnique primary sources, local, and family histories\nU.S. Federal Censuses, books, cemetery records, city directories, military records and more",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "History Reference Source",
+      "scope": "BadgerLink statewide.",
+      "details": "Full-text history reference materials.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "History Reference Source\nFull-text history reference resource\nHistorical documents, photos, maps, film and video from leading history journals and magazines. Also includes biographies and reference eBooks.\nDiscover popular topics like early civilizations, U.S. & world history, civics & government, women's history, wars & conflicts, and economics & finance",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Hobbies and Crafts Source",
+      "scope": "BadgerLink statewide.",
+      "details": "Find recipes, videos and magazine instructions for creative projects.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Hobbies and Crafts Source\nMagazines, recipes and videos with \"how-to\" instructions and creative do-it-yourself ideas.\nArts and crafts, collecting, cooking & baking, holiday crafts, home & garden, indoor recreation, needlecrafts & textiles, outdoor recreation, performing arts, science & technology",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Home Improvement Source",
+      "scope": "BadgerLink statewide.",
+      "details": "Magazines and reference books on home repair and improvement projects.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Home Improvement Source\nMagazines & reference books on home improvement and repair project topics.\nElectrical; flooring, walls & ceilings; gardening; green design; interiors & design; maintenance; outdoor; painting & decorating; plumbing; remodeling; tiles, masonry & stonework; woodworking; workshop reference",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Humanities International Complete",
+      "scope": "BadgerLink statewide.",
+      "details": "Full-text works on literature, philosophy, arts and history.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Humanities International Complete\nFull-text information on literature, philosophy, the arts, and history\nNearly 1,240 full-text journals\nContent for students, researchers, and educators interested in all aspects of the humanities, with worldwide content pertaining to literary, scholarly and creative thought",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Library and Information Science Source",
+      "scope": "BadgerLink statewide.",
+      "details": "Library and information science research.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Library and Information Science Source..\nResearch database for library and information science students, professionals, and policymakers.\nUpgrade from previously available Library, Information Science & Technology Abstracts with Full Text (LISTA with Full Text)\nBroad spectrum of topics like librarianship, classification, information management, and history of library studies.",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Literary Reference Source Plus",
+      "scope": "BadgerLink statewide.",
+      "details": "Literary criticism and reference works.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Literary Reference Source Plus\nCollection of literary criticism and reference works (previously named Literary Reference Center Plus)\nMore than 160,000 classic and contemporary poems\nMore than 37,000 classic and contemporary short stories\nMore than 8,000 classic novels\nMore than 36,000 plot summaries, synopses and work overviews\nMore than 86,000 articles/essays of literary criticism",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "newspapers_and_magazines",
+      "name": "MAS Complete",
+      "scope": "BadgerLink statewide.",
+      "details": "Popular magazines, books and multimedia across subjects.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "MAS Complete..\nA collection of popular magazines, books, and multimedia covering a wide-range of subject areas\nMore than 560 full-text popular high school magazines\nMore than 210 full-text reference books\nMore than 100,000 full-text biographies\nMore than 55,000 primary source documents\nAn image collection of more than 1.9 million photos, maps, flags and color PDFs",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "newspapers_and_magazines",
+      "name": "MasterFILE Complete",
+      "scope": "BadgerLink statewide.",
+      "details": "More than 2,300 full-text magazines and journals alongside reference books, primary documents and videos.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "MasterFILE Complete\nPopular full-text magazines, reference books and other sources from world's leading publishers\nCovers topics including business, health, education, fitness, sports and leisure, personal finance, general science, multicultural issues, DIY and fashion\nMore than 2,300 full-text magazines and journals\nMore than 870 full-text reference books\nMore than 73,000 full-text primary source documents\nMore than 1.6 million photos, maps and flags\nMore than 70,000 videos from the Associated Press (AP)",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "MEDLINE",
+      "scope": "BadgerLink statewide.",
+      "details": "Citations and abstracts for biomedical and health journals.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "MEDLINE\nBibliographic database containing citations and abstracts for biomedical and health journals used by health care professionals, nurses, clinicians, and researchers\nAbstracting & Indexing Database\nPremier Index for Biomedical Literature created by the United States National Library of Medicine\nFollows the Medical Subject headings (MeSH) for effective search and retrieval",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Merriam-Webster Unabridged Dictionary",
+      "scope": "BadgerLink statewide.",
+      "details": "Unabridged American dictionary.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Merriam-Webster Unabridged Dictionary\nThe largest, most comprehensive American dictionary\nMore than 700,000 definitions with 143,000 etymologies\nAlso includes Top 10 Lists, Word of the Day, and \"Ask the Editor\" videos\nIncluded in Britannica School",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "newspapers_and_magazines",
+      "name": "Middle Search Plus",
+      "scope": "BadgerLink statewide.",
+      "details": "Magazines and primary sources for middle grade readers.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Middle Search Plus\nMagazine and primary sources suitable for middle school students\nPopular middle school magazines, including Sports Illustrated Kids, Scholastic News, National Geographic\nPrimary source documents\nFull-text articles are searchable by reading level indicator (Lexile)​\nIncluded in Explora for Middle & High Schools",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "newspapers_and_magazines",
+      "name": "Military & Government Collection",
+      "scope": "BadgerLink statewide.",
+      "details": "Military and government news.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Military & Government Collection\nCurrent news for all branches of the military and government\nNearly 300 full-text journals and magazines\nFull-text publications include Defense Studies, Military Technology, Combat Edge, Foreign Affairs, Naval Forces and more\nAlso offers indexing and abstracts for hundreds of journals",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "newspapers_and_magazines",
+      "name": "Newspaper Source Plus",
+      "scope": "BadgerLink statewide.",
+      "details": "Full-text coverage of major newspapers.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Newspaper Source Plus..\nFull-text coverage of today's major newspapers\n63 million articles from more than 1,210 newspapers, 130 newswires, and 50 news magazines\nIncludes all staff articles for The Janesville Gazette, La Crosse Tribune, The Leader Telegram (Eau Claire), The Telegram (Superior), and The Wisconsin State Journal\nCover to cover coverage for Advance-Titan (Oshkosh), Capital Times, The Daily Reporter (Milwaukee), UWM Post (Milwaukee), Wisconsin Law Journal (Milwaukee), and Wisconsin State Journal",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "newspapers_and_magazines",
+      "name": "Newspapers.com Library Edition - World Collection",
+      "scope": "BadgerLink statewide.",
+      "details": "Historical newspapers from the 1700s to the 2000s including at least 150 Wisconsin titles and international newspapers.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Newspapers.com Library Edition - World Collection\nHistorical newspapers archive from the 1700s - 2000s containing thousands of well-known regional, state, and small local newspapers in the United States and other countries\nWisconsin Newspapers in BadgerLink Title List (includes titles from U.S. Newsstream, Archive of Wisconsin Newspapers, and Newspapers.com Library Edition World Collection)\nAt least 150 Wisconsin titles, additional United States, Canada, United Kingdom & Ireland, Australia, and Panama titles",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "NoveList",
+      "scope": "BadgerLink statewide.",
+      "details": "Fiction recommendations, read-alikes and discussion guides searchable by reading level.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "NoveList\nFiction recommendation resource with read-alikes, discussion guides, reading lists, and more\nSearch for books by keyword and reading level (Lexile)\nIncludes book recommendations created by book experts\nSearch by terms of appeal like style and mood",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "NoveList K-8",
+      "scope": "BadgerLink statewide.",
+      "details": "Children’s fiction recommendations, read-alikes and discussion guides.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "NoveList K-8\nChildren's fiction recommendation resource with read-alikes, discussion guides, reading lists, and more\nSearch for books by keyword and reading level (Lexile)\nIncludes book recommendations created by book experts\nSearch by terms of appeal like style and mood",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Poetry & Short Story Reference Source",
+      "scope": "BadgerLink statewide.",
+      "details": "Full-text poems and short stories alongside biographies and essays.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Poetry & Short Story Reference Source..\nFull-text classic and contemporary poems, short stories, biographies, essays, lesson plans, and learning guides (previously named Poetry & Short Story Reference Center)\nMore than 370,000 full-text poems, both classic and contemporary\nMore than 56,000 full-text short stories, both classic and contemporary\nMore than 4,000 full-text dramatic works\nMore than 2,600 audio recordings of poets reading their own works from the Academy of American Poets, poets reading works of other poets and podcasts from The Poetry Foundation\nHigh-quality videos provided by the Academy of American Poets and MacNeil/Lehrer Productions",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Points of View Reference Source",
+      "scope": "BadgerLink statewide.",
+      "details": "Research different sides of an issue and develop persuasive arguments.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Points of View Reference Source\nResources presenting multiple sides of an issue to help assess and develop persuasive arguments and essays, better understand controversial issues, and develop analytical thinking skills.\nFull-text database\nHundreds of topics, each with an Overview, Point, and Counterpoint and Guide to Critical Analysis\nBalance of materials from all viewpoints: leading political magazines, newspapers, radio & TV news transcripts, primary source documents, reference books, images, and research guides",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "newspapers_and_magazines",
+      "name": "Primary Search",
+      "scope": "BadgerLink statewide.",
+      "details": "Full-text magazines for elementary grades.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Primary Search\nFull-text magazines for elementary school\nContains nearly 100 full-text popular children's magazines\nCovers a variety of topics including endangered species, musicians, fitness, space exploration and more\nIncludes the Encyclopedia of Animals, Funk & Wagnalls New World Encyclopedia, and American Heritage Children's Dictionary\nFull-text articles are searchable by reading level indicator (Lexile) ​",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Professional Development Collection",
+      "scope": "BadgerLink statewide.",
+      "details": "A collection of education journals.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Professional Development Collection\nA collection of education journals\nIncludes 300 full-text, peer-reviewed journals\nMore than 200 educational reports\nIncludes Booklist, Education, Education Digest, Education Week, Educational Leadership, Journal of Education, Journal of Educational Research, Reading Teacher, and School Library Journal",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "newspapers_and_magazines",
+      "name": "Regional Business News",
+      "scope": "BadgerLink statewide.",
+      "details": "Full-text regional US and Canadian business publications.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Regional Business News..\nFull-text regional U.S. and Canadian business publications\nFull-text for 108 business magazines and newspapers\nFull-text coverage dating back to 1990",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Science Reference Source",
+      "scope": "BadgerLink statewide.",
+      "details": "Full-text science reference books, images and periodicals.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Science Reference Source..\nFull-text science reference books, images, and periodicals\nScience journals and magazines, images, reference eBooks, experiments, and more\nDiscover popular topics and core subjects like applied sciences, biology, chemistry, computer science, earth sciences, engineering, environmental science, forensics, health & wellness, mathematics, paleontology, physics, and space sciences & astronomy",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Small Engine Repair Source",
+      "scope": "BadgerLink statewide.",
+      "details": "Guides to repairing small engines.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Small Engine Repair Source\nDetailed, user-friendly repair guides for all manner of small engines (previously named Small Engine Repair Reference Center)\nMore than 450 full-text reference books with original photos and illustrations\nInformation on more than 25 years of engine models\nCoverage of more than 90,000 repairs\nA full collection of Clymer repair manuals, with new and updated content added regularly\nA unique, user-friendly interface",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Teacher Reference Center",
+      "scope": "BadgerLink statewide.",
+      "details": "Indexing and abstracts for education research.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Teacher Reference Center..\nResearch database for teachers providing indexing and abstracts for more than 220 peer-reviewed journals.\nAbstracting & Indexing Database - How Do I Access Full Text Articles? (how-to article)\nCovering subjects such as Assessment, Best practices, Continuing education, Instructional media, School administration, and Teacher education.",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "TeachingBooks for Libraries",
+      "scope": "BadgerLink statewide.",
+      "details": "Author interviews, activities, lesson plans and discussion guides for children’s and young adult books.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "TeachingBooks for Libraries\nPublic library interface focusing on enriching everyone's connection to children's and young adult books (previously named Book Connections)\nEmpowers all readers to:\nConnect deeply with a book they are reading\nGain new insights and understanding from award-winning authors\nReinforce cultural authenticity and perspectives with diverse books\nCultivate a life-long love of reading\nFind author interviews, lesson plans & interactive activities, discussion guides, and more to support literacy instruction\nThis resource is primarily for public libraries. See TeachingBooks for school libraries.",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "newspapers_and_magazines",
+      "name": "U.S. Newsstream",
+      "scope": "BadgerLink statewide.",
+      "details": "Current and archived US news going back to the 1980s, with same-day access to over 250 titles.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "U.S. Newsstream..\nCurrent and archival to 1980s U.S. news featuring key national and regional sources including The New York Times, the Wall Street Journal, Washington Post, Los Angeles Times, Boston Globe, Newsday, and Chicago Tribune as well as over 80 Gannett titles.\nWisconsin Newspapers in BadgerLink Title List (includes titles from U.S. Newsstream, Archive of Wisconsin Newspapers, and Newspapers.com Library Edition World Collection)\nDaily updates and same day publication access to over 250 titles\nIncludes newswires, news journals, television and radio transcripts, blogs, podcasts, and digital-only websites.",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Wisconsin Historical Society Family History Records",
+      "scope": "BadgerLink statewide.",
+      "details": "Wisconsin Historical Society indexes, state censuses, wills and probate records on Ancestry.",
+      "limits": "Selected records from different periods between 1800 and 1987.",
+      "restrictions": "Wisconsin residents.",
+      "quote": "From personal interest to educational research, BadgerLink is Wisconsin's Online Library, providing Wisconsin residents access to licensed trustworthy resources from these current content providers.",
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Wisconsin Historical Society Family History Records..\nFamily history research records from the Wisconsin Historical Society records available on Ancestry\nCollection of family history-related government records covering various time periods between 1800 and 1987\nBirth, Death, and Marriage Indexes, State Censuses, and Wills and Probate Records",
+          "url": "https://badgerlink.dpi.wi.gov/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://dnr.wisconsin.gov/topic/parks/library",
+      "date_read": "2027-01-01",
+      "snapshot": "wi-park.txt.gz"
+    },
+    {
+      "url": "https://wplc.info/about/projects/",
+      "date_read": "2027-01-01",
+      "snapshot": "wi-project.txt.gz"
+    },
+    {
+      "url": "https://wplc.info/for-patrons/policy-faqs/",
+      "date_read": "2027-01-01",
+      "snapshot": "wi-wplc.txt.gz"
+    },
+    {
+      "url": "https://getyourlibrarycard.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.shorewoodlibrary.org/discover/get_a_card.php",
+      "date_read": "2027-01-01",
+      "snapshot": "wi-shore.txt.gz"
+    },
+    {
+      "url": "https://mpl.org/library/library_card/",
+      "date_read": "2027-01-01",
+      "snapshot": "wi-mpl.txt.gz"
+    },
+    {
+      "url": "https://www.aramlibrary.org/site/borrowing/",
+      "date_read": "2027-01-01",
+      "snapshot": "wi-aram.txt.gz"
+    },
+    {
+      "url": "https://www.ci.brookfield.wi.us/156/Library-Cards",
+      "date_read": "2027-01-01",
+      "snapshot": "wi-brookfield.txt.gz"
+    },
+    {
+      "url": "https://www.butler.lib.wi.us/circulation-policy/",
+      "date_read": "2027-01-01",
+      "snapshot": "wi-butler.txt.gz"
+    },
+    {
+      "url": "https://bridgeslibrarysystem.org/library-resources/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "snapshot": "wi-bridges.txt.gz"
+    },
+    {
+      "url": "https://bridgeslibrarysystem.org/library-resources/library-catalog/",
+      "date_read": "2027-01-01",
+      "snapshot": "wi-cafe.txt.gz"
+    },
+    {
+      "url": "https://bridgeslibrarysystem.org/library-resources/digital-tools/",
+      "date_read": "2027-01-01",
+      "snapshot": "wi-tools.txt.gz"
+    },
+    {
+      "url": "https://bridgeslibrarysystem.org/library-resources/digital-tools/research/",
+      "date_read": "2027-01-01",
+      "snapshot": "wi-research.txt.gz"
+    },
+    {
+      "url": "https://badgerlink.dpi.wi.gov/about",
+      "date_read": "2027-01-01",
+      "snapshot": "wi-badger.txt.gz"
+    },
+    {
+      "url": "https://badgerlink.dpi.wi.gov/resources",
+      "date_read": "2027-01-01",
+      "snapshot": "wi-blist.txt.gz"
+    }
+  ]
+}
