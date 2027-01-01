@@ -1,5 +1,32 @@
 # Decisions
 
+## 2027-01-01 · Access reviews after batches 133, 135 and 136
+
+- [Chautauqua-Cattaraugus](https://ccls.overdrive.com/support/card)
+  names Salamanca, Ellington Farman, Darwin R. Barker and Myers Memorial.
+  Its roster also states that cardholders can borrow digital titles from
+  Mid-York. Preserved the three incomplete local page histories and
+  the exclusion at Barker. No claims based on a navigation label alone.
+- Nine Illinois systems match the [Digital Library of Illinois](https://dlil.overdrive.com/support/card),
+  [eMediaLibrary](https://emedialibrary.overdrive.com/support/card),
+  [Media On Demand](https://mediaondemand.overdrive.com/support/card)
+  or [Rolling Prairie](https://rpls.overdrive.com/support/card).
+  Batavia, Bedford Park and Blue Mound omit the district suffix on the
+  rosters. Each has a single matching public system. Bedford Park had
+  only a homepage title. The other eight sites excluded collection.
+  Independent searches for Avon and Bluffs returned directory entries,
+  consistent with [the worker's matches](workers/2.md). No library site
+  identified for either one.
+- Confirmed six more Michigan memberships from saved rosters. Matched
+  Hartland Cromaine to the survey's Cromaine District Library in Hartland.
+  [Dryden's collection](https://mmlc.overdrive.com/support/card) lists
+  books and audiobooks without a magazine category. Five systems exclude
+  collection. [Dowling's single TLS failure](workers/6.md) does not yet
+  establish an outage. Keep all six local reviews open.
+- Rechecked all fourteen local exclusions against cached rules. All 19
+  partner records retain unknown eligibility and fee fields. They do not
+  count toward substantive local reads.
+
 ## 2027-01-01 · Montana MT0047 through MT0039
 
 - [Livingston's directory entry](https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=755)
