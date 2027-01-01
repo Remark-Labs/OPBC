@@ -1,5 +1,32 @@
 # Decisions
 
+## 2027-01-01 · Minnesota from Henderson through Brownsdale and access review
+
+- Matched 13 systems in descending roster order against the
+  [Traverse des Sioux directory](https://www.tdslib.org/tds-members/find-your-library),
+  [SELCO directory](https://www.selco.info/find-a-library/) and the
+  City of Emily. Verified 236 excerpts against 49 saved pages for 94
+  benefits and the associated card answers. Reused digital membership
+  lists and Rochester's restrictions on visiting borrowers. Counted
+  Grand Meadow's Libby and OverDrive book access once.
+- Spring Grove's robots rules exclude all paths. No local content requested.
+  LeRoy's history and news give no current service rules. Retained SELCO
+  benefits and left both local reviews open. Houston limits reciprocal
+  borrowing to physical items. Its separate fee applies to Iowa and Wisconsin.
+- North Mankato's robots redirect returned 404 at the permitted destination.
+  Followed the county directory to the municipal library page. Kept the
+  resident restriction on digital services and the hotspot late fee.
+  Its FAQ confirms hoopla without specifying formats. Used `other` for
+  that collection. No eligibility inferred from statewide or nearby programs.
+- [Saint Peter](https://www.saintpetermn.gov/564/Seed-Library) lists both
+  33 and 30 seed packets and a closure until February 2027. Kept both
+  numbers and the closure. Its internet rules also conflict on supervised
+  access for children under ten. Omitted ambiguous printing prices.
+- Reconciled the [New York handoff](workers/1.md). NY0097 and NY0099
+  each failed twice on January 1. Their first follow-ups are due January 2
+  UTC. NY0106 and NY0107 have partner evidence only. Excluded both from
+  local reads. NY0104 has a separate local catalog page supporting its claim.
+
 ## 2027-01-01 · Access review for Illinois, Indiana, Massachusetts and New Hampshire
 
 - Verified 174 excerpts in 34 additional snapshots for 37 benefits at 17
