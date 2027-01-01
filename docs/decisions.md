@@ -1,5 +1,35 @@
 # Decisions
 
+## 2027-01-01 · Florida statewide and regional review
+
+- Checked 94 verbatim passages in 31 compressed texts for 31 benefits.
+  Reviewed robots evidence for all 36 pages, reusing the shard 2
+  archives for local policies. [Florida's description of FEL](https://dos.fl.gov/library-archives/about-us/fel/)
+  and participating libraries document reference books, databases and
+  research help. The FEL portal, state parks site and Tampa Bay consortium
+  homepage excluded a covered agent. No content was requested there.
+- The [state announcement](https://dos.fl.gov/communications/press-releases/2022/florida-public-libraries-partner-with-florida-state-parks-to-provide-free-state-park-passes/)
+  and [Lake County](https://www.mylakelibrary.org/news/news_release.aspx?id=4368)
+  give different September 2022 end dates for Real Florida Reader.
+  Neither supports current statewide entry. The documented pass is for
+  [Fruit & Spice Park through Miami-Dade](https://mdpls.org/museum-pass).
+  Deering Estate was explicitly unavailable. The county visitor page
+  returned HTTP 403, so the library supplies the admission terms.
+- Each of the six [Panhandle partner collections](https://panhandle.overdrive.com/support/card)
+  names all five others. Counted the reciprocal digital service once.
+  Preserved separate home collection descriptions. Heartland advertises
+  two providers. Its name appears in Tampa Bay's list, so the
+  [Heartland statement](https://www.myhlc.org/e-books-audiobooks)
+  is scoped to that cooperative without inferring broader membership.
+- [SWFLN](https://swfln.org/services/) requires a current sticker.
+  Other programs register existing cards or issue separate ones. Kept
+  each direction and local digital restriction separate. FLIN SHAREit
+  is interlibrary loan and does not establish walk-in card privileges.
+- Reviewed incoming records through #175. The two new Michigan outages
+  (MI0223 and MI0224) count as provisional. January 1 failures cannot
+  satisfy either later-day check. The coordinator cache also covered
+  2,680 page entries across the repository with no remaining denials.
+
 ## 2027-01-01 · Minnesota from Taylors Falls through Viking
 
 - Added 15 systems in descending shard 4 order and expanded Douglas County.
