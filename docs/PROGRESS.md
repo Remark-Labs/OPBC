@@ -6,11 +6,11 @@ The coordinator uses `--write` to refresh this report and the README together.
 
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
-| 1. Final library statuses | 398 | 8,851 | Missing files: 8,844. Provisional outages: 7. |
-| 2. Site coverage | 343 | 8,906 | 8,844 missing and 62 access reviews open. Outstanding retry days: 14. |
-| 3. Perk evidence | 4,025 perks checked | 8,844 systems and 164 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
-| 4. Card fields | 405 systems | 8,844 systems | 477 quoted answers. 215 records have all six answers unknown. |
-| 5. State and DC records | 10 | 41 | Files: 10. Topics reviewed: 40/204. Supported benefits: 60. |
+| 1. Final library statuses | 448 | 8,801 | Missing files: 8,794. Provisional outages: 7. |
+| 2. Site coverage | 373 | 8,876 | 8,794 missing and 82 access reviews open. Outstanding retry days: 14. |
+| 3. Perk evidence | 4,680 perks checked | 8,794 systems and 160 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
+| 4. Card fields | 455 systems | 8,794 systems | 532 quoted answers. 247 records have all six answers unknown. |
+| 5. State and DC records | 11 | 40 | Files: 11. Topics reviewed: 44/204. Supported benefits: 70. |
 | 6. Accuracy audits | 0 precision, 0 recall | 100 precision, 30 recall | Awaiting a complete sampling frame and independent reviews. |
 | 7. README | 2 fields | 2 fields | Counts and as-of date computed. Both measured figures pending. |
 
@@ -22,11 +22,11 @@ The coordinator uses `--write` to refresh this report and the README together.
 | 2 | 1,536 | 75 | 51 | 1,461 |
 | 3 | 1,536 | 75 | 60 | 1,461 |
 | 4 | 1,549 | 55 | 49 | 1,494 |
-| 5 | 1,537 | 75 | 54 | 1,462 |
-| 6 | 1,543 | 50 | 44 | 1,493 |
-| **All** | 9,249 | 405 | 329 | 8,844 |
+| 5 | 1,537 | 100 | 67 | 1,437 |
+| 6 | 1,543 | 75 | 61 | 1,468 |
+| **All** | 9,249 | 455 | 359 | 8,794 |
 
-`blocked_by_robots` 34 · `done` 321 · `no_website` 20 · `nothing_found` 23 · `site_unreachable` 7
+`blocked_by_robots` 46 · `done` 354 · `no_website` 20 · `nothing_found` 28 · `site_unreachable` 7
 
 ## Evidence checks
 
@@ -66,6 +66,14 @@ two later, distinct UTC retry days are documented.
 - AZ0106 — `blocked_by_robots`
 - AZ0122 — `nothing_found` — substantive read pending ([review](../data/reviews/AZ0122.json))
 - AZ0124 — `done` — substantive read pending ([review](../data/reviews/AZ0124.json))
+- AZ0137 — `nothing_found` — substantive read pending ([review](../data/reviews/AZ0137.json))
+- AZ0141 — `nothing_found` — substantive read pending ([review](../data/reviews/AZ0141.json))
+- AZ0160 — `done` — substantive read pending ([review](../data/reviews/AZ0160.json))
+- AZ0162 — `done` — substantive read pending ([review](../data/reviews/AZ0162.json))
+- AZ0163 — `done` — substantive read pending ([review](../data/reviews/AZ0163.json))
+- AZ0164 — `done` — substantive read pending ([review](../data/reviews/AZ0164.json))
+- AZ0173 — `nothing_found` — substantive read pending ([review](../data/reviews/AZ0173.json))
+- AZ0174 — `nothing_found` — substantive read pending ([review](../data/reviews/AZ0174.json))
 - CO0012 — `blocked_by_robots`
 - CO0015 — `blocked_by_robots`
 - CO0020 — `blocked_by_robots`
@@ -96,6 +104,18 @@ two later, distinct UTC retry days are documented.
 - GA0019 — `blocked_by_robots`
 - GA0020 — `blocked_by_robots`
 - GA0021 — `blocked_by_robots`
+- GA0023 — `blocked_by_robots`
+- GA0027 — `blocked_by_robots`
+- GA0029 — `blocked_by_robots`
+- GA0030 — `blocked_by_robots`
+- GA0032 — `blocked_by_robots`
+- GA0033 — `blocked_by_robots`
+- GA0036 — `blocked_by_robots`
+- GA0042 — `blocked_by_robots`
+- GA0044 — `blocked_by_robots`
+- GA0045 — `blocked_by_robots`
+- GA0046 — `blocked_by_robots`
+- GA0048 — `blocked_by_robots`
 - SD0103 — `nothing_found` — substantive read pending ([review](../data/reviews/SD0103.json))
 - SD0109 — `done` — substantive read pending ([review](../data/reviews/SD0109.json))
 - SD0118 — `done` — substantive read pending ([review](../data/reviews/SD0118.json))
