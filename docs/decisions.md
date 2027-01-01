@@ -3270,6 +3270,23 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - MI0178. Used the card page for free-card eligibility. The history page also mentions Moscow Township but does not confirm free cards there. The seed library was closed for winter, with reopening planned for March 2027. The teen page pairs a genealogy description with a high school e-book label, so that entry was omitted.
 - MI0179. The card page allows online renewals for adults but does not establish initial online registration. The room reservation page confirms capacity and approval requirements, and the services page gives the daily price.
 
+## Worker 2, 2027-01-01, nineteenth batch
+
+- IL0163. The About page confirms free Wi-Fi, fax and copying. The notary appears only in a heading. The children’s tracking sheets support independent reading.
+- IL0164. The homepage lists service labels and the Services page is an embedded calendar shell. Neither supplied full service sentences.
+- IL0167. The University of Illinois newspaper directory confirms the Elmwood street address and phone but lists no site. Searches by both name variants, address, phone and email found no public library site.
+- IL0168. The technology and circulation pages specify different maximum renewals for Chromebooks. Kept the agreed three-week term and left the renewal count out of the description.
+- IL0169. Omitted login instructions from El Paso’s newspaper and digital collection evidence.
+- IL0170. Book Walk and StoryQuest are self-guided activities available at any time. Omitted scheduled events and the list of services without sentences.
+- IL0171. The general loan chart differs from the item descriptions for games, puzzles and loom knitting kits. Kept the individual listings’ terms.
+- IL0087 and IL0173. [Illinois L2](https://librarylearning.org/central-public-library-district) identifies Central at 701 Oak Street A and notes shared delivery through Evansville. The [library homepage](https://evansvillepubliclibrary.weebly.com/) matches Evansville at 602 Public Street by both address and phone. Moved its 17 perks and archived evidence to IL0173. No separate Central site surfaced in L2 or searches by address, name, phone and email.
+- IL0175. The only stated annual nonresident price is for 2023. Left the current fee unknown.
+- IL0177. The Fairmount village page links to Vance Township Library. Its root returned 404, but the village’s direct history link led to working library policy pages.
+- IL0182. Kept the orchestra’s library pass program and its household restrictions, excluding individual performances. Omitted devices listed as coming soon, even when mentioned in suggested activities.
+- IL0184. No years accompany the winter signup and renewal incentives. Omitted them because current availability is unclear.
+- IL0185 and IL0186. Skipped services appearing only as list labels. Forreston’s adult books link contains card, interlibrary loan and reading assistance policies.
+- IL0187. The successful robots response specified Retry-After zero. Rechecked the rules before reading. The seven service pages exposed titles and skip links only. The homepage linked to navigation, news and event information without confirming a card benefit.
+
 ## 2027-01-01 · Worker 1 · Twelfth batch
 
 - NY0083 and NY0084. Both libraries use STLS-hosted sites linking to the shared digital resource guide. I reused the cached guide, kept system digital signup separate from local eligibility and omitted the historical post office designation.
