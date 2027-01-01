@@ -794,6 +794,27 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-01 · Worker 5 · Batch 8
+
+- IN0007 introduces its online database list with a sentence confirming access. Kept the sentence and list together. Individual card or computer requirements remain unknown because the page does not assign them by resource.
+- IN0008 publishes exceptions for students, township-funded cards and reciprocal cards separately from the general subscription amount. The reciprocal agreement excludes ebooks, databases and interlibrary loans.
+- IN0018 names six attractions in its family admission sentence. The Indiana History Center pass appears in the checkout schedule without a family admission promise. Kept these terms separate. Omitted database teasers that ended before a complete service sentence.
+- IN0022 explicitly rules out reciprocity with Evansville-Vanderburgh. Kept this statement limited to the named partner.
+- IN0023 describes a borrowing block at $5 in the FAQ and above $5 in the policy. Kept both sources without assigning a precise threshold.
+- IN0024 lists state-set nonresident fees without a dollar amount. Left the amount unknown. Printing prices come from a lending policy last updated in 2012.
+- IN0020 transfers Talking Books to the Indiana State Library. Excluded that referral from local services. The PLAC fee is explicitly dated 2026.
+- The initial wildcard audit was incomplete. The expanded check below covers named agents as well. Historical robots files were unavailable for 23 hosts, including some recorded 404 responses. No new visits were made for the audit.
+- IN0021 gives different Libby collection totals on Adult Services and its digital library page. Recorded the available formats without claiming a current total.
+- IN0030 gives two subscription prices in the same FAQ, $55 per year and $60. Preserved both in the snapshot and left the nonresident fee unknown.
+- IN0026 prints the price as “.10¢” per page. Retained the original wording without converting it. Hoopla formats are unspecified, so the service is under other.
+- IN0025 used the Jasper County Public Library section of IN.gov following the directory domain redirect. Excluded Indiana State Library Talking Books and open public ebook sites. Included JCPL’s own Walking Books delivery.
+- IN0027 excludes equipment advertised as coming soon and a pandemic-specific fax fee waiver. The database descriptions supply the quoted service text and adjacent service names are retained as additional sources.
+- IN0029 explicitly confirms in-library access for both groups of digital resources. The remote-access icons are absent from the text, so recorded in-library access with the named entries as supporting evidence. Omitted ambiguous labels and unspecified Hoopla formats.
+- IN0043 returned HTTP 301 with Retry-After at https://pcpls.org/robots.txt. Stopped all collection before following the redirect. No outage or disallow inferred. The response duration was not retained.
+- The expanded robots review supersedes earlier notes on AR0049, GA0013, GA0018, GA0024, GA0050, ID0098, IN0001, IN0002, IN0005, IN0015 and IN0033. Removed the excluded pages and quotes. Only IN0002 retained separate allowed sources, including the town’s ebook statement. No further requests to the excluded hosts. The earlier wildcard audit did not cover the additional named agents in scripts/robots.py.
+- IN0034 describes Hoopla conditionally for participating libraries and announces a change without stating current local terms. Omitted it. Circulation and room policies were attachment links only.
+- IN0044 includes archived author talks because the library explicitly offers on-demand viewing. Omitted the live schedule and bare service labels from the virtual library.
+
 ## 2027-01-01 · Worker 5 · Batch 7
 
 - ID0094 lists attractions and addresses without a sentence describing pass access. Omitted those entries and paused interlibrary loans. Recorded explicit STEAM and AccuQuilt offerings.
