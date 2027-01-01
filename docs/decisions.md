@@ -1,5 +1,28 @@
 # Decisions
 
+## 2027-01-01 · Montana MT0038 through MT0031
+
+- Continued from the end of shard 4. Matched each system to its own
+  public pages and used named partner rosters for shared collections.
+  [Havre-Hill](https://havrehilllibrary.org/about/) explicitly includes
+  Harlem in its four-library card network. Shared digital access alone
+  does not establish reciprocal card privileges.
+- [Great Falls](https://greatfallslibrary.org/library-cards/) gives
+  an under-14 signature rule. Its [FAQ](https://greatfallslibrary.org/frequently-asked-questions/)
+  gives conflicting ages under a question about children under 14.
+  Used the dedicated card page. Kept the local seven- or 14-day
+  digital loan choice and the separate courier and mail charges for
+  interlibrary loans. Left military card fees unknown.
+- [Glasgow](https://www.glasgowlibrary.org/policies) names only some
+  neighboring county residents as eligible for free cards. Left the
+  counties unspecified. [Glendive](https://www.glendivelibrary.com/resources)
+  does not clearly identify which genealogy database its remote access
+  sentence refers to. Recorded on-site Ancestry access only.
+- [Hardin](https://www.bighorncountymt.gov/173/Library) lists several
+  prices and services without supporting sentences. Kept the documented
+  adult education services and verified shared digital benefits. Excluded
+  generic app recommendations and bare links across this batch.
+
 ## 2027-01-01 · Access reviews after batches 133, 135 and 136
 
 - [Chautauqua-Cattaraugus](https://ccls.overdrive.com/support/card)
