@@ -1,5 +1,20 @@
 # Decisions
 
+## 2027-01-01 · Indiana borrowing fees and access boundaries
+
+- The [state PLAC rules](https://www.in.gov/library/about/general-information/policies-of-the-indiana-state-library/plac-rules-and-guidelines/)
+  set the 2027 fee at $70. The board can pass all or part of the fee to
+  the patron (question 8). Keep the $65 quotes at IN0004, IN0009, IN0017
+  and IN0018 as local listings with no price year. The difference alone
+  cannot establish that those sites are outdated or that a board subsidizes
+  the card. Do not substitute $70 as the amount a patron pays locally.
+- Separate free resident access through [INSPIRE](https://www.inspire.in.gov/about-inspire)
+  from the [Indiana Digital Library](https://www.in.gov/library/services-for-libraries/indiana-digital-library/)
+  member collection. Use the INSPIRE directory for named services, retaining
+  its exact headings in evidence. Limit reciprocal agreements, Evergreen
+  borrowing and the Jasper-Dubois park backpack to the documented participants.
+  Kingman's park page supplied no usable terms.
+
 ## 2027-01-01 · Kentucky membership and site review after batch 7
 
 - Matched eleven systems by name to the saved [Kentucky Libraries
