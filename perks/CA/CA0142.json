@@ -1,0 +1,335 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "San Joaquin County residents can request an eCard by phone for immediate online access.",
+      "url": "https://www.ssjcpl.org/using/cards/get-a-library-card",
+      "date_read": "2027-01-01",
+      "quote": "San Joaquin County residents may get a Library eCard for access to the Library’s digital collection, online services, and databases. To get an eCard, please call your nearest branch library. Once issued an eCard, customers have immediate access to online resources and will receive their eCard in the mail. Anyone wishing to upgrade an eCard to full borrowing privileges may bring their card and valid ID to one of the 16 SSJCPL branches."
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Card renewal",
+      "details": "Renew a card every two years by phone or in person.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssjcpl.org/using/cards/get-a-library-card",
+      "date_read": "2027-01-01",
+      "quote": "Library cards expire every two years. You may renew your card by calling your nearest branch library or by visiting the Customer Service desk at your nearest library."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds and transfers",
+      "details": "Reserve materials or have another branch send them for pickup.",
+      "limits": "unknown",
+      "restrictions": "Use the requesting card for checkout.",
+      "url": "https://www.ssjcpl.org/using/cards/using-your-card",
+      "date_read": "2027-01-01",
+      "quote": "If the item is not available, you can reserve it to be held for you when it is returned, or have it sent from another branch for pickup. We send a courtesy notice by telephone, text, or email when the material is ready for you. You can also check My Account to see if an item is ready for pickup and update your notification information.",
+      "additional_sources": [
+        {
+          "quote": "Holds can only be checked out on the card that was used to request the Hold.",
+          "url": "https://www.ssjcpl.org/using/cards/using-your-card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Online databases",
+      "details": "Use 70 databases for free.",
+      "limits": "unknown",
+      "restrictions": "Home access requires a library card number and PIN.",
+      "url": "https://www.ssjcpl.org/using/cards/using-your-card",
+      "date_read": "2027-01-01",
+      "quote": "Use your library card to access 70 databases for FREE. To access databases at home you will need your library card number and your PIN number. Learn a new language with Mango Languages, a new skill with LinkedIn Learning, or a new hobby with Craftsy via Libby and so much more!"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "details": "Learn a language.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssjcpl.org/using/cards/using-your-card",
+      "date_read": "2027-01-01",
+      "quote": "Learn a new language with Mango Languages, a new skill with LinkedIn Learning, or a new hobby with Craftsy via Libby and so much more!"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LinkedIn Learning",
+      "details": "Learn new skills.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssjcpl.org/using/cards/using-your-card",
+      "date_read": "2027-01-01",
+      "quote": "Learn a new language with Mango Languages, a new skill with LinkedIn Learning, or a new hobby with Craftsy via Libby and so much more!"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Craftsy",
+      "details": "Learn a hobby through Libby.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssjcpl.org/using/cards/using-your-card",
+      "date_read": "2027-01-01",
+      "quote": "Learn a new language with Mango Languages, a new skill with LinkedIn Learning, or a new hobby with Craftsy via Libby and so much more!"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Use computers at any branch with a card and PIN.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssjcpl.org/using/cards/using-your-card",
+      "date_read": "2027-01-01",
+      "quote": "You can use your library card and PIN number to access any public computer at any location in the SSJCPL system."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eLibrary",
+      "details": "Access ebooks and digital audiobooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssjcpl.org/using/cards/using-your-card",
+      "date_read": "2027-01-01",
+      "quote": "Access eBooks and eAudiobooks, movies, music, and more with our eLibrary collection."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "eLibrary",
+      "details": "Access movies and music.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssjcpl.org/using/cards/using-your-card",
+      "date_read": "2027-01-01",
+      "quote": "Access eBooks and eAudiobooks, movies, music, and more with our eLibrary collection."
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Tech Kits",
+      "details": "Borrow a Chromebook and hotspot together.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssjcpl.org/books/library-of-things/see-all-resources",
+      "date_read": "2027-01-01",
+      "quote": "Checkout a chromebook and hotspot combo at your library today! All kits come with an easy to carry bag and are available at your nearest library. Check for availability by calling 209-937-8221 or check the online catalog."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Stargazing Kits",
+      "details": "Borrow a telescope with an observing stool, flashlight, star guides and compass.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssjcpl.org/books/library-of-things/see-all-resources",
+      "date_read": "2027-01-01",
+      "quote": "Explore the cosmos with our new Stargazing Kits! Our kits include everything you need to begin exploring the night sky including a StarSense telescope, observing stool, flashlight, star guides and compass, all contained in a carry bag."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Storytime Kits",
+      "details": "Choose among 30 themed kits with seven books each.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssjcpl.org/books/library-of-things/see-all-resources",
+      "date_read": "2027-01-01",
+      "quote": "SSJCPL has 30 different storytime kits available for circulation. Please check our catalog to view the kits and check their availability.",
+      "additional_sources": [
+        {
+          "quote": "These themed storytime kits feature diverse characters to allow children to see themselves in a story. Each kit contains 7 books for reading aloud with toddlers and preschools and an info sheet containing tips and storytime songs and rhymes.",
+          "url": "https://www.ssjcpl.org/books/library-of-things/see-all-resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Wi-Fi hotspot",
+      "details": "Borrow a hotspot.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssjcpl.org/books/library-of-things/see-all-resources",
+      "date_read": "2027-01-01",
+      "quote": "Borrow a WiFi hotspot today! Check our catalog for availability."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Discover & Go",
+      "details": "Reserve printable museum passes.",
+      "limits": "Up to two reservations at a time.",
+      "restrictions": "Valid SSJCPL card and age 16 or older. Bring the printed pass and photo ID on the reserved date.",
+      "url": "https://www.ssjcpl.org/events-services/services/discover-go",
+      "date_read": "2027-01-01",
+      "quote": "Discover & Go provides access to museum passes that can be printed online. Each Discover & Go pass expires immediately after the reservation date; no returns required and no possibility for overdue fines. Library users can make reservations online by excursion date or by venue and print out a pass from home. Patrons without Internet access can reserve a pass by telephone or in person at any SSJCPL branch library.",
+      "additional_sources": [
+        {
+          "quote": "You must have a valid SSJCPL card You must be at least 16 years old You may have up to 2 reservations at a time",
+          "url": "https://www.ssjcpl.org/events-services/services/discover-go",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The pass is for use only by the person named and only on the date specified. No photocopies are allowed. Valid ID is required.",
+          "url": "https://www.ssjcpl.org/events-services/services/discover-go",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The person making the reservation must be physically present and in possession of the printed pass and a photo ID when entering the museum or attraction.",
+          "url": "https://www.ssjcpl.org/events-services/services/discover-go",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "park_passes",
+      "name": "California State Library Parks Pass",
+      "details": "Get free entrance and parking at participating state parks.",
+      "limits": "Three weeks. One vehicle with up to nine people.",
+      "restrictions": "unknown",
+      "url": "https://www.ssjcpl.org/books/library-of-things/ca-state-park-passes",
+      "date_read": "2027-01-01",
+      "quote": "3. Entrance and Parking are free at participating California state parks.",
+      "additional_sources": [
+        {
+          "quote": "Passes are good for one vehicle with up to 9 people.",
+          "url": "https://www.ssjcpl.org/books/library-of-things/ca-state-park-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "This park pass is valid for 3 weeks.",
+          "url": "https://www.ssjcpl.org/books/library-of-things/ca-state-park-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "LINK+",
+      "details": "Request items unavailable locally for pickup at the library.",
+      "limits": "Books and some media circulate for 21 days with one 21-day renewal. Selected media circulate for seven days without renewal.",
+      "restrictions": "unknown",
+      "url": "https://www.ssjcpl.org/books/borrow/link-plus",
+      "date_read": "2027-01-01",
+      "quote": "Patrons from member libraries may electronically request an item not available in their own library and it is delivered to them at their library for check-out.",
+      "additional_sources": [
+        {
+          "quote": "The loan period for books and some media is 21 days with one 21-day renewal.",
+          "url": "https://www.ssjcpl.org/books/borrow/link-plus",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The loan period for selected media is 7 days. No renewal is allowed for media selected for 7-day loan.",
+          "url": "https://www.ssjcpl.org/books/borrow/link-plus",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "ABCmouse",
+      "details": "Access educational activities for children aged 2–8+.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssjcpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "ABCmouse is a learning platform for children ages 2–8+, with more than 8,500 activities that teach reading, math, science, health, social studies, art and music."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Access World News",
+      "details": "Browse news from over 200 countries.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssjcpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Read and browse local, regional, and global news from 200+ countries."
+    },
+    {
+      "type": "other",
+      "name": "Beanstack",
+      "details": "Join reading challenges for all ages.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssjcpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Join reading challenges for all ages."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "BookFlix",
+      "details": "Explore animated stories and puzzles for pre-K through grade three.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssjcpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "A paired fiction and nonfiction eBook Library for preK-3 kids. Enjoy animated classic storybooks and fun puzzles."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Escolar",
+      "details": "Use a Spanish-language resource for elementary and secondary students.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssjcpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Empodere a sus estudiantes de primaria y secundaria con el mejor y más confiable recurso digital en español para inspirar y acelerar el aprendizaje."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica School",
+      "details": "Research subjects using articles, videos and primary sources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ssjcpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Britannica School features thousands of reliable and up-to-date articles, images, videos, and primary sources on a diverse range of subjects."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.ssjcpl.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.ssjcpl.org/using/cards/get-a-library-card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.ssjcpl.org/using/cards/using-your-card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.ssjcpl.org/books/library-of-things/see-all-resources",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.ssjcpl.org/events-services/services/discover-go",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.ssjcpl.org/books/library-of-things/ca-state-park-passes",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.ssjcpl.org/books/borrow/link-plus",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.ssjcpl.org/databases",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
