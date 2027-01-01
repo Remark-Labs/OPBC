@@ -1751,3 +1751,31 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - MD0001. Chromebook loans remain available. The Get Connected page explicitly suspends hotspot lending. The Library of Things checkout terms differ from the on-site Maker’s Loft supervision rules. Out-of-state educators with proof of work in the county can request a waiver, but no general fee amount was confirmed.
 - MD0002. The [Anne Arundel County robots file](https://www.aacpl.net/robots.txt) excludes the root path for OPBCResearch. No content requested.
 - MD0003. Only assigned remote access to databases when the specific listing says so. The general page says some are on-site only. Used the database access sentence with additional entries when listings have only a description. Kept the temporary year-end in-person service interruption with each affected social service. No price or venue inferred from the general card page.
+
+## 2027-01-01 · Worker 3, eleventh batch
+
+- MS0005 · Omitted the hoopla claim attributed specifically to the discontinued Mississippi Library Commission subscription. The card application label does not confirm online registration. The Dancing Rabbit eligibility and access sentences support only reciprocal borrowing.
+- MS0006 · Two card pages differ on the geographic scope of nonresident charges. Recorded the $25 annual option without assigning the fee to adjoining counties. The complete checkout list explicitly names Kindles, Fit Kits, cake pans and games. Preserved separate limit and loan-period rows. Omitted sewing machines and laptops described only by table rows.
+- MS0008 and MS0012 · The directory’s www Blogspot hostname failed certificate verification and the old Greenwood .com host timed out. Confirmed the corresponding non-www Blogspot and Greenwood .org sites independently and checked robots on each before use.
+- MS0009 · The application page expressly accepts applications by email. No online instant card, interlibrary loan or renewal terms inferred from linked instructions.
+- MS0011 · No Gumdrop entitlement after its posted May 2025 end date. Meeting room links and service price rows alone were insufficient. The explicit mobile printing instructions support that service. Left the ambiguous printer price units unstated.
+- MS0016 · Harrison describes local hoopla circulation limits without tying them to the discontinued state subscription. Kept the separate Instant and Flex limits. The FAQ and card page disagree about guardians for 17-year-olds, so that boundary remains unknown.
+- MS0008 · The policy index names partner loans and equipment, but no sentence confirms terms or availability. The eight HTML pages yielded no qualifying offer. No policy files opened.
+- MS0010 · Online signup grants a digital card. Saved the adjacent requirement for in-person verification before physical loans or computer use.
+- MS0012 · Greenwood’s fax fee combines a decimal with a cents sign. Preserved the posted row without converting it. The seven service and policy pages plus homepage exhaust the review allowance.
+- MS0013 · The card page identifies free access to five counties for residents, workers, property owners and students. Nonresident price not specified. Captured the library-only restriction for Ancestry.
+- MS0015 · Only service rates and labels appeared for faxing, photocopying and printing. No document services inferred. ABCmouse explicitly offers free in-library access.
+- MS0021 · The non-www robots endpoint returned HTTP 200 with a Location header identifying the www site and a zero-second Retry-After. Checked the official www hostname independently with the normal minimum pause.
+- MS0026 · A second wildcard group at lines 80–81 excludes all paths. No homepage or service requests.
+- MS0014 · Borrowing Basics and the dedicated pages conflict on Library of Things renewals, monthly digital quotas and magazine checkout limits. Left disputed limits unknown, retained the exact source text and preserved the children’s exception to specialty late charges. The homepage redirected to hcls.info, which passed a separate robots review.
+- MS0021 · The www host includes a later wildcard group excluding every path. No content requested.
+- MS0017 · Recorded the nonresident household renewal periods and waiver option together. Used the local hoopla page for borrowing caps and account eligibility.
+- MS0019 · The interlibrary loan entry directly invites patrons to borrow books upon request. Omitted equipment names and technology labels that lack supporting sentences.
+- MS0027 · The FAQ limits current interlibrary borrowing to large print and audio CDs. Applied this narrower statement alongside the general loan description. The library explicitly says it currently lacks a notary.
+- MS0025 · Statewide library card availability does not extend the stated Tupelo and Lee County seed eligibility. The Mississippi Library Partnership description does not specify reciprocal card rights or delivery terms.
+- MS0028 · The FAQ explains that forms can be obtained online and returned at a branch. The application page mentions mailed cards but does not establish remote submission in a sentence. Online signup remains unknown.
+- MS0022 · Used Union County’s current New Albany site. The checkout page states universal free eligibility and explicitly introduces a list of items for home use. Kept the full list as evidence. Excluded the database access code.
+- MS0023 · The library explicitly says anyone can get a card and explains how people without an address can request one. No residency or fee assumptions added.
+- MS0024 · The collection policy lists possible examples only. The hotspot page explicitly ends hotspot lending. Chromebook eligibility is stated both as over 18 and as 18+, so the exact boundary is unresolved.
+- MS0029 · The FAQ excludes privileged nonresidents from Libby and hoopla ebook and digital audio access. Kept those exceptions. Each spring’s seed service is recurring and supply-limited.
+- MS0030 · The temporary card sentence directly follows the reciprocal card sentence without a space. Kept the complete statements separately, including the one-month period for temporary cards.
