@@ -1,5 +1,39 @@
 # Decisions
 
+## 2027-01-01 · Illinois access review after PR #128
+
+- Rechecked the [worker directory matches](workers/2.md). Altona had no
+  identifiable library website. Keep Assumption open because the municipal
+  page had contact information and hours only. Neither counts as a read.
+
+## 2027-01-01 · Montana MT0055 through MT0048
+
+- [Sheridan County in Plentywood](https://www.shercolibrarymt.org/resources)
+  is distinct from Sheridan Public Library. Its shared catalog membership
+  alone does not establish borrowing at other libraries. [Plains](https://plainslibrary.org/policies/)
+  requires proof of residence or a $50 returnable deposit for a temporary
+  card. The deposit does not establish a nonresident fee. The two limits
+  for children overlap at age 12.
+- [Philipsburg](https://www.pburglibrary.org/imagination-library)
+  advertises books for children under six. The eligibility and mailing
+  terms both end at the fifth birthday. Used the explicit terms.
+  [Moore](https://mooremt.gov/moore-memorial-library) describes a study
+  space but does not promise access to a specific state library trunk.
+- Missoula excludes GPTBot. The [Plains partner roster](https://plainslibrary.org/partner-libraries/)
+  and [Philipsburg rules](https://www.pburglibrary.org/find-anything-partners-sharing-grou)
+  independently establish participation. No local read credited.
+  [Miles City](https://www.milescitypubliclibrary.com/post/library-faqs)
+  limits incoming partner holds during probation. Its policy page offers
+  a PDF only. Left that file unopened.
+- [Manhattan](https://www.manhattancommunitylibrary.com/library-policies)
+  serves the entire community and the [state directory](https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1143)
+  classifies it as public. Used only public services. Its FAQ explicitly
+  says cards are free to all with the specified proof of identity and address.
+- The [Phillips County directory entry](https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1019)
+  lists no website or catalog. Name, town, county and catalog searches
+  found no local library site. Used only the MontanaLibrary2Go listing
+  for Malta. The state directory does not count as a local read.
+
 ## 2027-01-01 · Montana MT0063 through MT0056
 
 - [Sheridan’s town page](https://www.townofsheridanmt.org/library)
