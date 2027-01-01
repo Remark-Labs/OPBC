@@ -2524,3 +2524,15 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - NY0054. I used the DVD-specific two-renewal limit over the general four. I counted the duplicate overhead projector once. The temporary card sentence establishes digital access without confirming a permanent online registration. NYPL’s separate card offer was excluded.
 - NY0055. The Great Courses and Craftsy posts end their service sentences in URLs without punctuation. I kept those exact sentences. The Ancestry post has a title only.
 - NY0056. Lakewood confirms the Day Adventure Pass program in full sentences. I recorded one program and omitted individual venue offers listed as fragments.
+
+## Worker 2, 2027-01-01, fourteenth batch
+
+- IL0029. Omitted summer 2026 concert tickets. The makerspace rules say age 12 or above but the FAQ says over 12. No definitive eligibility for age 12 inferred.
+- IL0030. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Find a Library](https://findalibrary.net/illinois/avon/village-of-avon-public-library/) match Avon at 105 South Main Street, Fulton County. The latter explicitly reports no identified website. Independent name, address and phone searches yielded directories and reports only.
+- IL0031. Printing and laminating prices use decimal values followed by cents. Left the amounts unknown. BookRun does not explicitly describe a delivery method.
+- IL0037. The [Cook County directory](https://www.cookcountyclerkil.gov/sites/default/files/pdfs/2023%20Cook%20County%20Directory%20of%20Elected%20Officials.pdf#page=79) matches the address and lists bedfordparklibrary.com. Only HOME appeared in the readable page, with no discoverable service links. Flag for incomplete read review. No scripts executed.
+- IL0039. Bellwood lists 10 Libby items on [Adult Services](https://www.bellwoodlibrary.org/adult-services) and 20 on [Read and Listen Online](https://www.bellwoodlibrary.org/read-and-listen-online). Kept the limit unknown. The digital newspaper archive dates also vary by page, so omitted date ranges.
+- IL0044. Berkeley labels two databases Complete but calls them Premier in the descriptions. Recorded the supported business and academic search functions without specifying the editions.
+- IL0049. The Illinois Senate district pass uses a separate application tied to legislative residency. Omitted it from local card benefits. The library lists several digital platforms only in format tables, so recorded general downloads and services with explanatory sentences.
+- IL0051. The services page lists prices for fax, notary and copying without sentences explaining those services. Omitted those entries. Recorded remote printing based on the explicit ePrint instruction.
+- IL0053. The [University of Illinois](https://www.library.illinois.edu/inp/participant_results_wp.php?location=Bluffs+Public+Library) and [Illinois directory](https://publiclibraries.com/state/illinois/) match the location and phone in [Find a Library](https://findalibrary.net/illinois/bluffs/bluffs-public-library/), which explicitly reports no site found. No official site surfaced in name and phone searches.

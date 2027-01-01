@@ -1,0 +1,402 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "makerspace_and_equipment",
+      "name": "3D printing",
+      "details": "Have designs printed for a fee.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mybpl.org/patron",
+      "date_read": "2027-01-01",
+      "quote": "The library offers 3D print services to the community. For a small fee, we can print your 3D creations. See the 3D Printing page for more details."
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Assistive device loans",
+      "details": "Borrow handheld magnifiers, book holders and large-print playing cards.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mybpl.org/patron",
+      "date_read": "2027-01-01",
+      "quote": "The library offers a collection of assistive devices for people with disabilities. This collection includes a variety of handheld magnifiers, as well as book holders, large print playing cards, and other items that are available to check out. See a complete list of assistive devices here."
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "CCTV magnifier",
+      "details": "Magnify text for low-vision reading.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mybpl.org/patron",
+      "date_read": "2027-01-01",
+      "quote": "The library also owns a state-of-the-art CCTV text magnifier. This magnifying device can help those with low vision to read books, sort out their bills, or decipher a prescription medicine bottle."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Memory kits",
+      "details": "Borrow puzzles, books and activities for people experiencing memory issues.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mybpl.org/patron",
+      "date_read": "2027-01-01",
+      "quote": "Memory kits are available for checkout and include an assortment of figets, puzzles, and books geared towards patrons who may be encountering memory issues, cognitive decline, early stage dementia, or related conditions. See a complete list of memory kits here."
+    },
+    {
+      "type": "document_services",
+      "name": "Simple Scan",
+      "details": "Scan to a flash drive, email or fax.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mybpl.org/patron",
+      "date_read": "2027-01-01",
+      "quote": "The library has multiple scanners for public use. Use the Simple Scan touchscreen station to scan and save to a flash drive, email, or fax. The Simple Scan Station comes equipped with a flatbed scanner for books and magazines, as well as a high speed document scanner. You can scan items and save them in several different formats including PDF, Searchable PDF, JPEG, TIFF, and Word document."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Tax forms",
+      "details": "Pick up selected federal and state tax forms.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mybpl.org/patron",
+      "date_read": "2027-01-01",
+      "quote": "The library has a small selection of federal and state tax forms. Please contact us for the full list of forms available. Tax forms are typically received in January or February."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Use free wireless internet throughout the library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mybpl.org/patron",
+      "date_read": "2027-01-01",
+      "quote": "We provide a free wireless network throughout the library. Laptop computers equipped with wireless cards should automatically detect and connect to our network (network name/SSID: Library.Guest)."
+    },
+    {
+      "type": "document_services",
+      "name": "Wireless printing",
+      "details": "Print wirelessly.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mybpl.org/patron",
+      "date_read": "2027-01-01",
+      "quote": "Wireless printing is also available."
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Print in black and white or color.",
+      "limits": "Ten free pages daily, then $0.20 per color side or $0.05 per black and white side.",
+      "restrictions": "unknown",
+      "url": "https://mybpl.org/patron",
+      "date_read": "2027-01-01",
+      "quote": "Black & white and color printing is available from all computers. Patrons can print up to 10 pages per day for free. After 10 pages, color printing is $0.20 per side and black and white printing is $0.05 per side. Cash, credit, or debit are accepted."
+    },
+    {
+      "type": "document_services",
+      "name": "Photocopying",
+      "details": "Copy on the main level.",
+      "limits": "$0.05 per black and white side or $0.20 per color side.",
+      "restrictions": "unknown",
+      "url": "https://mybpl.org/patron",
+      "date_read": "2027-01-01",
+      "quote": "Photocopiers are available on the main level. Black and white copies cost $0.05 per side. Color copies cost 20¢ per side. Cash, credit, or debit are accepted."
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "details": "Send faxes from the business office.",
+      "limits": "Local $1 per page. Long distance $2 then $1 per additional page. International $3 then $2 per additional page.",
+      "restrictions": "Cash only. Some destinations excluded.",
+      "url": "https://mybpl.org/patron",
+      "date_read": "2027-01-01",
+      "quote": "Faxing is available through the library's Business Office. Cash only. Credit cards not accepted. The library's fax number is 630-529-3243. Prices: Local Chicagoland area codes 1st page: $1.00 Additional page(s): $1.00 each Long distance 1st page: $2.00 Additional page(s): $1.00 each International (some countries cannot be faxed to) 1st page: $3.00 Additional page(s): $2.00 each"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Homebound delivery",
+      "details": "Receive free materials at home or a residential facility.",
+      "limits": "unknown",
+      "restrictions": "Bloomingdale residents with a valid card who are seniors without transport or limited by illness, surgery or disability.",
+      "url": "https://mybpl.org/patron",
+      "date_read": "2027-01-01",
+      "quote": "Seniors without transportation and anyone limited in their ability to visit the library due to illness, surgery, or disabilities are eligible to receive free delivery of library materials at their home or residential facility. Homebound patrons must live in Bloomingdale and have a valid library card. Call the Adult Services Department at 630-924-2730 or fill out our online application to set up homebound service."
+    },
+    {
+      "type": "document_services",
+      "name": "Lamination",
+      "details": "Laminate letter-sized or smaller items.",
+      "limits": "$0.10 per pouch, cash only.",
+      "restrictions": "Use library-sold pouches only.",
+      "url": "https://mybpl.org/patron",
+      "date_read": "2027-01-01",
+      "quote": "The library offers an 8.5\" x 11\" letter sized laminator for patron use. Laminating pouches must be purchased for use (cash only). Ask at the Reference Desk for assistance. The library sells standard letter sized (8.5” x 11”) pouches in 3 mil thickness. Each pouch costs 10¢ (cash only). Patrons can also laminate multiple smaller sized items in the pouches (like wallet sized cards). We DO NOT allow patrons to use their own pouches. If you need more involved laminating services, please visit an office supply store."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study rooms",
+      "details": "Reserve an eight-person group or two-person quiet room free by phone or in person.",
+      "limits": "Book up to two weeks ahead for two hours daily, extendable to four if nobody waits. Held 15 minutes.",
+      "restrictions": "High school and older. No local card required.",
+      "url": "https://mybpl.org/patron",
+      "date_read": "2027-01-01",
+      "quote": "The library has 2 study rooms available for reservation: 1 Group Study Room (8 people max) 1 Quiet Study Room (2 people max, no talking) To reserve a study room, visit the Adult Reference Desk or call 630-924-2730. Study room reservations are not available online. Study rooms can be booked up to 2 weeks in advance. Advanced reservations can be booked for 2 hours max per day. If no one else is waiting to use the room, room use can be extended up to 4 hours max per day. Rooms held for 15 minutes for reservations. Open to all patrons in high school and older (not restricted to Bloomingdale cardholders) and free to use​. If there are no advanced registrations, rooms are available on a first come, first served basis.​"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Text a librarian",
+      "details": "Text questions during regular library hours.",
+      "limits": "Free apart from carrier rates.",
+      "restrictions": "unknown",
+      "url": "https://mybpl.org/patron",
+      "date_read": "2027-01-01",
+      "quote": "Text a librarian is available during regular library hours. Text: mybpl To: 833-445-8848 Type your question Save 833-445-8848 in your contacts as mybpl There is no charge for this service, but your carrier's standard message rates apply."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Voter registration",
+      "details": "Register at the Adult Services Reference Desk when a registrar is available.",
+      "limits": "Library registration closes 28 days before the election.",
+      "restrictions": "Bring two IDs including one showing current address. See quoted eligibility requirements.",
+      "url": "https://mybpl.org/patron",
+      "date_read": "2027-01-01",
+      "quote": "Residents can register to vote at the Adult Services Reference Desk. Please call the Reference Desk at 630-924-2730 to make sure there is a registrar on duty. In order to register to vote, you must meet the following qualifications: You must be a United States citizen. You must be at least 18 years old on or before the next election. You must live in your election precinct at least 30 days before the next election. You cannot claim the right to vote anywhere else. Bring two forms of identification, one of which must show your current address. Naturalized citizens must bring the exact date and court/city of their naturalization or a current, valid U.S. passport. Voter registration closes at the library 28 days prior to an upcoming election. More information about voting is available online at the DuPage Election Commission."
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Talking Book and Braille Service",
+      "details": "Receive free audiobooks and braille by mail or download.",
+      "limits": "unknown",
+      "restrictions": "Illinois residents unable to read standard print because of a temporary or permanent visual or physical disability.",
+      "url": "https://mybpl.org/patron",
+      "date_read": "2027-01-01",
+      "quote": "The Illinois State Library's Talking Book and Braille Service (TBBS) provides free audiobook and braille library services via postal mail or digital download to any Illinois resident who is unable to read standard print material due to a permanent or temporary visual or physical disability."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum Adventure Pass",
+      "details": "Get free or reduced admission.",
+      "limits": "One pass per household per seven days, first come, first served.",
+      "restrictions": "In person with a valid Bloomingdale card.",
+      "url": "https://mybpl.org/museumpasses",
+      "date_read": "2027-01-01",
+      "quote": "Use the smartest card - your library card - to receive free or discounted admission at participating Chicago area museums and attractions. Museum Adventure Pass In-person requests only. Passes are available in-person at the library's Adult Reference Desk or the Youth Services Desk. Patrons must have a valid Bloomingdale Public Library card to check out a pass. If you don't have a Bloomingdale Public Library card, please visit your home library to check out a pass. Patrons can check out one pass per family/household, per loan period (7 days). Families/households can check out a new pass once the old one has expired. Passes are limited and available on a first come, first serve basis. For availability, check the Museum Pass website or call the Adult Reference Desk at (630) 924-2730."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Explore More Illinois",
+      "details": "Reserve attraction passes online.",
+      "limits": "Three active reservations per card. No cancellation after printing or downloading.",
+      "restrictions": "Valid Bloomingdale card.",
+      "url": "https://mybpl.org/museumpasses",
+      "date_read": "2027-01-01",
+      "quote": "Explore More Illinois Passes are available online through the Explore More Illinois website. Patrons must have a valid Bloomingdale Public Library card to check out a pass. If you don't have a Bloomingdale Public Library card, please visit your home library to check out a pass. Patrons can have three active reservations per library card. Once one of the reservation dates has passed, you can make another reservation. Passes are limited and available on a first come, first serve basis. For availability, log into the Explore More Illinois website. Please cancel your reservation(s) if unable to attend, or the reservation will count as being used. Remember that once you print or download your pass, you cannot cancel your reservation."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Digital downloads",
+      "details": "Download ebooks, audiobooks, magazines, movies and TV shows with a Bloomingdale card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mybpl.org/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "With your Bloomingdale Public Library card, you can download eBooks, audiobooks, magazines, movies, and TV shows. Read or watch on a computer or compatible phone, tablet, eReader, or streaming device."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Flipster",
+      "details": "Read digital magazines.",
+      "limits": "Weekly issues expire in two days in the app. Monthly or seasonal issues expire in seven days.",
+      "restrictions": "unknown",
+      "url": "https://mybpl.org/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "Digital magazines - In the mobile app, weekly titles expire in 2 days. Monthly or seasonal titles expire in 7 days."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "TumbleBookLibrary",
+      "details": "Access animated books for elementary school children and younger.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mybpl.org/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "TumbleBookLibrary is for children in elementary school and younger. It includes animated books, read-along picture books, graphic novels, and more. Books are always available with unlimited access from any device with an internet connection."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "TeenBookCloud",
+      "details": "Read ebooks and graphic novels or listen to audiobooks for middle and high school readers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mybpl.org/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "TeenBookCloud is for patrons in middle school through high school. It includes eBooks, graphic novels, audiobooks, and more. Items are always available with unlimited access from any device with an internet connection."
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Tablets",
+      "details": "Borrow tablets at circulation.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mybpl.org/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "The library offers various eReader, tablets, and MP3 players for checkout at the Circulation Desk."
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "eReaders",
+      "details": "Borrow or place a hold on an eReader.",
+      "limits": "One per family for two weeks. One renewal absent holds.",
+      "restrictions": "Bloomingdale residents 18 or older with no fines over $5. Return directly to circulation staff.",
+      "url": "https://mybpl.org/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "The library offers various eReader, tablets, and MP3 players for checkout at the Circulation Desk. eReader Circulation Policy eReaders circulate for 2 weeks. eReaders may be placed on hold. One renewal if there are no holds. eReaders can only be checked out to Bloomingdale residents whose accounts are in good standing (no fines in excess of $5.00). Restricted to use by cardholders ages 18 and older. The eReader must be returned inside the library and handed directly to a staff member at the Circulation Desk. Check out is limited to one per family."
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "MP3 player",
+      "details": "Load music and audiobooks onto a borrowed player. Files are deleted on return.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mybpl.org/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "The library has an MP3 player available for checkout at the Circulation Desk, so you can load your own music or audiobooks. Please be aware that the library deletes all files stored on the MP3 player when it is returned."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Digital reading help",
+      "details": "Schedule individual help with electronic books, audio and magazines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mybpl.org/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "Get started using electronic books, audiobooks, and magazines. We'll work with you one-on-one to become a downloadables expert! Please contact the Adult Services Reference Desk at 630-924-2730 to schedule an appointment."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Request items outside SWAN from US libraries.",
+      "limits": "Five pending requests. Usually free, with option to decline lender fees. Request renewals before the due date.",
+      "restrictions": "Bloomingdale cardholders.",
+      "url": "https://mybpl.org/InterlibraryLoan",
+      "date_read": "2027-01-01",
+      "quote": "For items not owned in our SWAN online catalog, we can interlibrary loan (ILL) items for Bloomingdale Public Library cardholders. Patrons may have five pending ILL requests at a time.",
+      "additional_sources": [
+        {
+          "quote": "We can place interlibrary loan requests for most items, and requests are made to libraries throughout the United States (not internationally). Please note that the following items may not be loaned by other libraries:",
+          "url": "https://mybpl.org/InterlibraryLoan",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Interlibrary loan is generally provided free of charge. Occasionally, lending libraries charge a fee. In these cases, you can choose to pay the fee or cancel the request. Patrons must approve the fee before the item is borrowed.",
+          "url": "https://mybpl.org/InterlibraryLoan",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Depending on the loaning library's policies, interlibrary loans may only be renewed once. Renewals must be requested before the item is due.",
+          "url": "https://mybpl.org/InterlibraryLoan",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Use computers and internet free.",
+      "limits": "unknown",
+      "restrictions": "Valid Bloomingdale or SWAN card or free pass.",
+      "url": "https://mybpl.org/computers",
+      "date_read": "2027-01-01",
+      "quote": "The library has multiple computers available for public use. The Bloomingdale Public Library offers free access to computers and the Internet. Visitors may use their valid Bloomingdale or SWAN library card or they may request a free Internet use pass to access these resources. In addition, the library has laptop checkout available at both desks."
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Laptop checkout",
+      "details": "Borrow a laptop at either desk.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://mybpl.org/computers",
+      "date_read": "2027-01-01",
+      "quote": "The library has multiple computers available for public use. The Bloomingdale Public Library offers free access to computers and the Internet. Visitors may use their valid Bloomingdale or SWAN library card or they may request a free Internet use pass to access these resources. In addition, the library has laptop checkout available at both desks."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Rent-A-Tech",
+      "details": "Schedule free individual help with computer projects and equipment.",
+      "limits": "Advice only. No repairs or settings changes.",
+      "restrictions": "unknown",
+      "url": "https://mybpl.org/computers",
+      "date_read": "2027-01-01",
+      "quote": "The Bloomingdale Public Library offers this service to patrons needing extra help with a computer project or learning to use new equipment. Patrons can schedule one on one assistance by calling 630.924.2766 or emailing here. They will be asked what help is needed and what days and times work with their schedule. Based on the answers to those questions they will be paired up with the Computer Services staff member who best meets their needs. Staff will not perform repairs on equipment or make any changes to settings, they are there to work in an advisory capacity and guide patrons through problems that might otherwise frustrate them. There is no charge for this service."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Local History Room",
+      "details": "Visit the archives during library hours.",
+      "limits": "Staff availability varies. Groups should schedule ahead.",
+      "restrictions": "unknown",
+      "url": "https://mybpl.org/CommunityServices",
+      "date_read": "2027-01-01",
+      "quote": "The Local History Room was established in 1999 to maintain existing archives and further collect manuscripts, photographs, oral histories, and published items pertinent to the history of the Village of Bloomingdale. If you are researching genealogy or have an interest in Bloomingdale history, the Local History Room contains a wealth of information to help you in your search. The Local History Room is open during library hours, but staff availability varies. If you are visiting with a group, please schedule ahead, so we have adequate staff to meet your needs. Contact the Local History staff at 630-924-2765 or by email at bdlh@mybpl.org."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting and conference rooms",
+      "details": "Reserve rooms for 10 to 80 people online or at the business office.",
+      "limits": "Application and fee required.",
+      "restrictions": "Qualifying local groups with at least one resident member. Meetings must be public. No commercial, social or private events.",
+      "url": "https://mybpl.org/rooms",
+      "date_read": "2027-01-01",
+      "quote": "The library has 3 meeting rooms and 1 Conference Room available for reservation to local groups. A fee and application are required to book a meeting room. Room A (40 people max) Room B (40 people max) Room C (25 people max) Rooms A/B (80 people max) Conference Room (10 people max) To reserve a meeting room, visit the Business Office or reserve a meeting room online. Meeting Room Information: Meeting rooms can be booked by non-profit organizations and organizations engaged in educational, cultural, intellectual, civic, or charitable activities. Meetings must be open to the public and at least one or more members of the group/organization must be Bloomingdale residents. Meeting rooms cannot be booked by commercial groups or for social or private functions. A meeting is defined as commercial if the purpose of the meeting is to advertise, promote, or sell a product or service; train and motivate employees; or for all other business-related functions such as market research, interviewing applicants, etc."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.mybpl.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://mybpl.org/patron",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://mybpl.org/museumpasses",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://mybpl.org/ebooks",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://mybpl.org/InterlibraryLoan",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://mybpl.org/computers",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://mybpl.org/CommunityServices",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://mybpl.org/rooms",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
