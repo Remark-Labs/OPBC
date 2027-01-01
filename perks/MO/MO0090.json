@@ -1,0 +1,728 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free for residents and business owners in Sedalia.",
+      "quote": "Residents (or business owners) of the City of Sedalia may get a library card at no cost.",
+      "url": "https://sedalialibrary.com/library-card/",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Pettis County household cards cost $20 per year outside the city.",
+      "quote": "Residents of Pettis County may get a library card for an annual fee of $20 for your entire household.",
+      "url": "https://sedalialibrary.com/library-card/",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": {
+      "details": "Outside Pettis County, $25 per household annually.",
+      "quote": "Anyone who resides outside of Pettis County may get a library card for an annual fee of $25 for your entire household.",
+      "url": "https://sedalialibrary.com/library-card/",
+      "date_read": "2027-01-01"
+    },
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Checkout with alternate ID",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "To check out materials, a library card is preferred, but if you forget your library card, an alternate form of ID will be accepted.",
+      "quote": "To check out materials, a library card is preferred, but if you forget your library card, an alternate form of ID will be accepted.",
+      "url": "https://sedalialibrary.com/library-card/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "Time limits apply when others are waiting.",
+      "restrictions": "unknown",
+      "details": "Eight first-come, first-served workstations for work and education.",
+      "quote": "We have 8 public desktops available on a first come, first served basis.",
+      "url": "https://sedalialibrary.com/services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "These computers are workstations for education and work purposes.",
+          "url": "https://sedalialibrary.com/services/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Time limits are enforced if patrons are waiting.",
+          "url": "https://sedalialibrary.com/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "*WIFI access is available at the front desk for use with personal devices while in the library.",
+      "quote": "*WIFI access is available at the front desk for use with personal devices while in the library.",
+      "url": "https://sedalialibrary.com/services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Print from public computers at $0.20 per black and white page or $0.50 in color.",
+      "quote": "Patrons may print documents from the public computers.",
+      "url": "https://sedalialibrary.com/services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Black and White – $0.20/page\nColor – $0.50/page",
+          "url": "https://sedalialibrary.com/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "SPOT Global Printing",
+      "limits": "unknown",
+      "restrictions": "No login or account required.",
+      "details": "Send jobs remotely and pay at the circulation desk.",
+      "quote": "Patrons may use the SPOT Global Printing App to send print jobs from their computer, phone or tablet, from anywhere they have internet access, to the library’s printer.",
+      "url": "https://sedalialibrary.com/services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The print jobs are ready to be claimed & paid for at the circulation desk.",
+          "url": "https://sedalialibrary.com/services/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Patrons do not need a login or account in order to use this service.",
+          "url": "https://sedalialibrary.com/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Copying",
+      "limits": "unknown",
+      "restrictions": "No color copying.",
+      "details": "Black and white copies are $0.15 per page.",
+      "quote": "Patrons may use the copy machine (located in the front lobby) to make copies or scan documents.",
+      "url": "https://sedalialibrary.com/services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Black and White – $0.15/page",
+          "url": "https://sedalialibrary.com/services/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "No color option on the copy machine.",
+          "url": "https://sedalialibrary.com/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Scan documents using the lobby copier.",
+      "quote": "Patrons may use the copy machine (located in the front lobby) to make copies or scan documents.",
+      "url": "https://sedalialibrary.com/services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Faxing",
+      "limits": "unknown",
+      "restrictions": "No international faxes.",
+      "details": "Staff send local and toll-free faxes for $3 for up to ten pages. Long distance costs $3 for the first page and $1 per additional page.",
+      "quote": "Faxing can be done by Library staff members.",
+      "url": "https://sedalialibrary.com/services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "No international faxes please.",
+          "url": "https://sedalialibrary.com/services/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Local & Toll-Free numbers: $3.00/ entire document (up to 10 pages)",
+          "url": "https://sedalialibrary.com/services/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Long distance numbers: $3.00/ first page & $1.00/each additional page",
+          "url": "https://sedalialibrary.com/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Home delivery",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "If you have a library card, but can’t visit the building because of age, illness or disability-we will bring the library to you!",
+      "quote": "If you have a library card, but can’t visit the building because of age, illness or disability-we will bring the library to you!",
+      "url": "https://sedalialibrary.com/services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Wolfner enrollment assistance",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "We can also come to your home and assist you in signing up for the Wolfner Talking Book and Braille Library.",
+      "quote": "We can also come to your home and assist you in signing up for the Wolfner Talking Book and Braille Library.",
+      "url": "https://sedalialibrary.com/services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "If our library does not have a book that you need, we can request if from another library for you.",
+      "quote": "If our library does not have a book that you need, we can request if from another library for you.",
+      "url": "https://sedalialibrary.com/services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Excel High School",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Enjoy the convenience of 24/7 access to coursework and self-paced classes at no cost to you.",
+      "quote": "Enjoy the convenience of 24/7 access to coursework and self-paced classes at no cost to you.",
+      "url": "https://sedalialibrary.com/services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Excel High School",
+          "url": "https://sedalialibrary.com/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "BRYTE tutoring",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Get 24/7 on-demand support from BRYTE, an AI-powered tutor.",
+      "quote": "Get 24/7 on-demand support from BRYTE, an AI-powered tutor.",
+      "url": "https://sedalialibrary.com/services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Wolfner Library",
+      "limits": "unknown",
+      "restrictions": "For Missourians unable to use standard print materials because of disability.",
+      "details": "Free mailed audio, braille and large-print books and playback equipment.",
+      "quote": "Wolfner Library is a free library service for Missourians who are unable to use standard print materials due to a visual or physical disability.",
+      "url": "https://sedalialibrary.com/services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Materials are mailed to and from library patrons at their homes, postage paid.",
+          "url": "https://sedalialibrary.com/services/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The library’s collection includes fiction and nonfiction audio, braille, and large print books for all ages.",
+          "url": "https://sedalialibrary.com/services/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Over seventy (70) magazine subscriptions are available, and the library loans playback machines to those using audio books.",
+          "url": "https://sedalialibrary.com/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Book Match",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Personalized reading suggestions by email after completing a survey.",
+      "quote": "Then, sit back as we compile some suggestions and email them to you.",
+      "url": "https://sedalialibrary.com/services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Our Book Match Survey is just another way of saying “librarians matching people with books they like.” As librarians, we love to do this.",
+          "url": "https://sedalialibrary.com/services/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "All you need to do is fill out this short survey so we can get to know your reading style.",
+          "url": "https://sedalialibrary.com/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "PIN required.",
+      "details": "Read or listen to downloads and send ebooks to Kindle.",
+      "quote": "You can read or listen to downloaded books through the free app Libby.",
+      "url": "https://sedalialibrary.com/access-ebooks-audiobooks/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You can even have eBooks delivered to a Kindle or Kindle App through Libby.",
+          "url": "https://sedalialibrary.com/access-ebooks-audiobooks/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Due to a security update, Libby requires a PIN to login.",
+          "url": "https://sedalialibrary.com/access-ebooks-audiobooks/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Missouri Libraries 2 Go",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "You can borrow eBooks and audiobooks from your library’s Missouri Libraries 2 Go collection.",
+      "quote": "You can borrow eBooks and audiobooks from your library’s Missouri Libraries 2 Go collection.",
+      "url": "https://sedalialibrary.com/access-ebooks-audiobooks/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "TumbleBookLibrary",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Animated books, graphic novels and more for K–6.",
+      "quote": "Our Tumblebooks collection has over 1100 titles, with content most appropriate for those in grades K-6.",
+      "url": "https://sedalialibrary.com/access-ebooks-audiobooks/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "It includes animated talking picture books, chapter books, videos, non-fiction titles, graphic novels, playlists, and books in French and Spanish.",
+          "url": "https://sedalialibrary.com/access-ebooks-audiobooks/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "details": "Borrow audiobooks, ebooks, comics and graphic novels.",
+      "quote": "Hoopla is an all-in-one media service where you can browse hundreds of titles in six different formats—audiobooks, eBooks, comics/graphic novels, full music albums, movies, and TV—and instantly borrow, then download or stream, the titles of your choice!",
+      "url": "https://sedalialibrary.com/access-ebooks-audiobooks/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "With your library card, you have access to Hoopla.",
+          "url": "https://sedalialibrary.com/access-ebooks-audiobooks/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "details": "Stream music, movies and TV.",
+      "quote": "Hoopla is an all-in-one media service where you can browse hundreds of titles in six different formats—audiobooks, eBooks, comics/graphic novels, full music albums, movies, and TV—and instantly borrow, then download or stream, the titles of your choice!",
+      "url": "https://sedalialibrary.com/access-ebooks-audiobooks/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "With your library card, you have access to Hoopla.",
+          "url": "https://sedalialibrary.com/access-ebooks-audiobooks/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "EBSCO eBooks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "You can also download and borrow eBooks through EBSCO to read on your computer or reader app.",
+      "quote": "You can also download and borrow eBooks through EBSCO to read on your computer or reader app.",
+      "url": "https://sedalialibrary.com/access-ebooks-audiobooks/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Scholarly journals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The database contains more than 2,100 journals and over 1,700 peer-reviewed, full-text journals.",
+      "quote": "The database contains more than 2,100 journals and over 1,700 peer-reviewed, full-text journals.",
+      "url": "https://sedalialibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Book discussion resources",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find book trailers, movies with authors, audio performances, discussion questions, and more — all great ways to engage with books together!",
+      "quote": "Find book trailers, movies with authors, audio performances, discussion questions, and more — all great ways to engage with books together!",
+      "url": "https://sedalialibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Digital Literacy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Digital Literacy empowers learners with digital citizenship skills to navigate today’s virtual landscape.",
+      "quote": "Digital Literacy empowers learners with digital citizenship skills to navigate today’s virtual landscape.",
+      "url": "https://sedalialibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Education journals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "This collection provides focus on education by provide full text for over 500 high-quality education journals.",
+      "quote": "This collection provides focus on education by provide full text for over 500 high-quality education journals.",
+      "url": "https://sedalialibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Elementary school research",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "This interface is designed specifically for elementary school students according to their needs and search abilities and includes reading level indicators to simplify discovery of grade-appropriate content.",
+      "quote": "This interface is designed specifically for elementary school students according to their needs and search abilities and includes reading level indicators to simplify discovery of grade-appropriate content.",
+      "url": "https://sedalialibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Middle school research",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "This interface is designed specifically for middle school students according to their needs and search abilities.",
+      "quote": "This interface is designed specifically for middle school students according to their needs and search abilities.",
+      "url": "https://sedalialibrary.com/online-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "This interface is graphically rich and provides access to age-appropriate materials.",
+          "url": "https://sedalialibrary.com/online-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "High school research",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "This interface is designed specifically for high school students according to their needs and search abilities.",
+      "quote": "This interface is designed specifically for high school students according to their needs and search abilities.",
+      "url": "https://sedalialibrary.com/online-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "This interface has a simple search that quickly delivers relevant results including articles, essays, and primary source documents to help successful research.",
+          "url": "https://sedalialibrary.com/online-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "General research",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "This interface is designed specifically for general research in a public library.",
+      "quote": "This interface is designed specifically for general research in a public library.",
+      "url": "https://sedalialibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Rosen Financial Literacy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The Rosen Financial Literacy database makes economics and personal finance easy to understand and highly engaging.",
+      "quote": "The Rosen Financial Literacy database makes economics and personal finance easy to understand and highly engaging.",
+      "url": "https://sedalialibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Encyclopedia read-aloud",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The listen feature enables you to have the computer read the encyclopedia entries out loud.",
+      "quote": "The listen feature enables you to have the computer read the encyclopedia entries out loud.",
+      "url": "https://sedalialibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Full-text magazine and reference database",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "This database contains full-text magazine articles, reference books, documents, and more about various topics including business, health, education, general science, multicultural issues, and more.",
+      "quote": "This database contains full-text magazine articles, reference books, documents, and more about various topics including business, health, education, general science, multicultural issues, and more.",
+      "url": "https://sedalialibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newspaper Source",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Newspaper Source provides cover-to-cover full-text for over 400 regional (U.S.), national (U.S.), and international newspapers, and full-text transcripts from television & radio news shows.",
+      "quote": "Newspaper Source provides cover-to-cover full-text for over 400 regional (U.S.), national (U.S.), and international newspapers, and full-text transcripts from television & radio news shows.",
+      "url": "https://sedalialibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Résumé templates",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Resumes cover a wide range of occupations and preparation levels with easy-to-follow instructions, helpful samples, and templates.",
+      "quote": "Resumes cover a wide range of occupations and preparation levels with easy-to-follow instructions, helpful samples, and templates.",
+      "url": "https://sedalialibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Student self-help resources",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "This resource provides middle and high school students with up-to-date, nonjudgmental, self-help support.",
+      "quote": "This resource provides middle and high school students with up-to-date, nonjudgmental, self-help support.",
+      "url": "https://sedalialibrary.com/online-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Topics covered include diseases, drugs, alcohol, nutrition, mental health, suicide, bullying and LGBTQ+ information.",
+          "url": "https://sedalialibrary.com/online-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "VetNow",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "VetNow offers live online assistance for veterans and their families.",
+      "quote": "VetNow offers live online assistance for veterans and their families.",
+      "url": "https://sedalialibrary.com/online-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Connect with a live navigator to get help determining your VA benefits, translating your resume for civilian jobs, building academic skills, and so much more!",
+          "url": "https://sedalialibrary.com/online-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Wall Street Journal",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access The Wall Street Journal from anywhere!",
+      "quote": "Access The Wall Street Journal from anywhere!",
+      "url": "https://sedalialibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ERIC",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "ERIC (Education Resources Information Center) contains more than 1.6 million records and links to hundreds of thousands of full-text documents.",
+      "quote": "ERIC (Education Resources Information Center) contains more than 1.6 million records and links to hundreds of thousands of full-text documents.",
+      "url": "https://sedalialibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Missouri Family Resources",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Missouri Family Resources is a free statewide resource website and mobile app that houses a variety of local resources for families with young children.",
+      "quote": "Missouri Family Resources is a free statewide resource website and mobile app that houses a variety of local resources for families with young children.",
+      "url": "https://sedalialibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Missouri Census Data Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The MCDC data archive includes many national collections as well as Missouri-specific data.",
+      "quote": "The MCDC data archive includes many national collections as well as Missouri-specific data.",
+      "url": "https://sedalialibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Mayo Clinic",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The Mayo Clinic has a database of information about different illnesses, healthy living, drugs, tests, and procedures.",
+      "quote": "The Mayo Clinic has a database of information about different illnesses, healthy living, drugs, tests, and procedures.",
+      "url": "https://sedalialibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Occupational Outlook Handbook",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The Occupational Outlook Handbook contains information about a wide-range of occupations with job summaries, work environment, education, pay, job outlook, and more.",
+      "quote": "The Occupational Outlook Handbook contains information about a wide-range of occupations with job summaries, work environment, education, pay, job outlook, and more.",
+      "url": "https://sedalialibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LingoHut",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "LingoHut is your go-to spot for learning a language without the hassle.",
+      "quote": "LingoHut is your go-to spot for learning a language without the hassle.",
+      "url": "https://sedalialibrary.com/online-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "No fees, no logins—just straightforward, effective language lessons at your fingertips.",
+          "url": "https://sedalialibrary.com/online-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting rooms",
+      "limits": "unknown",
+      "restrictions": "Reserve at least 24 hours ahead.",
+      "details": "Two meeting rooms are available at no charge.",
+      "quote": "We offer two amazing meeting spaces to our community at no charge.* Both rooms are located on the 2nd floor of the library (handicap accessible).",
+      "url": "https://sedalialibrary.com/reserve-a-meeting-room/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "* A minimum of 24 hours’ notice is required to reserve a meeting room.",
+          "url": "https://sedalialibrary.com/reserve-a-meeting-room/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Local genealogy collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The library has an extensive collection of local genealogy materials available for use in researching your family tree.",
+      "quote": "The library has an extensive collection of local genealogy materials available for use in researching your family tree.",
+      "url": "https://sedalialibrary.com/genealogy/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Genealogy records",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Billions of genealogy records, including census, SSDI and military service data are available for you to discover and explore.",
+      "quote": "Billions of genealogy records, including census, SSDI and military service data are available for you to discover and explore.",
+      "url": "https://sedalialibrary.com/genealogy/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Cemetery and grave records",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search or browse cemeteries and grave records for ancestors and famous persons from around the world.",
+      "quote": "Search or browse cemeteries and grave records for ancestors and famous persons from around the world.",
+      "url": "https://sedalialibrary.com/genealogy/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Genealogy research requests",
+      "limits": "Allow at least 48 hours for a response.",
+      "restrictions": "unknown",
+      "details": "Request genealogy research by email.",
+      "quote": "Please email us to make a research request.",
+      "url": "https://sedalialibrary.com/genealogy/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Depending on the size of your request, please give us at least 48 hours to respond.",
+          "url": "https://sedalialibrary.com/genealogy/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://sedalialibrary.com/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://sedalialibrary.com/library-card/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://sedalialibrary.com/services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://sedalialibrary.com/access-ebooks-audiobooks/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://sedalialibrary.com/online-resources/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://sedalialibrary.com/reserve-a-meeting-room/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://sedalialibrary.com/policies/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://sedalialibrary.com/genealogy/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
