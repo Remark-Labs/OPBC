@@ -3596,6 +3596,34 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - MI0266. The laptop policy describes front desk use with a two-hour limit and does not confirm take-home use. Classified it under public computing.
 - MI0267. The roster uses Township and the card page uses District. The library’s own online resources page uses Township. Kept the card page’s service boundaries. Truncated resource previews support provider availability only where a complete sentence names the service.
 
+## Worker 2, 2027-01-01, twenty-first batch
+
+- IL0213. Both connection attempts to the Glenwood-Lynwood robots file timed out. Recorded site_unreachable.
+- IL0216 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Grande Prairie Public Library District](https://grandeprairie.org/). The robots endpoint returned HTTP 200 with HTML. No readable policy was confirmed.
+- IL0217 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Six Mile Regional Library District](https://www.smrld.org/). The robots endpoint returned HTTP 403. No content requested.
+- IL0214. Golconda lists a free city card and a $24 annual county rate. Kept each at its stated geographic scope. The reciprocal rule concerns use of an existing card, not a statewide application.
+- IL0218. Grant Park lists a $50 nonresident charge without a period. Omitted the Boundless login prompt because it does not establish current access.
+- IL0219. The digital collection page names apps without connecting each one to specific formats. Recorded the formats at collection level.
+- IL0220. The $33 household fee is labeled FY 2025–26. Current fee unknown. The standalone price list lacks service sentences for fax, scanning, copying and lamination. The local history page confirms obituary and article copies.
+- IL0222. Greenfield’s homepage covers hours and story time. Its About page describes the building and fundraising history. Neither confirms a qualifying benefit.
+- IL0225. The homepage lists services by name alone. The makerspace policy confirms individual machines and charges $1 per half hour for 3D printing despite otherwise free equipment use.
+- IL0226. The directory lists Griggsville Public Library. North Pike District Library matches both the 119 South Corey Street address and the phone number.
+- IL0226. Omitted the discontinued Boundless app and the Libby sign-in directions. The Imagination Library page confirms free registration and age and county eligibility only.
+- IL0227. The homepage price list alone does not confirm copying, fax or scanning in a sentence. Kept the catalog’s free interlibrary order offer with the homepage’s hold service.
+- IL0228. The computer section gives a single color printing price. The copier table gives a range for color copies. Kept the two services separate.
+- IL0229. The About page describes internet use and training in a 2024 retrospective. Used current computer service terms and excluded the historical participation claims.
+- IL0230. The services page includes a size sentence for lamination. Omitted other standalone price labels and the catalog login hint.
+- IL0232. The visiting page explicitly refers to computer use and confirms student access. Attached its rate table. Omitted separate price-only offerings.
+- IL0238 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Herrick Township Public Library](https://search.illinoisheartland.org/). The directory identifies a shared catalog. Its root returned no HTML and I could not confirm a separate Herrick site.
+- IL0240 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Heyworth Public Library District](https://www.heyworthlibrary.com/). The robots endpoint returned HTTP 403. No content read.
+- IL0233. Excluded database descriptions that end mid-sentence. Used full sentences from the genealogy policy for copy charges and research assistance.
+- IL0234. Matched Library of Things items to their branch lists and the statement that the collection circulates free. Merged duplicate listings, including the card table and chairs. Used the three-item lending policy for these items and the five-item rule only for ordinary kits and games.
+- IL0236. Stopped when the bookmobile page returned HTTP 403. Its collection and checkout are confirmed by the homepage and Use of Materials page.
+- IL0237. The listed Henry domain failed TLS negotiation twice. Recorded site_unreachable without disabling any security checks.
+- IL0241. Used the $100 annual household fee effective September 2024, not the superseded $85 rate.
+- IL0242. The delivery page describes broad availability, then specifies narrower conditions under Who Qualifies. Used the detailed eligibility rule. Omitted the conflicting numbers of library consortium members.
+- IL0243. The delivery link redirected to a form. Did not open it. The meeting room page’s October–November 2026 closure period has passed.
+
 ## 2027-01-01 · Worker 1 · Thirteenth batch
 
 - NY0112. The homebound announcement has a title only. The FAQ mentions ECHO in a question but only the services page identifies current passes. Kept the four-day term for the two passes named in both places. Used the current system guide for digital services and omitted the older RBDigital reference.
