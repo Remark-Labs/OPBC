@@ -1,5 +1,32 @@
 # Decisions
 
+## 2027-01-01 · Indiana and New Hampshire reviews after batches 138 and 140
+
+- Removed nine event-only entries in Putnam County, Thorntown, Lebanon,
+  Westfield and Clayton. Group classes, meetings and storytimes do not
+  establish an on-demand service. [Westfield](https://wwpl.lib.in.us/services/makerspace/)
+  explicitly describes coding and robotics tools for children. Recorded
+  those uses in place of the workshop without assuming take-home loans.
+  Retained the teen board's service credit, Putnam County's technology
+  help and Vermillion County's take-home kits as separate benefits.
+  Counted Putnam's Libby and OverDrive digital books once and kept
+  the separate video benefit.
+- Verified six memberships from the archived [Indiana Digital Library](https://idl.overdrive.com/support/card)
+  roster. For Linton and Coatesville the roster supports audio and
+  magazines. The [state directory](https://www.in.gov/library/files/PL-Directory-2026.pdf#page=119)
+  identifies Fortville's system as Vernon Township Public Library.
+  Retained the local robots exclusion. No match for Hancock County.
+- [New Hampshire State Library](https://nh.overdrive.com/support/card)
+  names Tracy Memorial, Northumberland and Piermont. Added only shared
+  benefits. Two timeouts at Tracy Memorial on January 1 establish the
+  initial failure day. Its first eligible retry days are January 2 and 3.
+  Northumberland returned a homepage instead of robots rules and
+  Piermont returned 403. Keep both unresolved. Orford Free Library is
+  distinct from Orford Social Library. Flagged the list-only Orford page
+  and Pittsburg's location-only listing for further review.
+- These corrections used archived text and cached rules. No new local
+  page requests were made for these records.
+
 ## 2027-01-01 · Montana MT0038 through MT0031
 
 - Continued from the end of shard 4. Matched each system to its own
