@@ -1064,6 +1064,22 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-01 · Worker 5 · Batch 11
+
+- IN0101 Camden returned HTML after redirecting its robots file. Deferred without treating the response as permission, a disallow rule or a website outage.
+- IN0092 Peabody’s card page contains only a form and button. Left eligibility and online enrollment unknown. Room prices are published in two-hour increments including tax, with exceptions for tax-supported and nonprofit groups.
+- IN0090 The directory spelling wellscollibrary.org did not resolve. Matched wellscolibrary.org to the Wells County library in Bluffton by branch and telephone. Used paper dimensions for the larger print price because the accompanying paper name is inconsistent.
+- IN0112 Darlington’s robots file returned HTTP 500. Deferred without reading the site or inferring an outage.
+- IN0113 Ladoga links to OverDrive sign-in and the Evergreen catalog without any lending statement. Did not follow login links or use the catalog form.
+- IN0111 Linden lists both two and three weeks for ordinary loans, and both one and two renewals. Kept only the common seven-day movie period and left the present nonresident rate unknown because the price is specific to 2024.
+- IN0103 Colfax calls its wireless network hotspots and requires personal equipment. Recorded on-site Wi-Fi only. Kept the express homework printing exemption and copier rates separate from inconsistent general print rates.
+- IN0121 Monticello’s general fee page states $80 without a period. Its separate 2025 Lincoln Township grant notice is conditional on remaining funds. Omitted the grant and did not infer a current fee period from that notice.
+- IN0105 Kirklin lists a two-day video period and separate three-day and weekly DVD periods. Kept the DVD age rules without a loan period. The 2024 nonresident fee does not establish a current price.
+- IN0104 Frankfort lists home delivery on its current outreach page but links to a temporary pandemic expansion. Retained the service without assuming that the older schedule or eligibility rules still apply.
+- IN0125 Kewanna lists seating for up to 50 on Services and rooms for 80 or more on About. Retained meeting space with capacity unknown.
+- IN0117 Williamsport’s PLAC fee explicitly covers 2023. Omitted that price and kept only the undated nonresident rate with the payment period unknown.
+- IN0113 Crawfordsville names Ladoga-Clark in its [reciprocal borrowing program](https://crawfordsvillelibrary.in.gov/services/get-a-library-card/). Left this partner lead for verification separately from Ladoga’s own site.
+
 ## 2027-01-01 · Worker 5 · Batch 10
 
 - IN0065 Bourbon names a catalog of books and movies but does not state lending terms or another supported service. Excluded scheduled events and did not download the policy attachment.
