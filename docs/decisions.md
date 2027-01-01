@@ -2645,3 +2645,22 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - NH0085 · Raymond’s page explicitly offers porch pickup. Omitted the temporary quarantine-related extension of loan periods.
 - NH0087 · The Lego club is an event. The separate sentence offering take-home LEGO loans with a library card supports a borrowing perk.
 - NH0088 · Belmont’s eligibility text says residents over six receive free cards. Its policy allows cards starting at six. The fee at exactly six remains unconfirmed.
+
+## Worker 2, 2027-01-01, fifteenth batch
+
+- IL0051. Reclassified routine hold notification and desk pickup under circulation per the service boundaries. The separate 24-hour book drop remains under delivery and pickup.
+- IL0056. The FabLab page still describes a future opening in winter 2024, so omitted its equipment. The e-library describes a six-item monthly streaming allowance without naming the platform in the text. Kept the description without inferring a vendor.
+- IL0057. Kept Breese’s explicit lamination, digital reading and computer services. Omitted standalone pricing labels for 3D printing, faxing and copying where no sentence confirmed the service.
+- IL0058. The card page identifies $293 per family under the 2026 ordinance. Retained that year and omitted format-specific renewal counts because the extracted table does not associate the two columns with particular materials.
+- IL0059. Brimfield prints prices as fractional cents on the copy page and uses dollar amounts on another page. Omitted uncertain rates, including the extra charge for oversized posters.
+- IL0060. Both the directory domain and the www host timed out establishing a connection before any HTTP response. Recorded two timeouts as site_unreachable and fetched no content.
+- IL0064 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Leepertown Township Public Library](https://leepertown.lib.il.us/). Both the listed domain and www host failed certificate checks at robots.txt. No content requested.
+- IL0062 and IL0065. The [Illinois directory](https://publiclibraries.com/state/illinois/) identifies the Buda and Bushnell addresses and phones. [Buda](https://findalibrary.net/illinois/buda/mason-memorial-library-district/) and [Bushnell](https://findalibrary.net/illinois/bushnell/bushnell-public-library-district/) listings explicitly report no own site found. Independent name and phone searches turned up directories without a library website. The [university listing for Bushnell](https://www.library.illinois.edu/inp/participant_results_wp.php?location=Bushnell+Public+Library+District) confirms the same phone and address.
+- IL0067. The Cahokia pages combine decimal dollar-style prices and the word cents, so omitted ambiguous prices. The nonresident amount appears as a fee label without an eligibility sentence.
+- IL0069. Both attempts to read the Calumet City robots file timed out. No content fetched.
+- IL0070. The [municipal library page](https://www.villageofcalumetpark.org/village-of-calumet-park-library) directed readers to cpplibrary.org. Counted that discovery page in the eight-page budget.
+- IL0072. Camp Point describes six disc golf kits but does not state they can be borrowed. Omitted them.
+- IL0074 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Carbondale Public Library](https://carbondalepubliclibrary.org/). The robots endpoint returned HTTP 200 with HTML instead of a confirmed policy. Deferred without reading content.
+- IL0075. The nonresident fee is explicitly dated July 1, 2017. Preserved the historical date and marked the current amount unknown.
+- IL0076 and IL0077. [Illinois 211](https://search.211illinois.org/search/2f00d4ce-6e66-5dfb-b94f-73731396ac4a) lists casehalstead.org and [211 for Carmi](https://search.ne211.org/search/2e41b397-aa4a-5b91-9981-8f6c259b0962?entry=topic_card) lists the municipal library page. Both hosts disallowed access.
+- IL0080. The [Illinois directory](https://publiclibraries.com/state/illinois/) and [Find a Library](https://findalibrary.net/illinois/carrollton/carrollton-public-library/) agree on the Carrollton location and phone. The latter reports no website found. Independent name and phone searches returned no library site.
