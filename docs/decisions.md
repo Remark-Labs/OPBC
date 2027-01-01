@@ -1365,3 +1365,9 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - MO0114 · Webb City labels one fee schedule current and another explicitly for 2027. Kept both contiguous sentences and the household basis. The summary identifies the dated schedule without assuming an exact changeover day.
 - MO0118 · The annual $25 nonresident household charge applies starting February 1, 2027, to new accounts and updates of expired accounts. No earlier rate inferred. The VHS transfer page suggests a voluntary donation, not a fixed price.
 - MO0108 · The West Plains card instructions are a PDF. Skipped the attachment. Used the city’s public library page and its linked discovery catalog after checking separate robots rules and honoring the 20-second catalog delay.
+
+## 2027-01-01 · Worker 3, expanded robots review
+
+- The repository checker includes GPTBot and OAI-SearchBot in addition to the original collection agents. Applied it offline to cached rules and removed 755 perks, 207 snapshots and 273 page entries. This supersedes the earlier MO0004 interpretation. No new content requests to these hosts.
+- Marked 36 systems blocked_by_robots. Affected IDs are CO0026, CO0112, DC0001, MO0001, MO0004, MO0007, MO0012, MO0015, MO0019, MO0021, MO0023, MO0024, MO0027, MO0029, MO0034, MO0049, MO0056, MO0057, MO0059, MO0061, MO0067, MO0069, MO0074, MO0078, MO0080, MO0081, MO0083, MO0091, MO0100, MO0102, MO0103, MO0104, MO0105, MO0112, MO0114, MO0118. Host-specific rules are linked in the worker log.
+- MO0108 · Removed the discovery catalog sources excluded for GPTBot. The separate West Plains municipal site permits the reference assistance evidence, which remains in the record.
