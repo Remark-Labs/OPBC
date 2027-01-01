@@ -1,5 +1,34 @@
 # Decisions
 
+## 2027-01-01 · Repeated robots groups and partner evidence
+
+- The Python standard parser used by the coordinator missed a second
+  wildcard group denying all paths. I fetched local pages in error. Removed
+  the seven Greenwood snapshots and 61 local benefits, two regional
+  Greenwood claims and one Boone County card claim. Removed Paul Sawyier
+  from the state page list and discarded unpublished Florence pages.
+  These corrections supersede earlier local notes. They do not rewrite
+  prior Git commits. No further content requests to these hosts.
+- Applied [the offline checker](../scripts/robots.py) to the coordinator
+  cache and made it part of the request process. On the corrected snapshot
+  through PR #71, 914 saved page references had matching coordinator rules.
+  None remained denied. Also checked all 163 state page references against
+  coordinator and worker rules for OPBC, OPBCResearch and ChatGPT-User.
+  These sets overlap. The Alabama checks use current robots responses.
+  Some workers lack full historical rules, so this is not a complete
+  historical audit. Use all matching groups, path wildcards, end anchors
+  and the longest applicable wait. On a tie prefer the restriction.
+- Preserve explicit local exclusions in the access reviews. Matched
+  Greenwood and Florence to SCLENDS and Florence to Jasmine. Matched the
+  nine Kentucky systems from PR #69 to Kentucky Libraries Unbound. The
+  Kentucky directory identifies Paul Sawyier in Frankfort as KY0034.
+  Matched Delta County to Colorado Libraries Collaborate and Cape Girardeau
+  and North Kansas City to Missouri Libraries 2Go after PR #71. No local
+  reads credited for any of these 14 systems. The separate Boone County
+  partnership notice still supports the January 3 Cincinnati cutoff.
+- PR #72 reported repeated certificate verification failures for CA0128
+  on January 1. Queue two later retry days. Keep the Ventura exclusion.
+
 ## 2027-01-01 · Kentucky access and event review
 
 - The [state directory](https://kdla.ky.gov/Library-Support/Pages/Public-Library-Directory.aspx)
@@ -59,11 +88,10 @@
   recommends seven days. Local loan periods, holds and fees vary. Use
   the library's own policy for each system.
 - [SCLENDS](https://www.statelibrary.sc.gov/index.php/south-carolinians/sclends)
-  shares physical items. The [Greenwood FAQ](https://www.gwdlibrary.org/sclends-faq)
-  excludes digital access. Keep [Jasmine](https://jasmine.overdrive.com/support/card)
+  shares physical items. Keep [Jasmine](https://jasmine.overdrive.com/support/card)
   separate and require a named member before attributing it locally.
   Scope the regional reciprocal cards to the exact partners and direction
-  documented by Greenwood, Spartanburg and Union County.
+  documented by Spartanburg and Union County.
 
 ## 2027-01-01 · Keep partner evidence and local outage history together
 
@@ -109,12 +137,12 @@
 - [Boone County](https://bcplundiscovered.org/changes-to-regional-library-partnerships/)
   separates its January 1 withdrawal from SWON from the January 3 end
   of reciprocal lending with Cincinnati and Hamilton County. Retain the
-  Ohio worker exception and the separate regional card rules. Recheck the
+  Ohio worker exception. Recheck the
   cutoff during the January 3 outage review.
 - Searched Kentucky State Parks, Kentucky library and state sites for park
   passes and library checkout. [Kentucky State Parks](https://parks.ky.gov/info/faqs)
   reports no general admission charge. The [Historical Society](https://history.ky.gov/khs-for-me/local-history-services/library-experience-pass-program)
-  and [Paul Sawyier](https://www.pspl.org/experience-pass) describe museum
+  describes museum
   and attraction passes. No qualifying regional or statewide park pass
   surfaced in this review. Use `not_found` and keep the park FAQ excerpt.
 - Verified KY0029 under both names in the
