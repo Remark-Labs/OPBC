@@ -938,3 +938,23 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - MO0060 · Two connection timeouts on the official robots endpoint, with no HTTP response. Applied the two-timeout rule and read no content.
 - MO0055 · Maryville’s Library of Things announcement returned a headline only, and seed collection instructions addressed donations. Neither established a specific lending benefit in a complete sentence.
 - MO0061 · The homepage calls a conference space private, while the meeting room policy disclaims privacy. Recorded the room under the specific policy without promising privacy. The homepage lists a PS4 and STEM kits without establishing take-home lending.
+
+## 2027-01-01 · Worker 6 · Batch 5
+
+- KY0021. Christian County’s card page exempts county workers and residents from fees but gives no dollar amount for the annual fee. Used the separate fee schedule to support printing-related charges.
+- KY0022. The two Clark County pages disagree on the number of children covered at Lexington Children’s Museum. Retained both quotations and left the headcount unconfirmed. Shaker Village is described only in the past tense. The specific hotspot loan rule lists a late fee despite a general statement suspending late fees.
+- KY0023. The Bookmobile description supports free home delivery, but its route calendar is from 2019–20. Omitted the schedule.
+- KY0024. The Kentucky directory address redirects to discoverccpl.org, identifying Clinton County Public Library at 302 King Drive, Albany. The registration link leads to an application and does not independently describe eligibility.
+- KY0025. The services page gives two different public computer counts. Confirmed computer access without a count. It separately describes longer-use computers for job seekers, students and genealogists.
+- KY0026. A general service list mentions interlibrary loan, but the specific FAQ says it is unavailable. Omitted it. The $5 card fee has no stated period.
+- KY0027. The card application and circulation policy differ on renewal periods for nonresident property owners. Omitted the disputed period. The non-traditional collection exclusions come from the circulation policy.
+- KY0028. Preserved the local label “Ancestry Family Search” without assuming a particular vendor edition. The printing and fax page lists free allowances and separate rates without explaining how the rates apply.
+- KY0029. The Kentucky directory lists Rocky J. Adkins Public Library in Sandy Hook under Elliott County with only a Facebook profile. Searches by both names, address and phone found no dedicated library site. Recorded no_website for coordinator review.
+- KY0031. Lexington Public Library returned HTTP 403 for robots.txt. Left pending without requesting content.
+- KY0033. Two separate requests for https://www.fclib.org/robots.txt on 2027-01-01 failed with “No route to host” before an HTTP response. No alternate official site identified for Prestonsburg. Flagged for later outage review.
+- KY0034. The full-service card page requires Kentucky residence. The FAQ separately permits temporary cards for out-of-state residents subject to staff evaluation. No online registration method inferred for digital accounts.
+- KY0035. The directory catalog failed certificate verification. The [library site](https://fultonpl.wixsite.com/fultonlibrary/contact-us) matches both 312 Main Street in Fulton, Kentucky and 270-472-3439. Its bookmobile page identifies the county library district.
+- KY0037. Two different menu links resolved to the same digital resources page. Listed the final URL once. The policy uses both “does not exceed” and “below” for the $5 borrowing threshold, so the exact cutoff is omitted.
+- KY0040. The FAQ lists local work, study and property ownership alongside district residence but also specifies a fee for applicants living outside the district. Did not infer an exemption.
+- KY0042. Omitted an access code from the digital resource snapshot. The Chilton and Gale entries have identical generic descriptions that do not establish their specific benefits. Used the separate legal forms sentence on the adult resources page.
+- KY0044. The document services page quotes $0.10 per scanned page. The computer policy quotes $0.50 per transaction of up to five pages. Saved both passages and left the scan price unspecified.
