@@ -1,0 +1,737 @@
+{
+  "coverage": {
+    "databases": "documented",
+    "park_passes": "documented",
+    "shared_ebooks": "documented",
+    "reciprocal_cards": "documented"
+  },
+  "perks": [
+    {
+      "topic": "park_passes",
+      "type": "park_passes",
+      "name": "Michigan Activity Pass",
+      "scope": "Michigan library cardholders at participating destinations.",
+      "details": "Get discounted access to participating parks, campgrounds and recreation areas.",
+      "limits": "One pass per card every seven days. Reserve up to two weeks ahead. The FAQ gives seven days from the date reserved to use the pass.",
+      "restrictions": "Each destination sets the discount.",
+      "quote": "The Michigan Activity Pass (MAP) is a statewide collaborative program between Michigan’s public libraries and participating partner destinations. MAP provides Michigan library cardholders the opportunity to discover and learn more about participating cultural destinations, parks, campgrounds, and recreation areas in the state at a discounted rate.",
+      "url": "https://miactivitypass.org/about-map/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "MAP provides Michigan library cardholders the opportunity to discover and explore participating cultural destinations, parks, campgrounds and recreation areas in the state at a discounted rate.",
+          "url": "https://miactivitypass.org/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "• How many MAP passes can a patron check out?\nPatrons may check out one MAP pass per library card every 7 days.\n• How long is a MAP pass valid?\nWhen you check out a MAP pass, you have 7 days from the date it was reserved to use it.\n• How far in advance can a MAP pass be reserved?\nMAP passes can be checked out up to two weeks in advance.\n• What type of discount does MAP provide?\nEach destination determines the discount that they will provide to MAP patrons. When you have searched for the destination in MAP click on the “Pass Options” button to see the details of the discount that the destination is offering.",
+          "url": "https://miactivitypass.org/faq/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "park_passes",
+      "type": "museum_and_attraction_passes",
+      "name": "Michigan Activity Pass",
+      "scope": "Michigan library cardholders at participating destinations.",
+      "details": "Get discounted access to participating cultural destinations.",
+      "limits": "One pass per card every seven days. Reserve up to two weeks ahead. The FAQ gives seven days from the date reserved to use the pass.",
+      "restrictions": "Each destination sets the discount.",
+      "quote": "The Michigan Activity Pass (MAP) is a statewide collaborative program between Michigan’s public libraries and participating partner destinations. MAP provides Michigan library cardholders the opportunity to discover and learn more about participating cultural destinations, parks, campgrounds, and recreation areas in the state at a discounted rate.",
+      "url": "https://miactivitypass.org/about-map/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "MAP provides Michigan library cardholders the opportunity to discover and explore participating cultural destinations, parks, campgrounds and recreation areas in the state at a discounted rate.",
+          "url": "https://miactivitypass.org/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "• How many MAP passes can a patron check out?\nPatrons may check out one MAP pass per library card every 7 days.\n• How long is a MAP pass valid?\nWhen you check out a MAP pass, you have 7 days from the date it was reserved to use it.\n• How far in advance can a MAP pass be reserved?\nMAP passes can be checked out up to two weeks in advance.\n• What type of discount does MAP provide?\nEach destination determines the discount that they will provide to MAP patrons. When you have searched for the destination in MAP click on the “Pass Options” button to see the details of the discount that the destination is offering.",
+          "url": "https://miactivitypass.org/faq/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "borrowing_holds_and_fines",
+      "name": "MeLCat Visiting Patron",
+      "scope": "Libraries participating in the Visiting Patron service on both sides.",
+      "details": "Check out eligible items in person using a home library card.",
+      "limits": "Available eligible items only.",
+      "restrictions": "Bring the home library card and picture ID.",
+      "quote": "If your library participates in the MeLCat Visiting Patron Service, you may go to another library that also participates in this service and check out available eligible materials in person. To see if your library participates in the Visiting Patron service, check the Participating Libraries page. When you bring the materials to their check-out desk, they will use your home library card to check them out to you. Be sure to have a picture ID with you, as well as your library card.",
+      "url": "https://mel.org/help/melcat-help",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "interlibrary_loan",
+      "name": "MeLCat",
+      "scope": "Patrons of participating Michigan libraries.",
+      "details": "Request eligible books, music, movies and other items from Michigan libraries for free delivery to the home library.",
+      "limits": "Request one item at a time. Availability and audiovisual lending depend on the participating libraries.",
+      "restrictions": "Items marked available or status unknown at the home library cannot be requested.",
+      "quote": "MeLCat is an online catalog service that allows patrons of participating libraries to borrow materials - books, movies, music, and more - from all over Michigan and have them delivered to their home library.",
+      "url": "https://mel.org/help/melcat-help",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Materials with a status of Available or Status Unknown at your home library will not be requestable through MeLCat.",
+          "url": "https://mel.org/help/melcat-help",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note that not all materials included in MeLCat are requestable. Each participating library decides which of its materials it will loan via MeLCat. If the material you want is not requestable, you may be able to use the material by visiting the library in person. Be sure to check with that library beforehand to be certain that the material you want will be available.",
+          "url": "https://mel.org/help/melcat-help",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "No. Materials on MeLCat must be requested one at a time.",
+          "url": "https://mel.org/help/melcat-help",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "If you are attempting to borrow audio-visual (AV) materials such as audiobooks or DVDs, you may receive the error message \"Sorry, MeLCat policy does not allow your request. Please contact your home library for assistance.\" Participating libraries that wish to borrow AV materials must make some portion of their locally circulating AV collection available. If your library does not lend AV, you may not be able to borrow AV materials.",
+          "url": "https://mel.org/help/melcat-help",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Administered by the Library of Michigan in partnership with Michigan's libraries of all types, the Michigan eLibrary will provide all Michigan residents with free access to online full-text articles, full-text books, digital images, and other valuable research information at any time via the Internet; and provide an easy-to-use interlibrary loan system to allow Michigan residents to borrow books and other library materials for free from participating Michigan libraries.",
+          "url": "https://mel.org/about",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "borrowing_holds_and_fines",
+      "name": "MyMeLCat",
+      "scope": "Patrons of participating Michigan libraries.",
+      "details": "Check loan status, cancel requests and renew eligible materials.",
+      "limits": "One renewal, starting seven days before the due date.",
+      "restrictions": "Overdue items cannot be renewed online through MyMeLCat.",
+      "quote": "To renew materials, go to the MyMeLCat page, then select your library from the list of participating libraries and enter in the required information. From your record, you can check the status of your requests, cancel requests, and renew MeLCat materials. Not all materials can be renewed. Only one renewal is allowed and renewals will not be granted until seven days before the due date. Overdue MeLCat materials cannot be renewed via MyMeLCat.",
+      "url": "https://mel.org/help/melcat-help",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "MeLCat is an online catalog service that allows patrons of participating libraries to borrow materials - books, movies, music, and more - from all over Michigan and have them delivered to their home library.",
+          "url": "https://mel.org/help/melcat-help",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "Michigan eLibrary Collection on Libby",
+      "scope": "All Michigan residents.",
+      "details": "Borrow nonfiction e-books and audiobooks and place holds using Libby on a computer or mobile device.",
+      "limits": "One user per copy.",
+      "restrictions": "No library card login. Use a Michigan area code phone number or request account creation if the number has another area code.",
+      "quote": "The Michigan eLibrary (MeL) Collection is an online library of nonfiction eBooks and eAudiobooks available to all Michigan residents through the Libby desktop and Libby mobile app.",
+      "url": "https://mel.org/welcome",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "A library card cannot be used to access this collection.\nNeed help creating an account?\nIf you do not have a Michigan Area Code for your phone number, submit the “Libby Account Creation Form.” For additional help, contact your local library.",
+          "url": "https://mel.org/welcome",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "A library card cannot be used to access this collection; instead use your Michigan Area Code phone number to login. Learn how to Access the MeL Collection on Libby.",
+          "url": "https://www.cadl.org/research-learn/tools/mel-collection-libby",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Permanent Ownership: As a perpetual-access collection under the One Copy / One User model, these titles are owned outright and will never expire, eliminating recurring licensing fees for participating libraries.",
+          "url": "https://mel.org/blogs/system",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Accessible Anywhere: Residents can place holds, borrow, and read or listen seamlessly on smartphones, tablets, e-readers, or computers via the Libby desktop or mobile app.",
+          "url": "https://mel.org/blogs/system",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "Read Michigan",
+      "scope": "Michigan residents.",
+      "details": "Explore books on Michigan and the Great Lakes from local university presses.",
+      "limits": "Free access.",
+      "restrictions": "unknown",
+      "quote": "Read Michigan is a free statewide eBook collection of hundreds of books about Michigan and the Great Lakes region, published by local university presses. The collection includes works from the University of Michigan Press that explore the state's history, culture, and natural environment. For example, Ancient Life of the Great Lakes Basin by J. Alan Holman, The Toledo War by Don Faber, and Michigan Legends by Sheryl James are all part of the collection.",
+      "url": "https://www.baconlibrary.org/downloadables",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The State of Michigan offers three eBook platforms that are free to everyone in Michigan: Michigan eLibrary (MeL) Collection on Libby, EBSCO eBooks and Read Michigan",
+          "url": "https://www.baconlibrary.org/downloadables",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "EBSCO eBooks",
+      "scope": "Michigan residents.",
+      "details": "Access educational e-books on a variety of subjects through MeL.",
+      "limits": "Free access.",
+      "restrictions": "unknown",
+      "quote": "EBSCO eBooks is a collection of educational books featuring diverse subject areas for all ages. It is available to all Michigan residents and Michigan students for free through MEL.org",
+      "url": "https://www.baconlibrary.org/downloadables",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The State of Michigan offers three eBook platforms that are free to everyone in Michigan: Michigan eLibrary (MeL) Collection on Libby, EBSCO eBooks and Read Michigan",
+          "url": "https://www.baconlibrary.org/downloadables",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Overview: Houses popular resources including several Research Materials (academic journals, consumer guides, and reference books), Explora (user-friendly research portals for elementary, middle, high school students, and educators), Learning Express Library (test preparation materials, career resources, homework support, and skill building tutorials), NoveList Plus (reading recommendations and series guides), and EBSCO eBooks (spanning all genres of fiction and non-fiction).",
+          "url": "https://mel.org/blogs/system",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "AtoZdatabases",
+      "scope": "Michigan residents through the Michigan eLibrary.",
+      "details": "Research businesses, consumer directories and job listings.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "1. AtoZdatabases\nBest For: Business research, job seekers, and consumer directory searches.\nOverview: Premier directory and marketing database offering access to details on over 30 million businesses and executives, 220 million U.S. residents, healthcare professionals, and millions of real-time job listings. An invaluable tool for local entrepreneurs, sales outreach, and career development.",
+      "url": "https://mel.org/blogs/system",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "We are thrilled to announce that the Michigan eLibrary (MeL) has officially renewed contracts with our major database vendors for FY 2027. This continuation of services will allow public libraries, K–12 schools, academic institutions, and all Michigan residents to retain 24/7 access to millions of high-quality, vetted online tools, articles, eBooks, and reference materials. Whether your patrons are starting a business, conducting academic research, or helping young learners take their first steps in literacy, MeL continues to offer robust resources at no cost to local communities.",
+          "url": "https://mel.org/blogs/system",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Public Libraries\nAtoZdatabases\nExplora for Public Libraries\nNoveList Plus",
+          "url": "https://mel.org/az.php",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Explora",
+      "scope": "Michigan residents through the Michigan eLibrary.",
+      "details": "Use research portals for learners and educators.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "2. EBSCO\nBest For: General reference, student research, advanced learning, fiction recommendations, career and workforce development, and e-books.\nOverview: Houses popular resources including several Research Materials (academic journals, consumer guides, and reference books), Explora (user-friendly research portals for elementary, middle, high school students, and educators), Learning Express Library (test preparation materials, career resources, homework support, and skill building tutorials), NoveList Plus (reading recommendations and series guides), and EBSCO eBooks (spanning all genres of fiction and non-fiction).",
+      "url": "https://mel.org/blogs/system",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "We are thrilled to announce that the Michigan eLibrary (MeL) has officially renewed contracts with our major database vendors for FY 2027. This continuation of services will allow public libraries, K–12 schools, academic institutions, and all Michigan residents to retain 24/7 access to millions of high-quality, vetted online tools, articles, eBooks, and reference materials. Whether your patrons are starting a business, conducting academic research, or helping young learners take their first steps in literacy, MeL continues to offer robust resources at no cost to local communities.",
+          "url": "https://mel.org/blogs/system",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Public Libraries\nAtoZdatabases\nExplora for Public Libraries\nNoveList Plus",
+          "url": "https://mel.org/az.php",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Library",
+      "scope": "Michigan residents through the Michigan eLibrary.",
+      "details": "Prepare for tests, explore career materials and work on skills with tutorials.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "2. EBSCO\nBest For: General reference, student research, advanced learning, fiction recommendations, career and workforce development, and e-books.\nOverview: Houses popular resources including several Research Materials (academic journals, consumer guides, and reference books), Explora (user-friendly research portals for elementary, middle, high school students, and educators), Learning Express Library (test preparation materials, career resources, homework support, and skill building tutorials), NoveList Plus (reading recommendations and series guides), and EBSCO eBooks (spanning all genres of fiction and non-fiction).",
+      "url": "https://mel.org/blogs/system",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "We are thrilled to announce that the Michigan eLibrary (MeL) has officially renewed contracts with our major database vendors for FY 2027. This continuation of services will allow public libraries, K–12 schools, academic institutions, and all Michigan residents to retain 24/7 access to millions of high-quality, vetted online tools, articles, eBooks, and reference materials. Whether your patrons are starting a business, conducting academic research, or helping young learners take their first steps in literacy, MeL continues to offer robust resources at no cost to local communities.",
+          "url": "https://mel.org/blogs/system",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Browse All eResources\nAcademic Search Complete\nHobbies & Crafts Source\nLearningExpress Library",
+          "url": "https://mel.org/az.php",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "scope": "Michigan residents through the Michigan eLibrary.",
+      "details": "Find reading recommendations and guides to book series.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "2. EBSCO\nBest For: General reference, student research, advanced learning, fiction recommendations, career and workforce development, and e-books.\nOverview: Houses popular resources including several Research Materials (academic journals, consumer guides, and reference books), Explora (user-friendly research portals for elementary, middle, high school students, and educators), Learning Express Library (test preparation materials, career resources, homework support, and skill building tutorials), NoveList Plus (reading recommendations and series guides), and EBSCO eBooks (spanning all genres of fiction and non-fiction).",
+      "url": "https://mel.org/blogs/system",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "We are thrilled to announce that the Michigan eLibrary (MeL) has officially renewed contracts with our major database vendors for FY 2027. This continuation of services will allow public libraries, K–12 schools, academic institutions, and all Michigan residents to retain 24/7 access to millions of high-quality, vetted online tools, articles, eBooks, and reference materials. Whether your patrons are starting a business, conducting academic research, or helping young learners take their first steps in literacy, MeL continues to offer robust resources at no cost to local communities.",
+          "url": "https://mel.org/blogs/system",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Public Libraries\nAtoZdatabases\nExplora for Public Libraries\nNoveList Plus",
+          "url": "https://mel.org/az.php",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Opposing Viewpoints",
+      "scope": "Michigan residents through the Michigan eLibrary.",
+      "details": "Research controversial topics, social issues and current affairs.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "3. Gale\nBest For: In-depth academic research, subject-specific eBooks, and current events.\nOverview: Provides access to Opposing Viewpoints (research database examining controversial topics, current events, and complex social issues), National Geographic Virtual Library (complete archive), and full-text magazines, newspapers, academic journals, e-books, and primary sources tailored for lifelong learners and researchers.",
+      "url": "https://mel.org/blogs/system",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "We are thrilled to announce that the Michigan eLibrary (MeL) has officially renewed contracts with our major database vendors for FY 2027. This continuation of services will allow public libraries, K–12 schools, academic institutions, and all Michigan residents to retain 24/7 access to millions of high-quality, vetted online tools, articles, eBooks, and reference materials. Whether your patrons are starting a business, conducting academic research, or helping young learners take their first steps in literacy, MeL continues to offer robust resources at no cost to local communities.",
+          "url": "https://mel.org/blogs/system",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "National Geographic Virtual Library",
+      "scope": "Michigan residents through the Michigan eLibrary.",
+      "details": "Browse the complete National Geographic archive.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "3. Gale\nBest For: In-depth academic research, subject-specific eBooks, and current events.\nOverview: Provides access to Opposing Viewpoints (research database examining controversial topics, current events, and complex social issues), National Geographic Virtual Library (complete archive), and full-text magazines, newspapers, academic journals, e-books, and primary sources tailored for lifelong learners and researchers.",
+      "url": "https://mel.org/blogs/system",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "We are thrilled to announce that the Michigan eLibrary (MeL) has officially renewed contracts with our major database vendors for FY 2027. This continuation of services will allow public libraries, K–12 schools, academic institutions, and all Michigan residents to retain 24/7 access to millions of high-quality, vetted online tools, articles, eBooks, and reference materials. Whether your patrons are starting a business, conducting academic research, or helping young learners take their first steps in literacy, MeL continues to offer robust resources at no cost to local communities.",
+          "url": "https://mel.org/blogs/system",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "PebbleGo",
+      "scope": "Michigan residents through the Michigan eLibrary.",
+      "details": "Use read-aloud audio, video and research modules on animals and social studies.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "4. PebbleGo\nBest For: PreK–3 early literacy and foundational learning.\nOverview: An award-winning, highly visual research database designed specifically for emerging readers. Features audio read-aloud support, videos, and beginner-friendly modules covering animals and social studies.",
+      "url": "https://mel.org/blogs/system",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "We are thrilled to announce that the Michigan eLibrary (MeL) has officially renewed contracts with our major database vendors for FY 2027. This continuation of services will allow public libraries, K–12 schools, academic institutions, and all Michigan residents to retain 24/7 access to millions of high-quality, vetted online tools, articles, eBooks, and reference materials. Whether your patrons are starting a business, conducting academic research, or helping young learners take their first steps in literacy, MeL continues to offer robust resources at no cost to local communities.",
+          "url": "https://mel.org/blogs/system",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Britannica School and Fundamentals",
+      "scope": "Michigan residents through the Michigan eLibrary.",
+      "details": "Explore encyclopedic content with adjustable reading levels, games and media.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "5. Britannica (Britannica School & Fundamentals)\nBest For: Interactive encyclopedia research and differentiated learning across grade levels.\nOverview: Offers age-appropriate, trustworthy encyclopedic content with adjustable reading levels (including dyslexia support), interactive games, media galleries, and curriculum-aligned instructional tools for PreK through high school educators.",
+      "url": "https://mel.org/blogs/system",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "We are thrilled to announce that the Michigan eLibrary (MeL) has officially renewed contracts with our major database vendors for FY 2027. This continuation of services will allow public libraries, K–12 schools, academic institutions, and all Michigan residents to retain 24/7 access to millions of high-quality, vetted online tools, articles, eBooks, and reference materials. Whether your patrons are starting a business, conducting academic research, or helping young learners take their first steps in literacy, MeL continues to offer robust resources at no cost to local communities.",
+          "url": "https://mel.org/blogs/system",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "World Book Kids and Early Learning",
+      "scope": "Michigan residents through the Michigan eLibrary.",
+      "details": "Explore articles, experiments, illustrations and maps.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "6. World Book\nBest For: Interactive discovery, elementary research projects, and STEM activities.\nOverview: Features engaging suites like World Book Kids and World Book Early Learning, offering easy-to-read articles, hands-on science experiments, illustrations, maps, and teacher resources built to spark curiosity in young scholars.",
+      "url": "https://mel.org/blogs/system",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "We are thrilled to announce that the Michigan eLibrary (MeL) has officially renewed contracts with our major database vendors for FY 2027. This continuation of services will allow public libraries, K–12 schools, academic institutions, and all Michigan residents to retain 24/7 access to millions of high-quality, vetted online tools, articles, eBooks, and reference materials. Whether your patrons are starting a business, conducting academic research, or helping young learners take their first steps in literacy, MeL continues to offer robust resources at no cost to local communities.",
+          "url": "https://mel.org/blogs/system",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Small Business Reference Center",
+      "scope": "Michigan residents through the Michigan eLibrary.",
+      "details": "Consult start-up forms and bookkeeping resources.",
+      "limits": "Free access.",
+      "restrictions": "unknown",
+      "quote": "There are a variety of free resources available through MeL (Michigan eLibrary) including the Small Business Reference Center (start-up forms, bookkeeping, etc), Small Engine Repair guides, Legal Information Source (print legal forms for free), AtoZdatabases (generate business contact info and reports), Home Improvement Source (guides to fixing things around the house), detailed demographics reports, as well as many other cultural, informative, and hobby-based resources.",
+      "url": "https://www.boynelibrary.org/research-learning",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Administered by the Library of Michigan in partnership with Michigan's libraries of all types, the Michigan eLibrary will provide all Michigan residents with free access to online full-text articles, full-text books, digital images, and other valuable research information at any time via the Internet; and provide an easy-to-use interlibrary loan system to allow Michigan residents to borrow books and other library materials for free from participating Michigan libraries.",
+          "url": "https://mel.org/about",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Small Engine Repair",
+      "scope": "Michigan residents through the Michigan eLibrary.",
+      "details": "Consult small engine repair guides.",
+      "limits": "Free access.",
+      "restrictions": "unknown",
+      "quote": "There are a variety of free resources available through MeL (Michigan eLibrary) including the Small Business Reference Center (start-up forms, bookkeeping, etc), Small Engine Repair guides, Legal Information Source (print legal forms for free), AtoZdatabases (generate business contact info and reports), Home Improvement Source (guides to fixing things around the house), detailed demographics reports, as well as many other cultural, informative, and hobby-based resources.",
+      "url": "https://www.boynelibrary.org/research-learning",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Administered by the Library of Michigan in partnership with Michigan's libraries of all types, the Michigan eLibrary will provide all Michigan residents with free access to online full-text articles, full-text books, digital images, and other valuable research information at any time via the Internet; and provide an easy-to-use interlibrary loan system to allow Michigan residents to borrow books and other library materials for free from participating Michigan libraries.",
+          "url": "https://mel.org/about",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Legal Information Source",
+      "scope": "Michigan residents through the Michigan eLibrary.",
+      "details": "Find printable legal forms.",
+      "limits": "Free access.",
+      "restrictions": "unknown",
+      "quote": "There are a variety of free resources available through MeL (Michigan eLibrary) including the Small Business Reference Center (start-up forms, bookkeeping, etc), Small Engine Repair guides, Legal Information Source (print legal forms for free), AtoZdatabases (generate business contact info and reports), Home Improvement Source (guides to fixing things around the house), detailed demographics reports, as well as many other cultural, informative, and hobby-based resources.",
+      "url": "https://www.boynelibrary.org/research-learning",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Administered by the Library of Michigan in partnership with Michigan's libraries of all types, the Michigan eLibrary will provide all Michigan residents with free access to online full-text articles, full-text books, digital images, and other valuable research information at any time via the Internet; and provide an easy-to-use interlibrary loan system to allow Michigan residents to borrow books and other library materials for free from participating Michigan libraries.",
+          "url": "https://mel.org/about",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Home Improvement Source",
+      "scope": "Michigan residents through the Michigan eLibrary.",
+      "details": "Find repair guides for household projects.",
+      "limits": "Free access.",
+      "restrictions": "unknown",
+      "quote": "There are a variety of free resources available through MeL (Michigan eLibrary) including the Small Business Reference Center (start-up forms, bookkeeping, etc), Small Engine Repair guides, Legal Information Source (print legal forms for free), AtoZdatabases (generate business contact info and reports), Home Improvement Source (guides to fixing things around the house), detailed demographics reports, as well as many other cultural, informative, and hobby-based resources.",
+      "url": "https://www.boynelibrary.org/research-learning",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Administered by the Library of Michigan in partnership with Michigan's libraries of all types, the Michigan eLibrary will provide all Michigan residents with free access to online full-text articles, full-text books, digital images, and other valuable research information at any time via the Internet; and provide an easy-to-use interlibrary loan system to allow Michigan residents to borrow books and other library materials for free from participating Michigan libraries.",
+          "url": "https://mel.org/about",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "newspapers_and_magazines",
+      "name": "Michigan eLibrary",
+      "scope": "Michigan residents through the Michigan eLibrary.",
+      "details": "Search full-text magazine and newspaper articles.",
+      "limits": "Available around the clock.",
+      "restrictions": "unknown",
+      "quote": "MeL is the Michigan eLibrary, a 24/7 online library for Michigan residents.\nMichigan eLibrary allows you instant access to full-text articles from tens of thousands of magazines and newspapers. Databases are available for kids, adults, and on specialized topics such as car repair, practice tests and art images.",
+      "url": "https://www.benzonialibrary.org/melcat-and-mich-elibrary.html",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "We are thrilled to announce that the Michigan eLibrary (MeL) has officially renewed contracts with our major database vendors for FY 2027. This continuation of services will allow public libraries, K–12 schools, academic institutions, and all Michigan residents to retain 24/7 access to millions of high-quality, vetted online tools, articles, eBooks, and reference materials. Whether your patrons are starting a business, conducting academic research, or helping young learners take their first steps in literacy, MeL continues to offer robust resources at no cost to local communities.",
+          "url": "https://mel.org/blogs/system",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive partner borrowing",
+      "scope": "Cardholders of the 17 named Michigan partner collections.",
+      "details": "Use a card from any listed collection to borrow digital titles from each of the other 16 collections.",
+      "limits": "unknown",
+      "restrictions": "Requires a participating collection card. This covers digital borrowing only.",
+      "quote": "You can use your Metro Net Library Consortium card to borrow titles from these partner libraries:\nBay County Library System\nClinton-Macomb Public Library\nDownload Destination\nGenesee District Library\nGreat Lakes Digital Libraries\nJackson District Library\nLakeland Digital Library\nMideastern Michigan Library Cooperative\nMidwest Collaborative for Library Services\nSouthwest Michigan Digital Library\nSt. Clair County Library System\nSuburban Library Cooperative\nTraverse Area District Library\nUp North Digital Collection\nWhite Pine Library Cooperative\nWoodlands Downloadable Library",
+      "url": "https://metronet.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You can use your Bay County Library System card to borrow titles from these partner libraries:\nClinton-Macomb Public Library\nDownload Destination\nGenesee District Library\nGreat Lakes Digital Libraries\nJackson District Library\nLakeland Digital Library\nMetro Net Library Consortium\nMideastern Michigan Library Cooperative\nMidwest Collaborative for Library Services\nSouthwest Michigan Digital Library\nSt. Clair County Library System\nSuburban Library Cooperative\nTraverse Area District Library\nUp North Digital Collection\nWhite Pine Library Cooperative\nWoodlands Downloadable Library",
+          "url": "https://baycountylibrary.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You can use your Clinton-Macomb Public Library card to borrow titles from these partner libraries:\nBay County Library System\nDownload Destination\nGenesee District Library\nGreat Lakes Digital Libraries\nJackson District Library\nLakeland Digital Library\nMetro Net Library Consortium\nMideastern Michigan Library Cooperative\nMidwest Collaborative for Library Services\nSouthwest Michigan Digital Library\nSt. Clair County Library System\nSuburban Library Cooperative\nTraverse Area District Library\nUp North Digital Collection\nWhite Pine Library Cooperative\nWoodlands Downloadable Library",
+          "url": "https://cmpl.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You can use your White Pine Library Cooperative card to borrow titles from these partner libraries:\nBay County Library System\nClinton-Macomb Public Library\nDownload Destination\nGenesee District Library\nGreat Lakes Digital Libraries\nJackson District Library\nLakeland Digital Library\nMetro Net Library Consortium\nMideastern Michigan Library Cooperative\nMidwest Collaborative for Library Services\nSouthwest Michigan Digital Library\nSt. Clair County Library System\nSuburban Library Cooperative\nTraverse Area District Library\nUp North Digital Collection\nWoodlands Downloadable Library",
+          "url": "https://fuelyourmind.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You can use your Great Lakes Digital Libraries card to borrow titles from these partner libraries:\nBay County Library System\nClinton-Macomb Public Library\nDownload Destination\nGenesee District Library\nJackson District Library\nLakeland Digital Library\nMetro Net Library Consortium\nMideastern Michigan Library Cooperative\nMidwest Collaborative for Library Services\nSouthwest Michigan Digital Library\nSt. Clair County Library System\nSuburban Library Cooperative\nTraverse Area District Library\nUp North Digital Collection\nWhite Pine Library Cooperative\nWoodlands Downloadable Library",
+          "url": "https://gldl.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You can use your Lakeland Digital Library card to borrow titles from these partner libraries:\nBay County Library System\nClinton-Macomb Public Library\nDownload Destination\nGenesee District Library\nGreat Lakes Digital Libraries\nJackson District Library\nMetro Net Library Consortium\nMideastern Michigan Library Cooperative\nMidwest Collaborative for Library Services\nSouthwest Michigan Digital Library\nSt. Clair County Library System\nSuburban Library Cooperative\nTraverse Area District Library\nUp North Digital Collection\nWhite Pine Library Cooperative\nWoodlands Downloadable Library",
+          "url": "https://lakeland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You can use your Midwest Collaborative for Library Services card to borrow titles from these partner libraries:\nBay County Library System\nClinton-Macomb Public Library\nDownload Destination\nGenesee District Library\nGreat Lakes Digital Libraries\nJackson District Library\nLakeland Digital Library\nMetro Net Library Consortium\nMideastern Michigan Library Cooperative\nSouthwest Michigan Digital Library\nSt. Clair County Library System\nSuburban Library Cooperative\nTraverse Area District Library\nUp North Digital Collection\nWhite Pine Library Cooperative\nWoodlands Downloadable Library",
+          "url": "https://mlc.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You can use your Mideastern Michigan Library Cooperative card to borrow titles from these partner libraries:\nBay County Library System\nClinton-Macomb Public Library\nDownload Destination\nGenesee District Library\nGreat Lakes Digital Libraries\nJackson District Library\nLakeland Digital Library\nMetro Net Library Consortium\nMidwest Collaborative for Library Services\nSouthwest Michigan Digital Library\nSt. Clair County Library System\nSuburban Library Cooperative\nTraverse Area District Library\nUp North Digital Collection\nWhite Pine Library Cooperative\nWoodlands Downloadable Library",
+          "url": "https://mmlc.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You can use your Jackson District Library card to borrow titles from these partner libraries:\nBay County Library System\nClinton-Macomb Public Library\nDownload Destination\nGenesee District Library\nGreat Lakes Digital Libraries\nLakeland Digital Library\nMetro Net Library Consortium\nMideastern Michigan Library Cooperative\nMidwest Collaborative for Library Services\nSouthwest Michigan Digital Library\nSt. Clair County Library System\nSuburban Library Cooperative\nTraverse Area District Library\nUp North Digital Collection\nWhite Pine Library Cooperative\nWoodlands Downloadable Library",
+          "url": "https://myjdl.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You can use your Suburban Library Cooperative card to borrow titles from these partner libraries:\nBay County Library System\nClinton-Macomb Public Library\nDownload Destination\nGenesee District Library\nGreat Lakes Digital Libraries\nJackson District Library\nLakeland Digital Library\nMetro Net Library Consortium\nMideastern Michigan Library Cooperative\nMidwest Collaborative for Library Services\nSouthwest Michigan Digital Library\nSt. Clair County Library System\nTraverse Area District Library\nUp North Digital Collection\nWhite Pine Library Cooperative\nWoodlands Downloadable Library",
+          "url": "https://slc.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You can use your Southwest Michigan Digital Library card to borrow titles from these partner libraries:\nBay County Library System\nClinton-Macomb Public Library\nDownload Destination\nGenesee District Library\nGreat Lakes Digital Libraries\nJackson District Library\nLakeland Digital Library\nMetro Net Library Consortium\nMideastern Michigan Library Cooperative\nMidwest Collaborative for Library Services\nSt. Clair County Library System\nSuburban Library Cooperative\nTraverse Area District Library\nUp North Digital Collection\nWhite Pine Library Cooperative\nWoodlands Downloadable Library",
+          "url": "https://smdl.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You can use your St. Clair County Library System card to borrow titles from these partner libraries:\nBay County Library System\nClinton-Macomb Public Library\nDownload Destination\nGenesee District Library\nGreat Lakes Digital Libraries\nJackson District Library\nLakeland Digital Library\nMetro Net Library Consortium\nMideastern Michigan Library Cooperative\nMidwest Collaborative for Library Services\nSouthwest Michigan Digital Library\nSuburban Library Cooperative\nTraverse Area District Library\nUp North Digital Collection\nWhite Pine Library Cooperative\nWoodlands Downloadable Library",
+          "url": "https://stclaircounty.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You can use your Traverse Area District Library card to borrow titles from these partner libraries:\nBay County Library System\nClinton-Macomb Public Library\nDownload Destination\nGenesee District Library\nGreat Lakes Digital Libraries\nJackson District Library\nLakeland Digital Library\nMetro Net Library Consortium\nMideastern Michigan Library Cooperative\nMidwest Collaborative for Library Services\nSouthwest Michigan Digital Library\nSt. Clair County Library System\nSuburban Library Cooperative\nUp North Digital Collection\nWhite Pine Library Cooperative\nWoodlands Downloadable Library",
+          "url": "https://tadl.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You can use your Genesee District Library card to borrow titles from these partner libraries:\nBay County Library System\nClinton-Macomb Public Library\nDownload Destination\nGreat Lakes Digital Libraries\nJackson District Library\nLakeland Digital Library\nMetro Net Library Consortium\nMideastern Michigan Library Cooperative\nMidwest Collaborative for Library Services\nSouthwest Michigan Digital Library\nSt. Clair County Library System\nSuburban Library Cooperative\nTraverse Area District Library\nUp North Digital Collection\nWhite Pine Library Cooperative\nWoodlands Downloadable Library",
+          "url": "https://thegdl.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You can use your Download Destination card to borrow titles from these partner libraries:\nBay County Library System\nClinton-Macomb Public Library\nGenesee District Library\nGreat Lakes Digital Libraries\nJackson District Library\nLakeland Digital Library\nMetro Net Library Consortium\nMideastern Michigan Library Cooperative\nMidwest Collaborative for Library Services\nSouthwest Michigan Digital Library\nSt. Clair County Library System\nSuburban Library Cooperative\nTraverse Area District Library\nUp North Digital Collection\nWhite Pine Library Cooperative\nWoodlands Downloadable Library",
+          "url": "https://tln.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You can use your Up North Digital Collection card to borrow titles from these partner libraries:\nBay County Library System\nClinton-Macomb Public Library\nDownload Destination\nGenesee District Library\nGreat Lakes Digital Libraries\nJackson District Library\nLakeland Digital Library\nMetro Net Library Consortium\nMideastern Michigan Library Cooperative\nMidwest Collaborative for Library Services\nSouthwest Michigan Digital Library\nSt. Clair County Library System\nSuburban Library Cooperative\nTraverse Area District Library\nWhite Pine Library Cooperative\nWoodlands Downloadable Library",
+          "url": "https://upnorth.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You can use your Woodlands Downloadable Library card to borrow titles from these partner libraries:\nBay County Library System\nClinton-Macomb Public Library\nDownload Destination\nGenesee District Library\nGreat Lakes Digital Libraries\nJackson District Library\nLakeland Digital Library\nMetro Net Library Consortium\nMideastern Michigan Library Cooperative\nMidwest Collaborative for Library Services\nSouthwest Michigan Digital Library\nSt. Clair County Library System\nSuburban Library Cooperative\nTraverse Area District Library\nUp North Digital Collection\nWhite Pine Library Cooperative",
+          "url": "https://woodlands.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://miactivitypass.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "mis-map.txt.gz"
+    },
+    {
+      "url": "https://miactivitypass.org/about-map/",
+      "date_read": "2027-01-01",
+      "snapshot": "mis-maphow.txt.gz"
+    },
+    {
+      "url": "https://miactivitypass.org/faq/",
+      "date_read": "2027-01-01",
+      "snapshot": "mis-mapfaq.txt.gz"
+    },
+    {
+      "url": "https://mel.org/help/melcat-help",
+      "date_read": "2027-01-01",
+      "snapshot": "mis-mel.txt.gz"
+    },
+    {
+      "url": "https://mel.org/about",
+      "date_read": "2027-01-01",
+      "snapshot": "mis-about.txt.gz"
+    },
+    {
+      "url": "https://mel.org/help",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://mel.org/welcome",
+      "date_read": "2027-01-01",
+      "snapshot": "mis-welcome.txt.gz"
+    },
+    {
+      "url": "https://www.cadl.org/research-learn/tools/mel-collection-libby",
+      "date_read": "2027-01-01",
+      "snapshot": "mis-libby.txt.gz"
+    },
+    {
+      "url": "https://mel.org/blogs/system",
+      "date_read": "2027-01-01",
+      "snapshot": "mis-blog.txt.gz"
+    },
+    {
+      "url": "https://www.baconlibrary.org/downloadables",
+      "date_read": "2027-01-01",
+      "snapshot": "mis-bacon.txt.gz"
+    },
+    {
+      "url": "https://mel.org/az.php",
+      "date_read": "2027-01-01",
+      "snapshot": "mis-db.txt.gz"
+    },
+    {
+      "url": "https://www.boynelibrary.org/research-learning",
+      "date_read": "2027-01-01",
+      "snapshot": "mis-boyne.txt.gz"
+    },
+    {
+      "url": "https://www.benzonialibrary.org/melcat-and-mich-elibrary.html",
+      "date_read": "2027-01-01",
+      "snapshot": "mis-benzonia.txt.gz"
+    },
+    {
+      "url": "https://metronet.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "mi-bald.txt.gz"
+    },
+    {
+      "url": "https://baycountylibrary.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "mi-bay.txt.gz"
+    },
+    {
+      "url": "https://cmpl.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "mi-cmpl.txt.gz"
+    },
+    {
+      "url": "https://fuelyourmind.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "mi-fuel.txt.gz"
+    },
+    {
+      "url": "https://gldl.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "mi-gl.txt.gz"
+    },
+    {
+      "url": "https://lakeland.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "mi-lake.txt.gz"
+    },
+    {
+      "url": "https://mlc.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "mi-mlc.txt.gz"
+    },
+    {
+      "url": "https://mmlc.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "mi-mmlc.txt.gz"
+    },
+    {
+      "url": "https://myjdl.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "mi-myjdl.txt.gz"
+    },
+    {
+      "url": "https://slc.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "mi-slc.txt.gz"
+    },
+    {
+      "url": "https://smdl.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "mi-smdl.txt.gz"
+    },
+    {
+      "url": "https://stclaircounty.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "mi-stclaircounty.txt.gz"
+    },
+    {
+      "url": "https://tadl.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "mi-tadl.txt.gz"
+    },
+    {
+      "url": "https://thegdl.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "mi-thegdl.txt.gz"
+    },
+    {
+      "url": "https://tln.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "mi-tln.txt.gz"
+    },
+    {
+      "url": "https://upnorth.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "mi-up.txt.gz"
+    },
+    {
+      "url": "https://woodlands.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "mi-woodlands.txt.gz"
+    }
+  ]
+}
