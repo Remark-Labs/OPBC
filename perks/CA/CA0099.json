@@ -1,0 +1,701 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Apply online for an e-card.",
+      "url": "https://www.ci.porterville.ca.us/departments/library/library_card.php",
+      "date_read": "2027-01-01",
+      "quote": "Don't have a library card? Apply for an e-card online!"
+    }
+  },
+  "perks": [
+    {
+      "type": "research_and_reference_databases",
+      "name": "Historical records",
+      "details": "View digitized records.",
+      "limits": "unknown",
+      "restrictions": "In-library use only.",
+      "url": "https://www.ci.porterville.ca.us/departments/library/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Patrons can view digitized historical records using this link.",
+      "additional_sources": [
+        {
+          "quote": "Please note that the link is only accessible through in-house use at the library.",
+          "url": "https://www.ci.porterville.ca.us/departments/library/index.php",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "ParentTV",
+      "details": "On-demand parenting videos and courses.",
+      "limits": "unknown",
+      "restrictions": "Library card and PIN.",
+      "url": "https://www.ci.porterville.ca.us/departments/library/index.php",
+      "date_read": "2027-01-01",
+      "quote": "ParentTV offers thousands of on-demand parenting videos and courses with content designed to support those who care for children, from pregnancy through teenage years.",
+      "additional_sources": [
+        {
+          "quote": "To access this resource, all you need is your library card number, PIN, and to click here.",
+          "url": "https://www.ci.porterville.ca.us/departments/library/index.php",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "E-card",
+      "details": "Online resources only. Children under 13 may use a parent or guardian’s e-card.",
+      "limits": "Six months.",
+      "restrictions": "New applicants age 13 and older.",
+      "url": "https://www.ci.porterville.ca.us/departments/library/library_card.php",
+      "date_read": "2027-01-01",
+      "quote": "Apply for your e-card to access online resources. E-cards are valid for 6 months and are for patrons who are NOT already registered. You must be at least 13 years old to apply. Children under 13 may use a parent or guardian's e-card to access online resources. E-cards are for online resources ONLY and cannot be used to check out physical materials. Click here to self register."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Alexander Street",
+      "details": "Research with primary sources and streaming media.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Alexander Street's products are curated, discipline-focused, primary-source collections, websites, and streaming media for learning and research."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "BiblioBoard",
+      "details": "Simultaneous e-book access in California without a card or holds.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Biblioboard uses geolocation to provide immediate access to anyone physically located in the state of California. The library includes over 5,300 simultaneous use of ebooks from leading publishers as well as the Indie Author Project Select collection, which features over 400 award-winning indie-published ebooks, some of which are right here in California. No library card is required, and there are no hold queues."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse CollegeNow",
+      "details": "College application and financial aid coaching.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Brainfuse CollegeNow is an all-in-one suite of services designed for a wide range of college application needs: whether it’s tackling a college application, writing a personal statement, reviewing financial aid packages, or considering a transfer. CollegeNow services include expert coaching and self-study tools to empower users. Users may access live, on-demand assistance from expert college guidance counselors for assistance with the college application process, FAFSA forms, college interview preparation, financial aid packages, and more."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse HelpNow",
+      "details": "Individual live tutoring from kindergarten through college.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Brainfuse provides live, one-to-one tutoring over the Internet. Students in grades Kindergarten - through College receive instant access to carefully-selected tutors for various subjects including math, science, language arts and test preparation. Brainfuse works closely with school districts and other institutions to customize learning solutions and raise the performance of students on state assessment exams."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse VetNow",
+      "details": "Coaching and study tools for veterans.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "BrainFuse Vet Now is an all-in-one suite of services designed for a wide range of veteran needs: Vet Now services include expert coaching and self-study tools to empower users."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Career Online High School",
+      "details": "Limited scholarships for a diploma and career certificate at no cost for qualifying Porterville residents age 19 or older with an account in good standing.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Earn Your High School Diploma and get a Career Certificate at no cost.",
+      "additional_sources": [
+        {
+          "quote": "The Porterville City Library, in partnership with the California State Library and Smart Horizons Career Online Education, is offering adults the opportunity to earn an accredited high school diploma and career certificates through Career Online High School (COHS). This program provides a limited number of scholarships to qualified adult learners who are looking to expand their career opportunities, prepare for workforce entry and continue their education. Eligibility: To be considered for the program, applicants must: Be 19 years or older Live in the City of Porterville Have a library account in good standing Requirements: All applicants must complete: An online self-assessment A prerequisite course An in-person interview",
+          "url": "https://www.ci.porterville.ca.us/departments/library/resources/career_online_high_school.php",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ChiltonLibrary",
+      "details": "Vehicle maintenance and repair information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Get the detailed information you need to tackle vehicle maintenance and repairs."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "cloudLibrary",
+      "details": "Browse and download e-books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Whether browsing on the web, a tablet, or your personal device, you can discover and download eBooks. CloudLibrary by bibliotheca works with a huge range of eReading devices and is perfect for people who enjoy downloading material to their portable devices."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "CultureGrams",
+      "details": "Country reports.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "CultureGrams is an electronic database of reports on the countries of the world. These reports provide an insider's perspective on people's daily life and culture."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Ebook Central",
+      "details": "Find curated e-book titles for students and faculty.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "ProQuest librarians have sifted through millions of titles in Ebook Central and OASIS so that you can quickly find the relevant , award-winning titles your students faculty need. Support your users' distance-learning needs with titles on topics such as: Research and study skills."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ProQuest eLibrary",
+      "details": "General reference research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "eLibrary is the user-friendly general reference tool, which delivers one of the largest general reference collections of periodical and digital media content designed to support every range of users, including middle and high school students, college-prep and college-level researchers, and professional educators."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale publications search",
+      "details": "Search over 17,000 publications.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Easily search over 17,000 publications from scholarly journals and other authoritative sources covering biology, chemistry, criminal justice, economics, environmental sciences, history, marketing, political sciences, and psychology. Access articles from Nature, the Economist, the New York Times, and thousands of podcasts and transcripts from NPR and CNN as well as videos from BBC Worldwide Learning."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Archives Unbound",
+      "details": "Historical documents by topic.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Archives Unbound presents topically-focused digital collections of historical documents that support the research and study needs of scholars, researchers, and students at the college and university level. A multi-disciplinary resource, collections cover a broad range of topics from the Middle Ages forward-from Witchcraft to World War II to twentieth-century political history."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Books and Authors",
+      "details": "Explore books and authors.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Gale Books and Authors offers new ways to explore the endless possibilities and combinations of books, authors, genres and topics. The ideal convergence of science and serendipity, this online resource leverages the Internet's unique capacity to create, build, communicate, and sustain communities of readers."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Business: Entrepreneurship",
+      "details": "Sample business plans and startup resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Gale Business: Entrepreneurship brings together hundreds of sample business plans, small business journals, and encyclopedias. You'll find resources covering all aspects of entrepreneurship and small business, including accounting, HR, management, marketing, taxes, and more. Plan, fund, start, and manage your business with Entrepreneurship."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale General OneFile",
+      "details": "Search magazine and journal articles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Gale General OneFile provides millions of articles from thousands of magazines, journals, newspapers, and other authoritative sources. With intuitive search features, and extensive coverage across wide-ranging topics, you'll find accurate information and articles to support your interests. Discover full text results to fuel exploration and gain understanding through the vast selection of periodicals in Gale General OneFile."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Health and Wellness",
+      "details": "Health reference information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Gale Health and Wellness puts authoritative, up-to-date information on health and wellness topics at your fingertips. Inside you'll have access to full text medical journals, magazines, reference works, multimedia, and much more. Whether you need answers to questions you don't feel comfortable asking your doctor or want to browse through current topics of interest, Health and Wellness provides the reliable information you need."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Gale Interactive: Science",
+      "details": "Virtual science laboratory.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Gale Interactive: Science is a virtual lab that gives students in middle and high school grades the power to see beyond static text and embrace learning outside of the classroom."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Legal Forms",
+      "details": "Professionally written legal documents.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Gale Legal Forms provides professionally written legal documents used by attorneys and law firms. You'll find downloadable forms covering real estate, wills, power of attorney, bankruptcy, small business, practically any area of law, alongside helpful tools like a Law Digest and Attorney Directory. Take charge of your legal affairs with Gale Legal Forms."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Literature",
+      "details": "Research across literary databases.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Gale Literature brings together Gale's premier literary databases in a new digital environment that allows researchers, faculty and students to search across these resources to discover and analyze content in entirely new ways."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Literature Resource Center",
+      "details": "Literary research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Gale Literature Resource Center provides the trusted information you need to investigate recent releases and draw new conclusions about the classics. You'll find literature criticism, biographies, topic and work overviews, reviews, author interviews, everything you need to transform your understanding and support your analysis. Discover the story behind the story with Gale Literature Resource Center."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Literature: LitFinder",
+      "details": "Access full-text literary works.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Gale Literature: LitFinder provides thousands of full-text written works ranging from plays by William Shakespeare and poems by Maya Angelou to essays by Ben Franklin and speeches given by U.S. Presidents and world leaders. You'll also find a set of biographies, work summaries, and photographs to provide background on key titles and individuals. Experience the written works of authors throughout history with Gale Literature: LitFinder."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Power Search",
+      "details": "Search across Gale databases.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Gale Power Search allows you to search all \"Gale In Context\" and all \"Gale OneFile\" databases simultaneously or select only the relevant databases that you prefer."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Homework Central",
+      "details": "Student research across subjects.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Homework Central provides authoritative information on a variety of topics to assist student research."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "details": "Access news, reviews and multimedia.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Find breaking news, multimedia, reviews & opinion on Washington, business, sports, movies, travel, books, jobs, education, real estate, ... and much, much more."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive",
+      "details": "Borrow e-books and audiobooks with a card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Borrow eBooks, audiobooks, and more from your local public library – anywhere, anytime. All you need is a library card."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Peterson’s Test and Career Prep",
+      "details": "Exam and career preparation.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Digital test and career prep resources can help your users be better prepared down the road. Discover comprehensive test and career prep solutions from Peterson's, a world-leading educational provider."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Pronunciator",
+      "details": "Study 80 languages.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Pronunciator is a fun and easy way to learn any of 80 languages. One of the great things about Pronunciator is that you can learn any language, in virtually any other language. Pronunciator offers the largest ESL curriculum on the planet, with courses taught in 51 non-English languages."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "ProQuest Research Companion",
+      "details": "Self-guided research skills.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "ProQuest Research Companion is a new, intuitive, self-guided tool written by writing instructors and librarians, designed to enhance information literacy, writing, and research skills in libraries and online learning environments."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "SIRS Discoverer",
+      "details": "Reference material for younger students.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "SIRS Discoverer is a general reference database for upper elementary and middle school learners, researchers and educators covering curriculum areas such as reading, language arts, current events, science, social studies, history, health and technology."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "SIRS Issues Researcher",
+      "details": "Research current issues.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "SIRS Issues Researcher provides authoritative insight into the most-studied social issues by delivering the pros and cons from relevant, credible documents and graphics selected by trained editors and curated from over 2,000 global sources."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Teen Health & Wellness",
+      "details": "Health information for teens.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Teen Health & Wellness: Real Life, Real Answers is a comprehensive database that allows teens (and those who care about teens) to research health-related issues important to their well-being. It’s both a research/report tool and a self-help resource."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "TumbleBookLibrary",
+      "details": "Talking picture books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "TumbleBooks are animated, talking picture books which teach kids the joy of reading in a format they'll love. TumbleBooks are created by taking existing picture books, adding animation, sound, music and narration to produce an electronic picture book which you can read, or have read to you."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Udemy",
+      "details": "Online skill development.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Udemy is an online learning resource that provides all the skills you need in one place. From critical skills to technical topics, Udemy supports your professional development. Whether you want to learn a new skill, train your teams, or share what you know with the world, you’re in the right place."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Gale eBook Collections of American Stories",
+      "details": "Unlimited access to elementary and secondary collections.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Celebrate 250 years of American stories with unlimited access to our top elementary and secondary title collections."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Nineteenth Century U.S. Newspapers",
+      "details": "Read original historical newspaper articles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Read history as it happened - original newspaper articles reveal the voices, views, and events of 1800s America."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Biography",
+      "details": "Research resources for Biography.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Gale in Context: Biography profiles the world's most influential people. You'll find premium biographical entries, news articles, videos, and primary sources covering international figures from all time periods and areas of study. Understand contemporary and historical figures, and inspire your own life course with Biography."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Elementary",
+      "details": "Research resources for Elementary.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Gale in Context: Elementary transforms elementary education with trusted information on topics in social studies, science, language arts, and more. Access videos, magazine and news articles, images, and books in an age-appropriate, ad-free resource with tools designed to develop research skills. Support literacy, enhance learning, and encourage exploration with Gale In Context: Elementary."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Global Issues",
+      "details": "Research resources for Global Issues.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Gale In Context: Global Issues delivers international coverage of a broad spectrum of global issues, topics, and current events. You'll find premium viewpoints and news articles, videos, country overviews, and primary sources analyzing world events, environmental issues, foreign affairs, global trade, and more. Gain international perspective through authoritative coverage of complex worldwide concerns in Global Issues."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: High School",
+      "details": "Research resources for High School.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Gale In Context: High School makes it easy to explore class topics, and find sources for your assignments that are sure to impress. Videos, articles from premium publications, encyclopedia entries, primary sources, and more allow you to investigate everything from social studies and science to literature and history in one easy-to-use resource."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Middle School",
+      "details": "Research resources for Middle School.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Gale In Context: Middle School connects you to the quality information you need to ace assignments in social studies, science, language arts, and more. You'll find videos, news articles, encyclopedia entries, and more in an easy-to-use tool that helps you finish your homework in record time. Explore exciting topics, and get to your free time faster with Middle School."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Opposing Viewpoints",
+      "details": "Research resources for Opposing Viewpoints.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Gale in Context: Opposing Viewpoints delivers credible facts and current insight into today's most debated political and social issues. You'll find viewpoints, reference articles, videos, and infographics analyzing current events, economics, environmental issues, political science, and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Science",
+      "details": "Research resources for Science.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Gale In Context: Science delivers up-to-date information on frequently studied topics in biology, chemistry, physics, math, and more. You'll find videos, magazine and news articles, reference entries, and experiments to master science and technology topics, so that you can apply your knowledge to real-world issues. Build the STEM skills you need to suceed in homework, and in life with Science."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: U.S. History",
+      "details": "Research resources for U.S. History.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Gale In Context: U.S. History traces America's development from colonization and revolution through civil rights, the war on terror, and the rise of the internet. You'll find primary sources, biographies and reference overviews, videos, articles from premium publications, and more on the most significant people, events, and topics in U.S. History. Analyze our nation's roots to comprehend its current course with U.S. History."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: World History",
+      "details": "Research resources for World History.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Gale In Context: World History chronicles the events, people, and topics central to the story of human kind. You'll find primary sources, biographies and reference overviews, videos, articles from premium publications, and more tracing global history from ancient societies to modern conflicts. Piece together the stories of the past with trusted information and innovative research tools in World History."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Diversity Studies",
+      "details": "Research resources for Diversity Studies.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "A must-have for social science, history and liberal arts coursework, the Gale OneFile: Diversity Studies explores cultural differences, contributions and influences in the global community. This collection includes more than 2.7 million articles from 150 journals, updated daily."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Gardening and Horticulture",
+      "details": "Research resources for Gardening and Horticulture.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Gale OneFile: Gardening and Horticulture serves horticultural enthusiasts of all levels with more than 3.6 million articles from more than 100 journals, as well as more than 20 reference titles from Delmar, including Handbook of Flowers; Foliage and Creative Design; Computer Graphics for Landscape Architects; and more. Exclusive features, including Topic Finder, InterLink, and mobile-optimized interface, support and enhance the search experience."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Gender Studies",
+      "details": "Research resources for Gender Studies.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Gale OneFile: Gender Studies provides balanced coverage of this significant aspect of culture and society. The database offers access to scholarly journals and magazines covering topics including gender studies, family and marital issues, and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Health and Medicine",
+      "details": "Research resources for Health and Medicine.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Created specifically for students, knowledgeable consumer health researchers, and health care professionals, Gale OneFile: Health and Medicine is the ideal resource for up-to-date information on the complete range of health care topics."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: High School Edition",
+      "details": "Research resources for High School Edition.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Gale OneFile: High School Edition is designed for middle- and high-school students and provides access to age appropriate, authoritative digital content for classroom assignments. Learners can research magazines, journals, newspapers, and reference books covering a wide range of subjects, from science, history, and literature to political science, sports, and environmental studies."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Home Improvement",
+      "details": "Research resources for Home Improvement.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Gale OneFile: Home Improvement puts the research of hobbyists and professionals alike on a solid foundation with more than 4.5 million articles from more than 200 home improvement-focused titles, including architectural techniques, tool and material selection, zoning requirements, and others. Exclusive features, including Topic Finder, InterLink, and mobile-optimized interface, support and enhance the search experience."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Information Science",
+      "details": "Research resources for Information Science.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Gale OneFile: Information Science provides access to periodical content covering all aspects of managing and maintaining information and technology, including usability, cataloging, circulation, business information, and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Informe Académico",
+      "details": "Research resources for Informe Académico.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Gale OneFile: Informe Académico provides quality reference material on an easy-to-use interface configured for Spanish-speaking users, allowing researchers to analyze topics and conduct Spanish language searches."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: LegalTrac",
+      "details": "Research resources for LegalTrac.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Gale OneFile: LegalTrac provides indexing for more than 1,200 major law reviews, legal newspapers, specialty publications, Bar Association journals, and international legal journals, including more than 200 titles in full text. The American Association of Law Libraries not only endorses LegalTrac, it's special advisory committee selects, reviews, and enhances the content of this resource."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Gale OneFile: News",
+      "details": "Search full-text newspaper articles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "The innovative full-text newspaper resource allows users to search articles instantly by title, headline, date, author, newspaper section, or other fields. Gale OneFile: News provides access to more than 2,300 major U.S. regional, national, and local newspapers, as well as leading titles from around the world. It also includes thousands of images, radio and TV broadcasts and transcripts. Exclusive features, including Topic Finder, InterLink, and a mobile-optimized interface, support and enhance the search experience."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "details": "Borrow e-books, audiobooks and comics.",
+      "limits": "10 titles per month across formats.",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Browse 800,000+ titles—audiobooks, eBooks, comics/graphic novels, full music albums, movies, and TV. All borrowed content may be enjoyed while connected to the Internet or Wi-Fi by streaming. On a mobile device, borrowed content may be temporarily downloaded and accessed offline. As a library cardholder, you may borrow up to 10 titles per month. To register for and enjoy hoopla digital for free with your library card, please download the hoopla digital app from the Apple or Google Play store on your mobile device. If you are using a computer, visit https://www.hoopladigital.com."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "details": "Stream films, TV and music.",
+      "limits": "10 titles per month across formats.",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "quote": "Browse 800,000+ titles—audiobooks, eBooks, comics/graphic novels, full music albums, movies, and TV. All borrowed content may be enjoyed while connected to the Internet or Wi-Fi by streaming. On a mobile device, borrowed content may be temporarily downloaded and accessed offline. As a library cardholder, you may borrow up to 10 titles per month. To register for and enjoy hoopla digital for free with your library card, please download the hoopla digital app from the Apple or Google Play store on your mobile device. If you are using a computer, visit https://www.hoopladigital.com."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "The Palace Project",
+      "details": "Access local and shared California e-book and audiobook collections.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ci.porterville.ca.us/departments/library/ebooks.php",
+      "date_read": "2027-01-01",
+      "quote": "The Palace App combines a library’s eBook and eAudiobook collections with the shared California collection in a single app. The Palace Project App supports both iOS and Android devices and can be downloaded from the Apple App Store or Google Play Store."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Read to Succeed",
+      "details": "Free confidential one-to-one literacy tutoring.",
+      "limits": "unknown",
+      "restrictions": "At least 16 years old and not enrolled in school.",
+      "url": "https://www.ci.porterville.ca.us/departments/library/services/adult_learning_center.php",
+      "date_read": "2027-01-01",
+      "quote": "We offer free, confidential one-on-one tutoring for adults. Learners must be 16 years or older and not enrolled in school to qualify for the program."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.ci.porterville.ca.us/departments/library/index.php",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://www.ci.porterville.ca.us/departments/library/library_card.php",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.ci.porterville.ca.us/departments/library/services/index.php",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/index.php",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.ci.porterville.ca.us/departments/library/ebooks.php",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.ci.porterville.ca.us/departments/library/new_resources.php",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.ci.porterville.ca.us/departments/library/services/adult_learning_center.php",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.ci.porterville.ca.us/departments/library/resources/career_online_high_school.php",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}

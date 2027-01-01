@@ -1,0 +1,532 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "The emailed card number is for digital services only.",
+      "url": "https://sbcfl.org/my-account/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "quote": "Patrons may register online for a library card or register in person at the library. If registering online, you will be e-mailed a digital library card number that may only be used for Digital Service use."
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Book borrowing",
+      "details": "Check out books for three weeks. Reference books stay in the library.",
+      "limits": "30 books and media combined.",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/services/borrowing/",
+      "date_read": "2027-01-01",
+      "quote": "BOOKS: may be checked out for 3 weeks, except for reference books, which are for Library use only. A total of 30 items, books and media, may be checked out at a time."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Media borrowing",
+      "details": "Borrow movies and video games.",
+      "limits": "10 media items, seven days to three weeks.",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/services/borrowing/",
+      "date_read": "2027-01-01",
+      "quote": "MEDIA (DVD/BLU-RAY/4K/VIDEO GAMES): A combination of 10 media items may be checked out, which includes movies and video games. Checkout period for media items ranges from 7 days to 3 weeks."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "details": "Renew three-week items up to four times unless another patron has placed a hold.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/services/borrowing/",
+      "date_read": "2027-01-01",
+      "quote": "RENEWALS: Library materials which check out for 3 weeks may be renewed up to 4 times as long a hold has not been placed on them by another patron."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Senior Status",
+      "details": "Request an exemption from overdue fines.",
+      "limits": "No further borrowing until overdue items are returned.",
+      "restrictions": "Age 55 or older.",
+      "url": "https://sbcfl.org/services/borrowing/",
+      "date_read": "2027-01-01",
+      "quote": "Patrons 55 years old and older may request Senior Status to be exempt from overdue fines. However, these individuals may not check out additional Library materials until overdue items are returned."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds",
+      "details": "Free online holds with library or outdoor locker pickup.",
+      "limits": "Five days.",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/services/borrowing/",
+      "date_read": "2027-01-01",
+      "quote": "Holds are free and can be placed by customers online. There will be an option to pick up your hold in the library or at the book locker located outside the library. You will be notified by phone when your hold is ready. Holds are held for a maximum of 5 days. After 5 days, items on hold will be re-shelved."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Discover & Go",
+      "details": "Free and discounted passes to museums and other cultural institutions.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/services/discover-and-go/",
+      "date_read": "2027-01-01",
+      "quote": "The San Benito County Free Library is proud to bring you the Discover and Go Program which features free and reduced passes to several well-known museums and cultural institutions, such as the Oakland Zoo and San Jose’s Tech Museum."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Internet computers",
+      "details": "Computer access until 15 minutes before closing.",
+      "limits": "120 minutes per day.",
+      "restrictions": "Registered cardholders.",
+      "url": "https://sbcfl.org/services/public-computers/",
+      "date_read": "2027-01-01",
+      "quote": "Computer and Internet access is available to library customers during open hours, but computers automatically shut down 15 minutes prior to closing time.",
+      "additional_sources": [
+        {
+          "quote": "Computer users must be registered San Benito County Free Library cardholders.",
+          "url": "https://sbcfl.org/services/public-computers/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Customers may use the computers daily up to 120 minutes, as the timer automatically logs off the workstation. To protect your privacy, please log off after your session is finished.",
+          "url": "https://sbcfl.org/services/public-computers/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Print files at a networked printer.",
+      "limits": "15¢ per black and white page or 50¢ per color page.",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/services/public-computers/",
+      "date_read": "2027-01-01",
+      "quote": "Printing files or documents is available through a networked printer. The cost of printing is 15¢ per page for black and white copies, and 50¢ per page for color copies. If possible, please preview print jobs before printing. Customers may pick up and pay for their print jobs at the “pay for print” station. If needed, library staff can provide assistance for print jobs."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Computer assistance",
+      "details": "Basic staff help with printing and troubleshooting.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/services/public-computers/",
+      "date_read": "2027-01-01",
+      "quote": "Library staff are available to assist with basic computer use such as printing, logging-on, computer crashes or freezes, and other minor troubleshooting."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Free unsecured wireless access.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/services/public-computers/",
+      "date_read": "2027-01-01",
+      "quote": "Wireless users assume all risks, as the library provides a free unsecured wireless network for Internet access."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "cloudLibrary",
+      "details": "More than 90,000 e-books and audiobooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/ebook-collections/",
+      "date_read": "2027-01-01",
+      "quote": "CloudLibrary provides access to more than 90,000 ebooks and audiobooks, including fiction and nonfiction titles for children, young adults, and adults."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "enki",
+      "details": "E-books for all ages including classics.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/ebook-collections/",
+      "date_read": "2027-01-01",
+      "quote": "Enki is an ebook service that offers a wide-range of ebooks for adults, children, and teens — including classic works and titles from multicultural publishers."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "details": "Stream over 30,000 films.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/ebook-collections/",
+      "date_read": "2027-01-01",
+      "quote": "Kanopy is an award-winning video streaming service, providing access to more than 30,000 films ─ titles are of unique socialand cultural value fromThe Criterion Collection, The Great Courses, Media Education Foundation,and thousands of independent filmmakers."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy Kids",
+      "details": "Curated video streaming for preschoolers and older children.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/ebook-collections/",
+      "date_read": "2027-01-01",
+      "quote": "Kanopy Kids streaming video service provides thoughtful entertainment for children aged preschool and up. Parents, teachers, and caregivers can stream videos from a curated selection of educational and enriching videos on Kanopy Kids with developmentally appropriate, age-based ratings from Common Sense Media, as well as additionalparental controls to help keep kids safe."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive",
+      "details": "Borrow digital books and audiobooks through Northern California Digital Library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/ebook-collections/",
+      "date_read": "2027-01-01",
+      "quote": "Enjoy reading Overdrive eBooks and audiobooks by the Northern California Digital Library. Overdrive offers thousands of eBooks and audiobooks anytime, anywhere!"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "The Palace Project",
+      "details": "Free e-books and audiobooks in the app.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/ebook-collections/",
+      "date_read": "2027-01-01",
+      "quote": "Discover thousands of free eBooks and audiobooks anytime with The Palace Project app—your library, always open and always free. Check out the San Benito County Free Library Palace catalog here!"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "AARP Job Board",
+      "details": "Find employers seeking experience.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "The AARP Job Board was designed with you in mind. Match your years of valuable experience with employers that are committed to an age-diverse workforce."
+    },
+    {
+      "type": "other",
+      "name": "Beanstack",
+      "details": "Track reading as an individual, family or classroom.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "Readers of all ages can register in seconds as individuals, a family, or classroom. Beanstack makes it easy for them to earn virtual badges, tickets for drawings, and real-world prizes by keeping track of their reading. Readers can also post book reviews and keep track of activities they complete along the way."
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Library Services for People with Print Disabilities",
+      "details": "Free audio and Braille books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "California’s Library Services for People with Print Disabilities provides free audio and Braille books, magazines, and playback equipment to all eligible. Follow the link to find your local library and sign up for their free library service."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse HelpNow",
+      "details": "Live subject tutoring and test preparation.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "Interact with live tutors for math, science, reading/writing, social studies, PSAT/SAT/ACT, AP, GED, and state standardized tests. Professional assistance is also available for resume/cover letter writing, US Citizenship prep, MS Office Essential Skills, and more!"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica School",
+      "details": "Research by grade and reading level.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "Britannica School is the go-to site for learning more about any subject—for all grades and all reading abilities—offering thousands of up-to-date, curated, and curriculum-relevant articles, images, videos, audio clips, primary sources, maps, research tools, recommended Web sites, and three separate databases—Elementary, Middle, or High."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Escolar",
+      "details": "Spanish-language reference material.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "Britannica Escolar es el principal recurso de creación de conocimiento que es universalmente confiable para el contenido preciso y apropiado para la edad en español."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "California Courts Self-Help Center",
+      "details": "Court information and self-help resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "The California Courts Self-Help Center provides resources for going to court; information regarding how to file, what are your steps, what do you need, how the process will work. Topics include, but are not limited to: Adoption, Criminal Law, Debt Collection, Divorce, Free & Low-Cost Legal Help, Eviction & Housing, etc."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Capstone Interactive",
+      "details": "Curriculum-aligned interactive e-books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "Interactive eBooks, just as they should be! Choose from thousands of engaging fiction and nonfiction titles aligned to curriculum standards. One copy of an eBook serves every student and can be accessed 24/7 from school, home or on the go."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Codecademy",
+      "details": "Online coding instruction.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "One of the top FREE coding programs available on the internet for the last 10 years, Codecademy is next level training for advancing 21st century skills. Learn advanced web development, programming, and data sciences included in their relevant catalog."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Digital Public Library of America",
+      "details": "Explore museum, archive and library collections.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "DPLA connects people to the riches held within America’s libraries, archives, museums, and other cultural heritage institutions. All of the materials found through DPLA — photographs, books, maps, news footage, oral histories, personal letters, museum objects, artwork, government documents, and so much more — are free and immediately available in digital format."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Driving-Tests.org",
+      "details": "DMV permit practice.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "Practice for the DMV permit test. Available for all U.S. States."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora Public Libraries",
+      "details": "Student research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "Explora Public Libraries provides a safe, trustworthy environment for students to look up articles and facts for research papers, class projects or homework. A far better alternative to websites and search engines, Explora provides students with easy-to-use features and age-appropriate content from the world’s leading magazines and reference books."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Funk & Wagnalls New World Encyclopedia",
+      "details": "Encyclopedia research for students and adults.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "For students and adults alike, the Funk & Wagnalls New World Encyclopedia database indexes over 25,000 records, covering an array of topics."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Environmental Studies",
+      "details": "Explore environmental issues.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "Understand environmental issues that affect people globally through topic overviews, journals, news, and multimedia content."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Gale Interactive: Science",
+      "details": "Interactive 3D science models.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "Manipulate 3D interactive models to visualize and understand concepts in biology, chemistry, earth, and space science."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "National Geographic Kids",
+      "details": "Articles and media on science and nature.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "Explore amazing adventures in science, nature, culture, archaeology, and space. Best for children aged 6–14."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Tutor.com",
+      "details": "Free 24-hour online tutoring for California K–12 students.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "The California State Library is pleased to offer free online 24/7 tutoring for California K-12 students, available through public libraries. Through this program, library patrons will have access to over 250+ tutoring subjects and a host of test prep materials provided by The Princeton Review!"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Library",
+      "details": "Online tutorials and practice.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "LearningExpress Library is an easy-to-use e-learning platform featuring online tutorials, practice tests and e-books to help you achieve your educational and professional goals. In addition to helping you improve your skills in reading, writing, math and basic science, LearningExpress Library offers tools and resources to help you search for jobs, build workplace skills and prepare for career certification exams. You’ll also find college and grad school admissions test prep, GED® test prep and much more."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "LOTE4Kids",
+      "details": "Children’s books in world languages.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "LOTE4Kids allows children to enjoy the magic of books in World Languages from the comfort of home. Each book is provided with an English translation to help develop multilingual reading and listening skills."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "details": "Take online language courses.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "Learn a language with these online language-learning courses. Essential for ESL learners, or for anyone wishing to learn any of the 71 other languages from around the world. Mango Languages is available for free through your library!"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MasterFILE Premier",
+      "details": "Full-text reference magazines and publications.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "MasterFILE Premier contains full text for general reference magazines and publications covering a wide range of subject areas including business, health, education, general science and multicultural issues. It also includes an extensive image collection of more than 2 million photos, maps and flags."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MedlinePlus",
+      "details": "Health information from the National Library of Medicine.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "The National Library of Medicine, a part of the National Institutes of Health, created and maintains MedlinePlus to assist you in locating authoritative health information."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Middle Search Plus",
+      "details": "Full-text research for middle school.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "Designed for middle school libraries, Middle Search Plus is a full-text database, providing popular middle school magazines and reference books. Covering subjects such as history, current events, science and sports, it also includes thousands of biographies and primary source documents, plus over a million photos, maps, and flags."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "PebbleGo",
+      "details": "Curriculum-aligned nonfiction articles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "Nonfiction articles for curious kids! Discover thousands of standards-aligned articles across Animals, Science, Social Studies, Biographies and Health! Also available in Spanish, and for upper elementary learners with PebbleGo Next."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Project Gutenberg",
+      "details": "More than 60,000 free e-books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "Project Gutenberg is a library of over 60,000 free eBooks. Choose among free ePub and Kindle eBooks, download them or read them online. You will find the world’s great literature here, with focus on older works for which U.S. copyright has expired. Thousands of volunteers digitized and diligently proofread the eBooks, for enjoyment and education."
+    },
+    {
+      "type": "other",
+      "name": "Resume.org",
+      "details": "Create resumes for free.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "Resume.org is a free website that allows you to make free professional looking resumes. Craft your perfect resume with expert guidance — seamlessly build, impress, and succeed."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "TeachingBooks",
+      "details": "Multimedia reading resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "TeachingBooks.net is an online database of thousands of multimedia resources you can use to explore children’s and young adult books and their authors."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Veterans Health Library",
+      "details": "Round-the-clock health information for veterans and caregivers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "quote": "The Veterans Health Library (VHL) offers Veterans, family members, and caregivers 24/7 access to comprehensive, consistent, Veteran-focused health information, no matter where the Veteran receives care."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Tech Tutorial Program",
+      "details": "Individual help with computers, databases and digital resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/services/adult-literacy/",
+      "date_read": "2027-01-01",
+      "quote": "The San Benito County Free Library Tech Tutorial Program pairs technology tutors with technology learners on a one-on-one basis and provides learners with help sessions in basic technology areas such as basic computer and internet skills for seniors who have little to no prior experience with technology; using library databases to find current information on health issues, legal resources, test preparation and sample exams (GED, Citizenship, SAT etc.), and social issues; printing and emailing an article using databases at the Library; downloading the library’s free Enki eBooks on Apple and Android devices; using social media such as Facebook and Pinterest, and email basics."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Adult Tutoring Program",
+      "details": "One-on-one help with reading, citizenship preparation and job applications.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sbcfl.org/services/adult-literacy/",
+      "date_read": "2027-01-01",
+      "quote": "Get one-on-one help with not just personal reading skills, but other improvements to other areas including preparation for the U.S. Citizenship test, earning a High School Equivalency Diploma, applying for jobs, helping family members with homework, and so much more. If interested in participating, please download the following forms to print and turn in or use the form at the bottom of this page make a request for tutoring."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://sbcfl.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://sbcfl.org/my-account/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://sbcfl.org/services/borrowing/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://sbcfl.org/services/discover-and-go/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://sbcfl.org/services/public-computers/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://sbcfl.org/onlineresources/ebook-collections/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://sbcfl.org/onlineresources/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://sbcfl.org/services/adult-literacy/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}

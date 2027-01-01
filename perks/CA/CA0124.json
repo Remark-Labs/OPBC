@@ -1,0 +1,394 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": {
+      "details": "Apply in person if outside the library service area.",
+      "url": "https://library.santabarbaraca.gov/account-info/get-library-card",
+      "date_read": "2027-01-01",
+      "quote": "If you live outside our service area, you will need to visit the library in person to apply for a card."
+    },
+    "non_resident_fee": "unknown",
+    "statewide": {
+      "details": "Available to California residents and people with valid identification and a California mailing address.",
+      "url": "https://library.santabarbaraca.gov/account-info/get-library-card",
+      "date_read": "2027-01-01",
+      "quote": "SBPL Library Cards are available to California residents, or to anyone with valid identification and a California mailing address."
+    },
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Service-area residents without an SBPL card can apply for an eCard.",
+      "url": "https://library.santabarbaraca.gov/account-info/get-library-card",
+      "date_read": "2027-01-01",
+      "quote": "SBPL eCards give you access to the Digital Library. You can sign up for a SBPL eCard if you live in the Santa Barbara Public Library service area and do not already hold an SBPL library card. The Santa Barbara Public Library service area does not include Goleta, Isla Vista, or Carpinteria."
+    }
+  },
+  "perks": [
+    {
+      "type": "library_of_things",
+      "name": "Library of Things",
+      "details": "Borrow induction cooktops, sewing machines, ukuleles and book kits.",
+      "limits": "Most items lend for three weeks, some for one week.",
+      "restrictions": "Return directly to staff.",
+      "url": "https://library.santabarbaraca.gov/books-more/library-things",
+      "date_read": "2027-01-01",
+      "quote": "From museum passes and induction cooktops to Book Club in a Bag kits, cordless drills, ukuleles, sewing machines, and themed book kits for kids, Library of Things helps you explore and experiment, without the commitment of buying.",
+      "additional_sources": [
+        {
+          "quote": "Most items check out for three weeks, although there are some items that check out for one week. Be sure to confirm this information when you pick up your item.",
+          "url": "https://library.santabarbaraca.gov/books-more/library-things",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Library of Things items and kits must be returned directly to a staff person. Many of them, especially Community Passes and large items, should be returned to the Library Location that they were picked up at. Please do not use the outdoor Book Drops to return your Library of Things items as they could be damaged.",
+          "url": "https://library.santabarbaraca.gov/books-more/library-things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum passes",
+      "details": "Borrow museum passes through the Library of Things.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.santabarbaraca.gov/books-more/library-things",
+      "date_read": "2027-01-01",
+      "quote": "From museum passes and induction cooktops to Book Club in a Bag kits, cordless drills, ukuleles, sewing machines, and themed book kits for kids, Library of Things helps you explore and experiment, without the commitment of buying."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Tool Library",
+      "details": "Borrow tools for home and garden projects.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.santabarbaraca.gov/books-more/library-things",
+      "date_read": "2027-01-01",
+      "quote": "This brand-new collection features 40+ items to help patrons tackle home & gardening projects, repairs, and creative ideas. From cordless drills and a hand sander to a gardening tool kit and a fruit picker, even a measuring tape - this new, sustainable collection is designed to help you explore and experiment, without the commitment of buying."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "MakeMake",
+      "details": "Read digital books for Spanish-speaking children and teens.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.santabarbaraca.gov/books-more/digital-library",
+      "date_read": "2027-01-01",
+      "quote": "MakeMake is a digital library of over 500 books specially designed for Spanish-speaking children and teens in a variety of formats like flipbooks, ePubs and interactive books."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Read eBooks and listen to digital audiobooks on mobile devices.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.santabarbaraca.gov/books-more/digital-library",
+      "date_read": "2027-01-01",
+      "quote": "Read ebooks, magazines, and digital audiobooks from your mobile device."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby magazines",
+      "details": "Read magazines on mobile devices.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.santabarbaraca.gov/books-more/digital-library",
+      "date_read": "2027-01-01",
+      "quote": "Read ebooks, magazines, and digital audiobooks from your mobile device."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Hoopla",
+      "details": "Borrow digital books and audiobooks without waiting.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.santabarbaraca.gov/books-more/digital-library",
+      "date_read": "2027-01-01",
+      "quote": "Borrow ebooks, digital audiobooks, movies, and music with no waiting."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla",
+      "details": "Borrow movies and music without waiting.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.santabarbaraca.gov/books-more/digital-library",
+      "date_read": "2027-01-01",
+      "quote": "Borrow ebooks, digital audiobooks, movies, and music with no waiting."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "details": "Stream films on computers or mobile devices.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.santabarbaraca.gov/books-more/digital-library",
+      "date_read": "2027-01-01",
+      "quote": "Stream and watch films on your computer or on your mobile device."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "details": "Get a free 72-hour pass.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.santabarbaraca.gov/books-more/digital-library",
+      "date_read": "2027-01-01",
+      "quote": "Get a free 72 hour pass to the NYT courtesy of the California State Library."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Enki",
+      "details": "Read eBooks from smaller and independent publishers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.santabarbaraca.gov/books-more/digital-library",
+      "date_read": "2027-01-01",
+      "quote": "Access ebooks from smaller and independent publishers."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Palace Project",
+      "details": "Access Libby and Enki titles in one app.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.santabarbaraca.gov/books-more/digital-library",
+      "date_read": "2027-01-01",
+      "quote": "Download the Palace Project app to access Libby and Enki ebooks."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "PebbleGo Science",
+      "details": "Learn science while practicing reading.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.santabarbaraca.gov/books-more/digital-library",
+      "date_read": "2027-01-01",
+      "quote": "PebbleGo Science teaches students about science as they learn how to read."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Borrowing",
+      "details": "Most books, DVDs, audiobooks and magazines lend for three weeks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.santabarbaraca.gov/account-info/borrowing-info",
+      "date_read": "2027-01-01",
+      "quote": "Most items, including books, DVDs, audiobooks, and magazines, check out for 3 weeks."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Automatic renewals",
+      "details": "Most materials renew automatically two days before the due date if unreserved.",
+      "limits": "Up to three renewals.",
+      "restrictions": "unknown",
+      "url": "https://library.santabarbaraca.gov/account-info/borrowing-info",
+      "date_read": "2027-01-01",
+      "quote": "Most materials can be renewed up to three times. If no one else has reserved the item, the item will automatically renew 2 days before the due date. Sign up for email notifications to be alerted when your items are automatically renewed. Items are only eligible for renewal if no one else has placed a hold."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds",
+      "details": "Reserve most catalog items for pickup except in-library-use materials.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.santabarbaraca.gov/account-info/borrowing-info",
+      "date_read": "2027-01-01",
+      "quote": "You are able to place holds on most of the items in the catalog, with the exception of items that are for in-Library use only. Placing a hold on an item will hold an item for you when it is returned or will transfer an item from one library to another for you to pick up."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free borrowing",
+      "details": "No late fees. Lost and damaged materials still incur charges.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.santabarbaraca.gov/account-info/borrowing-info",
+      "date_read": "2027-01-01",
+      "quote": "The Santa Barbara Public Library encourages library patrons to return items on time so that others may use them. We do not charge late fees, but we still charge for lost or damaged materials."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Use the internet, printers and office software.",
+      "limits": "Cardholders get up to 120 minutes daily.",
+      "restrictions": "unknown",
+      "url": "https://library.santabarbaraca.gov/library-services/technology-access",
+      "date_read": "2027-01-01",
+      "quote": "Library computers offer internet access, library catalog access, printer access, and a range of basic software programs, such as Microsoft Word, Excel, and Powerpoint.",
+      "additional_sources": [
+        {
+          "quote": "There is a daily maximum session limit of 120 minutes for all library cardholders.",
+          "url": "https://library.santabarbaraca.gov/library-services/technology-access",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Use free wireless internet at every branch.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.santabarbaraca.gov/library-services/technology-access",
+      "date_read": "2027-01-01",
+      "quote": "All SBPL libraries provide free Wi-Fi."
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Print single- or double-sided at any branch.",
+      "limits": "Black and white costs $0.25 per page and color costs $0.50.",
+      "restrictions": "unknown",
+      "url": "https://library.santabarbaraca.gov/library-services/technology-access",
+      "date_read": "2027-01-01",
+      "quote": "Single-sided and duplex printing is available at all SBPL branches. Printing is available from all public-access computers except library catalog kiosks.",
+      "additional_sources": [
+        {
+          "quote": "Black & White is $0.25 per page Color is $0.50 per page",
+          "url": "https://library.santabarbaraca.gov/library-services/technology-access",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Wireless printing",
+      "details": "Print wirelessly at Central and Eastside.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.santabarbaraca.gov/library-services/technology-access",
+      "date_read": "2027-01-01",
+      "quote": "Wireless printing is available at Central and Eastside libraries."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Privacy booth",
+      "details": "Reserve the booth at Central with a valid card.",
+      "limits": "One hour, up to 24 hours ahead.",
+      "restrictions": "unknown",
+      "url": "https://library.santabarbaraca.gov/library-services/technology-access",
+      "date_read": "2027-01-01",
+      "quote": "Library patrons with a valid library card may reserve the booth for one-hour sessions up to 24 hours in advance. Reservations can be made in person at Central Library, by phone, or online.",
+      "additional_sources": [
+        {
+          "quote": "Located in Central Library’s Fireplace Area, the privacy booth a quiet, private space for virtual appointments, phone calls, meetings, and other focused activities.",
+          "url": "https://library.santabarbaraca.gov/library-services/technology-access",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Chromebooks and hotspots",
+      "details": "Borrow Chromebooks and hotspots for use away from the library.",
+      "limits": "One week.",
+      "restrictions": "unknown",
+      "url": "https://library.santabarbaraca.gov/library-services/technology-access",
+      "date_read": "2027-01-01",
+      "quote": "Library patrons can check out Chromebooks and hotspots for off-site use for 1 week. Place a hold today!"
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "3D printing",
+      "details": "Use two Bambu Lab P1S printers at Central.",
+      "limits": "unknown",
+      "restrictions": "Holiday closure in effect, with submissions tentatively reopening January 5.",
+      "url": "https://library.santabarbaraca.gov/library-services/technology-access",
+      "date_read": "2027-01-01",
+      "quote": "The Central Library has two Bambu Lab P1S 3D printers available for public use.",
+      "additional_sources": [
+        {
+          "quote": "Holiday Closure Update: 3D Printing submissions are closed through the Winter Holiday Closure. Submissions will tentatively reopen Tuesday, January 5th.",
+          "url": "https://library.santabarbaraca.gov/library-services/technology-access",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Scan for free at all library locations.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.santabarbaraca.gov/library-services/technology-access",
+      "date_read": "2027-01-01",
+      "quote": "Scanning is available at all library locations at the public printer station. Scanning is a free service."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Tech Coaching",
+      "details": "Get individual help with computers and mobile devices.",
+      "limits": "One appointment at a time.",
+      "restrictions": "No hardware troubleshooting.",
+      "url": "https://library.santabarbaraca.gov/library-services/literacy-services/tech-coaching",
+      "date_read": "2027-01-01",
+      "quote": "Need basic assistance learning how to use your computer or mobile device? Work One-to-One with a Tech Coach!",
+      "additional_sources": [
+        {
+          "quote": "Please have your passwords ready. Coaches cannot assist with hardware problems. Patrons can have one Tech Coaching appointment at a time and can sign up for an additional appointment after the current appointment ends.",
+          "url": "https://library.santabarbaraca.gov/library-services/literacy-services/tech-coaching",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Career Online High School",
+      "details": "Earn an accredited diploma online at no cost.",
+      "limits": "unknown",
+      "restrictions": "Age 19 or older and living in the library jurisdiction.",
+      "url": "https://library.santabarbaraca.gov/library-services/literacy-services/career-online-high-school",
+      "date_read": "2027-01-01",
+      "quote": "Career Online High School is an accredited program that is flexible, free, and online.",
+      "additional_sources": [
+        {
+          "quote": "Adults who are at least 19-years-old and who want to earn their high school diplomas can apply. Students who live within the jurisdiction of the Santa Barbara Library are eligible to enroll.",
+          "url": "https://library.santabarbaraca.gov/library-services/literacy-services/career-online-high-school",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://library.santabarbaraca.gov/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://library.santabarbaraca.gov/books-more/library-things",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://library.santabarbaraca.gov/books-more/digital-library",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://library.santabarbaraca.gov/account-info/get-library-card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://library.santabarbaraca.gov/account-info/borrowing-info",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://library.santabarbaraca.gov/library-services/technology-access",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://library.santabarbaraca.gov/library-services/literacy-services/tech-coaching",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://library.santabarbaraca.gov/library-services/literacy-services/career-online-high-school",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
