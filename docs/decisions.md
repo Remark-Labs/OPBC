@@ -1,5 +1,21 @@
 # Decisions
 
+## 2027-01-01 · Local access and shared collections through #150
+
+- Removed three recurring storytimes at IN0223. Retained the rooms and
+  equipment supported by the same page. Bookable individual help, group
+  visits by request and emailed book samples are continuing services.
+- Matched five [Indiana Digital Library](https://idl.overdrive.com/support/card)
+  and seven [New Hampshire State Library](https://nh.overdrive.com/support/card)
+  entries by library name. The list distinguishes Hill Library in Strafford
+  from Hill Public Library in Hill. Kept all twelve local reviews open,
+  including the three municipal or library sites without benefit sentences.
+  Retained their visited URLs. No denied site revisited.
+- The city identifies East Rochester separately from Rochester. Accepted
+  the worker's unsuccessful website search for NH0090 and withheld benefits
+  listed for downtown Rochester. Logged both same-day failures for IN0226
+  and NY0074. Each still needs two later retry days.
+
 ## 2027-01-01 · Delaware statewide and regional benefits
 
 - [Delaware DNREC](https://dnrec.delaware.gov/environmental-justice/resources/)
