@@ -3709,6 +3709,27 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - IL0242. The delivery page describes broad availability, then specifies narrower conditions under Who Qualifies. Used the detailed eligibility rule. Omitted the conflicting numbers of library consortium members.
 - IL0243. The delivery link redirected to a form. Did not open it. The meeting room page’s October–November 2026 closure period has passed.
 
+## Worker 2, 2027-01-01, twenty-second batch
+
+- IL0244. The homepage states that SHARE expands access to materials without specifying delivery. Recorded shared catalog access. The card policies are attached documents. The interlibrary loan and ebook columns run together in the service text, so no vendor limits were inferred.
+- IL0245. Used the specific no-holds rule for hotspots and the youth two-hour computer limit in the checkout policy. The Beyond Books lending statement applies to the named items beneath it, including the puzzles and Launch Pads.
+- IL0247. Both connections to the Hodgkins robots endpoint timed out. No content read.
+- IL0248. Used the Services page’s separate color and black and white charges. The general computer policy gives a single printing price without a color distinction.
+- IL0250. The page describes a virtual card within Palace, which does not establish online registration for a Hometown library card.
+- IL0251. The Makery explicitly lists the 3D printer as unavailable. The materials fees are separate from nonresident entry charges. The IPO drawing offers a chance at two tickets, not guaranteed admission.
+- IL0252. The individual Libby and cloudLibrary pages identify digital magazines only on Libby. Used the specific app descriptions.
+- IL0255 and IL0256. Indian Trails and Itasca each timed out twice connecting to robots.txt. Recorded site_unreachable.
+- IL0266 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Kansas Community Memorial Library](https://kansaslibrary.jigsy.com/). Robots endpoint returned HTTP 200 with HTML so a readable policy could not be verified. No content requested.
+- IL0257. The Rules page links to attached policies. Card requirements remain unknown. Kept the self-guided Jacksonville Story Walk and omitted the expired holiday promotion.
+- IL0259. The homeschool center welcomes everyone, but borrowing requires a full-service Illinois card. The June 2026 restriction excludes non-PrairieCat reciprocal borrowers from hotspot loans.
+- IL0260. The About page confirms ebooks without specifying streaming for movies.
+- IL0261. The studio price uses ambiguous cents notation for 3D printing, so the rate remains unknown. Retained all three exceptions to the overdue fine exemption.
+- IL0262. Illinois L2 lists no website and other directory results point back to the L2 profile. No official site identified.
+- IL0265. The card price table does not explicitly identify the rates as nonresident fees. Left that field unknown.
+- IL0267. Home delivery recommends ten items but allows 25. The Library of Things has a separate daily fine.
+- IL0268. The fee table alone does not establish a service sentence for printing or faxing. The school district child exemption is distinct from family card pricing.
+- IL0269. The city page identifies the library site. The ebook page names Palace but does not identify the second platform in its text.
+
 ## 2027-01-01 · Worker 1 · Thirteenth batch
 
 - NY0112. The homebound announcement has a title only. The FAQ mentions ECHO in a question but only the services page identifies current passes. Kept the four-day term for the two passes named in both places. Used the current system guide for digital services and omitted the older RBDigital reference.
