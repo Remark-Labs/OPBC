@@ -1,0 +1,545 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "District residents and taxable property owners apply in person with residency proof. A responsible adult must accept liability for items borrowed by a minor.",
+      "url": "https://www.chillicothepubliclibrary.org/using-the-library/",
+      "date_read": "2027-01-01",
+      "quote": "Any person who lives or owns taxable property within the Chillicothe Public Library District may obtain a Chillicothe Public Library card by applying in person at the library. Proof of residency is required, and may be fulfilled by showing State issued photo ID with current address, or by providing a recent bill addressed to the resident. To obtain a juvenile card (issued to those under age 18), an adult who is responsible for the child applying for the card must agree to accept responsibility for the items checked out using that card."
+    },
+    "non_residents": {
+      "details": "Annual fee cards may be issued.",
+      "url": "https://www.chillicothepubliclibrary.org/using-the-library/",
+      "date_read": "2027-01-01",
+      "quote": "Nonresident cards may be issued for a fee of $147.79 (FY27) and are effective for one year. The nonresident card fee is calculated using the general mathematical formula allowed by Illinois law, is reviewed annually, and may change each year on July 1."
+    },
+    "non_resident_fee": {
+      "details": "$147.79 for FY27, reviewed annually.",
+      "url": "https://www.chillicothepubliclibrary.org/using-the-library/",
+      "date_read": "2027-01-01",
+      "quote": "Nonresident cards may be issued for a fee of $147.79 (FY27) and are effective for one year. The nonresident card fee is calculated using the general mathematical formula allowed by Illinois law, is reviewed annually, and may change each year on July 1."
+    },
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free borrowing",
+      "details": "No overdue fines. Lost or damaged items still incur fees.",
+      "limits": "Billed as lost after 30 days overdue. Fees above $5 block borrowing.",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/using-the-library/",
+      "date_read": "2027-01-01",
+      "quote": "CPLD stopped assessing fines for overdue items in January of 2021. However, fees for lost or damaged goods still apply. Items not returned in a timely manner are considered “lost” at 30 days past the due date. Fees for the full replacement value will be automatically charged to patron accounts. These fees may be reversed once the item is returned in good condition. If a fee is left unpaid, patrons will be sent to a collection agency which adds $10 to the total bill. This $10 will need to be paid regardless of if the lost items are returned.",
+      "additional_sources": [
+        {
+          "quote": "You will not be able to check out any items if there are fees higher than $5.00 on your account.",
+          "url": "https://www.chillicothepubliclibrary.org/using-the-library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "details": "Renew online, by phone or at circulation.",
+      "limits": "One renewal on most unrequested items. No equipment renewals.",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/using-the-library/",
+      "date_read": "2027-01-01",
+      "quote": "You can renew items at the circulation desk, by calling the library at 309-274-2719, or by accessing your library account online. Most items may be renewed unless requested by another borrower.",
+      "additional_sources": [
+        {
+          "quote": "All items are subject to a one-renewal limit. Equipment items can not be renewed.",
+          "url": "https://www.chillicothepubliclibrary.org/using-the-library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Resource Sharing Alliance",
+      "details": "Request no-charge delivery from other RSA libraries.",
+      "limits": "Local loan and renewal terms apply.",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/using-the-library/",
+      "date_read": "2027-01-01",
+      "quote": "Chillicothe Public Library is part of a library consortium, the Resource Sharing Alliance (RSA). If we don’t have the item you’re looking for, there’s usually a copy nearby that we can have brought in for you at no charge. When browsing our online catalog, it will automatically broaden your search to all libraries within RSA if it cannot find the item on our shelves, and placing a hold on that item will have it delivered here! When borrowing from an RSA library, our loan period and renewal options apply."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan outside RSA",
+      "details": "Request materials from other libraries.",
+      "limits": "Free within Illinois. $5 postage prepaid for out-of-state materials. Owning library sets loan and renewal terms.",
+      "restrictions": "Chillicothe cardholders.",
+      "url": "https://www.chillicothepubliclibrary.org/using-the-library/",
+      "date_read": "2027-01-01",
+      "quote": "Chillicothe Public Library cardhholders can use interlibrary loan (ILL) to borrow books and other items from outside of RSA. You can fill out an ILL request form at the front desk, or you can do a self-guided search using the OCLC WorldCat and bring your findings to us! There is no fee for borrowing materials from other Illinois libraries. Out-of-state materials have a $5.00 postage charge, which must be paid before we initiate the request with the lending library. When borrowing from non-RSA libraries, the loan period and renewal options are set by the owning library. Renewals for ILL items cannot be done online because we must contact the owning library; please call us at 309-274-2719 if you would like to renew these items."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Purchase suggestions",
+      "details": "Suggest books, movies, shows or games for the collection.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/using-the-library/",
+      "date_read": "2027-01-01",
+      "quote": "Know of a book, movie, show, or game you think we should have in our collection? Fill out our item suggestion form and we’ll take a look!"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Text alerts",
+      "details": "Receive texts about holds and overdue items.",
+      "limits": "Carrier charges apply.",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/using-the-library/",
+      "date_read": "2027-01-01",
+      "quote": "You can receive notification by text when hold requests arrive or when items are overdue. To set up text notification, please visit RSACat: Text Messaging Service. (Your carrier’s charges will apply if you choose to receive text message notification.)"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Download ebooks and audiobooks on a mobile device.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/ebooks-eaudiobooks/",
+      "date_read": "2027-01-01",
+      "quote": "Use the Libby App to download eBooks and audiobooks directly to your mobile device."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "The Palace Project",
+      "details": "Access the eRead Illinois collection.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/ebooks-eaudiobooks/",
+      "date_read": "2027-01-01",
+      "quote": "Enjoy the eRead Illinois collection on Palace Project."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Hoopla digital books",
+      "details": "Borrow ebooks, audiobooks and comics.",
+      "limits": "Four free Hoopla titles monthly.",
+      "restrictions": "Library card required.",
+      "url": "https://www.chillicothepubliclibrary.org/ebooks-eaudiobooks/",
+      "date_read": "2027-01-01",
+      "quote": "Hoopla is a digital media service that allows you to borrow movies, music, audiobooks, ebooks, comics, and TV shows to enjoy on your computer, tablet, or phone–and even your TV! Your library card allows you to stream or download up to 4 titles per month for free! With hundreds of thousands of titles to choose from, hoopla is like having your public library at your fingertips. Anytime. Anywhere."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla streaming",
+      "details": "Stream or download films, music and TV.",
+      "limits": "Four free Hoopla titles monthly.",
+      "restrictions": "Library card required.",
+      "url": "https://www.chillicothepubliclibrary.org/ebooks-eaudiobooks/",
+      "date_read": "2027-01-01",
+      "quote": "Hoopla is a digital media service that allows you to borrow movies, music, audiobooks, ebooks, comics, and TV shows to enjoy on your computer, tablet, or phone–and even your TV! Your library card allows you to stream or download up to 4 titles per month for free! With hundreds of thousands of titles to choose from, hoopla is like having your public library at your fingertips. Anytime. Anywhere."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "details": "Stream movies and documentaries.",
+      "limits": "12 tickets per month, two to five per title. Unlimited Kanopy Kids without tickets.",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/ebooks-eaudiobooks/",
+      "date_read": "2027-01-01",
+      "quote": "Kanopy is a video streaming service that provides access to thousands of critically acclaimed movies, documentaries, and kid favorites. Kanopy is partnered with studios like A24, The Criterion Collection, and PBS to bring your library access to thoughtful entertainment. You can stream Kanopy on any of your devices—smartphone, tablet, computer, or smartTV. Your library card allows you to use 12 tickets per month, with each title requiring 2-5 tickets according to length. Kanopy Kids content is unlimited and does not require tickets. You can also access Kanopy through the Libby app! Simply select Kanopy in Libby and you’ll see a screen with more information about logging in."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Inkie.org Library",
+      "details": "Read Illinois content with simultaneous access and no holds or waits.",
+      "limits": "unknown",
+      "restrictions": "Illinois residents, no card required.",
+      "url": "https://www.chillicothepubliclibrary.org/ebooks-eaudiobooks/",
+      "date_read": "2027-01-01",
+      "quote": "Powered by Biblioboard, Inkie.org Library is a collection of content made by Illinois authors, creators, and communities. Including Indie Illinois and the RAILS Community Collections, items on this platform have no holds, no waits, and can be accessed simultaneously. Make a profile to save favorites and place bookmarks, or read freely without one. Inkie.org Library is available to all Illinois residents, no library card required, though a partnership with RAILS and BiblioLabs."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "OnlineU",
+      "details": "Find affordable online colleges.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/research-databases/",
+      "date_read": "2027-01-01",
+      "quote": "OnlineU is an online resource dedicated to helping students find affordable online colleges that match their education and career goals. Its resources include tuition rate comparisons, degree comparisons, and financial and future planning articles. Visit the OnlineU resources page for articles designed to help you plan for a higher education degree!"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Educate Station",
+      "details": "Access hands-on activities for children.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/research-databases/",
+      "date_read": "2027-01-01",
+      "quote": "Educate Station is an online resource designed to provide ready-to-use, hands-on activities for kids to do at home or at school. Find materials created by educators with a wide range of subject-matter expertise, teaching credentials, and years of experience as classroom teachers and curriculum developers. Visit Educate Station to get started!"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Family Search",
+      "details": "Explore family history.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/research-databases/",
+      "date_read": "2027-01-01",
+      "quote": "FamilySearch is a nonprofit family history organization dedicated to connecting families across generations. For over 100 years, FamilySearch has been actively gathering, preserving, and sharing – free of charge – genealogical records and is now the largest genealogy organization in the world."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Black Freedom Struggle",
+      "details": "Research African American history through primary sources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/research-databases/",
+      "date_read": "2027-01-01",
+      "quote": "Black Freedom Struggle features select primary source documents related to critical people and events in African American history. A free resource, the website hopes that “by centering on the experiences and perspectives of African Americans, we hope this collection imbues the study of Black history with a deeper understanding of the humanity of people who have pursued the quest for freedom, and the significance of movements like Black Lives Matter.” Visit Black Freedom Struggle and find approximately 1,600 documents focused on Black Freedom."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "America’s News",
+      "details": "Explore local and national news.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/research-databases/",
+      "date_read": "2027-01-01",
+      "quote": "Explore and stay informed on local and national topics, people and events in areas such as business, health, education, jobs and careers, political and social issues and more using NewsBank. Features a wide variety of credible, vetted news sources spanning the U.S., including the Chillicothe Times-Bulletin and Peoria Journal Star. In order to access NewsBank and its HeritageHub, Black Life in America, and Hispanic Life in America databases you will need to enter your library card number when prompted. Available remotely 24/7 on any device."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "HeritageHub",
+      "details": "Search US obituaries and death notices.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/research-databases/",
+      "date_read": "2027-01-01",
+      "quote": "Explore your family history with the premier collection of U.S. obituaries and death notices for in-depth genealogical research from 1704 – today. HeritageHub helps you easily identify relatives, uncover new information and potentially unknown family members. Includes deep coverage from all 50 states, hard-to-find content from the mid 1900’s, and original obituary images."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Black Life in America",
+      "details": "Research Black history through news media.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/research-databases/",
+      "date_read": "2027-01-01",
+      "quote": "The experience and impact of African Americans as recorded by the news media. The Black Life in America database is sourced from more than 19,000 American and global news sources, including over 400 current and historical Black publications."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Hispanic Life in America",
+      "details": "Research Hispanic history through news media.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/research-databases/",
+      "date_read": "2027-01-01",
+      "quote": "The experience and impact of Hispanic Americans as recorded by the news media, 1704 to today. The Hispanic Life in America database is sourced from more than 17,000 American and global news sources, including over 700 Spanish-language or bilingual publications."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Illinois Digital Newspaper Collection",
+      "details": "Explore digitized Illinois newspapers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/research-databases/",
+      "date_read": "2027-01-01",
+      "quote": "The Illinois Digital Newspaper Collection contains 129 newspaper titles, 150,215 issues comprising 1,560,385 pages and 6,887,660 articles including select editions of the Chillicothe Independent (1881-1885). Since 2005, the History, Philosophy, and Newspaper Library at the University of Illinois has been developing unique digital newspaper content. The works collected here include digital facsimiles of newspapers and trade journals in a variety of fields. Users may search, browse, tag, and correct OCR text to improve searchability and access."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Illinois Digital Archives",
+      "details": "Explore digital Illinois collections.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/research-databases/",
+      "date_read": "2027-01-01",
+      "quote": "The Illinois Digital Archives was created in 2000 as a repository for the digital collections of the Illinois State Library as well as other libraries and cultural institutions in the State of Illinois. You can find photographs, slides, glass negatives, oral histories, manuscripts, letters, federal government documents, postcards, maps, and much more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "IVC High School Yearbooks",
+      "details": "Browse digitized high school yearbooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/research-databases/",
+      "date_read": "2027-01-01",
+      "quote": "The IVC High School Yearbooks page features an extensive digital collection of year books from the Chillicothe Township High School and Illinois Valley Central High School. This collection is offered as a series of Google Docs folders."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Internet Archive",
+      "details": "Explore archived digital materials.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/research-databases/",
+      "date_read": "2027-01-01",
+      "quote": "The Internet Archive, a 501(c)(3) non-profit, is building a digital library of Internet sites and other cultural artifacts in digital form. Like a paper library, we provide free access to researchers, historians, scholars, the print disabled, and the general public. Our mission is to provide Universal Access to All Knowledge."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Digital Public Library of America",
+      "details": "Explore American digital collections.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/research-databases/",
+      "date_read": "2027-01-01",
+      "quote": "Digital Public Library of America connects people to the riches held within America’s libraries, archives, museums, and other cultural heritage institutions. All of the materials found through DPLA—photographs, books, maps, news footage, oral histories, personal letters, museum objects, artwork, government documents, and so much more—are free and immediately available in digital format."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Europeana Collections",
+      "details": "Browse digitized cultural materials.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/research-databases/",
+      "date_read": "2027-01-01",
+      "quote": "Europeana Collections provides access to over 50 million digitized items – books, music, artworks and more – with sophisticated search and filter tools to help you find what you’re looking for."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Local historical newspapers",
+      "details": "Consult physical copies of the Chillicothe Enquirer and Chillicothe Times Bulletin.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/research-databases/",
+      "date_read": "2027-01-01",
+      "quote": "Chillicothe Public Library is proud to house a selection of historical newspapers. We have physical copies of the Chillicothe Enquirer (1922 – 1927) and the Chillicothe Times Bulletin (1922-1980), along with microfilm copies of the Chillicothe Times Bulletin dating back more than 100 years."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Use free internet access terminals.",
+      "limits": "One-hour sessions until 15 minutes before closing.",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/computers-printing/",
+      "date_read": "2027-01-01",
+      "quote": "The library offers free internet access terminals as part of its mission to serve the informational, educational, and recreational needs of library users. Each session is 1 hour long, and computers are available from open until 15 minutes before close every day."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Use free wireless internet throughout the building.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/computers-printing/",
+      "date_read": "2027-01-01",
+      "quote": "For those using personal laptop computers, smart phones, or tablets, the library provides free wireless access to the Internet throughout the building."
+    },
+    {
+      "type": "document_services",
+      "name": "Printing and copying",
+      "details": "Print from a terminal or make photocopies.",
+      "limits": "$0.10 black and white or $0.50 color per page.",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/computers-printing/",
+      "date_read": "2027-01-01",
+      "quote": "The library charges the following for prints and photocopies: Black and white: 10¢ per page Color: 50¢ per page Prints can be made from any of our internet access terminals. In order to print in color or duplex, you’ll need to choose the appropriately named printer from the printer options. Please pay for and collect your print jobs at the circulation desk."
+    },
+    {
+      "type": "document_services",
+      "name": "Princh",
+      "details": "Submit prints remotely and pay at circulation.",
+      "limits": "Held for 24 hours.",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/computers-printing/",
+      "date_read": "2027-01-01",
+      "quote": "Mobile Printing: You can also print from any device, anywhere with Princh mobile print service! All print jobs are held for 24 hours. Once you’ve submitted your job, you can pay for your prints at the Circulation Desk and we’ll release them to the printer. Please be aware it may take a few minutes after submission for us to receive the documents."
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "details": "Send domestic or international faxes.",
+      "limits": "$0.25 domestic or $4 international per page.",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/computers-printing/",
+      "date_read": "2027-01-01",
+      "quote": "The library charges the following for faxing: Domestic Fax: 25¢ per page International Fax: $4.00 per page"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Video games",
+      "details": "Borrow PS4, Xbox 360, Wii, Wii U and Switch games.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/technology/",
+      "date_read": "2027-01-01",
+      "quote": "The library has a collection of PS4, XBox 360, Wii, WiiU, and Switch games available for check out. Browse our collection and try out a title!"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Mobile hotspots",
+      "details": "Borrow a free hotspot for use in the US.",
+      "limits": "Four weeks. Overdue service disabled within 24 hours. Return to staff. $150 for loss or irreparable damage.",
+      "restrictions": "District patrons over 18 with valid card and signed agreement.",
+      "url": "https://www.chillicothepubliclibrary.org/technology/",
+      "date_read": "2027-01-01",
+      "quote": "Stop by the Chillicothe Public Library Circulation Desk and use your Library card to check it out just like any other item. You will be required to read and sign a ‘Hotspot Loan Agreement’ at the time of checkout. • How long can I keep it? The device can be kept for a standard 4 week checkout. Overdue hotspots will have Internet access deactivated within 24 hours beyond their due date.",
+      "additional_sources": [
+        {
+          "quote": "Chillicothe Public Library District patrons, over 18 years of age, with a valid Library card.",
+          "url": "https://www.chillicothepubliclibrary.org/technology/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "No, the hotspots only work in the U.S.",
+          "url": "https://www.chillicothepubliclibrary.org/technology/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You must return the hotspot to the Chillicothe Public Library only. The complete package must physically be returned to a library staff member, and may not be returned to a drop box or to any other library.",
+          "url": "https://www.chillicothepubliclibrary.org/technology/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Borrowing and using the device is free! If the device is lost or damaged beyond repair, a $150 fee will be charged to your Library account.",
+          "url": "https://www.chillicothepubliclibrary.org/technology/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Illinois license plate sticker renewal",
+      "details": "Renew a sticker for a vehicle registered in your name.",
+      "limits": "$9 processing fee added. Cash only.",
+      "restrictions": "Matching ID and valid driver’s license required.",
+      "url": "https://www.chillicothepubliclibrary.org/community-services/",
+      "date_read": "2027-01-01",
+      "quote": "Chillicothe Public Library District is pleased to offer Illinois license plate sticker renewals as a service for the Illinois Secretary of State’s Office. In just a few minutes, we can process your renewal and provide you with a new sticker. This service is generally available every day the library is open, until 15 minutes before closing. However, we recommend calling 309-274-2719 to ensure we’re able to process renewals at your desired time. We are only able to process renewals for vehicles in your name. Your ID must match the name on the current registration. Cash is the only accepted form of payment.",
+      "additional_sources": [
+        {
+          "quote": "Please note: if you do not have a valid driver’s license, we will not be able to process your renewal",
+          "url": "https://www.chillicothepubliclibrary.org/community-services/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "There is a third-party processing fee of $9.00 added to each renewal transaction.",
+          "url": "https://www.chillicothepubliclibrary.org/community-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Voter registration assistance",
+      "details": "Get in-person help with online or mail-in voter registration.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/community-services/",
+      "date_read": "2027-01-01",
+      "quote": "While you can always register to vote online, our Deputy Registrar is happy to help you through the process in person, either using one of our computer stations to submit online or by using a mail-in registration form. Registration typically takes about 5 minutes."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Notary",
+      "details": "Schedule a notary appointment.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/community-services/",
+      "date_read": "2027-01-01",
+      "quote": "The library has several Notaries Public on staff. Appointments are required to be sure someone is available when you visit. Please call 309-274-2719 to schedule an appointment."
+    },
+    {
+      "type": "seed_library",
+      "name": "Seed collection",
+      "details": "Find seeds near the reference desk.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/community-services/",
+      "date_read": "2027-01-01",
+      "quote": "Have you seen the old-fashioned card catalog near the reference desk? It no longer holds records for books, but it does contain the essences of hundreds of other kinds of stories: seeds. Seeds carry with them not only their cultural history, but also the information to grow, produce more seeds, and adapt to new environments. You can become part of their story! Learn more"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Home delivery",
+      "details": "Receive books, audiobooks and other materials at home free.",
+      "limits": "unknown",
+      "restrictions": "Valid card and unable to visit due to disability, illness or caring for a family member.",
+      "url": "https://www.chillicothepubliclibrary.org/community-services/",
+      "date_read": "2027-01-01",
+      "quote": "Our free Home Delivery Service brings books, audiobooks, and more directly to patrons unable to visit the library due to disability or illness, or because they are caring for a family member. We serve senior communities, nursing homes, community living facilities, and the homebound. All you need is a valid library card."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Exam proctoring",
+      "details": "Schedule free exam proctoring.",
+      "limits": "At least two weeks in advance.",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/community-services/",
+      "date_read": "2027-01-01",
+      "quote": "Chillicothe Public Library District offers proctoring services free of charge. Students are responsible for the coordination between their school or university and the library. Please read the policies below to check whether the library’s service limitations for proctoring fit the needs of your exam. You must schedule exam proctoring at least two weeks in advance of the test date. Please make an appointment by emailing ask@chillicothepubliclibrary.org or calling 309-274-2719."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Public meeting room",
+      "details": "Rent the meeting room for a private event when available.",
+      "limits": "unknown",
+      "restrictions": "Completed contract and deposit required.",
+      "url": "https://www.chillicothepubliclibrary.org/community-services/",
+      "date_read": "2027-01-01",
+      "quote": "The primary purpose of the Public Meeting Room is to support library-sponsored functions. When not in use however, the meeting room may be rented by the public for private events. Call the library to inquire about specific availability.",
+      "additional_sources": [
+        {
+          "quote": "Please read the contract for use of Public Meeting Room for further questions. Please note that the room is NOT secured by a verbal agreement alone. The room is only booked when the library has received the deposit and a completed contract.",
+          "url": "https://www.chillicothepubliclibrary.org/community-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study rooms",
+      "details": "Reserve one of three public study rooms.",
+      "limits": "Up to four weeks ahead for weekly reservations or six months ahead for monthly reservations.",
+      "restrictions": "unknown",
+      "url": "https://www.chillicothepubliclibrary.org/community-services/",
+      "date_read": "2027-01-01",
+      "quote": "The library has three study rooms available for public use. Study rooms are available on a first-come-first serve basis, so please call ahead or ask at the front desk to ensure a room will be reserved for you. Study Rooms can be scheduled up to four (4) weeks in advance for weekly reservations and up to six (6) months in advance for monthly reservations."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.chillicothepubliclibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.chillicothepubliclibrary.org/using-the-library/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.chillicothepubliclibrary.org/ebooks-eaudiobooks/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.chillicothepubliclibrary.org/research-databases/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.chillicothepubliclibrary.org/computers-printing/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.chillicothepubliclibrary.org/technology/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.chillicothepubliclibrary.org/community-services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.chillicothepubliclibrary.org/workforce-development-center/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}

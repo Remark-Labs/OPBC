@@ -1,0 +1,77 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Use free Wi-Fi on a personal laptop or mobile device.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://chrismanpubliclibrary.com/services/",
+      "date_read": "2027-01-01",
+      "quote": "Free Computer Access / WiFi – Enjoy complimentary WiFi when using your personal laptop or mobile device. We also have computers you can have access to, within the library."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Use computers inside the library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://chrismanpubliclibrary.com/services/",
+      "date_read": "2027-01-01",
+      "quote": "Free Computer Access / WiFi – Enjoy complimentary WiFi when using your personal laptop or mobile device. We also have computers you can have access to, within the library."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Community meeting room",
+      "details": "Reserve space for local clubs or gatherings.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://chrismanpubliclibrary.com/services/",
+      "date_read": "2027-01-01",
+      "quote": "Community Meeting Space: Our meeting room is available for local clubs or gatherings. Reach out to us to check availability or to reserve the room."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Illinois Heartland Library System",
+      "details": "Request books missing from the local collection through participating libraries.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://chrismanpubliclibrary.com/about/",
+      "date_read": "2027-01-01",
+      "quote": "5. Chrisman Public Library is a part of the Illinois Heartland Library System. If you need a book that we do not have on our shelves, chances are that we can obtain the book from one of the many other libraries in the Illinois Heartland system.",
+      "additional_sources": [
+        {
+          "quote": "Library Network Access: As a member of the Illinois Heartland Library System, our library cardholders can access materials from participating libraries. If an item isn’t available in our collection, we can request it",
+          "url": "https://chrismanpubliclibrary.com/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://chrismanpubliclibrary.com/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://chrismanpubliclibrary.com/services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://chrismanpubliclibrary.com/about/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    }
+  ]
+}
