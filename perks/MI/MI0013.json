@@ -1,5 +1,5 @@
 {
-  "status": "blocked_by_robots",
+  "status": "done",
   "card": {
     "residents": "unknown",
     "non_residents": "unknown",
@@ -8,6 +8,109 @@
     "reciprocal": "unknown",
     "online_signup": "unknown"
   },
-  "perks": [],
-  "pages_read": []
+  "perks": [
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive",
+      "details": "Borrow e-books and audiobooks and manage holds through Suburban Library Cooperative.",
+      "limits": "unknown",
+      "restrictions": "A participating Suburban Library Cooperative card is required.",
+      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+      "url": "https://slc.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Support - Suburban Library Cooperative - OverDrive",
+          "url": "https://slc.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "EBOOKS",
+          "url": "https://slc.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "AUDIOBOOKS",
+          "url": "https://slc.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
+          "url": "https://slc.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Armada Free Public Library",
+          "url": "https://slc.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "OverDrive",
+      "details": "Access digital magazines through Suburban Library Cooperative.",
+      "limits": "unknown",
+      "restrictions": "A participating Suburban Library Cooperative card is required.",
+      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+      "url": "https://slc.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Support - Suburban Library Cooperative - OverDrive",
+          "url": "https://slc.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "MAGAZINES",
+          "url": "https://slc.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
+          "url": "https://slc.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Armada Free Public Library",
+          "url": "https://slc.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive partner borrowing",
+      "details": "Use a Suburban Library Cooperative card to borrow digital titles from the 16 listed partner collections.",
+      "limits": "unknown",
+      "restrictions": "A participating Suburban Library Cooperative card is required.",
+      "quote": "You can use your Suburban Library Cooperative card to borrow titles from these partner libraries:\nBay County Library System\nClinton-Macomb Public Library\nDownload Destination\nGenesee District Library\nGreat Lakes Digital Libraries\nJackson District Library\nLakeland Digital Library\nMetro Net Library Consortium\nMideastern Michigan Library Cooperative\nMidwest Collaborative for Library Services\nSouthwest Michigan Digital Library\nSt. Clair County Library System\nTraverse Area District Library\nUp North Digital Collection\nWhite Pine Library Cooperative\nWoodlands Downloadable Library",
+      "url": "https://slc.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+          "url": "https://slc.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
+          "url": "https://slc.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Armada Free Public Library",
+          "url": "https://slc.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://slc.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mi-slc.txt.gz"
+    }
+  ]
 }
