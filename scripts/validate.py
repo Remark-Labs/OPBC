@@ -142,7 +142,13 @@ def check_state(record, directory):
 
 
 def check_review(review, status):
-    fields(review, {"status", "url", "date_read", "details", "retries"})
+    required = {"status", "url", "date_read", "details", "retries"}
+    if "local_status" in review:
+        required.add("local_status")
+        require(status == "done" and review["local_status"] in
+                {"no_website", "blocked_by_robots", "nothing_found"},
+                "local_status requires a partner-supported record and a local site finding")
+    fields(review, required)
     require(review["status"] == status and status in {"site_unreachable", "no_website", "nothing_found", "done"},
             "review must match a site exception")
     _, initial = page_key(review)
@@ -158,7 +164,8 @@ def check_review(review, status):
         require(status == "site_unreachable" and previous < day <= today,
                 "retries require distinct later days in chronological order")
         previous = day
-    return status == "no_website" or len(review["retries"]) >= 2
+    return (status == "no_website" or review.get("local_status") == "no_website"
+            or len(review["retries"]) >= 2)
 
 
 def validate(root):

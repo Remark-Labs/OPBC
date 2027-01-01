@@ -6,14 +6,14 @@ streaming, classes and research databases. Each published benefit needs a
 verbatim sentence and a link to its source.
 
 <!-- coverage:start -->
-**Data as of 2027-01-01 UTC** · 9,249 systems listed · 660 records · 541 libraries read · 8,519 local perks documented.
+**Data as of 2027-01-01 UTC** · 9,249 systems listed · 661 records · 538 libraries read · 8,568 local perks documented.
 
 State and DC research covers 52 of 204 topics with 106 documented benefits.
 
 Precision and recall are **not yet measured**. See the [audit plan](docs/ACCURACY.md)
 and [checkpoint counts](docs/PROGRESS.md). Missing records are pending. A record
-counts as read when it lists a content page without an open reread flag. Access failures are
-tracked separately from successful reviews.
+counts as read after a substantive local review. Partner-only findings and
+access failures are excluded from that count.
 <!-- coverage:end -->
 
 The [roster](data/libraries.json) is a JSON array sorted by IMLS identifier,

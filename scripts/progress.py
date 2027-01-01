@@ -28,10 +28,10 @@ def counts(root):
         seen[shard] += 1
         statuses[status] += 1
         review = root / "data/reviews" / path.name
-        needs_reread = status in ("done", "nothing_found") and review.exists()
-        if record["pages_read"] and not needs_reread:
+        local_read = status in ("done", "nothing_found") and not review.exists()
+        if record["pages_read"] and local_read:
             read[shard] += 1
-        if status not in ("done", "nothing_found") or needs_reread:
+        if not local_read:
             if not review.exists() or not check_review(load(review), status):
                 pending.append((key, status))
         perks += len(record["perks"])
@@ -51,6 +51,8 @@ def follow_up(root, key, status):
     review = load(path)
     link = f"[review](../data/reviews/{key}.json)"
     if status in ("done", "nothing_found"):
+        if review.get("local_status") == "blocked_by_robots":
+            return f"{label} — local site blocked by robots ({link})"
         return f"{label} — substantive read pending ({link})"
     attempts = review["retries"]
     last = attempts[-1] if attempts else review
@@ -73,6 +75,11 @@ def render(root, day):
     complete = sum("pending" not in r["coverage"].values() for r in state_records)
     benefits = sum(len(r["perks"]) for r in state_records)
     topics = sum(v != "pending" for r in state_records for v in r["coverage"].values())
+    partner_only = Counter(
+        review.get("local_status", "pending")
+        for path in (root / "data/reviews").glob("*.json")
+        if (review := load(path))["status"] == "done"
+    )
     rows = [
         ("1. Final library statuses", f"{final:,}", f"{size-final:,}",
          f"Missing files: {missing:,}. Provisional outages: {len(outages):,}."),
@@ -109,6 +116,9 @@ def render(root, day):
         "and archived card quotes to saved text after normalizing whitespace. A match cannot establish that a claim",
         "is true. [Independent audits](ACCURACY.md) test meaning and missed benefits separately.",
         "A read requires a content page. Flagged title-only or navigation-only visits stay unread.",
+        f"Partner evidence supports benefits for {partner_only.total()} systems without a substantive local read.",
+        f"Of these, {partner_only['no_website']} have no identifiable local website and",
+        f"{partner_only.total()-partner_only['no_website']} still need local review. These systems stay outside the read count.",
         "A missing website, blocked visit or outage",
         "requires individual site review. Outages also remain provisional for condition 1 until",
         "two later, distinct UTC retry days are documented.", "",
@@ -122,8 +132,8 @@ State and DC research covers {topics} of 204 topics with {benefits} documented b
 
 Precision and recall are **not yet measured**. See the [audit plan](docs/ACCURACY.md)
 and [checkpoint counts](docs/PROGRESS.md). Missing records are pending. A record
-counts as read when it lists a content page without an open reread flag. Access failures are
-tracked separately from successful reviews."""
+counts as read after a substantive local review. Partner-only findings and
+access failures are excluded from that count."""
     return "\n".join(lines), summary
 
 

@@ -1,5 +1,36 @@
 # Decisions
 
+## 2027-01-01 · Partner benefits and local access reviews
+
+- Matched seven Alaska systems by name in both the [Alaska Library
+  Network](https://www.aklib.net/partner-libraries-in-the-alaska-digital-library/)
+  and [digital lending directory](https://adl.overdrive.com/support/card).
+  Both identify Pedro Bay and the network disambiguates Metlakatla's
+  Centennial Library. The Pedro Bay organization site returned 403. Keep
+  local review open. Edna Bay’s municipal service index and independent
+  searches found no library page. The other five had prior website checks.
+- Matched 21 districts to public library entries in the [Colorado
+  Libraries Collaborate list](https://www.coloradovirtuallibrary.org/resource-sharing/clc-member-libraries/).
+  Included the matching public district names for Boulder and Southern
+  Teller. Excluded the Ordway school media center. Record direct borrowing,
+  separate registration and returns from the [program FAQ](https://www.coloradovirtuallibrary.org/csl-news/colorado-libraries-collaborate-faqs/).
+  Each library sets local resource rules.
+- Preserved 19 Colorado robots exclusions, the Julesburg image-only
+  review and three South Dakota exclusions in the local review files.
+  The earlier counter credited municipal directory visits for Hugo, Limon
+  and Wetmore as local reads. Exclude blocked records even if pages are
+  present. Count verified partner benefits separately from local reads.
+- Confirmed the absence of an identifiable public library website for
+  Rangely and Lockwood after independent name, address and phone searches.
+  The [Lockwood services page](https://www.lockwoodmo.com/services)
+  offers no library link. The Missouri 211 robots exclusion was respected.
+  Cold Bay stays open because its municipal directory was excluded and
+  the federal listing cannot establish the local website status by itself.
+- The [shard 3 log](workers/3.md) and both connection logs confirm
+  separate January 1 failures at Wright County’s robots endpoint. Added
+  one provisional outage with two later retry days pending. No further
+  request to the failed host was made today.
+
 ## 2027-01-01 · Material delivery and accessible reading
 
 - Across the first 660 library files, homebound delivery, lockers, mobile

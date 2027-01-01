@@ -73,6 +73,12 @@ class CoordinatorTests(unittest.TestCase):
             record = dict(status="nothing_found", card={}, pages_read=[source], perks=[])
             (root / "perks/AK/AK0001.json").write_text(json.dumps(record))
             self.assertEqual(counts(root)[2][2], 1)
+            # A directory page is insufficient if robots excluded the library.
+            (root / "perks/AK/AK0001.json").write_text(
+                json.dumps(dict(record, status="blocked_by_robots")))
+            self.assertEqual(counts(root)[2][2], 0)
+            self.assertEqual(counts(root)[-1], [("AK0001", "blocked_by_robots")])
+            (root / "perks/AK/AK0001.json").write_text(json.dumps(record))
             review = dict(**source, status="nothing_found", details="Title only", retries=[])
             path = root / "data/reviews/AK0001.json"
             path.write_text(json.dumps(review))
@@ -87,6 +93,19 @@ class CoordinatorTests(unittest.TestCase):
             self.assertEqual(counts(root)[2][2], 0)
             self.assertEqual(counts(root)[-1], [("AK0001", "done")])
             self.assertIn("substantive read pending", follow_up(root, "AK0001", "done"))
+            review.update(local_status="blocked_by_robots")
+            path.write_text(json.dumps(review))
+            self.assertEqual(counts(root)[-1], [("AK0001", "done")])
+            self.assertIn("blocked by robots", follow_up(root, "AK0001", "done"))
+            review.update(local_status="no_website")
+            path.write_text(json.dumps(review))
+            self.assertEqual(counts(root)[2][2], 0)
+            self.assertEqual(counts(root)[-1], [])
+            with self.assertRaisesRegex(ValueError, "local_status"):
+                check_review(dict(review, local_status="done"), "done")
+            with self.assertRaisesRegex(ValueError, "local_status"):
+                check_review(dict(review, status="site_unreachable"), "site_unreachable")
+            del review["local_status"]
             review.update(status="site_unreachable", details="Connection failed")
             path.write_text(json.dumps(review))
             self.assertIn("2025-03-01", follow_up(root, "AK0001", "site_unreachable"))
