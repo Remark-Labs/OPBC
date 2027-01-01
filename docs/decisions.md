@@ -1193,6 +1193,28 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-01 · Worker 5 · Batch 12
+
+- IN0109 Crawfordsville labels the nonresident fee for 2026. Left the current rate unknown. Site navigation names backpacks and hotspots without stating loan terms or availability on the pages reviewed.
+- IN0126 Fulton County’s digital directory lists products with short labels. Omitted those without a service sentence, along with access instructions. The website reports construction.
+- IN0108 Kingman’s park pass and meeting room pages contained titles without service sentences. Excluded an educational card exception with a blank school name. Kept explicit resource instructions without assuming paid vendor access.
+- IN0127 Akron’s temporary homepage describes the Indiana Library Passport as permitting card use elsewhere. Program rules were not independently clear on this page. Left statewide borrowing unknown and retained the explicit Evergreen request service.
+- IN0120 Monon confirms staff help with hotspots and the Library of Things, but its collection page offers only contact instructions. No device loan or individual object inferred. Genealogy links describe searches, without an assumption of subscription access.
+- IN0133 Roann’s directory address returned 404. Left pending because the missing page alone does not establish that the site is down or that the library lacks a site.
+- IN0128 Kokomo lists different limits for Library-at-home, residential centers and To Your Door. Kept each service separate. Excluded equipment named only as ineligible for delivery.
+- IN0129 Greentown’s services page and parts of its resources page contain generic template text. Excluded those passages and the PLAC price dated 2025. The $65 nonresident card has no stated period.
+- IN0137 Montpelier’s general and computer copying prices differ. Kept both sources and left the applicable copy price unknown. Senior fine relief is discretionary.
+- IN0135 Wabash explicitly says its notary service is unavailable. Omitted it. The borrowing and meeting room policies were linked documents, so no terms were inferred from the links.
+- IN0148 and IN0154 Both state directory website fields are blank. Confirmed the addresses independently and searched by name, location and phone. No official site identified. The [1000 Books Foundation](https://1000booksbeforekindergarten.org/find-a-program/) directs visitors to confirm participation locally, so its directory entries alone do not establish a benefit.
+- IN0134 North Manchester confirms in-house laptop use and a separate weeklong hotspot loan. Its [local reciprocal agreement](https://www.in.gov/northmanchesterlibrary/about/library-card) names Roann, Akron and Wabash among others. Preserved the full list and restrictions for partner review of IN0133.
+- IN0138 and IN0139 The directory hosts redirected robots to Muncie Public Library and Fayette County Public Library respectively. Confirmed the destinations independently. Both destination policies disallow the homepage. IN0150 New Castle also prohibits access.
+- IN0149 Middletown defines its service district and Henry County reciprocity without spelling out resident registration requirements. Left those requirements unknown. Kept separate rates for printing from laptops.
+- IN0152 Knightstown returned HTML at its redirected robots address. Deferred pending a readable policy.
+- IN0155 Stopped collection after Jay County returned HTTP 503 with Retry-After 3600 on robots.txt. No site content requested. Earliest retry 2027-01-01 10:30:22 UTC.
+- IN0140 Franklin County describes free in-library genealogy access at both locations. Omitted shared sign-in details and resources with unsupported or inseparable access terms.
+- IN0153 Both TLS handshakes at the county-listed website failed certificate verification on 2027-01-01. Recorded provisional site_unreachable for coordinator review without inferring any robots rule.
+- IN0141 Swayzee lists an annual PLAC price of $65, unlike several other local policies listing $70. Recorded it only as Swayzee’s posted figure and left the current statewide price unconfirmed.
+
 ## 2027-01-01 · Worker 5 · Batch 11
 
 - IN0101 Camden returned HTML after redirecting its robots file. Deferred without treating the response as permission, a disallow rule or a website outage.
