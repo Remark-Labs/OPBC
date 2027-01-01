@@ -188,3 +188,16 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0113. The community contacts domain failed hostname verification twice. Its identity as the library’s own site was unconfirmed, so deferred without bypassing certificate checks.
 - AK0115. The redirected robots file returned HTTP 403. Deferred without viewing library content.
 - AK0116. No current official website identified. The April 2025 closure report does not establish permanent closure.
+
+## 2027-01-01 · Worker 6
+
+- AZ0001. The initial Apache County requests were spaced about a second apart before the worker guide became available locally. Subsequent requests use at least five seconds. The district describes online registration separately from physical borrowing, so the record does not infer physical borrowing rights from an online application.
+- AZ0009. The Cochise catalog returned HTTP 403 after redirecting to /client. This is an access denial, with no confirmed outage or robots prohibition. The county government separately confirms e-books and research tools on its district page. Use that page alone for evidence.
+- AZ0027. The directory URL returned 404. The current town library page served navigation without a supporting sentence. Search snippets were excluded because no matching page text could be saved.
+- AZ0029. The old directory address points to library.avondaleaz.gov. The new homepage returned HTTP 403. The general robots policy permits reference use, so leave pending for access review.
+- AZ0033. The research link redirected to a robots-disallowed catalog path. Excluded the redirected page and used only the public library pages.
+- AZ0036. The navigation paths beginning with /library/ returned 404. Four alternative homepage links led to working pages. Only the five successful pages are listed.
+- AZ0050 and AZ0065. Robots requests at www.pinal.gov and www.nogalesaz.gov returned HTTP 403. Deferred both without reading content or assuming a robots prohibition.
+- AZ0048. The Navajo County directory lists Whiteriver as a member. Included shared digital services explicitly offered to cardholders. The participating Culture Pass branch list omits Whiteriver, so no pass was recorded.
+- AZ0064. The card page and the digital collection page disagree about Kanopy and Kanopy Kids allowances. Both services are confirmed. Left the limits unknown.
+- AZ0086 and AZ0088. Each directory-listed host timed out twice while connecting for robots.txt. These were connection timeouts before an HTTP response, so the two-timeout rule applies. No content pages were read.
