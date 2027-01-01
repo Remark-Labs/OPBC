@@ -1,5 +1,34 @@
 # Decisions
 
+## 2027-01-01 · Montana MT0063 through MT0056
+
+- [Sheridan’s town page](https://www.townofsheridanmt.org/library)
+  linked to a missing lowercase path. Matched the
+  [library homepage](https://sites.google.com/site/sheridanlibrary/)
+  by street address and phone. [Toole County](https://www.toolecountylibrary.org/)
+  calls the application free but gives no residence boundary. Left
+  nonresident eligibility and cost unknown. [Daniels County](https://www.danielscountymt.gov/library)
+  lists several services without sentences. Used its explicit
+  Imagination Library partnership and named consortium participation.
+- Montana classifies [St. Ignatius](https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1249)
+  and [Roundup](https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=770)
+  as public systems. St. Ignatius links to the shared digital collection.
+  Roundup has no separate website link in its entry. Both catalogs
+  exclude all paths. Ronan excludes GPTBot. Used only the named
+  MontanaLibrary2Go memberships and kept all three local reviews open.
+- [Red Lodge](https://www.cityofredlodge.gov/1318/Library) gives specific
+  mobile printing prices that differ from its
+  [general page](https://www.cityofredlodge.gov/1325/Services-and-Programs).
+  Preserved both passages and scoped rates to the stated services.
+  Authority to provide free library services does not establish card terms.
+- [North Lake County](https://northlakecountylibrary.org/library-card/)
+  distinguishes Montana residence from a 30-day temporary district stay.
+  The [digital resources page](https://northlakecountylibrary.org/digital-resources/)
+  separately describes a temporary digital card. The Library of Things
+  list supplements the homepage's examples. Omitted inventory entries
+  without a supporting sentence and did not infer home loans of makerspace
+  or assistive equipment.
+
 ## 2027-01-01 · Michigan MI0042–MI0066 review
 
 - Removed scheduled computer training at River Rapids and the summer
