@@ -1339,6 +1339,27 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-01 · Worker 5 · Batch 13
+
+- IN0142 Marion’s video game count differs between the card table and circulation policy. Omitted the count and other table-only objects without service sentences. The late fee suspension is explicitly temporary. Museum names appeared as icons, so preserved only the cities in the lending sentence.
+- IN0143 Gas City’s card and lending policies were linked attachments. Left those rules unknown. Pure Flix was described without a statement of library access.
+- IN0144 Jonesboro names games, devices and other services in a list without a sentence stating availability or lending. Recorded only the newsletter explicitly offered in the homepage text.
+- IN0146 Van Buren’s robots address redirected to HTML, so the policy remains unknown. Did not read library content.
+- IN0156 Elwood’s policy sets its seminar room capacity at six and its services page at seven. Kept the free room with capacity unknown. Excluded truncated electronic resource summaries unless a complete service sentence was available elsewhere. Used the FAQ for the Lafayette Township exception.
+- IN0157 lists conflicting nonresident ($105 and $94), PLAC ($70 and $65) and larger copy prices. Left fees with conflicting amounts unknown. The genealogy page confirms that only digitized microfilm is available.
+- IN0161 identifies its PLAC price as a 2023 figure. Omitted that historical rate and retained the separately stated annual fee card price with its change caveat.
+- IN0160 Farmland’s published policies date to 2010. Recorded the stated card rate as historical with current pricing unknown. The policy says both over five and five or older, so the minimum age remains unclear.
+- IN0159 left the duration of the $45 card unknown. The hoopla eligibility window refers to when the fee was paid. Excluded perks supported only by front desk list fragments.
+- IN0162 lists both 30 and 60 minutes for public computers, and uses inconsistent monetary units for printing and copying. Left those limits and local fax prices unclear. General library use does not establish card eligibility.
+- IN0163 omitted ambiguous fax pricing and label-only service entries. The Evergreen portal supports statewide holds separately from the named Portland reciprocal agreement.
+- IN0165 policy links are PDF files. Left card details unknown and relied on HTML service descriptions only.
+- IN0172 omitted the exact balance threshold for account blocking. The FAQ says over $10 and the computer policy says $10 or more. Ignored unrelated promotional links.
+- IN0166 the FAQ and application disagree about whether accompaniment is required under 18 or under 16. Used only the common in-person rule. Business services and policy prices differ for printing, color copies, faxing and lamination. Omitted disputed rates. Seed page had no supporting sentence.
+- IN0167 the services list uses fractional cents for copies, faxes and smaller lamination. Left those rates unknown. Downloadable books are explicit on the card page. The named app descriptions are fragments.
+- IN0173 retained each published nonresident term. The reciprocal card description ends mid-sentence so eligibility is unknown.
+- IN0180 three linked service URLs returned redirects. Stopped after eight page requests. Used the general services and reservable spaces pages for on-site benefits.
+- IN0168 policies state 14 days for music CDs while Use Your Library says most circulate for seven days. Left the period unknown. The homebound page returned only a loading message.
+
 ## 2027-01-01 · Worker 5 · Batch 12
 
 - IN0109 Crawfordsville labels the nonresident fee for 2026. Left the current rate unknown. Site navigation names backpacks and hotspots without stating loan terms or availability on the pages reviewed.
