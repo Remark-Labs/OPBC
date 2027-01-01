@@ -684,6 +684,22 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-01 · Worker 5 · Batch 7
+
+- ID0094 lists attractions and addresses without a sentence describing pass access. Omitted those entries and paused interlibrary loans. Recorded explicit STEAM and AccuQuilt offerings.
+- ID0092 is the school/community library listed on the Rockland school district site. District meeting notices confirm the location but do not establish room access for patrons. Recorded no benefits.
+- ID0093 generally advertises free computer access but its internet policy lists fees for nonresidents. Preserved both quotations and avoided a universal free-use claim. Rooms and tools proposed in a fundraising campaign were not treated as available.
+- ID0103 lists OverDrive, cloudLibrary and OneClickdigital on separate pages. Recorded the published claims without assuming that any one replaced another. The fine waiver specifically covers books.
+- ID0106 describes Wyoming partner benefits in a list. Kept the reciprocal card terms and home-library exclusions, omitting individual Wyoming offerings supported only by list labels.
+- ID0120 uses the verified communitylibrary.net host. The state directory’s www address failed certificate checks twice. No certificate checks were disabled.
+- IN0003 explicitly limits Hoopla to taxing district residents. Kept that restriction despite the general digital services language for paid cards. The nonresident renewal rate is labeled 2026.
+- IN0009 lists PLAC at $65. Kept it separate from the unpriced nonresidential card and retained the COVID-19 context for email signup. Omitted the price-only service table, which lacks sentences and uses ambiguous cents notation.
+- IN0002 uses the town’s FAQ for ebooks and card signup and the library’s Evergreen service descriptions. The former site shows hosting support only. Skipped price-only rows and historical fees.
+- IN0004 lists a $65 PLAC, while IN0003 lists a $70 renewal. Recorded each library’s own terms without inferring a current uniform price.
+- IN0010 gives different ID instructions on Get Started and the registration policy. Kept the policy wording for resident cards and saved both statements. Applied the permanent account distinction on Get Started when recording book limits.
+- IN0011 lists zoo and park passes as labels with checkout periods. Omitted both for lack of a service sentence. Used the city’s service sentence with library terms for computers, Wi-Fi and document services.
+- IN0005 prints fractional-cent prices for copies and small lamination. Left those amounts unreported instead of changing the units. The full-size rate explicitly says one dollar.
+
 ## 2027-01-01 · Worker 5 · Batch 6
 
 - ID0027 defines resident and nonresident cards and states the term options before the fee schedule. Preserved that contiguous evidence for the card fields. The separate service price list has no supporting perk sentences.
