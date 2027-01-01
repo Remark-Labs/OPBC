@@ -32,6 +32,15 @@ worktrees. Never switch a shared checkout underneath another worker.
   Read at most eight content pages per system including the homepage, one at a
   time, pausing at least five seconds between requests or longer when asked.
   Coordinate shared hosts across shards and reuse cached pages.
+- Check the whole robots response. Combine repeated groups for the same
+  agent, including repeated wildcard groups. Match path wildcards and
+  terminal `$`. A later group can prohibit a path. The standard Python
+  robot parser alone missed exclusions here. Use the offline helper
+  [scripts/robots.py](../scripts/robots.py) or equivalent logic. Call
+  `review(robots_text, url)` before every content request, including
+  redirect targets. Stop on a denial and respect the longer of the
+  returned delay and the project minimum. A failed or incomplete robots
+  request is not an empty policy. Keep the full rules for offline checks.
 - Prioritize card rules, borrowing, passes, services, digital resources and
   database pages. Stop on rate limits or access challenges and honor Retry-After.
   Never bypass access controls. For ordinary outages, try at most twice with
