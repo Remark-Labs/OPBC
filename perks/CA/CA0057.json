@@ -1,0 +1,380 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "All California residents are eligible.",
+      "url": "https://www.libraryatlincoln.org/library-cards-and-accounts/get-a-card/",
+      "date_read": "2027-01-01",
+      "quote": "All California residents can get a library card with the Lincoln Public Library."
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": {
+      "details": "All California residents are eligible.",
+      "url": "https://www.libraryatlincoln.org/library-cards-and-accounts/get-a-card/",
+      "date_read": "2027-01-01",
+      "quote": "All California residents can get a library card with the Lincoln Public Library."
+    },
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Online registration provides a digital barcode for six months.",
+      "url": "https://www.libraryatlincoln.org/library-cards-and-accounts/get-a-card/",
+      "date_read": "2027-01-01",
+      "quote": "If you register online, you'll receive a digital barcode that will let you access our digital resources for 6 months."
+    }
+  },
+  "perks": [
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "details": "Read digital magazines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.libraryatlincoln.org/borrow/digital-library/",
+      "date_read": "2027-01-01",
+      "quote": "Enjoy eBooks, eAudiobooks, and digital magazines."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "details": "Stream movies, Great Courses and children’s videos.",
+      "limits": "Unlimited Kids collection.",
+      "restrictions": "Library card and email registration.",
+      "url": "https://www.libraryatlincoln.org/borrow/digital-library/",
+      "date_read": "2027-01-01",
+      "quote": "Enjoy streaming movies, Great Courses, and videos for children."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Standard borrowing",
+      "details": "Borrow physical materials.",
+      "limits": "50 items at once on a standard card.",
+      "restrictions": "Digital cards cannot borrow physical items.",
+      "url": "https://www.libraryatlincoln.org/borrow/loan-periods-and-limits/",
+      "date_read": "2027-01-01",
+      "quote": "You can borrow a total of 50 items at one time on a standard library card."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Automatic renewals",
+      "details": "Eligible items renew three days before the due date.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.libraryatlincoln.org/borrow/loan-periods-and-limits/",
+      "date_read": "2027-01-01",
+      "quote": "Eligible items automatically renew three days before the current due date."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Borrow ebooks and audiobooks.",
+      "limits": "10 items and eight holds. Loans for 7, 14 or 21 days with unlimited renewals if no one is waiting.",
+      "restrictions": "unknown",
+      "url": "https://www.libraryatlincoln.org/borrow/loan-periods-and-limits/",
+      "date_read": "2027-01-01",
+      "quote": "With Libby, you can borrow a total of 10 items at a time, and place up to 8 items on hold. You set your own loan period – either 7, 14, or 21 days. You can renew items an unlimited number of times, as long as no one is waiting."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Wireless access throughout the library.",
+      "limits": "unknown",
+      "restrictions": "Guest wireless policy applies.",
+      "url": "https://www.libraryatlincoln.org/services/computers-and-technology/",
+      "date_read": "2027-01-01",
+      "quote": "Wi-Fi is available throughout the library."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Use over 40 public computers.",
+      "limits": "360 minutes per session. Extra time subject to availability.",
+      "restrictions": "Library card or guest pass.",
+      "url": "https://www.libraryatlincoln.org/services/computers-and-technology/",
+      "date_read": "2027-01-01",
+      "quote": "The Library offers over 40 public computers for your use."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Guest passes",
+      "details": "Free computer passes from the front desk.",
+      "limits": "Three sessions that day.",
+      "restrictions": "unknown",
+      "url": "https://www.libraryatlincoln.org/services/computers-and-technology/",
+      "date_read": "2027-01-01",
+      "quote": "Guest passes are free, and you can ask for one at the front desk. Each pass is valid for three sessions on that day."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Computer help",
+      "details": "Staff help with basic computer tasks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.libraryatlincoln.org/services/computers-and-technology/",
+      "date_read": "2027-01-01",
+      "quote": "Library staff can provide basic help, such opening a program or showing how to print a document."
+    },
+    {
+      "type": "other",
+      "name": "Print magnifier",
+      "details": "Use a print magnifier.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.libraryatlincoln.org/services/computers-and-technology/",
+      "date_read": "2027-01-01",
+      "quote": "We also offer a print magnifier, generously funded by the Lincoln Hills Foundation."
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Print from library computers.",
+      "limits": "$0.25 black and white or $0.50 color per side.",
+      "restrictions": "unknown",
+      "url": "https://www.libraryatlincoln.org/services/prints-faxes-and-scans/",
+      "date_read": "2027-01-01",
+      "quote": "You can print from any of our public computers."
+    },
+    {
+      "type": "document_services",
+      "name": "Copying",
+      "details": "Staff copy documents.",
+      "limits": "$0.25 black and white or $0.50 color per side.",
+      "restrictions": "unknown",
+      "url": "https://www.libraryatlincoln.org/services/prints-faxes-and-scans/",
+      "date_read": "2027-01-01",
+      "quote": "We do not offer a self-service copier, but staff will gladly copy your items for you."
+    },
+    {
+      "type": "document_services",
+      "name": "Faxing",
+      "details": "Pay only for successful faxes.",
+      "limits": "$0.50 per side.",
+      "restrictions": "unknown",
+      "url": "https://www.libraryatlincoln.org/services/prints-faxes-and-scans/",
+      "date_read": "2027-01-01",
+      "quote": "We only charge for successfully sent faxes."
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Staff scan documents to PDF by default.",
+      "limits": "$0.50 per side.",
+      "restrictions": "unknown",
+      "url": "https://www.libraryatlincoln.org/services/prints-faxes-and-scans/",
+      "date_read": "2027-01-01",
+      "quote": "We do not offer self-service scanning, but staff will gladly scan your items for you."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Hold pickup lockers",
+      "details": "Pick up holds around the clock at Twelve Bridges or the Community Center.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.libraryatlincoln.org/borrow/library-hold-lockers/",
+      "date_read": "2027-01-01",
+      "quote": "Enjoying the Library collection is easier than ever with our Hold Pick-Up Lockers! These lockers allow you to pick up your holds 24/7 from two convenient locations."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "MasterFILE",
+      "details": "Access magazine articles including Consumer Reports reviews.",
+      "limits": "unknown",
+      "restrictions": "Library card required outside the library.",
+      "url": "https://www.libraryatlincoln.org/borrow/research-and-education/",
+      "date_read": "2027-01-01",
+      "quote": "Access magazine articles - including Consumer Reports reviews - through MasterFile."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "details": "Find read-alikes and reading recommendations.",
+      "limits": "unknown",
+      "restrictions": "Library card required outside the library.",
+      "url": "https://www.libraryatlincoln.org/borrow/research-and-education/",
+      "date_read": "2027-01-01",
+      "quote": "Can't pick your next read? NoveList can help you find a book you'll love with read-alikes, reading recommendations, reading lists, and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "TeachingBooks",
+      "details": "Reading lists and supporting materials for youth literature.",
+      "limits": "unknown",
+      "restrictions": "Library card required outside the library.",
+      "url": "https://www.libraryatlincoln.org/borrow/research-and-education/",
+      "date_read": "2027-01-01",
+      "quote": "Enrich your reading of children's and young adult literature with reading lists and access supplementary materials like author interviews, vocabulary lists, and more."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse JobNow",
+      "details": "Resume builder, test preparation and live career coaching.",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "url": "https://www.libraryatlincoln.org/borrow/research-and-education/",
+      "date_read": "2027-01-01",
+      "quote": "JobNow features free career exploration tools, a resume builder, interactive test preparation, and live resume and job interview coaching."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "American Indian History",
+      "details": "Research culture and history.",
+      "limits": "unknown",
+      "restrictions": "Library card required outside the library.",
+      "url": "https://www.libraryatlincoln.org/borrow/research-and-education/",
+      "date_read": "2027-01-01",
+      "quote": "American Indian History offers fast access to more than 15,000 years of culture and history."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "details": "Find census, vital, court and immigration records.",
+      "limits": "unknown",
+      "restrictions": "In-library use only.",
+      "url": "https://www.libraryatlincoln.org/borrow/research-and-education/",
+      "date_read": "2027-01-01",
+      "quote": "Find census, vital, church, court, and immigration records."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora",
+      "details": "Research papers and class projects.",
+      "limits": "unknown",
+      "restrictions": "Library card required outside the library.",
+      "url": "https://www.libraryatlincoln.org/borrow/research-and-education/",
+      "date_read": "2027-01-01",
+      "quote": "Access high-quality information for research papers, class projects, and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ProQuest eLibrary",
+      "details": "Explore research topics.",
+      "limits": "unknown",
+      "restrictions": "Library card required outside the library.",
+      "url": "https://www.libraryatlincoln.org/borrow/research-and-education/",
+      "date_read": "2027-01-01",
+      "quote": "Topic pages provide valuable context for both common and obscure research topics."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MedlinePlus",
+      "details": "Health and wellness information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.libraryatlincoln.org/borrow/research-and-education/",
+      "date_read": "2027-01-01",
+      "quote": "Medline Plus provides high-quality, relevant health and wellness information."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ProQuest Coronavirus Research Database",
+      "details": "Research coronaviruses.",
+      "limits": "unknown",
+      "restrictions": "Library card required outside the library.",
+      "url": "https://www.libraryatlincoln.org/borrow/research-and-education/",
+      "date_read": "2027-01-01",
+      "quote": "This database curates content on coronaviruses, including COVID-19."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica School",
+      "details": "Find homework resources by grade and reading level.",
+      "limits": "unknown",
+      "restrictions": "Library card required outside the library.",
+      "url": "https://www.libraryatlincoln.org/borrow/research-and-education/",
+      "date_read": "2027-01-01",
+      "quote": "Find information for homework and school projects by reading level, grade, and age."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "CultureGrams",
+      "details": "Research daily life and customs.",
+      "limits": "unknown",
+      "restrictions": "Library card required outside the library.",
+      "url": "https://www.libraryatlincoln.org/borrow/research-and-education/",
+      "date_read": "2027-01-01",
+      "quote": "Learn about daily life and social customs around the world."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "SIRS Issues Researcher",
+      "details": "Research opposing viewpoints on social issues.",
+      "limits": "unknown",
+      "restrictions": "Library card required outside the library.",
+      "url": "https://www.libraryatlincoln.org/borrow/research-and-education/",
+      "date_read": "2027-01-01",
+      "quote": "Investigate over 360 complex social issues with overviews, essential questions, and contrasting viewpoints."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Research Companion",
+      "details": "Interactive research tutorial.",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "url": "https://www.libraryatlincoln.org/borrow/research-and-education/",
+      "date_read": "2027-01-01",
+      "quote": "This interactive tutorial guides students through the research process, from picking a topic to editing a final paper."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "DigitalLearn",
+      "details": "Computer skills tutorials.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.libraryatlincoln.org/borrow/research-and-education/",
+      "date_read": "2027-01-01",
+      "quote": "If you are new to computers, or just haven't used them for a while, these tutorials can help you gain confidence with technology."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Escolar",
+      "details": "Spanish-language school reference.",
+      "limits": "unknown",
+      "restrictions": "Library card required outside the library.",
+      "url": "https://www.libraryatlincoln.org/borrow/research-and-education/",
+      "date_read": "2027-01-01",
+      "quote": "Britannica Escolar está diseñado específicamente para estudiantes de primaria y secundaria e incluye artículos, imágenes, videos y un atlas."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.lincolnca.gov/library",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.libraryatlincoln.org/library-cards-and-accounts/get-a-card/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.libraryatlincoln.org/borrow/digital-library/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.libraryatlincoln.org/borrow/loan-periods-and-limits/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.libraryatlincoln.org/services/computers-and-technology/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.libraryatlincoln.org/services/prints-faxes-and-scans/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.libraryatlincoln.org/borrow/library-hold-lockers/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.libraryatlincoln.org/borrow/research-and-education/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}

@@ -1,0 +1,595 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free card with photo ID and proof of current address.",
+      "url": "https://www.dalycity.org/218/Borrowing-Materials",
+      "date_read": "2027-01-01",
+      "quote": "To obtain a free library card, visit one of the branches, fill out the short application form, and present photo identification and proof of current address."
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Borrow at all 30 public libraries in San Mateo County.",
+      "url": "https://www.dalycity.org/218/Borrowing-Materials",
+      "date_read": "2027-01-01",
+      "quote": "Your library card gives you borrowing privileges at all of the 30 public libraries in San Mateo County, all of which are members of the Peninsula Library System (PLS)."
+    },
+    "online_signup": {
+      "details": "Online application with a temporary number by email.",
+      "url": "https://www.dalycity.org/216/Apply-for-a-Card",
+      "date_read": "2027-01-01",
+      "quote": "Complete the online Library Card Application."
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "details": "Most loans last 21 days.",
+      "limits": "Five additional 21-day periods.",
+      "restrictions": "No renewals for items with holds.",
+      "url": "https://www.dalycity.org/218/Borrowing-Materials",
+      "date_read": "2027-01-01",
+      "quote": "Most materials are loaned for 21 days, and may be renewed up to five times for an additional 21 days each."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Branch returns",
+      "details": "Return materials to any of the 30 Peninsula Library System libraries.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/218/Borrowing-Materials",
+      "date_read": "2027-01-01",
+      "quote": "You can return borrowed materials to any of the 30 PLS libraries."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Discover & Go",
+      "details": "Free passes to museums, galleries and botanical gardens.",
+      "limits": "unknown",
+      "restrictions": "Adult cardholders living in Daly City, Colma or Broadmoor.",
+      "url": "https://www.dalycity.org/1347/Library-of-Things",
+      "date_read": "2027-01-01",
+      "quote": "Visit museums, art galleries and even botanical gardens all for free with these passes."
+    },
+    {
+      "type": "seed_library",
+      "name": "Seed Library",
+      "details": "Free vegetable, fruit, herb and other seeds at every location.",
+      "limits": "First come, first served.",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/1347/Library-of-Things",
+      "date_read": "2027-01-01",
+      "quote": "Each Daly City Public Library location has a free seed library where you can find seeds for vegetables, fruits, herbs and other plants on a first come, first served basis."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Board and card games",
+      "details": "Games for checkout.",
+      "limits": "Three weeks. No holds.",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/1347/Library-of-Things",
+      "date_read": "2027-01-01",
+      "quote": "Freshen up your family game night with our selection of board games, card games and puzzles for checkout."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Puzzles",
+      "details": "Puzzles for checkout.",
+      "limits": "Three weeks. No holds.",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/1347/Library-of-Things",
+      "date_read": "2027-01-01",
+      "quote": "Freshen up your family game night with our selection of board games, card games and puzzles for checkout."
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Chromebook",
+      "details": "Computer loan.",
+      "limits": "Three weeks. No holds.",
+      "restrictions": "Adult San Mateo County residents with a card.",
+      "url": "https://www.dalycity.org/1347/Library-of-Things",
+      "date_read": "2027-01-01",
+      "quote": "Our libraries offer Chromebooks and WiFi hotspots, available for 3 week checkout, and laptops (desktops) for in-library use."
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Wi-Fi hotspot",
+      "details": "Internet hotspot loan.",
+      "limits": "Three weeks. No holds.",
+      "restrictions": "Adult San Mateo County residents with a card.",
+      "url": "https://www.dalycity.org/1347/Library-of-Things",
+      "date_read": "2027-01-01",
+      "quote": "Our libraries offer Chromebooks and WiFi hotspots, available for 3 week checkout, and laptops (desktops) for in-library use."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Nintendo Switch games",
+      "details": "Games at all locations.",
+      "limits": "Three weeks. No holds.",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/1347/Library-of-Things",
+      "date_read": "2027-01-01",
+      "quote": "A limited selection of Nintendo Switch games are available at all Daly City Public Library locations."
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Playaway Launchpad",
+      "details": "Preloaded tablets for children.",
+      "limits": "Three weeks. No holds.",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/1347/Library-of-Things",
+      "date_read": "2027-01-01",
+      "quote": "Launchpad tablets are made to be passed from one set of hands to the next."
+    },
+    {
+      "type": "library_of_things",
+      "name": "We Read Together",
+      "details": "Themed storytime kits.",
+      "limits": "Three weeks.",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/1347/Library-of-Things",
+      "date_read": "2027-01-01",
+      "quote": "The We Read Together Kits are thematic kits that include 5 picture books with diverse characters and/or by diverse authors, a laminated resource page with early literacy tips, and songs & rhymes."
+    },
+    {
+      "type": "park_passes",
+      "name": "San Mateo County Parks Pass",
+      "details": "County park access.",
+      "limits": "Three weeks. No holds.",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/1347/Library-of-Things",
+      "date_read": "2027-01-01",
+      "quote": "Granting you access to over 250 parks and nature reserves, these popular passes can be checked out for 21 days at a time."
+    },
+    {
+      "type": "park_passes",
+      "name": "California State Library Parks Pass",
+      "details": "State park access.",
+      "limits": "Three weeks.",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/1347/Library-of-Things",
+      "date_read": "2027-01-01",
+      "quote": "Granting you access to over 250 parks and nature reserves, these popular passes can be checked out for 21 days at a time."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Explorer Pack",
+      "details": "Backpack hiking kit.",
+      "limits": "Three weeks. No holds.",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/1347/Library-of-Things",
+      "date_read": "2027-01-01",
+      "quote": "Upgrade your next hike with this backpack hiking kit."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Stargazing Kit",
+      "details": "Telescope and tripod.",
+      "limits": "Three weeks. No holds.",
+      "restrictions": "Serramonte Library only.",
+      "url": "https://www.dalycity.org/1347/Library-of-Things",
+      "date_read": "2027-01-01",
+      "quote": "Stargazing Kits feature a telescope and tripod in a carry case that includes additional items for searching the night sky."
+    },
+    {
+      "type": "library_of_things",
+      "name": "EcoBlu radon monitor",
+      "details": "Real-time radon monitoring.",
+      "limits": "Three weeks. No holds.",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/1347/Library-of-Things",
+      "date_read": "2027-01-01",
+      "quote": "Our real-time radon detection and monitoring device, the EcoBlu Digital Radon Monitor & Detector, integrates the latest patented radon sensor technology."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Sewing machine",
+      "details": "Sewing machine checkout.",
+      "limits": "Three weeks. No holds.",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/1347/Library-of-Things",
+      "date_read": "2027-01-01",
+      "quote": "Getting crafty is \"sew\" easy with our sewing machines available for checkout."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Ukulele Kit",
+      "details": "Instrument with case, tuner and books.",
+      "limits": "Three weeks. No holds.",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/1347/Library-of-Things",
+      "date_read": "2027-01-01",
+      "quote": "Ukuleles are available for checkout for those who are looking to try something new or develop their musical skills."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "In-library computers",
+      "details": "Computers for use inside the library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/1347/Library-of-Things",
+      "date_read": "2027-01-01",
+      "quote": "Our libraries offer Chromebooks and WiFi hotspots, available for 3 week checkout, and laptops (desktops) for in-library use."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Ebooks and audiobooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "Download OverDrive eBooks, eAudiobooks, and eMagazines through your preferred app: OverDrive, Libby, or Sora."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "details": "Digital magazines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "Download OverDrive eBooks, eAudiobooks, and eMagazines through your preferred app: OverDrive, Libby, or Sora."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "details": "Stream movies and TV shows.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "Stream movies and TV shows with Kanopy with apps for mobile devices and smart TVs."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Academic Search Complete",
+      "details": "Academic publications.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "Academic Search Complete supports academic study by providing journals, periodicals, reports, books, and more."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "MasterFILE Premier",
+      "details": "Full-text magazines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "Master File Premier provides full-text magazines, reference books, and primary source documents."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MasterFILE Premier",
+      "details": "Reference books and primary documents.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "Master File Premier provides full-text magazines, reference books, and primary source documents."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newspaper Source Plus",
+      "details": "Newspaper full text.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "Newspaper Source Plus provides cover-to-cover full text for hundreds of national, international, and regional newspapers."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "details": "Free access with registration.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "Enjoy free access to The New York Times by registering for an account."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Auto Repair Source",
+      "details": "Vehicle repair information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "Auto Repair Source provides the most accurate, authoritative and up-to-date service, and repair information for thousands of domestic and imported vehicles."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business Source Complete",
+      "details": "Business research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "Business Source Complete is an essential tool for business students that covers all disciplines of business including accounting, banking, finance, management, marketing, and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Reference Solutions",
+      "details": "Business and employment searches.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "Use Data Axle (formerly ReferenceUSA) to find jobs and business opportunities, locate companies nationwide, research business executives, find addresses, and more."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "O’Reilly Learning",
+      "details": "Professional and technical ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "O'Reilly Learning provides access to over 35,000 eBooks to support professional and skills development in the areas of business, technology, and careers."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "The Palace Project",
+      "details": "Ebooks and audiobooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "The Palace Project is another selection of eBooks and eAudiobooks offered through the Library."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Biography Reference Bank",
+      "details": "Biographical profiles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "The Biography Reference Bank offers in-depth profiles from the Current Biography and World Authors category, the periodical coverage of Biography Index, and the specialist content of Junior Authors and Illustrators."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Biography Reference Center",
+      "details": "Full-text biographies.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "The Biography Reference Center provides thousands of reliable full-text biographies, including the complete full text of Biography Today and Biography, plus narrative biographies not available in other databases."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ERIC",
+      "details": "Education research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "The Education Resources Information Center is an authoritative database of indexed and full-text education literature and resources."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Legal Information Reference Center",
+      "details": "Legal research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "Legal Information Reference Center is an online database designed to assist the general public in legal matters of all kinds."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Literary Reference Center Plus",
+      "details": "Literature research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "Literary Reference Center Plus provides the most relevant information on thousands of authors and their works across literary disciplines and timeframes."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Professional Development Collection",
+      "details": "Professional journals.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "The Professional Development Collection is a highly specialized database of full-text electronic information especially for educators, professional librarians and education researchers."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Referencia Latina",
+      "details": "Multidisciplinary research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "Referencia Latina covers a broad array of subjects inside and outside academia."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Science Reference Center",
+      "details": "Science reference materials.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "Science Reference Center contains full text for hundreds of science magazines, journals, encyclopedias, and reference books."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "America: History and Life",
+      "details": "United States and Canadian history.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "America: History and Life covers the history and culture of the United States and Canada from prehistory to the present."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Archives Unbound",
+      "details": "Historical document collections.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "Archives Unbound contains digital collections of historical documents that supports scholars and students at the college and university level."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Historical Abstracts",
+      "details": "World history.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "Historical Abstracts is the definitive index of literature covering world history (excluding the United States and Canada) from the 15th century to the present."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "History Reference Center",
+      "details": "Historical reference works.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "History Reference Center is a full-text database featuring historical reference books, magazines, journals and thousands of primary source documents."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "ABCmouse",
+      "details": "Educational activities for children.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "ABCMouse is an educational site for ages 2 to 8 plus with more than 8,500 activities."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Book Connections",
+      "details": "Reading resources for young people.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "Children and teens can use Book Connections to connect deeply with a book and gain new insights and understanding from the author."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "MAS Complete",
+      "details": "High school magazines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "MAS Complete is a full-text database providing hundreds of popular high school magazines and reference books."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Middle Search Plus",
+      "details": "Middle school magazines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "Middle Search Plus is a full-text database providing popular middle school magazines and reference books."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Primary Search",
+      "details": "Children’s magazines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "Primary Search is a full-text database providing popular children’s magazines, easy-to-read encyclopedic entries and a vast image collection."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ProQuest Homework Central",
+      "details": "Research support for students.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "Proquest Homework Central provides authoritative information on a variety of topics to assist student research"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "TeachingBooks",
+      "details": "Find new reading material.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "Use TeachingBooks to find new books to read."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "TOPICsearch",
+      "details": "Current events research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "Use TOPIC Search to explore current events, social, political and economic issues, scientific discoveries, and other popular topics frequently discussed in the classroom."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby partner collections",
+      "details": "Shared access with MARINet and NorthNet.",
+      "limits": "No holds on partner titles.",
+      "restrictions": "Excludes magazines, Universal Class and all access comics.",
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "quote": "The Peninsula Library System is now part of an agreement with MARINet and NorthNet Library System to share our Overdrive/Libby collections."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.dalycity.org/313/About",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.dalycity.org/1225/Library",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.dalycity.org/216/Apply-for-a-Card",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.dalycity.org/261/Services-Programs",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.dalycity.org/252/eLibrary",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.dalycity.org/1347/Library-of-Things",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.dalycity.org/218/Borrowing-Materials",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    }
+  ]
+}

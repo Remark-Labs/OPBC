@@ -1,0 +1,455 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Library card signup is free.",
+      "url": "https://www.downeylibrary.org/get-a-library-card",
+      "date_read": "2027-01-01",
+      "quote": "Getting a library card is free, simple and quick."
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "details": "Renew eligible items in person, by telephone or online.",
+      "limits": "unknown",
+      "restrictions": "Items on hold are excluded.",
+      "url": "https://www.downeylibrary.org/use-our-services",
+      "date_read": "2027-01-01",
+      "quote": "Items listed as renewable can be renewed so long as they’re not on hold."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Six desktops in the computer lab.",
+      "limits": "All day.",
+      "restrictions": "Library card required.",
+      "url": "https://www.downeylibrary.org/use-our-services",
+      "date_read": "2027-01-01",
+      "quote": "Desktop computers are available in the Computer Lab."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Laptop",
+      "details": "Kiosk checkout in the Plaza and Lounge.",
+      "limits": "All day.",
+      "restrictions": "Library card required.",
+      "url": "https://www.downeylibrary.org/use-our-services",
+      "date_read": "2027-01-01",
+      "quote": "Borrow a laptop at the kiosks located in the Plaza and the Lounge."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Portable charger",
+      "details": "Lobby kiosk checkout.",
+      "limits": "All day.",
+      "restrictions": "Library card required.",
+      "url": "https://www.downeylibrary.org/use-our-services",
+      "date_read": "2027-01-01",
+      "quote": "Portable chargers are available at the kiosk located in the Lobby."
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Print from library or personal devices.",
+      "limits": "$0.15 per black-and-white page or $0.50 per color page.",
+      "restrictions": "No library card required.",
+      "url": "https://www.downeylibrary.org/use-our-services",
+      "date_read": "2027-01-01",
+      "quote": "Print from either one of our computers or from your own device."
+    },
+    {
+      "type": "document_services",
+      "name": "Copying",
+      "details": "Copy in the Computer Lab or Lounge.",
+      "limits": "$0.15 per black-and-white page or $0.50 per color page.",
+      "restrictions": "No library card required.",
+      "url": "https://www.downeylibrary.org/use-our-services",
+      "date_read": "2027-01-01",
+      "quote": "Make copies using the printers located at either the Computer Lab or The Lounge."
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Scan to storage or email.",
+      "limits": "Free.",
+      "restrictions": "No library card required.",
+      "url": "https://www.downeylibrary.org/use-our-services",
+      "date_read": "2027-01-01",
+      "quote": "Scan your documents to either your own portable storage device or to an email."
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "3D printing",
+      "details": "MakerBot Replicator+ printing from STL files.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/use-our-services",
+      "date_read": "2027-01-01",
+      "quote": "Use our MakerBot Replicator+ 3D printers to print .STL files."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary Loan",
+      "details": "Borrow books from other libraries.",
+      "limits": "Two active requests, $4 per request and $1 per late day. No renewals.",
+      "restrictions": "Card in good standing. Excludes locally owned books, books published within 12 months and media.",
+      "url": "https://www.downeylibrary.org/use-our-services",
+      "date_read": "2027-01-01",
+      "quote": "An Interlibrary Loan (ILL) is a service that we provide that allows our members to borrow books from other libraries."
+    },
+    {
+      "type": "park_passes",
+      "name": "California State Library Parks Pass",
+      "details": "Free vehicle day use at over 200 participating parks.",
+      "limits": "One vehicle seating up to nine or one highway-licensed motorcycle.",
+      "restrictions": "Library cardholders. Waitlist noted.",
+      "url": "https://www.downeylibrary.org/park-passes",
+      "date_read": "2027-01-01",
+      "quote": "The Parks Pass entitles the user to a free vehicle day-use entry for one passenger vehicle with capacity of nine people or less or one highway-licensed motorcycle at over 200 participating state park units."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study rooms",
+      "details": "Private study space.",
+      "limits": "Up to four people, one request daily for two hours. Extensions depend on availability.",
+      "restrictions": "Same-day requests only. Day passes available without a library card.",
+      "url": "https://www.downeylibrary.org/study-room",
+      "date_read": "2027-01-01",
+      "quote": "The Study Rooms offer a private and even more quiet-than-usual space for when you need room to focus."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "cloudLibrary",
+      "details": "Digital books.",
+      "limits": "Up to 21 days.",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/digital-library",
+      "date_read": "2027-01-01",
+      "quote": "With cloudLibrary, you have access to over 160,000 titles to choose from using your computer, phone, or tablet."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Comics Plus",
+      "details": "Comics, graphic novels and manga.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/digital-library",
+      "date_read": "2027-01-01",
+      "quote": "ComicsPlus gives you access to the best and newest comic, graphic novels and manga with a catalogue that includes over 20,000 digital comics, straight from the comfort of your computer, tablet or mobile device."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "PressReader",
+      "details": "Newspapers and magazines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/digital-library",
+      "date_read": "2027-01-01",
+      "quote": "PressReader provides you with access to more than 7,000 of the world’s top newspapers and magazines like Newsweek, The Guardian, Vogue, Variety, Rolling Stone and more from all over the world as soon as they hit the shelves."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "NewsStand",
+      "details": "Magazines and newspapers in over 50 languages.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/digital-library",
+      "date_read": "2027-01-01",
+      "quote": "NewsStand offers over 6,500 magazine and newspaper titles in over 50 languages."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "details": "Unlimited articles and newsletters with a library card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/digital-library",
+      "date_read": "2027-01-01",
+      "quote": "Enjoy unlimited articles on countless topics and newsletters, along with early access to new media releases, all with your library card."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora Primary",
+      "details": "Elementary research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Explora Primary features topic overviews that provide students with a starting point for research and several other tools to help them with their homework."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora Secondary",
+      "details": "Academic articles for grades 6–12.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Explora Secondary features a simple search that quickly delivers relevant results and other features that make research work easier such as citation styles."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse HelpNow",
+      "details": "Homework and SAT support.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "HelpNow is an all-in-one tutoring service that features live expert tutors on multiple subjects, practice tests on all levels of math, reading, and writing, as well as study session features so you can work with friends in private virtual study rooms."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Intelligent",
+      "details": "College and study guidance.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Find the best PhD program for psychology, get advice on how to create a study plan, learn about accommodations, scholarships and best colleges for deaf and hard-of-hearing students, and more."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "details": "Films and TV.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Stream more than 30,000 independent and documentary films, as well as television show."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "The Great Courses",
+      "details": "Online courses.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Have fun taking a course on the science of natural healing, America during the Guilded Age, or an everyday guide to beer."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "GetSetUp",
+      "details": "Live classes for older adults.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "GetSetUp has a catalog of over 500 live classes in a variety of languages to help individuals 55+."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LinkedIn Learning",
+      "details": "Job skills training.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Learn in-demand skills from real-world industry experts."
+    },
+    {
+      "type": "other",
+      "name": "ResumeTemplates.com",
+      "details": "Resume resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "ResumeTemplates.com is a career development and resume design hub that provides the internet’s largest database of resume templates in MS Word and Google Docs formats."
+    },
+    {
+      "type": "other",
+      "name": "Resume.org",
+      "details": "Free resume builder.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Resume.org provides a completely free, user-friendly resume builder that allows users to create and download professional resumes in PDF, DOCX, or TXT formats."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Points of View Reference Center",
+      "details": "Debate and critical thinking resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Get a personal guide to debating, developing arguments, writing position papers, and developing critical thinking skills."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Book Connections",
+      "details": "Reading resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Take a deep dive into your favorite book by learning more about the author’s life, check out a book reading, play book cover jigsaw, and use professional book guides."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Capstone",
+      "details": "Science articles for K–2.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Capstone is designed for children in grades K–2, providing engaging nonfiction articles and interactive eBooks on a variety of scientific topics in both English and Spanish."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ProQuest",
+      "details": "School research for grades 3–12.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "ProQuest provides a variety of databases for all your school work needs (Grades 3-12)."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Environmental Studies",
+      "details": "Environmental research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Gale In Context: Environmental Studies - Understand environmental issues that affect people globally through topic overviews, journals, news, and multimedia content."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "National Geographic Kids",
+      "details": "Science and nature resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Gale Presents: National Geographic Kids - Explore amazing adventures in science, nature, culture, archaeology, and space."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Legal Information Reference Center",
+      "details": "Legal guidance.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Get everyday “how-to” instructions on addressing business law, financial planning, family law, property & real estate and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Health Complete",
+      "details": "Consumer health information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Learn about everyday consumer health care such as ageing, substance abuse, diseases, pregnancy, obesity, and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MedlinePlus",
+      "details": "Health information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Learn about your medications, symptoms and causes, human genetics, healthy recipes, and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports",
+      "details": "Product reviews.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Get in-depth analyses, ratings and reviews, and recommendations on a wide range of products and services such as cars, electronics, fitness, food, baby’s health and more using EBSCO’s discovery service."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "details": "Reading recommendations.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Created especially for people who love books, NoveList Plus is the premier online database for reading recommendations, available through libraries around the world."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus Kids",
+      "details": "Children’s reading recommendations.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Created especially for children and the adults who work with them, NoveList Plus Kids is an online database of reading recommendations which encourages reader success."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Auto Repair Source",
+      "details": "Vehicle repair guidance.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Learn engine component locations, how to inspect your timing belt, the correct type of lubricant for your transmission, and much more."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Rosetta Stone",
+      "details": "Language learning.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.downeylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Rosetta Stone provides an intuitive and interactive learning experience that matches images with words and measures the accuracy of your spoken pronunciations, available on a wide variety of devices including smartphones."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.downeylibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.downeylibrary.org/get-a-library-card",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.downeylibrary.org/use-our-services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.downeylibrary.org/park-passes",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.downeylibrary.org/study-room",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.downeylibrary.org/digital-library",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.downeylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    }
+  ]
+}

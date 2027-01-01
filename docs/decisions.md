@@ -593,3 +593,17 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AZ0169. The computer page both advertises mobile printing and says printing from non-library devices is unavailable. Kept only the sentence confirming printing at both locations.
 - AZ0174. Checked the education page and its linked education department site. Library hours and a Library Services label are present, but scholarship and K–12 program eligibility do not establish card benefits. Flag for review.
 - AZ0175. Tribal membership, employment and sponsorship are described without a clear resident or nonresident rule. Left geographic eligibility unknown.
+
+## Worker 2, 2027-01-01, fourth batch
+
+- CA0027 and CA0037. Used current municipal sites after the county directory addresses failed. El Segundo's library robots file returned 403, so the review remains pending.
+- CA0029. The city now calls Zip Books Request-a-Book. Recorded the current service and excluded an unclear desktop printing rate.
+- CA0031. The storytime kit description gives inconsistent hold instructions. Recorded only the supported loan period. Left out unavailable and upcoming tools.
+- CA0042. Deferred Glendale because the city robots file returned 403 and the former library URL had a malformed redirect.
+- CA0043. Glendora gives both one hour and 90 minutes for iPads. Left the loan duration unknown and excluded account instructions and shared login details from snapshots.
+- CA0046. Used Huntington Beach’s digital library guide and skipped the redirected A–Z query excluded by its robots file.
+- CA0048, CA0049, CA0053 and CA0058. Municipal hosts returned 403 for robots. Deferred all four, including Inglewood where the old library subdomain also failed DNS twice.
+- CA0051. Excluded hoopla because Kern County reports its contract ended on January 1, 2026.
+- CA0054. Omitted Zip Books because the county explicitly suspended new requests despite retaining its description. The legal databases refer to a separate law library.
+- CA0055. The telescope page invites renewal requests while the general borrowing policy excludes all Library of Things renewals. Recorded the three-week loan only.
+- CA0057. Lincoln lists both 40 tickets and 10 streams per month for Kanopy. Left the general allowance unspecified. Both pages confirm unlimited children’s access.
