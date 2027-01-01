@@ -2470,6 +2470,28 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - NH0057 · Two passes lack a named venue in the visible text. Omitted those and the June train promotion.
 - NH0058 · The print and public computing pages contain policy links without service sentences. The Nintendo Switch is for on-site use only.
 
+## 2027-01-01 · Worker 1 · Tenth batch
+
+- The CCLS directory robots rules prevented a directory read. I stopped there and used independent public directories to match member sites.
+- NY0034. I counted each NOVELny database once even when repeated across subject headings. The local policy sets a computer session limit and offers free homework printing with librarian approval. The Libby page lists several vendor links without service sentences, so I omitted those entries.
+- NY0035. Research, policies and About pages say Coming Soon. The Day Adventure Pass and Ancestry are confirmed separately. I excluded a general list of outside children’s activity links.
+- NY0036. I retained service sentences without login guidance. The About page identifies OverDrive and the homepage names Libby. Loan periods and fax prices appeared as rows without accompanying service sentences.
+- NY0038. The Libby partner page confirms Mid-York collection access without specifying formats or physical card reciprocity. I used other and left reciprocal eligibility unknown. In-person signup does not rule out an online option.
+- NY0039. The 2025 services page lists twelve computers while the 2022 policy lists six. I kept both quotes and identified the newer count. I did not infer borrowing rights from the apparent typo about back issues.
+- NY0040. Seven pages on the [Salamanca site](https://salamancalibrary.org/) have no service sentences. Ancestry and Libby article titles repeat in the body navigation. The FAQ is a PDF. Flagged for coordinator review as title-only.
+- NY0041. Seneca Nation identifies both territories. The Allegany About page contained only a heading. I kept building-specific benefits and card acceptance tied to the Cattaraugus branch. System access follows the branch’s description of membership.
+- NY0042. Ashville’s policy page includes both a fine-free statement and a daily overdue fee schedule. I retained both in the snapshot and did not report a fine policy. The navigation item for Libby was a library cat. The services page separately confirms Libby audiobooks.
+- NY0046. The Smith Memorial page states that the library offers year-round services and completes that sentence with a five-line list. Each citation preserves the full statement and list. I skipped separate navigation buttons and the linked print instructions.
+- NY0047. I matched duplicate NOVELny descriptions to the local page and used generic labels for resources without vendor names in the extracted text. The patron card policy was an attachment.
+- NY0048. Dunkirk lists Meals on Wheels delivery as a fragment, without a complete service sentence. I omitted it and the linked policy files. I retained the local descriptions of the digital reference databases.
+- NY0049. The [Ellington services page](https://ellingtonlibrary.org/services/) has a heading followed by an inventory of fragments. No declarative sentence establishes the listed benefits. Policies are attachment labels. Flagged for coordinator review.
+- NY0050. The Falconer Public Library offers is a subject and verb completed by the following list. I retained that continuous passage and excluded the story hour from the perk count.
+- NY0052. On 2027-01-01 the [Barker Library robots file](https://www.barkerlibrary.org/robots.txt) explicitly disallowed all paths for GPTBot. I stopped before requesting any content and recorded blocked_by_robots.
+- NY0053. [Myers Memorial Library](https://myerslibrary.org/) provided digital service labels, a lending policy PDF link and historical text. No current benefit sentence was available across five pages. Flagged for coordinator review.
+- NY0054. I used the DVD-specific two-renewal limit over the general four. I counted the duplicate overhead projector once. The temporary card sentence establishes digital access without confirming a permanent online registration. NYPL’s separate card offer was excluded.
+- NY0055. The Great Courses and Craftsy posts end their service sentences in URLs without punctuation. I kept those exact sentences. The Ancestry post has a title only.
+- NY0056. Lakewood confirms the Day Adventure Pass program in full sentences. I recorded one program and omitted individual venue offers listed as fragments.
+
 ## Worker 2, 2027-01-01, fourteenth batch
 
 - IL0029. Omitted summer 2026 concert tickets. The makerspace rules say age 12 or above but the FAQ says over 12. No definitive eligibility for age 12 inferred.

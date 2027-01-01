@@ -1,0 +1,584 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting room",
+      "limits": "unknown",
+      "restrictions": "Director permission during library hours. Board or staff member present after hours.",
+      "quote": "The meeting room may be used during Library hours with the permission of the Library Director. If the meeting room is requested after Library hours, a member of the board or staff must be present. Groups may request the use of the meeting room, however the group must present their cause or purpose to the board in order to make arrangements; whether during regular hours or after hours.",
+      "url": "https://franklinvillelibrary.org/home/library-policies/",
+      "date_read": "2027-01-01",
+      "details": "Groups may request the room by presenting their purpose to the board."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "PayPal",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Payment for fines and fees can be paid via our PayPal account.",
+      "url": "https://franklinvillelibrary.org/home/library-policies/",
+      "date_read": "2027-01-01",
+      "details": "Pay fines and fees online."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Overdue charge cap",
+      "limits": "Over $5 blocks borrowing and computer use. A blocked adult account also affects children.",
+      "restrictions": "unknown",
+      "quote": "A Maximum of $5 will be charged for each overdue item. If a patron has overdue charges of over $5 that patron will be blocked from using the computers or checking out materials until such time the fines are paid. If an adult has fines which cause their account to become blocked, this also effects their children. Until such time the adult makes good on their fines the child will not be able to check out materials or use the computer.",
+      "url": "https://franklinvillelibrary.org/home/library-policies/",
+      "date_read": "2027-01-01",
+      "details": "Overdue charges capped at $5 per item."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Book loans",
+      "limits": "Two weeks for new books, three for other books. Overdue books cost $0.10 per day.",
+      "restrictions": "unknown",
+      "quote": "No limit to the number of books a person can check out. New Books circulate for TWO WEEKS, all other books circulate THREE WEEKS.",
+      "url": "https://franklinvillelibrary.org/home/library-policies/",
+      "date_read": "2027-01-01",
+      "details": "Check out books without a quantity limit.",
+      "additional_sources": [
+        {
+          "quote": "Fines are 10 cents per day per book. Books lost or not returned will be billed at the current replacement value.",
+          "url": "https://franklinvillelibrary.org/home/library-policies/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Magazine loans",
+      "limits": "Two weeks.",
+      "restrictions": "unknown",
+      "quote": "Magazines circulate for TWO WEEKS.",
+      "url": "https://franklinvillelibrary.org/home/library-policies/",
+      "date_read": "2027-01-01",
+      "details": "Borrow magazines."
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Large print books",
+      "limits": "Two weeks.",
+      "restrictions": "unknown",
+      "quote": "Large Print items from Jamestown can circulate only TWO WEEKS.",
+      "url": "https://franklinvillelibrary.org/home/library-policies/",
+      "date_read": "2027-01-01",
+      "details": "Borrow large print materials from Jamestown."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "DVD loans",
+      "limits": "Five at a time, due by closing in two days.",
+      "restrictions": "Registered users in good standing aged 18 and up.",
+      "quote": "Blount Library DVD Policy Patrons must be registered library users in good standing. Must be 18 years or older. Children cannot use an adult’s card to check out videos or DVDs. Limit of 5 movies at a time. Must be returned in 2 days, by the time we close. Fines are $1.00 per day per tape if they are late. A Maximum of $5 per DVD.",
+      "url": "https://franklinvillelibrary.org/home/library-policies/",
+      "date_read": "2027-01-01",
+      "details": "Borrow DVDs."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "Shutdown ten minutes before closing.",
+      "restrictions": "Card or valid driver’s license. Blocked accounts cannot use computers.",
+      "quote": "Patrons may sign on to the computer for 60 minutes at a time, by using their Library card.",
+      "url": "https://franklinvillelibrary.org/home/library-policies/",
+      "date_read": "2027-01-01",
+      "details": "Use computers for 60 minutes per session.",
+      "additional_sources": [
+        {
+          "quote": "If your account is BLOCKED due to late fees or overdue books, you will not be able to use the computer until you have returned the material and paid the fines. Only 1 person per computer station. Patrons must show a valid Driver’s license if they do no poses a library card. Computers shut down 10 minutes prior to library closing.",
+          "url": "https://franklinvillelibrary.org/home/library-policies/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Printouts are $.25 per page. You are responsible for whatever material you print. If a student is doing homework it must be approved by the Librarian, there will not be a charge for printing homework.",
+      "url": "https://franklinvillelibrary.org/home/library-policies/",
+      "date_read": "2027-01-01",
+      "details": "Print for $0.25 per page. Students can print homework free with librarian approval."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Power Search",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Power Search: Discover all of the great content available at your library right here. Search for any term or phrase and find articles from thousands of magazines, journals, newspapers and books along with videos, images and podcast content.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Search articles, books and multimedia across collections."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Academic OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale Academic OneFile Easily search over 17,000 publications from scholarly journals and other authoritative sources covering biology, chemistry, criminal justice, economics, environmental sciences, history, marketing, political sciences, and psychology.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Search over 17,000 scholarly and other publications."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Academic OneFile Select",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale Academic OneFile Select covers everything from art and literature to economics and the sciences.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research topics from arts and literature to economics and science."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Academic",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Britannica Academic delivers fast and easy access to high-quality, comprehensive information.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Consult academic reference information."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Informe Académico",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Meet the research needs of Spanish-speaking users with a wide range of full-text Spanish and Portuguese-language scholarly journals and magazines both from and about Latin America. Gale OneFile: Informe Académico provides quality reference material on an interface configured for Spanish speakers, allowing researchers to analyze topics and conduct research in Spanish.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Search Spanish- and Portuguese-language journals and magazines."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Agriculture",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: Agriculture provides access to journals covering agriculture and its related fields.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research agriculture."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Economics and Theory",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: Economics and Theory offers a strong emphasis on titles covered in the EconLit bibliographic index.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research economics and theory."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business Insights: Essentials",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Business Insights: Essentials combines all of the content formerly found in Business & Company Resource Center with a new interface designed around the research goals and workflows of your diverse business research community. Easily find information on companies, industries and more in the context of timely news, statistical data, and in-depth reports.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research companies and industries."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Entrepreneurship",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: Entrepreneurship provides insights, tips, strategies, and success stories for business schools and entrepreneurs.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research entrepreneurship."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Vocations and Careers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: Vocations and Careers aids users in researching a vocation, finding an appropriate institution of learning, job searching, and maintaining a career.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research vocations and careers."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Communications and Mass Media",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: Communications and Mass Media meets the needs of researchers with journal articles on all aspects of the communications field, including advertising, public relations, linguistics, and literature.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research communications and mass media."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Computer Science",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: Computer Science provides access to leading business and technical publications in the computer, telecommunications, and electronics industries.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research computer science."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Criminal Justice",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: Criminal Justice informs the research process for researchers who are studying law, law enforcement, or terrorism; training for paralegal service; preparing for a career in homeland security; delving into forensic science; investigating crime scenes; developing policy; going to court; writing sociological reports; and much more.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research criminal justice."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Culinary Arts",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: Culinary Arts offers a variety of information from major cooking and nutrition magazines as well as book reference content from Delmar.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research culinary arts."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Diversity Studies",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: Diversity Studies prepares researchers for social science, history, and liberal arts coursework.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research diversity studies."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Educator’s Reference Complete",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: Educator’s Reference Complete is a great resource for a variety of educators—from teachers and administrators to those studying in the field at the collegiate and graduate level.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Find education resources for teachers."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Elementary",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale In Context: Elementary delivers trusted, age-appropriate digital content. Through newspaper and magazine articles, videos, images, and graphics, elementary students can learn about everything from animals and outer space to famous artists and favorite athletes.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Explore age-appropriate elementary research materials."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica School",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Britannica School is the go-to site for learning more about any subject—for all grades Pre-K-12 and all reading abilities—offering thousands of up-to-date, curated, and curriculum-relevant articles, images, videos, audio clips, primary sources, maps, research tools, recommended Web sites, and three separate databases—Elementary, Middle, or High.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Use curated resources for pre-K through grade 12."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Environmental Studies",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale In Context: Environmental Studies focuses on the physical and social aspects of environmental issues.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research environmental studies."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Fine Arts",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: Fine Arts places millions of articles at the fingertips of serious students of drama, music, art history, and filmmaking.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research fine arts."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Gardening and Horticulture",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: Gardening and Horticulture focuses on the practical aspects and the scientific theory of horticulture studies.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research gardening and horticulture."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Gender Studies",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: Gender Studies provides balanced coverage of this significant aspect of culture and society.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research gender studies."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Health and Medicine",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: Health and Medicine includes information created specifically for students, knowledgeable consumer health researchers, and health care professionals.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research health and medicine."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Nursing and Allied Health",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: Nursing and Allied Health includes full-text titles cited in CINAHL to support specialized care, treatment, and patient management.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research nursing and allied health."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Physical Therapy and Sports Medicine",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: Physical Therapy and Sports Medicine covers the fields of physical therapy, physical fitness, and sports medicine.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research physical therapy and sports medicine."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: U.S. History",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: U.S. History contains scholarly journals and magazines that can be used by novice historians as well as advanced academic researchers.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research u.s. history."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: World History",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: World History provides access to scholarly journals and magazines for use by novice historians and advanced academic researchers.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research world history."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Home Improvement",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: Home Improvement places the research of hobbyists and professionals on a solid foundation with articles from more than 200 home improvement-focused titles.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research home improvement."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Opposing Viewpoints",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale In Context: Opposing Viewpoints simplifies your search by bringing together thousands of resources to provide authoritative articles, research reports, videos, and statistics.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Compare evidence and viewpoints on debated topics."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Middle School",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Thankfully, Gale In Context: Middle School integrates citable content from magazines, newspapers, videos, and primary sources into an easy-to-navigate database developed with you in mind.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Use citable middle-school research materials."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Escolar",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Britannica Escolar. Discover the leading knowledge-building resource that is universally trusted for accurate and age-appropriate content in Spanish. New features make it more valuable than ever for native Spanish speakers, bilingual students, and students learning Spanish.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Consult Spanish-language learning resources."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Information Science",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: Information Science contains valuable content for library science students, information science students, technology professionals, and others.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research information science."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Insurance and Liability",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: Insurance and Liability addresses concerns over the protection of assets, physical or intellectual, ranging from the individual property owner to multinational corporations.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research insurance and liability."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale General OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale General OneFile provides access to an unprecedented number of general reference magazines and key serials in a single resource.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Search general reference magazines and periodicals."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Gale OneFile: Popular Magazines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: Popular Magazines includes the most searched magazines focusing on current events, sports, science and health issues.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Read popular magazines."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Military and Intelligence",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: Military and Intelligence contains scholarly journals, magazines, and reports covering all aspects of past and present military affairs.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research military and intelligence."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Gale OneFile: News",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: News provides access to major U.S. regional, national, and local newspapers as well as leading titles from around the world.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Search domestic and international newspapers."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "New York State Newspapers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "New York State Newspapers. Search this database of newspapers published in the state of New York, including the New York Times and the New York Post.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Search New York newspapers including the New York Times and New York Post."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Pop Culture Studies",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: Pop Culture Studies analyzes and contributes to popular culture by offering useful information for researchers in social science, history, art, and liberal arts courses.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research pop culture studies."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Psychology",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: Psychology supports research in all fields of psychology: abnormal, biological, cognitive, comparative, developmental, personality, quantitative, social, and all areas of applied psychology.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research psychology."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Religion and Philosophy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: Religion and Philosophy covers topics of philosophies and religions in one comprehensive collection.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research religion and philosophy."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Science",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: Science provides information on the latest scientific developments in particle physics, advanced mathematics, and nanotechnology.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research science."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: War and Terrorism",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: War and Terrorism contains millions of articles to help researchers gain valuable insight into conflicts and their causes, impact, and perception on a global scale.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research war and terrorism."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Hospitality and Tourism",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile: Hospitality and Tourism provides access to topics including the cultural and economic aspects of travel and tourism.",
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "details": "Research hospitality and tourism."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://franklinvillelibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://franklinvillelibrary.org/staff-and-patron-training-resources/libby-and-e-resources-at-the-library/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://franklinvillelibrary.org/home/library-policies/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://franklinvillelibrary.org/databases-novelny/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://franklinvillelibrary.org/2026/06/22/blount-library-a-year-in-review-2025/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}
