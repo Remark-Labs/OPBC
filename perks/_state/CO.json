@@ -1,0 +1,102 @@
+{
+  "coverage": {
+    "databases": "documented",
+    "park_passes": "documented",
+    "shared_ebooks": "documented",
+    "reciprocal_cards": "documented"
+  },
+  "perks": [
+    {
+      "topic": "park_passes",
+      "type": "park_passes",
+      "name": "Outdoor Explorer Backpack",
+      "scope": "Participating Colorado public libraries",
+      "details": "Borrow a backpack with free state park admission.",
+      "limits": "Up to one week.",
+      "restrictions": "Patrons of participating libraries.",
+      "quote": "Participating library patrons (public, military, and academic) can check out a backpack for up to one week, which includes free admission to state parks.",
+      "url": "https://cpw.state.co.us/activities/outdoor-explorer-backpack",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "other",
+      "name": "Colorado Libraries Collaborate",
+      "scope": "CLC member libraries in Colorado",
+      "details": "Borrow directly from another member library.",
+      "limits": "unknown",
+      "restrictions": "Patrons of member libraries.",
+      "quote": "CLC allows patrons of member libraries to borrow directly from other member libraries.",
+      "url": "https://www.coloradovirtuallibrary.org/csl-news/colorado-libraries-collaborate-faqs/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "AspenCat eBooks",
+      "scope": "Participating Colorado libraries",
+      "details": "Shared Bibliotheca e-book and digital audiobook collection.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "AspenCat eBooks is a Bibliotheca eBook and eAudiobook collection shared by participating Colorado Libraries.",
+      "url": "https://www.clicweb.org/save-money/ebooks/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "Across Colorado Digital Consortium",
+      "scope": "Participating Colorado libraries",
+      "details": "Shared OverDrive e-book collection.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Across Colorado Digital Consortium is an Overdrive eBook collection shared by participating Colorado Libraries.",
+      "url": "https://www.clicweb.org/save-money/ebooks/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "databases",
+      "type": "newspapers_and_magazines",
+      "name": "Colorado Historic Newspapers Collection",
+      "scope": "Colorado State Library digital newspaper database",
+      "details": "Browse and search the collection at no charge.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "And best of all the CHNC can be browsed and searched for free!",
+      "url": "https://www.coloradovirtuallibrary.org/digital-colorado/colorado-historic-newspapers-collection/",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://cpw.state.co.us/activities/outdoor-explorer-backpack",
+      "date_read": "2027-01-01",
+      "snapshot": "co-parks.txt.gz"
+    },
+    {
+      "url": "https://www.coloradovirtuallibrary.org/resource-sharing/clc/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.clicweb.org/save-money/ebooks/",
+      "date_read": "2027-01-01",
+      "snapshot": "co-ebooks.txt.gz"
+    },
+    {
+      "url": "https://www.coloradovirtuallibrary.org/digital-colorado/colorado-historic-newspapers-collection/",
+      "date_read": "2027-01-01",
+      "snapshot": "co-news.txt.gz"
+    },
+    {
+      "url": "https://www.clicweb.org/save-money/public/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.coloradovirtuallibrary.org/csl-news/colorado-libraries-collaborate-faqs/",
+      "date_read": "2027-01-01",
+      "snapshot": "co-faq.txt.gz"
+    }
+  ]
+}
