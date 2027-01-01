@@ -1,0 +1,282 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Full access from age five for people living, working or attending school in Lamar County.",
+      "quote": "Anyone age 5 and older who lives, works, and/or goes to school in Lamar County may get a library card that provides full access to all library services.",
+      "url": "https://www.lamarcountylibrarysystem.org/library-resources",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Cards available outside the service area.",
+      "quote": "Patrons living outside of the Lamar County service area are eligible for a library card at no additional cost.",
+      "url": "https://www.lamarcountylibrarysystem.org/faqs/",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": {
+      "details": "Free for nonresidents.",
+      "quote": "You may join the Lamar County Library System for free even if you do not reside in Lamar County.",
+      "url": "https://www.lamarcountylibrarysystem.org/faqs/",
+      "date_read": "2027-01-01"
+    },
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Free card registration requires an in-person visit with identification.",
+      "quote": "To sign up for a free library card, you must visit any Lamar County Library System location and provide one form of identification for each applicant.",
+      "url": "https://www.lamarcountylibrarysystem.org/faqs/",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Free Wi-Fi including 24-hour parking lot coverage.",
+      "quote": "All LCLS Libraries offer free WiFi which extends into our parking lots 24/7.",
+      "url": "https://www.lamarcountylibrarysystem.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Notary",
+      "limits": "unknown",
+      "restrictions": "By appointment only.",
+      "details": "Lumberton and Oak Grove.",
+      "quote": "Our branches located in Lumberton and Oak Grove have notaries onsite.",
+      "url": "https://www.lamarcountylibrarysystem.org/services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Notaries are available by appointment only.",
+          "url": "https://www.lamarcountylibrarysystem.org/services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "limits": "unknown",
+      "restrictions": "Excludes items released within the past 12 months.",
+      "details": "Request materials from Mississippi and other US libraries.",
+      "quote": "Ask one of our staff members to help you make an Interlibrary Loan (ILL) Request.",
+      "url": "https://www.lamarcountylibrarysystem.org/library-resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Our library loans to, and can loan from, hundreds of libraries around Mississippi and the United States.",
+          "url": "https://www.lamarcountylibrarysystem.org/library-resources",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Items that have been released in the last 12 months cannot be requested.",
+          "url": "https://www.lamarcountylibrarysystem.org/library-resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MAGNOLIA",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Online research databases.",
+      "quote": "MAGNOLIA is a statewide consortium funded by the Mississippi Legislature that provides online research databases for publicly funded K-12 schools, public libraries, community college libraries, and university libraries in Mississippi.",
+      "url": "https://www.lamarcountylibrarysystem.org/library-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse HelpNow",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Online learning for all ages.",
+      "quote": "View how easy, intuitive and engaging Brainfuse HelpNow eLearning is for all ages and levels.",
+      "url": "https://www.lamarcountylibrarysystem.org/library-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Genealogy research collection.",
+      "quote": "ProQuest has partnered with Ancestry.com to create Ancestry® Library Edition, one of the most important genealogical collections available today.",
+      "url": "https://www.lamarcountylibrarysystem.org/library-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Language and ESL courses.",
+      "quote": "Mango Languages helps you learn over 70 world languages, offers more than 20 ESL/ELL courses, and improves your proficiency with Mango Movies.",
+      "url": "https://www.lamarcountylibrarysystem.org/library-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Teen Limited Access",
+      "limits": "Five checkouts.",
+      "restrictions": "Ages 15–17.",
+      "details": "Independent teen borrowing without a parent or guardian signature.",
+      "quote": "Youth 15-17 may obtain a Teen Limited Access card without the signature of a parent or legal guardian.",
+      "url": "https://www.lamarcountylibrarysystem.org/faqs/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Checkout is limited to 5 items.",
+          "url": "https://www.lamarcountylibrarysystem.org/faqs/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Material loans",
+      "limits": "30 items, five DVDs per card. One week for items with three or more holds.",
+      "restrictions": "unknown",
+      "details": "Books, audiobooks, CDs and DVDs for up to two weeks.",
+      "quote": "Books, audiobooks, CDs, & DVDs can be checked out for up to 2 weeks.",
+      "url": "https://www.lamarcountylibrarysystem.org/policies",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You may have up to 30 items checked out on your library card at a time except DVDs, which are limited to 5 per card.",
+          "url": "https://www.lamarcountylibrarysystem.org/policies",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Any items, such as popular titles that have 3 or more holds, will have a 1 week checkout period.",
+          "url": "https://www.lamarcountylibrarysystem.org/policies",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Magazine borrowing",
+      "limits": "Two weeks.",
+      "restrictions": "Latest issue excluded.",
+      "details": "Borrow previous magazine issues.",
+      "quote": "All magazines, with the exception of the latest issue, can be checked out for 2 weeks.",
+      "url": "https://www.lamarcountylibrarysystem.org/policies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "No charge for items renewed before the due date.",
+      "quote": "Use of Lamar County Library System materials is free if all items are returned by the due date or renewed before the due date.",
+      "url": "https://www.lamarcountylibrarysystem.org/policies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Hoopla provides e-books and audiobooks through their website and app directly onto your tablet or phone!",
+      "quote": "Hoopla provides e-books and audiobooks through their website and app directly onto your tablet or phone!",
+      "url": "https://www.lamarcountylibrarysystem.org/find-books",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Ebooks through the Mississippi E-book Consortium.",
+      "quote": "Overdrive provides e-books through their app directly onto your tablet or phone!",
+      "url": "https://www.lamarcountylibrarysystem.org/find-books",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "We are now part of the Mississippi E-book Consortium.",
+          "url": "https://www.lamarcountylibrarysystem.org/find-books",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Access to OverDrive through their app is moving to Libby!",
+          "url": "https://www.lamarcountylibrarysystem.org/find-books",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "AudioBookCloud",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Streaming audiobooks.",
+      "quote": "AudioBookCloud:Your Online Audio Library is an online audio book library collection of streaming audio books for schools and libraries.",
+      "url": "https://www.lamarcountylibrarysystem.org/find-books",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "E-books, audio e-books, and digital magazines are available in a variety of titles through the Lamar County Library System utilizing the following resources.",
+          "url": "https://www.lamarcountylibrarysystem.org/find-books",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Digital magazines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Lamar County Library System subscribes to a digital magazine service for use by our patrons!",
+      "quote": "Lamar County Library System subscribes to a digital magazine service for use by our patrons!",
+      "url": "https://www.lamarcountylibrarysystem.org/find-books",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.lamarcountylibrarysystem.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.lamarcountylibrarysystem.org/services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.lamarcountylibrarysystem.org/library-resources",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.lamarcountylibrarysystem.org/faqs/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.lamarcountylibrarysystem.org/policies",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.lamarcountylibrarysystem.org/find-books",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.lamarcountylibrarysystem.org/about-us/Location-and-Hours/Lajaunie-Memorial-Bookmobile/62",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.lamarcountylibrarysystem.org/youth",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}
