@@ -1,0 +1,100 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Use a Libby account.",
+      "quote": "Starting December 21st, you will be asked to create a PIN to access your Libby account.",
+      "limits": "unknown",
+      "restrictions": "Library announces PIN setup for access starting December 21.",
+      "url": "https://knoxpubliclib.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Book borrowing",
+      "details": "Borrow books for two weeks.",
+      "quote": "Each patron may have have up to 20 books checked out at one time (the maximum for new releases is 3 items)\nPatrons may have 5 media items (DVDs, CDs, etc.) checked out at a time\nThe checkout period for books is 2 weeks\nThe checkout period for media is 3 days",
+      "limits": "20 books, including at most three new releases.",
+      "restrictions": "unknown",
+      "url": "https://knoxpubliclib.org/policies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Media borrowing",
+      "details": "Borrow DVDs, CDs and other media for three days.",
+      "quote": "Patrons may have 5 media items (DVDs, CDs, etc.) checked out at a time\nThe checkout period for books is 2 weeks\nThe checkout period for media is 3 days",
+      "limits": "Five items.",
+      "restrictions": "unknown",
+      "url": "https://knoxpubliclib.org/policies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Telephone renewals",
+      "details": "Renew items by phone.",
+      "quote": "*Items may be renewed up to 2 additional times by calling us",
+      "limits": "Two renewals.",
+      "restrictions": "unknown",
+      "url": "https://knoxpubliclib.org/policies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "First 20 pages are free.",
+      "quote": "Printing, scanning, and copying (first 20 pages are free. 0.20 cents for each additional page)",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://knoxpubliclib.org/policies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "First 20 pages are free.",
+      "quote": "Printing, scanning, and copying (first 20 pages are free. 0.20 cents for each additional page)",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://knoxpubliclib.org/policies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Copying",
+      "details": "First 20 pages are free.",
+      "quote": "Printing, scanning, and copying (first 20 pages are free. 0.20 cents for each additional page)",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://knoxpubliclib.org/policies",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://knoxpubliclib.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://knoxpubliclib.org/policies",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://knoxpubliclib.org/kcpl-history",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}

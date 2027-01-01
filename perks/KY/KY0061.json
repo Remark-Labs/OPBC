@@ -1,0 +1,587 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Apply online and receive a physical card by mail. Bring the card for checkout.",
+      "quote": "Online Library Card Registration\nOnce this form is submitted, it will be processed by LCPL staff and a physical card mailed to the address provided in the form. You MUST have this card with you to check out items at the library.",
+      "url": "https://lcplky.org/online-library-card-registration/",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting rooms",
+      "details": "Reserve a public meeting room.",
+      "quote": "Reserve a public meeting room at your library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Wireless internet throughout the library.",
+      "quote": "Wireless Internet Service is available throughout the library",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Book loans",
+      "details": "Borrow books.",
+      "quote": "A maximum of twenty (20) total items may be checked out at one time to each patron. Books are loaned for fourteen (14) days with one (1) renewal.",
+      "limits": "14 days with one renewal. Up to 20 items total.",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/online-library-card-registration/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "DVD loans",
+      "details": "Borrow DVDs.",
+      "quote": "***New adult patrons cannot check out DVDs or video games for the first 30 days.***\nA maximum of four (4) DVDs are loaned to adult patrons only for two (2) days with no renewals. Magazines are loaned for seven (7) days with one (1) renewal. Video games are loaned for five (5) days to adult patrons only with no renewals. Reference materials are not available for loan, but may be viewed or copied in the library.",
+      "limits": "Four DVDs for two days without renewal.",
+      "restrictions": "Adults after the first 30 days.",
+      "url": "https://lcplky.org/online-library-card-registration/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Magazine loans",
+      "details": "Borrow magazines.",
+      "quote": "Magazines are loaned for seven (7) days with one (1) renewal.",
+      "limits": "Seven days with one renewal.",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/online-library-card-registration/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Video game loans",
+      "details": "Borrow video games.",
+      "quote": "***New adult patrons cannot check out DVDs or video games for the first 30 days.***\nA maximum of four (4) DVDs are loaned to adult patrons only for two (2) days with no renewals. Magazines are loaned for seven (7) days with one (1) renewal. Video games are loaned for five (5) days to adult patrons only with no renewals. Reference materials are not available for loan, but may be viewed or copied in the library.",
+      "limits": "Five days without renewal.",
+      "restrictions": "Adults after the first 30 days.",
+      "url": "https://lcplky.org/online-library-card-registration/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Reference copies",
+      "details": "Copy reference materials at the library.",
+      "quote": "Reference materials are not available for loan, but may be viewed or copied in the library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/online-library-card-registration/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free books and magazines",
+      "details": "No late fines for books or magazines. Food donations requested.",
+      "quote": "Books and magazines are fine free, but we ask for a non-perishable food donation to the local food bank. Items may be left with staff at the desk.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/online-library-card-registration/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Account alerts",
+      "details": "Text or email receipts and renewal notifications.",
+      "quote": "The library is able to send checkout receipts and renewal notifications to you via text message or email.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/online-library-card-registration/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Electronic resources",
+      "details": "Round-the-clock access to electronic resources with a Lawrence County library card.",
+      "quote": "The Library offers a wide range of electronic resources. Whether the Library is open or closed you have 24/7 access to these resources with your Lawrence County Public Library card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Adult Core Skills",
+      "details": "Practice reading, writing, math and citizenship exam skills.",
+      "quote": "Adult Core Skills\nAdult Core Skills helps adults achieve their personal, education and career goals by offering resources to help them improve their basic skills in reading, writing, and math, and prepare for the U.S. citizenship exam.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Alt-Press Watch",
+      "details": "Search alternative news coverage.",
+      "quote": "Alt-Press Watch\nThe database features over 670,000 articles from more than 230 publications, offering a wide range of unfettered, critical coverage of the news. All of these varied alternative and independent presses are presented in 100% full text, allowing researchers total access to regional, rural, and metropolitan perspectives on local, national, and international issues.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "details": "Research genealogy with census, court, military and other records.",
+      "quote": "Ancestry Library Edition\nGenealogy research tool that provides patrons access to a wide range of primary resources for genealogical and historical research. Includes records from the United States Census; military records; court, land and probate records; vital and church records; directories; passenger lists and more.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Academic Edition",
+      "details": "Consult reference works, magazines and an atlas.",
+      "quote": "Britannica Academic Edition\nCombines Encyclopedia Britannica and Merriam-Websters Collegiate Dictionary and Thesaurus, plus magazines and periodicals, an atlas, biographies, e-books, and other tools.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Escolar Online",
+      "details": "Spanish resources for elementary and secondary students.",
+      "quote": "Britannica Escolar Online\nFor native Spanish speakers, bilingual students, and students learning Spanish. Includes Primaria for elementary and Secundaria for middle school.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Britannica Fundamentals",
+      "details": "Early learning content for kindergarten through second grade.",
+      "quote": "Britannica Fundamentals\nBritannica Fundamentals, an early learning product for students in grade levels kindergarten through second grade. Formerly the Learning Zone, the updated platform will improve utilization of Britannica School by providing content designed and written specifically for early learners.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Library",
+      "details": "Search articles, primary sources and multimedia.",
+      "quote": "Britannica Library\nIncludes articles and magazines, images, videos, audio clips, primary sources, maps, research tools, recommended websites, and more.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Library Children",
+      "details": "Practice research using photographs, maps and videos.",
+      "quote": "Britannica Library Children\nAge-appropriate features start building key research skills. Photos, videos, diagrams, and maps help students learn to compare text and multimedia resources as they collect their evidence. “Chunked” text helps young patrons focus on content.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Library Young Adults",
+      "details": "Compare primary sources, articles and multimedia.",
+      "quote": "Britannica Library Young Adults\nSupports young adult learners with more complex articles, primary source documents, e-books, maps, and videos to help students analyze and evaluate multiple sources of evidence.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica School",
+      "details": "Select reference materials by school level.",
+      "quote": "Britannica School\nSelect Elementary, Middle, or High for built-in differentiation for thousands of curriculum-relevant articles, images, videos, audio clips, primary sources, maps, editor-recommended websites, and more for student research..",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica School – High",
+      "details": "Explore biographies, countries and science topics.",
+      "quote": "Britannica School – High\nFeatures biographies, country content, encyclopedia articles, STEM and Social Studies content.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica School – Middle",
+      "details": "Analyze articles, maps and primary sources.",
+      "quote": "Britannica School – Middle\nArticles, primary source documents, e-books, maps, and videos help students analyze and evaluate multiple sources of evidence.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business Searching Interface",
+      "details": "Search economic, company and industry information.",
+      "quote": "Business Searching Interface\nBusiness Searching Interface provides an easy way to both browse and search for country economic data, company profiles, industry information and market research. Since this interface was designed exclusively for the Business Source suite of databases, users should be directed to Business Searching Interface when they are searching for business information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Career Preparation",
+      "details": "Prepare for career exams and develop workplace skills.",
+      "quote": "Career Preparation\nPrepare for a career exam, explore occupations, and improve workplace skills here.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "College Students",
+      "details": "Build academic skills and prepare for placement tests.",
+      "quote": "College Students\nThis center provides valuable resources that help college students strengthen their academic skills, prepare for placement tests, and get ready for graduate school entrance exams.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Computer Skills Center",
+      "details": "Learn basic computer skills with video courses.",
+      "quote": "Computer Skills Center\nVideo courses are the fastest and easiest way to learn how to use a computer. Use the materials in this center to learn the basics of computers, from searching the Internet to using popular programs for word processing, creating spreadsheets and databases, implementing design, and more.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Health Complete",
+      "details": "Research health and wellness topics.",
+      "quote": "Consumer Health Complete\nProvides content covering all areas of health and wellness from mainstream medicine to the many perspectives of complementary, holistic and integrated medicine plus the Clinical Reference System and drug monographs.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Coronavirus Research Database",
+      "details": "Find coronavirus research.",
+      "quote": "Coronavirus Research Database\nIncluding coverage of the COVID-19 outbreak, this database curates openly available content related to coronaviruses.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ERIC",
+      "details": "Search education literature.",
+      "quote": "ERIC\nERIC (Education Resources Information Center) is an authoritative database of indexed and full-text education literature and resources sponsored by the Institute of Education Sciences of the U.S. Department of Education.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora Educator’s Edition",
+      "details": "Resources for classroom instruction and student research.",
+      "quote": "Explora Educator’s Edition\nEducator’s Edition Explora supports both student research and classroom instruction with rich, reliable content and easy-to-use functionality.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora for Elementary Schools",
+      "details": "Search encyclopedias, magazines and biographies.",
+      "quote": "Explora for Elementary Schools\nExplora combines results from encyclopedias, magazines, biographies, and more. For students and educators.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora for High Schools",
+      "details": "Search encyclopedias, magazines and biographies.",
+      "quote": "Explora for High Schools\nExplora combines results from encyclopedias, magazines, biographies, and more. For students and educators.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora for Middle Schools",
+      "details": "Search encyclopedias, magazines and biographies.",
+      "quote": "Explora for Middle Schools\nExplora combines results from encyclopedias, magazines, biographies, and more. For students and educators.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale in Context: Opposing Viewpoints",
+      "details": "Research different perspectives on issues.",
+      "quote": "Gale in Context: Opposing Viewpoints\nOpposing Viewpoints In Context is an engaging online experience for those seeking contextual information and opinions on hundreds of today’s hottest social issues. Drawing on the acclaimed Greenhaven Press series, the solution features continuously updated viewpoints, topic overviews, full-text magazines, academic journals, news articles, primary source documents, statistics, images, videos, audio files and links to vetted websites.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "GED® Test Prep Center",
+      "details": "Prepare for the GED with tests, tutorials and e-books.",
+      "quote": "GED® Test Prep Center\nEarning a high school equivalency credential can open the door to better income, a more fulfilling job, and a college education. If you are preparing for the GED test, these practice tests, interactive tutorials, and eBooks will help you reach your goal.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Grades 4-8 Educator Resources",
+      "details": "Find curriculum resources for elementary and middle school instruction.",
+      "quote": "Grades 4-8 Educator Resources\nElementary and middle school teachers: Supplement classroom instruction with curriculum-aligned materials in math, reading, writing and social studies.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "High School Students",
+      "details": "Build math, language arts and social studies skills.",
+      "quote": "High School Students\nFind resources to help you build classroom and homework skills in math, English language arts, social studies, science and technology.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Job & Career Accelerator",
+      "details": "Get résumé, cover letter and job search tools.",
+      "quote": "Job & Career Accelerator\nJob & Career Accelerator provides tools and resources for resume and cover letter writing, as well as easy job search and application steps.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Kentucky Digital Library",
+      "details": "Explore Kentucky digital archives.",
+      "quote": "Kentucky Digital Library\nThe Kentucky Digital Library (KDL) is a collaborative initiative of the Kentucky Virtual Library and other Kentucky institutions, built to enhance scholarship, research and lifelong learning by providing access to shared digital archival collections in the Commonwealth of Kentucky.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Kentucky Virtual Library",
+      "details": "Access Kentucky information resources around the clock.",
+      "quote": "Kentucky Virtual Library\nOpen seven days a week, 24 hours a day, the Kentucky Virtual Library (KYVL) is dedicated to supplying all Kentuckians with a comprehensive and dynamic collection of information resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Library",
+      "details": "Use tutorials, practice tests and e-books for academic and career preparation.",
+      "quote": "LearningExpress Library\nLearningExpress Library features online tutorials, practice tests, and eBooks to help patrons of all ages. It offers job search and workplace skills improvement, skill building in reading, writing, math, and basic science, career certification and licensure exam prep, college and grad school entrance test prep, GED® test prep, and more.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MEDLINE",
+      "details": "Search medical literature.",
+      "quote": "MEDLINE\nCreated by the United States National Library of Medicine, MEDLINE is an authoritative bibliographic database containing citations and abstracts for biomedical and health journals used by health care professionals, nurses, clinicians and researchers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList",
+      "details": "Find fiction by title, author or plot.",
+      "quote": "NoveList\nNovelist is an electronic readers’ advisory resource that assists fiction readers in finding new authors and titles. In includes 90,000 full text reviews, over 36,000 subject headings and a complete spectrum of searching options, including searching by title, by author or simply by describing pertinent plot details.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Recursos para hispanohablantes",
+      "details": "Spanish-language resources for basic skills, citizenship and the GED.",
+      "quote": "Recursos para hispanohablantes\n“Herramientas de aprendizaje, carrera y ciudadanía en español. Este centro ofrece a los adultos que están muy ocupados los recursos para mejorar sus habilidades básicas, ganar sus credenciales de GED® o ser ciudadano estadounidense.\n(English Translation – This center provides learning tools as well as career and citizenship resources to help busy adults improve their basic skills, earn a GED® credential, or become a U.S. citizen.)”",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "TeenBookCloud",
+      "details": "Read digital books and graphic novels or listen to audiobooks.",
+      "quote": "TeenBookCloud\nTBC is a collection of videos and chapter books in categories which include: Ebooks (Shakespeare, poetry, non-fiction, science, history, geography, etc.), Read-Alongs, Graphic Novels, Videos (from National Geographic!), and Audio Books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "TeenBookCloud",
+      "details": "Watch videos including National Geographic content.",
+      "quote": "TeenBookCloud\nTBC is a collection of videos and chapter books in categories which include: Ebooks (Shakespeare, poetry, non-fiction, science, history, geography, etc.), Read-Alongs, Graphic Novels, Videos (from National Geographic!), and Audio Books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "WorldCat",
+      "details": "Search library holdings in the OCLC catalog.",
+      "quote": "WorldCat\nOCLC WorldCat database is the OCLC online catalog. It contains over 380 million records describing library holdings, including all the records cataloged by OCLC member libraries. It is the world’s most comprehensive bibliography. WorldCat covers information on materials created earlier than 1000 B.C. It contains records from more than 50,000 libraries all over the world.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Outreach Services",
+      "details": "Free delivery and collection of library materials.",
+      "quote": "The Lawrence County Public Library’s Outreach Services delivers library materials to all Lawrence County residents. The Library visits patrons of this program every other week with new materials and will pick up materials that have already been used, weather permitting.\nThis is a free program offered by the Lawrence County Public Library, however, patrons will be charged for lost or damaged items.\nPatron or one of the below listed contacts must be present to accept materials in order to prevent theft of materials. Staff will not leave materials with anyone not listed on this application and the visit will be considered a missed delivery.",
+      "limits": "Every other week, weather permitting.",
+      "restrictions": "Lawrence County residents. Patron or listed contact must be present. Lost or damaged items incur charges.",
+      "url": "https://lcplky.org/outreach-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Memory Lab",
+      "details": "Digitize audio cassettes and 8 mm films and scan photographs, documents and slides. VHS equipment under maintenance.",
+      "quote": "The VHS portion of the Memory Lab is currently undergoing maintenance. We are still able to provide audio cassette, 8MM/Super 8MM, and document/photograph conversion.\nWhat is The Memory Lab?\nThe lab provides equipment for digitizing home movies and audio cassettes as well as scanning photographs and slides. It’s a do-it-yourself (DIY) model, meaning we provide step-by-step instruction, but you control the process from start to finish.\nThe lab can be reserved for three hour sessions. More time may be permitted if there isn’t a reservation following your reserved time.",
+      "limits": "Three-hour reservations with extensions subject to availability.",
+      "restrictions": "Requires 30 minutes of training. Patrons perform their own transfers.",
+      "url": "https://lcplky.org/the-memory-lab/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Memory Lab is available from 9:00AM until 4:45PM. The lab can be reserved for three hour sessions. More time may be permitted if there isn't a reservation following your reserved time. As using the Memory Lab to transfer media is done solely by the patron and not library staff, a 30 minute training session is required before using the Memory Lab.",
+          "url": "https://lcplky.org/the-memory-lab/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Printing and copying",
+      "details": "Self-service printing and copying. Copies cost $0.15 per page in black and white or $0.50 in color.",
+      "quote": "Copy, printing, and fax services are available at the library.\nNEW:\nIn a hurry? We now offer self-print, copy, scan, and fax options. Pay at the coin machine and be on your way! Please see staff if paying with a card.\nSee cost of services below:\nBlack and white copies: $0.15 per page\nColor copies: $0.50 per page",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/services-offered/copy-fax-printing/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "details": "Free sending and receiving. Printing received faxes costs $0.15 per page.",
+      "quote": "Fax: Sending/receiving is free. Printing a received fax is the regular $.15 per page fee.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/services-offered/copy-fax-printing/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning and email",
+      "details": "Scan and email documents for free.",
+      "quote": "Scanning/emailing services are also available and are free of charge.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lcplky.org/services-offered/copy-fax-printing/",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://lcplky.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://lcplky.org/online-library-card-registration/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://lcplky.org/services-offered/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://lcplky.org/databases/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://lcplky.org/services-offered/loan-periods/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://lcplky.org/outreach-services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://lcplky.org/the-memory-lab/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://lcplky.org/services-offered/copy-fax-printing/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
