@@ -4162,3 +4162,30 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - Shard 6 · MI0326 · Sturgis links card and room policies as PDFs. Left card terms unknown and did not open the files. Excluded discontinued Kanopy access.
 - Shard 6 · MI0337 · White Pine Library Cooperative explicitly lists Thompson Home Public Library for digital borrowing. Kept the three verified OverDrive benefits. The access problems at both local domains remain open.
 - Shard 6 · MI0329 · The catalog excludes GPTBot, so the registration page was not read. The library’s circulation policy documents full and temporary cards and the borrowing limits for both.
+
+### 2027-01-01 · Shard 3 · New Jersey · Batch 22
+
+- NJ0021 · Englewood explicitly limits courtesy cards to local materials and excludes nonresident courtesy borrowers from JerseyCat. The print and copy table alone did not provide a full service sentence.
+- NJ0022 · The wedding dress program ended on November 28, 2025. Open Studio is a scheduled Zoom event. Excluded both and retained one-on-one English practice.
+- NJ0023 · Fairview’s services and museum pages give conflicting cash deposits of $40 and $20. Retained both sentences and left the amount unknown. The linked card page returned HTTP 404.
+- NJ0024 · Stopped requests when Fort Lee returned HTTP 429 on the ESL page. Recorded the five successful pages. Did not follow the museum redirect after the stop. Used only the borrowing and services pages for museum access.
+- NJ0025 · The card page and the borrowing redirect target returned 404. The Library of Things has its own overdue charge despite the general fine-free policy.
+- NJ0026 · Garfield describes laptop borrowing with WiFi but does not confirm off-site use. Classified the service with public computers.
+- NJ0027 · Liberty Science Center offers a box-office card discount. Kept this separate from the 13 museum passes and recorded the $250 nonresident charge without assuming a term.
+- NJ0028 · The database heading says Heritage Quest while the description names HeritageHub. Omitted that listing. Pay cards include Hoopla but exclude Libby and interlibrary loan.
+- NJ0029 · Printing and fax entries only give rates. Recorded the explicit free scanning sentence and weekly home delivery conditions.
+- NJ0030 · Natural history vouchers were marked unavailable. Liberty Science Center offers a discount only. The Yogi Berra pass listing says it expires August 1, 2027.
+- NJ0031 · The Wall Street Journal page supplies a cardholder restriction but no complete service sentence. Left it out. Kept the separate Hoopla and Kanopy monthly limits.
+- NJ0032 · Hillsdale names eligible library cards in its current Toolshed notice and separately says residency is unrestricted in its general policy. Preserved both. Juvenile cards qualify for natural history vouchers despite the adult rule for reusable passes.
+- NJ0033 · Ho-Ho-Kus distinguishes free resident digitization from the $5 flash drive. Courtesy cards cover the local physical collection without full network use.
+- NJ0034 · Leonia says both one week and three days for museum loans. Kept both statements and left the duration unknown. The seed page sets limits per visit and per household per week.
+- NJ0035 · The borough hosts the library page. Its copying and printing prices differ, and the catalog paragraph confirms reciprocal borrowing in most Bergen County municipalities.
+- NJ0036 · Lodi lists a closure to public entry from November 16, 2026 to January 4, 2027. Retained doorside pickup and mobile printing, and omitted services requiring entry during renovations.
+- NJ0038 · Preserved all 162 Library of Things item names by category and separated the hotspot and e-reader. The Empire Pass covers state parks. Paid and courtesy cards exclude museum passes and the Library of Things.
+- NJ0039 · Most items are fine-free, with exceptions for hotspots, museum passes and games. Only the electronic resources page confirms hotspot lending directly.
+- NJ0040 · The natural history entry says “Two tickers per family a year” without a full lending sentence. Omitted it. Recorded the refundable hotspot deposit and 30-day waiting period.
+- NJ0041 · Montvale describes voucher rules separately from physical museum pass deposits. The ESL page recruits tutors without confirming a current student enrollment offer.
+- NJ0042 · Two separate connection attempts to the New Milford robots endpoint timed out. No content requests.
+- NJ0043 · North Arlington specifies a cash deposit for Intrepid and a separate per-voucher deposit for the natural history museum. Omitted the aviation listing, which lacks a full admission sentence.
+- NJ0044 · Northvale’s museum, things and Books for Babies pages supplied no service sentences. The About page confirms two-week Kindle borrowing.
+- NJ0045 · The museum program requires presentation of both the pass and library card. Paired that sentence with each venue’s exact admission row. The undated eCard page refers to RBdigital, so left current digital magazine access unconfirmed.
