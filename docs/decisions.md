@@ -1,5 +1,27 @@
 # Decisions
 
+## 2027-01-01 · Iowa and checkpoint counts through #205
+
+- Checked 43 literal excerpts for 22 Iowa entries and reviewed cached
+  access rules for all 26 pages. The State Library site refused robots
+  access. Used its public bulletins and participating libraries instead.
+  The June 16 and 23, 2025 bulletins document the Mometrix transition and
+  nonrenewal of older contracts. Excluded statewide JobNow, VetNow and
+  HelpNow despite older local listings. Preserved the nonrenewal notice
+  for review. This says nothing about separate local subscriptions.
+- Carter Lake confirms a three-day Pottawattamie Conservation vehicle pass.
+  The Adventure Pass listings in Indianola, Sioux City and Ogden did not
+  establish public park entry. Excluded attractions from park coverage.
+  Kept Bridges limits, reciprocal cards and interlibrary lending terms
+  tied to the systems describing them. Did not infer digital access from
+  a physical borrowing agreement.
+- Reconciled the coverage ledger with #203–205. Kept the Madison directory
+  link, unreadable Forman Valley pages and Tahquamenon partner entry out of
+  the read count. Logged directory checks for Meredosia and Mansfield.
+  Recorded initial failures for McHenry, Hardwick, Heath and Ithaca. Only
+  the separate library host in Ithaca is scheduled for retries. The city's
+  refusal is not an outage. No same-day failures count as retry days.
+
 ## 2027-01-01 · Minnesota from Windom through Edgerton
 
 - Continued shard 4 in reverse order, matching all 16 systems by name
