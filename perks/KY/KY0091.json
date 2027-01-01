@@ -1,0 +1,571 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free with ID and a completed application. Adults apply in person with photo ID. Address verification by postcard if needed.",
+      "quote": "All citizens of Pendleton County are invited and encouraged to become patrons of the Library. Any Kentucky residents who are willing to follow the Library’s guidelines and regulations are welcome as patrons.\nLibrary Cards\nAll patrons must be issued a library card before materials can be borrowed.\nA free library card will be issued after appropriate identification has been shown and an application card has been completed.\nAn address verification postcard will then be mailed by the Library to each new patron if the patron is unable to provide proof of address. This postcard must be returned to the Library or Outreach Vehicle to complete the registration procedure and activate full borrowing privileges.\nLibrary cards can be used immediately, and patrons may have a total of 2 items checked out at any given time until the address verification postcard is returned.\nAdult cards are issued to patrons 18 years of age or older.\nAges 18 and above:\nMust be present to fill out and sign an application card.\nMust provide photo ID.",
+      "url": "https://www.pcplibrary.org/get-a-library-card",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Kentucky residents may apply with identification.",
+      "quote": "All citizens of Pendleton County are invited and encouraged to become patrons of the Library. Any Kentucky residents who are willing to follow the Library’s guidelines and regulations are welcome as patrons.\nLibrary Cards\nAll patrons must be issued a library card before materials can be borrowed.\nA free library card will be issued after appropriate identification has been shown and an application card has been completed.",
+      "url": "https://www.pcplibrary.org/get-a-library-card",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": {
+      "details": "Free for eligible Kentucky applicants.",
+      "quote": "All citizens of Pendleton County are invited and encouraged to become patrons of the Library. Any Kentucky residents who are willing to follow the Library’s guidelines and regulations are welcome as patrons.\nLibrary Cards\nAll patrons must be issued a library card before materials can be borrowed.\nA free library card will be issued after appropriate identification has been shown and an application card has been completed.",
+      "url": "https://www.pcplibrary.org/get-a-library-card",
+      "date_read": "2027-01-01"
+    },
+    "statewide": {
+      "details": "Kentucky residents who follow library rules are welcome.",
+      "quote": "All citizens of Pendleton County are invited and encouraged to become patrons of the Library. Any Kentucky residents who are willing to follow the Library’s guidelines and regulations are welcome as patrons.",
+      "url": "https://www.pcplibrary.org/get-a-library-card",
+      "date_read": "2027-01-01"
+    },
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Sign up for a virtual card for database access.",
+      "quote": "Virtual Library Card Request Form\nOur online offerings are available 24/7 to accommodate your schedule. Please sign up below to receive a Virtual Library Card to enjoy our databases…",
+      "url": "https://www.pcplibrary.org/get-a-library-card",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Provisional borrowing",
+      "details": "Borrow immediately while awaiting address verification.",
+      "quote": "An address verification postcard will then be mailed by the Library to each new patron if the patron is unable to provide proof of address. This postcard must be returned to the Library or Outreach Vehicle to complete the registration procedure and activate full borrowing privileges.\nLibrary cards can be used immediately, and patrons may have a total of 2 items checked out at any given time until the address verification postcard is returned.",
+      "limits": "Two items until verification postcard is returned.",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/get-a-library-card",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Card renewal",
+      "details": "Renew with a new application every three years. Unusable damaged cards are replaced free at renewal.",
+      "quote": "Library cards must be renewed every three years in order to remain active. At the time of renewal, patrons must complete a new application card to allow staff to update personal information such as address, phone number, and email address as necessary. If a patron has had mail returned to the Library, a new address verification postcard may be required. Cards that are damaged to such an extent that it can no longer be used, will be replaced when renewed at no charge.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/get-a-library-card",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Replacement cards",
+      "details": "Lost or damaged cards cost $1 to replace. Staff may replace worn cards free.",
+      "quote": "If a card is lost or stolen, it is the patron’s responsibility to notify the Library immediately. The patron will be held responsible for any material checked out before the card is reported lost or stolen. There is a $1.00 non-refundable replacement fee for a lost card. Cards that are reported lost or stolen cannot be used.\nDamaged cards\nIf a card is damaged to such an extent that it can no longer be used, a replacement card must be issued before any material is checked out. There is a non-refundable $1.00 replacement fee for a damaged card. Worn out cards may be replaced at no charge at the discretion of circulation staff.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/get-a-library-card",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free borrowing",
+      "details": "No late fines.",
+      "quote": "Patrons should return all Library material by the due date. No late fines accrue for materials returned after the due date; however, Library privileges may be revoked if overdue materials are not returned in a timely manner.\nPatrons may continue to borrow materials until an item is 1 month overdue. If an item is more than 1 month overdue, borrowing privileges are suspended. Return of the item in good condition or payment for the item is required to restore borrowing privileges.",
+      "limits": "unknown",
+      "restrictions": "Borrowing suspended when an item is more than a month overdue until returned in good condition or paid for.",
+      "url": "https://www.pcplibrary.org/get-a-library-card",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Borrowing with another card",
+      "details": "Present another person’s physical card to borrow materials.",
+      "quote": "Patrons must present their library card each time they wish to borrow materials. Patrons may use another person’s card to borrow materials as long as they present the physical card to staff. Library staff will assume that any patron with another person’s library card has been given permission to use that card.\nThe individual to whom a library card is issued is responsible for all material borrowed on that card. A parent or legal guardian who signs for a child’s card is responsible for all material borrowed on that card.",
+      "limits": "unknown",
+      "restrictions": "The cardholder remains responsible for loans.",
+      "url": "https://www.pcplibrary.org/get-a-library-card",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Standard borrowing",
+      "details": "Borrow circulating library materials for 14 days.",
+      "quote": "The standard loan period for all circulating items owned by the Library is 14 days.\nThe loan period for Interlibrary Loans is designated by the lending library.\nNewspapers, Genealogy, and Reference are non-circulating collections and not available for check out except in special circumstances and at the discretion of the Library Director.\nStandard Check Out Limits\nPatrons must be in good standing (with no outstanding items or unpaid fees for damaged or lost materials) to borrow Library materials.\nCertain types of items may be limited due to demand or availability:\nNon-fiction books may be limited to 5 items per subject;\nGraphic Novels are limited to a combined total of 25 items from the Adult, Junior, and Young Adult Graphic Novels collections;\nColoring Kits are limited to 1 item.",
+      "limits": "Nonfiction may be limited to five per subject. Up to 25 graphic novels across collections and one coloring kit.",
+      "restrictions": "Good standing required.",
+      "url": "https://www.pcplibrary.org/borrowing-information",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "DVD loans",
+      "details": "Adults can borrow G, PG, PG-13 and R entertainment DVDs. Juvenile cards allow G and PG.",
+      "quote": "DVDs may not be used for commercial purposes and no admission may be charged.\nNew DVDs may not be checked out to the same patron in consecutive order.\nPatrons with an adult card may check out G, PG,PG13 and R rated entertainment DVDs.\nPatrons with a juvenile card may check out G and PG rated entertainment DVDs.",
+      "limits": "unknown",
+      "restrictions": "No commercial use or admission charges. No consecutive checkouts of the same new DVD.",
+      "url": "https://www.pcplibrary.org/borrowing-information",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Game loans",
+      "details": "Borrow games for two weeks.",
+      "quote": "Games\nLoan Period: 2 weeks\nLimit: 2\nMature Games (Mature ratings) are limited to 2 items on an adult card (not to exceed a combined total of 2 Games and/or Mature Games), 0 items on a Young Adult card, and 0 items on a Child card.",
+      "limits": "Two total.",
+      "restrictions": "Mature games require an adult card.",
+      "url": "https://www.pcplibrary.org/borrowing-information",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary Loan",
+      "details": "Loans follow the lending library’s loan period.",
+      "quote": "The loan period for Interlibrary Loans is designated by the lending library.",
+      "limits": "Two loans. No renewals.",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/borrowing-information",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Interlibrary Loans\nLoan Period: designated by the lending library\nLimit: 2",
+          "url": "https://www.pcplibrary.org/borrowing-information",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "New Entertainment DVDs and Interlibrary Loans may not be renewed.",
+          "url": "https://www.pcplibrary.org/borrowing-information",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Limited borrowing",
+      "details": "Request limited borrowing with outstanding lost or damaged material fees.",
+      "quote": "Limited Adult Borrower – assigned to adult patrons with outstanding fees for lost or damaged items, upon request.\nPatrons with a Limited borrower type must make a good faith payment of any amount each time they use their library card. Once all fees have been paid and upon patron request, the borrower type may be changed as appropriate and full borrowing privileges restored.\nStandard loan periods apply.\nCheck Out Limit: 2 items total.\nLimited Young Adult Borrower – assigned to patrons ages 13-17 with outstanding fees for lost or damaged items, upon request.\nPatrons with a Limited borrower type must make a good faith payment of any amount each time they use their library card. Once all fees have been paid and upon patron request, the borrower type may be changed as appropriate and full borrowing privileges restored.\nStandard loan periods apply.\nCheck Out Limit: 2 items total.\nLimited Child Borrower – assigned to patrons ages birth to 12 with outstanding fees for lost or damaged items, upon request.\nPatrons with a Limited borrower type must make a good faith payment of any amount each time they use their library card. Once all fees have been paid and upon patron request, the borrower type may be changed a appropriate and full borrowing privileges restored.\nStandard loan periods apply.\nCheck Out Limit: 2 items total.",
+      "limits": "Two items with standard loan periods.",
+      "restrictions": "Make a good faith payment each time the card is used.",
+      "url": "https://www.pcplibrary.org/borrowing-information",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "details": "Renew in person, by phone or online.",
+      "quote": "Renewals may be made in person, by telephone, or via the Webopac.\nBooks, Magazines, Books on CDs, Easy Reader Kits, Playaways, Music CDs and Non-fiction DVDs may be renewed three times.\nItems that have a reserve list may not be renewed.\nNew Entertainment DVDs and Interlibrary Loans may not be renewed.",
+      "limits": "Three renewals for books, magazines, books on CD, Easy Reader Kits, Playaways, music CDs and nonfiction DVDs.",
+      "restrictions": "No renewal for items with a waiting list, new entertainment DVDs or interlibrary loans.",
+      "url": "https://www.pcplibrary.org/borrowing-information",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds",
+      "details": "Reserve checked-out or ordered items in person, by phone or online.",
+      "quote": "Patrons in good standing may reserve or be put on a waiting list for materials which are currently checked out or on order.\nReservations may be placed in person, by telephone, or via the Webopac.\nLimit of fifteen reserves per card.\nLimit of two reserves on Adult Playaways, Easy Playaways, and Easy Reader Kits per card per collection.\nColoring Kits, Entertainment DVDs, and Games are limited to 1 reserve per card per collection\nReserves are processed in the order they are placed.\nOnce a patron has been contacted, regarding the availability of a reserved item, that item will be held for 7 days except DVDs and Games which will be held for 1 day.",
+      "limits": "15 per card with lower limits on certain collections. Collect within seven days of notice, one day for DVDs and games.",
+      "restrictions": "Good standing required.",
+      "url": "https://www.pcplibrary.org/borrowing-information",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Document shredding",
+      "details": "Document shredding through DocuBit.",
+      "quote": "Document shredding is done by a Kentucky company called DocuBit. The company was founded in 2006 and is proud to still be locally owned and operated…",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Drive-Thru",
+      "details": "Request, borrow and return materials, make copies and send or receive faxes.",
+      "quote": "In a hurry, or unable to come into the Library? Take advantage of our Drive-Thru service! Most Library services can be provided through the Drive-Thru. These services include, but are not limited to: Returning Library materials, Requesting Library materials, Checking out library materials, sending or receiving faxes, and making copies.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Drop boxes",
+      "details": "Return materials in the library parking lot or at Heritage Bank in Butler.",
+      "quote": "We offer two drop boxes for our patrons’ convenience: one in the Library parking lot and the other at Heritage Bank in Butler. All Library materials may be returned in the drop boxes except for laptops. All materials checked out from the Library may be returned in the drop boxes except laptops.\nMaterials will be picked up on Tuesday and Thursday from the drop box in Butler and daily from the drop box in the Library parking lot.",
+      "limits": "Daily collection at the library. Tuesdays and Thursdays in Butler.",
+      "restrictions": "Laptops excluded.",
+      "url": "https://www.pcplibrary.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Exam proctoring",
+      "details": "Proctoring for online or correspondence courses during regular hours.",
+      "quote": "If you are taking Correspondence or Online Courses from another institution and need a proctor, we would be glad to assist you. Exam proctoring is available during our regular business hours.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Kentucky Talking Book Library",
+      "details": "Receive and return audio and Braille materials postage-free.",
+      "quote": "The Kentucky Talking Book Library (KTBL) provides free library service to people who cannot read traditional print because they have a visual, physical, or reading disability. Audio and Braille materials are sent to and from users by postage-free mail.",
+      "limits": "unknown",
+      "restrictions": "People unable to read traditional print due to visual, physical or reading disabilities.",
+      "url": "https://www.pcplibrary.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting rooms",
+      "details": "Use two study rooms, a conference room or a community room.",
+      "quote": "In keeping with PCPL’s mission “to connect our community, explore the world, imagine what can be, and create”, the Library provides access to multiple meeting rooms for non-profit organizations or individuals including two Study Rooms, one Conference Room and one Community Room.",
+      "limits": "unknown",
+      "restrictions": "Individuals or nonprofit organizations.",
+      "url": "https://www.pcplibrary.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Notary",
+      "details": "Free notary service. Call for hours.",
+      "quote": "Notary Services: Free notary public service is available to the community. Please call for available hours.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Print from 16 public computers.",
+      "quote": "Do you need office services? We have them! You can print from our 16 public computers, scan from our scanning station, fax to anywhere, and laminate all your important documents.\nTechnology\nHave you seen the technology available at the Pendleton County Public Library? Free WiFi, 16 public access computers, 1 Computer with a scanner, 3 early literacy stations, Technical Assistance (Visit the Tech Assist page for more info), Mobile Device Chargers, and Graphing Calculators.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Free Wi-Fi at the library.",
+      "quote": "Do you need office services? We have them! You can print from our 16 public computers, scan from our scanning station, fax to anywhere, and laminate all your important documents.\nTechnology\nHave you seen the technology available at the Pendleton County Public Library? Free WiFi, 16 public access computers, 1 Computer with a scanner, 3 early literacy stations, Technical Assistance (Visit the Tech Assist page for more info), Mobile Device Chargers, and Graphing Calculators.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "4tests.com",
+      "details": "Take free online practice exams.",
+      "quote": "4tests.com\n4tests.com is a world-wide provider of free, online practice exams.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/all-digital-resources-a-to-z",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Career Preparation",
+      "details": "Prepare for exams and explore occupations.",
+      "quote": "Career Preparation\nPrepare for a career exam, explore occupations, and improve workplace skills here.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/all-digital-resources-a-to-z",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Driving-Tests.org",
+      "details": "Free driver education.",
+      "quote": "Driving-Tests.org\nWe now have a free driver education program! The Driver Education program contains the following state-specific information:",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/all-digital-resources-a-to-z",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Duolingo",
+      "details": "Learn a language.",
+      "quote": "Duolingo\nWe believe that anyone can learn a language with Duolingo.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/all-digital-resources-a-to-z",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "EBSCOhost",
+      "details": "Access full-text articles, books and encyclopedias.",
+      "quote": "EBSCOhost\nProvides access to full-text articles in periodicals and academic journals, books, encyclopedias, etc.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/all-digital-resources-a-to-z",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Funbrain",
+      "details": "Free educational games for pre-K through eighth grade.",
+      "quote": "Fun Brain\nCreated for kids in grades Pre-K through 8, Funbrain.com has been the leader in free educational games for kids since 1997.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/all-digital-resources-a-to-z",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "GED Test Prep Center",
+      "details": "Prepare for the GED with practice tests, tutorials and e-books.",
+      "quote": "GED Test Prep Center\nIf you are preparing for the GED test, these practice tests, interactive tutorials, and eBooks will help you reach your goal.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/all-digital-resources-a-to-z",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Job & Career Accelerator",
+      "details": "Create résumés and cover letters and find jobs.",
+      "quote": "Job & Career Accelerator\nThis database provides tools and resources for resume and cover letter writing, as well as easy job search and application steps.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/all-digital-resources-a-to-z",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive",
+      "details": "Explore fiction and nonfiction through Kentucky Libraries Unbound.",
+      "quote": "Kentucky Libraries Unbound\nPowered by Overdrive, KY Libraries Unbound offers hundreds of popular fiction and non-fiction titles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/all-digital-resources-a-to-z",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Kentucky Virtual Library",
+      "details": "Explore information resources.",
+      "quote": "Kentucky Virtual Library\nKYVL is dedicated to supplying all Kentuckians with a comprehensive and dynamic collection of informational resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/all-digital-resources-a-to-z",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Legal Aid Network of Kentucky",
+      "details": "Research Kentucky legal services and legal topics.",
+      "quote": "Legal Aid Network of Kentucky\nKentucky's legal services programs use this website to offer information about their programs, offices, services, and legal topics.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/all-digital-resources-a-to-z",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList",
+      "details": "Find books by author, genre or plot.",
+      "quote": "NoveList\nFind your next book, even if you can't remember the title.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/all-digital-resources-a-to-z",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "RetireGuide.com",
+      "details": "Research retirement topics.",
+      "quote": "RetireGuide.com\nRetireGuide.com is a health and wealth website dedicated to providing accurate information and research on a variety of retirement topics.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/all-digital-resources-a-to-z",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Universal Class",
+      "details": "Explore courses from software to photography.",
+      "quote": "Universal Class\nFrom technical courses on computer software to digital photography to babysitting 101, a huge range of topics is available.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/all-digital-resources-a-to-z",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Varsity Tutors",
+      "details": "Take free GED practice tests.",
+      "quote": "Varsity Tutors\nOur completely free GED practice tests are the perfect way to brush up your skills.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/all-digital-resources-a-to-z",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Creation Station",
+      "details": "Makerspace appointments resume January 5, 2027.",
+      "quote": "The Creation Station is now closed through the end of the year. The Appointment Request Form will return on Monday, January 4, 2027. Appointments will resume on Tuesday, January 5, 2027. Have a great rest of your year and we look forward to seeing you in 2027!\nThe Creation Station at PCPL is our newest addition to learning and creativity. CONNECT with knowledgeable staff and EXPLORE the possibilities. If you can IMAGINE it, we can help you CREATE it!\nHave you had your training session on the Creation Station Equipment you plan to use?\nNote: Everyone MUST go through a minimum of one training session on each piece of equipment.",
+      "limits": "unknown",
+      "restrictions": "At least one training session per piece of equipment.",
+      "url": "https://www.pcplibrary.org/creation-station-620ef2f",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Print from library computers for $0.10 in black and white or $0.30 in color.",
+      "quote": "Patrons may print using the Library's computers at a charge of $0.10 for black & white copes; $.30 for color.",
+      "limits": "Prints held ten hours.",
+      "restrictions": "Same library card number needed to release jobs.",
+      "url": "https://www.pcplibrary.org/print-scan-fax-laminate-more",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Prints are held for 10 hours.\nBlack & White Prints: $0.10\nColor Prints: $0.30\nPatrons will need the same library card number they used to log on to the computer in order to release print jobs.",
+          "url": "https://www.pcplibrary.org/print-scan-fax-laminate-more",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Use a scanning station or copier with staff help if needed.",
+      "quote": "There is one (1) scanning station and scanning is also available through our copier.\nAvailability is determined on a first come first serve basis.\nStaff members are available to assist with the scanner operations if needed.",
+      "limits": "First come, first served.",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/print-scan-fax-laminate-more",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "details": "Send free. Receive for $0.10 per page. Email confirmation is free.",
+      "quote": "Patron may request a confirmation of transmission either via a printout for $0.10 cents per page or via email for free.\nTransmitting: Free - $0.10 cost to print confirmation sheet\nReceiving: $0.10 per page\nPatrons will be responsible for coming to the Library to pick up messages faxed to them. Material, which has been faxed to the Library, will be kept on file for one week before it is discarded.",
+      "limits": "Incoming faxes kept one week.",
+      "restrictions": "Collect incoming messages at the library.",
+      "url": "https://www.pcplibrary.org/print-scan-fax-laminate-more",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Lamination",
+      "details": "Staff laminate items from business card to legal size. Price depends on size.",
+      "quote": "Only Library staff may operate the laminating machine.\nCost is per item and varies depending on size of lamination.\nLamination sizes range from business card to legal sized paper.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/print-scan-fax-laminate-more",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Copying",
+      "details": "Self-service copies cost $0.10 per side in black and white and $0.30 in color.",
+      "quote": "The Library's photocopy machine is self-service. Copies are $0.10 per side per page for black and white and $0.30 for color. It is the sole responsibility of the patron to abide by copyright laws.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/print-scan-fax-laminate-more",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Tax forms",
+      "details": "Copy annual tax forms at normal rates.",
+      "quote": "The Library, as an added service, provides reproducible tax forms each year. Photocopying these forms cost the same as any other photocopy.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pcplibrary.org/print-scan-fax-laminate-more",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Microfilm and microfiche reader",
+      "details": "Use a self-service reader and make copies for $0.25 per page.",
+      "quote": "The Library’s microfilm/microfiche reader is self-service and will be available on a first come first serve basis. Patrons must be at least 18 years old, or accompanied by a responsible, attentive adult, in order to use these machines. Copies may be made at a cost of $0.25 per page.",
+      "limits": "First come, first served.",
+      "restrictions": "Age 18 or older or accompanied by a responsible adult.",
+      "url": "https://www.pcplibrary.org/print-scan-fax-laminate-more",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Overhead projector",
+      "details": "Borrow a projector free with a valid library card.",
+      "quote": "The Library’s overhead projector may be checked out at no charge by patrons with a valid library card. The patron is responsible for returning the projector to the Library in the same condition as when received. Users are encouraged to inspect and test all equipment before leaving the Library.\nAny problems with library equipment should be brought to the attention of the Library staff. Patrons should not attempt any repair to the equipment, or the replacement of any part of the equipment.\nUser shall be responsible for cost of replacement or repair of equipment that is lost, stolen, or damaged while checked out to the patron.",
+      "limits": "unknown",
+      "restrictions": "Return in the same condition. Borrower liable for loss or damage.",
+      "url": "https://www.pcplibrary.org/print-scan-fax-laminate-more",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Porch Delivery Service",
+      "details": "Free delivery of books, CDs, DVDs and other materials to your home. Request by phone or form.",
+      "quote": "Where does the Porch Delivery Service go?\nThe Porch Delivery Service is available to all Pendleton County residents with a valid PCPL library card.\nWhat does the service cost?\nThe service is free and there are no fines on overdue materials. However, PCPL does charge for lost materials.\nHow do I get Porch Delivery Service?\nYou can request Porch Delivery Service by calling (859) 654-8535 or by filling out the Porch Delivery Service Request Form.\nWhat happens in bad weather?\nIf Pendleton County schools are closed due to inclement weather, please call the Library to see if the Porch Delivery Service will be available that day. This service will not be available during regularly scheduled Library closings (holidays, inventory, etc.).",
+      "limits": "Regular users have four-week loans except DVDs and games.",
+      "restrictions": "Pendleton County residents with a valid card in good standing. Unavailable during scheduled closures.",
+      "url": "https://www.pcplibrary.org/porch-delivery-service",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The purpose of our Porch Delivery Service is to make the Library more accessible to the residents of Pendleton County. PCPL patrons in good standing, who live in Pendleton County, can have library materials delivered directly to their homes. These materials include: books, CDs, DVDs, Non-Traditional items, and more! To set up a Porch Delivery, call the Library at 859-654-8535 or click here to complete the request form.",
+          "url": "https://www.pcplibrary.org/services",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Bookmobile\nAssigned to patrons who use the Porch Delivery Service on a regular basis.\nLoan Period: extended to 4 weeks (excluding DVDs and Games)\nStandard check out limits apply.",
+          "url": "https://www.pcplibrary.org/borrowing-information",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.pcplibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.pcplibrary.org/get-a-library-card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.pcplibrary.org/borrowing-information",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.pcplibrary.org/services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.pcplibrary.org/all-digital-resources-a-to-z",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.pcplibrary.org/creation-station-620ef2f",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.pcplibrary.org/print-scan-fax-laminate-more",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.pcplibrary.org/porch-delivery-service",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
