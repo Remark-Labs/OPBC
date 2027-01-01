@@ -431,3 +431,16 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - CA0006, CA0007, CA0009 and CA0010. Deferred three inaccessible robots files and one browser challenge. None confirmed a robots prohibition or a site outage.
 - CA0017, CA0020 and CA0023. Deferred HTTP 403 responses for robots.txt as above.
 - Refreshed the third batch using the new service categories and event exclusions from main. Recalculated cumulative counts after coordinator revisions to earlier Alaska records.
+
+## 2027-01-01 · Worker 3, third batch
+
+- CO0071 uses the Lincoln County Library site linked by the Town of Hugo for the county bookmobile. The municipal stop announcement provides no evidence of a separate bookmobile website.
+- CO0082 · The homepage returned HTTP 403 after the robots check. Stopped on this host and deferred the record.
+- CO0083 · The official county library page returned HTTP 403 after the robots check. Stopped on this host and deferred the record.
+- CO0074 gives both 72 hours and at least 48 hours for advance bookings on its room page. Both statements are saved, and the summary omits a booking deadline.
+- CO0098 · The library robots request returned HTTP 403. Stopped on this host and deferred the record.
+- CO0100 · The state directory confirms Rangely Regional Library District. Libraries.org gives no site, and the Chamber describes a Facebook presence. Independent searches found no public library website. The Colorado Northwestern Community College library in Rangely is a different institution.
+- CO0073 and CO0081 · Removed events under the updated worker guidance. The Meeker interview archive remains because the library explicitly offers recordings. The refreshed baseline for the first 50 records is 457 perks after coordinator revisions.
+- CO0094 · The library card page directs patrons to notify staff for renewals while the policy says renewals are automatic unless held. Recorded the contact methods without promising automatic renewal. No type of home electronics is specified, so the record does not assume a computer or hotspot.
+- CO0110 · The homepage returned HTTP 403 after the robots check. Stopped on this host and deferred the record.
+- CO0102 · Only the city pages were read. The city’s conference room statement is a complete sentence without a final period, preserved verbatim. Omitted service labels such as faxing. The separate library host disallows ChatGPT-User.
