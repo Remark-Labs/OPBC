@@ -344,3 +344,20 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - CT0051 returned HTTP 403 on the home page after the robots check. I deferred it without assigning a status.
 - CT0039’s www address failed TLS verification on robots.txt. The separate official address at https://durhamlibrary.org/ passed certificate and robots checks. No certificate checks were disabled.
 - CT0049’s homepage gives hours and contact information and says “No library card required” without identifying a specific benefit. I recorded no perk or card eligibility claim.
+
+## 2027-01-01 · Worker 6 · Batch 2
+
+- AZ0100. The Navajo Nation site recovered on retry. The application can be emailed, but no form was submitted. Excluded an automatic login URL from the text snapshot.
+- AZ0107. Reused the public Navajo County e-book, database and pass pages cached during AZ0048. Only the listed branches participate in Culture Pass.
+- AZ0110 and AZ0115. The City of Benson publishes the county program descriptions. Its Culture Pass page names both libraries, and its streaming page explicitly includes cards from any public library in Cochise County. Tombstone’s city page links to the previously denied county catalog and an attachment. Neither was accessed for this review.
+- AZ0103. The official tribal government page lists services as fragments, and the linked library domain is parked. The sentence confirming public access to the building does not establish a specific card benefit. No supported perks found.
+- AZ0106. The directory’s legacy address failed TLS and its HTTP robots request was denied. The Pima catalog linked by 211 Arizona explicitly disallows all agents on every path at https://pimalibrary.booksys.net/robots.txt. No catalog content was read.
+- AZ0123. Omitted all access credentials from the reading services evidence. Fee and eligibility fragments were insufficient to establish resident or nonresident pricing.
+- AZ0125, AZ0126, AZ0129 and AZ0131. Each branch has a distinct homepage in the Gila County Library District directory with direct links to the district resources. Northstar lists each library by name. Reused the district’s digital resource pages, identified the district in descriptions, and made no assumption about in-building Ancestry access.
+- AZ0112, AZ0113 and AZ0116. The same Benson sources explicitly cover Douglas, Huachuca City and Willcox. The old Willcox domain denied the robots request. The current [City of Willcox library page](https://willcox.az.gov/library) was accessible. Omitted the device and interlibrary loan fragments there and did not open the form or PDF.
+- AZ0118. The Culture Pass page gives two different season end dates for the Arizona-Sonora Desert Museum. The record covers the pass rules without choosing either date.
+- AZ0119. The Pima County bookmobile announcement describes another system’s card. Recorded only Venito Garcia’s laptop and hotspot loans.
+- AZ0122. The Arizona directory points to the tribe’s department index. Neither the index nor its education and cultural resources pages establish a library benefit. No separate public library homepage surfaced. Flag for coordinator review of the incomplete local information.
+- AZ0124. The city’s replacement library, information and services pages returned only navigation and titles. Search snippets were not used as quotes. The district’s Globe branch page links to digital resources and the Northstar page names Globe. Used district services only. The city pages still need review.
+- AZ0128. The library explicitly links to the district, Northstar and LearningExpress. Used local evidence for on-site services and the district’s linked resources for shared digital benefits. Removed access links from the snapshot.
+- AZ0114. The current city page confirms a Cochise County address for a free card. The bike page lists both three and five days. Only one renewal is consistent. The Benson county program pages also name Sierra Vista. No form was submitted.
