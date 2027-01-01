@@ -32,8 +32,16 @@ def counts(root):
         if record["pages_read"] and local_read:
             read[shard] += 1
         if not local_read:
-            if not review.exists() or not check_review(load(review), status):
+            if not review.exists():
                 pending.append((key, status))
+            else:
+                evidence = load(review)
+                if not check_review(evidence, status):
+                    # A partner can confirm a perk while the local site is down.
+                    # Keep the local outage on the same schedule as other failures.
+                    if evidence.get("local_status") == "site_unreachable":
+                        status = "site_unreachable"
+                    pending.append((key, status))
         perks += len(record["perks"])
         saved = {(p["url"], p["date_read"]) for p in record["pages_read"] if p.get("snapshot")}
         answers = [v for v in record["card"].values() if v != "unknown"]
@@ -49,6 +57,9 @@ def follow_up(root, key, status):
     if not path.exists():
         return label + (" — initial failure details needed" if status == "site_unreachable" else "")
     review = load(path)
+    if review.get("local_status") == "site_unreachable":
+        label = f"- {key} — `done` — local site `site_unreachable`"
+        status = "site_unreachable"
     link = f"[review](../data/reviews/{key}.json)"
     if status in ("done", "nothing_found"):
         if review.get("local_status") == "blocked_by_robots":
@@ -75,11 +86,15 @@ def render(root, day):
     complete = sum("pending" not in r["coverage"].values() for r in state_records)
     benefits = sum(len(r["perks"]) for r in state_records)
     topics = sum(v != "pending" for r in state_records for v in r["coverage"].values())
-    partner_only = Counter(
-        review.get("local_status", "pending")
-        for path in (root / "data/reviews").glob("*.json")
-        if (review := load(path))["status"] == "done"
-    )
+    partner_only = Counter()
+    partner_outages = 0
+    for path in (root / "data/reviews").glob("*.json"):
+        review = load(path)
+        if review["status"] == "done":
+            resolved = check_review(review, "done")
+            partner_only[review["local_status"] if resolved else "pending"] += 1
+            if not resolved and review.get("local_status") == "site_unreachable":
+                partner_outages += 1
     rows = [
         ("1. Final library statuses", f"{final:,}", f"{size-final:,}",
          f"Missing files: {missing:,}. Provisional outages: {len(outages):,}."),
@@ -117,8 +132,10 @@ def render(root, day):
         "is true. [Independent audits](ACCURACY.md) test meaning and missed benefits separately.",
         "A read requires a content page. Flagged title-only or navigation-only visits stay unread.",
         f"Partner evidence supports benefits for {partner_only.total()} systems without a substantive local read.",
-        f"Of these, {partner_only['no_website']} have no identifiable local website and",
-        f"{partner_only.total()-partner_only['no_website']} still need local review. These systems stay outside the read count.",
+        f"Of these, {partner_only['no_website']} have no identifiable local website,",
+        f"{partner_only['site_unreachable']} remained unreachable after retries and",
+        f"{partner_only['pending']} still need local review. These systems stay outside the read count.",
+        f"Of the {len(outages)} provisional outages, {partner_outages} have partner evidence.",
         "A missing website, blocked visit or outage",
         "requires individual site review. Outages also remain provisional for condition 1 until",
         "two later, distinct UTC retry days are documented.", "",
