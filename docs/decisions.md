@@ -1,5 +1,28 @@
 # Decisions
 
+## 2027-01-01 · Access and partner review through #187
+
+- Added 57 benefits for 22 systems in Illinois, Massachusetts, Michigan,
+  New Hampshire and New York. Matched 286 excerpts to 38 saved texts
+  and checked 40 page entries against cached rules. All 22 local sites
+  remain outside the substantive read count.
+- IL0213 and IL0237 had two same-day failures at their robots endpoints
+  in #184. The digital collections and museum pass evidence do not
+  resolve those outages. Both need separate retries on or after January 2
+  and January 3 UTC. IL0222 and MA0106 had local pages without usable
+  service information. The state ParksPass list names Gill’s recreation
+  department, so no pass is attributed to Slate Memorial Library.
+- MI0241 and MI0260 returned HTTP 403. MA0098 returned HTML for robots.
+  Kept all three open without inferring an outage. Used the worker’s
+  Florida Free Library identification and the state’s Florida Public
+  Library and town listing. Green Hills in Media On Demand matches the
+  library district named in Palos Hills by Museum Adventure Pass.
+- New Hampshire OverDrive calls NH0221 “Patten Library”. It is the only
+  Patten system in the state roster. For Schroon Lake and Malone, checked
+  the CEFLS lending directory and reused its saved regional card and
+  Libby pages. Applied the free card rule to Essex and Franklin County
+  residents. No requests went to excluded local hosts.
+
 ## 2027-01-01 · Pennsylvania statewide and regional benefits
 
 - The [State Library](https://www.pa.gov/agencies/statelibrary/programs-and-services/statewide-library-card-program)
