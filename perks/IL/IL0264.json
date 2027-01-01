@@ -1,0 +1,654 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free with proof of district residency in person. Ages 5–17 need a parent or responsible adult signature.",
+      "url": "https://www.kanevillelibrary.org/about-us/",
+      "date_read": "2027-01-01",
+      "quote": "Library cards are issued free of charge to district residents. Application must be made in person at the library circulation desk, and require proof of residency. Junior patrons (ages 5 through 17) must have card applications signed by a parent or responsible adult. Out-of-district family cards are available for an annual fee (updated yearly). Replacement cards are supplied for a $2.00 fee."
+    },
+    "non_residents": {
+      "details": "Annual family cards available for a fee.",
+      "url": "https://www.kanevillelibrary.org/about-us/",
+      "date_read": "2027-01-01",
+      "quote": "Application must be made in person at the library circulation desk, and require proof of residency. Junior patrons (ages 5 through 17) must have card applications signed by a parent or responsible adult. Out-of-district family cards are available for an annual fee (updated yearly). Replacement cards are supplied for a $2.00 fee."
+    },
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Immediate walk-in privileges at all SWAN public libraries. Accepted by most Illinois public libraries.",
+      "url": "https://www.kanevillelibrary.org/about-us/",
+      "date_read": "2027-01-01",
+      "quote": "Kaneville Public Library Cards are honored at most public libraries in Illinois, as well as other selected libraries in the area, and have immediate \"walk-in\" privileges at all SWAN public libraries."
+    },
+    "online_signup": {
+      "details": "District residents may register for digital access. In-person residency verification required for physical borrowing.",
+      "url": "https://www.kanevillelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Don't have a library card yet? Kaneville Public Library District residents can now apply for a digital library card online in order to access our online resources. Once you register, you will have full access to our electronic resources, as well as the ability to place up to 5 holds through the online catalog. However, you will not be able to check out any physical items until you visit the library and verify your residency."
+    }
+  },
+  "perks": [
+    {
+      "type": "in_person_services",
+      "name": "Librarian consultations",
+      "details": "Individual help with career resources, technology and library questions.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.kanevillelibrary.org/services/",
+      "date_read": "2027-01-01",
+      "quote": "The library offers many services beyond physical and digital library materials to our community including: Free internet and computer access Copying and Faxing Copies can be made for $0.10/page in black and white or $0.25/page in color. Faxes can be sent for $1.00/page. Test Proctoring (advance notice required) Librarian 1-on-1 Sessions to help you find career resources, uncover tech tips, or walk you through your more in-depth library questions."
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Home delivery",
+      "details": "Home delivery is among the listed services.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.kanevillelibrary.org/services/",
+      "date_read": "2027-01-01",
+      "quote": "The library offers many services beyond physical and digital library materials to our community including: Free internet and computer access Copying and Faxing Copies can be made for $0.10/page in black and white or $0.25/page in color. Faxes can be sent for $1.00/page. Test Proctoring (advance notice required) Librarian 1-on-1 Sessions to help you find career resources, uncover tech tips, or walk you through your more in-depth library questions. Home Delivery"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum Adventure Pass",
+      "details": "Free or discounted admission and other museum discounts at the front desk.",
+      "limits": "Limited supply, first come, first served.",
+      "restrictions": "Kaneville cardholders.",
+      "url": "https://www.kanevillelibrary.org/services/",
+      "date_read": "2027-01-01",
+      "quote": "Kaneville Public Library cardholders are eligible to receive free or discounted admission as well as other discounts to a number of museums in Illinois. Visit us at the front desk to pick up a Museum Pass today. These passes are available on a first come, first served basis as there are a limited number of passes for each museum. For more details, you can look at the Museum Adventure Pass website or ask a staff member."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Explore More Illinois",
+      "details": "Free attraction pass program with admission and shop discounts.",
+      "limits": "unknown",
+      "restrictions": "Age 18 or older with active Kaneville card.",
+      "url": "https://www.kanevillelibrary.org/services/",
+      "date_read": "2027-01-01",
+      "quote": "Explore More Illinois is a cultural and recreational pass program that provides discounts and other offerings from museums, historical societies, performing and visual arts centers, and other attractions from across the state of Illinois and beyond. The program is free for adults 18 years and older who have an active library card from the Kaneville Public Library. The offerings differ by attraction and include free or reduced admission, discounts at attraction shops, and more."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Digital library card",
+      "details": "Electronic resources and online catalog holds.",
+      "limits": "Up to five holds.",
+      "restrictions": "District residents. Verify residency in person before borrowing physical items.",
+      "url": "https://www.kanevillelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Don't have a library card yet? Kaneville Public Library District residents can now apply for a digital library card online in order to access our online resources. Once you register, you will have full access to our electronic resources, as well as the ability to place up to 5 holds through the online catalog. However, you will not be able to check out any physical items until you visit the library and verify your residency."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "The Palace Project",
+      "details": "Borrow ebooks and audiobooks by app or web with a library card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.kanevillelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "You can use your library card to check out both e-books and e-audiobooks with the Palace Project App. You can read/listen by downloading the app on your phone or tablet. Palace is also now available on the web!"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby and OverDrive",
+      "details": "Read or listen to OMNI ebooks and audiobooks online or in Libby.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.kanevillelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "The Kaneville Public Library is now a member of OMNI, bringing you access to more ebooks and audiobooks with your library card through Overdrive and Libby! You can read/listen using your internet browser or download the Libby app on your phone or tablet."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "SWAN interlibrary loan",
+      "details": "Request materials directly through the shared catalog with a personal account and PIN.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.kanevillelibrary.org/library-catalog/",
+      "date_read": "2027-01-01",
+      "quote": "For many requests, patrons can place their own requests for books and other materials directly through the SWAN catalog using their personal accounts and PIN numbers.",
+      "additional_sources": [
+        {
+          "quote": "Interlibrary Loan Services",
+          "url": "https://www.kanevillelibrary.org/library-catalog/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Free computer access for all library users.",
+      "limits": "Time limits may apply.",
+      "restrictions": "Unsupervised children need prior signed parental permission on file.",
+      "url": "https://www.kanevillelibrary.org/about-us/",
+      "date_read": "2027-01-01",
+      "quote": "Computer access at our library is free and is open to all library users. Patrons bringing in their own laptops or other devices can request a FREE wi-fi login password from the circulation desk staff.",
+      "additional_sources": [
+        {
+          "quote": "Parents are encouraged to accompany their children while using the library's computers. For children to have unsupervised computer time in the library, parents must have signed a prior permission form and have it on file at the library. The library reserves the right to impose time limits on computer use (especially during busy times), and revoke a patron's computer privileges for illegal or offensive uses of our library's resources.",
+          "url": "https://www.kanevillelibrary.org/about-us/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Free wireless access. Request the password at circulation.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.kanevillelibrary.org/about-us/",
+      "date_read": "2027-01-01",
+      "quote": "Computer access at our library is free and is open to all library users. Patrons bringing in their own laptops or other devices can request a FREE wi-fi login password from the circulation desk staff."
+    },
+    {
+      "type": "document_services",
+      "name": "Photocopying",
+      "details": "Public copier.",
+      "limits": "$0.10 per black and white page or $0.25 per color page.",
+      "restrictions": "unknown",
+      "url": "https://www.kanevillelibrary.org/about-us/",
+      "date_read": "2027-01-01",
+      "quote": "The library provides a public photocopy machine (copies are $.10 per page for b&w and $.25 for color), and offers a faxing service ($1.00 per page to send or receive documents)."
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "details": "Send and receive faxes.",
+      "limits": "$1 per page.",
+      "restrictions": "unknown",
+      "url": "https://www.kanevillelibrary.org/about-us/",
+      "date_read": "2027-01-01",
+      "quote": "The library provides a public photocopy machine (copies are $.10 per page for b&w and $.25 for color), and offers a faxing service ($1.00 per page to send or receive documents)."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Free borrowing",
+      "details": "Borrow books, magazines and audiobooks without charge.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.kanevillelibrary.org/about-us/",
+      "date_read": "2027-01-01",
+      "quote": "Books, magazines, and audiobooks circulate with no charge."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free borrowing",
+      "details": "No overdue fines on library materials.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.kanevillelibrary.org/about-us/",
+      "date_read": "2027-01-01",
+      "quote": "The library no longer charges overdue fines on library materials."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Test proctoring",
+      "details": "Free proctoring for online or correspondence students at any level.",
+      "limits": "At least one week of notice. Students pay testing material transmission costs.",
+      "restrictions": "unknown",
+      "url": "https://www.kanevillelibrary.org/about-us/",
+      "date_read": "2027-01-01",
+      "quote": "The library provides free test proctoring service for students at any level in online or correspondence programs. This requires a minimum of one week notice. Student is responsible for all fees associated with sending and receiving testing materials."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Biography Reference eBook Collection",
+      "details": "Biographical books across professions.",
+      "limits": "unknown",
+      "restrictions": "Log in with a library card from home or a library computer.",
+      "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+      "date_read": "2027-01-01",
+      "quote": "Biography Reference eBook Collection: A companion to the Biography Reference Source database, this encompasses a rich selection of biographic titles, covering popular and important figures in business, film, history, music, politics, sports and more.",
+      "additional_sources": [
+        {
+          "quote": "Log in with your library card from home or from a library computer.",
+          "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Book Collection Nonfiction",
+      "details": "Nonfiction on core subjects, careers, health and life skills.",
+      "limits": "unknown",
+      "restrictions": "Log in with a library card from home or a library computer.",
+      "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+      "date_read": "2027-01-01",
+      "quote": "Book Collection: Nonfiction: Designed for public libraries, thousands of books cover core subject areas as well as information on careers, health, sports, adventure, technology, life skills and more.",
+      "additional_sources": [
+        {
+          "quote": "Log in with your library card from home or from a library computer.",
+          "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business Source Elite",
+      "details": "Full-text business research.",
+      "limits": "unknown",
+      "restrictions": "Log in with a library card from home or a library computer.",
+      "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+      "date_read": "2027-01-01",
+      "quote": "Business Source Elite: This database provides full-text coverage of top business, management and economics journals and periodicals. These valuable publications cover topics such as accounting, banking, finance, international business, marketing, sales and more.",
+      "additional_sources": [
+        {
+          "quote": "Log in with your library card from home or from a library computer.",
+          "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Business Subscription Collection",
+      "details": "Business ebooks.",
+      "limits": "unknown",
+      "restrictions": "Log in with a library card from home or a library computer.",
+      "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+      "date_read": "2027-01-01",
+      "quote": "eBooks Business Subscription Collection: Equip students and faculty with access to thousands of e-books dedicated to the study of business.",
+      "additional_sources": [
+        {
+          "quote": "Log in with your library card from home or from a library computer.",
+          "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Cricket Media Subscription Collection",
+      "details": "Literacy resources for young readers.",
+      "limits": "unknown",
+      "restrictions": "Log in with a library card from home or a library computer.",
+      "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+      "date_read": "2027-01-01",
+      "quote": "eBooks Cricket Media Subscription Collection: Build strong literacy skills in students from pre-K to 8th grade by offering digital access to award-winning, short-form fiction and nonfiction titles.",
+      "additional_sources": [
+        {
+          "quote": "Log in with your library card from home or from a library computer.",
+          "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Diversity & Ethnic Studies Subscription Collection",
+      "details": "Over 6,000 ebooks on diversity, equity and inclusion.",
+      "limits": "unknown",
+      "restrictions": "Log in with a library card from home or a library computer.",
+      "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+      "date_read": "2027-01-01",
+      "quote": "eBooks Diversity & Ethnic Studies Subscription Collection: This groundbreaking collection includes over 6,000 high-quality e-books on the topic of diversity, equity, and inclusion.",
+      "additional_sources": [
+        {
+          "quote": "Log in with your library card from home or from a library computer.",
+          "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "High School Subscription Collection",
+      "details": "High school ebooks and reference materials.",
+      "limits": "unknown",
+      "restrictions": "Log in with a library card from home or a library computer.",
+      "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+      "date_read": "2027-01-01",
+      "quote": "eBooks High School Subscription Collection: Give students, educators, and administrators on-the-go access to popular e-books. This robust collection includes a selection of classic literary works, important historical documents, and general reference materials.",
+      "additional_sources": [
+        {
+          "quote": "Log in with your library card from home or from a library computer.",
+          "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "K–5 Subscription Collection",
+      "details": "Elementary school ebooks.",
+      "limits": "unknown",
+      "restrictions": "Log in with a library card from home or a library computer.",
+      "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+      "date_read": "2027-01-01",
+      "quote": "eBooks K-5 Subscription Collection: This e-book collection supports a quality learning experience for K-8 students across all subject areas taught in elementary and middle schools.",
+      "additional_sources": [
+        {
+          "quote": "Log in with your library card from home or from a library computer.",
+          "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "6–8 Subscription Collection",
+      "details": "Middle school ebooks.",
+      "limits": "unknown",
+      "restrictions": "Log in with a library card from home or a library computer.",
+      "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+      "date_read": "2027-01-01",
+      "quote": "eBooks 6-8 Subscription Collection: This e-book collection supports a quality learning experience for K-8 students across all subject areas taught in elementary and middle schools.",
+      "additional_sources": [
+        {
+          "quote": "Log in with your library card from home or from a library computer.",
+          "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Public Library Subscription Collection",
+      "details": "Ebooks for adults and young readers.",
+      "limits": "unknown",
+      "restrictions": "Log in with a library card from home or a library computer.",
+      "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+      "date_read": "2027-01-01",
+      "quote": "eBooks Public Library Subscription Collection: Access to high-quality e-books covering a wide range of topics such as self-help, fitness, games, hobbies, and cooking. This general reference e-book collection features titles for both adults and juveniles.",
+      "additional_sources": [
+        {
+          "quote": "Log in with your library card from home or from a library computer.",
+          "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ethnic Diversity Source",
+      "details": "Full-text research on ethnic groups in America.",
+      "limits": "unknown",
+      "restrictions": "Log in with a library card from home or a library computer.",
+      "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+      "date_read": "2027-01-01",
+      "quote": "Ethnic Diversity Source: This full-text database is a dedicated resource covering the culture, traditions, social treatment and lived experiences of different ethnic groups in America.",
+      "additional_sources": [
+        {
+          "quote": "Log in with your library card from home or from a library computer.",
+          "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Source Consumer Edition",
+      "details": "Consumer health information.",
+      "limits": "unknown",
+      "restrictions": "Log in with a library card from home or a library computer.",
+      "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+      "date_read": "2027-01-01",
+      "quote": "Health Source: Consumer Edition: Subjects include fitness, nutrition, diabetes, aging, women's health, children's health, and more. Information comes from magazines, books, Clinical Reference System reports, and pamphlets.",
+      "additional_sources": [
+        {
+          "quote": "Log in with your library card from home or from a library computer.",
+          "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "History Reference eBook Subscription",
+      "details": "World history books from ancient to modern times.",
+      "limits": "unknown",
+      "restrictions": "Log in with a library card from home or a library computer.",
+      "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+      "date_read": "2027-01-01",
+      "quote": "History Reference eBook Subscription: A companion to the History Reference Source database, this contains a rich selection of historical titles, covering global topics from the ancient world through today.",
+      "additional_sources": [
+        {
+          "quote": "Log in with your library card from home or from a library computer.",
+          "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Hobbies & Crafts Source",
+      "details": "Research arts, crafts, games and electronics.",
+      "limits": "unknown",
+      "restrictions": "Log in with a library card from home or a library computer.",
+      "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+      "date_read": "2027-01-01",
+      "quote": "Hobbies & Crafts Source: Subject areas include arts & crafts; games & electronics; models; needlework; outdoors & nature; and scrapbooking & paper craft.",
+      "additional_sources": [
+        {
+          "quote": "Log in with your library card from home or from a library computer.",
+          "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Library Complete",
+      "details": "Practice tests, interactive tutorials and flashcards.",
+      "limits": "unknown",
+      "restrictions": "Log in with a library card from home or a library computer.",
+      "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+      "date_read": "2027-01-01",
+      "quote": "LearningExpress Library Complete: Supports those looking to improve core academic skills, pass a high school equivalency test, prepare for college, explore careers, join the military, study for occupational certification tests, become a U.S. citizen and much more. Contains practice tests, interactive tutorials, e-books, articles, and flashcards.",
+      "additional_sources": [
+        {
+          "quote": "Log in with your library card from home or from a library computer.",
+          "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "LGBTQ+ Source",
+      "details": "Research database for LGBTQ+ studies.",
+      "limits": "unknown",
+      "restrictions": "Log in with a library card from home or a library computer.",
+      "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+      "date_read": "2027-01-01",
+      "quote": "LGBTQ+ Source: LGBTQ+ Source is the definitive database for LGBTQ+ studies. It provides scholarly and popular LGBTQ+ publications in full text, plus historically important primary sources, including monographs, magazines, newspapers, and videos. It also includes a specialized LGBTQ+ thesaurus containing thousands of terms.",
+      "additional_sources": [
+        {
+          "quote": "Log in with your library card from home or from a library computer.",
+          "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Literary Reference Source",
+      "details": "Criticism, reviews and full-text literature.",
+      "limits": "unknown",
+      "restrictions": "Log in with a library card from home or a library computer.",
+      "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+      "date_read": "2027-01-01",
+      "quote": "Literary Reference Source: Full-text literary database covering all genres and time periods. It includes thousands of synopses, critical essays, book reviews, literary journals, and author biographies, plus full-text classic novels, short stories, and poems.",
+      "additional_sources": [
+        {
+          "quote": "Log in with your library card from home or from a library computer.",
+          "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MAS Complete",
+      "details": "High school research materials and images.",
+      "limits": "unknown",
+      "restrictions": "Log in with a library card from home or a library computer.",
+      "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+      "date_read": "2027-01-01",
+      "quote": "MAS Complete: Designed for high school libraries and offers coverage of popular high school magazines and reference books. Wide range of subjects offered including art, history, sports, and music. Over 1,000,000 photos, maps, and flags. Full text magazines include Discover, US News & World Report, Scientific American, and more.",
+      "additional_sources": [
+        {
+          "quote": "Log in with your library card from home or from a library computer.",
+          "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "MAS Reference eBook Subscription",
+      "details": "Reference ebooks on school subjects.",
+      "limits": "unknown",
+      "restrictions": "Log in with a library card from home or a library computer.",
+      "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+      "date_read": "2027-01-01",
+      "quote": "MAS Reference eBook Subscription: This encompasses a rich selection of titles covering a broad range of general reference subjects, including biography, careers, language arts, literature, government, math, science, current events, and social-emotional health.",
+      "additional_sources": [
+        {
+          "quote": "Log in with your library card from home or from a library computer.",
+          "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newspaper Source Plus",
+      "details": "Newspaper and newswire articles.",
+      "limits": "unknown",
+      "restrictions": "Log in with a library card from home or a library computer.",
+      "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+      "date_read": "2027-01-01",
+      "quote": "Newspaper Source Plus: Includes millions of articles from newspapers, newswires, and news magazines. Offers television and radio transcripts and ongoing daily updates from popular news sources. Newspapers include St. Louis Post-Dispatch, The Washington Post, USA Today, and more.",
+      "additional_sources": [
+        {
+          "quote": "Log in with your library card from home or from a library computer.",
+          "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList",
+      "details": "Reading recommendations, discussion guides and reviews.",
+      "limits": "unknown",
+      "restrictions": "Log in with a library card from home or a library computer.",
+      "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+      "date_read": "2027-01-01",
+      "quote": "NoveList: Contains information on over 260,000 fiction and readable nonfiction titles. Features lists of award-winning books, book discussion guides, Read-a-Like recommendations, and complete series information. Also includes reader ratings and reviews. Create your own reading wish list.",
+      "additional_sources": [
+        {
+          "quote": "Log in with your library card from home or from a library computer.",
+          "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList K-8",
+      "details": "Find books by subject, age and awards.",
+      "limits": "unknown",
+      "restrictions": "Log in with a library card from home or a library computer.",
+      "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+      "date_read": "2027-01-01",
+      "quote": "NoveList K-8: Find just the right book by subject, age, awards won, books made into movies, and much more. Read reviews and learn about the author. Create your own reading wish list. Includes tools for teachers such as Lexile levels and Common Core standards.",
+      "additional_sources": [
+        {
+          "quote": "Log in with your library card from home or from a library computer.",
+          "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Points of View Reference Center",
+      "details": "Multiple perspectives on over 500 issues.",
+      "limits": "unknown",
+      "restrictions": "Log in with a library card from home or a library computer.",
+      "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+      "date_read": "2027-01-01",
+      "quote": "Points of View Reference Center: Presents multiple sides of over 500 issues. Helps students assess and develop persuasive arguments and essays, better understand controversial issues, and develop analytical thinking skills.",
+      "additional_sources": [
+        {
+          "quote": "Log in with your library card from home or from a library computer.",
+          "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Science Reference eBook Subscription",
+      "details": "Science reference ebooks.",
+      "limits": "unknown",
+      "restrictions": "Log in with a library card from home or a library computer.",
+      "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+      "date_read": "2027-01-01",
+      "quote": "Science Reference eBook Subscription: This encompasses a rich selection of titles covering science, technology, engineering, and mathematics.",
+      "additional_sources": [
+        {
+          "quote": "Log in with your library card from home or from a library computer.",
+          "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Small Engine Repair Source",
+      "details": "Repair information for lawn mowers, motorcycles and other small engines.",
+      "limits": "unknown",
+      "restrictions": "Log in with a library card from home or a library computer.",
+      "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+      "date_read": "2027-01-01",
+      "quote": "Small Engine Repair Source: Repair guides for small engines and routine maintenance (tune-ups, brake service, etc.). Also includes guides on extensive repairs such as engine and transmission disassembly. Coverage includes lawn mowers, motorcycles, tractors, and snowmobiles. Information on more than 25 years of engine models, with new and updated content added regularly.",
+      "additional_sources": [
+        {
+          "quote": "Log in with your library card from home or from a library computer.",
+          "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.kanevillelibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.kanevillelibrary.org/services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.kanevillelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.kanevillelibrary.org/digital-resources/databases/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.kanevillelibrary.org/library-catalog/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.kanevillelibrary.org/about-us/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    }
+  ]
+}

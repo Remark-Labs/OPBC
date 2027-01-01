@@ -1,0 +1,942 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free three-year card for district residents or property owners from kindergarten age. Photo ID and address proof required. Parent or guardian required under 17.",
+      "url": "https://kewaneelibrary.org/how-do-i/",
+      "date_read": "2027-01-01",
+      "quote": "Any Kewanee Public Library District resident or property owner, Kindergarten age and up is eligible to receive a library card free of charge. Obtaining In order to maintain accurate records and protect our patrons, we require a photo ID with a correct Kewanee address. In lieu of this, a photo ID and separate proof of address, such as a utility bill, is acceptable. A parent or guardian is required for anyone under the age of 17 years. Your card will be good for three years from the time it was issued."
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Borrow within RSA in good standing. Ask outside libraries about adding their barcode.",
+      "url": "https://kewaneelibrary.org/how-do-i/",
+      "date_read": "2027-01-01",
+      "quote": "Your Kewanee Public Library card may be used to check out items at any library within the RSA library consortium as long as it is in good standing. To use your library card outside of RSA, you will need to speak with the lending library to request one of their barcodes be added to your KPLD card."
+    },
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Authorized borrowing",
+      "details": "Borrow on another person’s card with verified permission.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/how-do-i/",
+      "date_read": "2027-01-01",
+      "quote": "You may check out items on another person’s card with their permission. To verify, they must be with you at the time of check out or you must have their card in hand. If picking up items on the behalf of someone else, we do ask that they notify us ahead of time when possible."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Extended loans",
+      "details": "Request vacation or teacher loans.",
+      "limits": "Four weeks for vacation or six weeks for teachers.",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/how-do-i/",
+      "date_read": "2027-01-01",
+      "quote": "Vacation loans and Teacher loans are available upon request. Vacation loans allow for a four-week checkout while Teacher loans checkout for six weeks."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "details": "Most materials allow two renewals.",
+      "limits": "One for new materials, DVDs and Blu-rays. None for hotspots or waitlisted materials.",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/how-do-i/",
+      "date_read": "2027-01-01",
+      "quote": "New materials, DVDs, and Blu-rays may be renewed one (1) time. Hotspots are not eligible for renewal. All other library materials may be renewed two (2) times. No materials may be renewed if there is an existing wait list on the item."
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Hotspots",
+      "details": "Borrow hotspots.",
+      "limits": "Two weeks without renewal.",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/how-do-i/",
+      "date_read": "2027-01-01",
+      "quote": "Hotspots are not eligible for renewal.",
+      "additional_sources": [
+        {
+          "quote": "Loan Periods NEW Books – 7 Days DVDs and Blu-rays – 7 Days Periodicals – 7 Days Reference materials – Do Not Circulate Hotspots – 2 Weeks",
+          "url": "https://kewaneelibrary.org/how-do-i/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Book returns",
+      "details": "Drive-up and north entrance returns.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/how-do-i/",
+      "date_read": "2027-01-01",
+      "quote": "A “Drive-Up” book return may be accessed by turning off of Central Blvd into the alley located behind the library. The library book drop is located at the end of the alley, near the First Street exit. In addition to our “Drive-Up” book return, we also have a book return by the elevator entrance on the north side (First Street) of the building."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free borrowing",
+      "details": "No overdue charges on most returned items.",
+      "limits": "Lost items charged. Library of Things accrues $5 per day without a grace period.",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/how-do-i/",
+      "date_read": "2027-01-01",
+      "quote": "The Kewanee Public Library is a fine-free library. Patrons will not be charged for overdue materials if they are returned to the library. The patron will be responsible for the cost of any items that are not returned. Some exceptions may apply. Materials checked out from our Library of Things do accrue fines at the rate of $5 per day overdue. There is no grace period on any items."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Library of Things",
+      "details": "Borrow items from the collection.",
+      "limits": "$5 per day overdue without a grace period.",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/how-do-i/",
+      "date_read": "2027-01-01",
+      "quote": "Materials checked out from our Library of Things do accrue fines at the rate of $5 per day overdue. There is no grace period on any items."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "RSA Cat holds",
+      "details": "Place shared catalog holds and select a pickup library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/how-do-i/",
+      "date_read": "2027-01-01",
+      "quote": "Your library card not only allows you to access materials in Kewanee Public Library’s collection, but also the materials in libraries affiliated with the Resource Sharing Alliance library consortium. You can look at these collections using the catalog available on our website. When you find the material you are looking for, you can place a hold directly from the online catalog and you will be notified when the item is ready for pick up. To place holds in the RSA Cat, login to the catalog using your library card number (located on the back of your card) and PIN (password).",
+      "additional_sources": [
+        {
+          "quote": "On the Place Hold screen, you may change your pickup library, if desired. To complete your hold, click on the “Place Hold” button. You will see a message if your hold has been successfully placed or a notification if the hold is not allowed. Not all items are eligible for holds; eligibility is determined by the item’s home library.",
+          "url": "https://kewaneelibrary.org/how-do-i/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loans",
+      "details": "Staff search outside RSA.",
+      "limits": "Pick up within seven days. No local fee. Lender charges require prior authorization.",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/how-do-i/",
+      "date_read": "2027-01-01",
+      "quote": "If you are unable to find what you are looking for within our or any RSA library’s catalog, you may ask at the Information Services desk on our lower level and we will be happy to look outside of our system for the material you are interested in. You will be notified if we are unable to locate the item you requested or when it is ready to be picked up. Once we have received your item and notified you that it is ready for pick up, you have seven (7) days to pick up your hold. All holds can be picked up at the Circulation desk on the Main floor. We do not charge any fees associated with borrowing items from other libraries. However, in special circumstances, some libraries may charge to loan items. Should this case arise, we will ask for authorization before completing the request."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Shared ebooks and audiobooks with card and PIN.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Shared by more than 100 Central Illinois libraries, this eBook and Audiobook collection is easy to access with just your KPLD card number and PIN.",
+      "additional_sources": [
+        {
+          "quote": "Libby",
+          "url": "https://kewaneelibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Due to the closing of Baker and Taylor, we have transitioned to the Palace Project app.",
+      "details": "Mobile ebooks and audiobooks with card and PIN.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Available on iOS and Android, this eBook and Audiobook collection is easily accessible with your Library Card number and PIN.",
+      "additional_sources": [
+        {
+          "quote": "Due to the closing of Baker and Taylor, we have transitioned to the Palace Project app.",
+          "url": "https://kewaneelibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Inkie.org Library",
+      "details": "Ebooks, short stories and Illinois history resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "This Illinois resource features statewide content, historical databases, a short story collection all alongside an eBook library.",
+      "additional_sources": [
+        {
+          "quote": "Inkie.org Library",
+          "url": "https://kewaneelibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Tumblebooks",
+      "details": "Ebooks and audiobooks for kindergarten to grade six.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Geared toward children in grades Kindergarten through 6, this collection features eBooks and audiobooks",
+      "additional_sources": [
+        {
+          "quote": "Tumblebooks",
+          "url": "https://kewaneelibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "BibliotecaTumble",
+      "details": "Spanish ebooks and audiobooks for kindergarten to grade six.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Geared toward children in grades Kindergarten through 6, this collection features eBooks and audiobooks in Spanish",
+      "additional_sources": [
+        {
+          "quote": "BibliotecaTumble",
+          "url": "https://kewaneelibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "LOTE4Kids",
+      "details": "Audio-enhanced picture books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "LOTE4Kids has an engaging collection of audio-enhanced picture books in various reading formats, allowing children to enjoy books and learn language through storytelling.",
+      "additional_sources": [
+        {
+          "quote": "LOTE4Kids",
+          "url": "https://kewaneelibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Educate Station",
+      "details": "Free lesson plans and worksheets.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Looking to make education fun? Educate Station offers free lesson plans and worksheets for Pre-K students to 5th grade students all created and curated by a team of experienced and passionate educators from across the United States.",
+      "additional_sources": [
+        {
+          "quote": "Educate Station",
+          "url": "https://kewaneelibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Explore More IL",
+      "details": "Cardholder attraction discounts in Illinois and beyond.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "More than a simple database. It lets you use your library card to get exclusive discounts to attractions throughout the state, and a few outside Illinois.",
+      "additional_sources": [
+        {
+          "quote": "Explore More IL",
+          "url": "https://kewaneelibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "details": "Free ad-free films and TV with a library card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "With Kanopy and your library card, you have a front row seat to 30,000 films without ads - Oscar winners, nominees, and cult classics - along with television and kids programming, all for free!",
+      "additional_sources": [
+        {
+          "quote": "Kanopy",
+          "url": "https://kewaneelibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Freegal Music",
+      "details": "Stream and download music.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Get ready to access over 3 million songs ready to stream or download. Create your own playlist today!",
+      "additional_sources": [
+        {
+          "quote": "Freegal Music",
+          "url": "https://kewaneelibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Beanstack",
+      "details": "Track reading for all ages.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Beanstack is an easy-to-use reading tracker that helps readers of all ages log their reading, discover new books, and participate in fun library challenges. It motivates lifelong reading through goals, badges, and personalized recommendations connected to the library.",
+      "additional_sources": [
+        {
+          "quote": "Beanstack",
+          "url": "https://kewaneelibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Public Library Edition",
+      "details": "Encyclopedia for children through adults.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Gone are the days of the 100 volume encyclopedias, but that information is not lost. This database provides a comprehensive encyclopedia of information provided for kids, young adults, and lifelong learners alike.",
+      "additional_sources": [
+        {
+          "quote": "Britannica Public Library Edition",
+          "url": "https://kewaneelibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Source",
+      "details": "Consumer health information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Subjects include fitness, nutrition, diabetes, aging, women's health, children's health, and more. Information comes from magazines, books, Clinical Reference System reports, and pamphlets.",
+      "additional_sources": [
+        {
+          "quote": "Health Source",
+          "url": "https://kewaneelibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Heritage Quest Online",
+      "details": "Genealogy sources from 60 countries.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "With sources dating as far back as the 1700s and from 60 countries, this is a great place to start your genealogical journey.",
+      "additional_sources": [
+        {
+          "quote": "Heritage Quest Online",
+          "url": "https://kewaneelibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Illinois Driver’s Handbook and Practice Tests",
+      "details": "Illinois driving handbook and practice tests.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Get ready for your DMV test with digital access to the Illinois Driver’s Handbook and a variety of practice tests.",
+      "additional_sources": [
+        {
+          "quote": "Illinois Driver’s Handbook and Practice Tests",
+          "url": "https://kewaneelibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Novelist K-8 Plus",
+      "details": "Find books by age, subject and awards.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Find just the right book by subject, age, awards won, books made into movies, and much more. Read reviews and learn about the author. Create your own reading wish list. Includes tools for teachers such as Lexile levels and Common Core standards.",
+      "additional_sources": [
+        {
+          "quote": "Novelist K-8 Plus",
+          "url": "https://kewaneelibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Novelist Plus",
+      "details": "Book recommendations.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Novelist Plus is a database full of reading recommendations. With everything from expert recommendations to curated lists, Novelist Plus is a great place to find your next book.",
+      "additional_sources": [
+        {
+          "quote": "Novelist Plus",
+          "url": "https://kewaneelibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newspapers.com",
+      "details": "Historical newspaper collections.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Consists of 300+ million pages of historical newspapers from newspapers from around the United States and beyond, with a special focus on well-known, regional and state titles in addition to small local newspapers. The collection includes a broad range of dates, mostly covering the 19th and 20th centuries.",
+      "additional_sources": [
+        {
+          "quote": "Newspapers.com",
+          "url": "https://kewaneelibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Hoopla ebooks and audiobooks",
+      "details": "Borrow digital books and audiobooks without waiting.",
+      "limits": "unknown",
+      "restrictions": "KPLD card and PIN.",
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Offering more than one million eBooks, Audiobooks, music, TV shows, and movies all available to stream or download immediately. No holds list or wait. Access with your KPLD card number and PIN.",
+      "additional_sources": [
+        {
+          "quote": "Hoopla",
+          "url": "https://kewaneelibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla streaming",
+      "details": "Stream or download music, movies and TV without waiting.",
+      "limits": "unknown",
+      "restrictions": "KPLD card and PIN.",
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Offering more than one million eBooks, Audiobooks, music, TV shows, and movies all available to stream or download immediately. No holds list or wait. Access with your KPLD card number and PIN.",
+      "additional_sources": [
+        {
+          "quote": "Hoopla",
+          "url": "https://kewaneelibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "ABC Mouse",
+      "details": "Reading, math and science for ages two through eight.",
+      "limits": "unknown",
+      "restrictions": "In-library use only.",
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "This online learning software is appropriate for children ages 2 – 8. It leads them to explore reading, math, science, and more! Please note: This database is only accessible on your device while in the library or using a library computer.",
+      "additional_sources": [
+        {
+          "quote": "ABC Mouse",
+          "url": "https://kewaneelibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry",
+      "details": "Family history research.",
+      "limits": "unknown",
+      "restrictions": "In-library use only.",
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Research your family history using billions of genealogy records from the United States and beyond. Only accessible via the library’s public computers or on your own device at the library.",
+      "additional_sources": [
+        {
+          "quote": "Ancestry",
+          "url": "https://kewaneelibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "AltHealthWatch",
+      "details": "Complementary and holistic health research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Provides information on complementary, holistic, and integrated approaches to healthcare and wellness. Sources include journals (some peer-reviewed) and reports.",
+      "additional_sources": [
+        {
+          "quote": "AltHealthWatch",
+          "url": "https://kewaneelibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Hobbies & Craft Source",
+      "details": "Hobby and craft research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Subject areas include arts & crafts; games & electronics; models; needlework; outdoors & nature; and scrapbooking & paper craft.",
+      "additional_sources": [
+        {
+          "quote": "Hobbies & Craft Source",
+          "url": "https://kewaneelibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Library",
+      "details": "Academic skills and exam preparation.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Supports those looking to improve core academic skills, pass a high school equivalency test, prepare for college, explore careers, join the military, study for occupational certification tests, become a U.S. citizen and much more.",
+      "additional_sources": [
+        {
+          "quote": "LearningExpress Library",
+          "url": "https://kewaneelibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "MasterFILE Complete",
+      "details": "Full-text magazines and reference materials.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Broad collection of popular full-text magazines and reference books. Magazines include People, Better Homes and Gardens, TIME, and Newsweek. Covers subjects including business, health, education, fitness, sports and leisure, personal finance, general science, multicultural issues, DIY, and fashion.",
+      "additional_sources": [
+        {
+          "quote": "MasterFILE Complete",
+          "url": "https://kewaneelibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newspaper Source Plus",
+      "details": "Newspapers and broadcast transcripts.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Includes millions of articles from newspapers, newswires, and news magazines. Offers television and radio transcripts and ongoing daily updates from popular news sources. Newspapers include St. Louis Post-Dispatch, The Washington Post, USA Today, and more.",
+      "additional_sources": [
+        {
+          "quote": "Newspaper Source Plus",
+          "url": "https://kewaneelibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "details": "Free. Send or receive faxes. Give advance notice for incoming faxes.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/in-house-services/",
+      "date_read": "2027-01-01",
+      "quote": "Patrons may stop by the Circulation Desk on the main floor to send or receive faxes. If you plan to receive a fax, we do ask that you notify us beforehand, so that we know to set it aside for you.",
+      "additional_sources": [
+        {
+          "quote": "The Kewanee Public Library offers a variety of in-house services. All of our services are free of cost, though donations are always appreciated.",
+          "url": "https://kewaneelibrary.org/in-house-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Lamination",
+      "details": "Free. Drop off materials at circulation.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/in-house-services/",
+      "date_read": "2027-01-01",
+      "quote": "The library offers a drop-off laminating service. Bring your materials to be laminated to the Circulation Desk on the main floor. Library staff will call you when your items are ready to be picked up.",
+      "additional_sources": [
+        {
+          "quote": "The Kewanee Public Library offers a variety of in-house services. All of our services are free of cost, though donations are always appreciated.",
+          "url": "https://kewaneelibrary.org/in-house-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Copying",
+      "details": "Free. Self-service monochrome copies or staff-assisted color copies.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/in-house-services/",
+      "date_read": "2027-01-01",
+      "quote": "There are self-service, black and white copy machines located on the main floor and the lower level of the library. If you need a color copy, please ask at the Circulation desk on the main floor for assistance.",
+      "additional_sources": [
+        {
+          "quote": "The Kewanee Public Library offers a variety of in-house services. All of our services are free of cost, though donations are always appreciated.",
+          "url": "https://kewaneelibrary.org/in-house-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Disc cleaning",
+      "details": "Free. Cleaning for scratched DVDs, CDs and game discs without a guarantee.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/in-house-services/",
+      "date_read": "2027-01-01",
+      "quote": "The library offers a disc cleaning service. If you have DVDs, CDs, or video games discs that have scratches on them we can run them through our cleaning machine. We cannot guarantee that the item will work after cleaning but do have a good success rate with our own materials.",
+      "additional_sources": [
+        {
+          "quote": "The Kewanee Public Library offers a variety of in-house services. All of our services are free of cost, though donations are always appreciated.",
+          "url": "https://kewaneelibrary.org/in-house-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Free. Color and monochrome printing from public computers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/in-house-services/",
+      "date_read": "2027-01-01",
+      "quote": "Each public computer in the library is connected to our printers and allows access to both black and white printing and color printing.",
+      "additional_sources": [
+        {
+          "quote": "The Kewanee Public Library offers a variety of in-house services. All of our services are free of cost, though donations are always appreciated.",
+          "url": "https://kewaneelibrary.org/in-house-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Wireless printing",
+      "details": "Free. Print from a personal device.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/in-house-services/",
+      "date_read": "2027-01-01",
+      "quote": "If you need to print from your own device, a wireless printer is located on the main floor across from the Circulation Desk.",
+      "additional_sources": [
+        {
+          "quote": "The Kewanee Public Library offers a variety of in-house services. All of our services are free of cost, though donations are always appreciated.",
+          "url": "https://kewaneelibrary.org/in-house-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Free. Scanner in the adult computer lab.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/in-house-services/",
+      "date_read": "2027-01-01",
+      "quote": "The Adult Computer Lab also offers use of a scanner; if you would like to scan documents, ask at the service desk on the lower level for assistance.",
+      "additional_sources": [
+        {
+          "quote": "The Kewanee Public Library offers a variety of in-house services. All of our services are free of cost, though donations are always appreciated.",
+          "url": "https://kewaneelibrary.org/in-house-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Notary",
+      "details": "Free notarization. Call ahead.",
+      "limits": "unknown",
+      "restrictions": "Bring completed unsigned document, required witnesses and current government photo ID with signature. Excludes real estate closings. Direct communication required.",
+      "url": "https://kewaneelibrary.org/in-house-services/",
+      "date_read": "2027-01-01",
+      "quote": "We have several staff members throughout the building that are registered notaries and offer our services free of charge. While we do have several Notary Publics on staff, we ask that you call ahead of time to make sure that a notary is in the building and available to notarize. Anyone requesting notarization must provide the completed, but unsigned document to be notarized, a witness or witnesses if required by the document, as well as a valid, unexpired state, federal, or government ID that features their signature and photo. As deeds, mortgages or other real estate closing documents can require technical or legal knowledge beyond the scope of our knowledge, we cannot notarize those items, nor can we provide any legal or professional advice in regards to documents being notarized. Illinois law requires that the notary and person requesting notarization be able to communicate directly with each other, and we are, therefore, unable to notarize documents in languages which we are not fluent."
+    },
+    {
+      "type": "other",
+      "name": "Books for Babies",
+      "details": "Free book with a commemorative bookplate.",
+      "limits": "unknown",
+      "restrictions": "Child born within the last year in a household served by Kewanee or Neponset.",
+      "url": "https://kewaneelibrary.org/in-house-services/",
+      "date_read": "2027-01-01",
+      "quote": "If you or someone you know lives in the areas served by the Kewanee Public Library District and the Neponset Public Library and has had a child within the last year, the baby is eligible to get a free book with a commemorative book plate featuring their name and birthdate!",
+      "additional_sources": [
+        {
+          "quote": "Books for Babies",
+          "url": "https://kewaneelibrary.org/in-house-services/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "To get started, fill out the form at either library and return it to your home library.",
+          "url": "https://kewaneelibrary.org/in-house-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Shoutbomb",
+      "details": "Text alerts for holds, due dates and overdue materials, plus renewals.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/in-house-services/",
+      "date_read": "2027-01-01",
+      "quote": "Shoutbomb registration gives you access to text notifications about holds to pick up, items that are due soon, and overdue items. Once you’ve signed up for the service, item renewal will be right at your fingertips."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Test proctoring",
+      "details": "Free written or online exam supervision during library hours.",
+      "limits": "unknown",
+      "restrictions": "Arrange with director before exams are sent.",
+      "url": "https://kewaneelibrary.org/in-house-services/",
+      "date_read": "2027-01-01",
+      "quote": "As part of our commitment to life-long learning, the Kewanee Public Library provides free test proctoring for written or online exams during regular library hours. Procedure All proctoring must be pre-arranged with the Library Director before having an examination sent to us by the testing institution. We require the student’s name, contact information, and the name of the testing institution at the time that arrangements are being made."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Automatically Yours",
+      "details": "Automatic holds for new titles by selected authors.",
+      "limits": "First come, first served.",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/in-house-services/",
+      "date_read": "2027-01-01",
+      "quote": "Interested in getting the latest titles from your favorite authors as they come out? Sign-up for our Automatically Yours program. Once you’ve signed up and returned the author selection form to the Circulation desk on the Main floor, we will automatically place you on a holds list for new books by the authors you have selected. The Automatically Yours program is on a first-come, first-served basis, so we cannot guarantee how close to the top of the holds list that you will be."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Voter registration assistance",
+      "details": "Trained deputy registrars assist with voter registration.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/in-house-services/",
+      "date_read": "2027-01-01",
+      "quote": "We have library staff trained as “Deputy Registrars,” who are authorized by Henry County to assist you in registering to vote. We do ask that you call ahead when possible to ensure that a Deputy Registrar is here to help you.",
+      "additional_sources": [
+        {
+          "quote": "Requirements be a US citizen, be at least 17 years of age on or before the date of the Primary Election and turn 18 on or before the date of a General or Consolidated Election Day, reside in the precinct in which you are registering for at least 30 days before Election Day. Documents Needed the state of Illinois does require that you provide two forms of identification, one of which must show your current address. Time Frame Registration is open year-round with two exceptions: You cannot register to vote during the 28-day period just prior to an election. You cannot register to vote during the 2-day period directly following an election. While the state of Illinois does allow “Grace Period” registrations up to an election day, those must be completed at the Henry County Courthouse as you will vote immediately after registering.",
+          "url": "https://kewaneelibrary.org/in-house-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Guest network available on all floors.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/public-computers-and-wifi/",
+      "date_read": "2027-01-01",
+      "quote": "If you prefer to use your own device, our KPLD_Guest network is open and available on all floors."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Request an extension when no one is waiting.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/public-computers-and-wifi/",
+      "date_read": "2027-01-01",
+      "quote": "After your time is up, if no one is waiting, users may request an extension at the service desk.",
+      "additional_sources": [
+        {
+          "quote": "Public Computers",
+          "url": "https://kewaneelibrary.org/public-computers-and-wifi/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note that library staff can only provide limited computer assistance. For privacy and security, library staff cannot complete forms and/or applications for patrons.",
+          "url": "https://kewaneelibrary.org/public-computers-and-wifi/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study room",
+      "details": "Reserve at circulation.",
+      "limits": "Seats one to four.",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/study-room-and-community-room/",
+      "date_read": "2027-01-01",
+      "quote": "Both our Study Room and Community Room are available to be reserved if not in use. Quiet Study Room The study room seats one to four people comfortably. Please stop by the Circulation desk to reserve the room."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Community room",
+      "details": "Reserve space for a large group at circulation.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/study-room-and-community-room/",
+      "date_read": "2027-01-01",
+      "quote": "Both our Study Room and Community Room are available to be reserved if not in use.",
+      "additional_sources": [
+        {
+          "quote": "Community Room This room can accommodate a large group. Please stop by the Circulation desk to reserve the room.",
+          "url": "https://kewaneelibrary.org/study-room-and-community-room/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Patron Assistance",
+      "details": "A representative can check out items with your card.",
+      "limits": "Notify library in advance.",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/homebound-services/",
+      "date_read": "2027-01-01",
+      "quote": "With our patron assistance service, you are able to send a representative to the library with your card to check out items on your behalf. We simply ask that you let us know ahead of time that someone will be picking items up for you.",
+      "additional_sources": [
+        {
+          "quote": "These services are for those that are homebound for a short time (Patron Assistance) or long term (Outreach) and for those who are blind or print disabled (see bottom of page).",
+          "url": "https://kewaneelibrary.org/homebound-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Outreach",
+      "details": "Free scheduled home delivery.",
+      "limits": "Up to 25 items.",
+      "restrictions": "Homebound district residents.",
+      "url": "https://kewaneelibrary.org/homebound-services/",
+      "date_read": "2027-01-01",
+      "quote": "Our Outreach, home delivery program, is a program that delivers library materials directly to the door of anyone who lives within the library district and finds themselves confined to their home. There are no fees involved in joining this program. Once you’ve signed up, materials will be delivered to your door on a preset schedule. Any items that the library circulates can be checked out and delivered. While there is a limit of 25 items at a time, we do recommend that you request no more than ten, depending on your own needs. Once everything is set to go, library staff will deliver on your scheduled day, calling ahead of time to let you know we are on our way. Sign up is easy. If you know your library card is current, simply call the library and let us know you’d like to start home delivery. If you don’t have a current library card, no need to worry. If you’re able, you can stop in during open hours, and we can issue you one in less than five minutes. If you aren’t able to make it in, give us a call and we can come to you to gather the needed information. In your first delivery, we will include a form that will let us know what you prefer to have delivered and if you’d like us to pick them for you or if you’d like to choose items yourself. For more information, or if you have any questions, we’re only a phone call away at 309-852-4505. If you are not technically eligible for our outreach services, or your need is temporary, look into our Patron Assistance service."
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Talking Book and Braille Service",
+      "details": "Audio and braille materials by mail or download.",
+      "limits": "unknown",
+      "restrictions": "Enrolled Illinois residents unable to read standard print due to temporary or permanent physical or visual disability.",
+      "url": "https://kewaneelibrary.org/homebound-services/",
+      "date_read": "2027-01-01",
+      "quote": "In addition to our Homebound Delivery, the Illinois State Library works together with the National Library Service for the Blind and Print Disabled and circulates books to all residents enrolled in the Talking Book and Braille Service to provide audio and braille library service via mail or digital download to any Illinois resident who is unable to read standard print material due to a permanent or temporary visual or physical disability. For more details on this service, you can head to www.ilbph.org."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Henry County Genealogical Society",
+      "details": "Research family history in the lower-level collection.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/local-history-resources/",
+      "date_read": "2027-01-01",
+      "quote": "The Henry County Genealogical Society houses its collection at the Kewanee Public Library on the lower level. Visitors are welcome to research family history using this collection."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Historic Kewanee microfilm",
+      "details": "Reader and printer for local newspapers and census records.",
+      "limits": "Newspaper coverage from 1857 to 2010 has gaps.",
+      "restrictions": "unknown",
+      "url": "https://kewaneelibrary.org/local-history-resources/",
+      "date_read": "2027-01-01",
+      "quote": "The library also offers the use of a microfilm reader/printer to look up information in old newspapers. The Henry County Genealogical Society has made various 1857-2010 Kewanee newspapers available on microfilm for research. This is not an all inclusive collection as some issues may be missing. There are also some census records available for Henry County and other surrounding counties."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://kewaneelibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://kewaneelibrary.org/how-do-i/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://kewaneelibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://kewaneelibrary.org/in-house-services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://kewaneelibrary.org/public-computers-and-wifi/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://kewaneelibrary.org/study-room-and-community-room/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://kewaneelibrary.org/homebound-services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://kewaneelibrary.org/local-history-resources/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
