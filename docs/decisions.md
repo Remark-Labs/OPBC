@@ -278,6 +278,15 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-01 · Worker 5 · Batch 3
+
+- AR0044. The Bella Vista robots redirect points to a path disallowed by the hosting provider. Stopped before opening that path. AR0081. County and state listings both identify the same host. Two failed connections prevented access before any HTTP response.
+- AR0079 lists card prices in a table. Only the annual payment requirement appears in a sentence, so the amount remains unknown. The e-resources page names vendors without describing cardholder access to them.
+- AR0062 links two county libraries with separate policies. Kept county-specific limits and charges separate.
+- GA0010 expressly grants free eligibility to property owners but also mentions them in the $35 nonresident fee sentence. Kept the explicit eligibility and quoted the fee separately without assuming property owners must pay.
+- GA0002, GA0004–GA0006, GA0012, GA0015, GA0016 and GA0019–GA0021 redirect robots files to webgen1files1.revize.com. Its wildcard rule blocks the redirected paths. No library content was read. For Georgia directory matches I cross-checked [GaNCH](https://ganch.auctr.edu/state) branch addresses with [Georgia public library systems](https://publiclibraries.com/state/georgia/).
+- GA0022 gives inconsistent words and numerals for Kill-A-Watt renewals. Recorded the 14-day checkout period and left the renewal count unspecified.
+
 ## 2027-01-01 · Worker 5 · Batch 2
 
 - AR0028 serves Miller County in Arkansas from a Texas address. The official hosted catalog permitted the path but returned HTTP 403 on its homepage. Stopped and left the record pending without treating the denial as an outage.
