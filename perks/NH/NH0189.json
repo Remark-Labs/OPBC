@@ -1,0 +1,667 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Epsom Library cards are free to Epsom residents.",
+      "quote": "Epsom Library cards are free to Epsom residents.",
+      "url": "https://epsomlibrary.com/borrow-and-download/",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Non-resident cards are valid for 12 months from application.",
+      "quote": "Non-resident cards are valid for 12 months from application.",
+      "url": "https://epsomlibrary.com/policies-and-procedure/",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": {
+      "details": "Annual fees are $65 family, $40 individual, $25 senior over 60, $15 child under 18.",
+      "quote": "Nonresident fees are as follows:\nFamily card: $65 Individual card: $40 Senior (over 60): $25 Child (under 18): $15\nCards are valid for one year.",
+      "url": "https://epsomlibrary.com/borrow-and-download/",
+      "date_read": "2027-01-01"
+    },
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "In-person application required.",
+      "quote": "To obtain your card you must come to the library to fill out your card information.",
+      "url": "https://epsomlibrary.com/borrow-and-download/",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Remote holds and renewals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The card catalog is a way for patrons to reserve and renew library materials from home.",
+      "quote": "The card catalog is a way for patrons to reserve and renew library materials from home.",
+      "url": "https://epsomlibrary.com/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Book loans",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "All books may be checked out for a period of 3 weeks.",
+      "quote": "All books may be checked out for a period of 3 weeks.",
+      "url": "https://epsomlibrary.com/library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Our library provides free internet access within the building and from the parking lot.",
+      "quote": "Our library provides free internet access within the building and from the parking lot.",
+      "url": "https://epsomlibrary.com/library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You do not need to be a cardholder to use our WiFi.",
+          "url": "https://epsomlibrary.com/library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Our library has 3 community desktop computers and one laptop for the public to use.",
+      "quote": "Our library has 3 community desktop computers and one laptop for the public to use.",
+      "url": "https://epsomlibrary.com/library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The laptop must remain inside the library, but can be brought into different areas of the library.",
+          "url": "https://epsomlibrary.com/library/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "To use these computers, please check in with the library staff.",
+          "url": "https://epsomlibrary.com/library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Movie loans",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "All movies can be checked out for a period of 7 days.",
+      "quote": "All movies can be checked out for a period of 7 days.",
+      "url": "https://epsomlibrary.com/library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Our library has a growing collection of CDs & DVDs for audiences of all ages.",
+          "url": "https://epsomlibrary.com/library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Magazine loans",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Our library has subscriptions to approximately 40 different magazines which circulate for a period of 7 days.",
+      "quote": "Our library has subscriptions to approximately 40 different magazines which circulate for a period of 7 days.",
+      "url": "https://epsomlibrary.com/library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Back issues of magazines are kept for approximately one year.",
+          "url": "https://epsomlibrary.com/library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Audiobook loans",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Our library has a growing collection of audiobooks and has access to many other items through the NH State Library’s Interlibrary Loan system.",
+      "quote": "Our library has a growing collection of audiobooks and has access to many other items through the NH State Library’s Interlibrary Loan system.",
+      "url": "https://epsomlibrary.com/library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "These materials may be checked out for a period of 3 weeks.",
+          "url": "https://epsomlibrary.com/library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Large print books",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Our library has a growing collection of large print books and has access to many other items through the NH State Library’s Interlibrary Loan system.",
+      "quote": "Our library has a growing collection of large print books and has access to many other items through the NH State Library’s Interlibrary Loan system.",
+      "url": "https://epsomlibrary.com/library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "All books may be checked out for a period of 3 weeks.",
+          "url": "https://epsomlibrary.com/library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Our library has access to printing with the use of the public computers.",
+      "quote": "Our library has access to printing with the use of the public computers.",
+      "url": "https://epsomlibrary.com/library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "When printing; the first 5 pages are free, additional pages cost 15 cents per page b/w and 30 cents for color.",
+          "url": "https://epsomlibrary.com/library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Our Library participates in the Interlibrary Loan system run by the NH State Library.",
+      "quote": "Our Library participates in the Interlibrary Loan system run by the NH State Library.",
+      "url": "https://epsomlibrary.com/library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Through this system our library has access to retrieving almost any material that our patrons may desire.",
+          "url": "https://epsomlibrary.com/library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Local art display space",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Our library provides a place for local artists to display and/or sell their artwork.",
+      "quote": "Our library provides a place for local artists to display and/or sell their artwork.",
+      "url": "https://epsomlibrary.com/library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Coffee and tea",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Our library provides a Keurig for public use.",
+      "quote": "Our library provides a Keurig for public use.",
+      "url": "https://epsomlibrary.com/library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Coffee and tea are provided.",
+          "url": "https://epsomlibrary.com/library/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Pay what you wish, or not at all.",
+          "url": "https://epsomlibrary.com/library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Notary service",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Notary services are available free of charge.",
+      "quote": "Notary services are available free of charge.",
+      "url": "https://epsomlibrary.com/library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Please call ahead to verify availability.",
+          "url": "https://epsomlibrary.com/library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Cameras",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Through this program you can take out a large variety of objects from cameras to canopy tents to cotton candy machines for free.",
+      "quote": "Through this program you can take out a large variety of objects from cameras to canopy tents to cotton candy machines for free.",
+      "url": "https://epsomlibrary.com/library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "We offer a “Library of Things” of over 15 items.",
+          "url": "https://epsomlibrary.com/library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Canopy tents",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Through this program you can take out a large variety of objects from cameras to canopy tents to cotton candy machines for free.",
+      "quote": "Through this program you can take out a large variety of objects from cameras to canopy tents to cotton candy machines for free.",
+      "url": "https://epsomlibrary.com/library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "We offer a “Library of Things” of over 15 items.",
+          "url": "https://epsomlibrary.com/library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Cotton candy machines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Through this program you can take out a large variety of objects from cameras to canopy tents to cotton candy machines for free.",
+      "quote": "Through this program you can take out a large variety of objects from cameras to canopy tents to cotton candy machines for free.",
+      "url": "https://epsomlibrary.com/library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "We offer a “Library of Things” of over 15 items.",
+          "url": "https://epsomlibrary.com/library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Children’s Museum of New Hampshire",
+      "limits": "unknown",
+      "restrictions": "In person, first come, first served.",
+      "details": "Pass available February, March, April; June, July, and August.",
+      "quote": "The library offers passes to parks and museums courtesy of the Friends of the Library.",
+      "url": "https://epsomlibrary.com/passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Library patrons must visit the library in person to obtain these passes, which are distributed on a first-come, first-served basis.",
+          "url": "https://epsomlibrary.com/passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Pass available February, March, April; June, July, and August.",
+          "url": "https://epsomlibrary.com/passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Pass provided 50% off cost of admission for 4 people.",
+          "url": "https://epsomlibrary.com/passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "park_passes",
+      "name": "New Hampshire State Parks",
+      "limits": "unknown",
+      "restrictions": "In person, first come, first served.",
+      "details": "Each pass is valid for the date listed on the pass.",
+      "quote": "The library offers passes to parks and museums courtesy of the Friends of the Library.",
+      "url": "https://epsomlibrary.com/passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Library patrons must visit the library in person to obtain these passes, which are distributed on a first-come, first-served basis.",
+          "url": "https://epsomlibrary.com/passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Each pass is valid for the date listed on the pass.",
+          "url": "https://epsomlibrary.com/passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The pass grants admission for two adults and four children to any day-use park at no additional charge.",
+          "url": "https://epsomlibrary.com/passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Strawberry Banke Museum",
+      "limits": "unknown",
+      "restrictions": "In person, first come, first served.",
+      "details": "2 family passes are available; each pass admits 2 adults and up to 4 dependents under 17.",
+      "quote": "The library offers passes to parks and museums courtesy of the Friends of the Library.",
+      "url": "https://epsomlibrary.com/passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Library patrons must visit the library in person to obtain these passes, which are distributed on a first-come, first-served basis.",
+          "url": "https://epsomlibrary.com/passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "2 family passes are available; each pass admits 2 adults and up to 4 dependents under 17.",
+          "url": "https://epsomlibrary.com/passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "McAuliffe-Shepard Discovery Center",
+      "limits": "unknown",
+      "restrictions": "In person, first come, first served.",
+      "details": "2 family passes available; each pass admits up to 4 people.",
+      "quote": "The library offers passes to parks and museums courtesy of the Friends of the Library.",
+      "url": "https://epsomlibrary.com/passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Library patrons must visit the library in person to obtain these passes, which are distributed on a first-come, first-served basis.",
+          "url": "https://epsomlibrary.com/passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "2 family passes available; each pass admits up to 4 people.",
+          "url": "https://epsomlibrary.com/passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Bedrock Gardens",
+      "limits": "unknown",
+      "restrictions": "In person, first come, first served.",
+      "details": "Good for admission to Bedrock Gardens, but not special events.",
+      "quote": "The library offers passes to parks and museums courtesy of the Friends of the Library.",
+      "url": "https://epsomlibrary.com/passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Library patrons must visit the library in person to obtain these passes, which are distributed on a first-come, first-served basis.",
+          "url": "https://epsomlibrary.com/passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Good for admission to Bedrock Gardens, but not special events.",
+          "url": "https://epsomlibrary.com/passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Includes 2 adults, and children and grandchildren.",
+          "url": "https://epsomlibrary.com/passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Currier Museum of Art",
+      "limits": "unknown",
+      "restrictions": "In person, first come, first served.",
+      "details": "Good for 50%-off general admission for two adults.",
+      "quote": "The library offers passes to parks and museums courtesy of the Friends of the Library.",
+      "url": "https://epsomlibrary.com/passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Library patrons must visit the library in person to obtain these passes, which are distributed on a first-come, first-served basis.",
+          "url": "https://epsomlibrary.com/passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Good for 50%-off general admission for two adults.",
+          "url": "https://epsomlibrary.com/passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "All children are admitted free with accompanying adults.",
+          "url": "https://epsomlibrary.com/passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "New Hampshire Historical Society",
+      "limits": "unknown",
+      "restrictions": "In person, first come, first served.",
+      "details": "Two passes admitting four visitors each.",
+      "quote": "The library offers passes to parks and museums courtesy of the Friends of the Library.",
+      "url": "https://epsomlibrary.com/passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Library patrons must visit the library in person to obtain these passes, which are distributed on a first-come, first-served basis.",
+          "url": "https://epsomlibrary.com/passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Two passes admitting four visitors each.",
+          "url": "https://epsomlibrary.com/passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Aviation Museum of New Hampshire",
+      "limits": "unknown",
+      "restrictions": "In person, first come, first served.",
+      "details": "Pass good for four people at one time.",
+      "quote": "The library offers passes to parks and museums courtesy of the Friends of the Library.",
+      "url": "https://epsomlibrary.com/passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Library patrons must visit the library in person to obtain these passes, which are distributed on a first-come, first-served basis.",
+          "url": "https://epsomlibrary.com/passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Pass good for four people at one time.",
+          "url": "https://epsomlibrary.com/passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Seacoast Science Center",
+      "limits": "unknown",
+      "restrictions": "In person, first come, first served.",
+      "details": "Two passes per day for a 50% discount on admission for up to six guests each.",
+      "quote": "The library offers passes to parks and museums courtesy of the Friends of the Library.",
+      "url": "https://epsomlibrary.com/passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Library patrons must visit the library in person to obtain these passes, which are distributed on a first-come, first-served basis.",
+          "url": "https://epsomlibrary.com/passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Two passes per day for a 50% discount on admission for up to six guests each.",
+          "url": "https://epsomlibrary.com/passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Library Membership does not include the required Odiorne Point State Park admission fee.",
+          "url": "https://epsomlibrary.com/passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Mt. Kearsarge Indian Museum",
+      "limits": "unknown",
+      "restrictions": "In person, first come, first served.",
+      "details": "3 guest passes to be reused throughout the year (good for basic museum admission only).",
+      "quote": "The library offers passes to parks and museums courtesy of the Friends of the Library.",
+      "url": "https://epsomlibrary.com/passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Library patrons must visit the library in person to obtain these passes, which are distributed on a first-come, first-served basis.",
+          "url": "https://epsomlibrary.com/passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "3 guest passes to be reused throughout the year (good for basic museum admission only).",
+          "url": "https://epsomlibrary.com/passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Each guest pass will admit 2 people.",
+          "url": "https://epsomlibrary.com/passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry",
+      "limits": "unknown",
+      "restrictions": "In library only.",
+      "details": "The library has an account with Ancestry that is available to our patrons.",
+      "quote": "The library has an account with Ancestry that is available to our patrons.",
+      "url": "https://epsomlibrary.com/available-online-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "This is one site, however, that can only be used in the library.",
+          "url": "https://epsomlibrary.com/available-online-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "This program will allow you to download audiobooks and eBooks onto your devices.",
+      "quote": "This program will allow you to download audiobooks and eBooks onto your devices.",
+      "url": "https://epsomlibrary.com/borrow-and-download/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "In order to sign in, download the Libby app onto your device.",
+          "url": "https://epsomlibrary.com/available-online-resources/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Select NH State Library and then select “Epsom Public Library” as the library name.",
+          "url": "https://epsomlibrary.com/available-online-resources/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "When you become a library patron you are automatically signed up.",
+          "url": "https://epsomlibrary.com/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting room",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The meeting room is available for local, non-profit organizations (not available for commercial or private use).",
+      "quote": "The meeting room is available for local, non-profit organizations (not available for commercial or private use).",
+      "url": "https://epsomlibrary.com/epsom-public-library-conference-room/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Scheduling of all programs and meetings requires the approval of the Library Director or designated staff person.",
+          "url": "https://epsomlibrary.com/epsom-public-library-conference-room/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Non-profit groups can reserve the meeting room after completing the Application for Room Use and the Release of Waiver of Liability and Indemnity Agreement (see Appendix E).",
+          "url": "https://epsomlibrary.com/epsom-public-library-conference-room/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "No admission fee may be charged – all activities in the room must be open to the public.",
+          "url": "https://epsomlibrary.com/epsom-public-library-conference-room/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Youth groups must have an adult sponsor and at least one adult in attendance for every fifteen young people.",
+          "url": "https://epsomlibrary.com/epsom-public-library-conference-room/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Fire code regulations limit the number of persons in the meeting room to 60 for banquet style and 132 for assembly style set-up.",
+          "url": "https://epsomlibrary.com/epsom-public-library-conference-room/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://epsomlibrary.com/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://epsomlibrary.com/library/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://epsomlibrary.com/passes/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://epsomlibrary.com/available-online-resources/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://epsomlibrary.com/borrow-and-download/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://epsomlibrary.com/epsom-public-library-conference-room/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://epsomlibrary.com/policies-and-procedure/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://epsomlibrary.com/resources/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}
