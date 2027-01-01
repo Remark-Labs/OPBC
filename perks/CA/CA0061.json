@@ -1,0 +1,431 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Submit the application at a library desk with valid ID.",
+      "url": "https://www.longbeach.gov/library/borrow/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "quote": "Fill out a library card application, then take it to the front desk at any Long Beach Public Library with a valid ID."
+    },
+    "non_residents": {
+      "details": "US teens aged 13–19 outside Los Angeles County can apply for the Books Unbanned eCard.",
+      "url": "https://www.longbeach.gov/library/borrow/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "quote": "Teens and young adults ages 13 to 19, living in the U.S. outside of Los Angeles County, can sign up for Long Beach Public Library's Books Unbanned eCard."
+    },
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Digital Resources Only eCard for Los Angeles County residents.",
+      "url": "https://www.longbeach.gov/library/borrow/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "quote": "Register online for a Digital Resources Only eCard."
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Full Access borrowing",
+      "details": "Borrow books, movies and music.",
+      "limits": "50 items at a time.",
+      "restrictions": "Full Access card.",
+      "url": "https://www.longbeach.gov/library/borrow/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "quote": "Check out up to a total of 50 items at a time."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Limited Use borrowing",
+      "details": "Borrow without proof of address.",
+      "limits": "15 items at a time.",
+      "restrictions": "Limited Use card.",
+      "url": "https://www.longbeach.gov/library/borrow/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "quote": "Check out up to a total of 15 items at a time."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Books Unbanned",
+      "details": "Borrow digital books and audiobooks on Libby.",
+      "limits": "unknown",
+      "restrictions": "Ages 13–19 living in the US outside Los Angeles County.",
+      "url": "https://www.longbeach.gov/library/borrow/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "quote": "Books Unbanned cardholders receive access to our eBooks and eAudiobooks on Libby."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Returns",
+      "details": "Return materials to any branch. Digital loans return automatically.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.longbeach.gov/library/borrow/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "quote": "Return materials at any Long Beach Public Library. Digital resource checkouts will automatically return by their due date."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Automatic renewals",
+      "details": "Materials renew automatically unless on hold.",
+      "limits": "Four renewals for books, audiobooks, DVDs and music CDs.",
+      "restrictions": "unknown",
+      "url": "https://www.longbeach.gov/library/borrow/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "quote": "Checkouts will automatically renew unless there is a hold on the item."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free borrowing",
+      "details": "No overdue fines. Lost or damaged items remain chargeable.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.longbeach.gov/library/borrow/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "quote": "Long Beach Public Library does not charge fines for overdue books and materials."
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Chromebook",
+      "details": "Borrow a laptop. Request a hotspot separately for internet access.",
+      "limits": "Three weeks with up to four renewals if no holds.",
+      "restrictions": "Age 18+, Full Access card in good standing with less than $10 in fees. Return to staff.",
+      "url": "https://www.longbeach.gov/library/borrow/tech-to-go/",
+      "date_read": "2027-01-01",
+      "quote": "You can borrow Chromebooks and MiFis (mobile Wi-Fi hotspots) with your library card! Check out either device for up to 3 weeks.",
+      "additional_sources": [
+        {
+          "quote": "Borrowers must be 18 years or older with a Full Access library card and have less than $10 in fees. If you don't have a card, you can easily sign up for a library card by bringing a photo ID and proof of your California address to any LBPL location.",
+          "url": "https://www.longbeach.gov/library/borrow/tech-to-go/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "MiFi",
+      "details": "Borrow a mobile Wi-Fi hotspot.",
+      "limits": "Three weeks with up to four renewals if no holds.",
+      "restrictions": "Age 18+, Full Access card in good standing with less than $10 in fees. Return to staff.",
+      "url": "https://www.longbeach.gov/library/borrow/tech-to-go/",
+      "date_read": "2027-01-01",
+      "quote": "You can borrow Chromebooks and MiFis (mobile Wi-Fi hotspots) with your library card! Check out either device for up to 3 weeks.",
+      "additional_sources": [
+        {
+          "quote": "Borrowers must be 18 years or older with a Full Access library card and have less than $10 in fees. If you don't have a card, you can easily sign up for a library card by bringing a photo ID and proof of your California address to any LBPL location.",
+          "url": "https://www.longbeach.gov/library/borrow/tech-to-go/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "park_passes",
+      "name": "California State Library Parks Pass",
+      "details": "Free vehicle day use at over 200 parks.",
+      "limits": "One pass for three weeks with one renewal if no holds.",
+      "restrictions": "One passenger vehicle seating up to nine or one highway-licensed motorcycle. Return to staff.",
+      "url": "https://www.longbeach.gov/library/borrow/parks-pass/",
+      "date_read": "2027-01-01",
+      "quote": "The California State Parks Pass is a vehicle hangtag that provides free vehicle day-use entry for one passenger vehicle with a capacity of nine people or fewer, or one highway licensed motorcycle."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "ABCmouse",
+      "details": "Use ABCmouse at the library only.",
+      "limits": "unknown",
+      "restrictions": "Long Beach Public Library card required. On-site only.",
+      "url": "https://www.longbeach.gov/library/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "We will no longer offer off-site access to ABCmouse after 12/31/2026. On-site access will remain available."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Library",
+      "details": "Practice academic skills and prepare for the citizenship test.",
+      "limits": "unknown",
+      "restrictions": "Long Beach Public Library card required.",
+      "url": "https://www.longbeach.gov/library/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Use the lessons and practice tests to improve your math, reading, and writing skills or become a U.S. citizen."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Alexander Street",
+      "details": "Watch performing arts recordings from home.",
+      "limits": "unknown",
+      "restrictions": "Long Beach Public Library card required.",
+      "url": "https://www.longbeach.gov/library/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Experience amazing music, dance, and theatre performances from around the world without leaving home."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "America’s News",
+      "details": "Read newspapers and magazines.",
+      "limits": "unknown",
+      "restrictions": "Long Beach Public Library card required.",
+      "url": "https://www.longbeach.gov/library/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Read The OC Register, USA Today, The Atlantic, and other popular newspapers and magazines."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "details": "Research genealogy and local history on site only.",
+      "limits": "unknown",
+      "restrictions": "Long Beach Public Library card required. On-site only.",
+      "url": "https://www.longbeach.gov/library/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Ancestry Library Edition contains documents and records essential for genealogists and local history buffs."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse Adult Learning Center",
+      "details": "Live individual coaching and practice tests.",
+      "limits": "unknown",
+      "restrictions": "Long Beach Public Library card required.",
+      "url": "https://www.longbeach.gov/library/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Achieve your learning and career goals with live one-on-one academic coaching, a practice test center, and online resources."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse HelpNow",
+      "details": "Chat with a tutor for K–12 subjects and submit papers for review.",
+      "limits": "unknown",
+      "restrictions": "Long Beach Public Library card required.",
+      "url": "https://www.longbeach.gov/library/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Connect by chat with a tutor for help in all Grades K-12 subjects. You can also get help by sending them a question or an entire paper to review."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Escolar",
+      "details": "Spanish-language articles, images, videos and school resources.",
+      "limits": "unknown",
+      "restrictions": "Long Beach Public Library card required.",
+      "url": "https://www.longbeach.gov/library/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Britannica Escolar tiene artículos, imágenes, videos, atlas y materiales de aprendizaje para los estudiantes de primaria y secundaria."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica School",
+      "details": "Online encyclopedia for students.",
+      "limits": "unknown",
+      "restrictions": "Long Beach Public Library card required.",
+      "url": "https://www.longbeach.gov/library/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "This online encyclopedia is perfect for students of all ages."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "details": "Borrow digital books, audiobooks and comics without waiting.",
+      "limits": "Five monthly checkouts beginning January 1, 2027.",
+      "restrictions": "Long Beach Public Library card required.",
+      "url": "https://www.longbeach.gov/library/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Borrow eBooks, eAudiobooks, comics, movies, TV, and music without holds or waitlists!"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "details": "Borrow movies, TV and music without waiting.",
+      "limits": "Five monthly checkouts beginning January 1, 2027.",
+      "restrictions": "Long Beach Public Library card required.",
+      "url": "https://www.longbeach.gov/library/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Borrow eBooks, eAudiobooks, comics, movies, TV, and music without holds or waitlists!"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "details": "Stream films, classics and world cinema.",
+      "limits": "12 tickets per month beginning January 1, 2027.",
+      "restrictions": "Long Beach Public Library card required.",
+      "url": "https://www.longbeach.gov/library/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Browse film-festival favorites, classics, and world cinema including The Criterion Collection, A24, Neon, Skillshare, The Great Courses, Kino Lorber, and others."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Borrow ebooks and audiobooks free.",
+      "limits": "unknown",
+      "restrictions": "Long Beach Public Library card required.",
+      "url": "https://www.longbeach.gov/library/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Browse the Library’s digital collection, instantly borrow titles, and start reading or listening for free."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LinkedIn Learning",
+      "details": "Video courses for career development.",
+      "limits": "unknown",
+      "restrictions": "Long Beach Public Library card required.",
+      "url": "https://www.longbeach.gov/library/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Build new skills for the workplace, your career, and future leadership opportunities by using LinkedIn Learning."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "National Geographic Kids",
+      "details": "Explore nature and wildlife videos and images.",
+      "limits": "unknown",
+      "restrictions": "Long Beach Public Library card required.",
+      "url": "https://www.longbeach.gov/library/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Experience nature and wildlife with vivid, award-winning videos (like the Amazing Animals series) and images."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "details": "Read online at home or in the library.",
+      "limits": "72 hours from home.",
+      "restrictions": "Long Beach Public Library card required.",
+      "url": "https://www.longbeach.gov/library/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Read the New York Times online from home or at the Library."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "PressReader",
+      "details": "Read and download newspapers and magazines.",
+      "limits": "unknown",
+      "restrictions": "Long Beach Public Library card required.",
+      "url": "https://www.longbeach.gov/library/digital-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Browse, read, and download newspapers and magazines like The Guardian, The Economist, Rolling Stone, Vogue, and thousands of others."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Purchase suggestions",
+      "details": "Suggest books, audiobooks and DVDs.",
+      "limits": "Five per month.",
+      "restrictions": "Full Access or Limited Use card in good standing.",
+      "url": "https://www.longbeach.gov/library/borrow/need-something-else/",
+      "date_read": "2027-01-01",
+      "quote": "Long Beach Public Library cardholders may submit up to 5 purchase suggestions per month for books, audiobooks, and DVDs."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Request materials from outside the system.",
+      "limits": "$5 nonrefundable fee per request plus applicable postage and lending library fees.",
+      "restrictions": "unknown",
+      "url": "https://www.longbeach.gov/library/borrow/need-something-else/",
+      "date_read": "2027-01-01",
+      "quote": "Interlibrary loans allow you to borrow materials from libraries outside the Long Beach Public Library system, for a fee.",
+      "additional_sources": [
+        {
+          "quote": "There is a $5, nonrefundable fee for each interlibrary loan request, plus postage and lending library fees, when applicable.",
+          "url": "https://www.longbeach.gov/library/borrow/need-something-else/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Homebound Readers",
+      "details": "Librarian-selected materials mailed free with prepaid returns.",
+      "limits": "Every other week.",
+      "restrictions": "Long Beach residents confined to their homes by chronic or temporary illness or injury.",
+      "url": "https://www.longbeach.gov/library/borrow/homebound-readers-services/",
+      "date_read": "2027-01-01",
+      "quote": "Materials are personally selected by a librarian for each reader and mailed every other week at no charge. We provide prepaid postage so you can return the materials when you're finished."
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Print in black and white or color.",
+      "limits": "$0.15 per black-and-white page or $0.50 per color page.",
+      "restrictions": "Cash and coins only.",
+      "url": "https://www.longbeach.gov/library/learn/computers-printing/",
+      "date_read": "2027-01-01",
+      "quote": "Printing is available for $0.15/page (black and white) or $0.50/page (color). We only accept cash and coins."
+    },
+    {
+      "type": "document_services",
+      "name": "Princh",
+      "details": "Send print jobs from personal devices.",
+      "limits": "Jobs held up to two hours.",
+      "restrictions": "unknown",
+      "url": "https://www.longbeach.gov/library/learn/computers-printing/",
+      "date_read": "2027-01-01",
+      "quote": "With Princh, you can easily and securely print documents from a mobile device, tablet, and laptop."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Free computers at all locations.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.longbeach.gov/library/learn/computers-printing/",
+      "date_read": "2027-01-01",
+      "quote": "Free public computers are available at all LBPL locations."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Computer Help at Burnett",
+      "details": "Individual computer and technology help.",
+      "limits": "Saturdays 10 a.m.–5 p.m., subject to staffing.",
+      "restrictions": "First come, first served.",
+      "url": "https://www.longbeach.gov/library/learn/computers-printing/",
+      "date_read": "2027-01-01",
+      "quote": "The Burnett Neighborhood Library offers one-on-one instruction for basic computer skills and any other tech-related queries on Saturdays between 10:00 AM – 5:00 PM. Assistance is provided on a first-come first-served basis."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Basic Computer Skills",
+      "details": "Introductory computer and internet video courses.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.longbeach.gov/library/learn/computers-printing/",
+      "date_read": "2027-01-01",
+      "quote": "Take these introductory video courses on computers, the internet, and popular Microsoft Office software like Excel and Word."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.longbeach.gov/library/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.longbeach.gov/library/borrow/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.longbeach.gov/library/borrow/tech-to-go/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.longbeach.gov/library/borrow/parks-pass/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.longbeach.gov/library/digital-resources/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.longbeach.gov/library/borrow/need-something-else/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.longbeach.gov/library/borrow/homebound-readers-services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.longbeach.gov/library/learn/computers-printing/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
