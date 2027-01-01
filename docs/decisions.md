@@ -1,5 +1,41 @@
 # Decisions
 
+## 2027-01-01 · Montana MT0074 through MT0064 and local read accounting
+
+- After the New Hampshire merge, added the initial failures for NH0005,
+  NH0011 and NH0017 from the [dated collection log](workers/3.md). The
+  first two failures occurred at robots endpoints. Kensington timed out
+  on the homepage. No same-day attempt counts as a later retry.
+
+- [Valier](https://www.townofvalier.com/public-library) and
+  [Three Forks](https://threeforksmontana.us/three-forks-community-library)
+  have substantive city pages. An older Valier link did not resolve
+  and Three Forks' directory alias failed TLS. Neither invalidates the
+  municipal sources. Three Forks specifies the out-of-county fee only.
+  [Broadwater](https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1074)
+  is a public survey system. The linked host returned Retry-After at
+  robots. Count the named digital collection only and leave access open.
+- [Twin Bridges](https://www.twinbridgespubliclibrary.org/discoveryhall)
+  describes future rooms. Omit the expansion and shared access code.
+  [Thompson Falls](https://thompsonfallspubliclibrary.org/info) rejects
+  other library cards despite digital consortium participation. Exclude
+  authentication instructions. For [Prairie County](https://www.prairiecounty.org/library)
+  preserve the complete service list with its introductory clause.
+- [Mineral County](https://www.mineralcountylibrary.org/policies.htm)
+  accepts in-person applications before account setup. The [North Valley
+  collection](https://www.northvalleylibrary.org/library-of-things)
+  has one checkout rule and distinct listed items. Keep the rule with
+  each item and the two-variety limit for seeds. Preserve the separate
+  [Kanopy district and budget restrictions](https://www.northvalleylibrary.org/digitallibrary).
+  [Judith Basin](https://judithbasinlibrary.com/) describes eligibility
+  checks for mailed books. [Sidney-Richland](https://www.richland.org/library-of-thiings.html)
+  lists objects without a sentence establishing lending. Omit those items.
+- Reviewed the New York and Florida merges through #121. A take-home
+  craft kit, a public chessboard and individual technology appointments
+  can be used independently of events. Flag FL0259 for an incomplete
+  read because the [cooperative page](https://pal-cooperative.org/)
+  only linked to member libraries.
+
 ## 2027-01-01 · Michigan statewide and regional programs
 
 - [Michigan eLibrary](https://mel.org/welcome) states that the statewide
