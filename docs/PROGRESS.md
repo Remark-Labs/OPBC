@@ -6,10 +6,10 @@ The coordinator uses `--write` to refresh this report and the README together.
 
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
-| 1. Final library statuses | 747 | 8,502 | Missing files: 8,480. Provisional outages: 22. |
-| 2. Site coverage | 645 | 8,604 | 8,480 missing and 124 access reviews open. Outstanding retry days: 44. |
-| 3. Perk evidence | 10,121 perks checked | 8,480 systems and 152 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
-| 4. Card fields | 769 systems | 8,480 systems | 1,118 quoted answers, 1,118 checked against archived text. 315 records have all six answers unknown. |
+| 1. Final library statuses | 771 | 8,478 | Missing files: 8,455. Provisional outages: 23. |
+| 2. Site coverage | 668 | 8,581 | 8,455 missing and 126 access reviews open. Outstanding retry days: 46. |
+| 3. Perk evidence | 10,620 perks checked | 8,455 systems and 152 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
+| 4. Card fields | 794 systems | 8,455 systems | 1,166 quoted answers, 1,166 checked against archived text. 323 records have all six answers unknown. |
 | 5. State and DC records | 13 | 38 | Files: 13. Topics reviewed: 52/204. Supported benefits: 106. |
 | 6. Accuracy audits | 0 precision, 0 recall | 100 precision, 30 recall | Awaiting a complete sampling frame and independent reviews. |
 | 7. README | 2 fields | 2 fields | Counts and as-of date computed. Both measured figures pending. |
@@ -23,10 +23,10 @@ The coordinator uses `--write` to refresh this report and the README together.
 | 3 | 1,536 | 151 | 118 | 1,385 |
 | 4 | 1,549 | 118 | 99 | 1,431 |
 | 5 | 1,537 | 150 | 104 | 1,387 |
-| 6 | 1,543 | 100 | 86 | 1,443 |
-| **All** | 9,249 | 769 | 626 | 8,480 |
+| 6 | 1,543 | 125 | 109 | 1,418 |
+| **All** | 9,249 | 794 | 649 | 8,455 |
 
-`blocked_by_robots` 41 · `done` 660 · `no_website` 14 · `nothing_found` 32 · `site_unreachable` 22
+`blocked_by_robots` 41 · `done` 683 · `no_website` 15 · `nothing_found` 32 · `site_unreachable` 23
 
 ## Evidence checks
 
@@ -101,7 +101,7 @@ two later, distinct UTC retry days are documented.
 - CT0022 — `blocked_by_robots`
 - CT0082 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/CT0082.json))
 - CT0107 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/CT0107.json))
-- CT0141 — `site_unreachable` — initial failure details needed
+- CT0141 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/CT0141.json))
 - GA0002 — `blocked_by_robots`
 - GA0004 — `blocked_by_robots`
 - GA0005 — `blocked_by_robots`
@@ -137,17 +137,19 @@ two later, distinct UTC retry days are documented.
 - ID0012 — `nothing_found` — substantive read pending ([review](../data/reviews/ID0012.json))
 - ID0061 — `blocked_by_robots`
 - ID0064 — `no_website`
-- ID0073 — `site_unreachable` — initial failure details needed
+- ID0073 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/ID0073.json))
+- KY0029 — `no_website`
+- KY0033 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/KY0033.json))
 - MO0011 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/MO0011.json))
-- MO0037 — `site_unreachable` — initial failure details needed
-- MO0040 — `site_unreachable` — initial failure details needed
-- MO0041 — `site_unreachable` — initial failure details needed
-- MO0043 — `site_unreachable` — initial failure details needed
-- MO0045 — `site_unreachable` — initial failure details needed
-- MO0050 — `site_unreachable` — initial failure details needed
-- MO0051 — `site_unreachable` — initial failure details needed
-- MO0054 — `site_unreachable` — initial failure details needed
-- MO0060 — `site_unreachable` — initial failure details needed
+- MO0037 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/MO0037.json))
+- MO0040 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/MO0040.json))
+- MO0041 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/MO0041.json))
+- MO0043 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/MO0043.json))
+- MO0045 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/MO0045.json))
+- MO0050 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/MO0050.json))
+- MO0051 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/MO0051.json))
+- MO0054 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/MO0054.json))
+- MO0060 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/MO0060.json))
 - SD0004 — `done` — substantive read pending ([review](../data/reviews/SD0004.json))
 - SD0009 — `done` — substantive read pending ([review](../data/reviews/SD0009.json))
 - SD0017 — `done` — substantive read pending ([review](../data/reviews/SD0017.json))
