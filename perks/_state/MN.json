@@ -1345,10 +1345,10 @@
       "topic": "databases",
       "type": "online_learning_and_tutoring",
       "name": "Brainfuse HelpNow",
-      "scope": "Metropolitan Library Service Agency (MELSA) subscription listed by Ramsey County Library.",
-      "details": "Access 24-hour English and Spanish online tutoring for grades K–12 and an adult learning center with coaching and test practice.",
+      "scope": "MELSA member library systems listed by the agency.",
+      "details": "Free 24/7 tutoring in English and Spanish, plus adult coaching and practice tests.",
       "limits": "unknown",
-      "restrictions": "unknown",
+      "restrictions": "No card needed at a local metro public library. Card required for remote use.",
       "quote": "HelpNow (Brainfuse) Research Databases\nBrainfuse HelpNow tutors are now available 24/7\nProvides one-to-one live homework help from online tutors in English and Spanish. Covers all major subject areas: Math, Science, English/Language Arts, Social Studies, Reading Assistance. For Grades K–12.\nAlso includes an Adult Learning Center. Achieve your learning and career goals with live one-on-one academic coaching, practice test center, and online resources.\nView a tutorial about HelpNow, opens a new window\nSubscription purchased by the Metropolitan Library Service Agency (MELSA).",
       "url": "https://www.rclreads.org/resources-types/research-databases/",
       "date_read": "2027-01-01",
@@ -1357,6 +1357,11 @@
           "quote": "A FREE online tutoring service through your Twin Cities metro public libraries for ages K-12. Adult learning is also available. Tutors are available 24/7 in both English and Spanish.",
           "url": "https://www.melsa.org/library-at-home/",
           "date_read": "2027-01-01"
+        },
+        {
+          "url": "https://www.melsa.org/brainfuse-helpnow/",
+          "date_read": "2027-01-01",
+          "quote": "Brainfuse HelpNow\nA FREE 24/7 online tutoring service through your Twin Cities metro public libraries.\nOnline Tutoring for Any Age\nHelpNow is for Grades K–12, but also includes Adult Learning Center – Achieve your learning and career goals with live one-on-one academic coaching, practice test center, and online resources.\nProvides one-to-one live homework help from online tutors Covers all major subject areas: Math, Science, English/Language Arts, Social Studies, Reading Assistance\nAccessible from home or any computer (there’s an app too!).\nSelect your library system from the drop-down to access HelpNow:\nSelect your library Anoka County Library Carver County Library Dakota County Library Hennepin County Library Ramsey County Library Saint Paul Public Library Scott County Library Washington County Library\nAvailability and Access\nAvailable 24/7 every day in English and Spanish.\nNote: If you are at your local metro public library, no library card is required to access HelpNow. You can also connect to HelpNow from any computer. Away from the library, you just need your library card to log on."
         }
       ]
     },
@@ -1436,7 +1441,7 @@
       "topic": "databases",
       "type": "online_learning_and_tutoring",
       "name": "Transparent Language Online",
-      "scope": "Metropolitan Library Service Agency (MELSA) subscription listed by Ramsey County Library.",
+      "scope": "MELSA member library systems listed by the agency.",
       "details": "Learn more than 100 languages and practice listening, speaking, reading and writing.",
       "limits": "unknown",
       "restrictions": "Account creation required.",
@@ -1448,6 +1453,11 @@
           "quote": "A language-learning online resource with more than 100 languages available, as well as ESL for Spanish, Arabic, Portuguese, Korean, Chinese, and Japanese speakers.",
           "url": "https://www.melsa.org/library-at-home/",
           "date_read": "2027-01-01"
+        },
+        {
+          "url": "https://www.melsa.org/transparent-language-online/",
+          "date_read": "2027-01-01",
+          "quote": "Transparent Language Online\nLanguage Learning Online Resource with more than 100 languages\nSelect your library Anoka County Library Carver County Library Dakota County Library Hennepin County Library Ramsey County Library Saint Paul Public Library Scott County Library Washington County Library\nTransparent Language Online\nTransparent Language Online is a language-learning online resource that builds listening, reading, speaking, and writing skills. More than 100 languages are available, as well as ESL for Spanish, Arabic, Portuguese, Korean, Chinese, and Japanese speakers."
         }
       ]
     },
@@ -2047,6 +2057,261 @@
       "quote": "The Wabasso Library also offers access to the collections of 26 other public libraries operating in the Plum Creek Library System (PCLS), which is a federated regional public library system that covers southwestern Minnesota. This region was the setting of Laura Ingalls Wilder's classic book “On the Banks of Plum Creek,” from which the System takes its name. The 26 member public libraries of PCLS share resources, programs, personnel and technical innovations. By working together as a team, the libraries of Plum Creek are able to achieve common goals as well as meet the needs of their individual communities.",
       "url": "https://wabasso.org/library/",
       "date_read": "2027-01-01"
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "AskMN",
+      "scope": "Minnesota statewide, as described by Northwest Regional Library.",
+      "details": "Chat with a librarian about questions and sources.",
+      "limits": "Available 24/7.",
+      "restrictions": "unknown",
+      "quote": "AskMN\nAskMN is an instant chat service allowing you to seek live help from an experienced librarian anytime, day or night, seven days a week. Within minutes, a professional can respond to your question, linking you to reliable information and resources.",
+      "url": "https://nwrlib.org/resources-from-minnesota/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Minnesota Digital Library",
+      "scope": "Minnesota cultural heritage organizations.",
+      "details": "Research digital images, text, audio and film.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Minnesota Digital Library\nA database of digitized original materials shared by cultural heritage organizations across Minnesota. These materials include images, text, audio, film, and more, with new items added on a regular basis. The resources found on this site support research for scholars, educators, students, and the public.",
+      "url": "https://nwrlib.org/resources-from-minnesota/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "borrowing_holds_and_fines",
+      "name": "Lake Agassiz card recognition",
+      "scope": "Northwest Regional Library.",
+      "details": "Use a Lake Agassiz Regional Library card throughout Northwest Regional Library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Lake Agassiz Regional Library patrons can use their card at any of our branches.",
+      "url": "https://nwrlib.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "borrowing_holds_and_fines",
+      "name": "Minnesota regional registration",
+      "scope": "Northwest Regional Library.",
+      "details": "Register a card from another Minnesota library system.",
+      "limits": "Residents of Clarkfield, Crosby, East Grand Forks and Taylors Falls may buy a fee card instead.",
+      "restrictions": "Excludes residents of those four cities from this registration option.",
+      "quote": "Patrons of other Minnesota library systems may create an account at any of our branches using the card from their home library. Residents of the cities of Clarkfield, Crosby, East Grand Forks, and Taylors Falls are not eligible for these accounts but may purchase a fee card.",
+      "url": "https://nwrlib.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "borrowing_holds_and_fines",
+      "name": "Nonresident fee card",
+      "scope": "Northwest Regional Library.",
+      "details": "Nonresidents from outside Minnesota can buy an annual card.",
+      "limits": "$30 per year.",
+      "restrictions": "Out-of-state residents.",
+      "quote": "Non-resident cards may be purchased for an annual fee of $30 for those residing outside the state of Minnesota.",
+      "url": "https://nwrlib.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "interlibrary_loan",
+      "name": "Northwest and Lake Agassiz shared catalog",
+      "scope": "Northwest Regional Library requests from the shared catalog.",
+      "details": "Place a hold for delivery to a selected Northwest location.",
+      "limits": "Two automatic three-week renewals on items owned by either system if there are no holds.",
+      "restrictions": "unknown",
+      "quote": "If you wish to request an item from the library catalog located at another branch, follow these steps to have it delivered to your library for pickup. You will be notified when it arrives at your library.\nFor materials in the Northwest Regional Library and Lake Agassiz Regional Library shared catalog:\nAfter finding the item, click “Place Hold.”\nIf not already logged in, enter your library card barcode number and PIN, then click “Submit.”\nSelect the NWRL Branch library where you will pick up the materials, choose how you want to be notified, then click “Submit.”\nYou will receive a confirmation of your hold where you chose to be notified.",
+      "url": "https://nwrlib.org/frequently-asked-questions/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Items owned by Northwest Regional Library or Lake Agassiz Regional Library are automatically renewed twice for three weeks each unless there are holds on them. We cannot renew items requested through MNLINK without the permission of the owning library.",
+          "url": "https://nwrlib.org/frequently-asked-questions/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "interlibrary_loan",
+      "name": "MNLINK",
+      "scope": "Requests through Northwest Regional Library.",
+      "details": "Free local delivery for books, DVDs, CDs and other items missing locally.",
+      "limits": "Renewal requires the owning library’s permission.",
+      "restrictions": "unknown",
+      "quote": "MNLINK\nMNLINK allows you to request books, DVDs, CDs, and other items from more than 600 public, school, and college libraries in Minnesota. If NWRL doesn't have what you are looking for, get it delivered to your local branch at no charge.",
+      "url": "https://nwrlib.org/resources-from-minnesota/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Items owned by Northwest Regional Library or Lake Agassiz Regional Library are automatically renewed twice for three weeks each unless there are holds on them. We cannot renew items requested through MNLINK without the permission of the owning library.",
+          "url": "https://nwrlib.org/frequently-asked-questions/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "park_passes",
+      "type": "park_passes",
+      "name": "Minnesota State Parks Library Program",
+      "scope": "Willmar in the Pioneerland Library System.",
+      "details": "Borrow one of two passes valid at any Minnesota state park.",
+      "limits": "Seven days.",
+      "restrictions": "unknown",
+      "quote": "State Park Pass: The Minnesota Department of Natural Resources has provided the Willmar Library with 2 State Park Passes that can be checked out and used at any Minnesota State Park for 7 days.",
+      "url": "https://www.willmarpubliclibrary.org/resources-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Support - Pioneerland Library System - OverDrive",
+          "url": "https://pioneerland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Willmar Public Library",
+          "url": "https://pioneerland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive",
+      "scope": "Pioneerland Library System.",
+      "details": "Borrow digital books and audiobooks and place holds.",
+      "limits": "unknown",
+      "restrictions": "Participating library card.",
+      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+      "url": "https://pioneerland.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Support - Pioneerland Library System - OverDrive",
+          "url": "https://pioneerland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "EBOOKS",
+          "url": "https://pioneerland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "AUDIOBOOKS",
+          "url": "https://pioneerland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
+          "url": "https://pioneerland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Willmar Public Library",
+          "url": "https://pioneerland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "newspapers_and_magazines",
+      "name": "OverDrive",
+      "scope": "Pioneerland Library System.",
+      "details": "Access the digital magazine collection.",
+      "limits": "unknown",
+      "restrictions": "Participating library card.",
+      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+      "url": "https://pioneerland.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Support - Pioneerland Library System - OverDrive",
+          "url": "https://pioneerland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "MAGAZINES",
+          "url": "https://pioneerland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
+          "url": "https://pioneerland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Willmar Public Library",
+          "url": "https://pioneerland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "borrowing_holds_and_fines",
+      "name": "Washington County card recognition",
+      "scope": "Washington County, Stillwater and Bayport.",
+      "details": "Free county card for residents and property taxpayers. Accepted by the county, Library Express, law library, Stillwater and Bayport.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Anyone who lives in or pays property taxes in Washington County is eligible for a free library card. Your library card is accepted at all Washington County Library and Library Express locations, Washington County Law Library, Stillwater Public Library, and Bayport Public Library.",
+      "url": "https://www.washingtoncountymn.gov/3880/Get-a-Library-Card",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "borrowing_holds_and_fines",
+      "name": "Minnesota regional registration",
+      "scope": "Washington County Library.",
+      "details": "Register a Minnesota regional system card in person, over the phone or online for borrowing privileges.",
+      "limits": "Allow two business days for online registration follow-up.",
+      "restrictions": "Valid regional library card number.",
+      "quote": "If you have a library card issued by a regional library system in Minnesota, you may register and enjoy borrowing privileges in Washington County. If you don’t have a library card number or don’t know what your number is, please contact your home library system.\nTo register your card in Washington County, you can:\nVisit a branch in person and speak with a staff member. You will be asked to provide your valid library card number.\nCall a Washington County Library branch. You will need to have your valid library card number available.\nFill out the Library Card Application form. You will need your valid library card number for the online application. A librarian will contact you within two business days to complete the registration process.",
+      "url": "https://www.washingtoncountymn.gov/3880/Get-a-Library-Card",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "borrowing_holds_and_fines",
+      "name": "Annual fee card",
+      "scope": "Washington County Library.",
+      "details": "Purchase a card in person.",
+      "limits": "$60 per year.",
+      "restrictions": "People outside Minnesota or unable to obtain a Minnesota regional system card.",
+      "quote": "If you live outside of Minnesota or cannot get a library card from a regional library system in Minnesota, you may purchase an annual Washington County Library card for $60. To purchase a library card, visit a branch in person and speak with a staff member.",
+      "url": "https://www.washingtoncountymn.gov/3880/Get-a-Library-Card",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "interlibrary_loan",
+      "name": "MNLINK",
+      "scope": "Stillwater requests for materials outside Washington County.",
+      "details": "Request books, audio, DVDs and magazine articles from other Minnesota libraries by phone or through MNLINK.",
+      "limits": "Ten concurrent requests. Typically three weeks, subject to lender. Recent publications are unlikely to be available.",
+      "restrictions": "unknown",
+      "quote": "Request Items through Interlibrary Loan (MNLINK)\nIf you would like an item that is not owned by Washington County Library, we can access it from other Minnesota libraries through interlibrary loan (ILL).\nYou can request ILL items yourself using MNLINK or call us at 651-275-4338 for assistance.\nBooks, audiobooks, music CDs, DVDs, and magazine articles are all available through ILL. It is also possible to get electronic versions of some books if a physical copy is not available.\nYou are limited to 10 ILL requests at any given time.\nILL materials are usually checked out for 3 weeks. The due date is set by the lending institution, so it could be shorter than our normal loan period.\nRequests for items that have been published in the last 12 months are unlikely to be filled. Instead, complete our Suggest A Title form. These requests will be sent to staff for consideration to add to Stillwater’s collection.",
+      "url": "https://library.stillwatermn.gov/using-the-library/interlibrary-loans/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "databases",
+      "type": "online_learning_and_tutoring",
+      "name": "LinkedIn Learning",
+      "scope": "Eight MELSA public library systems in the Twin Cities.",
+      "details": "Video lessons on business, technical and creative skills.",
+      "limits": "unknown",
+      "restrictions": "Library card and profile.",
+      "quote": "Select your library to get started.\nSelect your library Anoka County Library Carver County Library Dakota County Library Hennepin County Library Ramsey County Library Saint Paul Public Library Scott County Library Washington County Library\nLinkedIn Learning (formerly Lynda.com)\nThousands of easy-to-use video tutorials to help you learn business, technical and creative skills — anytime, anywhere.\nLog in with your library card, create your profile and you are ready to start learning.",
+      "url": "https://www.melsa.org/linkedinlearning/",
+      "date_read": "2027-01-01"
     }
   ],
   "pages_read": [
@@ -2154,6 +2419,56 @@
       "url": "https://wabasso.org/library/",
       "date_read": "2027-01-01",
       "snapshot": "mn065m.txt.gz"
+    },
+    {
+      "url": "https://nwrlib.org/resources-from-minnesota/",
+      "date_read": "2027-01-01",
+      "snapshot": "mn050s.txt.gz"
+    },
+    {
+      "url": "https://nwrlib.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "mn050.txt.gz"
+    },
+    {
+      "url": "https://nwrlib.org/frequently-asked-questions/",
+      "date_read": "2027-01-01",
+      "snapshot": "mn050c.txt.gz"
+    },
+    {
+      "url": "https://www.willmarpubliclibrary.org/resources-services/",
+      "date_read": "2027-01-01",
+      "snapshot": "mn051w.txt.gz"
+    },
+    {
+      "url": "https://pioneerland.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "mn051o.txt.gz"
+    },
+    {
+      "url": "https://www.washingtoncountymn.gov/3880/Get-a-Library-Card",
+      "date_read": "2027-01-01",
+      "snapshot": "mn046c.txt.gz"
+    },
+    {
+      "url": "https://library.stillwatermn.gov/using-the-library/interlibrary-loans/",
+      "date_read": "2027-01-01",
+      "snapshot": "mn049i.txt.gz"
+    },
+    {
+      "url": "https://www.melsa.org/linkedinlearning/",
+      "date_read": "2027-01-01",
+      "snapshot": "mn-melsalink.txt.gz"
+    },
+    {
+      "url": "https://www.melsa.org/brainfuse-helpnow/",
+      "date_read": "2027-01-01",
+      "snapshot": "mn-melsahelp.txt.gz"
+    },
+    {
+      "url": "https://www.melsa.org/transparent-language-online/",
+      "date_read": "2027-01-01",
+      "snapshot": "mn-melsalang.txt.gz"
     }
   ]
 }
