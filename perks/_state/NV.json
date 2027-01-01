@@ -1370,6 +1370,73 @@
           "date_read": "2027-01-01"
         }
       ]
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby shared collection",
+      "scope": "Boulder City Library and Las Vegas-Clark County Library District.",
+      "details": "Use the shared OverDrive collection to borrow digital books, audiobooks and magazines.",
+      "limits": "unknown",
+      "restrictions": "Boulder City patrons select Boulder City Library when adding their card.",
+      "quote": "You can stream books, audiobooks, and magazines on your computer. Check out our OverDrive catalog here.\nPlease note that we share Libby/OverDrive with the Las Vegas Clark County Library District (LVCCLD). If you are a Boulder City patron, please select Boulder City Library when adding your card.",
+      "url": "https://www.bclibrary.org/ebooks--audiobooks-11012",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Borrow ebooks, audiobooks, and magazines to read on your phone or tablet using the Libby app by OverDrive. You can even send and read your borrowed ebooks to your Kindle ereader (U.S. only)!",
+          "url": "https://www.bclibrary.org/ebooks--audiobooks-11012",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive partner borrowing",
+      "scope": "Las Vegas-Clark County Library District cardholders using Henderson Libraries through OverDrive.",
+      "details": "Borrow digital titles from the Henderson partner collection.",
+      "limits": "unknown",
+      "restrictions": "Las Vegas-Clark County Library District card. This describes the OverDrive partner route only.",
+      "quote": "Partner libraries\nYou can use your Las Vegas-Clark County Library District card to borrow titles from these partner libraries:\nHenderson Libraries",
+      "url": "https://lasvegas.overdrive.com/support/members",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "other",
+      "name": "Churchill County cooperative card recognition",
+      "scope": "Nevada Library Cooperative members at Churchill County Library.",
+      "details": "An active card from another cooperative member is sufficient without a new Churchill County card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "If you already have an active card from another Nevada Library Cooperative member library, you do not need a new one for Churchill County.",
+      "url": "https://churchillcountylibrary.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "borrowing_holds_and_fines",
+      "name": "Nevada Library Cooperative returns",
+      "scope": "Churchill County Library materials returned to other cooperative members.",
+      "details": "Return loans at any other member library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Materials may be returned directly to the Churchill County Library during business hours or in the book drop at any time. They may also be returned at any other Nevada Library Cooperative member library.",
+      "url": "https://churchillcountylibrary.org/become-a-patron",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "other",
+      "name": "Mybrary outside-area registration",
+      "scope": "Patrons with a Nevada home library outside the Mybrary service area.",
+      "details": "Register for card-based services with Mybrary.",
+      "limits": "One card within the Nevada Library Cooperative.",
+      "restrictions": "unknown",
+      "quote": "I have a card from another library in Nevda; can I still get a card from Mybrary?\nSorry, but a patron can hold only one (1) card within the NLC (Nevada Library Cooperative) consortium system. If your home library is outside of our service area, but still within Nevada, we can input into our database so that you can access library services that require a card.",
+      "url": "https://www.exploremybrary.org/257/Get-a-Library-Card",
+      "date_read": "2027-01-01"
     }
   ],
   "pages_read": [
@@ -1507,6 +1574,31 @@
       "url": "https://www.bclibrary.org/faqs-10930",
       "date_read": "2027-01-01",
       "snapshot": "nvs-boulder.txt.gz"
+    },
+    {
+      "url": "https://www.bclibrary.org/ebooks--audiobooks-11012",
+      "date_read": "2027-01-01",
+      "snapshot": "nvl-bcebooks.txt.gz"
+    },
+    {
+      "url": "https://lasvegas.overdrive.com/support/members",
+      "date_read": "2027-01-01",
+      "snapshot": "nvl-lvcoop.txt.gz"
+    },
+    {
+      "url": "https://churchillcountylibrary.org/faq",
+      "date_read": "2027-01-01",
+      "snapshot": "nvl-chfaq.txt.gz"
+    },
+    {
+      "url": "https://churchillcountylibrary.org/become-a-patron",
+      "date_read": "2027-01-01",
+      "snapshot": "nvl-chcard.txt.gz"
+    },
+    {
+      "url": "https://www.exploremybrary.org/257/Get-a-Library-Card",
+      "date_read": "2027-01-01",
+      "snapshot": "nvl-mycard.txt.gz"
     }
   ]
 }
