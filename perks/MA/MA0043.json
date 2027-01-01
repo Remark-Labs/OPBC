@@ -1,0 +1,546 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum passes",
+      "limits": "Normally three days, first come, first served. In-person checkout only.",
+      "restrictions": "unknown",
+      "details": "Registered Brimfield patrons can borrow free or discounted admission passes.",
+      "quote": "We have a limited number of museum passes available for registered patrons of the Brimfield Public Library to check out which offer free or discounted admission. Unless otherwise stated, museum passes circulate for 3 days. Passes are available on a first come, first serve basis. To check on availability, please call the library at 413-245-3518.",
+      "url": "https://brimfieldpubliclibrary.com/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Museum passes can be checked out for 3 days. They can’t be requested online; you must come in to borrow one.",
+          "url": "https://brimfieldpubliclibrary.com/library-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "local_discounts_and_partnerships",
+      "name": "John F. Kennedy Presidential Library and Museum",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Show a Massachusetts library card for half off cardholder admission at age 13 or older. No pass required.",
+      "quote": "John F. Kennedy Presidential Library and Museum\nPresent your physical or digital Massachusetts library card at the Admissions Desk to receive a 50% discount on the cardholder’s admission ticket. This offer is valid for visitors aged 13 and over and the visitor must present a\nMassachusetts library card to receive the discount. No pass is needed. Visitors aged 12 and under receive free admission.",
+      "url": "https://brimfieldpubliclibrary.com/museum-passes/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "park_passes",
+      "name": "Mass Parks Pass",
+      "limits": "Excludes buses and vans.",
+      "restrictions": "unknown",
+      "details": "Free day-use parking for one vehicle.",
+      "quote": "Mass Parks Pass\nProvides free parking for one vehicle (excluding buses and vans) at DCR facilities that charge a day-use parking fee in the Massachusetts State Park system.",
+      "url": "https://brimfieldpubliclibrary.com/museum-passes/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Old Sturbridge Village",
+      "limits": "No combined offers. Special events may be excluded.",
+      "restrictions": "unknown",
+      "details": "Four half-price standard daytime admissions.",
+      "quote": "Old Sturbridge Village\nValid for 4 half-price standard daytime admissions. Cannot be combined with other offers. Special events or performances may not be eligible.",
+      "url": "https://brimfieldpubliclibrary.com/museum-passes/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Springfield Museums",
+      "limits": "Once daily during public hours.",
+      "restrictions": "unknown",
+      "details": "Buy one full-price admission and get half off the second of equal or lesser value.",
+      "quote": "Springfield Museums\nBuy one full price admission and receive a 50% discount on the second admission of equal or lesser value. May be used once daily during public hours. Does not apply to special exhibition, program, or planetarium fees. Cannot be combined with other discount rates or coupons. Transaction must be completed in person on the day of visit at the Welcome Center; advance ticket sales not available. The passes cannot be used for groups larger than 6 visitors in total. For larger groups, call 413.314.6479 for discounted rates. Some restrictions apply.",
+      "url": "https://brimfieldpubliclibrary.com/museum-passes/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Standard loans",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Most materials circulate for three weeks and renew once automatically.",
+      "quote": "Most library materials circulate for 3 weeks and will be renewed once automatically.",
+      "url": "https://brimfieldpubliclibrary.com/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "DVD loans",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Five DVDs per patron for one week, two weeks for TV seasons. One automatic renewal.",
+      "quote": "DVDs are limited to 5 per patron and can be checked out for 1 week (TV seasons have a loan period of 2 weeks) and will be renewed once automatically.",
+      "url": "https://brimfieldpubliclibrary.com/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Current periodicals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read current magazines and newspapers inside the library only.",
+      "quote": "Current issues of magazines and newspapers can be read in the library and may not be checked out.",
+      "url": "https://brimfieldpubliclibrary.com/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Overdue fines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "No late fees. Replacement costs may apply for damage or loss.",
+      "quote": "We do not charge late fees. Damaged or missing items may be subject to replacement fees (the cost of the lost or damaged item). A library patron with too many late or damaged/missing items may not be allowed to check out additional library materials until their account is cleared.",
+      "url": "https://brimfieldpubliclibrary.com/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Curbside pickup",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Available during regular hours when illness prevents entry.",
+      "quote": "Curbside Pickup: For those who are unable to enter the library due to illness, we offer curbside pickup during our regularly scheduled open hours.",
+      "url": "https://brimfieldpubliclibrary.com/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Homebound delivery",
+      "limits": "unknown",
+      "restrictions": "Household assistance conditions apply for illness, recovery or advanced age.",
+      "details": "Limited delivery for Brimfield residents unable to visit due to disability or home confinement.",
+      "quote": "Homebound Delivery: If you are confined to your home due to prolonged illness, extended convalescences, or advanced age and have no household member available to get to the library, or if you have a temporary or permanent physical or mental disability that prevents you from coming into the library, we offer limited homebound delivery to residents of Brimfield.",
+      "url": "https://brimfieldpubliclibrary.com/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Card application",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Bring photo ID and address proof. Minors need a parent or guardian present to sign.",
+      "quote": "Signing up for your own library card is easy! Just stop into the library to fill out a card and bring a photo ID along with proof of your current address.\nPeople under the age of 18 must have a parent or guardian present to sign the card for them and be responsible for any late or missing items.",
+      "url": "https://brimfieldpubliclibrary.com/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access eBooks and digital audiobooks with an eCard.",
+      "quote": "You can also sign up for an eCard if you only want to access our digital resources through Overdrive, including eBooks, eAudiobooks and eMagazines.",
+      "url": "https://brimfieldpubliclibrary.com/library-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Libby/Overdrive\nThousands of digital titles available for download directly to your computer or mobile device.\nIf you have a CW MARS card, you can log into OverDrive and use their Libby app to access these resources.",
+          "url": "https://brimfieldpubliclibrary.com/online-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "OverDrive",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access digital magazines with an eCard.",
+      "quote": "You can also sign up for an eCard if you only want to access our digital resources through Overdrive, including eBooks, eAudiobooks and eMagazines.",
+      "url": "https://brimfieldpubliclibrary.com/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "C/W MARS requests",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow from other libraries for Brimfield pickup.",
+      "quote": "We have a lot of great things in the Brimfield Public Library, but unfortunately we can’t have everything here! Since we are a member of C/W MARS, we are able to borrow materials from other libraries and have them delivered right here in Brimfield for you to pick up!",
+      "url": "https://brimfieldpubliclibrary.com/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Library of Things",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow cake pans and board games. Return inside Brimfield during open hours.",
+      "quote": "Our Library of Things (LoT) collection contains many different items available to borrow, from cake pans to board games. To help us keep these unique items complete and ready for the next person, please remember our LoT return policy:\nReturn during open hours only: Please bring LoT items directly inside the building to a staff member during our regular operating hours. Please do not place them in the outdoor book drop, as this can damage the items or cause missing pieces.\nReturn directly to Brimfield: If you borrowed an item from the Brimfield Public Library, it must be returned directly to us—not to neighboring libraries. These items do not belong in Interlibrary Loan.",
+      "url": "https://brimfieldpubliclibrary.com/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "15 minutes if others are waiting. Children through age 13 need supervision and librarian permission for electronic resources.",
+      "restrictions": "unknown",
+      "details": "Two visitor computers.",
+      "quote": "We have two computers available for library visitors to use.",
+      "url": "https://brimfieldpubliclibrary.com/library-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Any registered borrower shall have access to electronic resources. Children age 13 and under must be supervised by a parent/guardian, and also must have the permission of the librarians.\nAs with other library materials, restriction of a child’s access to the Internet is the responsibility of the parent/guardian.\nThere are certain time limits for the use of the computer. Please be courteous – if another individual is waiting, time is restricted to 15 minutes. Please make note that the computers will be shut off 10 minutes before the library closes.",
+          "url": "https://brimfieldpubliclibrary.com/library-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Search assistance",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Staff help with online searches as time permits.",
+      "quote": "Staff will be available to assist with online searches as time and workload permits, and to ensure that equipment is being used properly.",
+      "url": "https://brimfieldpubliclibrary.com/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Wireless internet without time limits while open.",
+      "quote": "Wireless internet is available without time limits when the library is open.",
+      "url": "https://brimfieldpubliclibrary.com/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "20 cents per black and white page or 35 cents per color page, including mistakes.",
+      "quote": "A printer is available for use. There is a 20¢ charge per black & white page and 35¢ charge per color page for print-outs. Even mistakes will be charged.",
+      "url": "https://brimfieldpubliclibrary.com/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Photocopies",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "10 cents per page including mistakes.",
+      "quote": "The library has a photocopier for library visitors. There is a 10¢ charge per page for photocopies. Even mistakes will be charged.",
+      "url": "https://brimfieldpubliclibrary.com/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "First page $1 and 25 cents per additional page.",
+      "quote": "We have a fax machine available for our visitors to use. The first page is $1.00; every other page after that is 25¢ per page.",
+      "url": "https://brimfieldpubliclibrary.com/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Academic OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search articles on academic onefile.",
+      "quote": "Gale Academic OneFile provides millions of articles from over 17,000 scholarly journals and other authoritative sources—including thousands of podcasts and transcripts from NPR and CNN as well as videos from BBC Worldwide Learning.",
+      "url": "https://brimfieldpubliclibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Agriculture",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search articles on agriculture.",
+      "quote": "Gale OneFile: Agriculture provides articles on farming, horticulture, and agriculture-related fields.",
+      "url": "https://brimfieldpubliclibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Business",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search articles on business.",
+      "quote": "Gale OneFile: Business provides articles on accounting, marketing and management, and related fields.",
+      "url": "https://brimfieldpubliclibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Communications and Mass Media",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search articles on communications and mass media.",
+      "quote": "Gale OneFile: Communications and Mass Media provides articles on advertising and public relations, linguistics, and related fields.",
+      "url": "https://brimfieldpubliclibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Criminal Justice",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search articles on criminal justice.",
+      "quote": "Gale OneFile: Criminal Justice provides articles on law, law enforcement, security, terrorism, and more.",
+      "url": "https://brimfieldpubliclibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Culinary Arts",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search articles on culinary arts.",
+      "quote": "Gale OneFile: Culinary Arts provides recipes, restaurant reviews, industry information, and more.",
+      "url": "https://brimfieldpubliclibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Diversity Studies",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search articles on diversity studies.",
+      "quote": "Gale OneFile: Diversity Studies provides articles that explore cultural differences, influences in society, and more.",
+      "url": "https://brimfieldpubliclibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Economics and Theory",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search articles on economics and theory.",
+      "quote": "Gale OneFile: Economics and Theory provides articles on economics, interviews with CEOs and entrepreneurs, and more.",
+      "url": "https://brimfieldpubliclibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Environmental Studies and Policy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search articles on environmental studies and policy.",
+      "quote": "Gale OneFile: Environmental Studies provides articles on environmental policies, perspectives, and more.",
+      "url": "https://brimfieldpubliclibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Fine Arts",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search articles on fine arts.",
+      "quote": "Gale OneFile: Fine Arts provides articles on art history, music, drama, filmmaking, and related fields.",
+      "url": "https://brimfieldpubliclibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Gardening and Horticulture",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search articles on gardening and horticulture.",
+      "quote": "Gale OneFile: Gardening and Horticulture provides articles on the practical aspects of gardening, horticulture, and more.",
+      "url": "https://brimfieldpubliclibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Gender Studies",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search articles on gender studies.",
+      "quote": "Gale OneFile: Gender Studies provides articles on gender studies, family/marital issues, health, and more.",
+      "url": "https://brimfieldpubliclibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Home Improvement",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search articles on home improvement.",
+      "quote": "Gale OneFile: Home Improvement provides articles on architectural techniques, zoning requirements, tools, and more.",
+      "url": "https://brimfieldpubliclibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Hospitality and Tourism",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search articles on hospitality and tourism.",
+      "quote": "Gale OneFile: Hospitality and Tourism provides articles on the hospitality and tourism fields, plus travel guides and more.",
+      "url": "https://brimfieldpubliclibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Information Science",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search articles on information science.",
+      "quote": "Gale OneFile: Information Science provides articles on the information and library science profession and related topics.",
+      "url": "https://brimfieldpubliclibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Insurance and Liability",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search articles on insurance and liability.",
+      "quote": "Gale OneFile: Insurance and Liability provides articles on mortgages, labor relations, legal issues, and more.",
+      "url": "https://brimfieldpubliclibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Military and Intelligence",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search articles on military and intelligence.",
+      "quote": "Gale OneFile: Military and Intelligence provides articles on governmental policies, socioeconomic effects of war, and more.",
+      "url": "https://brimfieldpubliclibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Gale News",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access regional, national and international newspapers.",
+      "quote": "Gale OneFile: News provides access to regional, national, and world newspapers.",
+      "url": "https://brimfieldpubliclibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Nursing and Allied Health",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search articles on nursing and allied health.",
+      "quote": "Gale OneFile: Nursing and Allied Health provides articles on direct patient care, healthcare administration, and more.",
+      "url": "https://brimfieldpubliclibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Physical Therapy and Sports Medicine",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search articles on physical therapy and sports medicine.",
+      "quote": "Gale OneFile: Physical Therapy provides articles on treatment techniques, experimental research, and more.",
+      "url": "https://brimfieldpubliclibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Pop Culture Studies",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search articles on pop culture studies.",
+      "quote": "Gale OneFile: Pop Culture Studies provides articles on popular culture analysis and more.",
+      "url": "https://brimfieldpubliclibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Psychology",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search articles on psychology.",
+      "quote": "Gale OneFile: Psychology provides articles on personality, the human mind, memory, and more.",
+      "url": "https://brimfieldpubliclibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Religion and Philosophy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search articles on religion and philosophy.",
+      "quote": "Gale OneFile: Religion and Philosophy provides articles on world religions, philosophies, and related fields.",
+      "url": "https://brimfieldpubliclibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Vocations and Careers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search articles on vocations and careers.",
+      "quote": "Gale OneFile: Vocations and Careers provides articles on job searching, building a career, and more.",
+      "url": "https://brimfieldpubliclibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale War and Terrorism",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search articles on war and terrorism.",
+      "quote": "Gale OneFile: War and Terrorism provides articles on war and its causes, current events, terrorism, and more.",
+      "url": "https://brimfieldpubliclibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Popular Magazines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search more than 1,000 magazines.",
+      "quote": "Popular Magazines\nBrowse through over 1,000 different magazines in one search – from Cosmopolitan to Consumer Reports, from The New Yorker to Newsweek.",
+      "url": "https://brimfieldpubliclibrary.com/online-resources/",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://brimfieldpubliclibrary.com/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://brimfieldpubliclibrary.com/museum-passes/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://brimfieldpubliclibrary.com/online-resources/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://brimfieldpubliclibrary.com/library-services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://brimfieldpubliclibrary.com/museum-passes-news/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://brimfieldpubliclibrary.com/digital-exhibits/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}

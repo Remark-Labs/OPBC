@@ -1,0 +1,589 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Anyone with appropriate photo ID may get a free CLAMS card.",
+      "quote": "With an appropriate photo identification, anyone is eligible for a free CLAMS card. (CLAMS is the regional library consortium to which Brewster belongs.)",
+      "url": "https://www.brewsterladieslibrary.org/library-policies",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Card issuance in the home town is customary but not required.",
+      "quote": "A CLAMS card may be used in most libraries on the Cape and Islands.\nOrdinarily this card would be issued in the town where the patron lives, but this is not required.",
+      "url": "https://www.brewsterladieslibrary.org/library-policies",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": {
+      "details": "Free with appropriate photo identification.",
+      "quote": "With an appropriate photo identification, anyone is eligible for a free CLAMS card. (CLAMS is the regional library consortium to which Brewster belongs.)",
+      "url": "https://www.brewsterladieslibrary.org/library-policies",
+      "date_read": "2027-01-01"
+    },
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Usable at most libraries on the Cape and Islands.",
+      "quote": "A CLAMS card may be used in most libraries on the Cape and Islands.",
+      "url": "https://www.brewsterladieslibrary.org/library-policies",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": {
+      "details": "Register online for a 12-month temporary card or visit with photo ID.",
+      "quote": "Visit the Library with a photo ID such as a driver’s license and we will create your CLAMS card while you wait. Online registration is available for a 12 month temporary card at www.clamsnet.org.",
+      "url": "https://www.brewsterladieslibrary.org/faqs",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "library_of_things",
+      "name": "Library of Things",
+      "limits": "Excluded from automatic renewal.",
+      "restrictions": "unknown",
+      "details": "Take home tools and games. Return them to Brewster circulation during open hours.",
+      "quote": "The Brewster Ladies’ Library of Things contains a number of tools, games, and other items for at home use. Patrons can view available items in our Library of Things through the CLAMS catalog or by visiting the library during our open hours. Items must be returned to the Brewster Ladies’ Library circulation desk during our open hours.",
+      "url": "https://www.brewsterladieslibrary.org/library-of-things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Items automatically renew up to three times, except for Library of Things items, such as Hot Spots or Board Games. If you do not return an item within a reasonable amount of time, it will be charged to you and you will have to either pay the cost of the item or return it.",
+          "url": "https://www.brewsterladieslibrary.org/faqs",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Hotspots",
+      "limits": "No automatic renewals.",
+      "restrictions": "unknown",
+      "details": "Hotspots are included in the Library of Things.",
+      "quote": "Items automatically renew up to three times, except for Library of Things items, such as Hot Spots or Board Games. If you do not return an item within a reasonable amount of time, it will be charged to you and you will have to either pay the cost of the item or return it.",
+      "url": "https://www.brewsterladieslibrary.org/faqs",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Brewster Ladies’ Library of Things contains a number of tools, games, and other items for at home use. Patrons can view available items in our Library of Things through the CLAMS catalog or by visiting the library during our open hours. Items must be returned to the Brewster Ladies’ Library circulation desk during our open hours.",
+          "url": "https://www.brewsterladieslibrary.org/library-of-things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Automatic renewal",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Up to three automatic renewals except Library of Things items.",
+      "quote": "Items automatically renew up to three times, except for Library of Things items, such as Hot Spots or Board Games. If you do not return an item within a reasonable amount of time, it will be charged to you and you will have to either pay the cost of the item or return it.",
+      "url": "https://www.brewsterladieslibrary.org/faqs",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Print wirelessly or in person at 10 cents per side in black and white or 25 cents in color.",
+      "quote": "Printing, in person or wireless, is $.10 per side for black and white, or $.25 per side for color.",
+      "url": "https://www.brewsterladieslibrary.org/faqs",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Fax and scanning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Fax for $1 per page or scan to email free.",
+      "quote": "The library offers a Faxing service, $1 per page, as well as a free Scan to Email service.",
+      "url": "https://www.brewsterladieslibrary.org/faqs",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Youth cards",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Registration starts at age five. Young adults register as adults at 12.",
+      "quote": "The applicant will fill out an application and provide an authorized ID with his current address.\nChildren may register at 5 years of age.\nYoung adults register as an adult at 12 years of age.",
+      "url": "https://www.brewsterladieslibrary.org/library-policies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "CLAMS requests",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Request materials from other CLAMS libraries.",
+      "quote": "Materials may be requested from other libraries in the CLAMS system.",
+      "url": "https://www.brewsterladieslibrary.org/library-policies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Borrowing and renewal",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Most materials circulate for two weeks and videos for seven days. Renew by phone, in person or online unless requested.",
+      "quote": "Most items have a borrowing period of two weeks. However, videos are limited to seven days, and museum passes, two days.\nMaterials can be renewed in person, on the phone or on-line, unless another patron has requested the item.",
+      "url": "https://www.brewsterladieslibrary.org/library-policies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum passes",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow museum passes for two days.",
+      "quote": "Most items have a borrowing period of two weeks. However, videos are limited to seven days, and museum passes, two days.",
+      "url": "https://www.brewsterladieslibrary.org/library-policies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Overdue fines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "No late fees. Lost or damaged items incur replacement costs.",
+      "quote": "On August 1, 2020, Brewster Ladies’ Library will be joining Falmouth, Martha’s Vineyard, with more CLAMS Libraries to follow along with more than 450 libraries across the country, in revising their policy toward overdue fines. This new fine-free policy means that Brewster Ladies Library will no longer charge late fees for overdue materials. However, patrons will still be responsible for paying for the replacement costs of lost or damaged items.",
+      "url": "https://www.brewsterladieslibrary.org/library-policies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Internet access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use library computers or wireless devices after accepting the internet policy.",
+      "quote": "The Brewster Ladies’ Library, in accordance with its mission to provide free and convenient access to information, offers its patrons access to the Internet by means of either public computers or wireless devices. Patrons are required to agree to the Acceptable Internet Use Policy before using the Internet.",
+      "url": "https://www.brewsterladieslibrary.org/library-policies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting rooms",
+      "limits": "No commercial or for-profit bookings.",
+      "restrictions": "unknown",
+      "details": "Free space for free public educational, philanthropic, cultural or civic meetings.",
+      "quote": "The Brewster Ladies’ Library welcomes the public use of its meeting facilities in keeping with the Library’s mission “ to be a cultural and life-long learning community center that provides free access to a range of resources, activities and professional assistance to further enhance the quality of life.”\nMeeting Rooms may not be booked by “for profit” or commercial groups. Groups or individuals must be of an educational, philanthropic, cultural or civic nature holding public meetings that are free of charge. Library staff will have free access to all meeting rooms at all times.",
+      "url": "https://www.brewsterladieslibrary.org/library-policies",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "There is no charge for use of the meeting rooms but donations are welcome.",
+          "url": "https://www.brewsterladieslibrary.org/library-policies",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Teen Room",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Gather and use library resources. Seating reserved for ages 12–18.",
+      "quote": "The Teen Room at the Brewster Ladies’ Library provides a safe and welcoming environment for teens to gather, socialize, and use the library’s resources. The space is designed and intended exclusively for young adults between the ages of 12 and 18. All seating in the Teen Room is reserved for 12 to 18 year old patrons.",
+      "url": "https://www.brewsterladieslibrary.org/library-policies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Outreach Delivery Program",
+      "limits": "unknown",
+      "restrictions": "Brewster residents with active CLAMS cards unable to visit due to health or transportation issues.",
+      "details": "Volunteers deliver and retrieve materials on an individualized schedule.",
+      "quote": "Patrons with health or transportation issues that keep them from visiting the library are welcome to utilize our Outreach Delivery Program. This service allows patrons to have library materials delivered.\nYou must be a Brewster resident and have an active CLAMS card. If you do not have a card we can help you obtain one. You will be matched with a volunteer who will deliver and retrieve items as requested. Reading interests and preferences as well as delivery frequency will be tailored to your needs.",
+      "url": "https://www.brewsterladieslibrary.org/outreach-delivery-program",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby partner libraries",
+      "limits": "Each lending network sets its own loan and hold limits.",
+      "restrictions": "unknown",
+      "details": "Borrow eBooks and audiobooks from Massachusetts partner networks using a CLAMS card.",
+      "quote": "Use your CLAMS library card to borrow ebooks & audiobooks from Massachusetts partner libraries!",
+      "url": "https://www.brewsterladieslibrary.org/borrowing-from-partner-libraries",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To find and switch between collections, tap the Libby icon in the top right corner. Select Add A Library.\nSearch for a Partner Library (Boston Public Library, Minuteman, CW MARS, NOBLE, Old Colony, or SAILS).",
+          "url": "https://www.brewsterladieslibrary.org/borrowing-from-partner-libraries",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "In Libby, your Shelf displays all your loans, holds, and tags in one place. Limits on the number or loans and holds follow each network’s rules. The lending library network is marked by a square with their library network brand colors.",
+          "url": "https://www.brewsterladieslibrary.org/borrowing-from-partner-libraries",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Commonwealth Catalog",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Request statewide materials for delivery to the home library.",
+      "quote": "The Commonwealth Catalog (ComCat) allows library users to locate and request library materials from all across the state, and have them delivered directly to their home library.",
+      "url": "https://www.brewsterladieslibrary.org/borrowing-from-partner-libraries",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "America’s News",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search current and archived US newspapers.",
+      "quote": "America’s News\nGives the ability to search current and archived coverage of issues, events, people, government, sports and more with the largest collection of full-text U.S. newspapers. Includes staff-written articles, obituaries, editorials, announcements, real estate and other sections.",
+      "url": "https://www.brewsterladieslibrary.org/resources-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Historic Digital Archive",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore digitized local history materials.",
+      "quote": "Brewster Ladies Library Historic Digital Archive\nThe Brewster Ladies Library has certain items from our Historic Collection digitized with help from the Boston Public Library and Digital Commonwealth.",
+      "url": "https://www.brewsterladieslibrary.org/resources-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Cape Cod Times",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read full-text local coverage.",
+      "quote": "Cape Cod Times\nProvides full-text articles on local news, issues, events, people and much more from current and archived issues of Cape Cod Times. Updated daily, it includes obituaries, editorials, announcements, sports, real estate and other sections. New to the BLL is the Cape Cod Times digital image version, which looks just like a newspaper you’d have delivered to your front door. Available for the years 2018 to current.",
+      "url": "https://www.brewsterladieslibrary.org/resources-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Climate Resilience Hub",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access resources on extreme weather preparedness.",
+      "quote": "Climate Resilience Hub\nBrewster Ladies’ Library serves as Climate Resilience Hub which provides residents with resources about extreme weather preparedness and other impacts of climate change as member of the Communities Responding to Extreme Weather (CREW) network.",
+      "url": "https://www.brewsterladieslibrary.org/resources-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Get independent consumer information with a Brewster card.",
+      "quote": "Consumer Reports\nProvides expert, independent, non-profit consumer information. Requires a BLL Library Card.",
+      "url": "https://www.brewsterladieslibrary.org/resources-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Encyclopedia Britannica",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use the online encyclopedia.",
+      "quote": "Encyclopedia Britannica\nExplore the updated online encyclopedia with hundreds of thousands of articles, biographies, videos, images, and web sites.",
+      "url": "https://www.brewsterladieslibrary.org/resources-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Databases",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search full-text articles and journal citations.",
+      "quote": "Gale Databases\nSearch our databases to find full-text articles and citations from journals, magazines and newspapers, as well as primary sources, statistical data and more.",
+      "url": "https://www.brewsterladieslibrary.org/resources-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Stream or temporarily download titles for free with a current Brewster card.",
+      "quote": "Hoopla\nBrewster Ladies’ Library card holders can download the free hoopla digital mobile app on their Android or IOS device, or access it via their Roku player or hoopladigital.com to begin enjoying thousands of titles – from major Hollywood studios, record companies and publishers – available to borrow 24/7, for instant streaming or temporary downloading to their smartphones, tablets and computers. Hoopla Digital is offered at no cost to patrons and can be accessed with a current Brewster library card. To sign up for Hoopla, click here. This requires a BLL Library Card.",
+      "url": "https://www.brewsterladieslibrary.org/resources-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow eBooks and audiobooks free.",
+      "quote": "Libby\nProvide free ebooks, audiobooks, magazines, and video, all from the comfort of your computer or smartphone!",
+      "url": "https://www.brewsterladieslibrary.org/resources-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read magazines free.",
+      "quote": "Libby\nProvide free ebooks, audiobooks, magazines, and video, all from the comfort of your computer or smartphone!",
+      "url": "https://www.brewsterladieslibrary.org/resources-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Watch videos free.",
+      "quote": "Libby\nProvide free ebooks, audiobooks, magazines, and video, all from the comfort of your computer or smartphone!",
+      "url": "https://www.brewsterladieslibrary.org/resources-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Memory Support Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore resources for people with memory loss and caregivers.",
+      "quote": "Memory Support Collection\nFind our Memory Support Collection, for both people suffering from memory loss and their caregivers.",
+      "url": "https://www.brewsterladieslibrary.org/resources-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find fiction and nonfiction for all ages.",
+      "quote": "NoveList Plus\nDatabase contains fiction and non-fiction titles for all ages from youngest readers to adults. It includes book discussions guides and thematic booklists. Learn more about books and authors through Authors Read-alikes, Feature Articles, and Book Talks. You can search by author, title, series name and subject.",
+      "url": "https://www.brewsterladieslibrary.org/resources-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Oral History Interviews",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore video interviews on Brewster history.",
+      "quote": "Oral History Interviews\nLocal residents discuss Brewster’s past and present in 19 videoed interviews. 97 additional oral histories in CD format with transcripts may be borrowed from the Brewster Ladies’ Library. They are located in the library’s reference section.",
+      "url": "https://www.brewsterladieslibrary.org/resources-and-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Projector",
+      "limits": "Return to Brewster circulation during opening hours. No automatic renewal.",
+      "restrictions": "unknown",
+      "details": "Watch movies and shows or play games.",
+      "quote": "Projector\nOur Xgody Gimbal N6 Pro allows you to watch movies, shows, or game almost anywhere!",
+      "url": "https://www.brewsterladieslibrary.org/library-of-things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Brewster Ladies’ Library of Things contains a number of tools, games, and other items for at home use. Patrons can view available items in our Library of Things through the CLAMS catalog or by visiting the library during our open hours. Items must be returned to the Brewster Ladies’ Library circulation desk during our open hours.",
+          "url": "https://www.brewsterladieslibrary.org/library-of-things",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Items automatically renew up to three times, except for Library of Things items, such as Hot Spots or Board Games. If you do not return an item within a reasonable amount of time, it will be charged to you and you will have to either pay the cost of the item or return it.",
+          "url": "https://www.brewsterladieslibrary.org/faqs",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Portable DVD Player with Screen",
+      "limits": "Return to Brewster circulation during opening hours. No automatic renewal.",
+      "restrictions": "unknown",
+      "details": "Watch movies while traveling.",
+      "quote": "Portable DVD Player with Screen\nWatch your movies on the road, though note that you have to supply the popcorn yourself.",
+      "url": "https://www.brewsterladieslibrary.org/library-of-things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Brewster Ladies’ Library of Things contains a number of tools, games, and other items for at home use. Patrons can view available items in our Library of Things through the CLAMS catalog or by visiting the library during our open hours. Items must be returned to the Brewster Ladies’ Library circulation desk during our open hours.",
+          "url": "https://www.brewsterladieslibrary.org/library-of-things",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Items automatically renew up to three times, except for Library of Things items, such as Hot Spots or Board Games. If you do not return an item within a reasonable amount of time, it will be charged to you and you will have to either pay the cost of the item or return it.",
+          "url": "https://www.brewsterladieslibrary.org/faqs",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Cornhole",
+      "limits": "Return to Brewster circulation during opening hours. No automatic renewal.",
+      "restrictions": "unknown",
+      "details": "Play cornhole.",
+      "quote": "Cornhole\nThrow a corn, pick it up, all day long you play Cornhole!",
+      "url": "https://www.brewsterladieslibrary.org/library-of-things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Brewster Ladies’ Library of Things contains a number of tools, games, and other items for at home use. Patrons can view available items in our Library of Things through the CLAMS catalog or by visiting the library during our open hours. Items must be returned to the Brewster Ladies’ Library circulation desk during our open hours.",
+          "url": "https://www.brewsterladieslibrary.org/library-of-things",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Items automatically renew up to three times, except for Library of Things items, such as Hot Spots or Board Games. If you do not return an item within a reasonable amount of time, it will be charged to you and you will have to either pay the cost of the item or return it.",
+          "url": "https://www.brewsterladieslibrary.org/faqs",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "DVD Drive",
+      "limits": "Return to Brewster circulation during opening hours. No automatic renewal.",
+      "restrictions": "unknown",
+      "details": "Play media with an external drive.",
+      "quote": "DVD Drive\nThis DVD doesn't drive, but it will play your media for you, wherever you need to go. Screen not included.",
+      "url": "https://www.brewsterladieslibrary.org/library-of-things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Brewster Ladies’ Library of Things contains a number of tools, games, and other items for at home use. Patrons can view available items in our Library of Things through the CLAMS catalog or by visiting the library during our open hours. Items must be returned to the Brewster Ladies’ Library circulation desk during our open hours.",
+          "url": "https://www.brewsterladieslibrary.org/library-of-things",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Items automatically renew up to three times, except for Library of Things items, such as Hot Spots or Board Games. If you do not return an item within a reasonable amount of time, it will be charged to you and you will have to either pay the cost of the item or return it.",
+          "url": "https://www.brewsterladieslibrary.org/faqs",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Sewing Machine",
+      "limits": "Return to Brewster circulation during opening hours. No automatic renewal.",
+      "restrictions": "unknown",
+      "details": "Sew or quilt at home.",
+      "quote": "Sewing Machine\nJanome Travel Mate 16, for sewing or quilting on the go or at home!",
+      "url": "https://www.brewsterladieslibrary.org/library-of-things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Brewster Ladies’ Library of Things contains a number of tools, games, and other items for at home use. Patrons can view available items in our Library of Things through the CLAMS catalog or by visiting the library during our open hours. Items must be returned to the Brewster Ladies’ Library circulation desk during our open hours.",
+          "url": "https://www.brewsterladieslibrary.org/library-of-things",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Items automatically renew up to three times, except for Library of Things items, such as Hot Spots or Board Games. If you do not return an item within a reasonable amount of time, it will be charged to you and you will have to either pay the cost of the item or return it.",
+          "url": "https://www.brewsterladieslibrary.org/faqs",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "BLL Roku Express 4K Pro",
+      "limits": "Return to Brewster circulation during opening hours. No automatic renewal.",
+      "restrictions": "unknown",
+      "details": "Watch AcornTV and CuriosityStream.",
+      "quote": "BLL Roku Express 4K Pro\nCan't find anything to watch? We have: AcornTV CuriosityStream And many more!",
+      "url": "https://www.brewsterladieslibrary.org/library-of-things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Brewster Ladies’ Library of Things contains a number of tools, games, and other items for at home use. Patrons can view available items in our Library of Things through the CLAMS catalog or by visiting the library during our open hours. Items must be returned to the Brewster Ladies’ Library circulation desk during our open hours.",
+          "url": "https://www.brewsterladieslibrary.org/library-of-things",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Items automatically renew up to three times, except for Library of Things items, such as Hot Spots or Board Games. If you do not return an item within a reasonable amount of time, it will be charged to you and you will have to either pay the cost of the item or return it.",
+          "url": "https://www.brewsterladieslibrary.org/faqs",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Photo Scanner",
+      "limits": "Return to Brewster circulation during opening hours. No automatic renewal.",
+      "restrictions": "unknown",
+      "details": "Scan photos up to 8 by 10 inches.",
+      "quote": "Photo Scanner\nThis scanner supports up to 8 x 10 photos, as well as A4 and Letter.",
+      "url": "https://www.brewsterladieslibrary.org/library-of-things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Brewster Ladies’ Library of Things contains a number of tools, games, and other items for at home use. Patrons can view available items in our Library of Things through the CLAMS catalog or by visiting the library during our open hours. Items must be returned to the Brewster Ladies’ Library circulation desk during our open hours.",
+          "url": "https://www.brewsterladieslibrary.org/library-of-things",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Items automatically renew up to three times, except for Library of Things items, such as Hot Spots or Board Games. If you do not return an item within a reasonable amount of time, it will be charged to you and you will have to either pay the cost of the item or return it.",
+          "url": "https://www.brewsterladieslibrary.org/faqs",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "HappyLight LED Therapy Lamp",
+      "limits": "Return to Brewster circulation during opening hours. No automatic renewal.",
+      "restrictions": "unknown",
+      "details": "Borrow a 10,000 lux lamp with a timer.",
+      "quote": "HappyLight LED Therapy Lamp\nWith integrated 1 hour timer, this 10,000 LUX lamp is sure to brighten your day.",
+      "url": "https://www.brewsterladieslibrary.org/library-of-things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Brewster Ladies’ Library of Things contains a number of tools, games, and other items for at home use. Patrons can view available items in our Library of Things through the CLAMS catalog or by visiting the library during our open hours. Items must be returned to the Brewster Ladies’ Library circulation desk during our open hours.",
+          "url": "https://www.brewsterladieslibrary.org/library-of-things",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Items automatically renew up to three times, except for Library of Things items, such as Hot Spots or Board Games. If you do not return an item within a reasonable amount of time, it will be charged to you and you will have to either pay the cost of the item or return it.",
+          "url": "https://www.brewsterladieslibrary.org/faqs",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.brewsterladieslibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.brewsterladieslibrary.org/library-of-things",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.brewsterladieslibrary.org/youth-databases",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.brewsterladieslibrary.org/faqs",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.brewsterladieslibrary.org/library-policies",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.brewsterladieslibrary.org/resources-and-databases",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.brewsterladieslibrary.org/outreach-delivery-program",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.brewsterladieslibrary.org/borrowing-from-partner-libraries",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
