@@ -1934,6 +1934,30 @@
           "date_read": "2027-01-01"
         }
       ]
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "other",
+      "name": "Chester County access for SCLENDS patrons",
+      "scope": "SCLENDS patrons using Chester County Library.",
+      "details": "Use Chester County Library free through SCLENDS.",
+      "limits": "Chester checkout policies apply.",
+      "restrictions": "unknown",
+      "quote": "You may also use the library for free:\nIf you work in Chester County, but reside outside the county (bring in your employee id card)\nIf you own property in Chester County (you must have a picture id and current tax receipt)\nIf you are a SCLENDS patron (but our checkout polices apply)",
+      "url": "https://chesterlibsc.org/borrowing-guidelines/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "other",
+      "name": "Clarendon limited access for Sumter residents",
+      "scope": "Sumter County residents applying at Harvin Clarendon County Library.",
+      "details": "Sumter County residents qualify for limited access cards.",
+      "limits": "Limited access. The page does not specify the privileges of this card.",
+      "restrictions": "unknown",
+      "quote": "Limited access cards are available to non-residents employed in Clarendon County, attending school in Clarendon County, students of Central Carolina, or Sumter County residents. ​",
+      "url": "https://www.clarendoncountylibrary.com/library-cards",
+      "date_read": "2027-01-01"
     }
   ],
   "pages_read": [
@@ -2061,6 +2085,16 @@
       "url": "https://darlington-lib.org/resources/",
       "date_read": "2027-01-01",
       "snapshot": "sc-darres.txt.gz"
+    },
+    {
+      "url": "https://chesterlibsc.org/borrowing-guidelines/",
+      "date_read": "2027-01-01",
+      "snapshot": "sc-chestloans.txt.gz"
+    },
+    {
+      "url": "https://www.clarendoncountylibrary.com/library-cards",
+      "date_read": "2027-01-01",
+      "snapshot": "sc-clarcard.txt.gz"
     }
   ]
 }

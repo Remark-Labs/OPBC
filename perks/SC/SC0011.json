@@ -1,0 +1,472 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Residents get free cards with proof of current name and address. Minors need a parent or legal guardian signature.",
+      "quote": "Library cards are free to all Chester County Library residents. Library cards are issued at any Chester County Library branch with proof of current name and address. First time check out is limited to 5 items. Those patrons who do not live within the County may obtain library cards by paying an annual fee.\nFor children under 18, a parent or legal guardian’s signature is required. The parent or legal guardian takes responsibility for all items checked out on the card and all fines or fees accrued. The Library can assume no responsibility for what children check out on their library cards. Parents or legal guardians must determine what is appropriate for their children to check out.",
+      "url": "https://chesterlibsc.org/borrowing-guidelines/",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Full privileges are available annually. County workers with employee ID, property owners with photo ID and current tax receipt, and SCLENDS patrons can use the library free.",
+      "quote": "You may also use the library for free:\nIf you work in Chester County, but reside outside the county (bring in your employee id card)\nIf you own property in Chester County (you must have a picture id and current tax receipt)\nIf you are a SCLENDS patron (but our checkout polices apply)\nOut-of-county library card with full privileges: $25.00 per person per year.",
+      "url": "https://chesterlibsc.org/borrowing-guidelines/",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": {
+      "details": "The annual rate for people who neither live nor work in the county is $25, subject to the separate free-use exceptions.",
+      "quote": "If you do not live in Chester, County SC and do not work in Chester, SC, you may still have a library card by paying $25.00 a year.",
+      "url": "https://chesterlibsc.org/apply-for-a-library-card/",
+      "date_read": "2027-01-01"
+    },
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Free library use for SCLENDS patrons under Chester checkout policies.",
+      "quote": "You may also use the library for free:\nIf you work in Chester County, but reside outside the county (bring in your employee id card)\nIf you own property in Chester County (you must have a picture id and current tax receipt)\nIf you are a SCLENDS patron (but our checkout polices apply)",
+      "url": "https://chesterlibsc.org/borrowing-guidelines/",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "First checkout",
+      "details": "Borrow up to five items on the first checkout.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Library cards are free to all Chester County Library residents. Library cards are issued at any Chester County Library branch with proof of current name and address. First time check out is limited to 5 items. Those patrons who do not live within the County may obtain library cards by paying an annual fee.",
+      "url": "https://chesterlibsc.org/borrowing-guidelines/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Local loans",
+      "details": "Borrow books, audiobooks and video discs without overdue fines.",
+      "limits": "Lost or damaged materials can incur fees. Other SCLENDS libraries may charge late fines.",
+      "restrictions": "Account balance below $5.",
+      "quote": "Borrowing Guidelines & Limits\nItemCheckout PeriodCheckout LimitsOverdue Charges\nNew Books2 weeks30fine free\nBooks3 weeks30fine free\nAudiobooks3 weeks30fine free\nDVDs & Blu-Rays1 week10fine free\nThere are no library overdue fines, however you may still have charges for lost and damaged items. Other SCLENDS libraries, may still charge overdue fines.\nTo check out materials account balance must be below: $5.00",
+      "url": "https://chesterlibsc.org/borrowing-guidelines/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "details": "Renew books, DVDs, Blu-rays and audiobooks by phone or online.",
+      "limits": "Twice unless on hold for another patron.",
+      "restrictions": "unknown",
+      "quote": "Renewing Items\nBooks, DVDs, Blu-Rays and audiobooks may be renewed 2 times\nItems on hold for another patron cannot be renewed\nYou may renew items by calling or renewing online with your library card",
+      "url": "https://chesterlibsc.org/borrowing-guidelines/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds",
+      "details": "Place up to ten items on hold.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "You may place 10 items on hold.",
+      "url": "https://chesterlibsc.org/borrowing-guidelines/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Card replacement",
+      "details": "Replace a lost card.",
+      "limits": "$2.",
+      "restrictions": "unknown",
+      "quote": "Report loss or theft of a card promptly to avoid its unauthorized use; the cardholder is responsible until the loss is reported. There is a $2 fee to replace a lost card. Report lost cards to your local library.",
+      "url": "https://chesterlibsc.org/borrowing-guidelines/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "details": "Stream movies, music and TV online or on mobile.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Hoopla\nWeb and mobile library media streaming platform for audiobooks, comics, ebooks, movies, music, and TV.",
+      "url": "https://chesterlibsc.org/online-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "details": "Access audiobooks, comics and e-books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Hoopla\nWeb and mobile library media streaming platform for audiobooks, comics, ebooks, movies, music, and TV.",
+      "url": "https://chesterlibsc.org/online-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Discus",
+      "details": "Use the South Carolina virtual library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Discus Virtual Library\nSouth Carolina’s Virtual Library is the “information place” for all South Carolinians. DISCUS – which stands forDigital Information for South Carolina USers – provides free access to an electronic library that’s available 24/7.",
+      "url": "https://chesterlibsc.org/online-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Download Jasmine Digital Library e-books and audiobooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Libby\nJasmine Digital Library\nAccess downloadable eBooks or Audiobooks on your desktop or laptop, supported tablets, smartphones, and ereaders.",
+      "url": "https://chesterlibsc.org/online-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Library",
+      "details": "Practice for the GED, college admissions and citizenship tests.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Ebsco Learning Express\nPractice tests for GED preparation, job and career goals, undergraduate and graduate school admission, and US citizenship; Focus on workplace skills such as resume building, interviewing, job search and assessment, business writing, and core computer skills",
+      "url": "https://chesterlibsc.org/online-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "TumbleBookLibrary",
+      "details": "Use animated talking picture books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "TumbleBooks are animated, talking picture books which teach kids the joy of reading in a format they’ll love. TumbleBook Library takes existing picture books, adding animation, sound, music and narration to produce an electronic picture book. You can read it, or have it read to you.",
+      "url": "https://chesterlibsc.org/online-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "TeenBookCloud",
+      "details": "Access e-books and educator resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "TeenBookCloud (TBC) is an online database of eBooks and educator resources perfect for a middle school, high school, or public library.",
+      "url": "https://chesterlibsc.org/online-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Tutor.com",
+      "details": "Get online tutoring in subjects including math, science and English.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Tutor.com is a fully online tutoring service. You can get a tutor 24/7 in more than 40 subjects including Math, Science, Social Studies, English, AP ® Support, Foreign Languages and Business. Tutoring sessions take place in our easy-to-use online classroom, which runs in your web browser.",
+      "url": "https://chesterlibsc.org/online-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "TumbleMath",
+      "details": "Use math picture books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "TumbleMath is the most comprehensive collection of math picture books you will find anywhere. … Click on Quiz Portal and you will find a Portal containing thousands of quizzes created by math teachers specifically for your state/provincial standards.",
+      "url": "https://chesterlibsc.org/online-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "BrainPOP Jr.",
+      "details": "Use curriculum-based videos, quizzes and activities.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "BrainPOP Jr. creates online animated curriculum-based content that is aligned to state education standards. … The site includes video, game, quiz, and activity sections for science, health, writing, reading, social studies, and math based on national education standards.",
+      "url": "https://chesterlibsc.org/online-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "African-American History",
+      "details": "Explore primary sources, graphs and charts.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "African-American History\nThis is a comprehensive collection of African-American history featuring primary sources, graphs, charts, and much more to aid in historical research.",
+      "url": "https://chesterlibsc.org/research-databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "AutoMate",
+      "details": "Research vehicle service and repair.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Automate (previously Auto Repair Reference)\nAutoMate provides automotive service and repair information for over 38,000 domestic and imported vehicles from 1974 to the present. AutoMate is mobile-friendly and in it you will find: technical service bulletins and recall information. maintenance schedules. component locations and wiring diagrams.",
+      "url": "https://chesterlibsc.org/research-databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Biography",
+      "details": "Research historical figures.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Biography In Context\nMeet The People Who Made History | Gale In Context: Biography is an engaging experience for those seeking contextual information on the world’s most influential people. … Biography is built on a foundation of more than 600,000 biographical entries covering international figures from all time periods and areas of study.",
+      "url": "https://chesterlibsc.org/research-databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Bloom’s Literature",
+      "details": "Research literature.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Bloom’s Literature\nBloom’s Literature is an web-based informational resource featuring complete, curated coverage of the most studied authors and their works.",
+      "url": "https://chesterlibsc.org/research-databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Fundamentals",
+      "details": "Explore reference materials for elementary through high school readers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Britannica Fundamentals\nA safe, up-to-date, and age-appropriate information resource for Elementary, Middle, and High School. Discover encyclopedia articles, multimedia, primary sources, games, and other learning resources that support student research and reinforce curriculum standards.",
+      "url": "https://chesterlibsc.org/research-databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Library",
+      "details": "Look up encyclopedia articles and multimedia.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Britannica Library\nA safe, up-to-date, and age-appropriate information resource for Children, Young Adults, and Adults. Discover encyclopedia articles, multimedia, primary sources, e-books, and other learning resources that support student research and reinforce curriculum standards.",
+      "url": "https://chesterlibsc.org/research-databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Chester Newspapers Online",
+      "details": "Read the local historical newspaper archive.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Chester Newspapers Online\nChester Newspapers Online is the archived collection of historical newspapers from Chester hosted at Winthrop University.",
+      "url": "https://chesterlibsc.org/research-databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Health Complete",
+      "details": "Research consumer health.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Consumer Health Complete\nConsumer Health Complete supports the information needs of patients and fosters an overall understanding of health-related topics. This resource provides content covering all key areas of health and wellness, from mainstream medicine to the many perspectives of complementary and holistic medicine.",
+      "url": "https://chesterlibsc.org/research-databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Credo Reference",
+      "details": "Access online reference content.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Credo Reference\nCredo Reference or Credo is an American company that offers online reference content by subscription and partners with libraries to develop information-literacy programs or produce library marketing plans and materials.",
+      "url": "https://chesterlibsc.org/research-databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "CultureGrams",
+      "details": "Explore country reports.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "CultureGrams\nCountry reports that provide snapshots of the world’s cultures. Separate editions for: World, States, Provinces and Kids.",
+      "url": "https://chesterlibsc.org/research-databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "EBSCOhost",
+      "details": "Use the online research platform.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "EBSCOhost Research Databases\nEBSCOhost Research Platform. EBSCOhost is an intuitive online research platform used by thousands of institutions and millions of users worldwide. With quality databases and search features, EBSCOhost helps researchers of all kinds find the information they need fast.",
+      "url": "https://chesterlibsc.org/research-databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Escolar",
+      "details": "Use Spanish-language educational reference materials.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Escolar\nBienvenido a Britannica Escolar, un recurso informativo para la educación primaria y secundaria que es seguro, actualizado y apropiado para cada nivel educativo. Descubra los artículos enciclopédicos, los recursos multimedia y otros materiales de aprendizaje que apoyan la investigación de los estudiantes y refuerzan la programación curricular.",
+      "url": "https://chesterlibsc.org/research-databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ferguson’s Career Guidance Center",
+      "details": "Assess interests and find matching careers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Ferguson’s Career Guidance Center\nFerguson’s Career Guidance Center provides tools and resources to help you assess your interests, identify professions that match them, and prepare for your career. Whether you’re a student headed for your first job or an experienced worker seeking new challenges, begin your journey with this database.",
+      "url": "https://chesterlibsc.org/research-databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Gale eBooks",
+      "details": "Read analysis of short stories and poetry.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale eBooks – Short Stories and Poetry\nTwo new collections from Gale eBooks for middle school students through adults. Both databases provide analysis and discussion of materials from all time periods, nations, and cultures. Overviews of themes, images, characters, and more help students sort through the best known poems and short stories of all time. Each database provides information about media adaptations, suggested readings on similar themes and topics, as well as classroom aides.",
+      "url": "https://chesterlibsc.org/research-databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Elementary",
+      "details": "Explore database research for elementary students.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale In Context: Elementary\nGale In Context: Elementary (formerly Kids InfoBits), introduces elementary school students to database searching with easy-to-use resources featuring age-appropriate, curriculum-related content.",
+      "url": "https://chesterlibsc.org/research-databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList K-8 Plus",
+      "details": "Find fiction for K–8 readers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "NoveList K-8 Plus\nNoveList K-8 is your solution for integrating fiction across the curriculum. With a fun and intuitive interface, and extensive proprietary content, NoveList K-8 will be the resource you and your young readers turn to when looking for the next book to read.",
+      "url": "https://chesterlibsc.org/research-databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "details": "Find reading recommendations for fiction.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "NoveList Plus\nNoveList is a comprehensive readers’ advisory solution for fiction lovers. With an intuitive interface and extensive proprietary content, NoveList answers the question: What should I read next?",
+      "url": "https://chesterlibsc.org/research-databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Opposing Viewpoints",
+      "details": "Compare opinions on social issues.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Opposing Viewpoints In Context\nOpposing Viewpoints is an engaging online experience for those seeking contextual information and opinions on hundreds of today’s hottest social issues. Drawing on the acclaimed Greenhaven Press series, the solution features continuously updated viewpoints, topic overviews, full-text magazines, academic journals, news articles, primary source documents, statistics, images, videos, audio files and links to vetted websites organized into a user-friendly portal experience.",
+      "url": "https://chesterlibsc.org/research-databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "PebbleGo",
+      "details": "Research answers for grades K–3.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "PebbleGo\nWhere K-3 Students Go to Find Answers.",
+      "url": "https://chesterlibsc.org/research-databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "PebbleGo Next",
+      "details": "Research answers for grades 3–5.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "PebbleGo Next\nWhere 3-5 Grade Students Go to Find Answers.",
+      "url": "https://chesterlibsc.org/research-databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Points of View Reference Center",
+      "details": "Read essays on multiple sides of an issue.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Points of View Reference Center\nPoints of View Reference Center is a full-text database designed to provide students with a series of essays that present multiple sides of a current issue. The database provides 200 topics, each with an overview (objective background/description), point (argument) and counterpoint (opposing argument).",
+      "url": "https://chesterlibsc.org/research-databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Micro libraries and bookmobile",
+      "details": "Use materials at community sites and receive monthly bookmobile assistance.",
+      "limits": "Return to the same site or a Chester County library.",
+      "restrictions": "unknown",
+      "quote": "Bookmobile Services:\nThe Chester County Library has “micro libraries” set up in different areas of Chester County, including Lowry’s Town Hall and Fort Lawn Community Center. Stop by these locations and check out what’s available! Feel free to enjoy all materials available, and when finished, please return back to the book drop at the same location, or at any Chester County Library branch.\nBookmobile Schedule:\nThe Bookmobile will visit these sites monthly, and the Outreach Librarian will be onsite for library assistance according to the following schedule:",
+      "url": "https://chesterlibsc.org/outreach-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting rooms",
+      "details": "Reserve space for a qualifying public gathering.",
+      "limits": "Reserve one week to one month ahead. $25 refundable deposit except in the Anne Collins Room. Nonprofits need tax documentation for free use. Individuals and for-profit groups must donate $50.",
+      "restrictions": "Approved application and adult signatory. Local card in good standing or government address ID for nonlocals. No profit-making or advertising.",
+      "quote": "The Chester County Library is pleased to offer our meeting rooms to our patrons. Our meeting rooms must operate under the following guidelines in order to best benefit our patrons.\nLibrary meeting spaces may be booked on a first-come, first-served basis for public gatherings of the following types of groups:\nCommunity groups with a cultural, educational, or civic emphasis under non-profit sponsorship.\nGovernmental agencies, municipal and state.\nFor-profit organizations as long as they do not use the room for profit-making or advertising.\nRequirements:\nPossess a Chester County Library card in good standing (good standing means no fines or fees over $5.00). If not from Chester, must show government issued id with address.\nComplete & have approved Meeting Room application\nAssign 18-year-old or older person who will denote responsibility with signature\nSchedule a meeting no less than one week/no more than one month in advance\nSchedule meeting only during open library hours (exception: library and government programs)\nEnsure meeting attendees under the age of 13 remain with their group at all times\nPay $25 refundable damage deposit at least 24 hours prior to meeting (cash or check) – The Anne Collins Room does not require a deposit since food and drink are not allowed in that room.\nProvide IRS 501c3form as proof of non-profit status in order to use room free of charge or provide $50 donation to library in order for individual or profit-making group/organization to reserve room",
+      "url": "https://chesterlibsc.org/meeting-room-policy-application/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "SCLENDS",
+      "details": "Search the shared catalog and request delivery from another participating library.",
+      "limits": "Available circulating items.",
+      "restrictions": "unknown",
+      "quote": "SCLENDS is a consortium of 30 county libraries and the State Library that has agreed to share resources and circulating materials.\nSCLENDS libraries share a single catalog allowing patrons to search for items in all of the libraries as easily as you search for items in your home library. Requesting items is as simple as clicking a button. Within a few days, any available circulating item can be delivered from any SCLENDS library across the state.",
+      "url": "https://www.statelibrary.sc.gov/index.php/south-carolinians/sclends",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Chester County Library",
+          "url": "https://www.statelibrary.sc.gov/index.php/south-carolinians/sclends",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://chesterlibsc.org/chester-main-library/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://chesterlibsc.org/apply-for-a-library-card/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sc-chestcard.txt.gz"
+    },
+    {
+      "url": "https://chesterlibsc.org/borrowing-guidelines/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sc-chestloans.txt.gz"
+    },
+    {
+      "url": "https://chesterlibsc.org/online-library/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sc-chestdig.txt.gz"
+    },
+    {
+      "url": "https://chesterlibsc.org/research-databases/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sc-chestdb.txt.gz"
+    },
+    {
+      "url": "https://chesterlibsc.org/outreach-services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sc-chestout.txt.gz"
+    },
+    {
+      "url": "https://chesterlibsc.org/meeting-room-policy-application/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sc-chestroom.txt.gz"
+    },
+    {
+      "url": "https://www.statelibrary.sc.gov/index.php/south-carolinians/sclends",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sc-lends.txt.gz"
+    }
+  ]
+}
