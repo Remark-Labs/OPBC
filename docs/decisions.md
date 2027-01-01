@@ -1,5 +1,19 @@
 # Decisions
 
+## 2027-01-01 · Keep partner evidence and local outage history together
+
+- The [Missouri](https://molib2go.overdrive.com/support/card) and
+  [Kentucky](https://kyunbound.overdrive.com/support/card) digital directories
+  identify nine Missouri systems and Floyd County among the current
+  outages. Matched Stone County by system and the roster town of Galena.
+  Reused the saved membership and collection text. No assumption about a
+  partner's PIN, loan cap, fee or eligibility was transferred to a library.
+- The local record needs to retain supported perks while retries are pending.
+  Use the existing partner review structure with `local_status` set to
+  `site_unreachable`. Keep these records out of final coverage and local
+  reads. Preserve every original failure and apply the same retry checks.
+  At the time of conversion 23 outages still required 46 later-day checks.
+
 ## 2027-01-01 · Missouri programs
 
 - The state library lists [MOREnet resources](https://www.sos.mo.gov/library/MOREnetResources)

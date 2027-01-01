@@ -1,7 +1,8 @@
 {
-  "status": "site_unreachable",
+  "status": "done",
   "url": "https://www.wrightcounty.lib.mo.us/robots.txt",
   "date_read": "2027-01-01",
-  "details": "The Missouri Evergreen directory identified Wright County Library. Two shard 3 requests to this host failed to establish a connection on January 1 UTC, in separate batches at 06:43 and 06:46. Neither returned an HTTP status. Each later retry must be on a different UTC date.",
-  "retries": []
+  "details": "The Missouri Evergreen directory identified Wright County Library. Two shard 3 requests to this host failed to establish a connection on January 1 UTC, in separate batches at 06:43 and 06:46. Neither returned an HTTP status. Each later retry must be on a different UTC date. The Missouri Libraries 2Go directory identifies Wright County Library as a participant. The local site still needs later-day verification.",
+  "retries": [],
+  "local_status": "site_unreachable"
 }

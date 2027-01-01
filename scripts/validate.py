@@ -146,7 +146,7 @@ def check_review(review, status):
     if "local_status" in review:
         required.add("local_status")
         require(status == "done" and review["local_status"] in
-                {"no_website", "blocked_by_robots", "nothing_found"},
+                {"no_website", "blocked_by_robots", "nothing_found", "site_unreachable"},
                 "local_status requires a partner-supported record and a local site finding")
     fields(review, required)
     require(review["status"] == status and status in {"site_unreachable", "no_website", "nothing_found", "done"},
@@ -156,16 +156,16 @@ def check_review(review, status):
     require(isinstance(review["retries"], list), "expected retry list")
     today = datetime.now(timezone.utc).date().isoformat()
     require(initial <= today, "future review")
+    local_status = review.get("local_status", status)
     previous = initial
     for attempt in review["retries"]:
         fields(attempt, {"url", "date_read", "details"})
         _, day = page_key(attempt)
         text(attempt["details"], "failure observed")
-        require(status == "site_unreachable" and previous < day <= today,
+        require(local_status == "site_unreachable" and previous < day <= today,
                 "retries require distinct later days in chronological order")
         previous = day
-    return (status == "no_website" or review.get("local_status") == "no_website"
-            or len(review["retries"]) >= 2)
+    return local_status == "no_website" or len(review["retries"]) >= 2
 
 
 def validate(root):

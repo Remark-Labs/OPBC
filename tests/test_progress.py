@@ -105,6 +105,24 @@ class CoordinatorTests(unittest.TestCase):
                 check_review(dict(review, local_status="done"), "done")
             with self.assertRaisesRegex(ValueError, "local_status"):
                 check_review(dict(review, status="site_unreachable"), "site_unreachable")
+            review.update(local_status="site_unreachable", details="Connection failed")
+            path.write_text(json.dumps(review))
+            self.assertEqual(counts(root)[-1], [("AK0001", "site_unreachable")])
+            self.assertIn("2025-03-01", follow_up(root, "AK0001", "done"))
+            retry = dict(**source, details="Still down")
+            with self.assertRaises(ValueError):
+                check_review(dict(review, retries=[retry]), "done")
+            review["retries"].append(dict(retry, date_read="2025-03-01"))
+            path.write_text(json.dumps(review))
+            self.assertEqual(counts(root)[-1], [("AK0001", "site_unreachable")])
+            self.assertIn("2025-03-02", follow_up(root, "AK0001", "site_unreachable"))
+            review["retries"].append(dict(retry, date_read="2025-03-02"))
+            path.write_text(json.dumps(review))
+            self.assertEqual(counts(root)[-1], [])
+            self.assertEqual(counts(root)[2][2], 0)
+            with self.assertRaises(ValueError):
+                check_review(dict(review, local_status="blocked_by_robots"), "done")
+            review["retries"].clear()
             del review["local_status"]
             review.update(status="site_unreachable", details="Connection failed")
             path.write_text(json.dumps(review))

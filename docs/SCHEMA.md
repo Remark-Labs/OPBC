@@ -150,6 +150,13 @@ local site with the directory and search evidence described above. This
 resolves the local website question while keeping it outside the read count.
 A partner listing alone never establishes that a local website is missing.
 Keep the source naming the library and the service terms with the perk.
+For an unreachable site with independent program evidence, set the record
+and review status to `done` and the review's `local_status` to
+`site_unreachable`. Preserve the original failure URL, date and retry history.
+The system remains provisional for conditions 1 and 2 until the same two
+later UTC retry days are documented. It never counts as a local read from
+partner evidence alone. If the site recovers, review it and retain the
+supported partner benefits when replacing the record and clearing the flag.
 
 ## Common service boundaries
 
