@@ -20,7 +20,7 @@
   },
   "perks": [
     {
-      "type": "in_person_services",
+      "type": "public_computers_and_wifi",
       "name": "Public computers",
       "details": "Use a public computer.",
       "quote": "Public computer can be used for one hour per day with a library card or picture ID",
@@ -30,7 +30,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "public_computers_and_wifi",
       "name": "Wi-Fi",
       "details": "Free wireless internet during opening hours.",
       "quote": "Free wireless internet access is offered during library hours",
@@ -40,7 +40,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "in_person_services",
+      "type": "document_services",
       "name": "Wireless printing",
       "details": "Print from a personal device at standard rates.",
       "quote": "Wireless printing from your own digital devices is available and standard printing charges apply",
@@ -66,16 +66,6 @@
       "quote": "The Buckeye Public Library System is a participant in the Act One Culture Pass program. Culture Passes provide free admission for two people at a participating arts and cultural institutions. A pass is checked out from the library and a receipt will be given to the patron that can be redeemed at the location. Supplies are limited and available on a first come, first serve basis. Please see the list of locations or visit the library catalog to search for availability. See the Act One instructions.",
       "limits": "unknown",
       "restrictions": "First come, first served.",
-      "url": "https://www.buckeyeaz.gov/community/residents/library/classes-programs-and-info",
-      "date_read": "2027-01-01"
-    },
-    {
-      "type": "in_person_services",
-      "name": "Babytimes and Storytimes",
-      "details": "Library programs for babies and children.",
-      "quote": "The Buckeye Public Library System offers fun and engaging Babytimes and Storytimes.",
-      "limits": "unknown",
-      "restrictions": "unknown",
       "url": "https://www.buckeyeaz.gov/community/residents/library/classes-programs-and-info",
       "date_read": "2027-01-01"
     },
@@ -380,7 +370,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "interlibrary_loan",
       "name": "MAX",
       "details": "Request titles unavailable in Buckeye through participating county libraries.",
       "quote": "Buckeye is a member of MAX, which is a collection-sharing service for participating library systems in Maricopa County.\nWith your Buckeye library card, you can search the MAX catalog for titles that are not available in Buckeye. If a copy is available from one of the MAX libraries, you can request that title and it will be sent to your preferred pick-up branch in Buckeye. Most items can be checked out and returned just like regular Buckeye items.",
@@ -390,7 +380,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "interlibrary_loan",
       "name": "Interlibrary loan",
       "details": "Request books from other libraries. A $10 fee applies to uncollected loans.",
       "quote": "We work with other libraries in and outside of the state to connect you with your next great book!",

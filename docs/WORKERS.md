@@ -19,6 +19,10 @@ worktrees. Never switch a shared checkout underneath another worker.
 - Refresh [the taxonomy](../data/taxonomy.json) and [service boundaries](SCHEMA.md#common-service-boundaries)
   before every batch. In particular, use the dedicated types for interlibrary
   loans, public computing, document services and local circulation benefits.
+- Skip events, including weekly story times, clubs, workshops and seasonal
+  meetings. A service can still qualify independently, such as an on-demand
+  course, one-on-one appointment, room reservation or book club kit. Quote
+  the service itself. Exclude calendars, hours and branch listings.
 - Start from the latest merged main. Process the roster in ID order, skipping
   existing records. Confirm the official site against the library's location.
   Prefer public state library directories. Log the directory link and matching

@@ -1,5 +1,20 @@
 # Decisions
 
+## 2027-01-01 · Event listings in several shards
+
+- Removed 38 entries for story sessions, clubs, recurring meetings, workshops
+  and similar activities across Alaska, Arkansas, Arizona and Colorado. The
+  Delta Junction record (AK0019) now has no in-scope findings. Keep the
+  snapshots for later review. Retain self-directed reading tools, reservable
+  rooms, learning materials and equipment available outside scheduled events.
+  For Glendale and West Custer, narrow the claims to recordings and lessons.
+- The first Arizona batch landed alongside the taxonomy change. Reclassified
+  52 services across Arizona and Colorado using the current definitions and
+  recovered three services from saved text at Safford, Chandler and Mohave.
+  Excluded a temporarily suspended interlibrary loan service at Tempe.
+- Logged the first failure day for AR0043 following the worker’s two TLS
+  errors. Leave certificate validation enabled on subsequent visits.
+
 ## 2027-01-01 · Recovery of the first Alabama batch
 
 - The worker checkout still had 14 unpublished Alabama records. Copied its

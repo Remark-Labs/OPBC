@@ -10,7 +10,7 @@
   },
   "perks": [
     {
-      "type": "in_person_services",
+      "type": "public_computers_and_wifi",
       "name": "Public computers",
       "details": "Use computers for internet access, applications and documents.",
       "quote": "Computers and Devices: We provide access to computers for all library users, enabling you to browse the internet, use applications, or work on documents.",
@@ -20,7 +20,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "public_computers_and_wifi",
       "name": "Wi-Fi",
       "details": "Free wireless internet access.",
       "quote": "WiFi Usage: Stay connected with our complimentary and reliable WiFi service, whether you’re studying, working, or simply browsing the internet.",
@@ -30,7 +30,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "in_person_services",
+      "type": "document_services",
       "name": "Document services",
       "details": "Printing, copying, scanning and faxing.",
       "quote": "Print, Copy, Scan, Fax: We support all your document needs – from printing and copying to scanning and faxing.",
@@ -40,7 +40,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "in_person_services",
+      "type": "document_services",
       "name": "Mobile printing",
       "details": "Send print jobs from a mobile device.",
       "quote": "Mobile Printing: Need to print directly from your mobile device? No problem! We provide easy-to-follow instructions for mobile printing.",
@@ -127,6 +127,16 @@
       "limits": "unknown",
       "restrictions": "unknown",
       "url": "https://www.mohavecountylibrary.us/research/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Guest computer pass",
+      "details": "Request day access to library computers.",
+      "quote": "Adults (18+) without a library card may request a guest pass with valid ID. Guest passes are valid for one day. Minors may receive a guest pass if accompanied by a parent or guardian in good standing, as defined by the Library Circulation Policy. Guest passes are not available for patrons who qualify for a library card or who have a card that is not in good standing.",
+      "limits": "One day.",
+      "restrictions": "Adults with ID or minors accompanied by a parent or guardian in good standing. Excludes people eligible for a card or with a card in poor standing.",
+      "url": "https://www.mohavecountylibrary.us/in-the-library/",
       "date_read": "2027-01-01"
     }
   ],
