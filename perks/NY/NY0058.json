@@ -1,0 +1,89 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "quote": "You will need to visit our library in person to sign up for a library card. Please bring Photo ID.",
+      "url": "https://ripleylibrary.org/circulation-faqs/",
+      "date_read": "2027-01-01",
+      "details": "In-person registration with photo ID required."
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Books and audiobooks",
+      "limits": "Five new books at a time.",
+      "restrictions": "unknown",
+      "quote": "We loan out our Books and Audiobooks for 14 days.",
+      "url": "https://ripleylibrary.org/circulation-faqs/",
+      "date_read": "2027-01-01",
+      "details": "Borrow books and audiobooks for 14 days.",
+      "additional_sources": [
+        {
+          "quote": "We allow patrons to check out 5 New Books at one time.",
+          "url": "https://ripleylibrary.org/circulation-faqs/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "DVDs, magazines and video games",
+      "limits": "Ten DVDs at a time.",
+      "restrictions": "unknown",
+      "quote": "We loan out our DVDs, Magazines, & Video Games for 7 days.",
+      "url": "https://ripleylibrary.org/circulation-faqs/",
+      "date_read": "2027-01-01",
+      "details": "Seven-day loans.",
+      "additional_sources": [
+        {
+          "quote": "We allow patrons to check out out 10 DVDs at one time.",
+          "url": "https://ripleylibrary.org/circulation-faqs/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "limits": "Two renewals for most items and one for the newest items.",
+      "restrictions": "unknown",
+      "quote": "Yes, we allow 2 renewals on most items. We allow 1 renewal on our newest items. Renew your items in your online account or call the library at 716-736-3913 for assistance.",
+      "url": "https://ripleylibrary.org/circulation-faqs/",
+      "date_read": "2027-01-01",
+      "details": "Renew online or call for help."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Online holds",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "You can place holds in your online account. Please call the library at 716-736-3913 if you need assistance in placing a hold.",
+      "url": "https://ripleylibrary.org/circulation-faqs/",
+      "date_read": "2027-01-01",
+      "details": "Place holds online or call for assistance."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://ripleylibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://ripleylibrary.org/policies/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://ripleylibrary.org/circulation-faqs/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    }
+  ]
+}
