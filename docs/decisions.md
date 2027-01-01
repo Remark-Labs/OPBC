@@ -1552,3 +1552,21 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - MO0151, MO0160, MO0162, MO0164 and MO0166 · Robots rules disallow GPTBot. No content pages requested.
 - MO0141 · Preserved the St. James nonresident rate table with its eligibility statement. The printing page lists copying in a heading only, so only printing is recorded.
 - MO0147 · The Library of Things page lists items without a sentence stating that they can be borrowed. No individual item loans were inferred. The computer page gives both 16 and 18 as age thresholds for visitors without a card, so that threshold remains unknown. The eCard closure applies specifically to new eCard applications.
+
+## 2027-01-01 · Worker 3, tenth batch
+
+- MO0168, MO0169, MO0173 and MO0179 · The project checker found explicit GPTBot exclusions. MO0174 and MO0175 each have a later wildcard group disallowing all paths. No content requested from any of these six hosts.
+- MO0178 · Cedar County timed out twice while connecting to the robots endpoint. No HTTP response or content pages.
+- MO0190, MO0198, MO0199, MO0205 and MO0233 · Explicit GPTBot exclusions. Stopped before opening the homepages.
+- MO0172 · The FAQ gives an ambiguous color printing rate. Preserved the exact wording and the explicit order cap without normalizing that rate.
+- MO0180 · The update labeled NEW explicitly resumes interlibrary loan after a temporary suspension described lower on the page. Omitted uncertain pandemic-era restrictions and temporary online offers.
+- MO0231 · Ste. Genevieve returned HTTP 403 on the homepage after an allowed robots check. Stopped on this host and deferred the record.
+- MO0181 and MO0227 · Two separate connection timeouts at each robots endpoint, with no HTTP response.
+- MO0234 · The homepage explicitly confirms Kanopy. Other resources appear as links only, and the patron policy is a PDF, so no additional services or card rules were inferred.
+- MO0206 · Preserved the digital lending eligibility sentence without the adjacent default credential instructions. The printing page lists the same daily allowance for local and mobile printing. No separate or cumulative allowance was inferred.
+- MO0228 and MO0229 · Omitted labels and general educational links without an explicit offer. Caldwell’s virtual library page confirms that cloudLibrary is now available.
+- MS0001–MS0003 · Bolivar confirms that the Mississippi Library Commission did not renew hoopla. Omitted Yalobusha’s claim tied to that subscription and Bolivar’s superseded notice. Benton separately advertises free borrowing with a library card and does not identify the commission as its provider. Retained only its local claim. Bolivar’s HeritageQuest access requires a separate commission card, so only the stated card arrangement was counted.
+- MS0002 · The library’s eligibility question and answer plus proof-of-residence sentence support the resident rule. Extended service is undefined. No fee or geographic extension inferred.
+- MO0232 · The directory domain displayed only its name. Adrian’s dedicated library site lists the Adrian mailing address and phone. Counted both homepages within the eight-page cap.
+- MS0003 · Portable chargers are for library use only. Classified charging equipment as other, since it is neither a take-home device nor equipment for making or digitizing materials.
+- MS0004 · The local FAQ specifically offers hoopla digital books to cardholders. It does not tie this service to the discontinued commission subscription. Quoted the shared printing, faxing and scanning heading with its fee statement and left amounts unknown.
