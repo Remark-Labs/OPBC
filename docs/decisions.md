@@ -1,5 +1,17 @@
 # Decisions
 
+## 2027-01-01 · Local coverage after #181 and #183
+
+- Reviewed NY0113, NY0114, NY0116, NY0123 and NY0128 from #181.
+  The Clinton-Essex-Franklin Library System supports 66 benefits, but
+  none of the five has a substantive local read. Opened five reviews
+  and kept the regional evidence. All 136 excerpts match archived text
+  and all 37 page entries passed checks against the worker’s cached rules.
+- Upper Jay’s robots check returned HTML after a redirect. Left the
+  local status unresolved. The other four listings and municipal pages
+  provided no local service evidence. A social media link alone cannot
+  establish that a library has no website.
+
 ## 2027-01-01 · Minnesota from Watonwan County through St. Charles
 
 - Continued shard 4 in descending roster order. Matched 16 systems to
