@@ -1,0 +1,933 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "A driver’s license or another form of documentation is needed to show that you are a resident of Oakland.",
+      "quote": "A driver’s license or another form of documentation is needed to show that you are a resident of Oakland.",
+      "url": "https://oaklandnjlibrary.org/library-card/",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Using your Oakland library card, you can borrow and return books and other materials at any BCCLS member library just the same as at the Oakland library although some restrictions may apply at some member libraries.",
+      "quote": "Using your Oakland library card, you can borrow and return books and other materials at any BCCLS member library just the same as at the Oakland library although some restrictions may apply at some member libraries.",
+      "url": "https://oaklandnjlibrary.org/library-card/",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": {
+      "details": "Also, you can apply for a temporary card by clicking here.",
+      "quote": "Also, you can apply for a temporary card by clicking here.",
+      "url": "https://oaklandnjlibrary.org/library-card/",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Children’s cards",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "For children five years or older, a parent or guardian must sign permission and accept responsibility for all materials checked out on a minor’s card.",
+      "quote": "For children five years or older, a parent or guardian must sign permission and accept responsibility for all materials checked out on a minor’s card.",
+      "url": "https://oaklandnjlibrary.org/library-card/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The parent or guardian must present identification to verify address.",
+          "url": "https://oaklandnjlibrary.org/library-card/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Borrowing limit",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "A maximum of 50 items can be borrowed at any point in time.",
+      "quote": "A maximum of 50 items can be borrowed at any point in time.",
+      "url": "https://oaklandnjlibrary.org/library-card/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Borrowers must present a library card that is valid for use at this library.",
+          "url": "https://oaklandnjlibrary.org/library-card/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Fines are not assessed for days the library is closed.",
+          "url": "https://oaklandnjlibrary.org/library-card/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note that these fines are for items owned by Oakland.",
+          "url": "https://oaklandnjlibrary.org/library-card/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Items borrowed from other libraries are charged using that library’s fine schedule.",
+          "url": "https://oaklandnjlibrary.org/library-card/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "A patron’s borrowing privileges will be blocked when outstanding fines reach $10.00 or if 10 or more items are overdue.",
+          "url": "https://oaklandnjlibrary.org/library-card/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "You can also renew most items.",
+      "quote": "You can also renew most items.",
+      "url": "https://oaklandnjlibrary.org/library-card/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You can find out what materials are checked out on your card, when they are due, and if there are any fines or fees expected.",
+          "url": "https://oaklandnjlibrary.org/library-card/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "BCCLS holds",
+      "limits": "We will let you know when it arrives and hold it for you at the front desk for up to four business days.",
+      "restrictions": "unknown",
+      "details": "You may request a hold on almost any item in the BCCLS catalog.",
+      "quote": "You may request a hold on almost any item in the BCCLS catalog.",
+      "url": "https://oaklandnjlibrary.org/library-card/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "If you placed a request for an item using our online catalog, you must pick up the item with the same library card you used to place the request.",
+          "url": "https://oaklandnjlibrary.org/library-card/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "We will let you know when it arrives and hold it for you at the front desk for up to four business days.",
+          "url": "https://oaklandnjlibrary.org/library-card/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Use the online catalog or see library staff to place a hold.",
+          "url": "https://oaklandnjlibrary.org/library-card/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "This means that if a BCCLS library doesn’t have what you want, we will look for it in more places.",
+      "quote": "This means that if a BCCLS library doesn’t have what you want, we will look for it in more places.",
+      "url": "https://oaklandnjlibrary.org/library-card/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Public and university libraries throughout New Jersey, the country and even around the world, participate in lending materials to other libraries!",
+          "url": "https://oaklandnjlibrary.org/library-card/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please see a library staff member to open a request.",
+          "url": "https://oaklandnjlibrary.org/library-card/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note that all ILL materials must be returned directly to the Oakland Public Library.",
+          "url": "https://oaklandnjlibrary.org/library-card/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Bergen Community College library access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Residents of Bergen County may use their public library card at the Sidney Silverman Library of Bergen Community College located at 400 Paramus Road, Paramus, NJ 07652, 201-447-7100.",
+      "quote": "Residents of Bergen County may use their public library card at the Sidney Silverman Library of Bergen Community College located at 400 Paramus Road, Paramus, NJ 07652, 201-447-7100.",
+      "url": "https://oaklandnjlibrary.org/library-card/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LinkedIn Learning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access LinkedIN Learning Online for free HERE.",
+      "quote": "Access LinkedIN Learning Online for free HERE.",
+      "url": "https://oaklandnjlibrary.org/library-card/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Guggenheim Museum",
+      "limits": "Pass must be returned within 3 days of being borrowed.",
+      "restrictions": "Please note you will need a valid adult library card to use any passes.",
+      "details": "Library pass provides free express admission for four adults or students, as well as discounted $5 passes for a maximum of 2 additional guests.",
+      "quote": "Library pass provides free express admission for four adults or students, as well as discounted $5 passes for a maximum of 2 additional guests.",
+      "url": "https://oaklandnjlibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Guggenheim Museum, often referred to as The Guggenheim, is a famous art museum located at 1071 Fifth Avenue on the corner of East 89th Street in the Upper East Side neighborhood of Manhattan, New York City.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note you will need a valid adult library card to use any passes.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Except in the case where we provide multiple vouchers, passes are available on a first-come first-serve basis.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "We do not offer reservations at this time.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Don’t forget about OPL’s Museum Pass Program for Oakland residents.",
+          "url": "https://oaklandnjlibrary.org/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Children under 12 are always free.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Pass must be returned within 3 days of being borrowed.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "American Museum of Natural History",
+      "limits": "unknown",
+      "restrictions": "Please note you will need a valid adult library card to use any passes.",
+      "details": "The Oakland Library has $7.00 vouchers available for purchase to the museum.",
+      "quote": "The Oakland Library has $7.00 vouchers available for purchase to the museum.",
+      "url": "https://oaklandnjlibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Museum of Natural History is located on the Upper West Side of Manhattan, New York City at 200 Central Park West New York, NY.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note you will need a valid adult library card to use any passes.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Except in the case where we provide multiple vouchers, passes are available on a first-come first-serve basis.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "We do not offer reservations at this time.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Don’t forget about OPL’s Museum Pass Program for Oakland residents.",
+          "url": "https://oaklandnjlibrary.org/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Vouchers can be redeemed for free admission to the museum’s permanent collection plus one special exhibition or show of your choice.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Brooklyn Botanic Garden",
+      "limits": "unknown",
+      "restrictions": "Please note you will need a valid adult library card to use any passes.",
+      "details": "Library pass allows free admission for two adults and accompanying children 17 and under.",
+      "quote": "Library pass allows free admission for two adults and accompanying children 17 and under.",
+      "url": "https://oaklandnjlibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Brooklyn Botanic Garden is a botanical garden in the borough of Brooklyn, New York City located at 990 Washington Ave.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note you will need a valid adult library card to use any passes.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Except in the case where we provide multiple vouchers, passes are available on a first-come first-serve basis.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "We do not offer reservations at this time.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Don’t forget about OPL’s Museum Pass Program for Oakland residents.",
+          "url": "https://oaklandnjlibrary.org/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Upon entrance you will be required to show membership card and email confirmation.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Storm King Art Center",
+      "limits": "unknown",
+      "restrictions": "Please note you will need a valid adult library card to use any passes.",
+      "details": "Each museum pass provides free six person car admission to the art center.",
+      "quote": "Each museum pass provides free six person car admission to the art center.",
+      "url": "https://oaklandnjlibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Storm King Art Center is an open-air museum located at 1 Museum Road, New Windsor, New York.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note you will need a valid adult library card to use any passes.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Except in the case where we provide multiple vouchers, passes are available on a first-come first-serve basis.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "We do not offer reservations at this time.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Don’t forget about OPL’s Museum Pass Program for Oakland residents.",
+          "url": "https://oaklandnjlibrary.org/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Time entry tickets are required for all visitors and must be reserved in advance.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Intrepid Sea, Air & Space Museum",
+      "limits": "unknown",
+      "restrictions": "Please note you will need a valid adult library card to use any passes.",
+      "details": "Library pass allows free admission for two adults and two children, as well as access to the express admission line and discounted guest tickets.",
+      "quote": "Library pass allows free admission for two adults and two children, as well as access to the express admission line and discounted guest tickets.",
+      "url": "https://oaklandnjlibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Intrepid Sea, Air & Space Museum is an American military and maritime history museum in New York City with a collection of museum ships.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note you will need a valid adult library card to use any passes.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Except in the case where we provide multiple vouchers, passes are available on a first-come first-serve basis.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "We do not offer reservations at this time.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Don’t forget about OPL’s Museum Pass Program for Oakland residents.",
+          "url": "https://oaklandnjlibrary.org/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum pass and library card are required for admission.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Morris Museum",
+      "limits": "unknown",
+      "restrictions": "Please note you will need a valid adult library card to use any passes.",
+      "details": "The Morris Museum pass allows 2 Adults and 3 Children to visit the museum free of charge.",
+      "quote": "The Morris Museum pass allows 2 Adults and 3 Children to visit the museum free of charge.",
+      "url": "https://oaklandnjlibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Morris Museum has several permanent exhibits, as well as special exhibits.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note you will need a valid adult library card to use any passes.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Except in the case where we provide multiple vouchers, passes are available on a first-come first-serve basis.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "We do not offer reservations at this time.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Don’t forget about OPL’s Museum Pass Program for Oakland residents.",
+          "url": "https://oaklandnjlibrary.org/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum of the Moving Image",
+      "limits": "Limit 6 per household.",
+      "restrictions": "Please note you will need a valid adult library card to use any passes.",
+      "details": "The Oakland Public Library has 100 individual guest passes available on a first-come first-serve basis free of charge.",
+      "quote": "The Oakland Public Library has 100 individual guest passes available on a first-come first-serve basis free of charge.",
+      "url": "https://oaklandnjlibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Museum of the Moving Image is a media museum located in a former building of the historic Astoria Studios, in the Astoria neighborhood in Queens, New York City.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note you will need a valid adult library card to use any passes.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Except in the case where we provide multiple vouchers, passes are available on a first-come first-serve basis.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "We do not offer reservations at this time.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Don’t forget about OPL’s Museum Pass Program for Oakland residents.",
+          "url": "https://oaklandnjlibrary.org/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Once the passes are depleted no more will be available until the following year.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Limit 6 per household.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Montclair Art Museum",
+      "limits": "unknown",
+      "restrictions": "Please note you will need a valid adult library card to use any passes.",
+      "details": "Pass provides access for 2 adults and all children within the family.",
+      "quote": "Pass provides access for 2 adults and all children within the family.",
+      "url": "https://oaklandnjlibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Montclair Art Museum is located at 3 South Mountain Avenue, Montclair NJ 07042.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note you will need a valid adult library card to use any passes.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Except in the case where we provide multiple vouchers, passes are available on a first-come first-serve basis.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "We do not offer reservations at this time.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Don’t forget about OPL’s Museum Pass Program for Oakland residents.",
+          "url": "https://oaklandnjlibrary.org/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Library has two (2) passes available on a first come first serve basis.",
+          "url": "https://oaklandnjlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Hoopla ebooks, comics and audiobooks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow and enjoy audiobooks, eBooks, comics, movies, TV, magazines, or music everywhere you have a screen, computer, phone, car, or even your TV!",
+      "quote": "Borrow and enjoy audiobooks, eBooks, comics, movies, TV, magazines, or music everywhere you have a screen, computer, phone, car, or even your TV!",
+      "url": "https://oaklandnjlibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Hoopla syncs across all your devices, so you can stream titles immediately or whenever you’re in the mood.",
+          "url": "https://oaklandnjlibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Most titles can also be downloaded to your phone or tablet.",
+          "url": "https://oaklandnjlibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla video and music",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow and enjoy audiobooks, eBooks, comics, movies, TV, magazines, or music everywhere you have a screen, computer, phone, car, or even your TV!",
+      "quote": "Borrow and enjoy audiobooks, eBooks, comics, movies, TV, magazines, or music everywhere you have a screen, computer, phone, car, or even your TV!",
+      "url": "https://oaklandnjlibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Hoopla syncs across all your devices, so you can stream titles immediately or whenever you’re in the mood.",
+          "url": "https://oaklandnjlibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Most titles can also be downloaded to your phone or tablet.",
+          "url": "https://oaklandnjlibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Hoopla magazines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow and enjoy audiobooks, eBooks, comics, movies, TV, magazines, or music everywhere you have a screen, computer, phone, car, or even your TV!",
+      "quote": "Borrow and enjoy audiobooks, eBooks, comics, movies, TV, magazines, or music everywhere you have a screen, computer, phone, car, or even your TV!",
+      "url": "https://oaklandnjlibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Hoopla syncs across all your devices, so you can stream titles immediately or whenever you’re in the mood.",
+          "url": "https://oaklandnjlibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Most titles can also be downloaded to your phone or tablet.",
+          "url": "https://oaklandnjlibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "With Mango Languages you can start learning a new language today!",
+      "quote": "With Mango Languages you can start learning a new language today!",
+      "url": "https://oaklandnjlibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "This cutting edge language learning tool is free for all Oakland Public Library card holders and can be accessed anywhere with an Internet connection.",
+          "url": "https://oaklandnjlibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "With your library card you can access thousands of critically-acclaimed movies, inspiring documentaries, award-winning foreign films and more!",
+      "quote": "With your library card you can access thousands of critically-acclaimed movies, inspiring documentaries, award-winning foreign films and more!",
+      "url": "https://oaklandnjlibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Kanopy is the best video streaming service for quality, thoughtful entertainment.",
+          "url": "https://oaklandnjlibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby ebooks and audiobooks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Libby by Overdrive allows you to borrow eBooks, audiobooks, magazines, and more!",
+      "quote": "Libby by Overdrive allows you to borrow eBooks, audiobooks, magazines, and more!",
+      "url": "https://oaklandnjlibrary.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby magazines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Libby by Overdrive allows you to borrow eBooks, audiobooks, magazines, and more!",
+      "quote": "Libby by Overdrive allows you to borrow eBooks, audiobooks, magazines, and more!",
+      "url": "https://oaklandnjlibrary.org/digital-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "PressReader",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Enjoy unlimited reading on up to 3 devices with PressReader.",
+      "quote": "Enjoy unlimited reading on up to 3 devices with PressReader.",
+      "url": "https://oaklandnjlibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Read 7,000+ of the world’s most popular newspapers and magazines on your iPhone or iPad.",
+          "url": "https://oaklandnjlibrary.org/digital-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Free public WiFi and computers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "We offer free Wi-Fi and computer access to all visitors during regular library hours listed on our website.",
+      "quote": "We offer free Wi-Fi and computer access to all visitors during regular library hours listed on our website.",
+      "url": "https://oaklandnjlibrary.org/computer-access/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Most, but not all, PCs offer Microsoft Office applications such as Word, Excel, and Publisher.",
+          "url": "https://oaklandnjlibrary.org/computer-access/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "When computers are in high demand we limit time on the computer in order to make resources available to other patrons.",
+          "url": "https://oaklandnjlibrary.org/computer-access/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Printing, copying and scanning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "We also offer printing, scanning, and copying services for a small fee.",
+      "quote": "We also offer printing, scanning, and copying services for a small fee.",
+      "url": "https://oaklandnjlibrary.org/computer-access/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "A copier is available for the public in the AV room.Black & white copies are 10 cents; color copies are 25 cents.",
+          "url": "https://oaklandnjlibrary.org/computer-access/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Scanner: Both copiers are capable of scanning documents to a flash drive.",
+          "url": "https://oaklandnjlibrary.org/computer-access/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "In-library flash drive",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The adult reference desk can lend you a flash drive for only “in library” use.",
+      "quote": "The adult reference desk can lend you a flash drive for only “in library” use.",
+      "url": "https://oaklandnjlibrary.org/computer-access/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "There is no charge.",
+          "url": "https://oaklandnjlibrary.org/computer-access/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Digital projector",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "A digital projector is available for loan with a valid library card.",
+      "quote": "A digital projector is available for loan with a valid library card.",
+      "url": "https://oaklandnjlibrary.org/computer-access/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "There is no charge.",
+          "url": "https://oaklandnjlibrary.org/computer-access/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "An appointment is needed and patrons must call ahead.",
+          "url": "https://oaklandnjlibrary.org/computer-access/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Technology appointments",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "For help with technology including computers, smartphones, tablets, etc. call to schedule an appointment with Luke on Thursdays between 4-8pm.",
+      "quote": "For help with technology including computers, smartphones, tablets, etc. call to schedule an appointment with Luke on Thursdays between 4-8pm.",
+      "url": "https://oaklandnjlibrary.org/computer-access/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Local History Room",
+      "limits": "It also doubles as a cozy workroom for an individual or small group of up to four (4) people.",
+      "restrictions": "The Oakland Public Library provides rooms for use by residents and local non-profit organizations free of charge. For-profit organizations (including tutors) and non-profit organizations NOT based in Oakland, NJ may rent these spaces for a fee as outlined in our fee schedule.",
+      "details": "The Local History Room functions as a place those interested in the history of Oakland can comb through books and documents related to the history of our borough.",
+      "quote": "The Local History Room functions as a place those interested in the history of Oakland can comb through books and documents related to the history of our borough.",
+      "url": "https://oaklandnjlibrary.org/use-a-room/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Oakland Public Library provides rooms for use by residents and local non-profit organizations free of charge.",
+          "url": "https://oaklandnjlibrary.org/use-a-room/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "For-profit organizations (including tutors) and non-profit organizations NOT based in Oakland, NJ may rent these spaces for a fee as outlined in our fee schedule.",
+          "url": "https://oaklandnjlibrary.org/use-a-room/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "It also doubles as a cozy workroom for an individual or small group of up to four (4) people.",
+          "url": "https://oaklandnjlibrary.org/use-a-room/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Maker Space",
+      "limits": "unknown",
+      "restrictions": "The Oakland Public Library provides rooms for use by residents and local non-profit organizations free of charge. For-profit organizations (including tutors) and non-profit organizations NOT based in Oakland, NJ may rent these spaces for a fee as outlined in our fee schedule.",
+      "details": "The Maker Space is an all-purpose room dedicated to crafting and hobby work, and can also be used as a classroom with a max capacity of 25.",
+      "quote": "The Maker Space is an all-purpose room dedicated to crafting and hobby work, and can also be used as a classroom with a max capacity of 25.",
+      "url": "https://oaklandnjlibrary.org/use-a-room/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Oakland Public Library provides rooms for use by residents and local non-profit organizations free of charge.",
+          "url": "https://oaklandnjlibrary.org/use-a-room/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "For-profit organizations (including tutors) and non-profit organizations NOT based in Oakland, NJ may rent these spaces for a fee as outlined in our fee schedule.",
+          "url": "https://oaklandnjlibrary.org/use-a-room/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Community Room",
+      "limits": "The maximum capacity for this room is 75 adults.",
+      "restrictions": "The Oakland Public Library provides rooms for use by residents and local non-profit organizations free of charge. For-profit organizations (including tutors) and non-profit organizations NOT based in Oakland, NJ may rent these spaces for a fee as outlined in our fee schedule.",
+      "details": "The Community Room is our largest room and ideal if you are having a big event.",
+      "quote": "The Community Room is our largest room and ideal if you are having a big event.",
+      "url": "https://oaklandnjlibrary.org/use-a-room/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Oakland Public Library provides rooms for use by residents and local non-profit organizations free of charge.",
+          "url": "https://oaklandnjlibrary.org/use-a-room/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "For-profit organizations (including tutors) and non-profit organizations NOT based in Oakland, NJ may rent these spaces for a fee as outlined in our fee schedule.",
+          "url": "https://oaklandnjlibrary.org/use-a-room/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "There is a smart TV for presenters to use, and we have a portable microphone system you can use here as well.",
+          "url": "https://oaklandnjlibrary.org/use-a-room/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "This room has click-and-share technology so you can share your device’s screen with the large screen TV.",
+          "url": "https://oaklandnjlibrary.org/use-a-room/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The maximum capacity for this room is 75 adults.",
+          "url": "https://oaklandnjlibrary.org/use-a-room/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Quiet Study room",
+      "limits": "unknown",
+      "restrictions": "The Oakland Public Library provides rooms for use by residents and local non-profit organizations free of charge. For-profit organizations (including tutors) and non-profit organizations NOT based in Oakland, NJ may rent these spaces for a fee as outlined in our fee schedule.",
+      "details": "The Quiet Study room is a perfect place to concentrate and focus on the task at hand in a tranquil setting.",
+      "quote": "The Quiet Study room is a perfect place to concentrate and focus on the task at hand in a tranquil setting.",
+      "url": "https://oaklandnjlibrary.org/use-a-room/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Oakland Public Library provides rooms for use by residents and local non-profit organizations free of charge.",
+          "url": "https://oaklandnjlibrary.org/use-a-room/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "For-profit organizations (including tutors) and non-profit organizations NOT based in Oakland, NJ may rent these spaces for a fee as outlined in our fee schedule.",
+          "url": "https://oaklandnjlibrary.org/use-a-room/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Yoga and tai chi classes",
+      "limits": "Each class runs 6 sessions, one class a week.",
+      "restrictions": "Registration is required for each individual class, make sure to check out our EVENTS CALENDAR for which classes are coming up.",
+      "details": "The Oakland Public Library provides free yoga & tai chi classes throughout the year.",
+      "quote": "The Oakland Public Library provides free yoga & tai chi classes throughout the year.",
+      "url": "https://oaklandnjlibrary.org/adults/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Each class runs 6 sessions, one class a week.",
+          "url": "https://oaklandnjlibrary.org/adults/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Registration is required for each individual class, make sure to check out our EVENTS CALENDAR for which classes are coming up.",
+          "url": "https://oaklandnjlibrary.org/adults/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Adult arts and crafts classes",
+      "limits": "unknown",
+      "restrictions": "Registration is required for each event.",
+      "details": "OPL hosts dozens of arts and crafts classes for adults all year long, as well as engaging and informational programs.",
+      "quote": "OPL hosts dozens of arts and crafts classes for adults all year long, as well as engaging and informational programs.",
+      "url": "https://oaklandnjlibrary.org/adults/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Registration is required for each event.",
+          "url": "https://oaklandnjlibrary.org/adults/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://oaklandnjlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://oaklandnjlibrary.org/library-card/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://oaklandnjlibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://oaklandnjlibrary.org/digital-resources/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://oaklandnjlibrary.org/computer-access/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://oaklandnjlibrary.org/use-a-room/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://oaklandnjlibrary.org/adults/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://oaklandnjlibrary.org/kids/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}
