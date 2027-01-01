@@ -1,0 +1,912 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free three-year cards for those living in or owning real estate in the taxing area.",
+      "url": "https://www.ofpl.info/howdoi",
+      "date_read": "2027-01-01",
+      "quote": "The O’Fallon Public Library is locally funded by property taxes paid by persons who live or own property within the library's taxing area. If you live or own real estate within this area, your taxes support the library and a card can be issued at no charge. This is known as a Resident Card. Resident cards are good for three years."
+    },
+    "non_residents": {
+      "details": "Outside library taxing areas, paid cards last one year. Exemptions include eligible property owners, children in districts 90, 203 or 104, city employees and qualifying veterans.",
+      "url": "https://www.ofpl.info/policies",
+      "date_read": "2027-01-01",
+      "quote": "If you live outside the O’Fallon Public Library’s taxing area and do not fall under another public library's taxing area, you can purchase a Non-Resident Card. Non-Resident fees are calculated using a tax bill method. If you own your home, the fee is determined by the following formula: Fee = Net Taxable Value x Library's Current Tax Rate. If you are a renter, the annual fee is simply one-tenth of your monthly rent. Some non-residents do not have traditional rent or taxable value to use in the above calculations. People residing in mobile homes, base housing, or assisted living facilities fall into this category. In these situations, the cost for a library card is $30 annually in an effort to be fair and equitable. Non-resident cards are good for one year. Non-residents may also qualify for a library card via one of the provisions below. A non-resident is defined as \"an individual residing in Illinois whose principal residence is not within a public library service area\" [23 Ill. Adm. Code 3050.10]. Non-Resident Property Owners Free for non-residents who own property that pays taxes to the O’Fallon Public Library. Non-Resident Business Owners Free for business owners who lease or own a physical commercial property in the O’Fallon Public Library taxing area. One card is issued in the business name to the owner. Non-Resident “Cards for Kids” Free library cards are available for children and teens who: Live outside any library taxing district, and Reside within the boundaries of O’Fallon District 90, O’Fallon Township High School District 203, or Central School District 104 There is no minimum age to receive a card: Children under age 15 may receive a card with permission from a parent or legal guardian. Teens age 15 and older may apply on their own with valid ID and proof of address. A parent, guardian, or the applicant must provide documentation verifying residence within one of the eligible school districts. These cards are made possible through the Cards for Kids Act (Public Act 101-632) and the Expanded Cards for Kids Act (Public Act 102-0843). Non-Resident City of O’Fallon Employees Free for non-residents employed by the City of O’Fallon. Valid city ID, employee email, or HR verification is required. Additional cards may be issued to members of the same household with proper ID and proof of residence. Non-Resident Disabled Veterans Disabled veterans can qualify for a free non-resident library card through the Homestead exemption for Veterans (35 ILCS 200/15-169 (b-3) (3)). This benefit is available to veterans with a service-connected disability of 70 percent or more who are Illinois residents but live outside a library’s taxing area. This benefit can be claimed at the public library nearest their residence."
+    },
+    "non_resident_fee": {
+      "details": "Annual rate is net taxable value times library tax rate for owners or 10% of one month’s rent for renters. $30 annually for listed situations without conventional rent or taxable value.",
+      "url": "https://www.ofpl.info/policies",
+      "date_read": "2027-01-01",
+      "quote": "If you live outside the O’Fallon Public Library’s taxing area and do not fall under another public library's taxing area, you can purchase a Non-Resident Card. Non-Resident fees are calculated using a tax bill method. If you own your home, the fee is determined by the following formula: Fee = Net Taxable Value x Library's Current Tax Rate. If you are a renter, the annual fee is simply one-tenth of your monthly rent. Some non-residents do not have traditional rent or taxable value to use in the above calculations. People residing in mobile homes, base housing, or assisted living facilities fall into this category. In these situations, the cost for a library card is $30 annually in an effort to be fair and equitable. Non-resident cards are good for one year."
+    },
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Illinois taxpayers supporting a non-SHARE public library may qualify after home library confirmation of active good standing.",
+      "url": "https://www.ofpl.info/policies",
+      "date_read": "2027-01-01",
+      "quote": "Residents of Illinois who pay taxes to a public library that is not part of the SHARE system may be eligible for a reciprocal borrower account. To register, their home library must confirm that their account is active and in good standing."
+    },
+    "online_signup": {
+      "details": "Online applicants receive a card number by email if approved.",
+      "url": "https://www.ofpl.info/howdoi",
+      "date_read": "2027-01-01",
+      "quote": "There are two ways to register: Fill out the form on this page and within moments you will receive an email with your new library card number (if approved) Stop in the library and visit with a friendly member of our staff If visiting in person, please bring a photo ID and two items that show your current address (we may not need them, but it's good to have them handy just in case)."
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Checkout limit",
+      "details": "Borrow up to 75 items at once per O’Fallon card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/howdoi",
+      "date_read": "2027-01-01",
+      "quote": "Note: All items have 2 renewals unless otherwise noted (a renewal may not be possible if there is a waitlist for the item). Each O'Fallon Public Library card can have up to 75 items checked out at a time."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "details": "Renew online, by phone or through SHARE Mobile Library.",
+      "limits": "Most items at least once and many twice.",
+      "restrictions": "Account in good standing and no waiting list.",
+      "url": "https://www.ofpl.info/howdoi",
+      "date_read": "2027-01-01",
+      "quote": "Most items can be renewed at least once, many twice. Items cannot be renewed if your account is not in good standing (ie. expired, contains billed items) or if there is a waiting list for the item. Overdue items should be returned to avoid them going to billed status. Items can be renewed online through My Account, over the phone, or via the SHARE Mobile Library (check your app store)."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Due date reminders",
+      "details": "Text or email three days before the due date with additional overdue reminders.",
+      "limits": "Billed at 30 days overdue.",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/howdoi",
+      "date_read": "2027-01-01",
+      "quote": "Depending on how you set up your account, you will either receive a text or email three days before your items are due. You will receive additional reminders when items are overdue. If an item becomes 30 days overdue, you will receive a bill for that item."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Request materials from the regional library network.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/howdoi",
+      "date_read": "2027-01-01",
+      "quote": "We are part of a network of over 500 libraries throughout Central and Southern Illinois. Together, if we have over 9.3 million items. If we don't have it on our shelves, we'll get it for you!"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Materials requests",
+      "details": "Request items missing from the catalog by phone or form.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/howdoi",
+      "date_read": "2027-01-01",
+      "quote": "Sometimes you want something unique, obscure, old, or brand new. If you can't find it in our online catalog, complete this Materials Request form or call 618-632-3783, ext. 3 and let us know."
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Drive-up returns",
+      "details": "Use the drive-up book drop at any time.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/howdoi",
+      "date_read": "2027-01-01",
+      "quote": "You can return items during normal business hours using the slots in our lobby or by seeing a staff member at one of our Help Desks. You can also return items 24/7 by using our drive-up book drop at the west end of our parking lot."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free borrowing",
+      "details": "No overdue fines for O’Fallon cardholders.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/howdoi",
+      "date_read": "2027-01-01",
+      "quote": "O'Fallon Public Library cardholders no longer accrue fines for overdue items! Yes, you read that correctly. Learn more about our Fine Free Policy.",
+      "additional_sources": [
+        {
+          "quote": "The O'Fallon Public Library does not charge its cardholders daily overdue fines for late materials. However, cardholders are responsible for returning or renewing borrowed items in a timely manner to maintain account privileges and avoid replacement charges. Overdue Notifications and Account Blocks Library materials may be borrowed for their standard loan period and, if eligible, renewed according to library policy. Items not returned or renewed by the due date will be subject to overdue procedures outlined below. Library cardholders will receive overdue notifications as follows: 10 days overdue: Notification issued as a reminder to return or renew items. 20 days overdue: Second notification issued. 30 days overdue: Items are considered lost, and the library will issue an invoice for the replacement cost and any applicable processing fees. At this stage, the cardholder’s account will be blocked, preventing further checkouts and renewals until the matter is resolved. 90 days overdue: If the item is not returned within 90 days of the due date, the replacement cost and processing fee become non-cancellable, and the charges must be paid in full.",
+          "url": "https://www.ofpl.info/policies",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study rooms",
+      "details": "Reserve one of four rooms online or with staff.",
+      "limits": "One or two hours. Two reservations per day. Capacity four or ten. Room may be released after 15 minutes.",
+      "restrictions": "At least one group member must be 16 or older.",
+      "url": "https://www.ofpl.info/howdoi",
+      "date_read": "2027-01-01",
+      "quote": "The library has four study rooms available for public use. Two are located on the first floor and two on the second floor. These rooms are great for group work, tutoring, virtual meetings, and the like. Schedule online or with a staff member for 1- or 2-hour blocks Please limit yourself to two reservations per day Rooms are limited to four or ten people depending on which room is selected More than 15 minutes late? The room may be given to another group At least one person in the group must be 16 years of age or older Rooms are not soundproof. Please be aware of your noise level"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Eleven public computers and two more for ages 12–18 in the Teen Room. Free guest passes without a card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/howdoi",
+      "date_read": "2027-01-01",
+      "quote": "We have 11 computers located on the first floor for public use and an additional 2 computers in our Teen Room for users 12-18 years of age. Free Guest Passes are available for people without a library card."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Free for all library users.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/howdoi",
+      "date_read": "2027-01-01",
+      "quote": "Free wireless internet is available for all library users."
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Print from public computers or wirelessly.",
+      "limits": "$0.20 per side for black and white, $0.50 for color.",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/howdoi",
+      "date_read": "2027-01-01",
+      "quote": "Printing is available from all of our public computers. Black and white pages are .20 per side. Color pages are .50 per side. Wireless printing is also available for patrons who want to print directly from their personal devices."
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Scan free to email, flash drive or cloud storage.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/howdoi",
+      "date_read": "2027-01-01",
+      "quote": "The library also offers free scanning services. Send items directly to your email, flashdrive, or cloud storage account."
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "details": "Send and receive faxes for $0.20 per side.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/howdoi",
+      "date_read": "2027-01-01",
+      "quote": "The library's fax number is 618-632-3759. Incoming and outbound faxes are .20 per side."
+    },
+    {
+      "type": "document_services",
+      "name": "Lamination",
+      "details": "Use the heated laminator for $0.25 per page.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/howdoi",
+      "date_read": "2027-01-01",
+      "quote": "The computer area also has a heated laminator available for patron use. Lamination services are .25 per page."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Passport applications",
+      "details": "Apply through the library by appointment.",
+      "limits": "unknown",
+      "restrictions": "Bring a passport photo.",
+      "url": "https://www.ofpl.info/services",
+      "date_read": "2027-01-01",
+      "quote": "Did you know you can complete your passport application through the library? You can! Appointments are generally available every day except Sundays. We'll help you navigate the process and get you out the door in a friendly and efficient manner. Book your appointment now.",
+      "additional_sources": [
+        {
+          "quote": "You must bring your own passport photo with you at the time of application. Places such as Walgreens or CVS provide this service.",
+          "url": "https://www.ofpl.info/services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Court Access Center",
+      "details": "Help finding information, completing forms and accessing court remotely.",
+      "limits": "unknown",
+      "restrictions": "Staff cannot give legal advice.",
+      "url": "https://www.ofpl.info/services",
+      "date_read": "2027-01-01",
+      "quote": "The O’Fallon Public Library is proud to introduce a Court Access Center, a resource designed to help patrons navigate the legal system. Whether you need assistance finding legal information, completing court forms, or understanding the process, this service is here to support you.",
+      "additional_sources": [
+        {
+          "quote": "Staff members cannot provide you with legal advice. If you are looking for legal advice, please contact an attorney. A staff member can help you identify an appropriate resource. What we CAN do Provide general information about court rules, terms, and procedures. Provide information and technical assistance to allow you to appear remotely before the Court.",
+          "url": "https://www.ofpl.info/services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Homebound delivery",
+      "details": "Free delivery and pickup at home or a care facility.",
+      "limits": "Generally four weeks with one renewal for local items.",
+      "restrictions": "O’Fallon cardholders unable to visit due to health, disability or mobility barriers.",
+      "url": "https://www.ofpl.info/services",
+      "date_read": "2027-01-01",
+      "quote": "Homebound Delivery is a free service offered to O'Fallon Public Library cardholders who are unable to make it to the library due to mobility, health, or disability barriers. Whether you are at home, in assisted living, or in a nursing facility, we can deliver to you.",
+      "additional_sources": [
+        {
+          "quote": "The lending period for O'Fallon Public Library items through the homebound program is flexible, generally 4 weeks. You can renew your materials one time. Materials not available at the time of request will be placed on reserve and delivered when they become available. Please note that there may be waiting lists for new and/or popular items.",
+          "url": "https://www.ofpl.info/services",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Materials will be delivered to and picked up from each participant’s residence by the Homebound Coordinator. Simply have your returns ready to go and we will pick them up when we drop off new items.",
+          "url": "https://www.ofpl.info/services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Dolly Parton’s Imagination Library",
+      "details": "One free book per month.",
+      "limits": "unknown",
+      "restrictions": "Children under five in ZIP code 62269.",
+      "url": "https://www.ofpl.info/services",
+      "date_read": "2027-01-01",
+      "quote": "Do you know a child under five living in the 62269 area? They’re eligible to receive a free book every month from Dolly Parton’s Imagination Library—no strings attached!"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Explore More Illinois",
+      "details": "Reserve free or discounted admission, parking and gift shop offers at Illinois attractions.",
+      "limits": "unknown",
+      "restrictions": "Participating RAILS, IHLS and CPL library cardholders.",
+      "url": "https://www.ofpl.info/services",
+      "date_read": "2027-01-01",
+      "quote": "Explore More Illinois allows cardholders from participating RAILS, IHLS and CPL public libraries to reserve free and discounted admission, parking, and gift store purchases from cultural and recreational attractions in Illinois, including museums, cultural centers, zoos, aquariums, gardens, historical societies, park districts, and more."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Notary service",
+      "details": "Notary normally scheduled during business hours. Call to check availability.",
+      "limits": "Excludes real estate closing documents, copy certifications, I-9 forms, unreadable languages and documents with blanks.",
+      "restrictions": "All signers need valid photo ID.",
+      "url": "https://www.ofpl.info/services",
+      "date_read": "2027-01-01",
+      "quote": "The library has at least one notary scheduled during normal business hours, except in the event of an unplanned absence. You may call 618-632-3783 to verify a notary's availability prior to your visit. All signers will need a valid photo ID.",
+      "additional_sources": [
+        {
+          "quote": "Notary service is not available for: Deeds, mortgages, or other real estate closing documents. These documents can require technical or legal knowledge that is beyond the scope of our service. Copy certification (ie birth and marriage certificates) USCIS Form I-9, Employment Eligibility Verification Documents written in languages the notary does not read Documents with blank spaces",
+          "url": "https://www.ofpl.info/services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Comics Plus",
+      "details": "Unlimited simultaneous digital graphic novels, manga and picture books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/digital",
+      "date_read": "2027-01-01",
+      "quote": "With Comics Plus, readers have unlimited, simultaneous access to thousands of digital graphic novels, manga, and picture books. No holds, wait lists, or monthly borrowing limits. Dive into today via the app or your browser."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "cloudLibrary",
+      "details": "Borrow ebooks and audiobooks.",
+      "limits": "Five at once.",
+      "restrictions": "O’Fallon cardholders.",
+      "url": "https://www.ofpl.info/digital",
+      "date_read": "2027-01-01",
+      "quote": "cloudLibrary Download the app, then browse, borrow and enjoy. ebooks and audiobooks made easy! O'Fallon Public Library cardholders may check out up to 5 items at a time."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Borrow ebooks and audiobooks.",
+      "limits": "Ten at once.",
+      "restrictions": "O’Fallon cardholders.",
+      "url": "https://www.ofpl.info/digital",
+      "date_read": "2027-01-01",
+      "quote": "Visit your app store to download Libby. Choose from thousands of ebooks and audiobooks. O'Fallon Public Library cardholders may check out up to 10 items at a time."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla books",
+      "details": "Graphic novels, ebooks and audiobooks.",
+      "limits": "Four hoopla items per month.",
+      "restrictions": "O’Fallon cardholders.",
+      "url": "https://www.ofpl.info/digital",
+      "date_read": "2027-01-01",
+      "quote": "On demand graphic novels, music, movies and TV series, ebooks, and audiobooks. Download the Hoopla app for your mobile device or visit their website on your desktop. O'Fallon Public Library cardholders may check out up to 4 items per month. No wait times!"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla streaming",
+      "details": "Music, movies and television.",
+      "limits": "Four hoopla items per month.",
+      "restrictions": "O’Fallon cardholders.",
+      "url": "https://www.ofpl.info/digital",
+      "date_read": "2027-01-01",
+      "quote": "On demand graphic novels, music, movies and TV series, ebooks, and audiobooks. Download the Hoopla app for your mobile device or visit their website on your desktop. O'Fallon Public Library cardholders may check out up to 4 items per month. No wait times!"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby magazines",
+      "details": "Digital magazines with unlimited simultaneous use.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/digital",
+      "date_read": "2027-01-01",
+      "quote": "The same Libby you use for audiobooks and ebooks now has MAGAZINES! Magazines have no circulation cap and allow unlimited simultaneous use, so patrons can enjoy every issue of every magazine. With smart tags in Libby, patrons can be notified when each new issue is released."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "hoopla magazines",
+      "details": "Read recent magazine issues free with a library card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/digital",
+      "date_read": "2027-01-01",
+      "quote": "Hoopla Flip through recent digital issues of your favorite magazines—like Us Weekly, Good Housekeeping, Prevention, Cosmopolitan, Reader’s Digest, In Touch, TIME, and more—all for free with your public library card. What will you read first?"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Belleville News-Democrat",
+      "details": "Image edition and searchable text archives.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/digital",
+      "date_read": "2027-01-01",
+      "quote": "Belleville News-Democrat Browse either the full-color image edition or search the text only archives. Updated daily. Printer-friendly options."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "St. Louis Post-Dispatch",
+      "details": "Newspaper coverage since 1988.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/digital",
+      "date_read": "2027-01-01",
+      "quote": "St. Louis Post-Dispatch Search more than 30 years of St. Louis area history with the St. Louis Post-Dispatch Collection. Coverage from 1988 through today, including full-text, web-only content and full-color image edition."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "USA Today",
+      "details": "Current and archived newspaper issues.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/digital",
+      "date_read": "2027-01-01",
+      "quote": "USA Today Explore current events and historical moments with the USA Today Collection. Search current and archived issues with full-color newspaper pages, full-text articles and content only published online. Also available remotely 24/7 on any device."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "NewsBank",
+      "details": "Search full-text US newspapers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/digital",
+      "date_read": "2027-01-01",
+      "quote": "NewsBank Search current and archived coverage of issues, events, people, government, sports and more with the largest collection of full-text U.S. newspapers."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "O’Fallon Progress",
+      "details": "Historical newspaper archive and photographs.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/digital",
+      "date_read": "2027-01-01",
+      "quote": "Overview Step back in time with our extensive digital archive of the O'Fallon Progress. Within you'll find a treasure trove of historical moments, timeless stories, and photographs of O'Fallon throughout the decades.",
+      "additional_sources": [
+        {
+          "quote": "The library has digital archives of the O'Fallon Progress dating back to 1898. Additionally, the O'Fallon Historical Society has indexed the obituaries and marriage announcements to make completing genealogy research much easier. Once you find the entry you want in the index, stop by the library, or email us your request (send requests to [email protected]).",
+          "url": "https://www.ofpl.info/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "SHARE Mobile Library",
+      "details": "Search the catalog, renew loans and check out with a phone.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/digital",
+      "date_read": "2027-01-01",
+      "quote": "Search the SHARE shared library catalog in central and southern Illinois. Browse new books, renew your items, search digital content, and find your nearest library, all on the SHARE app. You can even checkout using your phone! It's your library at your fingertips!"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Biography Reference Source",
+      "details": "Full-text biographies.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/databases",
+      "date_read": "2027-01-01",
+      "quote": "Biography Reference Source Description Biography Reference Source provides thousands of unique and reliable full-text biographies, including the complete full text of Biography and Biography Today. In addition to keyword search, users can locate biographies by subject occupation, activity, nationality, gender, birthplace and more."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Educate Station",
+      "details": "Pre-K through grade five lessons and worksheets.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/databases",
+      "date_read": "2027-01-01",
+      "quote": "Educate Station Description Need Lesson Plans and Worksheets for grades Pre-K through 5th? Look no further. Educate Station content is created by a team of experienced and passionate educators from across the United States. Our educators bring vast subject-matter expertise, teaching credentials, and many years of experience as classroom teachers and curriculum developers. Through the content we create, we aim to provide ready-to-use, hands-on activities for kids to do at home or at school. The Educate Station team is committed to inspiring joyful learning and supporting kids, teachers, and parents."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "History Reference Center",
+      "details": "Full-text history research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/databases",
+      "date_read": "2027-01-01",
+      "quote": "History Reference Center Description History Reference Center is the world's most comprehensive full text history reference database designed for secondary schools, public libraries, junior/community colleges, and undergraduate research. The database features full text for more than 1,620 reference books, encyclopedias and non-fiction books from leading history publishers."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Science Reference Center",
+      "details": "Full-text science research sources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/databases",
+      "date_read": "2027-01-01",
+      "quote": "Science Reference Center Description Designed to meet every student's science research needs, Science Reference Center contains full text for hundreds of science encyclopedias, reference books, periodicals, and other sources."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "World Book Online",
+      "details": "Online reference materials for students and families.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/databases",
+      "date_read": "2027-01-01",
+      "quote": "World Book Online Description World Book Online is a trusted and comprehensive resource for students, parents, educators, and curious minds of all ages. It offers thousands of articles, images, videos, and interactive tools across a variety of subjects, making research and learning engaging and accessible. Whether you're diving into history, science, or current events, World Book Online is your go-to platform for accurate, up-to-date, and easy-to-understand information."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Auto Repair Source",
+      "details": "Vehicle repair and service information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/databases",
+      "date_read": "2027-01-01",
+      "quote": "Auto Repair Source Description Powered by the automotive experts at MOTOR, Auto Repair Source provides library users with the most accurate, authoritative and up-to-date “do-it-yourself” service and repair information for thousands of domestic and imported cars, SUVs, vans and light trucks."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Small Engine Repair Source",
+      "details": "Repair guides for small engines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/databases",
+      "date_read": "2027-01-01",
+      "quote": "Small Engine Repair Source Description This reference database provides detailed, user-friendly repair guides for all manner of small engines, from motorcycles and ATVs to generators and outdoor power equipment."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports",
+      "details": "Product ratings and comparisons.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/databases",
+      "date_read": "2027-01-01",
+      "quote": "Consumer Reports Description Get access to expert, unbiased ratings of over 5,000 products. Plus reviews, expert buying advice, product comparisons, user reviews and more."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Creativebug",
+      "details": "On-demand arts and crafts classes.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/databases",
+      "date_read": "2027-01-01",
+      "quote": "Creativebug Description Creativebug is the number-one inspirational resource for DIY, crafters and makers. It has thousands of award-winning art & craft video classes taught by recognized design experts and artists."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Value Line",
+      "details": "Investment research and rankings.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/databases",
+      "date_read": "2027-01-01",
+      "quote": "Value Line Description Value Line is a leading investment research platform that provides comprehensive data, expert analysis, and proprietary rankings on thousands of stocks, mutual funds, and other financial instruments. It’s an essential resource for investors seeking trusted insights and tools to make informed decisions."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Driver’s education",
+      "details": "Free DMV practice tests.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/databases",
+      "date_read": "2027-01-01",
+      "quote": "Driver's Education Description This resource is dedicated to driver safety and education, and offers free Department of Motor Vehicles (DMV) practice tests to library patrons. Included are free tests specifically based on Illinois' DMV materials. Accessibility tools are available that let users hear selections read aloud, make them into MP3s, translate pages into other languages, magnify text, and mask portions of the screen for greater visibility."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Health Complete",
+      "details": "Consumer health research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/databases",
+      "date_read": "2027-01-01",
+      "quote": "Consumer Health Complete Description Consumer Health Complete (CHC) is EBSCO's interface designed for the everyday consumer of health care information. CHC provides convenient access to easily understandable health and medical information. Consumers can search and browse within medical encyclopedias, popular reference books, and magazine articles."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "details": "Language learning with adaptive lessons.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/databases",
+      "date_read": "2027-01-01",
+      "quote": "Mango Languages Description Learning a new language isn’t easy. It is a commitment which requires consistent interaction with the unknown and the unfamiliar, but one which leads to rewarding discoveries along the way. A blend of the right content at the right time, with intelligent algorithms, high-quality audio, and powered by proven methodologies, Mango’s adaptive learning process evolves to your progress and unique learning behaviors, preparing you to start the conversation with confidence."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "College Admission Test Prep",
+      "details": "Prepare for ACT, SAT and AP exams.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/databases",
+      "date_read": "2027-01-01",
+      "quote": "College Admission Test Prep Description Prepare for important exams like the ACT®, SAT®, AP® Tests, and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Legal Information Source",
+      "details": "Legal reference database.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/databases",
+      "date_read": "2027-01-01",
+      "quote": "Legal Information Source Description Legal Information Source is a database designed to assist the public in understanding the complex world of law and legal matters of all kinds. It includes exclusive full text for many top consumer legal reference books, as well as thousands of legal forms."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Small Business Source",
+      "details": "Small business reference books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/databases",
+      "date_read": "2027-01-01",
+      "quote": "Small Business Source Description Small Business Source offers exclusive full text for many top consumer small business reference books, as well as tools to understand and address a wide variety of small business topics. The database includes business videos, case studies, help and advice, a start-up kit and tips for writing business plans."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList K-8 Plus",
+      "details": "Fiction and nonfiction reading resources for children.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/databases",
+      "date_read": "2027-01-01",
+      "quote": "NoveList K-8 Description NoveList K-8 Plus is a comprehensive reading resource for fiction and nonfiction. With a fun and intuitive interface, and extensive proprietary content, NoveList K-8 Plus will help you integrate reading across the curriculum and support your young readers."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "details": "Readers’ advisory for fiction and nonfiction.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/databases",
+      "date_read": "2027-01-01",
+      "quote": "NoveList Plus Description NoveList Plus is a comprehensive readers' advisory resource for fiction and nonfiction. With an intuitive interface and extensive proprietary content, NoveList Plus answers the question: What should I read next?"
+    },
+    {
+      "type": "seed_library",
+      "name": "Seed library",
+      "details": "Free seed packets in the magazine room.",
+      "limits": "One packet per plant per household. Return unused packets.",
+      "restrictions": "No card required.",
+      "url": "https://www.ofpl.info/things",
+      "date_read": "2027-01-01",
+      "quote": "The O'Fallon Public Library Seed Library is a donation-based free seed library that is located in the magazine room. These seeds are free to any member of our community. You do not need a library card. Please only take what you need and return any seed packets you do not use. We ask that households limit themselves to one seed packet per plant."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Backpack learning kits",
+      "details": "Borrow through the Library of Things.",
+      "limits": "Three kits and board games combined.",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/things",
+      "date_read": "2027-01-01",
+      "quote": "Fuel curiosity on the go with our Backpack Learning Kits for kids. Packed with educational fun, these kits make every adventure a journey of discovery, sparking imagination wherever they go.",
+      "additional_sources": [
+        {
+          "quote": "Kits & Board Games* Kits Board Games * A card can have a total of three items from this category checked out at a time",
+          "url": "https://www.ofpl.info/howdoi",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Board games",
+      "details": "Borrow through the Library of Things.",
+      "limits": "Three kits and board games combined.",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/things",
+      "date_read": "2027-01-01",
+      "quote": "Unleash the joy of game night with our fun board game collection. From strategy to laughter, create timeless memories with friends and family.",
+      "additional_sources": [
+        {
+          "quote": "Kits & Board Games* Kits Board Games * A card can have a total of three items from this category checked out at a time",
+          "url": "https://www.ofpl.info/howdoi",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Ages and Stages kits",
+      "details": "Borrow through the Library of Things.",
+      "limits": "Three kits and board games combined.",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/things",
+      "date_read": "2027-01-01",
+      "quote": "Encourage growth and fun at every stage with our 'Ages and Stages' kits for kids. Tailored for specific developmental milestones, these kits inspire curiosity and interactive learning on topics like potty training, dental care, and more.",
+      "additional_sources": [
+        {
+          "quote": "Kits & Board Games* Kits Board Games * A card can have a total of three items from this category checked out at a time",
+          "url": "https://www.ofpl.info/howdoi",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Children’s learning kits",
+      "details": "Borrow through the Library of Things.",
+      "limits": "Three kits and board games combined.",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/things",
+      "date_read": "2027-01-01",
+      "quote": "Fuel curiosity and fun with our Children's Learning Kits. Packed with engaging games and activities, these kits turn learning into an exciting adventure for kids.",
+      "additional_sources": [
+        {
+          "quote": "Kits & Board Games* Kits Board Games * A card can have a total of three items from this category checked out at a time",
+          "url": "https://www.ofpl.info/howdoi",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Bluetooth CD players",
+      "details": "Borrow from the Library of Things and return to O’Fallon.",
+      "limits": "Three items per category.",
+      "restrictions": "Adult cards from member libraries. Only O’Fallon patrons may request.",
+      "url": "https://www.ofpl.info/things",
+      "date_read": "2027-01-01",
+      "quote": "CD Players Rediscover the joy of retro with one of our Bluetooth-capable CD players. Compact and stylish, they deliver a timeless, high-quality sound experience for your favorite albums and audiobooks.",
+      "additional_sources": [
+        {
+          "quote": "Electronic Equipment* Rokus^ Hotspots^ CD Players Osmos Launchpads * Items in this category are restricted to Adult cards only. A card can have a total of three items from this category checked out at a time. Items can be checked out to patrons of any member library, but only OFPL patrons can place these items on request. Items in this category must be returned to OFPL. ^ One of each per card. 2 week checkout. Items in this category must be returned to OFPL.",
+          "url": "https://www.ofpl.info/howdoi",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Roku streaming sticks",
+      "details": "Borrow from the Library of Things and return to O’Fallon.",
+      "limits": "Three items per category. One per card for two weeks.",
+      "restrictions": "Adult cards from member libraries. Only O’Fallon patrons may request.",
+      "url": "https://www.ofpl.info/things",
+      "date_read": "2027-01-01",
+      "quote": "Roku Streaming Sticks Turn your TV into a powerhouse of entertainment with our Roku Streaming Stick. Effortless setup, seamless streaming, and thousands of channels at your command—experience a world of content - preloaded with numerous library apps like Hulu, Max, Disney+, Crunchyroll, and Hidive!",
+      "additional_sources": [
+        {
+          "quote": "Electronic Equipment* Rokus^ Hotspots^ CD Players Osmos Launchpads * Items in this category are restricted to Adult cards only. A card can have a total of three items from this category checked out at a time. Items can be checked out to patrons of any member library, but only OFPL patrons can place these items on request. Items in this category must be returned to OFPL. ^ One of each per card. 2 week checkout. Items in this category must be returned to OFPL.",
+          "url": "https://www.ofpl.info/howdoi",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Launchpads",
+      "details": "Borrow from the Library of Things and return to O’Fallon.",
+      "limits": "Three items per category.",
+      "restrictions": "Adult cards from member libraries. Only O’Fallon patrons may request.",
+      "url": "https://www.ofpl.info/things",
+      "date_read": "2027-01-01",
+      "quote": "Launchpads Interactive learning devices that make education fun and accessible for all ages. Dive into hands-on exploration of subjects and turn learning into an engaging adventure.",
+      "additional_sources": [
+        {
+          "quote": "Electronic Equipment* Rokus^ Hotspots^ CD Players Osmos Launchpads * Items in this category are restricted to Adult cards only. A card can have a total of three items from this category checked out at a time. Items can be checked out to patrons of any member library, but only OFPL patrons can place these items on request. Items in this category must be returned to OFPL. ^ One of each per card. 2 week checkout. Items in this category must be returned to OFPL.",
+          "url": "https://www.ofpl.info/howdoi",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Osmo",
+      "details": "Borrow from the Library of Things and return to O’Fallon.",
+      "limits": "Three items per category.",
+      "restrictions": "Adult cards from member libraries. Only O’Fallon patrons may request.",
+      "url": "https://www.ofpl.info/things",
+      "date_read": "2027-01-01",
+      "quote": "Osmos Elevate learning through play with Osmo. Transform your tablet into an interactive tool, fostering creativity and STEM skills in an engaging and innovative way.",
+      "additional_sources": [
+        {
+          "quote": "Electronic Equipment* Rokus^ Hotspots^ CD Players Osmos Launchpads * Items in this category are restricted to Adult cards only. A card can have a total of three items from this category checked out at a time. Items can be checked out to patrons of any member library, but only OFPL patrons can place these items on request. Items in this category must be returned to OFPL. ^ One of each per card. 2 week checkout. Items in this category must be returned to OFPL.",
+          "url": "https://www.ofpl.info/howdoi",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Hotspots",
+      "details": "Borrow from the Library of Things and return to O’Fallon.",
+      "limits": "Three items per category. One per card for two weeks.",
+      "restrictions": "Adult cards from member libraries. Only O’Fallon patrons may request.",
+      "url": "https://www.ofpl.info/things",
+      "date_read": "2027-01-01",
+      "quote": "Hotspots Stay connected on the go with our Hotspots. Compact and powerful, these portable devices transform any location into a Wi-Fi hotspot, ensuring you're always connected and ready.",
+      "additional_sources": [
+        {
+          "quote": "Electronic Equipment* Rokus^ Hotspots^ CD Players Osmos Launchpads * Items in this category are restricted to Adult cards only. A card can have a total of three items from this category checked out at a time. Items can be checked out to patrons of any member library, but only OFPL patrons can place these items on request. Items in this category must be returned to OFPL. ^ One of each per card. 2 week checkout. Items in this category must be returned to OFPL.",
+          "url": "https://www.ofpl.info/howdoi",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "LED projectors",
+      "details": "Borrow from the Library of Things and return to O’Fallon.",
+      "limits": "Three items per category.",
+      "restrictions": "Adult cards from member libraries. Only O’Fallon patrons may request.",
+      "url": "https://www.ofpl.info/things",
+      "date_read": "2027-01-01",
+      "quote": "Projectors Transform any space into a visual masterpiece with one of our powerful and compact LED projectors. Ideal for presentations or home entertainment, it delivers vibrant colors and sharp details for an immersive viewing experience.",
+      "additional_sources": [
+        {
+          "quote": "Equipment* Telescopes Binoculars Fishing Poles** Projectors Microscopes * Items in this category are restricted to Adult cards only. A card can have a total of three items from this category checked out at a time. Items can be checked out to patrons of any member library, but only OFPL patrons can place these items on request. Items in this category must be returned to OFPL. ** Holds cannot be placed on these items",
+          "url": "https://www.ofpl.info/howdoi",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Binoculars",
+      "details": "Borrow from the Library of Things and return to O’Fallon.",
+      "limits": "Three items per category.",
+      "restrictions": "Adult cards from member libraries. Only O’Fallon patrons may request.",
+      "url": "https://www.ofpl.info/things",
+      "date_read": "2027-01-01",
+      "quote": "Binoculars Get closer to the action with our premium binoculars. Lightweight and clear, they're your essential companion for nature, wildlife, and events, delivering detailed views wherever you go.",
+      "additional_sources": [
+        {
+          "quote": "Equipment* Telescopes Binoculars Fishing Poles** Projectors Microscopes * Items in this category are restricted to Adult cards only. A card can have a total of three items from this category checked out at a time. Items can be checked out to patrons of any member library, but only OFPL patrons can place these items on request. Items in this category must be returned to OFPL. ** Holds cannot be placed on these items",
+          "url": "https://www.ofpl.info/howdoi",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Fishing poles",
+      "details": "Borrow from the Library of Things and return to O’Fallon.",
+      "limits": "Three items per category.",
+      "restrictions": "Adult cards from member libraries. No holds.",
+      "url": "https://www.ofpl.info/things",
+      "date_read": "2027-01-01",
+      "quote": "Fishing Poles Dive into the excitement of the outdoors with one of our fishing poles. Perfect for both beginners and seasoned anglers, it's your key to memorable catches and outdoor adventures.",
+      "additional_sources": [
+        {
+          "quote": "Equipment* Telescopes Binoculars Fishing Poles** Projectors Microscopes * Items in this category are restricted to Adult cards only. A card can have a total of three items from this category checked out at a time. Items can be checked out to patrons of any member library, but only OFPL patrons can place these items on request. Items in this category must be returned to OFPL. ** Holds cannot be placed on these items",
+          "url": "https://www.ofpl.info/howdoi",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Telescopes",
+      "details": "Borrow from the Library of Things and return to O’Fallon.",
+      "limits": "Three items per category.",
+      "restrictions": "Adult cards from member libraries. Only O’Fallon patrons may request.",
+      "url": "https://www.ofpl.info/things",
+      "date_read": "2027-01-01",
+      "quote": "Telescopes Explore the cosmos with one of our powerful telescopes. Uncover celestial wonders, from distant galaxies to the moon's intricate details. Perfect for both beginners and seasoned stargazers, it's your gateway to the universe's mysteries.",
+      "additional_sources": [
+        {
+          "quote": "Equipment* Telescopes Binoculars Fishing Poles** Projectors Microscopes * Items in this category are restricted to Adult cards only. A card can have a total of three items from this category checked out at a time. Items can be checked out to patrons of any member library, but only OFPL patrons can place these items on request. Items in this category must be returned to OFPL. ** Holds cannot be placed on these items",
+          "url": "https://www.ofpl.info/howdoi",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Microscopes",
+      "details": "Borrow from the Library of Things and return to O’Fallon.",
+      "limits": "Three items per category.",
+      "restrictions": "Adult cards from member libraries. Only O’Fallon patrons may request.",
+      "url": "https://www.ofpl.info/things",
+      "date_read": "2027-01-01",
+      "quote": "Microscopes Unleash curiosity with our microscopes, revealing the hidden beauty of the microscopic world. Ideal for students and enthusiasts, these instruments are compatible with digital displays, to really bring the tiny to life!",
+      "additional_sources": [
+        {
+          "quote": "Equipment* Telescopes Binoculars Fishing Poles** Projectors Microscopes * Items in this category are restricted to Adult cards only. A card can have a total of three items from this category checked out at a time. Items can be checked out to patrons of any member library, but only OFPL patrons can place these items on request. Items in this category must be returned to OFPL. ** Holds cannot be placed on these items",
+          "url": "https://www.ofpl.info/howdoi",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Chromebooks",
+      "details": "Use Chromebooks inside the library.",
+      "limits": "Return by closing.",
+      "restrictions": "Adult cards only.",
+      "url": "https://www.ofpl.info/things",
+      "date_read": "2027-01-01",
+      "quote": "Simplify your digital experience with Chromebooks. Fast, secure, and user-friendly, these laptops offer streamlined access to the online world for work, school, or entertainment. Available for in-library use only.",
+      "additional_sources": [
+        {
+          "quote": "In-Library Use* Chromebooks** Bike Locks Dry Erase Markers * Items in this category can only be used in the library and are due back by close each day ** Adult cards only",
+          "url": "https://www.ofpl.info/howdoi",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "LED page magnifiers",
+      "details": "Anti-glare magnifiers for fine print.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ofpl.info/things",
+      "date_read": "2027-01-01",
+      "quote": "Our anti-glare LED page magnifiers are perfect for all sorts of hard-to-read type."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.ofpl.info/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.ofpl.info/howdoi",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.ofpl.info/services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.ofpl.info/digital",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.ofpl.info/databases",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.ofpl.info/things",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.ofpl.info/ofallon-progress-archive",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.ofpl.info/policies",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}

@@ -4415,6 +4415,19 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - Shard 6 · MI0371 · Counted the repeated Hobbies & Crafts Reference Center once. Omitted the Felting kit because its description repeats Arduino. The Maker Kits page explicitly states the loan terms for all kits. Equipment access depends on tiers, so no individual tier was inferred from color coding.
 - Shard 6 · MI0372 · Aitkin’s archive page returned only a heading and markup. The services and Ancestry pages establish local history database access and the in-library restriction for Ancestry.
 
+## Worker 2, 2027-01-01, twenty-seventh batch
+
+- IL0381. The homepage confirms the Nokomis District 22 student waiver for 2026–27. Used that notice for student eligibility and the services page for the regular family fee.
+- IL0394. The [Odell contact page](https://odelllibrary.com/contact) matches 301 E Richard Street and 815-998-2012 in the directory. The similarly named library in Morrison is IL0350.
+- IL0386 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [North Riverside Public Library District](https://www.nrpl.info/). HTTP 403 at the robots endpoint. Access policy unverified.
+- IL0383. The [Norris City village page](https://villageofnorriscity.com/library) matches the [Illinois L2 directory](https://librarylearning.org/norris-city-memorial-public-library-district). It describes a place to study but no specific borrowing or room service.
+- IL0389 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Northlake Public Library District](https://www.northlakelibrary.org/). Robots endpoint returned HTTP 409 and HTML. No verified policy.
+- IL0394. The October 2024 fine-free change supersedes older daily fine schedules. Fax fees conflict between the FAQ and policy, so preserved both and left the price unknown.
+- IL0404 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Oregon Public Library District](https://oregonpubliclibrary.com/). Homepage returned HTTP 403. The [city tourism listing](https://oregonil.gov/oregon-public-library/) matches the phone and street address but describes the artwork only.
+- IL0397. Oglesby recalculates the fee each June. Its published $109 rate is dated July 2023, so the current amount is unknown.
+- IL0400. Excluded Olney 3D printing because the posted rules restrict access to registered program participants.
+- IL0410. Used the teacher page for both TumbleBook descriptions to exclude login details. The Ancestry entry overrides the general statement about remote access. Omitted Business Source because the heading and description name different editions.
+
 ## 2027-01-01 · Worker 3 · Batch 23
 
 - NJ0046 · The natural history museum vouchers cost $7 each. For the other museums, distinguished first-come pass distribution from timed-entry bookings at the venue.
