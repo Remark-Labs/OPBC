@@ -1,5 +1,32 @@
 # Decisions
 
+## 2027-01-01 · Minnesota from Taylors Falls through Viking
+
+- Added 15 systems in descending shard 4 order and expanded Douglas County.
+  Four new local reads cover East Grand Forks, Fergus Falls, Pelican Rapids
+  and Viking. [Viking's member services](https://viking.lib.mn.us/services/public-libraries/)
+  and [directory](https://viking.lib.mn.us/find-your-library/) support
+  regional borrowing and electronic services. The DNR specifically names
+  the bookmobile for park passes. Pelican Rapids has its own
+  [city evidence](https://pelicanrapids.com/departments/pelican-rapids-public-library/)
+  for Maplewood passes. No automatic park benefit was assigned to members.
+- Four linked homepages returned HTTP 200 without readable text. Six
+  other destinations excluded collection. Their ten partner records
+  remain outside the read count. The [Taylors Falls city site](https://taylorsfallsmn.gov/robots.txt)
+  excludes GPTBot. Only [Saint Paul's compact exceptions](https://sppl.org/library-cards/)
+  support the reciprocal card answer there and in East Grand Forks.
+- [Fergus Falls](https://ffpubliclibrary.org/books-more/digital-library/)
+  reports eight simultaneous loans. [Viking](https://viking.lib.mn.us/resources/ebooks-and-eresources/)
+  specifies five loans and eight holds effective May 26, 2026. Kept the
+  local checkout limit unknown and recorded the dated system rule at
+  Viking. In East Grand Forks the services overview and the reservation
+  page disagree on meeting room count. Used the named rooms and capacities
+  without claiming a total. Omitted rental labels without a supporting
+  sentence and left network access instructions out of snapshots.
+- Checked all 475 excerpts in these 16 records against 65 saved texts.
+  The offline robots review found no exclusions among 2,648 page entries
+  with rules in the coordinator cache. Other hosts remain outside that check.
+
 ## 2027-01-01 · Michigan and Massachusetts digital lending review
 
 - Matched 21 systems by name to digital lending directories. Added 60
