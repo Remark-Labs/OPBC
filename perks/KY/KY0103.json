@@ -1,5 +1,5 @@
 {
-  "status": "blocked_by_robots",
+  "status": "done",
   "card": {
     "residents": "unknown",
     "non_residents": "unknown",
@@ -8,6 +8,72 @@
     "reciprocal": "unknown",
     "online_signup": "unknown"
   },
-  "perks": [],
-  "pages_read": []
+  "perks": [
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Kentucky Libraries Unbound",
+      "details": "Borrow e-books and audiobooks through the shared digital collection.",
+      "limits": "unknown",
+      "restrictions": "Card from a participating library.",
+      "quote": "Kentucky Libraries Unbound (KLU) is a consortium of Kentucky public libraries that share electronic resources. KLU offers downloadable material through a company called Overdrive. Collections include eBooks, audiobooks and magazines for all age groups.",
+      "url": "https://kdla.ky.gov/Library-Support/directors-toolkit/Pages/StatewideConsortiums.aspx",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+          "url": "https://kyunbound.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
+          "url": "https://kyunbound.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Spencer County Public Library",
+          "url": "https://kyunbound.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Kentucky Libraries Unbound magazines",
+      "details": "Borrow digital magazines through the shared digital collection.",
+      "limits": "unknown",
+      "restrictions": "Card from a participating library.",
+      "quote": "Kentucky Libraries Unbound (KLU) is a consortium of Kentucky public libraries that share electronic resources. KLU offers downloadable material through a company called Overdrive. Collections include eBooks, audiobooks and magazines for all age groups.",
+      "url": "https://kdla.ky.gov/Library-Support/directors-toolkit/Pages/StatewideConsortiums.aspx",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+          "url": "https://kyunbound.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
+          "url": "https://kyunbound.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Spencer County Public Library",
+          "url": "https://kyunbound.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://kyunbound.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-ky-members.txt.gz"
+    },
+    {
+      "url": "https://kdla.ky.gov/Library-Support/directors-toolkit/Pages/StatewideConsortiums.aspx",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-ky-digital.txt.gz"
+    }
+  ]
 }
