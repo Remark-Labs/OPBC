@@ -1,5 +1,28 @@
 # Decisions
 
+## 2027-01-01 · Nevada systems NV0028 through NV0020
+
+- The [Silver Star directory](https://silverstarcoop.overdrive.com/support/card)
+  names all five digital participants recorded here. Only four also
+  appear on the [physical borrowing list](https://nsla.nv.gov/c.php?g=1324954&p=11302847).
+  Do not extend state library borrowing to Pershing on that basis.
+  Esmeralda County and Pershing County still need local review. The
+  Pershing County robots redirect led to a host that disallows crawling.
+  [Tonopah](https://www.tonopahnevada.com/tonopahlibrary/) has a local
+  page, but only general information and a catalog link. Keep these three
+  systems outside the substantive read count.
+- Preserve the overlapping age-12 borrowing limits in [Smoky Valley](https://www.svld.net/how-do-i).
+  Leave ambiguous copy prices unknown. Use White Pine's service list for
+  additional context where a full sentence supports the service.
+- [Washoe](https://www.washoecountylibrary.us/about/faq.php) accepts proof
+  of Nevada residency. Its museum passes have a narrower county residency
+  rule. Preserve the delivery waitlist and on-site limits for Candid.
+  Retain both the directory's offer sentence and individual entries for
+  database descriptions. Omit discontinued LearningExpress and Rosetta Stone.
+- Reviewed Indiana batch 99. The references to events around the Friends
+  shelf describe a separate year-round benefit. Rechecked all 234 state
+  source pages against available robots rules. None was denied.
+
 ## 2027-01-01 · Nevada statewide and regional access
 
 - Use the [state library's license guide](https://nsla.nv.gov/databases-librarystaff/home)
