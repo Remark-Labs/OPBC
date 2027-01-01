@@ -1,5 +1,25 @@
 # Decisions
 
+## 2027-01-01 · Missouri programs
+
+- The state library lists [MOREnet resources](https://www.sos.mo.gov/library/MOREnetResources)
+  and [EBSCO collections](https://www.sos.mo.gov/library/morenetebscodatabases)
+  for member libraries. Separate the optional public library e-book collection
+  from Missouri Libraries 2Go. [Nevada Public Library](https://www.nplmo.org/ebooks-info)
+  and the [digital directory](https://molib2go.overdrive.com/support/card)
+  establish the shared collection. The directory also names systems with
+  open outage reviews. Preserve those rows for local follow-up.
+- Reused saved text from Keller, Maplewood, Boonslick and Neosho Newton
+  County. Limit each reciprocal agreement to the participants and direction
+  of access described by the source. Maplewood accepting Evergreen cards
+  does not establish universal privileges at every member library.
+- Searched for Missouri park passes through public libraries. The
+  [Department of Natural Resources](https://dnr.mo.gov/land-geology/soil-water-conservation/parks-soils-water-sales-tax)
+  says state parks and historic sites have no entrance fees. The
+  [regional listings](https://mostateparks.com/page/st-louis-region)
+  distinguish admission from other costs. No library park pass was
+  established. Record this search as `not_found`.
+
 ## 2027-01-01 · Kentucky programs and Elliott County
 
 - [Kentucky's consortium guide](https://kdla.ky.gov/Library-Support/directors-toolkit/Pages/StatewideConsortiums.aspx)
