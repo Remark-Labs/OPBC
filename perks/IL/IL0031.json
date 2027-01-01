@@ -178,6 +178,33 @@
       "url": "https://barclay.lib.il.us/bookrun-services/",
       "date_read": "2027-01-01",
       "quote": "Are you unable to come to the library due to mobility issues or other reasons? Sign up for our BookRun Service! Call us at (217) 672-3621 for questions and to register."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "SHARE",
+      "details": "Order materials at the library or from a computer or mobile device for delivery to the home library.",
+      "limits": "unknown",
+      "restrictions": "Patrons of SHARE member libraries.",
+      "quote": "The size of the consortium means that our patrons have access to over 8.2 million items, which they can order from their home library, their home computer, or their mobile device, and have delivered within days to their home library via the IHLS Functional 5-Day Delivery.",
+      "url": "https://share.illinoisheartland.org/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Member Libraries | SHARE",
+          "url": "https://share.illinoisheartland.org/connect/member-libraries",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "BARP Barclay Public Library District ZCH 220 South Main Street, Warrensburg, IL 62573 217-672-3621 Monday: 9:00am - 5:00pm",
+          "url": "https://share.illinoisheartland.org/connect/member-libraries",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "What this means is that member libraries share the cost of maintaining an expensive, but highly necessary technology, that makes the end-user’s experience more enjoyable. All of those services that patrons have come to expect—hold lists, speedy checkouts, and online catalogs—happen because of this technology. During our last fiscal year, SHARE members filled 1.6 million interlibrary loan requests, a feat made possible because we are committed to Sharing Heartland's Available Resources Equally (SHARE).",
+          "url": "https://share.illinoisheartland.org/about",
+          "date_read": "2027-01-01"
+        }
+      ]
     }
   ],
   "pages_read": [
@@ -205,6 +232,16 @@
       "url": "https://barclay.lib.il.us/about/",
       "date_read": "2027-01-01",
       "snapshot": null
+    },
+    {
+      "url": "https://share.illinoisheartland.org/connect/member-libraries",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-share.txt.gz"
+    },
+    {
+      "url": "https://share.illinoisheartland.org/about",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-shareabout.txt.gz"
     }
   ]
 }
