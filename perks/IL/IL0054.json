@@ -1,0 +1,565 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free for district residents.",
+      "url": "https://bourbonnaislibrary.org/services/",
+      "date_read": "2027-01-01",
+      "quote": "Library cards are provided free of charge to all residents of our district, as part of your tax-supported library services. Your card gives you borrowing privileges here and at most public libraries in Illinois, access to special online resources, and more."
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Use the card to borrow at most Illinois public libraries.",
+      "url": "https://bourbonnaislibrary.org/services/",
+      "date_read": "2027-01-01",
+      "quote": "Library cards are provided free of charge to all residents of our district, as part of your tax-supported library services. Your card gives you borrowing privileges here and at most public libraries in Illinois, access to special online resources, and more."
+    },
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Accessibility accommodations",
+      "details": "Request accessible content or reasonable accommodations for library services.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/",
+      "date_read": "2027-01-01",
+      "quote": "If you encounter any accessibility barriers when using the Library’s website or apps, or if you would like to report any accessibility concerns, whether digital, technological, or physical, or if you would like to request reasonable accommodations, please contact us at library@bourbonnaislibrary.org. We will provide effective communications to provide you with accessible content and reasonable accommodations that address your needs."
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Curbside pickup",
+      "details": "Reserve materials by phone and call with the parking spot number on arrival for trunk delivery.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/services/",
+      "date_read": "2027-01-01",
+      "quote": "To place an order, call us at (815) 933-1727 prior to desired pickup time. Speak with a staff member to reserve your materials. Call when you arrive and tell us your parking spot number. Open your trunk and we will bring your materials to you!"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Request books, DVDs or other unavailable items from another library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/services/",
+      "date_read": "2027-01-01",
+      "quote": "If you need a book, DVD, or other items that we don’t have, ask us to borrow it from another library for you."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Use computers free with a card. Guests can buy a one-time pass.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/services/",
+      "date_read": "2027-01-01",
+      "quote": "Computers are available free for cardholders. Guests can pay for a one-time use pass. Everyone who uses a library computer must follow our policy regarding computer and Internet use."
+    },
+    {
+      "type": "document_services",
+      "name": "Photocopying",
+      "details": "Make copies.",
+      "limits": "$0.25 per page.",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/services/",
+      "date_read": "2027-01-01",
+      "quote": "Photocopies are 25 cents per page and faxes are $1.00 per page. Scanning documents and images to email is free."
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "details": "Send faxes.",
+      "limits": "$1 per page.",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/services/",
+      "date_read": "2027-01-01",
+      "quote": "Photocopies are 25 cents per page and faxes are $1.00 per page. Scanning documents and images to email is free."
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Scan documents and images to email for free.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/services/",
+      "date_read": "2027-01-01",
+      "quote": "Photocopies are 25 cents per page and faxes are $1.00 per page. Scanning documents and images to email is free."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Notary",
+      "details": "Call to confirm free notary availability.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/services/",
+      "date_read": "2027-01-01",
+      "quote": "We offer free notary services. To ensure a notary on staff is available, call us at (815) 933-1727."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting rooms",
+      "details": "Schedule either of two meeting rooms.",
+      "limits": "unknown",
+      "restrictions": "Local businesses and organizations.",
+      "url": "https://bourbonnaislibrary.org/services/",
+      "date_read": "2027-01-01",
+      "quote": "The Library has two meeting rooms that can be scheduled for use by local businesses and organizations. To request use of one of our meeting rooms, please fill out this form."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Mobile account access",
+      "details": "Access a library account through an app.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/download/",
+      "date_read": "2027-01-01",
+      "quote": "Access your library account from the app!"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Download ebooks and audiobooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/download/",
+      "date_read": "2027-01-01",
+      "quote": "Download ebooks and audiobooks."
+    },
+    {
+      "type": "other",
+      "name": "Beanstack",
+      "details": "Register for reading challenges.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/download/",
+      "date_read": "2027-01-01",
+      "quote": "Register for reading challenges."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Comics Plus: Full Collection",
+      "details": "Read comics and graphic novels for all ages.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/download/",
+      "date_read": "2027-01-01",
+      "quote": "Access a full catalog of comics and graphic novels for all ages."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Comics Plus: Teen Library",
+      "details": "Browse comics for teens.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/download/",
+      "date_read": "2027-01-01",
+      "quote": "Access comics and graphic novels for teens."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Comics Plus: Children's Library",
+      "details": "Browse comics for children.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/download/",
+      "date_read": "2027-01-01",
+      "quote": "Access comics and graphic novels for children."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Flipster",
+      "details": "Read magazines including Time and Vanity Fair.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/download/",
+      "date_read": "2027-01-01",
+      "quote": "Access your favorite best-selling magazines like Time, Architectural Digest, Vanity Fair, Good Housekeeping, and more."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Cricket Media Collection",
+      "details": "Read short fiction and nonfiction for grades K–8.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/download/",
+      "date_read": "2027-01-01",
+      "quote": "Access award-winning, short-form fiction and nonfiction titles for students K-8."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eBook Collection: Business",
+      "details": "Read business ebooks on marketing, sales and finance.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/download/",
+      "date_read": "2027-01-01",
+      "quote": "Access thousands of eBooks and information on business subjects like leadership, sales, marketing, human resources, finance and project management."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eBook Collection: Nonfiction",
+      "details": "Find nonfiction ebooks on careers, health and technology.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/download/",
+      "date_read": "2027-01-01",
+      "quote": "Access thousands of nonfiction eBooks and information on subjects like careers, health, sports, adventure, technology, life skills and more."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eBook Public Library Collection",
+      "details": "Explore ebooks for all ages.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/download/",
+      "date_read": "2027-01-01",
+      "quote": "Access thousands of eBooks for all ages, covering topics such as self-help, fitness, games, hobbies, and cooking."
+    },
+    {
+      "type": "other",
+      "name": "Inkie.org",
+      "details": "Discover multimedia content.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/download/",
+      "date_read": "2027-01-01",
+      "quote": "Discover a selection of multimedia content."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Read It",
+      "details": "Use articles, maps and vocabulary quizzes adapted for English learners.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/download/",
+      "date_read": "2027-01-01",
+      "quote": "Access thousands of articles, research guides, maps, diagrams and vocabulary quizzes adapted for English language learners."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum Adventure Pass",
+      "details": "Visit the library for admission or discounts at Chicago-area museums, zoos and attractions.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/find/",
+      "date_read": "2027-01-01",
+      "quote": "Visit the Library to receive admission or special discounts to participating Chicago area zoos, museums, and cultural attractions."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Explore More Illinois",
+      "details": "Get discounts at museums, zoos, park districts and other attractions.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/find/",
+      "date_read": "2027-01-01",
+      "quote": "Access discounts at museums, park districts, historical societies, zoos, art centers, recreational facilities, and other attractions."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "details": "Find films through Kanopy.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/find/",
+      "date_read": "2027-01-01",
+      "quote": "Find a new favorite film."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "PrairieCat Vega",
+      "details": "Search the catalog for items to borrow.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/find/",
+      "date_read": "2027-01-01",
+      "quote": "Search the catalog for your next checkout."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "WorldCat",
+      "details": "Find books outside the system.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/find/",
+      "date_read": "2027-01-01",
+      "quote": "Find books located outside of our system."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Novelist Plus",
+      "details": "Find reading recommendations.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/find/",
+      "date_read": "2027-01-01",
+      "quote": "Search here to find your next book."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Novelist K-8 Plus",
+      "details": "Search for books for grades K–8.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/find/",
+      "date_read": "2027-01-01",
+      "quote": "Search K-8 to find the right books for every reader."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Creativebug",
+      "details": "Watch art and craft classes taught by designers and artists.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/create/",
+      "date_read": "2027-01-01",
+      "quote": "Find art and craft video classes taught by recognized design experts and artists."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports",
+      "details": "Read consumer product reviews and ratings.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/learn/",
+      "date_read": "2027-01-01",
+      "quote": "Read unbiased consumer product reviews and ratings."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "ASLdeafined",
+      "details": "Learn American Sign Language through videos and over 300 lessons.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/learn/",
+      "date_read": "2027-01-01",
+      "quote": "Learn American Sign Language (ASL) with instructional videos and more than 300 lessons."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Chicago Tribune Digital Edition",
+      "details": "Read current and past digital editions.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/learn/",
+      "date_read": "2027-01-01",
+      "quote": "Access a digital version of the daily Chicago Tribune newspaper, including the current edition and previous months."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Chicago Tribune Website",
+      "details": "Read the full newspaper website for free.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/learn/",
+      "date_read": "2027-01-01",
+      "quote": "Get free access to the full website for one of Chicago's major daily newspapers. Includes news, opinion, sports and suburban news."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Gale Presents: Udemy",
+      "details": "Choose from over 25,000 on-demand video courses in multiple languages.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/learn/",
+      "date_read": "2027-01-01",
+      "quote": "Learn and improve skills across business, tech, design, and more. Includes 25,000+ on-demand video courses in multiple languages."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Alt Health Watch",
+      "details": "Find information on holistic and integrated healthcare.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/learn/",
+      "date_read": "2027-01-01",
+      "quote": "Get information on holistic and integrated approaches to healthcare and wellness."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Auto Repair Source",
+      "details": "Research vehicle repairs, parts, labor estimates and recalls.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/learn/",
+      "date_read": "2027-01-01",
+      "quote": "Get information on auto repair, schedules, parts, labor estimates and recalls."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Small Engine Repair",
+      "details": "Find small engine repair and maintenance guides.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/learn/",
+      "date_read": "2027-01-01",
+      "quote": "Access repair guides for small engines and routine maintenance on machines such as lawn mowers, motorcycles, tractors, and snowmobiles."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Financial Fit",
+      "details": "Learn finance with videos, lessons and interactive tools.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/learn/",
+      "date_read": "2027-01-01",
+      "quote": "Access short, easy-to-understand finance lessons, videos and interactive tools to understand the fundamentals of personal finance and achieve financial goals."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Health Complete",
+      "details": "Research health topics in full articles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/learn/",
+      "date_read": "2027-01-01",
+      "quote": "Research key health and wellness topics with complete articles from thousands of health magazines and journals, health reference e-books, evidence-based health reports, and medical images and diagrams."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Legal Source",
+      "details": "Explore current legal issues and trends.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/learn/",
+      "date_read": "2027-01-01",
+      "quote": "Learn about current issues, studies, and trends of the legal world."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Legal Information Source",
+      "details": "Search legal forms by subject.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/learn/",
+      "date_read": "2027-01-01",
+      "quote": "Search thousands of legal forms by topic including Bankruptcy, Divorce, Name Changes, Wills & Estate Planning and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business Source Elite",
+      "details": "Search journals on banking, finance and international business.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/learn/",
+      "date_read": "2027-01-01",
+      "quote": "Access journals and periodicals covering accounting, banking, finance, international business, marketing, sales and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Small Business Source",
+      "details": "Research starting and operating a business.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/learn/",
+      "date_read": "2027-01-01",
+      "quote": "Learn all aspects of starting and operating a business. Includes information on accounting, human resources, management, marketing, tax, and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MasterFile Complete",
+      "details": "Read full-text magazines and reference books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/learn/",
+      "date_read": "2027-01-01",
+      "quote": "Access a broad collection of popular full-text magazines and reference books. Magazines include People, Better Homes and Gardens, TIME, and Newsweek."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newspaper Source Plus",
+      "details": "Read newspaper and magazine articles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/learn/",
+      "date_read": "2027-01-01",
+      "quote": "Access millions of newspaper and magazine articles. Newspapers include St. Louis Post-Dispatch, The Washington Post, USA Today, and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora",
+      "details": "Research literature, art, music and other subjects.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/learn/",
+      "date_read": "2027-01-01",
+      "quote": "Access reliable information on thousands of topics including art and music, literature, language arts, geography, history, social studies, world cultures and languages, science, technology, engineering, mathematics, health, and sports."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Biography Reference Source",
+      "details": "Find biographies and magazines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/learn/",
+      "date_read": "2027-01-01",
+      "quote": "Access thousands of biographies and magazines such as Biography Today and Biography Magazine."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Biography Reference eBook Collection",
+      "details": "Read biographical ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/learn/",
+      "date_read": "2027-01-01",
+      "quote": "Access a rich selection of biographic titles, covering popular and important figures in business, film, history, music, politics, sports and more."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Collection",
+      "details": "Prepare for standardized tests and occupational exams.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://bourbonnaislibrary.org/online-resources/learn/",
+      "date_read": "2027-01-01",
+      "quote": "Access tools to assist with standardized test prep, occupational practice tests, citizenship information, and job and career resources."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://bourbonnaislibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://bourbonnaislibrary.org/services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://bourbonnaislibrary.org/online-resources/download/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://bourbonnaislibrary.org/online-resources/find/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://bourbonnaislibrary.org/online-resources/create/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://bourbonnaislibrary.org/online-resources/learn/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://bourbonnaislibrary.org/catalog/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://bourbonnaislibrary.org/about/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}
