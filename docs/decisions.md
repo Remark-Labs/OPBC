@@ -1,5 +1,19 @@
 # Decisions
 
+## 2027-01-01 · Missouri, Ray County through Howard County
+
+- Worker 3 logged two connection timeouts on January 1 for ten systems.
+  Record the exact robots endpoints from the [worker notes](workers/3.md).
+  Two attempts on one day count as the initial observation. All ten need
+  checks on two later UTC days and remain excluded from local reads.
+- Matched five systems to the saved Missouri Libraries 2Go directory and
+  five to the [St. Louis County consortium directory](https://mlcstl.overdrive.com/support/card).
+  The latter identifies member libraries, digital lending and the Scenic
+  Regional partnership. Retain the direction of that offer and do not
+  infer that Scenic Regional borrowers have the reverse privilege.
+  Brentwood's archived policy separately confirms acceptance of other
+  consortium members' cards for the regional record.
+
 ## 2027-01-01 · South Carolina, Greenwood through Marion
 
 - Continued from the end of shard 4 using the [state directory](https://www.statelibrary.sc.gov/south-carolinians/south-carolina-public-libraries).
