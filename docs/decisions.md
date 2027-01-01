@@ -3092,3 +3092,24 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - NH0143 · The town’s Wilmot Public Library page explicitly offers used books for donations and describes its local art gallery. Kept only those benefits. The separate library host disallows GPTBot, so no content was requested there.
 - NH0145 · The Conant museum’s online collection and appointments to view objects do not establish that the physical museum has reopened.
 - NH0150 · Bradford’s services link redirected to the card page already reviewed. Retained its $40 museum reimbursement per household separately from the named passes.
+
+### Shard 6 · Michigan starting at MI0150
+
+- MI0150. Herrick’s annual visitor card explicitly excludes digital materials and outside loans. The seed FAQ gave an old opening date, so only the general growing-season instructions were used. The Library of Things sentence names the equipment but does not give checkout limits.
+- MI0154, MI0155 and MI0159. The shared robots review excluded GPTBot from all paths. No content requested.
+- MI0157. The Village of Hopkins lists the district library. The public directory uses the earlier Hopkins Public Library name. Matched the Hopkins site to the district name and city.
+- MI0161. The City of Hudson identifies the district as operator of the downtown Carnegie library.
+- MI0162. Blendon Township’s listing matches Gary Byker Library at 3338 Van Buren Street in Hudsonville. Used the home page on the domain linked by the township.
+- MI0163. The Library Network directory returned HTTP 403 at robots.txt. Used the public Michigan directory’s name and Huntington Woods location plus independently indexed website listings. Did not request The Library Network’s directory page.
+- MI0158. The open-door policy permits use by visitors. It does not establish a nonresident borrowing card or fee. The equipment loan table follows an explicit statement that cardholders may borrow the items.
+- MI0160. Used the written fax limit of 50 pages to the US or Canada. The displayed counters showed zero for both cost and page limit, so the price remains unknown. Omitted the store code from the Detroit Zoo snapshot. The loan page describes Kanopy in play credits and the download page calls them checkouts. Retained both passages.
+- MI0162. The robots request did not resolve to a verifiable policy. No homepage requested. Deferred for review.
+- MI0168 and MI0174. GPTBot was excluded on all paths in the shared review. No content requested.
+- MI0175 · Deferred Jackson District Library after TLS certificate verification failed at robots.txt. No content requested.
+- MI0165. The fax price says “.50 cents” for subsequent pages. Recorded only the clear $2 first-page fee and success requirement.
+- MI0167. The lamination page says both no separate charge for additional pages and $1 each. Kept the service and size limit without choosing a price.
+- MI0171. Used the mobile printing page’s explicit per-side prices. The computer page describes free computer and internet access but does not give print prices.
+- MI0172. The memory kit page explains how to assemble a kit. It does not establish that a kit can be checked out. Omitted the kit.
+- MI0173. Strawberry Hill Seed Library had only a policy link. The digital collection page confirms reciprocal access without identifying formats, so it is classified as other.
+- MI0178. Used the card page for free-card eligibility. The history page also mentions Moscow Township but does not confirm free cards there. The seed library was closed for winter, with reopening planned for March 2027. The teen page pairs a genealogy description with a high school e-book label, so that entry was omitted.
+- MI0179. The card page allows online renewals for adults but does not establish initial online registration. The room reservation page confirms capacity and approval requirements, and the services page gives the daily price.
