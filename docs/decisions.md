@@ -1,5 +1,26 @@
 # Decisions
 
+## 2027-01-01 · New Jersey statewide and regional benefits
+
+- Recorded 45 benefits across the four state topics. The state library
+  extended JerseyClicks through September 30, 2027. Most resources allow
+  in-state geolocation without a card. HeritageQuest requires a New Jersey
+  public library card. Palace registration uses email and location
+  verification, with state library access if a local library is absent.
+- Kept five OverDrive collections separate. Reused Elmwood Park's archived
+  BCCLS agreement for its documented lending direction. Wayne describes
+  Open Borrowing as in person. JerseyCat is a mediated loan service.
+- The Asbury Park beach badge loan is limited to resident cardholders.
+  Morris County Park Commission passes cover three historic sites. Kept
+  Wharton and Little Falls terms separate and used attraction passes for
+  those sites and the See Passaic County program. No statewide park access
+  inferred. The state parks fee page returned no usable text. Stopped on a
+  challenge at the parks landing page. The library campaign site's robots
+  request timed out.
+- Checked all 115 excerpts against 16 snapshots and reviewed the cached
+  robots results for all 18 page entries. Included #198 and #199 in the
+  counts. Their Illinois and Michigan access exceptions need follow-up.
+
 ## 2027-01-01 · Local and partner reviews after #194 and #195
 
 - Hadley’s [library FAQ](https://www.hadleypubliclibrary.org/faq)
