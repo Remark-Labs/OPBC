@@ -344,3 +344,11 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - CT0051 returned HTTP 403 on the home page after the robots check. I deferred it without assigning a status.
 - CT0039’s www address failed TLS verification on robots.txt. The separate official address at https://durhamlibrary.org/ passed certificate and robots checks. No certificate checks were disabled.
 - CT0049’s homepage gives hours and contact information and says “No library card required” without identifying a specific benefit. I recorded no perk or card eligibility claim.
+
+## Worker 2, 2027-01-01, third batch
+
+- AK0126. The tribal village site returned an untrusted certificate twice. Deferred because the library’s own address is unresolved.
+- AK0127. The municipal library listing refused access after robots permitted it. Deferred as for AK0040.
+- CA0006, CA0007, CA0009 and CA0010. Deferred three inaccessible robots files and one browser challenge. None confirmed a robots prohibition or a site outage.
+- CA0017, CA0020 and CA0023. Deferred HTTP 403 responses for robots.txt as above.
+- Refreshed the third batch using the new service categories and event exclusions from main. Recalculated cumulative counts after coordinator revisions to earlier Alaska records.
