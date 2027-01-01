@@ -1,0 +1,507 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "quote": "You may use your David A. Howe library card in at most public libraries in Allegany, Steuben, Chemung, Schuyler, and Yates counties. Please check with each library about borrowing privileges; policies may vary.",
+      "url": "https://davidahowelibrary.org/about/using-the-library/your-library-card/",
+      "date_read": "2027-01-01",
+      "details": "Most public libraries in Allegany, Steuben, Chemung, Schuyler and Yates counties. Rules vary."
+    },
+    "online_signup": {
+      "quote": "In order to get a library card as an adult, you must: be in the ninth grade or older, be in good standing at local libraries, present ID such as a driver’s license, school or government ID, or postmarked mail you’ve received at your address, be present to register.",
+      "url": "https://davidahowelibrary.org/about/using-the-library/your-library-card/",
+      "date_read": "2027-01-01",
+      "details": "Adult registration requires being present, grade nine or above, good standing and identification."
+    }
+  },
+  "perks": [
+    {
+      "type": "rooms_and_spaces",
+      "name": "Youth room",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "D&D, NERF wars, hide and seek, and a dedicated youth room make our library a popular hangout where friendships are made and the fun never ends.",
+      "url": "https://davidahowelibrary.org/",
+      "date_read": "2027-01-01",
+      "details": "Dedicated youth gathering space."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "WiFi access is available 24/7 outside the library building.",
+      "url": "https://davidahowelibrary.org/",
+      "date_read": "2027-01-01",
+      "details": "Outdoor access around the clock. Wi-Fi also on the main floor and in the auditorium.",
+      "additional_sources": [
+        {
+          "quote": "Wi-fi is available throughout the main floor and in the auditorium.",
+          "url": "https://davidahowelibrary.org/about/using-the-library/library-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "But Have You Tried",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Tune in to But Have You Tried, the official podcast and radio show of the David A. Howe Public Library! Nic and Ally like similar things, but have very little crossover in books, movies, music, shows and more. Now they are introducing each other to the stuff they are into! You can listen and download from our podcast website, Spotify, or Youtube!",
+      "url": "https://davidahowelibrary.org/",
+      "date_read": "2027-01-01",
+      "details": "Listen to or download the library podcast."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Book renewals",
+      "limits": "Twice. Phone renewal before an overdue notice is sent.",
+      "restrictions": "unknown",
+      "quote": "Books can be renewed for a maximum of two times the same length of time as the original loan, if not on reserve. Renewals may be made by phone if an overdue notice has not been sent. Newer recorded materials and interlibrary loans cannot be renewed.",
+      "url": "https://davidahowelibrary.org/about/using-the-library/your-library-card/",
+      "date_read": "2027-01-01",
+      "details": "Renew unreserved books for the original loan period."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Book drops",
+      "limits": "unknown",
+      "restrictions": "No DVDs.",
+      "quote": "A book drop is available through the main door and near the library parking lot for use when the library is closed. Do not put DVDs in the book drop.",
+      "url": "https://davidahowelibrary.org/about/using-the-library/your-library-card/",
+      "date_read": "2027-01-01",
+      "details": "Returns by the main entrance and parking lot when closed."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "DVD loans",
+      "limits": "Seven movies for seven days. Newer DVDs cannot be renewed.",
+      "restrictions": "Current cardholder over 18 must be present. Return at the main desk.",
+      "quote": "DVDs are available on a free loan basis to individuals over age 18 having a current library card. The owner of the card must be present to borrow videos. DVDs are borrowed on a first come, first served basis.",
+      "url": "https://davidahowelibrary.org/about/using-the-library/your-library-card/",
+      "date_read": "2027-01-01",
+      "details": "Free loans for home use.",
+      "additional_sources": [
+        {
+          "quote": "The David A. Howe Public Library has for loan videos on DVD for HOME USE ONLY. Videos are borrowed at the patron’s own risk.",
+          "url": "https://davidahowelibrary.org/about/using-the-library/your-library-card/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "One cardholder may borrow a total of up to seven (7) movies at a time. The loan period for DVDs is seven (7) days. Newer DVDs are not renewable.",
+          "url": "https://davidahowelibrary.org/about/using-the-library/your-library-card/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Return DVDs to the main desk during open hours.",
+          "url": "https://davidahowelibrary.org/about/using-the-library/your-library-card/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Overdue policy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "There are no fines assessed for overdue materials until multiple overdue notices have been sent and an item has still not been returned, at which time the item will be considered lost and a fine will be assessed for the replacement cost of the lost item.",
+      "url": "https://davidahowelibrary.org/about/using-the-library/your-library-card/",
+      "date_read": "2027-01-01",
+      "details": "No overdue fines until unreturned items are treated as lost after multiple notices. Replacement cost then applies."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "EBooks, Audiobooks, and Magazines can also be accessed at libbyapp.com and stls.overdrive.com.",
+      "url": "https://davidahowelibrary.org/online-services/",
+      "date_read": "2027-01-01",
+      "details": "Online access to ebooks and audiobooks."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "EBooks, Audiobooks, and Magazines can also be accessed at libbyapp.com and stls.overdrive.com.",
+      "url": "https://davidahowelibrary.org/online-services/",
+      "date_read": "2027-01-01",
+      "details": "Online magazine access."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Partner collections",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Through a partner agreement, you can access eBooks and Audiobooks from the Finger Lakes Library System and the OWWL (Pioneer) Library System with your STLS library card.",
+      "url": "https://davidahowelibrary.org/online-services/",
+      "date_read": "2027-01-01",
+      "details": "Access Finger Lakes and OWWL ebooks and audiobooks with an STLS card."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "JobNow",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "JobNow provides users with a host of services to help in every step of the job search process including job searching, resume template, professional resume review, and live interview coaching.",
+      "url": "https://davidahowelibrary.org/online-services/",
+      "date_read": "2027-01-01",
+      "details": "Resume review, job search and live interview coaching."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Peterson’s Test Prep",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Prepare for standardized tests with Peterson’s Test Prep. This valuable resource includes full-length practice tests for GED, SAT, ACT, AP, PSAT, GRE, LSAT, MCAT, TOEFL, U.S. citizenship, and more.",
+      "url": "https://davidahowelibrary.org/online-services/",
+      "date_read": "2027-01-01",
+      "details": "Standardized test preparation and practice tests."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "WorldCat",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "WorldCat connects you to the collections and services of more than 10,000 libraries worldwide.",
+      "url": "https://davidahowelibrary.org/online-services/",
+      "date_read": "2027-01-01",
+      "details": "Explore library collections worldwide."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NOVELny",
+      "limits": "unknown",
+      "restrictions": "Proof of New York residency required.",
+      "quote": "NovelNY has collected a great deal of Gale resources. The only requirement is to prove you are a New York state resident, additional usage information can be found on the STLS website.",
+      "url": "https://davidahowelibrary.org/online-services/",
+      "date_read": "2027-01-01",
+      "details": "Access Gale research resources."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Academic",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Britannica Academic includes Encyclopedia Britannica plus Merriam-Webster’s Collegiate Dictionary, magazines and periodicals, and many other research tools.",
+      "url": "https://davidahowelibrary.org/online-services/",
+      "date_read": "2027-01-01",
+      "details": "Encyclopedia, dictionary and periodicals."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "General OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "General OneFile provides periodical and news information with over 12,000 titles and 30 years of coverage.",
+      "url": "https://davidahowelibrary.org/online-services/",
+      "date_read": "2027-01-01",
+      "details": "Periodical and news coverage."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Gale OneFile: News",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale OneFile : News is a full-text newspaper database that covers several New York Newspapers including the New York Times from 1995 on, and over 1,000 major U.S. regional, national, and local newspapers.",
+      "url": "https://davidahowelibrary.org/online-services/",
+      "date_read": "2027-01-01",
+      "details": "Full-text newspapers including The New York Times from 1995."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "NYS Historic Newspapers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The NYS Historic Newspapers project provides free online access to a wide range of newspapers chosen to reflect New York’s unique history.",
+      "url": "https://davidahowelibrary.org/online-services/",
+      "date_read": "2027-01-01",
+      "details": "Free historical newspaper access."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting rooms and outdoor space",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The library has meeting rooms and outdoor space for use by community groups and individuals according to the Meeting Room Policy.",
+      "url": "https://davidahowelibrary.org/about/using-the-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Groups and individuals can request space by form."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Monday Club Room",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Monday Club Room is the main room used for meetings; it can seat 30-50 people.",
+      "url": "https://davidahowelibrary.org/about/using-the-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Meeting space for 30–50 people."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Local History Room",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Local History Room is open to the public for local history research or a quieter study/reading area. It has one eight-foot table that may be used for small group meetings.",
+      "url": "https://davidahowelibrary.org/about/using-the-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Use for research, quiet study and small meetings."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Howe Gallery",
+      "limits": "About 100 seats or 50 with tables.",
+      "restrictions": "Book at least two months ahead.",
+      "quote": "The Howe Gallery (a.k.a. the Exhibition Room) is available for art shows and other displays throughout the year. The room will also seat about 100 people for lectures or concerts or about 50 people if tables are needed.",
+      "url": "https://davidahowelibrary.org/about/using-the-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Exhibitions, lectures and concerts.",
+      "additional_sources": [
+        {
+          "quote": "The library requires a minimum of 2 months advance notice for bookings.",
+          "url": "https://davidahowelibrary.org/about/using-the-library/library-policies/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Nancy Howe Auditorium",
+      "limits": "301 seats.",
+      "restrictions": "unknown",
+      "quote": "The Nancy Howe Auditorium seats 301 people for concerts, plays, and informational meetings. The space is available to local groups for practices and performances throughout the year.",
+      "url": "https://davidahowelibrary.org/about/using-the-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Local groups can rehearse or perform."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Kitchen",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Groups may use the Kitchen on the main floor, including the refrigerator and stove, for serving refreshments in conjunction with a scheduled event.",
+      "url": "https://davidahowelibrary.org/about/using-the-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Use the refrigerator and stove for refreshments during scheduled events."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Reader advisory",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The library offers reader advisory, reference assistance, public access computer workstations including Internet access, online resources, print, copy, scanner and fax services.",
+      "url": "https://davidahowelibrary.org/adult-services/",
+      "date_read": "2027-01-01",
+      "details": "Get help choosing reading material."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Reference assistance",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The library offers reader advisory, reference assistance, public access computer workstations including Internet access, online resources, print, copy, scanner and fax services.",
+      "url": "https://davidahowelibrary.org/adult-services/",
+      "date_read": "2027-01-01",
+      "details": "Reference assistance including by telephone.",
+      "additional_sources": [
+        {
+          "quote": "Telephone: Any person can call the library for information or reference assistance.",
+          "url": "https://davidahowelibrary.org/about/using-the-library/library-policies/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public workstations",
+      "limits": "Up to two adult cardholders per computer in the Adult Section.",
+      "restrictions": "Adult cardholders in good standing. Sign in at the main desk.",
+      "quote": "The library offers reader advisory, reference assistance, public access computer workstations including Internet access, online resources, print, copy, scanner and fax services.",
+      "url": "https://davidahowelibrary.org/adult-services/",
+      "date_read": "2027-01-01",
+      "details": "Internet-connected computers.",
+      "additional_sources": [
+        {
+          "quote": "All adult library card holders in good standing may use public computers in the Reference Room and Stacks of the library. Users must sign in at the main desk, staff will log users onto the computer, and will assist users in getting started and using tutorials. Manuals and tutorial software may be signed out at the main desk.",
+          "url": "https://davidahowelibrary.org/about/using-the-library/library-policies/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "In the Adult Section, no more than 2 adult library card holders may use one computer at one time. Library users are asked to be considerate of others with regards to conversation and software program noise levels.",
+          "url": "https://davidahowelibrary.org/about/using-the-library/library-policies/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The library offers reader advisory, reference assistance, public access computer workstations including Internet access, online resources, print, copy, scanner and fax services.",
+      "url": "https://davidahowelibrary.org/adult-services/",
+      "date_read": "2027-01-01",
+      "details": "Black and white $0.25 per page and color $1 per page.",
+      "additional_sources": [
+        {
+          "quote": "Black & White Photocopier, Black & White Printing: $0.25/page Color Printer: $1.00/page",
+          "url": "https://davidahowelibrary.org/about/using-the-library/library-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Photocopying",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The library offers reader advisory, reference assistance, public access computer workstations including Internet access, online resources, print, copy, scanner and fax services.",
+      "url": "https://davidahowelibrary.org/adult-services/",
+      "date_read": "2027-01-01",
+      "details": "Black and white $0.25 per page.",
+      "additional_sources": [
+        {
+          "quote": "Black & White Photocopier, Black & White Printing: $0.25/page",
+          "url": "https://davidahowelibrary.org/about/using-the-library/library-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The library offers reader advisory, reference assistance, public access computer workstations including Internet access, online resources, print, copy, scanner and fax services.",
+      "url": "https://davidahowelibrary.org/adult-services/",
+      "date_read": "2027-01-01",
+      "details": "Flatbed and microfilm scanning.",
+      "additional_sources": [
+        {
+          "quote": "Microfilm Scanner Save, email, or print scanned materials Microfilm holdings and genealogy resources Flatbed Scanner Workstation",
+          "url": "https://davidahowelibrary.org/about/using-the-library/library-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Faxing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The library offers reader advisory, reference assistance, public access computer workstations including Internet access, online resources, print, copy, scanner and fax services.",
+      "url": "https://davidahowelibrary.org/adult-services/",
+      "date_read": "2027-01-01",
+      "details": "Send for $2 first page and $1 per additional page up to $10. International charges differ. Receive for $1 per page.",
+      "additional_sources": [
+        {
+          "quote": "Fax Machine To send: $2.00/1st page & $1.00/additional page capping out at $10 for the entire fax Separate charges apply to international Fax numbers To receive: $1.00/page",
+          "url": "https://davidahowelibrary.org/about/using-the-library/library-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Mailed materials",
+      "limits": "unknown",
+      "restrictions": "For people with disabilities.",
+      "quote": "Mail or Email: At the library’s expense, when possible, books and materials will be sent to the individual.",
+      "url": "https://davidahowelibrary.org/about/using-the-library/library-policies/",
+      "date_read": "2027-01-01",
+      "details": "Library-funded mailing when possible.",
+      "additional_sources": [
+        {
+          "quote": "Resources of the David A. Howe Public Library are available to individuals with disabilities by:",
+          "url": "https://davidahowelibrary.org/about/using-the-library/library-policies/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Material retrieval",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Physical Assistance: When requested, the library will retrieve materials within the building that are not yet made accessible to individuals with disabilities.",
+      "url": "https://davidahowelibrary.org/about/using-the-library/library-policies/",
+      "date_read": "2027-01-01",
+      "details": "Request staff retrieval of inaccessible materials."
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Volunteer delivery",
+      "limits": "unknown",
+      "restrictions": "For people with disabilities.",
+      "quote": "Volunteer Delivery Service: As volunteers are available, the library will provide home delivery of books and materials.",
+      "url": "https://davidahowelibrary.org/about/using-the-library/library-policies/",
+      "date_read": "2027-01-01",
+      "details": "Home delivery of books and materials when volunteers are available.",
+      "additional_sources": [
+        {
+          "quote": "Resources of the David A. Howe Public Library are available to individuals with disabilities by:",
+          "url": "https://davidahowelibrary.org/about/using-the-library/library-policies/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Computer assistance",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Users must sign in at the main desk, staff will log users onto the computer, and will assist users in getting started and using tutorials. Manuals and tutorial software may be signed out at the main desk.",
+      "url": "https://davidahowelibrary.org/about/using-the-library/library-policies/",
+      "date_read": "2027-01-01",
+      "details": "Staff help with computer setup and tutorials."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://davidahowelibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://davidahowelibrary.org/about/using-the-library/your-library-card/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://davidahowelibrary.org/ebooks-and-audiobooks/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://davidahowelibrary.org/online-services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://davidahowelibrary.org/about/using-the-library/library-services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://davidahowelibrary.org/adult-services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://davidahowelibrary.org/technology-at-the-library/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://davidahowelibrary.org/about/using-the-library/library-policies/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}

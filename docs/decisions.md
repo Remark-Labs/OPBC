@@ -2830,3 +2830,23 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - NH0115 · The Library of Things page describes six specific items in sentences. Omitted the other label-only entries. Museum reimbursement may supplement an admission pass.
 - NH0121 · Squam Lakes was marked closed for winter. Excluded that offer and retained year-round listings with explicit terms.
 - NH0122 · Kept the public resource descriptions and omitted access credentials. Neither a login nor a form submission was attempted.
+
+## 2027-01-01 · Worker 1 · Eleventh batch
+
+- NY0057. The subject and verb introducing the Mayville services list apply to the seven items that follow. I kept the whole passage, used the separate meeting room policy for room access and omitted digital menu labels.
+- NY0059. The circulation and computer pages contain only 2024 policy links. I omitted the Ancestry link label and recorded the two database search tools described in full sentences.
+- NY0060. Anderson-Lee lists audio books under both $0.10 and $0.15 daily fines. I left those rates out. Its 3D printer price is quoted as printed without assuming a currency.
+- NY0061. I used the broader free or reduced-price admission wording because individual pass terms are unavailable. The homeschool resource directory does not establish a cardholder benefit from its external providers.
+- NY0063. The printing page lists prices and short phrases only. I omitted these services and recorded the separately stated account features, accessibility assistance and teen opportunities.
+- NY0065. The Almond Library of Things announcement explicitly allows checkout with a card. Its following list identifies each item. The local pass statement and individual descriptions support three passes. Libby and Kanopy instructions are complete imperatives without terminal punctuation.
+- NY0068. I omitted the Mango description because it is a noun phrase. The Book Box and free craft supplies are pickup services with no required scheduled gathering.
+- NY0069. Belmont explicitly states that things can be borrowed for seven days. I paired that sentence and the shared restrictions with each current inventory entry, preserving the original spelling in the citations. I omitted its generic home page tagline.
+- NY0071. The state directory duplicated the URL scheme before canaseraga.stls.org. The site confirms Canaseraga and STLS membership and links to the shared guide. I paired the local membership sentence with STLS access terms and limited online signup to its digital card.
+- NY0072. Cuba lists one renewal for tools but none for the diagnostic reader, and a longer Gelli kit loan in the item description. I used the item-specific terms. I omitted inventory-only entries without a lending sentence and did not treat listed item values as fees.
+- NY0074. On 2027-01-01 https://friendshipfreelibrary.org/robots.txt timed out after 15 seconds, then returned HTTP 502 after backoff. Recorded site_unreachable pending later coordinator checks. No content requested.
+- NY0075. Genesee Library publishes copy and print rates as “.20 cents” and “.25 cents”. I preserved those statements without assigning dollar equivalents. Free educational printing and outgoing faxes are explicit.
+- NY0076. The Richburg site is hosted by STLS and links directly to its digital guide. The 2023 STLS directory matches the name, town and phone. I used the cached guide for system services and digital registration only. The local About and Policies pages had no service sentences.
+- NY0077. Rushford’s Digital Resources link resolves to the STLS guide. Its local tech help sessions are calendar events, so I omitted them. Online registration describes only the system digital card.
+- NY0080. I used the service list as the completion of the library’s introductory sentence. The history page confirms STLS membership and delivery. I omitted legacy Freegal and Zinio references found only in that historical narrative.
+- NY0081. The homepage confirms STLS membership and links to the digital guide. I omitted curbside and county delivery labels because they are fragments.
+- NY0082. The Watkins Glen Library of Things examples explicitly refer to other libraries. I excluded them and the price-only service list. The application specifies in-person pickup of a physical card without settling whether digital signup is available.
