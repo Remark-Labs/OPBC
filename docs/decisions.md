@@ -1,5 +1,17 @@
 # Decisions
 
+## 2027-01-01 · Florida event exclusions
+
+- Removed 12 entries from FL0046, FL0048, FL0056, FL0058, FL0065,
+  FL0091, FL0094 and FL0103 in the archived Florida batch. These described
+  attendance, seasonal enrollment or general program promotion. North
+  Miami listed calendars and social channels without identifying a
+  separately available on-demand collection.
+- Kept ongoing services with independent evidence, including kits,
+  literacy tutoring, self-paced reading tracking, the StoryWalk trail
+  and bookmobile service. Retain shared pages for other supported claims.
+  Reminded the shard worker to check this distinction before publication.
+
 ## 2027-01-01 · Southworth Library scope review
 
 - Removed the monthly Adult Book Club and its meeting text from NY0002
