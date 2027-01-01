@@ -1,0 +1,762 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Maryland residents may register free online or in person. Bring acceptable ID for the physical card.",
+      "quote": "Maryland residents can register for a free Carroll County Public Library card in person or register online.\nIn Person: Visit any customer service desk with acceptable ID to register for a card.\nOnline: You may register register online for a temporary library card before visiting a branch with acceptable ID to pick up your library card. You will be allowed to place requests and check out up to 2 items before your 30-day temporary card expires.",
+      "url": "https://library.carr.org/services/card-help",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Non-Maryland residents can get a one-year card with current photo ID.",
+      "quote": "Out-of-state library cards are available for the following:\nNon-Maryland residents with a current photo ID. An annual fee of $25 applies.\nAn exception to the annual fee is made for anyone who works in or attends school (public, private and higher education) in Carroll County. Proof of employment or school ID is required.\nAll out-of-state library cards expire one year from registration.",
+      "url": "https://library.carr.org/services/card-help",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": {
+      "details": "$25 per year.",
+      "quote": "Out-of-state library cards are available for the following:\nNon-Maryland residents with a current photo ID. An annual fee of $25 applies.\nAn exception to the annual fee is made for anyone who works in or attends school (public, private and higher education) in Carroll County. Proof of employment or school ID is required.\nAll out-of-state library cards expire one year from registration.",
+      "url": "https://library.carr.org/services/card-help",
+      "date_read": "2027-01-01"
+    },
+    "statewide": {
+      "details": "Maryland residents may register free online or in person. Bring acceptable ID for the physical card.",
+      "quote": "Maryland residents can register for a free Carroll County Public Library card in person or register online.\nIn Person: Visit any customer service desk with acceptable ID to register for a card.\nOnline: You may register register online for a temporary library card before visiting a branch with acceptable ID to pick up your library card. You will be allowed to place requests and check out up to 2 items before your 30-day temporary card expires.",
+      "url": "https://library.carr.org/services/card-help",
+      "date_read": "2027-01-01"
+    },
+    "reciprocal": {
+      "details": "Register another Maryland public library card with current photo ID at a branch or mobile stop for borrowing and research access.",
+      "quote": "To use a library card from another Maryland public library system, register it at any branch Customer Service Desk or Mobile Library Services vehicle stop. A current photo ID is required.\nOnce registered, you may borrow library materials or use any of our research resources.\nA new library card may be issued if your current card's identification number is not compatible with our circulation system. Registration of library card not registered with a MD Public Library is not available.",
+      "url": "https://library.carr.org/services/card-help",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": {
+      "details": "Online temporary card allows requests and two checkouts for 30 days. Bring acceptable ID to collect a card.",
+      "quote": "Online: You may register register online for a temporary library card before visiting a branch with acceptable ID to pick up your library card. You will be allowed to place requests and check out up to 2 items before your 30-day temporary card expires.",
+      "url": "https://library.carr.org/services/card-help",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Temporary card",
+      "details": "Place requests and check out up to two items before the temporary card expires.",
+      "quote": "Online: You may register register online for a temporary library card before visiting a branch with acceptable ID to pick up your library card. You will be allowed to place requests and check out up to 2 items before your 30-day temporary card expires.",
+      "limits": "30 days.",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/services/card-help",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Video games",
+      "details": "Borrow video games.",
+      "quote": "We offer all CCPL customers a variety of items to check out. However, children under 13 are restricted from borrowing movies above the G rating and video games. For more information visit our customer service desk.",
+      "limits": "Five at once for seven days.",
+      "restrictions": "Not available to children under 13.",
+      "url": "https://library.carr.org/services/card-help",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Loan periods, borrowing and renewal limits\nType of Material\nLoan Period (days)\nBorrowing Limit\nRenewal Limit",
+          "url": "https://library.carr.org/about/borrowing",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Video Games\n7\n5 concurrently\n5",
+          "url": "https://library.carr.org/about/borrowing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Replacement cards",
+      "details": "Report loss or theft and visit a branch with acceptable ID for a replacement.",
+      "quote": "If your library card is lost or stolen, report it immediately by visiting or calling any branch. You are responsible for any items checked out on your library card before the card is reported lost or stolen.\nTo get a replacement card, visit the Customer Service desk at any branch with acceptable ID to receive a new card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/services/card-help",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Card renewal",
+      "details": "No renewal needed for cards in good standing used within two years for loans or online research.",
+      "quote": "An active card, that is not an Out-of-State card and is in good standing, does not need to be renewed if the card is used to check out items or access online research resources within a two-year period. Cards which have no accrued fines or fees will be purged after two years of inactivity. If your card expires, visit the Customer Service desk at any branch with a current photo ID to apply for a new one.",
+      "limits": "unknown",
+      "restrictions": "Excludes out-of-state cards.",
+      "url": "https://library.carr.org/services/card-help",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Automatic renewals",
+      "details": "Eligible items renew automatically.",
+      "quote": "Eligible materials checked out on your account will be automatically renewed up to 5 times. If items on your account cannot be renewed, you will receive a courtesy notice with the due dates one day before those items are due. Full details on automatic renewals.",
+      "limits": "Up to five renewals.",
+      "restrictions": "Excludes items on hold. Special collections and interlibrary loans have restrictions.",
+      "url": "https://library.carr.org/services/card-help",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Please note: Items with customer holds are not eligible for renewal. There are also renewal restrictions on some special collections and Marina and Interlibrary Loan materials.",
+          "url": "https://library.carr.org/about/borrowing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Account updates",
+      "details": "Change contact information online through the catalog.",
+      "quote": "You can change your contact information online when you access your customer account via the library catalog. Enter your library card number or username and password, and then choose Contact Information and Preferences. Review your current information, make changes and click the Submit Change Request button at the bottom of the screen. You may also update your contact information at any of our library branches.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/services/card-help",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Electronic notices",
+      "details": "Email receipts and email or text notices for overdue items, holds and upcoming due dates.",
+      "quote": "You have the option to receive your checkout receipt by email instead of being printed.\nOur email and text messaging service will notify you regarding overdue material.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/services/card-help",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "We can send email and text messages with notification of holds and one-day-in-advance date due notices to your cell phone.",
+          "url": "https://library.carr.org/services/card-help",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free borrowing",
+      "details": "No overdue fines.",
+      "quote": "CCPL is a fine free library. This policy ensures that all of our community members have equitable access to CCPL's resources and services, while eliminating the financial barrier of overdue fines. Customers who previously had outstanding account balances will be able to resume borrowing physical and digital materials and access online library resources. Please see full details on our Fine Free FAQ page.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/about/borrowing",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Lost material charges",
+      "details": "20% discount on listed catalog price and a refund for paid items returned within six months.",
+      "quote": "Replacement Cost for CCPL Lost Material\nThe purchase price will vary according to the material. As a courtesy CCPL will apply a 20% discount to the price listed in our catalog. If an item is paid for and then returned within 6 months, the replacement cost will be refunded. No refunds will be made for lost and paid items borrowed from other libraries via Interlibrary Loan. The replacement cost of material borrowed from McDaniel College or Carroll Community College will include processing fees charged by the owning library. We do not accept customer purchased replacement copies for any lost or damaged material.",
+      "limits": "unknown",
+      "restrictions": "No interlibrary loan refunds. College items include processing fees. Replacement copies not accepted.",
+      "url": "https://library.carr.org/about/borrowing",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Marina",
+      "details": "Free statewide requests delivered to the chosen pickup location in about one to two weeks.",
+      "quote": "If we do not own a specific item, search Marina - Maryland's free statewide borrowing service. Materials obtained via Marina may take a week or two to arrive. Materials are processed and sent to your requested location to be picked up.",
+      "limits": "Two renewals.",
+      "restrictions": "Only checked-in items not owned locally. Excludes magazines and reference materials.",
+      "url": "https://library.carr.org/services/borrow-libraries",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Check our catalog first. Titles owned by Carroll County Public Library may not be requested through Marina.\nOnly items that are currently checked in are eligible to be requested.\nReference materials and magazines may not be requested. Please check our premium research resources for magazine and journal articles.\nMarina items may be renewed two times.",
+          "url": "https://library.carr.org/services/borrow-libraries",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Nationwide interlibrary loan",
+      "details": "Request books, articles, DVDs and audiobooks from US public or academic libraries through staff.",
+      "quote": "If you are unable to find materials via Marina, a request can be made to other public and academic libraries across the United States. Interlibrary Loan materials may take longer to arrive depending on availability and delivery methods. Materials that can be requested include books, article scans/copies, DVDs, audiobooks, and other types of resources; however, many institutions do not lend new materials. Some libraries charge a fee for Interlibrary Loan materials and you will be contacted prior to ordering for approval of any applicable fees. Fees are payable at the time of pick up. Please consult with a librarian at your local branch or email us to place an Interlibrary Loan request.",
+      "limits": "unknown",
+      "restrictions": "For materials unavailable through Marina. Any lending fees require prior approval and payment at pickup.",
+      "url": "https://library.carr.org/services/borrow-libraries",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Board and card games",
+      "details": "Check out classic and new games.",
+      "quote": "Carroll County Public Library has a board and card games you can check out! Unleash friendly competitive fun with a classic game or learn a new game. Check availability in our catalog.\nBoard games and card games. For various ages - generally ages 6 and up.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Birding kits",
+      "details": "Borrow binoculars, a phone adapter and field guide in a backpack.",
+      "quote": "Carroll County Public Library circulates birding kits so you can explore your community and connect with nature. The kit includes a backpack, binoculars, spotting scope phone adapter, and a copy of Birds of Maryland and Delaware Field Guide by Stan Tekiela. View kit instructions (PDF)",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Chromebook",
+      "details": "Borrow a Chromebook with broadband or Wi-Fi access.",
+      "quote": "Borrow a Chromebook with broadband access from CCPL! Everything is provided to access the Internet through Wi-Fi or broadband service. See our Chromebook lending agreement (PDF) for full details.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Garden Backpack Kit",
+      "details": "Explore Maryland ecosystems with books, tools and activities.",
+      "quote": "Get Ready for a Backyard Adventure! The Garden Backpack Kit turns your backyard into a wild world of discovery! Packed with awesome tools, fun books, and hands-on activities, this kit helps you and your family explore the plants, animals, and ecosystems that call Maryland home. Whether you're observing animal tracks, spotting butterflies, or learning about native trees, every day becomes an outdoor adventure! Garden Backpack Kits are part of the David and Laura O’Callaghan Grant. The kits are housed at the Finksburg Branch and have a loan period of 3 weeks.",
+      "limits": "Three weeks.",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Fishing poles",
+      "details": "Reserve and borrow or return at any branch.",
+      "quote": "You can now borrow a fishing pole from the library! The Carroll County Public Library is pleased to offer this service to its customers, courtesy of the Maryland Department of Natural Resources. The poles will be housed at the Westminster branch, but may be placed on hold through the Catalog and borrowed from, or returned to any branch. It is the customer's responsibility to obtain fishing licenses if needed and follow fishing regulations. Our agreement form (PDF) which includes information about fishing licenses and regulations must be signed at the time of borrowing.",
+      "limits": "unknown",
+      "restrictions": "Sign an agreement and obtain any necessary licenses.",
+      "url": "https://library.carr.org/collections/things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "GoPro Hero kit",
+      "details": "Borrow a camera, charging cord and mounting accessories. SD cards sold for $15.",
+      "quote": "Carroll County Public Library offers four GoPro Hero cameras and an accessory kit for check out to customers. The kit is available to any Carroll County Public Library cardholder, age 18 and older, with an account in good standing. The GoPro Kit contains the Go Pro Hero camera, a Go Pro thumbscrew and mounting case, a USB charging cord and an adjustable chest strap. Borrowers must provide their own SD memory card and there are SD cards available for purchase at the branch libraries for $15. The loan period is 7 days with no renewals. The kits are housed at the Mt. Airy Branch but can be requested through the catalog.",
+      "limits": "Seven days without renewal.",
+      "restrictions": "Age 18 or older with account in good standing. Supply an SD card.",
+      "url": "https://library.carr.org/collections/things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Knitting needles",
+      "details": "Borrow circular, straight or double-pointed needles in US sizes 0–15.",
+      "quote": "Knitting Needles now available for Check Out! Please check our catalog for availability.\nCircular Needles, Straight needles, and Double-pointed needles in sizes US 0 - US 15.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Make and Learn Kits",
+      "details": "Borrow STEAM kits for children and families.",
+      "quote": "Make and Learn Kits are circulating, high-quality STEAM-based kits designed for children and families to learn and explore at home. The lending period is four weeks, with a limit of five kits per customer.",
+      "limits": "Five per customer for four weeks.",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Rubber stamp kits",
+      "details": "Request through the catalog.",
+      "quote": "Carroll County Public Library has a rubber stamp collection you can check out! Please Check availability in our catalog.\nStamp kits check out for 3 weeks and can be requested through the catalog like any other item.",
+      "limits": "Three weeks.",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Elgato Video Capture",
+      "details": "Digitize analog video on a Mac or PC.",
+      "quote": "Elgato Video Capture allows you to digitize video from analogue sources like VCRs, camcorders, and DVRs. It transfers video to your Mac or PC as a high-quality H.264 file. The included software guides you through the entire process—from connecting your device to capturing and sharing the video—making it simple to preserve and enjoy old video footage.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The following items are non-traditional materials from our collection. These items may be checked out at any of our 6 branch locations. For special collections, please see our special collection page.",
+          "url": "https://library.carr.org/collections/things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Borrow digital books and audiobooks through MD Digital eLibrary.",
+      "quote": "The MD Digital eLibrary site provides access to thousands of eBooks, digital audiobooks, and magazines in several different formats. The Libby app has some great features that make borrowing, using, and returning digital books and magazines even easier.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/ebooks",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "details": "Borrow digital magazines.",
+      "quote": "The MD Digital eLibrary site provides access to thousands of eBooks, digital audiobooks, and magazines in several different formats. The Libby app has some great features that make borrowing, using, and returning digital books and magazines even easier.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/ebooks",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "details": "Stream ad-free movies, documentaries and educational videos.",
+      "quote": "Kanopy is a video streaming service for quality, thoughtful entertainment. Find movies, documentaries, foreign films, classic cinema, independent films and educational videos that inspire, enrich and entertain. The movies are ad-free and can be enjoyed on your TV, mobile phone, tablets and online.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/ebooks",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Comics Plus",
+      "details": "Read comics, graphic novels and manga on multiple devices.",
+      "quote": "ComicsPlus (for all ages) provides access to thousands of digital comics, graphic novels and manga. You can access titles using a smartphone, tablet, or web browser, and they can be downloaded to multiple devices. There is never a wait to read, all titles are unlimited access simultaneous use.",
+      "limits": "Unlimited simultaneous use.",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/ebooks",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Flipster",
+      "details": "Read current and back issues of magazines.",
+      "quote": "Flipster is a digital magazine service that offers several popular magazines covering a variety of topics and interests. Current and back issues are available. There is no borrowing limit for the number of titles you can have out at one time, but some issues do have expiration dates. These dates vary between 2-7 days depending on the title. Once a download has expired, you can check it out again. You can also download the Flipster app from your device's app store and start reading your favorite magazines today!",
+      "limits": "Unlimited titles. Some expire after two to seven days and can be borrowed again.",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/ebooks",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "details": "Stream or temporarily download movies, television and music for free.",
+      "quote": "Borrow video, music and audiobooks for free with your library card! Hoopla offers thousands of movies, television shows, music albums and audiobooks for adults and children from major Hollywood studios, bestselling authors and artists. Start streaming immediately or temporarily download a title for viewing later. Up to 6 titles per month with your Carroll County Public Library card.",
+      "limits": "Six titles per month.",
+      "restrictions": "Carroll County library card required.",
+      "url": "https://library.carr.org/collections/ebooks",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "details": "Borrow audiobooks for free.",
+      "quote": "Borrow video, music and audiobooks for free with your library card! Hoopla offers thousands of movies, television shows, music albums and audiobooks for adults and children from major Hollywood studios, bestselling authors and artists. Start streaming immediately or temporarily download a title for viewing later. Up to 6 titles per month with your Carroll County Public Library card.",
+      "limits": "Six titles per month.",
+      "restrictions": "Carroll County library card required.",
+      "url": "https://library.carr.org/collections/ebooks",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports",
+      "details": "Research consumer ratings and reviews.",
+      "quote": "Consumer Reports provides the latest ratings and reviews plus rigorous reporting on issues that impact consumers. Consumer Reports is one of the most trusted sources for information and advice on consumer products and services.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/ebooks",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Carroll County Times",
+      "details": "Read current and recent issues at home or in the library. Archive covers 1933–2019.",
+      "quote": "Access the current and recent archived copies of the Carroll County Times and The Baltimore Sun. Log in with your library barcode number and password. Home and in-library newspaper access.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/ebooks",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Carroll County Times Archive\nFull-text access to the Carroll County Times for the years 1933 - 2019.",
+          "url": "https://library.carr.org/collections/research",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Baltimore Sun",
+      "details": "Read current and recent archived issues at home or in the library.",
+      "quote": "Access the current and recent archived copies of the Carroll County Times and The Baltimore Sun. Log in with your library barcode number and password. Home and in-library newspaper access.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/ebooks",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "details": "Free branch access and remote reading.",
+      "quote": "Access The New York Times here for 72 hours of full off-site access. You may also access The New York Times for free from any CCPL branch. You will need to create an account with the New York Times. Home access | In-Library access",
+      "limits": "72 hours offsite.",
+      "restrictions": "Account required.",
+      "url": "https://library.carr.org/collections/ebooks",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Wall Street Journal",
+      "details": "Access in branches and remotely.",
+      "quote": "Access the Wall Street Journal Newspaper here for 72 hours of full off-site access. You may also access the Wall Street Journal from any CCPL branch. You will need to create an account with the Wall Street Journal. Each user must register for their own login credentials. Home access | In-Library access",
+      "limits": "72 hours offsite.",
+      "restrictions": "Individual registration required.",
+      "url": "https://library.carr.org/collections/ebooks",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Washington Post",
+      "details": "Free branch access and remote reading.",
+      "quote": "Access The Washington Post here for 7 days of full off-site access. You will need to create an account with The Washington Post. You may also access the Washington Post for free from any CCPL branch. Home access | In-Library access",
+      "limits": "Seven days offsite.",
+      "restrictions": "Account required for remote access.",
+      "url": "https://library.carr.org/collections/ebooks",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Chilton Library",
+      "details": "Find vehicle repair diagrams and troubleshooting tips at home or in the library.",
+      "quote": "Chilton's\nDetailed information for vehicle maintenance and repairs. Get wiring information, diagrams, trouble shooting tips and more. Take an ACE Test Quiz and Ask an expert if you are unable to find the information you need. Use the resource from home or in the library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/research",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList",
+      "details": "Find reading suggestions for children and adults.",
+      "quote": "NoveList\nHave you ever found yourself saying, what will I read next? This online research tool for adults and children will help you choose that next title and provide book reviews, descriptions, and links to author home pages and other fiction web sites to help you make your decision.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/research",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Legal Forms",
+      "details": "Find customizable Maryland legal documents.",
+      "quote": "Gale Legal Forms (Maryland)\nProvides information to understand common legal procedures and provides access to thousands of customizable legal documents. Using the templated forms, you can create accurate and reliable legal documents .",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/research",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Business",
+      "details": "Research business topics in periodicals.",
+      "quote": "Gale OneFile: Business\nFind authoritative periodical information on all aspects of Business. Key subjects include all business disciplines, including accounting, economics, finance, marketing, management and strategy, as well as business theory and practice.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/research",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Morningstar",
+      "details": "Find investment data and analysis.",
+      "quote": "MorningStar\nMorningstar products provide investment information, data and analysis on nearly 100,000 worldwide securities.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/research",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Value Line",
+      "details": "Research investments.",
+      "quote": "Value Line\nValue Line is a complete investment management solution that enables both new and experienced investors to make timely, better-informed decisions. It provides a wealth of in-depth financial information, objective research, insightful commentary, proven price projections, and advanced analytical tools.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/research",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Code of Maryland",
+      "details": "Browse and search Maryland law.",
+      "quote": "Code of Maryland\nThis resource provices browsing and keyword searchable access to the Code of Maryland.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/research",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Craft and Hobby",
+      "details": "Learn creative skills with self-paced video tutorials on 20 subjects.",
+      "quote": "Craft and Hobby\nUnlock your creative potential with the largest resource of video-on-demand learning in the craft and hobby space. Learn at your own pace with step-by-step tutorials in 20 different creative interests.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/research",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "details": "Research ancestors and build family trees.",
+      "quote": "Ancestry Library\nSearch for your ancestors! Includes charts and forms to help you build your family tree. In-Library use only.",
+      "limits": "unknown",
+      "restrictions": "In-library use only.",
+      "url": "https://library.carr.org/collections/research",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: World History",
+      "details": "Find history periodicals.",
+      "quote": "Gale OneFile: World History\nFind authoritative periodical information on all aspects of World History. Key subjects include balanced coverage of events in world history and scholarly work being established in the field.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/research",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "HeritageQuest Online",
+      "details": "Search US census records.",
+      "quote": "HeritageQuest\nSearch U.S. Census records from 1790-1930, by place of birth, age, ethnicity, etc. Includes the complete text of more than 25,000 family and local history books, searchable by every word. Great for beginning researchers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/research",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse HelpNow",
+      "details": "K–college tutoring and adult GED, Office and resume resources.",
+      "quote": "Brainfuse HelpNow\nLive online tutoring and more! Chat online with a tutor 2 p.m. to 11 p.m. seven days a week. Kindergarten through college students can get help in math, science, English, social studies and more. Build academic skills through diagnostic skills, lessons, flash-cards and quizzes. Adults can access resources for GED, Microsoft Office skills and resume writing.",
+      "limits": "Live tutoring daily from 2 to 11 p.m.",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/research",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Middle School",
+      "details": "Find research resources for middle school students.",
+      "quote": "Gale In Context: Middle School\nCreated specifically for middle-schoolers, Research In Context combines the best of Gale's reference content with age-appropriate videos, newspapers, magazines, primary sources, and much more. Students will find outstanding support to complete assignments in core subjects including literature, science, social studies, and history.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/research",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LinkedIn Learning",
+      "details": "Free courses in technology, business, media and education.",
+      "quote": "LinkedIn Learning\nLinkedIn Learning (formerly Lynda.com) is an online educational site that includes 24/7 free and unlimited access to 16,000+ online courses (and over 180,000 videos) in popular fields like web design, web development, IT, education/instruction, media production, and business. Experts create and deliver all courses as well as provide supplemental materials like exercise files and relevant work samples. Courses are offered in seven languages. Users will need to create accounts in order to track course progress, create playlists of potential coursework, and keep course notes.",
+      "limits": "Unlimited access around the clock.",
+      "restrictions": "Account needed to track progress.",
+      "url": "https://library.carr.org/collections/research",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "AlliedCareer",
+      "details": "Explore allied healthcare careers, certification and online training.",
+      "quote": "AlliedCareer\nAlliedCareer is designed to help job seekers explore and prepare for careers in the allied healthcare industry that match their personality and skills, up-to-date pay data and growth prospects by geographic area, required certifications, online training and more.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/research",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "BlueCareer",
+      "details": "Explore skilled trades, training, certification and pay.",
+      "quote": "BlueCareer\nBlueCareer is designed to help job seekers explore and prepare for careers in skill trades that match their personality and skills, up-to-date pay data and growth prospects by geographic area, required certifications, online training and more.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/research",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse JobNow",
+      "details": "Work with live experts on job searches, resumes, interviews and tests.",
+      "quote": "Brainfuse JobNow\nJobNow features powerful tools and live online experts to help you with career planning, job searches, resume writing, interview preparation and test taking. An excellent resource to help you be successful in the job market.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/research",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Peterson’s Test and Career Prep",
+      "details": "Prepare for college and careers.",
+      "quote": "Gale Presents: Peterson's Test and Career Prep\nHelps you prepare for both college and a new career. Discover comprehensive test prep and career solutions from Peterson's, a world-leading educational provider.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/research",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "ASL Inside",
+      "details": "Learn American Sign Language through Mango Languages.",
+      "quote": "American Sign Language (ASL)\nThis American Sign Language course is offered by ASL Inside and Mango Languages.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/research",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "LOTE4Kids",
+      "details": "Read multilingual children’s picture books with English translations.",
+      "quote": "LOTE4Kids\nLOTE4Kids is a database of digital books in World Languages, that allows kids to enjoy the magic of books in LOTE (Languages Other Than English). Each book comes with English translations to help kids learn languages. LOTE4Kids has over 7,000+ picture books in 100+ languages, with new books and languages released each month",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/collections/research",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Photocopying",
+      "details": "Public copiers at all branches for $0.20 per copy.",
+      "quote": "Every library branch has a public copier that includes scanning capabilities.Copies are $.20 per copy. Scanned documents will be emailed to a chosen email address. Scanning is a free service.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/services/customer-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Free scan to email at every branch.",
+      "quote": "Every library branch has a public copier that includes scanning capabilities.Copies are $.20 per copy. Scanned documents will be emailed to a chosen email address. Scanning is a free service.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/services/customer-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "details": "Send for $1 per page excluding cover sheet. Receive for $0.20 per page.",
+      "quote": "Staff members will fax a customer’s document for $1 per page, not counting the cover page. You may also receive a document at a CCPL fax machine for $.20 per page.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/services/customer-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Print from library computers for $0.20 per page in color or black and white. Wireless printing available.",
+      "quote": "Customers can print from library computers for $.20 a page. Branches also offer wireless printing. Printing costs are the same whether the page is in B&W or color.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/services/customer-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Global Print",
+      "details": "Send a job remotely from any device and collect at a branch.",
+      "quote": "Yes, we have a service called Global Print where you can print from anywhere and from any device or computer and pick up at your local library location. Follow our simple instructions (PDF) or ask your librarian how it works.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/services/customer-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Free at all branches.",
+      "quote": "Yes, all Carroll County Public Library branches offer free Wi-Fi.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/services/customer-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Bill payments",
+      "details": "Pay property tax and county water or sewer bills at any branch.",
+      "quote": "Yes, bring your entire Real Estate/Property tax and County Water/Sewer bills to the service desk at any CCPL branch. We will only process your payment via check. No credit card or cash payments accepted.",
+      "limits": "unknown",
+      "restrictions": "Bring entire bill. Checks only.",
+      "url": "https://library.carr.org/services/customer-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Postage stamps",
+      "details": "Buy stamps at any branch service desk.",
+      "quote": "Yes, postage stamps can be purchased at the service desk at any CCPL branch.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/services/customer-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Notary public",
+      "details": "Free notarization. Appointments recommended.",
+      "quote": "Yes, Carroll County Public Library offers Notary Public services free of charge. Appointments are recommended to ensure a notary is available. Simply call your local branch and request a Notary Service appointment. You can find more information on our Notary services page.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.carr.org/services/customer-services",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://library.carr.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://library.carr.org/services/card-help",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://library.carr.org/about/borrowing",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://library.carr.org/services/borrow-libraries",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://library.carr.org/collections/things",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://library.carr.org/collections/ebooks",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://library.carr.org/collections/research",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://library.carr.org/services/customer-services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
