@@ -3940,6 +3940,34 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - IL0296. PrairieCat lists two catalogs and no local library website. Independent searches found directories with matching contact details but no separate site.
 - IL0297. Projectors are restricted to Lovington cardholders. The site does not specify whether they can be taken home. Policy documents were excluded.
 
+## Worker 2, 2027-01-01, twenty-fourth batch
+
+- IL0298. The Resources page describes downloads without identifying the vendor in that sentence. Kept the named hoopla offerings separately.
+- IL0299. The Illinois directory and Library Technology Guides match Meredosia by address and phone. No public library website identified by additional searches.
+- IL0306 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Macomb Public Library District](https://www.macomblibrary.com/). The robots endpoint returned a 301 redirect to itself. No policy could be verified and no content was requested.
+- IL0300. IGA fees refer only to Indian Head Park and Countryside. Computer and 3D printing evidence does not imply free service for every visitor.
+- IL0301. The bare host failed certificate verification. Two attempts to read robots.txt at www.mchenrylibrary.org timed out.
+- IL0302. Omitted shared access credentials from Explora evidence. A virtual card for Palace does not establish remote library card registration.
+- IL0303. Left the color copy price unknown because ".50 cents" is ambiguous. Retained the military and veteran fax waiver.
+- IL0304. Replacement charges and interlibrary costs remain despite fine-free local loans. In-person service prices lack a supporting sentence.
+- IL0305. The homepage places one hour beside both computers and Wi-Fi without specifying which it limits.
+- IL0308. Madison's municipal library page links to a third-party directory and provides no sentence confirming a benefit.
+- IL0309. Beyond Books permits one laptop renewal, while the loan table permits none. Both specify a daily charge despite a general fine-free statement naming only hotspots and Roku as exceptions. Preserved the conflict.
+- IL0311 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Manhattan-Elwood Public Library District](https://mpld.org/). The robots endpoint returned HTTP 403. No library content requested.
+- IL0310. Used the complete Illinois admissions sentence without assuming a provider. The other pass description ends mid-sentence. The student cards and Imagination Library partnership refer to DeKalb.
+- IL0312. The homepage and About Us page both returned HTTP 200 with no readable text outside scripts. Flag for review.
+- IL0313. [Illinois L2](https://librarylearning.org/blue-ridge-township-public-library) confirms the Mansfield address and phone. Searches by township name, Mansfield and SHARE code returned directory or hours listings only. No local website identified. Excluded the directory fee table.
+- IL0314. Digital Collection gives five hoopla loans a month and Resources gives four. Retained both and left the applicable limit unknown.
+- IL0315. Used the local attraction pass wording without assigning a provider. Omitted fax and printing prices listed only in fragments.
+- IL0316. One village sentence identifies each service. No price or eligibility inferred.
+- IL0318. Distinguished in-system SHARE borrowing from interlibrary requests outside IHLS. Retained separate account thresholds for computers and curbside service.
+- IL0319. The monthly Take-n-Make list lacks a sentence establishing how kits are available. Excluded it.
+- IL0320. Did not derive individual subscriptions or fees from the directory labels. The $2 replacement card has its own supporting sentence.
+- IL0321. The root displays an event calendar. Used the separate home and Online Library pages for ongoing services. Linked the free cardholder access statement to each relevant listing.
+- IL0322. Newspaper titles and most digital links are labels. The pass offer has explicit terms.
+- IL0323. Certificate verification failed for both marrowbonepld.com and www.marrowbonepld.com. Used the Village of Bethany’s library page, which names the district and confirms interlibrary service.
+- IL0324. Kept copy and fax prices distinct from unspecified printing charges. Excluded account setup instructions and a general Imagination Library mission statement.
+
 ## 2027-01-01 · Worker 1 · Thirteenth batch
 
 - NY0112. The homebound announcement has a title only. The FAQ mentions ECHO in a question but only the services page identifies current passes. Kept the four-day term for the two passes named in both places. Used the current system guide for digital services and omitted the older RBDigital reference.
