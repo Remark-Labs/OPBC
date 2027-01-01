@@ -1,0 +1,538 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free for Vanderburgh County residents and property owners. In person bring proof of address and photo ID. A parent or guardian must sign for minors.",
+      "quote": "Free to residents and property owners of Vanderburgh County, a Standard EVPL Card grants you access to all materials and services, including public computers and digital resources.\nTo register for your card, visit any of our eight locations and have your proof of current address and valid photo identification on hand. For teens and children under the age of 18, a parent or guardian signature is required. You can also sign up online for your EVPL card here.",
+      "url": "https://www.evpl.org/services/library-card/",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Courtesy cards are available to eligible nonresident students, teachers and outreach employees. Renew annually. Hoopla excluded.",
+      "quote": "Courtesy EVPL Card\nAvailable to anyone living outside of Vanderburgh County who:\nis enrolled or teaching at a Vanderburgh County pre-K – 12 school, college, or university\nemployed by outreach organizations located within and serving adults and youth in Vanderburgh County\nCourtesy EVPL Cards provide access to physical materials, public computers, online learning & research resources, and digital collections excluding Hoopla.\nRenew: Annually",
+      "url": "https://www.evpl.org/services/library-card/",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": "unknown",
+    "statewide": {
+      "details": "Indiana public library cardholders can purchase 12 months of statewide borrowing. EVPL lists $70 USD for 2026. Hoopla excluded.",
+      "quote": "2026 Fee and Use Information The Public Library Access Card (PLAC) allows individuals to purchase a card that will allow them to borrow materials directly from any public library in Indiana.*\nAny individual who holds a valid Indiana public library card may purchase a PLAC card that will be valid for 12 months from the date of issue. The 2026 fee is $70.**\nMaterials You Can Check Out or Access with a PLAC Card at EVPL\nAll physical collections, including:\nBooks\nDVDs/CDs\nLibrary of Things items\nOnline Learning & Research resources and databases\nDigital collections including Libby (from Overdrive) and Kanopy\nPlease note that Hoopla is not available via PLAC cards due to licensing requirements.",
+      "url": "https://www.evpl.org/services/library-card/",
+      "date_read": "2027-01-01"
+    },
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Online signup available except for PLAC and eAccess cards.",
+      "quote": "To register for your card, visit any of our eight locations and have your proof of current address and valid photo identification on hand. For teens and children under the age of 18, a parent or guardian signature is required. You can also sign up online for your EVPL card here.\nNote – EVPL PLAC and eAccess card registrations cannot be done via this form.",
+      "url": "https://www.evpl.org/services/library-card/",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access public computers with a standard card.",
+      "quote": "Free to residents and property owners of Vanderburgh County, a Standard EVPL Card grants you access to all materials and services, including public computers and digital resources.",
+      "url": "https://www.evpl.org/services/library-card/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Business eAccess",
+      "limits": "unknown",
+      "restrictions": "Nonresidents employed at businesses in Vanderburgh County.",
+      "details": "Use public computers and selected digital resources.",
+      "quote": "Business eAccess – For individuals living outside Vanderburgh County who are employed in businesses located in Vanderburgh County. The Business e-Access card provides access to public computers, online learning & research resources, and some digital collections.",
+      "url": "https://www.evpl.org/services/library-card/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Kayaks and paddleboards",
+      "limits": "unknown",
+      "restrictions": "Library of Things waiver plus an additional safety waiver at every checkout.",
+      "details": "Borrow kayaks and paddleboards.",
+      "quote": "Waivers are needed to check out Library of Things items.\nView a sample of the one-time general Library of Things waiver or Library of Things Parent-Guardian waiver.\nKayaks and paddleboards require an additional safety waiver with each check out.",
+      "url": "https://www.evpl.org/library-of-things/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum and attraction access",
+      "limits": "unknown",
+      "restrictions": "Library of Things waiver required.",
+      "details": "Explore museums and attractions free through the Library of Things.",
+      "quote": "Explore museums and attractions for free.",
+      "url": "https://www.evpl.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Waivers are needed to check out Library of Things items.\nView a sample of the one-time general Library of Things waiver or Library of Things Parent-Guardian waiver.",
+          "url": "https://www.evpl.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Digital reading",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access books and comics with a library card.",
+      "quote": "You can access books, comics, television, movies, music, magazines, and more with your devices and an EVPL card.\nIf you don’t have an EVPL card, you can register online now to gain access to downloadable, digital, and streaming options.",
+      "url": "https://www.evpl.org/digital-collections/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Digital magazines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read magazines on a personal device with an EVPL card.",
+      "quote": "You can access books, comics, television, movies, music, magazines, and more with your devices and an EVPL card.\nIf you don’t have an EVPL card, you can register online now to gain access to downloadable, digital, and streaming options.",
+      "url": "https://www.evpl.org/digital-collections/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Hoopla",
+      "limits": "20 monthly borrows. BingePass access lasts seven days.",
+      "restrictions": "Unique email required. Courtesy and PLAC cards excluded.",
+      "details": "Download or stream audiobooks, ebooks and comics.",
+      "quote": "hoopla | eBooks, eAudiobooks, TV, movies, and more\nStream and download movies, TV shows, music, audiobooks, ebooks, and comics. Plus, explore a growing collection of BingePasses to access Curiosity Stream, hoopla Magazines, The Great Courses, Highlights, and more. Borrow up to 20 items per month.",
+      "url": "https://www.evpl.org/digital-collections/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Courtesy EVPL Cards provide access to physical materials, public computers, online learning & research resources, and digital collections excluding Hoopla.",
+          "url": "https://www.evpl.org/services/library-card/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note that Hoopla is not available via PLAC cards due to licensing requirements.",
+          "url": "https://www.evpl.org/services/library-card/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "No – All users must have their own, unique email address. If you need assistance creating an email address, please contact the EVPL Tech Helpdesk at EVPL Central.",
+          "url": "https://www.evpl.org/digital-collections/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "A hoopla BingePass makes it easy to stream collections of premium content with just one click. Examples are Curiosity Stream and Hallmark Movies Now. It’s the ultimate boredom buster — giving you unlimited access to stream interactive, educational, and engaging collections of content online. Whether you want to peruse the latest issue of your favorite magazine, listen to a podcast, read an eBook with your child, or dive into a new documentary, there’s a BingePass for you.\nOnce you make your selection, you will have access to your BingePass borrow for seven days. Some BingePass borrows let you explore content directly within a partner’s platform, while others give you access to whole collections right on hoopla.",
+          "url": "https://www.evpl.org/digital-collections/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla streaming",
+      "limits": "20 monthly borrows. BingePass access lasts seven days.",
+      "restrictions": "Unique email required. Courtesy and PLAC cards excluded.",
+      "details": "Access movies, television and music.",
+      "quote": "hoopla | eBooks, eAudiobooks, TV, movies, and more\nStream and download movies, TV shows, music, audiobooks, ebooks, and comics. Plus, explore a growing collection of BingePasses to access Curiosity Stream, hoopla Magazines, The Great Courses, Highlights, and more. Borrow up to 20 items per month.",
+      "url": "https://www.evpl.org/digital-collections/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Courtesy EVPL Cards provide access to physical materials, public computers, online learning & research resources, and digital collections excluding Hoopla.",
+          "url": "https://www.evpl.org/services/library-card/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note that Hoopla is not available via PLAC cards due to licensing requirements.",
+          "url": "https://www.evpl.org/services/library-card/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "No – All users must have their own, unique email address. If you need assistance creating an email address, please contact the EVPL Tech Helpdesk at EVPL Central.",
+          "url": "https://www.evpl.org/digital-collections/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "A hoopla BingePass makes it easy to stream collections of premium content with just one click. Examples are Curiosity Stream and Hallmark Movies Now. It’s the ultimate boredom buster — giving you unlimited access to stream interactive, educational, and engaging collections of content online. Whether you want to peruse the latest issue of your favorite magazine, listen to a podcast, read an eBook with your child, or dive into a new documentary, there’s a BingePass for you.\nOnce you make your selection, you will have access to your BingePass borrow for seven days. Some BingePass borrows let you explore content directly within a partner’s platform, while others give you access to whole collections right on hoopla.",
+          "url": "https://www.evpl.org/digital-collections/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Hoopla Magazines",
+      "limits": "20 monthly borrows. BingePass access lasts seven days.",
+      "restrictions": "Unique email required. Courtesy and PLAC cards excluded.",
+      "details": "Read magazines with a BingePass.",
+      "quote": "hoopla | eBooks, eAudiobooks, TV, movies, and more\nStream and download movies, TV shows, music, audiobooks, ebooks, and comics. Plus, explore a growing collection of BingePasses to access Curiosity Stream, hoopla Magazines, The Great Courses, Highlights, and more. Borrow up to 20 items per month.",
+      "url": "https://www.evpl.org/digital-collections/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Courtesy EVPL Cards provide access to physical materials, public computers, online learning & research resources, and digital collections excluding Hoopla.",
+          "url": "https://www.evpl.org/services/library-card/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note that Hoopla is not available via PLAC cards due to licensing requirements.",
+          "url": "https://www.evpl.org/services/library-card/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "No – All users must have their own, unique email address. If you need assistance creating an email address, please contact the EVPL Tech Helpdesk at EVPL Central.",
+          "url": "https://www.evpl.org/digital-collections/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "A hoopla BingePass makes it easy to stream collections of premium content with just one click. Examples are Curiosity Stream and Hallmark Movies Now. It’s the ultimate boredom buster — giving you unlimited access to stream interactive, educational, and engaging collections of content online. Whether you want to peruse the latest issue of your favorite magazine, listen to a podcast, read an eBook with your child, or dive into a new documentary, there’s a BingePass for you.\nOnce you make your selection, you will have access to your BingePass borrow for seven days. Some BingePass borrows let you explore content directly within a partner’s platform, while others give you access to whole collections right on hoopla.",
+          "url": "https://www.evpl.org/digital-collections/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "The Great Courses",
+      "limits": "20 monthly borrows. BingePass access lasts seven days.",
+      "restrictions": "Unique email required. Courtesy and PLAC cards excluded.",
+      "details": "Use a Hoopla BingePass for courses.",
+      "quote": "hoopla | eBooks, eAudiobooks, TV, movies, and more\nStream and download movies, TV shows, music, audiobooks, ebooks, and comics. Plus, explore a growing collection of BingePasses to access Curiosity Stream, hoopla Magazines, The Great Courses, Highlights, and more. Borrow up to 20 items per month.",
+      "url": "https://www.evpl.org/digital-collections/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Courtesy EVPL Cards provide access to physical materials, public computers, online learning & research resources, and digital collections excluding Hoopla.",
+          "url": "https://www.evpl.org/services/library-card/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note that Hoopla is not available via PLAC cards due to licensing requirements.",
+          "url": "https://www.evpl.org/services/library-card/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "No – All users must have their own, unique email address. If you need assistance creating an email address, please contact the EVPL Tech Helpdesk at EVPL Central.",
+          "url": "https://www.evpl.org/digital-collections/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "A hoopla BingePass makes it easy to stream collections of premium content with just one click. Examples are Curiosity Stream and Hallmark Movies Now. It’s the ultimate boredom buster — giving you unlimited access to stream interactive, educational, and engaging collections of content online. Whether you want to peruse the latest issue of your favorite magazine, listen to a podcast, read an eBook with your child, or dive into a new documentary, there’s a BingePass for you.\nOnce you make your selection, you will have access to your BingePass borrow for seven days. Some BingePass borrows let you explore content directly within a partner’s platform, while others give you access to whole collections right on hoopla.",
+          "url": "https://www.evpl.org/digital-collections/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "limits": "60 monthly tickets. Unlimited Kids items.",
+      "restrictions": "unknown",
+      "details": "Stream documentaries, movies and children’s shows.",
+      "quote": "Kanopy is a video streaming service that provides instant access to movies, documentaries, and kids’ shows and movies. Each patron has 60 tickets to use on Kanopy each month, excluding Kids items that remain unlimited. Learn more inside your Kanopy account.",
+      "url": "https://www.evpl.org/digital-collections/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "limits": "Seven at once and ten holds.",
+      "restrictions": "unknown",
+      "details": "Borrow ebooks and digital audiobooks.",
+      "quote": "Libby | eBooks, eAudiobooks, magazines\nBorrow up to 7 items at a time, with up to 10 items on hold at any one time. Includes eBooks, audiobooks, and magazines. Magazines do not count toward your 7 borrowed items and are available anytime.",
+      "url": "https://www.evpl.org/digital-collections/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby magazines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access magazines anytime without using the seven-item allowance.",
+      "quote": "Libby | eBooks, eAudiobooks, magazines\nBorrow up to 7 items at a time, with up to 10 items on hold at any one time. Includes eBooks, audiobooks, and magazines. Magazines do not count toward your 7 borrowed items and are available anytime.",
+      "url": "https://www.evpl.org/digital-collections/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Complimentary access with a card, including Cooking and Games.",
+      "quote": "New York Times – Enjoy complimentary access to the New York Times with your EVPL card, including New York Times Cooking and Games.",
+      "url": "https://www.evpl.org/digital-collections/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "ProQuest News",
+      "limits": "Three-month embargo.",
+      "restrictions": "unknown",
+      "details": "Read US newspapers from 2008 onward.",
+      "quote": "ProQuest News – Search or browse top newspapers from across the U.S., with coverage from 2008 to present (with a 3 month embargo). Click on “Publications” to view a list of available sources.",
+      "url": "https://www.evpl.org/digital-collections/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "ProQuest Global Newsstream",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research international news from the 1980s onward.",
+      "quote": "ProQuest Global Newsstream – Search global news content, from the 1980s to present, from newspapers, newswires, and news sites. Click on “Publications” to view a list of available sources.",
+      "url": "https://www.evpl.org/digital-collections/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Evansville Historical Newspapers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search historical Evansville newspapers from 1848–1998.",
+      "quote": "Evansville Historical Newspapers – Full-page, fully searchable digitized editions of historical Evansville newspapers from 1848-1998 are now available thanks to a generous grant from the EVPL Foundation.",
+      "url": "https://www.evpl.org/digital-collections/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "limits": "May take seven to ten days. Pickup at any branch. Loan terms vary.",
+      "restrictions": "Vanderburgh County residents 18 or older with valid card in good standing.",
+      "details": "Borrow books, magazine photocopies and microfilm from participating libraries.",
+      "quote": "Connecting Vanderburgh County residents (18+) with participating libraries across the country, Interlibrary Loan extends the reach of your library card and allows you to access materials not currently owned by EVPL.\nA valid library card in good standing with EVPL is required, and you may borrow books, photocopies of magazines, and microfilm.",
+      "url": "https://www.evpl.org/services/interlibrary-loan/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Interlibrary Loan materials may take 7 to 10 days to receive and may be requested for pick-up at any EVPL location. Loan periods vary based upon materials and the lending library’s standards of borrowing.",
+          "url": "https://www.evpl.org/services/interlibrary-loan/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Preservation Studio",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Digitize photos, slides and VHS tapes for free.",
+      "quote": "Do you have old photos, slides, or VHS tapes that you don’t know what to do with? Digitize them for free with EVPL’s Preservation Studio.",
+      "url": "https://www.evpl.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting, study, small group and sensory rooms",
+      "limits": "Vacate 15 minutes before closing. Unclaimed reservations lapse after 30 minutes for meeting rooms and 15 for the others.",
+      "restrictions": "No purely social reservations.",
+      "details": "Use library rooms for educational, civic, cultural or informational needs.",
+      "quote": "Requesting the use of a Meeting Room, Small Group Room, Study Room, or Sensory Room at EVPL.\nEVPL rooms are provided to meet general, informational, educational, cultural, or civic needs. We do not accept reservations for parties, showers, or other events of a purely social nature.",
+      "url": "https://www.evpl.org/services/meeting-rooms-v2/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Rooms are available during normal library operating hours.\nIf the library closes due to an emergency or inclement weather, rooms are not available.\nRooms must be vacated 15 minutes before closing.\nFood consumption is only allowed in rooms with “Meeting” in their name.\nLights must remain on in Small Group and Study rooms while in use.\nAll users must comply with federal, state, and local laws, plus all EVPL rules and policies.\nUnclaimed reservations are forfeited after 15 minutes (small group/sensory/study) or 30 minutes (meeting rooms).",
+          "url": "https://www.evpl.org/services/meeting-rooms-v2/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "EVPL Maker Studio",
+      "limits": "Request appointments at least 48 hours ahead. No weekend appointments.",
+      "restrictions": "Groups larger than ten or students require reservations at least two weeks ahead.",
+      "details": "Use creative equipment and software free at EVPL Central.",
+      "quote": "EVPL Maker Studio is a space for DIY artistic expression, creative exploration, and educational experimentation. Whatever you're creating, EVPL Maker Studio offers free access to equipment, software, and other resources to help you discover new creative passions and rediscover old ones.",
+      "url": "https://www.evpl.org/maker-studio/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "EVPL Maker Studio\nEVPL Central, 2nd Floor · Open Hours: Monday 5 – 7 pm · Thursday 9:30 – 11:30 am · Also available by appointment",
+          "url": "https://www.evpl.org/maker-studio/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "*Please make appointment requests at least 48 hours in advance. Groups of more than 10 people or students require a reservation made at least 2 weeks in advance. No appointments on Saturdays and Sundays.",
+          "url": "https://www.evpl.org/maker-studio/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Flashforge 3D printing",
+      "limits": "Six hours per job. Completed items held 14 days. Maximum 220 × 220 × 220 mm.",
+      "restrictions": "No outside filament.",
+      "details": "Print digital designs at the Maker Studio.",
+      "quote": "Flashforge Adventurer 5M Pro 3D Printer\nCreates a three-dimensional object from a digital file, one thin layer of material at a time. Please note, 3D prints typically take multiple hours.",
+      "url": "https://www.evpl.org/maker-studio/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "A 3D printer is a machine that creates a three-dimensional object from a digital file by building it up one thin layer of material at a time. Please note, 3D printing is not a quick process. 3D prints typically take multiple hours.\nEquipment in the Maker Studio\n2 Flashforge Adventurer 5M Pro 3D printers\nWhat you will need\nA 3D file to begin 3D printing\nAcceptable File Types\n.STL\nPrinting Dimensions\nMaximum print size is 220 × 220 × 220 mm, or roughly 8″ × 8″ × 8″\nMaterial\nPLA filament\nThe Maker Studio does not allow the use of outside filament",
+          "url": "https://www.evpl.org/maker-studio/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Visit the Maker Studio during Open Hours, or submit our reservation form to make an appointment.\nThings to Know\n3D print jobs are limited to 6 hours each\nYou will be notified by email when your item is ready for pickup\nCompleted items will be held for 14 days, after which they become the property of EVPL",
+          "url": "https://www.evpl.org/maker-studio/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Blender",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use Blender on Maker Studio computers.",
+      "quote": "Blender: Free and open-source 3D creation software, available on the Maker Studio computers. blender.org",
+      "url": "https://www.evpl.org/maker-studio/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Cricut materials",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use selected paper and vinyl supplies for free.",
+      "quote": "The Maker Studio has a variety of Cricut materials available for patron use free of charge: cardstock, construction paper, heat transfer vinyl (HTV), printable sticker paper, and vinyl sticker sheets. If you are completing a large project, we ask that you supply your own materials.",
+      "url": "https://www.evpl.org/maker-studio/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Looms and embroidery hoops",
+      "limits": "In-library use only.",
+      "restrictions": "unknown",
+      "details": "Use looms and embroidery hoops at the library.",
+      "quote": "Looms and embroidery hoops are for in-library use only and cannot be checked out.",
+      "url": "https://www.evpl.org/maker-studio/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Wacom Cintiq tablets",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use drawing tablets free at the library by appointment or during studio open hours.",
+      "quote": "There is no charge to use the Wacom Cintiq Tablet.\nHow to Get Started\nWacom Cintiq Tablets are available for in-library use during normal business hours with an appointment, and on a walk-in, first-come, first-served basis during Maker Studio Open Hours.",
+      "url": "https://www.evpl.org/maker-studio/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Coil binding machine",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use the coil binding machine for free.",
+      "quote": "There is no charge to use the coil binding machine.",
+      "url": "https://www.evpl.org/maker-studio/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Tumbler heat press",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use the tumbler heat press for free.",
+      "quote": "There is no charge to use the tumbler heat press.",
+      "url": "https://www.evpl.org/maker-studio/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Button makers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use the button makers for free.",
+      "quote": "There is no charge to use the button makers.",
+      "url": "https://www.evpl.org/maker-studio/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Cricut Mug Press",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use the Cricut Mug Press for free.",
+      "quote": "There is no charge to use the Cricut Mug Press.",
+      "url": "https://www.evpl.org/maker-studio/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Sewing and embroidery machines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use the sewing and embroidery machines for free.",
+      "quote": "There is no charge to use the sewing/embroidery machines.",
+      "url": "https://www.evpl.org/maker-studio/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "HUE USB Camera",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use the HUE USB Camera for free.",
+      "quote": "There is no charge to use the HUE USB Camera.",
+      "url": "https://www.evpl.org/maker-studio/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "RØDECaster Pro II",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use the RØDECaster Pro II for free.",
+      "quote": "There is no charge to use the RØDECaster Pro II.",
+      "url": "https://www.evpl.org/maker-studio/",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.evpl.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://www.evpl.org/services/library-card/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.evpl.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.evpl.org/digital-collections/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.evpl.org/services/interlibrary-loan/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.evpl.org/services/meeting-rooms-v2/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.evpl.org/services/talking-books-evpl/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.evpl.org/maker-studio/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}

@@ -1,0 +1,528 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "District residents can access resources once an eCard application is processed.",
+      "quote": "eCards allow residents in our library district to log in and begin using library resources as soon as your application processes, even if you can't get to a branch. If you do not live in our library district, filling out this form is still the first step to getting a library subscription.",
+      "url": "https://www.lcplin.org/get-a-card",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "People outside the taxing district can purchase a subscription for resident-only features.",
+      "quote": "People living outside of our taxing district can purchase a library subscription to access resident-only features (like ebooks or digital music).",
+      "url": "https://www.lcplin.org/faq",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Nonresident reciprocal cardholders can buy a punch card for self-service Libratory equipment.",
+      "quote": "Non-resident reciprocal cardholders may purchase a Libratory punch card for access. A punch card grants access to any self-service Libratory equipment. It may not be used for 3D printing or video or film conversion services. Patrons under 18 require parent/guardian permission, and patrons 14 and under require parent/guardian supervision.",
+      "url": "https://www.lcplin.org/faq",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": {
+      "details": "Register for an eCard online.",
+      "quote": "Fill out the form below to register for your LCPL eCard. Information submitted via this form is used only for library services.",
+      "url": "https://www.lcplin.org/get-a-card",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Physical borrowing upgrade",
+      "limits": "unknown",
+      "restrictions": "Photo ID and current address proof. Other districts’ residents also need a home library card in good standing.",
+      "details": "Upgrade an eCard at a branch to borrow physical items.",
+      "quote": "An eCard will not allow you to check out print materials or other physical items, but don't worry: you can upgrade to a regular library card by bringing in a photo ID with your current address to any of our locations. Residents of other library districts will also need to present their home library card in good standing.",
+      "url": "https://www.lcplin.org/get-a-card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Your photo ID doesn't have your address? No problem. Just bring another piece of suitable identification (see section 5: Indiana Residency) as well.",
+          "url": "https://www.lcplin.org/get-a-card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Physical borrowing",
+      "limits": "50 total, including up to ten new DVDs, two Bestseller Express books, five video games, one game console and five read-aloud books.",
+      "restrictions": "Card must allow the format.",
+      "details": "Physical loan limits exclude ebooks.",
+      "quote": "Note: This total refers to physical items that you can pick up from our shelves and is only for card types (such as Full Access and Limited Access) that have physical borrowing privileges. Digital check-outs, such as ebooks, do not count toward this total.",
+      "url": "https://www.lcplin.org/faq",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "How many items can I check out?\n50 total\nThis total may include up to:\n- 10 New Release DVDs (DVDs that are new to our collection)\n- 2 Bestseller Express books\n- 5 video games\n- 1 video game console\n- 5 read-aloud books\nIf your card type allows check out of these material types.",
+          "url": "https://www.lcplin.org/faq",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds",
+      "limits": "50 total, including up to five children’s read-alouds, ten new DVDs and ten downloadable audiobooks and ebooks.",
+      "restrictions": "DVD requests require video privileges.",
+      "details": "Request print, recorded and digital materials.",
+      "quote": "How many holds/requests can I place?\n50 total. Mix and match from the following:\n- Up to 5 on children's Read-Aloud books\n- Up to 10 on New Release DVDs\n- Up to 50 on 14-day DVDs\n- Up to 50 on print materials and sound recordings\n- Up to 10 on downloadable audiobooks and ebooks\nNote: If your card does not have video privileges, you may not place holds on or request DVDs.",
+      "url": "https://www.lcplin.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Automatic renewals",
+      "limits": "Six renewals on 14-day items without holds.",
+      "restrictions": "No Bestseller Express books or new release DVDs.",
+      "details": "Eligible items renew automatically.",
+      "quote": "All Lake County Public Library patrons are automatically signed up for automatic renewals! This means that eligible items will renew themselves instead of becoming overdue, without you having to log in or call us to renew them.\nIf you're signed up for email or text notifications, you'll also get an email or text reminding you that your items have been renewed or letting you know if they were NOT renewed. The notification includes the adjusted due date to help you avoid late fees. You can also sign into your account at any time to check on the status of your items.\n14-day loan period items (books, older movies, tv shows, magazines, etc) may renew 6 times (as long as no one has a hold on them). Bestseller Express books and New Release DVDs are not eligible for renewal.",
+      "url": "https://www.lcplin.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Magazines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow print magazines at any branch or digital magazines with Full Access or Digital Access.",
+      "quote": "Yes! You can check out print magazines at any location. Full Access/Digital Access cardholders can check out digital magazines as well.",
+      "url": "https://www.lcplin.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find books and reading suggestions.",
+      "quote": "There are several ways to find out this information! Checking the author's website is often a good choice. You can also try Novelist, a database of nothing but books and reading suggestions.",
+      "url": "https://www.lcplin.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Online fine payment",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Pay fines of any amount online.",
+      "quote": "Yes! Fines of any amount can now be paid online. Just log in to your library account, click 'My Bookshelf' at the bottom of the screen, and navigate to the 'Fines and Fees' tab.",
+      "url": "https://www.lcplin.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Purchase suggestions",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Suggest titles missing from all branches.",
+      "quote": "If none of the branches have the title you're looking for, you can make a purchase suggestion.",
+      "url": "https://www.lcplin.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "DVD returns",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Return DVDs to any LCPL location.",
+      "quote": "Yes! Any DVD checked out from a Lake County Public Library (LCPL) location can be returned to any other Lake County Public Library location.",
+      "url": "https://www.lcplin.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "3D printing",
+      "limits": "$0.10 or $0.25 per gram respectively. Pay at pickup. Collect within two weeks of notice.",
+      "restrictions": "Full Access card in good standing. Under 14 requires an adult Full Access cardholder to collect and pay. No outside filament.",
+      "details": "Order prints with regular or premium filament.",
+      "quote": "How much does it cost to make a 3D print?\nThe library charges $0.10/gram for regular filament and $0.25/gram for premium filament.",
+      "url": "https://www.lcplin.org/faq",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "What do I need for 3D printing?\nA Lake County Public Library Full Access library card in good standing. Patrons under 14 must have an adult with a Full Access library card who agrees to pick up and pay for the print job.",
+          "url": "https://www.lcplin.org/faq",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Payment is due at time of pickup. You can by with cash, check, or card.",
+          "url": "https://www.lcplin.org/faq",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "No. The library does not allow patron-supplied filament.",
+          "url": "https://www.lcplin.org/faq",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please remember to bring in the library card used to request the print when you come in to pick it up!\nHow long do I have to pick up my print?\nYou must pick up your print within two weeks from the time that we notify you that your print is ready.",
+          "url": "https://www.lcplin.org/faq",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "3D file review",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Schedule an individual appointment to check a file for printing errors.",
+      "quote": "You can also set up a one-on-one appointment with staff to go over your file with you to evaluate it for any possible errors which might occur during the printing process.",
+      "url": "https://www.lcplin.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Libby Notify Me",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Suggest digital titles for the collection.",
+      "quote": "How can I request an ebook or digital audiobook?\nYou can request digital materials to add to the library's Overdrive/Libby collection using Notify Me tags! This PDF demonstrates how to use Notify Me tags.",
+      "url": "https://www.lcplin.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "limits": "Five requests at a time. Lender determines loan length. No renewals.",
+      "restrictions": "Lender fees require prior authorization. The library asks borrowers to clear fines.",
+      "details": "Request items from other systems for pickup at any branch.",
+      "quote": "If we opt not to purchase a new item for the collection we will attempt to borrow it from another library for you. However, our success rate for securing items released in the last year is low. If the item you have requested is new and is not purchased for the collection, we may be unable to obtain it through Interlibrary Loan.",
+      "url": "https://www.lcplin.org/faq",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "There is no charge if Lake County Public Library purchases your request for its collection. On occasion, when we borrow an item from another library, the library will charge us for the privilege. We will borrow from a library that charges fees only if you authorize us to do so, and only if there are no free libraries available. Fees are due when you pick up your item, when applicable.\nHow many requests may I submit?\nYou may submit 5 requests at a time. A request is anything submitted using your library card number, regardless who entered it. When a request has been canceled or filled and returned to the lending library, you may submit an additional request.",
+          "url": "https://www.lcplin.org/faq",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "I have a $5 or more fine on my card. Why can't I use the Interlibrary Loan service?\nWhile the library does provide Interlibrary Loan service for free, there is actually a cost associated with it: the library pays shipping and transport fees and passes on none of that cost to you. As a courtesy, we do ask that you pay your fines before we pay to ship books for you!\nIf you are borrowing or buying my request, can you send it to a different library?\nWe are happy to send your request to any of our 9 locations for convenient pick up. If you want an Interlibrary Loan delivered to a another library system, you must submit your request through that library's Interlibrary Loan Department.\nHow long can I keep an item you borrowed for me through Interlibrary Loan and can I renew my item?\nThe lending library determines the length of the loan. The items are not renewable.",
+          "url": "https://www.lcplin.org/faq",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "The Libratory",
+      "limits": "Free except materials for Full Access and subscription cards in good standing. Reciprocal punch cards exclude 3D printing and film or video conversion.",
+      "restrictions": "Under 18 requires permission. Ages 14 and younger require parent or guardian supervision.",
+      "details": "Use equipment in Merrillville, including photo scanning.",
+      "quote": "LCPL patrons with Full Access Cards or a Library Subscription Card in good standing are able to use the Libratory at no cost other than material costs. Patrons under 18 require parent/guardian permission, and patrons 14 and under require parent/guardian supervision.",
+      "url": "https://www.lcplin.org/faq",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Libratory is located in Merrillville Branch just down the hall from the Book Sale Room.",
+          "url": "https://www.lcplin.org/faq",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Non-resident reciprocal cardholders may purchase a Libratory punch card for access. A punch card grants access to any self-service Libratory equipment. It may not be used for 3D printing or video or film conversion services. Patrons under 18 require parent/guardian permission, and patrons 14 and under require parent/guardian supervision.",
+          "url": "https://www.lcplin.org/faq",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The Libratory\nA place to explore, create, experiment, and digitize. Specializing in quick, easy photoscanning - grab your box of old photos and make an appointment today!",
+          "url": "https://www.lcplin.org/library-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Libratory equipment help",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use quick-start guides and get help from staff.",
+      "quote": "We have prepared easy-to-follow quick-start guides for our equipment! Knowledgable staff will be on hand to answer any questions you have after following the guide. We're also happy to help you find books or online tutorials for anything else you're interested in learning.",
+      "url": "https://www.lcplin.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LinkedIn Learning",
+      "limits": "unknown",
+      "restrictions": "Full Access card required.",
+      "details": "Learn business, software, technology and creative skills.",
+      "quote": "More into independent study? LCPL full access cardholders have access to LinkedInLearning, an online learning company that helps anyone learn business, software, technology, and creative skills!",
+      "url": "https://www.lcplin.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Hoopla",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Check out ebooks.",
+      "quote": "Downloading an eBook is slightly different depending on the device you're using. However, the first step is always to locate the ebook you want to read. Head to our ebook page to learn how. This page also has links to more specific instructions for our ebook check out services, Hoopla and Libby (aka Overdrive).",
+      "url": "https://www.lcplin.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby (OverDrive)",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Check out ebooks.",
+      "quote": "Downloading an eBook is slightly different depending on the device you're using. However, the first step is always to locate the ebook you want to read. Head to our ebook page to learn how. This page also has links to more specific instructions for our ebook check out services, Hoopla and Libby (aka Overdrive).",
+      "url": "https://www.lcplin.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Device help",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Get individual help with ebook downloads.",
+      "quote": "If you still have questions or experience an error, feel free to give us a call or come in for help. We're always happy to provide one-on-one device help!",
+      "url": "https://www.lcplin.org/faq",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "How do I download eBooks?\nDownloading an eBook is slightly different depending on the device you're using. However, the first step is always to locate the ebook you want to read. Head to our ebook page to learn how. This page also has links to more specific instructions for our ebook check out services, Hoopla and Libby (aka Overdrive).",
+          "url": "https://www.lcplin.org/faq",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Freegal",
+      "limits": "Five per week.",
+      "restrictions": "unknown",
+      "details": "Download songs.",
+      "quote": "You can download 5 songs per week using Freegal. You can also stream whole albums on Hoopla, where you get 16 checkouts per month. Each album counts as a checkout.",
+      "url": "https://www.lcplin.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla music",
+      "limits": "16 checkouts per month. Each album uses one checkout.",
+      "restrictions": "unknown",
+      "details": "Stream full albums.",
+      "quote": "You can download 5 songs per week using Freegal. You can also stream whole albums on Hoopla, where you get 16 checkouts per month. Each album counts as a checkout.",
+      "url": "https://www.lcplin.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Computer use card",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Request a computer use card at a staff desk.",
+      "quote": "Stop at any staff desk and ask for a computer use card! If you will be coming back frequently, you can apply for an in-house use only card.",
+      "url": "https://www.lcplin.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting rooms",
+      "limits": "unknown",
+      "restrictions": "For free nonprofit use an adult cardholder in good standing must sign an agreement and attend throughout.",
+      "details": "Public meeting rooms at all branches. Local nonprofit groups can use rooms free.",
+      "quote": "The library welcomes the free use of its meeting rooms for local non-profit groups. An adult LCPL cardholder in good standing must take responsibility for the group's use of the room, equipment, and conduct of members by signing a reservation and use agreement. That adult must be present at the library before staff will open the meeting room to the group, and he or she must be present throughout the scheduled meeting.",
+      "url": "https://www.lcplin.org/faq",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Need a space for your group to meet? How about a smaller room for studying? All of our locations have meeting rooms available to the public!",
+          "url": "https://www.lcplin.org/library-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Student research databases",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use research databases with a student eLibrary card.",
+      "quote": "Here we have a fine selection of databases for your research needs. English paper coming up? Gotcha covered. Need history resources, science project assistance, or even a tutor? No problem. Anything you need to learn about, you can find it here.",
+      "url": "https://www.lcplin.org/elibrary-cards",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Use your eLibrary Card (formerly Digital Access Cards) to access any of the resources you find here. If you have questions about using your card, just give us a call or use our Ask a Librarian form!",
+          "url": "https://www.lcplin.org/elibrary-cards",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Book Club to Go",
+      "limits": "Six weeks. Three kits at a time. Reserve up to a year ahead.",
+      "restrictions": "Card in good standing. Return all copies together.",
+      "details": "Borrow 10–15 copies with discussion questions and author information.",
+      "quote": "Book Club to Go kits contain 10-15 copies of a book, author information, and questions to stimulate discussion - all packaged in a handy tote bag with wheels, and checked out for 6 weeks.",
+      "url": "https://www.lcplin.org/book-club-kits",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "LCPL cardholders in good standing may borrow three kits at a time and reserve kits up to a year in advance. The borrower is responsible for ensuring that all copies are returned in the bag on or before the due date.",
+          "url": "https://www.lcplin.org/book-club-kits",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Scan, fax and copy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use multifunction machines at every branch with cash or credit/debit.",
+      "quote": "Scanning, faxing, and copying can all be done at the same machine! These machines are available at all locations and accept cash or credit/debit.",
+      "url": "https://www.lcplin.org/library-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Dolly Parton’s Imagination Library",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Children under five in LCPL school districts qualify for a free book each month.",
+      "quote": "Dolly Parton's Imagination Library\nChildren in LCPL school districts under the age of 5 are eligible to receive one free book every month!",
+      "url": "https://www.lcplin.org/library-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Career help",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Get help with career research and personalized feedback.",
+      "quote": "Wondering how to write a cover letter? No problem. Need to find info on your chosen career? Our tools can help. Want a personalized critique and edit session? Talk to our experts.",
+      "url": "https://www.lcplin.org/library-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Community presentations",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Arrange talks about library resources for schools and community groups.",
+      "quote": "We speak to schools, rotary groups, historical societies, community groups and more about how the library's resources can help with specific projects. Call your branch to schedule a talk for your group!",
+      "url": "https://www.lcplin.org/library-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Exam proctoring",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Schedule open-book, closed-book or online exam supervision at any branch.",
+      "quote": "Every branch offers proctoring services for open book, closed book, and online exams. Contact your branch to schedule an exam.",
+      "url": "https://www.lcplin.org/library-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use Internet, office software and printing with a library card.",
+      "quote": "Our public PCs come equipped with word processing, spreadsheet, and presentation software in addition to Internet access and printing. Anyone with a library card can use them!",
+      "url": "https://www.lcplin.org/library-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Puzzle exchange",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Trade complete puzzles at six listed branches.",
+      "quote": "Take a puzzle, leave a puzzle! Available at Cedar Lake, Dyer-Schererville, Griffith-Calumet Twp, Hobart, Lake Station-New Chicago, and St. John branches. Puzzles with no missing pieces only, please!",
+      "url": "https://www.lcplin.org/library-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Reader’s advisory",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Get personalized reading suggestions.",
+      "quote": "We'll help you, personally, find a book you'll like. Seriously, we're really good at this. Just ask. You can also use our pre-made suggestions and tools for finding books.",
+      "url": "https://www.lcplin.org/library-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Remote printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Send jobs from home for pickup at the library.",
+      "quote": "Send in a print job from home, then pick it up at the library.",
+      "url": "https://www.lcplin.org/library-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Reference help",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Ask questions online, in person or by phone.",
+      "quote": "There's no source more reliable than a librarian. We'll find you answers you can trust from reputable sources. Ask us anything online, in person, or over the phone.",
+      "url": "https://www.lcplin.org/library-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "seed_library",
+      "name": "Seed libraries",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Take seeds at Cedar Lake, Highland, Hobart and Lake Station-New Chicago. Returning saved seeds is optional.",
+      "quote": "Find seed libraries at Cedar Lake, Highland, Hobart, and Lake Station-New Chicago. Take a seed to plant in your yard; as you harvest, consider saving seeds to return to the library!",
+      "url": "https://www.lcplin.org/library-services",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.lcplin.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.lcplin.org/get-a-card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.lcplin.org/stream",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.lcplin.org/faq",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.lcplin.org/policies",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.lcplin.org/elibrary-cards",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.lcplin.org/book-club-kits",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.lcplin.org/library-services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
