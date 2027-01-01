@@ -1987,3 +1987,18 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - NH0003 · Tucker Free Library confirms account-based reservations, requests and renewals. Its question about kits and Libby did not independently establish access. The detailed policy links are documents.
 - NH0004 · The railway and Auto Road offers were limited to June 2025. Kept only the separately stated museum, observatory and park offers. The undated May curbside restart notice did not establish current availability.
 - MS0051 · Preserved the annual fee, stated ZIP code exemptions and teacher eligibility. No dollar amount or teacher fee waiver was specified. The resource directory and branch histories did not establish a cardholder benefit.
+
+## Worker 2, 2027-01-01, eleventh batch
+
+- FL0029. Used the $15 passport photo rate effective October 2026, retaining both amounts in the quote. Two course entries use the same Udemy description, so omitted the ambiguous Peterson’s listing. Omitted account access directions.
+- FL0030. Recorded services stated by the Literacy Center. The BookFlix and genealogy links alone do not establish availability.
+- FL0032 pending. [Florida Department of State directory](https://dos.fl.gov/florida-public-libraries/) and [Hendry County Library System](https://www.hendrylibraries.org/). Both robots checks failed TLS verification. No content was read.
+- FL0042 pending. [Florida Department of State directory](https://dos.fl.gov/florida-public-libraries/) and [Lee County Library System](https://www.leegov.com/library). The redirected robots check at www.leefl.gov returned HTTP 403.
+- FL0092 pending. [Florida Department of State directory](https://dos.fl.gov/florida-public-libraries/) and [St. Lucie County Library System](https://www.stlucieco.gov/departments-and-services/library). HTTP 403 on robots check.
+- FL0093 pending. [Florida Department of State directory](https://dos.fl.gov/florida-public-libraries/) and [Sarasota County Public Libraries](https://www.sarasotacountylibraries.org/). HTTP 403 on robots check.
+- FL0099 pending. [Florida Department of State directory](https://dos.fl.gov/florida-public-libraries/) and [Volusia County Public Library](https://www.volusia.org/services/community-services/library-services.stml). HTTP 403 on robots check.
+- FL0041. The directory links to a catalog that failed two robots checks. The public library site at fmb.lib.fl.us matched the name and location and returned 404 for robots.txt. Used its public HTML pages only.
+- FL0046. The nonresident exception for Libby and interlibrary loan takes precedence over general descriptions for cardholders.
+- FL0091. The help page lists ten Libby items and the ebooks page lists fifteen. Retained both sources and the agreed 14-day period. The simultaneous checkout limit is unknown.
+- FL0094. The directory catalog showed only a loading screen. Used the matching city library pages on www.altamonte.org after checking that host’s rules. The city explicitly describes free three-year cards for city residents and extends membership to Seminole County residents without specifying the county fee there.
+- FL0118. The [USCRI entry](https://uscricrd.ucresourcecenter.org/directory/47657) matches Citrus Springs Memorial Library at 1826 W Country Club Blvd., Citrus Springs, FL, and states “No website available”. The state public library directory lists Citrus County Library System separately. No independent site could be identified.
