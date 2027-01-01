@@ -1,0 +1,94 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Digital loans from the Black Hills Library Digital Consortium and Siouxland Libraries with a South Dakota Digital Consortium card.",
+      "quote": "You can use your South Dakota Digital Consortium card to borrow titles from these partner libraries:\nBlack Hills Library Digital Consortium\nSiouxland Libraries",
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "park_passes",
+      "name": "Check Out South Dakota State Parks",
+      "details": "Borrow a South Dakota state park pass.",
+      "limits": "Three days.",
+      "restrictions": "Library patrons.",
+      "quote": "We have South Dakota 3 day state park passes available for check-out for our library patrons.",
+      "url": "https://sullyarealibrary.weebly.com/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "South Dakota Titles To Go",
+      "details": "Borrow e-books and audiobooks on a personal device.",
+      "limits": "unknown",
+      "restrictions": "Registered patrons. Libby app required.",
+      "quote": "You can access the South Dakota Titles to Go virtual library on the \"Resources\" page. This will allow you to check out e-books and audio books to your device.",
+      "url": "https://sullyarealibrary.weebly.com/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You need to download the Libby app on your device.\nPlease contact the library for your number or any questions.\nYou must be a registered patron of our library. Contact us to register.",
+          "url": "https://sullyarealibrary.weebly.com/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "South Dakota State Library electronic resources",
+      "details": "Access the State Library databases.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Click on the following to access databases available through the State Library.",
+      "url": "https://sullyarealibrary.weebly.com/resources.html",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby reciprocal lending",
+      "details": "Borrow digital titles from the Black Hills Library Digital Consortium and Siouxland Libraries.",
+      "limits": "unknown",
+      "restrictions": "South Dakota Digital Consortium card.",
+      "quote": "You can use your South Dakota Digital Consortium card to borrow titles from these partner libraries:\nBlack Hills Library Digital Consortium\nSiouxland Libraries",
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Sully Area Library",
+          "url": "https://southdakota.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://sullyarealibrary.weebly.com/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sd101-home.txt.gz"
+    },
+    {
+      "url": "https://sullyarealibrary.weebly.com/sully-area-library-policy.html",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://sullyarealibrary.weebly.com/resources.html",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sd101-res.txt.gz"
+    },
+    {
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sd-consortium.txt.gz"
+    }
+  ]
+}

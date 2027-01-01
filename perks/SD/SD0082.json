@@ -1,0 +1,256 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": {
+      "details": "Apply for a free State Library Card for home access to online resources. Ancestry Library is excluded from card access.",
+      "quote": "To access these sites from home, you need to apply for a free State Library Card.\nYou can access these sites at a local library without a card.\nNote: Ancestry Library is NOT licensed for access by use of library cards.",
+      "url": "https://www.faulkcountylibrary.org/home/state-library",
+      "date_read": "2027-01-01"
+    },
+    "reciprocal": {
+      "details": "Digital loans from the Black Hills Library Digital Consortium and Siouxland Libraries with a South Dakota Digital Consortium card.",
+      "quote": "You can use your South Dakota Digital Consortium card to borrow titles from these partner libraries:\nBlack Hills Library Digital Consortium\nSiouxland Libraries",
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Use the library’s public computers.",
+      "limits": "30 minutes per session.",
+      "restrictions": "unknown",
+      "quote": "We do have computers available for public use and we are able to make copies for a small fee of $.10 for black and white and $.25 for colored per page!",
+      "url": "https://www.faulkcountylibrary.org/home",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "How much time am I allowed on the computer?\nPatrons are allowed 30 minutes a session.",
+          "url": "https://www.faulkcountylibrary.org/home/faq",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Copies",
+      "details": "Make black-and-white or color copies.",
+      "limits": "USD 0.10 per black-and-white page or USD 0.25 per color page.",
+      "restrictions": "unknown",
+      "quote": "We do have computers available for public use and we are able to make copies for a small fee of $.10 for black and white and $.25 for colored per page!",
+      "url": "https://www.faulkcountylibrary.org/home",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Material loans",
+      "details": "Borrow materials for two weeks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "All materials are due two weeks from the date checked out.",
+      "url": "https://www.faulkcountylibrary.org/home/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "details": "Renew by phone, email or in person.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Yes, renewals are available by phone, e-mail or in person.",
+      "url": "https://www.faulkcountylibrary.org/home/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Outside returns",
+      "details": "Return items outside on the west side of the library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Do you have an outside book return?\nYes, the book return is on the west side of library.",
+      "url": "https://www.faulkcountylibrary.org/home/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Request interlibrary loans for the cost of return postage.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Is there a charge for interlibrary loans?\nThe only charge is for return postage back to the lender.",
+      "url": "https://www.faulkcountylibrary.org/home/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ProQuest",
+      "details": "Full text from magazines, journals and newspapers.",
+      "limits": "unknown",
+      "restrictions": "Free State Library Card for home access. Local access without a card.",
+      "quote": "ProQuest-You will have to scroll down to find this link.\nProvides the full text from 1,700+ magazines/journals and newspapers.",
+      "url": "https://www.faulkcountylibrary.org/home/state-library",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To access these sites from home, you need to apply for a free State Library Card.\nYou can access these sites at a local library without a card.\nNote: Ancestry Library is NOT licensed for access by use of library cards.",
+          "url": "https://www.faulkcountylibrary.org/home/state-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "details": "Genealogy records including census, immigration and military records.",
+      "limits": "unknown",
+      "restrictions": "At the library only. No library card access.",
+      "quote": "Ancestry Library-Of interest to those researching local history and family histories. Includes U.S. Federal Census records from 1790 thru 1940, immigration records, military records, the Social Security Death Index, the family history library and more.",
+      "url": "https://www.faulkcountylibrary.org/home/state-library",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To access these sites from home, you need to apply for a free State Library Card.\nYou can access these sites at a local library without a card.\nNote: Ancestry Library is NOT licensed for access by use of library cards.",
+          "url": "https://www.faulkcountylibrary.org/home/state-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "HeritageQuest Online",
+      "details": "Local and family history research including US federal census records.",
+      "limits": "unknown",
+      "restrictions": "Free State Library Card for home access. Local access without a card.",
+      "quote": "Heritage Quest-Of interest to those researching local history and family histories, it includes U.S. Federal Census records from 1790 thru 1940.",
+      "url": "https://www.faulkcountylibrary.org/home/state-library",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To access these sites from home, you need to apply for a free State Library Card.\nYou can access these sites at a local library without a card.\nNote: Ancestry Library is NOT licensed for access by use of library cards.",
+          "url": "https://www.faulkcountylibrary.org/home/state-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "SIRS Issues Researcher",
+      "details": "Reference articles on current and historical issues.",
+      "limits": "unknown",
+      "restrictions": "Free State Library Card for home access. Local access without a card.",
+      "quote": "SIRS Researcher-A general reference database containing thousands of full-text articles exploring social, scientific, health, historic, business, economic, political and global issues.",
+      "url": "https://www.faulkcountylibrary.org/home/state-library",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To access these sites from home, you need to apply for a free State Library Card.\nYou can access these sites at a local library without a card.\nNote: Ancestry Library is NOT licensed for access by use of library cards.",
+          "url": "https://www.faulkcountylibrary.org/home/state-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "World Book Advanced",
+      "details": "Encyclopedia, multimedia, e-books and primary sources.",
+      "limits": "unknown",
+      "restrictions": "Free State Library Card for home access. Local access without a card.",
+      "quote": "World Book Advanced-Is a powerful reference tool that includes encyclopedia, multimedia, e-book and primary source databases.",
+      "url": "https://www.faulkcountylibrary.org/home/state-library",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To access these sites from home, you need to apply for a free State Library Card.\nYou can access these sites at a local library without a card.\nNote: Ancestry Library is NOT licensed for access by use of library cards.",
+          "url": "https://www.faulkcountylibrary.org/home/state-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "park_passes",
+      "name": "Check Out South Dakota State Parks",
+      "details": "Borrow a state park pass free of charge.",
+      "limits": "Up to three days.",
+      "restrictions": "unknown",
+      "quote": "Library patrons can check out a state park pass from a participating library, free of charge, for up to three days.",
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "South Dakota Titles To Go",
+      "details": "Borrow e-books and audiobooks from the South Dakota consortium on a personal device.",
+      "limits": "Automatic return on the due date.",
+      "restrictions": "Local card from a participating library.",
+      "quote": "South Dakota Titles to Go, provided by OverDrive and facilitated by the state library, gives participating public library patrons the ability to check out a variety of audiobooks and ebooks to their personal device. Titles are automatically returned when due.\nParticipating libraries sign participation agreements with OverDrive, which manages all billing and financial aspects directly with the participating library.\nList of Member Libraries\nAccess to the South Dakota Titles To Go library collection is granted to users through their own local libraries. If your local library is a member of the South Dakota Titles To Go consortium, your local library card will give you access.",
+      "url": "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Faulk County Library",
+          "url": "https://southdakota.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby reciprocal lending",
+      "details": "Borrow digital titles from the Black Hills Library Digital Consortium and Siouxland Libraries.",
+      "limits": "unknown",
+      "restrictions": "South Dakota Digital Consortium card.",
+      "quote": "You can use your South Dakota Digital Consortium card to borrow titles from these partner libraries:\nBlack Hills Library Digital Consortium\nSiouxland Libraries",
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Faulk County Library",
+          "url": "https://southdakota.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.faulkcountylibrary.org/home",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sd82-home.txt.gz"
+    },
+    {
+      "url": "https://www.faulkcountylibrary.org/home/faq",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sd82-faq.txt.gz"
+    },
+    {
+      "url": "https://www.faulkcountylibrary.org/home/servicesevents",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.faulkcountylibrary.org/home/state-library",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sd82-state.txt.gz"
+    },
+    {
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sdparks-local.txt.gz"
+    },
+    {
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sd-consortium.txt.gz"
+    },
+    {
+      "url": "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sd-titles.txt.gz"
+    }
+  ]
+}

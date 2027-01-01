@@ -1,0 +1,82 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Digital loans from the Black Hills Library Digital Consortium and Siouxland Libraries with a South Dakota Digital Consortium card.",
+      "quote": "You can use your South Dakota Digital Consortium card to borrow titles from these partner libraries:\nBlack Hills Library Digital Consortium\nSiouxland Libraries",
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Download free e-books and audiobooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Download free eBooks and audiobooks directly to your portable devices and computers.",
+      "url": "https://haakoncountypubliclibrary.yoursdlibrary.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "South Dakota State Library electronic resources",
+      "details": "Free online research databases and educational resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The South Dakota State Library provides a collection of free online research and educational resources and databases for a variety of ages and interests.",
+      "url": "https://haakoncountypubliclibrary.yoursdlibrary.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public internet terminals",
+      "details": "Use public terminals with filtered internet access.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Haakon County Public Library & Midland Community Library has filtered internet access on public terminals to limit minors from accessing obscene matter or materials as defined in SD Codified Laws 22-24-27.",
+      "url": "https://haakoncountypubliclibrary.yoursdlibrary.org/library-info/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby reciprocal lending",
+      "details": "Borrow digital titles from the Black Hills Library Digital Consortium and Siouxland Libraries.",
+      "limits": "unknown",
+      "restrictions": "South Dakota Digital Consortium card.",
+      "quote": "You can use your South Dakota Digital Consortium card to borrow titles from these partner libraries:\nBlack Hills Library Digital Consortium\nSiouxland Libraries",
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Haakon County Public Library",
+          "url": "https://southdakota.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://haakoncountypubliclibrary.yoursdlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sd98-home.txt.gz"
+    },
+    {
+      "url": "https://haakoncountypubliclibrary.yoursdlibrary.org/library-info/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sd98-info.txt.gz"
+    },
+    {
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sd-consortium.txt.gz"
+    }
+  ]
+}
