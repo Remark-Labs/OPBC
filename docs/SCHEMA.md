@@ -2,7 +2,7 @@
 
 Use one UTF-8 JSON object in `perks/<state>/<id>.json`, e.g. `perks/AK/AK0001.json`.
 Copy the uppercase state and exact FSCSKEY from the roster. The path identifies
-the library. All fields shown below are required. Do not add fields or duplicate
+the library. All fields shown below are required. Use only the documented fields. Do not duplicate
 keys. No file means unprocessed.
 
 **A null roster website means IMLS did not collect a URL.** Identify the official
@@ -71,6 +71,21 @@ Avoid duplicates across pages. Use `other` only for an explicitly supported
 benefit outside the named types. Use `"unknown"` for unstated limits or
 restrictions. Omit a perk if the page provides no supporting sentence.
 Quote the sentence verbatim without adding quotation marks to the value.
+
+### Additional evidence for a perk
+
+Keep the full service sentence in `quote`. Include nearby supporting sentences
+there if they form one continuous excerpt. If another passage or page supplies
+a price, restriction or other detail, a perk may also have a nonempty
+`additional_sources` array. Each entry contains exactly `quote`, `url` and
+`date_read`. For example, a fee schedule can supply an exact price row
+alongside the required sentence establishing the service. Preserve the row's
+label and units. Omit any detail without evidence.
+
+Every extra quotation must match a saved page for that URL and date, including
+when the source is the same page. Do not splice separate parts of a page into
+a single quotation or repeat the same citation. Check every cited passage in
+a precision review and count the perk once.
 
 ## Pages and snapshots
 

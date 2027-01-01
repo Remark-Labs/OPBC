@@ -1,5 +1,24 @@
 # Decisions
 
+## 2027-01-01 · Separate price and policy evidence
+
+- A service page often establishes that a benefit exists while a separate
+  paragraph or fee schedule gives the price. Dated, verbatim citations
+  in `additional_sources` can now document those details without joining
+  unrelated passages or counting a benefit twice. The primary sentence
+  remains mandatory. Apply the same URL, date and snapshot checks to
+  every additional quotation.
+- Reviewed fee candidates in the first 505 library records. Expanded
+  citations for 105 benefits across 51 systems using only saved pages.
+  Examples include Garland County's interlibrary loan limits, Beverly Hills
+  passport photo charges and Killingworth's late fees. The Alhambra policy
+  also specifies a reactivation fee after a hotspot is a week overdue.
+  Prices spelled out as words and a decimal price without a currency symbol
+  required reading the text. An amount search cannot prove accuracy.
+- Added four archived Colorado pages for five card answers from the
+  latest batch. The weekly delivery and newsletter descriptions in this
+  batch cover ongoing services and do not describe scheduled events.
+
 ## 2027-01-01 · Card evidence in saved text
 
 - Seven card answers from AR0051, AR0060, AR0066, AR0076 and GA0026 were
