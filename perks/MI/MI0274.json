@@ -1,0 +1,594 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "in_person_services",
+      "name": "Exam proctoring",
+      "details": "Contact the technology and adult services librarian for proctoring and room availability.",
+      "quote": "The Pontiac Public Library offers proctoring services. Please contact the technology and adult services librarian at stsompanakis@pontiaclibrary.org to check for room availability and submit exam information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Notary service",
+      "details": "Pontiac cardholders pay $5 per stamp for up to five pages. Others pay $10 per stamp for up to two pages.",
+      "quote": "Notary Services\nMon – Thurs: 10:30am – 5pm and Fri – Sat: 10:30am 4:30pm, by appointment only!\nThe following charges apply to our notary services:\nPontiac Cardholders:\n$5 per stamp up to 5 pages\nEveryone else:\n$10 per stamp up to 2 pages\nDo not sign the document until you are in front of the notary. Things we will not notarize include: Vital Records, PPO, Wills, and Powers of Attorney. It is up to the notary’s discretion whether we will notarize the document. Everyone signing the document must show up in front of the notary with a valid ID (not expired/void and must be the physical ID).",
+      "limits": "unknown",
+      "restrictions": "Appointment and valid physical ID required. All signers must appear. Vital records, PPOs, wills and powers of attorney are excluded.",
+      "url": "https://pontiaclibrary.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Online renewals",
+      "details": "Renew checked-out items online.",
+      "quote": "g. Find the specific item you wish to renew in the list of your checked-out items.\nh. Check the box next to the item you want to renew.\ni. Click “Renew Loan”.\nj. If the item has a hold by another patron placed on it or you have renewed it too many times, the system will not allow you to renew it.",
+      "limits": "unknown",
+      "restrictions": "Unavailable when another patron has a hold or the renewal limit has been reached.",
+      "url": "https://pontiaclibrary.org/frequently-asked-questions/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Hold cancellation",
+      "details": "Cancel a hold online.",
+      "quote": "k. If you wish to cancel a hold, choose the “cancel” option.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/frequently-asked-questions/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Renewal assistance",
+      "details": "Ask for help renewing items by phone or in person.",
+      "quote": "r. If you have any trouble renewing your items, we can assist you by phone or in person.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/frequently-asked-questions/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Hold pickup",
+      "details": "Collect held materials at Pontiac.",
+      "quote": "We keep the holds for 7 days. After the 7 days, the item is returned to its home library.",
+      "limits": "Seven days.",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/frequently-asked-questions/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Article and obituary research",
+      "details": "Request a search for $3. Mail delivery requires a stamped, addressed envelope.",
+      "quote": "a. For an article, please provide the date and the subject of the article\nb. For an obituary, please provide the name of the deceased and the date of death.\nc. The usual turn-around time is 2 weeks, but it can take longer if we receive many requests at the time of your request or the article/obituary is very old. You will be notified when the retrieval of your requested information is completed. A charge of $3.00 is applied to each request. This amount must be paid prior or upon the delivery of your information. If you want your information to be mailed to you, please provide us with a self-addressed, stamped envelope along with your payment.",
+      "limits": "Usually two weeks, sometimes longer.",
+      "restrictions": "Provide a date and subject or the deceased person’s name and date of death.",
+      "url": "https://pontiaclibrary.org/frequently-asked-questions/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://pontiaclibrary.org/e-resources/",
+          "date_read": "2027-01-01",
+          "quote": "Please provide month, year, date, and a brief description of what you are looking for, for example, obituary, article featuring a certain person, etc. For a fee of $3 per request, Library staff will search the microfilm collection for your article. It is important to know that the collection is not digitized and we will be researching on microfilm actual every-day newspapers with an average of 30 pages each. Therefore, it is impossible to check long periods of time. A date or a max of 3 days including an approximate date should be given for the research (example: if the approximate date is June 14, the three days could be from June 13 to June 16 or from June 12 to June 15). The Pontiac Public Library Microfilm collection spans from 1835-2019. Please contact the Adult Department, 248-758-3943 and we will work with you on your Reference request."
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Academic Search Complete",
+      "details": "Search indexed academic journals.",
+      "quote": "Academic Search Complete\nAcademic Search Complete includes rigorous curation and indexing of open access (OA) journal.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "details": "Search census data, directories, vital records and photographs.",
+      "quote": "Ancestry Library Edition\nAncestry® Library Edition distributed exclusively by ProQuest and powered by Ancestry.com, delivers billions of records in census data, vital records, directories, photos, and more.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "AudioBookCloud",
+      "details": "Stream audiobooks without downloads.",
+      "quote": "AudioBookCloud\nAudioBookCloud is an online audio book library collection with unlimited streaming access to the entire collection, no downloads, and no software.",
+      "limits": "Unlimited streaming.",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "America’s News",
+      "details": "Explore news coverage online.",
+      "quote": "America’s News\nAmerica’s News: 2023 Edition is a powerful online resource that empowers patrons to explore a diverse range of popular topics including business, health, politics, careers, entrepreneurship and much more.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Auto Repair Source",
+      "details": "Search automotive repair information.",
+      "quote": "Auto Repair Source\nAuto Repair Source offers a user-friendly search experience and access to a wealth of information to help users diagnose, repair and maintain today’s complex vehicles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Biography Reference Center",
+      "details": "Read full-text biographies.",
+      "quote": "Biography Reference Center\nBiography Reference Center contains over 430,000 full-text biographies, pulled together information from classic and modern books, encyclopedias, newspapers, and full-text biographical articles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Black Life in America",
+      "details": "Research Black history through a digital news archive.",
+      "quote": "Black Life In America\nBlack Life in America is a digital archive of news media that presents the broad sweep of African American history, including many Black achievements not covered in most textbooks, and provides balanced coverage from diverse sources published across four centuries.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business Book Summaries",
+      "details": "Read summaries of business books.",
+      "quote": "Business Book Summaries\nBusiness Book Summaries (BBS) provides concise summaries of the leading business books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Business Credit and Loan Resources for Veterans",
+      "details": "Use a guide to business credit and loans for veterans.",
+      "quote": "Business Credit and Loan Resources for Veterans Guide This is a guide covering everything veterans need to know about business and credit loans. It includes the qualifications a veteran needs to meet for a loan, different types of loans such as VA or SBA loans, tips on how to apply for loans, and additional financial resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Career Preparation",
+      "details": "Try licensing, certification and aptitude practice tests with instant scoring.",
+      "quote": "Career Preparation from LearningExpress Library\nDiscover this portal of instantly scored licensing, certification, and aptitude practice tests, online career preparation, skill-building and vital information for a wide variety of occupations.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Computer Skills",
+      "details": "Study computer basics and applications including Office and Photoshop.",
+      "quote": "Computer Skills Tutorial from LearningExpress Library\nOffers 90+ courses on topics such as computer basics, Internet basics, Adobe Illustrator and Photoshop, and MS Office tools like Word, Outlook, Access, Excel, PowerPoint, and SharePoint. Create a free account to access these tools.",
+      "limits": "unknown",
+      "restrictions": "Free account required.",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "DigitalLearn",
+      "details": "Learn digital skills online.",
+      "quote": "Digitallearn\nThe Public Library Association’s site, DigitalLearn.org, is an online hub for digital literacy support and training.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Digital Public Library of America",
+      "details": "Explore digital collections.",
+      "quote": "Digital Public Library of America\nThe Digital Public Library of America (DPLA) is a US project aimed at providing public access to digital holdings in order to create a large-scale public digital library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Driving-Tests.org",
+      "details": "Take free online practice tests for every state and Washington DC.",
+      "quote": "Driving-Tests.org\nDriving-Tests offers free online practice tests for each state and Washington DC.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Duolingo",
+      "details": "Study more than 40 languages through free lessons.",
+      "quote": "Duolingo\nDuolingo is the fun, free app for learning 40+ languages through quick, bite-sized lessons.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Early World of Learning",
+      "details": "Explore stories, videos, songs and games for young learners.",
+      "quote": "Early World of Learning\nEarly World of Learning is full of stories, videos, songs, and games to provide a firm foundation for 21st-century learning and digital citizenship.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eBook High School Collection",
+      "details": "Read curriculum-aligned e-books.",
+      "quote": "eBook High School Collection\nThis robust collection is an easy and cost-effective way for libraries to provide full-text e-books that align with their school’s curricula.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eBook K-8 Collection",
+      "details": "Read digital books for kindergarten through eighth grade.",
+      "quote": "eBook K-8 Collection\nThis cost-effective e-book collection supports a quality learning experience for K-8 students across all subject areas taught in elementary and middle schools.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eBook Public Library Collection",
+      "details": "Read reference e-books for children and adults.",
+      "quote": "eBook Public Library Collection\nThis general reference e-book collection features titles for both adults and juveniles, as well as best-selling and recommended titles from leading publishers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "ePermittest",
+      "details": "Use driver education resources, manuals and free practice tests.",
+      "quote": "ePermittest FREE Practice Permit Tests & Manuals ePermittest offers drivers education, drivers handbook, free tests and ways to pass the driver’s test.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ERIC",
+      "details": "Research education.",
+      "quote": "Eric: Education Resources Information Center\nThe Education Resources Information Center (ERIC) is a national information system providing educators, researchers, and the general public with access to education literature and resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora for Public Libraries",
+      "details": "Search reference content online.",
+      "quote": "Explora for Public Libraries\nExplora Public Libraries provides easy-to-use features and reliable content from the world’s leading magazines and reference books, grouped into easy-to-browse categories. Explora provides research collections on thousands of topics to help them find the information they need quickly and easily.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Federal Digital System",
+      "details": "Access federal government publications.",
+      "quote": "FDSys (Federal Digital System)\nThe U.S. Government Printing Office’s Federal Digital System (FDsys) automates the collection and dissemination of electronic information from all three branches of the federal government.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "freeCodeCamp",
+      "details": "Learn software development online.",
+      "quote": "FreeCodeCamp (Online Coding Community and Class) FreeCodeCamp is a non-profit educational organization that consists of an interactive learning web platform, an online community forum, chat rooms, online publications and local organizations that intend to make learning software development accessible to anyone.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Source Consumer Edition",
+      "details": "Search consumer health resources.",
+      "quote": "Health Source – Consumer Edition\nThis rich collection of consumer health information provides access to full-text consumer health magazines. It also includes searchable full text for current health pamphlets.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Source Nursing/Academic Edition",
+      "details": "Search full-text nursing and health research.",
+      "quote": "Health Source – Nursing/Academic Edition\nHealth Source: Nursing/Academic Edition is a trusted full-text database covering nursing and allied health topics, including pediatric nursing, critical care, mental health, nursing management, medical law and more.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "JSTOR Daily",
+      "details": "Read scholarship-based coverage of current events.",
+      "quote": "JSTORE Daily\nJSTOR Daily provides context for current events using scholarship found in JSTOR, a diDigital Downloadsgital library of academic journals, books, and other material.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Lansing State Journal",
+      "details": "Read Lansing news online.",
+      "quote": "Lansing State Journal\nLansing Michigan News – lansingstatejournal.com is the home page of Lansing Michigan with in depth and updated Lansing local news.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Library",
+      "details": "Use online test preparation resources.",
+      "quote": "LearningExpress Library\nLearningExpress Library is an easy-to-use online test prep resource that helps people improve their core academic skills, earn a high school equivalency, prepare for college, join the military, obtain occupational certification, find a job, change careers, become a U.S. citizen and much more.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Legal Information Reference Center",
+      "details": "Look up legal information.",
+      "quote": "Legal Information Research Center\nLegal Information Reference Center is an online database designed to assist the general public in legal matters of all kinds.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Legal Source",
+      "details": "Research law through scholarly journals.",
+      "quote": "Legal Source\nProviding indexing and full-text coverage of the most respected scholarly law journals, Legal Source is the authoritative database for current issues, studies, thoughts and trends of the legal world.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MedlinePlus",
+      "details": "Look up health information.",
+      "quote": "MedlinePlus (Free Version)\nMedlinePlus is an online health information resource for patients and their families and friends. It is a service of the National Library of Medicine (NLM), the world’s largest medical library, and a part of the National Institutes of Health (NIH).",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "MeLCat",
+      "details": "Request materials through Michigan’s statewide sharing catalog.",
+      "quote": "MeLCat Michigan eLibrary Catalog\nThe MeLCat Statewide Catalog is a centralized union catalog and resource sharing service created to share materials among all types of libraries in Michigan, regardless of the local circulation system they use. MeLCat contains up-to-date holdings from all participating libraries.",
+      "limits": "unknown",
+      "restrictions": "New cards must wait until the following day to place holds.",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://pontiaclibrary.org/frequently-asked-questions/",
+          "date_read": "2027-01-01",
+          "quote": "a. If you attempt to place a hold the same day you get your new card, MeLCat will reject the request. You will have to wait until the next day. This happens because MeLCat uploads new patron records every night.\nb. The number on your library card is shown with spaces. When you enter your library card number to place the hold, make sure that there are no spaces between the digits.\nc. If after doing the above you still have a problem placing a hold on MeLCat, please talk to a staff member."
+        },
+        {
+          "url": "https://pontiaclibrary.org/frequently-asked-questions/",
+          "date_read": "2027-01-01",
+          "quote": "l. If the item hold is placed through MeLCat, it is preferable to renew it there as well. Click “https://www.mel.org/welcome”"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Michigan Authors and Illustrators",
+      "details": "Research authors and illustrators.",
+      "quote": "Michigan Authors and Illustrators\nMichigan Authors and Illustrators (MIAI) is a database of information on authors and illustrators born in Michigan, who live in Michigan, or who have written books about or set in Michigan.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Most Affordable Online Colleges",
+      "details": "Compare online degree options by affordability.",
+      "quote": "Most Affordable Online Colleges\nProvided by OnlineU, it aims to support students in their personal and professional endeavors by highlighting the most affordable colleges offering online degrees at the associate, bachelor’s, master’s, and doctoral levels.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MyHeritage Library Edition",
+      "details": "Research birth, death and marriage records.",
+      "quote": "My Heritage Library Edition\nMyHeritage Library Edition includes birth, death and marriage records from 48 countries, the complete U.S. and U.K. censuses, immigration, military and tombstone records and more than 3 billion family tree profiles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newspaper Source Plus",
+      "details": "Read current news from around the world.",
+      "quote": "Newspaper Source Plus\nNewspaper Source Plus is a collection of current news sources from around the world, including over 1200 full-text newspapers, 150 newswires, news magazines, television and radio transcripts, news video clips, and more. It is updated daily with the most recent news.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "OAIster",
+      "details": "Search records for digitized materials.",
+      "quote": "OAIster (Free Version)\nThe OAIster® database​​ OAIster is a union catalog of millions of records that represent open access resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Resume Templates",
+      "details": "Create a resume using customizable templates.",
+      "quote": "Resume Templates\nEasily create a standout resume with our customizable resume templates. Designed for various careers and optimized for ATS, each resume template highlights your strengths to attract the right opportunities.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Small Business Reference Center",
+      "details": "Look up resources for small businesses by state.",
+      "quote": "Small Business Reference Center\nSmall Business Reference Center offers readers a collection of state-specific resources supported with demographic data and other local information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Turfgrass Information File",
+      "details": "Search publications about turfgrass and its maintenance.",
+      "quote": "Turfgrass Information File\nThe Turfgrass Information File (TGIF), maintained by the Turfgrass Information Center at Michigan State University, is a comprehensive index of publications on turfgrass and its maintenance.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "VIN Lookup",
+      "details": "Identify a vehicle’s make and model using its VIN.",
+      "quote": "Vin Lookup – Free VIN Decoder by DMV Permit Test The VIN decoder provides information about the vehicle, including the make, model, year, engine type, country of origin, details such as the manufacturer code, vehicle features, and production number. The VIN is also utilized to track the vehicle’s history, including any accidents, thefts, or damages reported to the National Highway Traffic Safety Administration (NHTSA).",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "WorldCat",
+      "details": "Search library collections.",
+      "quote": "WorldCat (Free Version)\nWorldCat is the world’s most comprehensive database of information about library collections.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "ZipRecruiter College Specific",
+      "details": "Find job opportunities for college graduates.",
+      "quote": "ZipRecruiter College Specific\nZipRecruiter is a job site for college graduates that aims to match businesses with the right people for their open roles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "ZipRecruiter Veterans Specific",
+      "details": "Find job opportunities for veterans.",
+      "quote": "ZipRecruiter Veterans Specific\nZipRecruiter veterans is a job site for veterans that aims to match businesses with the right people for their open roles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://pontiaclibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://pontiaclibrary.org/frequently-asked-questions/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://pontiaclibrary.org/e-resources/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://pontiaclibrary.org/adult/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://pontiaclibrary.org/youth/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://pontiaclibrary.org/teen/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://pontiaclibrary.org/about-us/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://pontiaclibrary.org/pontiac-history/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}
