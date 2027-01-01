@@ -1,5 +1,5 @@
 {
-  "status": "blocked_by_robots",
+  "status": "done",
   "card": {
     "residents": "unknown",
     "non_residents": "unknown",
@@ -8,6 +8,35 @@
     "reciprocal": "unknown",
     "online_signup": "unknown"
   },
-  "perks": [],
-  "pages_read": []
+  "perks": [
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eGO CT",
+      "details": "Access the Connecticut State Library e-book platform through this participating public library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "eGO is the Connecticut State Library’s statewide library eBook platform, currently being rolled out to academic, public libraries, and now K12s.",
+      "url": "https://egoct.org/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Below is a list of the libraries that are currently live in the eGO program for public and academic libraries. Each library is linked to their Palace Web Catalog.",
+          "url": "https://egoct.org/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Westbrook – Westbrook Public Library",
+          "url": "https://egoct.org/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://egoct.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-ct-ego.txt.gz"
+    }
+  ]
 }

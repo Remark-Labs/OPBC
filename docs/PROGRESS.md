@@ -8,7 +8,7 @@ The coordinator uses `--write` to refresh this report and the README together.
 | --- | ---: | ---: | --- |
 | 1. Final library statuses | 1,219 | 8,030 | Missing files: 7,978. Provisional outages: 52. |
 | 2. Site coverage | 971 | 8,278 | 7,978 missing and 300 access reviews open. Outstanding retry days: 104. |
-| 3. Perk evidence | 18,298 perks checked | 7,978 systems and 128 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
+| 3. Perk evidence | 18,368 perks checked | 7,978 systems and 128 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
 | 4. Card fields | 1,271 systems | 7,978 systems | 1,738 quoted answers, 1,738 checked against archived text. 603 records have all six answers unknown. |
 | 5. State and DC records | 19 | 32 | Files: 19. Topics reviewed: 76/204. Supported benefits: 381. |
 | 6. Accuracy audits | 0 precision, 0 recall | 100 precision, 30 recall | Awaiting a complete sampling frame and independent reviews. |
@@ -26,7 +26,7 @@ The coordinator uses `--write` to refresh this report and the README together.
 | 6 | 1,543 | 204 | 156 | 1,339 |
 | **All** | 9,249 | 1,271 | 949 | 7,978 |
 
-`blocked_by_robots` 117 · `done` 1,081 · `no_website` 18 · `nothing_found` 34 · `site_unreachable` 21
+`blocked_by_robots` 89 · `done` 1,118 · `no_website` 18 · `nothing_found` 34 · `site_unreachable` 12
 
 ## Evidence checks
 
@@ -34,11 +34,11 @@ The offline validator checks source URLs and dates. It matches all perk quotes
 and archived card quotes to saved text after normalizing whitespace. A match cannot establish that a claim
 is true. [Independent audits](ACCURACY.md) test meaning and missed benefits separately.
 A read requires a content page. Flagged title-only or navigation-only visits stay unread.
-Partner evidence supports benefits for 152 systems without a substantive local read.
+Partner evidence supports benefits for 189 systems without a substantive local read.
 Of these, 7 have no identifiable local website,
 0 remained unreachable after retries and
-145 still need local review. These systems stay outside the read count.
-Of the 52 provisional outages, 31 have partner evidence.
+182 still need local review. These systems stay outside the read count.
+Of the 52 provisional outages, 40 have partner evidence.
 A missing website, blocked visit or outage
 requires individual site review. Outages also remain provisional for condition 1 until
 two later, distinct UTC retry days are documented.
@@ -137,10 +137,10 @@ two later, distinct UTC retry days are documented.
 - CT0107 — `done` — local site `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/CT0107.json))
 - CT0141 — `done` — local site `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/CT0141.json))
 - CT0168 — `done` — local site `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/CT0168.json))
-- CT0170 — `blocked_by_robots`
-- CT0180 — `blocked_by_robots`
-- CT0185 — `blocked_by_robots`
-- CT0190 — `site_unreachable` — initial failure details needed
+- CT0170 — `done` — local site blocked by robots ([review](../data/reviews/CT0170.json))
+- CT0180 — `done` — local site blocked by robots ([review](../data/reviews/CT0180.json))
+- CT0185 — `done` — local site blocked by robots ([review](../data/reviews/CT0185.json))
+- CT0190 — `done` — local site `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/CT0190.json))
 - DC0001 — `blocked_by_robots`
 - GA0002 — `blocked_by_robots`
 - GA0004 — `blocked_by_robots`
@@ -183,16 +183,16 @@ two later, distinct UTC retry days are documented.
 - ID0064 — `no_website`
 - ID0073 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/ID0073.json))
 - ID0098 — `blocked_by_robots`
-- IN0001 — `blocked_by_robots`
-- IN0005 — `blocked_by_robots`
-- IN0015 — `blocked_by_robots`
+- IN0001 — `done` — local site blocked by robots ([review](../data/reviews/IN0001.json))
+- IN0005 — `done` — local site blocked by robots ([review](../data/reviews/IN0005.json))
+- IN0015 — `done` — local site blocked by robots ([review](../data/reviews/IN0015.json))
 - IN0033 — `blocked_by_robots`
 - IN0037 — `blocked_by_robots`
-- IN0039 — `site_unreachable` — initial failure details needed
-- IN0046 — `blocked_by_robots`
-- IN0054 — `blocked_by_robots`
+- IN0039 — `done` — local site `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/IN0039.json))
+- IN0046 — `done` — local site blocked by robots ([review](../data/reviews/IN0046.json))
+- IN0054 — `done` — local site blocked by robots ([review](../data/reviews/IN0054.json))
 - IN0068 — `blocked_by_robots`
-- IN0094 — `blocked_by_robots`
+- IN0094 — `done` — local site blocked by robots ([review](../data/reviews/IN0094.json))
 - KY0003 — `done` — local site blocked by robots ([review](../data/reviews/KY0003.json))
 - KY0008 — `done` — local site blocked by robots ([review](../data/reviews/KY0008.json))
 - KY0010 — `done` — local site blocked by robots ([review](../data/reviews/KY0010.json))
@@ -284,36 +284,36 @@ two later, distinct UTC retry days are documented.
 - MO0115 — `no_website`
 - MO0116 — `done` — local site `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/MO0116.json))
 - MO0118 — `done` — local site blocked by robots ([review](../data/reviews/MO0118.json))
-- MO0121 — `site_unreachable` — initial failure details needed
-- MO0123 — `site_unreachable` — initial failure details needed
-- MO0124 — `blocked_by_robots`
-- MO0126 — `blocked_by_robots`
-- MO0127 — `site_unreachable` — initial failure details needed
-- MO0132 — `blocked_by_robots`
-- MO0137 — `blocked_by_robots`
-- MO0138 — `blocked_by_robots`
-- MO0140 — `site_unreachable` — initial failure details needed
-- MO0143 — `blocked_by_robots`
+- MO0121 — `done` — local site `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/MO0121.json))
+- MO0123 — `done` — local site `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/MO0123.json))
+- MO0124 — `done` — local site blocked by robots ([review](../data/reviews/MO0124.json))
+- MO0126 — `done` — local site blocked by robots ([review](../data/reviews/MO0126.json))
+- MO0127 — `done` — local site `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/MO0127.json))
+- MO0132 — `done` — local site blocked by robots ([review](../data/reviews/MO0132.json))
+- MO0137 — `done` — local site blocked by robots ([review](../data/reviews/MO0137.json))
+- MO0138 — `done` — local site blocked by robots ([review](../data/reviews/MO0138.json))
+- MO0140 — `done` — local site `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/MO0140.json))
+- MO0143 — `done` — local site blocked by robots ([review](../data/reviews/MO0143.json))
 - MO0145 — `blocked_by_robots`
-- MO0151 — `blocked_by_robots`
+- MO0151 — `done` — local site blocked by robots ([review](../data/reviews/MO0151.json))
 - MO0160 — `blocked_by_robots`
-- MO0162 — `blocked_by_robots`
-- MO0164 — `blocked_by_robots`
+- MO0162 — `done` — local site blocked by robots ([review](../data/reviews/MO0162.json))
+- MO0164 — `done` — local site blocked by robots ([review](../data/reviews/MO0164.json))
 - MO0166 — `blocked_by_robots`
 - MO0168 — `blocked_by_robots`
-- MO0169 — `blocked_by_robots`
-- MO0173 — `blocked_by_robots`
-- MO0174 — `blocked_by_robots`
-- MO0175 — `blocked_by_robots`
-- MO0178 — `site_unreachable` — initial failure details needed
-- MO0179 — `blocked_by_robots`
-- MO0181 — `site_unreachable` — initial failure details needed
-- MO0190 — `blocked_by_robots`
-- MO0198 — `blocked_by_robots`
-- MO0199 — `blocked_by_robots`
-- MO0205 — `blocked_by_robots`
-- MO0227 — `site_unreachable` — initial failure details needed
-- MO0233 — `blocked_by_robots`
+- MO0169 — `done` — local site blocked by robots ([review](../data/reviews/MO0169.json))
+- MO0173 — `done` — local site blocked by robots ([review](../data/reviews/MO0173.json))
+- MO0174 — `done` — local site blocked by robots ([review](../data/reviews/MO0174.json))
+- MO0175 — `done` — local site blocked by robots ([review](../data/reviews/MO0175.json))
+- MO0178 — `done` — local site `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/MO0178.json))
+- MO0179 — `done` — local site blocked by robots ([review](../data/reviews/MO0179.json))
+- MO0181 — `done` — local site `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/MO0181.json))
+- MO0190 — `done` — local site blocked by robots ([review](../data/reviews/MO0190.json))
+- MO0198 — `done` — local site blocked by robots ([review](../data/reviews/MO0198.json))
+- MO0199 — `done` — local site blocked by robots ([review](../data/reviews/MO0199.json))
+- MO0205 — `done` — local site blocked by robots ([review](../data/reviews/MO0205.json))
+- MO0227 — `done` — local site `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/MO0227.json))
+- MO0233 — `done` — local site blocked by robots ([review](../data/reviews/MO0233.json))
 - NV0020 — `done` — substantive read pending ([review](../data/reviews/NV0020.json))
 - NV0024 — `done` — substantive read pending ([review](../data/reviews/NV0024.json))
 - NV0027 — `done` — substantive read pending ([review](../data/reviews/NV0027.json))
