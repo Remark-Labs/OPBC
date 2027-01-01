@@ -117,14 +117,21 @@
     {
       "topic": "reciprocal_cards",
       "type": "other",
-      "name": "Pinal County borrowing with a Coolidge card",
-      "scope": "Most libraries in Pinal County",
-      "details": "Use a Coolidge library card across much of the county.",
-      "limits": "unknown",
-      "restrictions": "Coolidge cardholders.",
-      "quote": "Your card can be used in most libraries throughout Pinal County.",
-      "url": "https://www.coolidgeaz.com/library-card",
-      "date_read": "2027-01-01"
+      "name": "Pinal County borrowing with an Eloy card",
+      "scope": "Eloy Santa Cruz Library cardholders in Pinal County.",
+      "details": "Use an Eloy card at all public libraries in Pinal County.",
+      "limits": "$1 replacement fee.",
+      "restrictions": "County residents qualify for a free Eloy card with photo ID and current address documentation.",
+      "quote": "Your card can be used in all public libraries throughout Pinal County. If you lose your card, please call us immediately at 520-466-3814. There is a nominal replacement fee of $1.",
+      "url": "https://eloyaz.gov/393/Library-Cards",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://eloyaz.gov/393/Library-Cards",
+          "date_read": "2027-01-01",
+          "quote": "To borrow library materials, all you need is a Eloy Santa Cruz Library card. Free library cards are available to all residents of Pinal County. To obtain a library card: Visit the Eloy Santa Cruz Library and complete an application. Show Photo ID to verify identity, and present documentation showing current residential address. Acceptable documentation can include rent receipts, electric bills, mail showing name and address, among others. An Arizona Vehicle Operators License will qualify for the Photo ID requirement, but will not suffice for proof of residence. If you are under 14, your parent or guardian must provide identification and sign the application."
+        }
+      ]
     }
   ],
   "pages_read": [
@@ -169,9 +176,9 @@
       "snapshot": "az-gale.txt.gz"
     },
     {
-      "url": "https://www.coolidgeaz.com/library-card",
+      "url": "https://eloyaz.gov/393/Library-Cards",
       "date_read": "2027-01-01",
-      "snapshot": "az-coolidge.txt.gz"
+      "snapshot": "eloy-card.txt.gz"
     }
   ]
 }
