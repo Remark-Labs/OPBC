@@ -1,0 +1,805 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "quote": "Cheshire residents must present identification confirming street address when applying for a new card or updating a card.",
+      "url": "https://www.cheshirelibrary.org/borrowing/",
+      "date_read": "2027-01-01",
+      "details": "Residents need identification confirming their street address for new or updated cards."
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "quote": "Non-residents must present a valid hometown library card from another Connecticut public library and a valid ID.",
+      "url": "https://www.cheshirelibrary.org/borrowing/",
+      "date_read": "2027-01-01",
+      "details": "Nonresidents need a valid Connecticut hometown card and valid ID."
+    },
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "library_of_things",
+      "name": "Tools",
+      "limits": "Two weeks.",
+      "restrictions": "Adult card.",
+      "quote": "Tools are borrowable for two weeks with an adult card. Check out and return them to the Information Desk on the Lower Level.",
+      "url": "https://www.cheshirelibrary.org/lot/",
+      "date_read": "2027-01-01",
+      "details": "Borrow and return at the information desk."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Hobby and wellness equipment",
+      "limits": "Two weeks.",
+      "restrictions": "Adult card.",
+      "quote": "Equipment is borrowable for two weeks with an adult card. Check out and return them to the Information Desk.",
+      "url": "https://www.cheshirelibrary.org/lot/",
+      "date_read": "2027-01-01",
+      "details": "Borrow and return at the information desk.",
+      "additional_sources": [
+        {
+          "quote": "Includes a variety of items for hobbies, wellness, and parties/entertainment.",
+          "url": "https://www.cheshirelibrary.org/lot/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Musical instruments",
+      "limits": "Two weeks.",
+      "restrictions": "Adult card.",
+      "quote": "Musical Instruments are borrowable for two weeks with an adult card. Check out and return them to the Information Desk on the Lower Level.",
+      "url": "https://www.cheshirelibrary.org/lot/",
+      "date_read": "2027-01-01",
+      "details": "Borrow and return at the information desk."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Yard games",
+      "limits": "Two weeks.",
+      "restrictions": "Adult card.",
+      "quote": "Yard Games are borrowable for two weeks with an adult card. Check out and return them to the Information Desk on the Lower Level.",
+      "url": "https://www.cheshirelibrary.org/lot/",
+      "date_read": "2027-01-01",
+      "details": "Borrow and return at the information desk."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Board games",
+      "limits": "Two weeks without renewal.",
+      "restrictions": "Any card.",
+      "quote": "Board Games are borrowable for two weeks with any card. Check out and return them to the Circulation Desk on the Main Level.",
+      "url": "https://www.cheshirelibrary.org/lot/",
+      "date_read": "2027-01-01",
+      "details": "Borrow and return at the circulation desk.",
+      "additional_sources": [
+        {
+          "quote": "*Board Games: 2 weeks (return to front desk) Boomboxes: 3 weeks (return to front desk) CD Players/Car Kits: 3 weeks (return to front desk) Items marked with * are not renewable.",
+          "url": "https://www.cheshirelibrary.org/borrowing/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Library media players",
+      "limits": "Three weeks with one renewal.",
+      "restrictions": "unknown",
+      "quote": "Library Media Players are borrowable for three weeks with one renewal – just like library media such as audiobooks on CD, music CDs, and DVDs. Check out and return them to the Circulation Desk on the Main Level.",
+      "url": "https://www.cheshirelibrary.org/lot/",
+      "date_read": "2027-01-01",
+      "details": "Borrow and return at the circulation desk."
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Mobile hotspot",
+      "limits": "Two weeks without renewal. Overdue devices lose service.",
+      "restrictions": "Adult card.",
+      "quote": "Hotspots are borrowable for 2 weeks with an adult card. You can reserve them in advance. Check out and return them to the Circulation Desk on the Main Level. If hotspots are not returned by the due date, the wifi service will be shut off until the hotspot is returned. If hotspots are returned in the book drop, your account will be charged a $10 fee.",
+      "url": "https://www.cheshirelibrary.org/lot/",
+      "date_read": "2027-01-01",
+      "details": "Reserve a mobile hotspot. Return at circulation to avoid a $10 book drop charge.",
+      "additional_sources": [
+        {
+          "quote": "*Mobile Hotspots: 2 weeks (return to front desk) *Board Games: 2 weeks (return to front desk) Boomboxes: 3 weeks (return to front desk) CD Players/Car Kits: 3 weeks (return to front desk) Items marked with * are not renewable.",
+          "url": "https://www.cheshirelibrary.org/borrowing/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Webcam laptops",
+      "limits": "Return before closing.",
+      "restrictions": "Use a library card or leave photo ID.",
+      "quote": "Webcam-enabled laptops are available for use within the Library building. They can be borrowed at the Information Desk on the lower level. Use your library card to check out the laptop and charger. If you don’t have a library card, you can leave a photo ID at the desk. You can use the laptop anywhere in the building. Return the laptop prior to closing time.",
+      "url": "https://www.cheshirelibrary.org/lot/",
+      "date_read": "2027-01-01",
+      "details": "Borrow a laptop and charger for in-building use."
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Ruby handheld video magnifier",
+      "limits": "In-library use only.",
+      "restrictions": "unknown",
+      "quote": "A Ruby handheld video magnifier is available for use within the building. Borrow it from the Information Desk on the Lower Level.",
+      "url": "https://www.cheshirelibrary.org/lot/",
+      "date_read": "2027-01-01",
+      "details": "Borrow a video magnifier at the information desk."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Canal Trail MacBook",
+      "limits": "In-library use only.",
+      "restrictions": "unknown",
+      "quote": "If you want to learn about the Farmington Canal Trail, you can borrow a Macbook that features images and facts relating to its history. Borrow the laptop from the Information Desk on the Lower Level for use within the library.",
+      "url": "https://www.cheshirelibrary.org/lot/",
+      "date_read": "2027-01-01",
+      "details": "Explore Farmington Canal Trail history on a library laptop."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "limits": "Ten loans, ten holds, 21 days and one renewal if no holds.",
+      "restrictions": "unknown",
+      "quote": "With thousands of popular titles to choose from, our collection is guaranteed to have something for everyone. Enjoy best-sellers and classic literature, stories for kids and teens, and much more anytime, anywhere.",
+      "url": "https://www.cheshirelibrary.org/downloads/",
+      "date_read": "2027-01-01",
+      "details": "Borrow e-books and audiobooks.",
+      "additional_sources": [
+        {
+          "quote": "Libby Books, Audiobooks, Magazines 10 items at a time 21 day loan period",
+          "url": "https://www.cheshirelibrary.org/downloads/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Downloadable Collection Overdrive · Libby Checkouts: 10 items at a time Holds: 10 items at a time Renewals: 1 if there are no holds Loan period: 21 days",
+          "url": "https://www.cheshirelibrary.org/borrowing/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "limits": "Ten items at a time for 21 days.",
+      "restrictions": "unknown",
+      "quote": "With thousands of popular titles to choose from, our collection is guaranteed to have something for everyone. Enjoy best-sellers and classic literature, stories for kids and teens, and much more anytime, anywhere.",
+      "url": "https://www.cheshirelibrary.org/downloads/",
+      "date_read": "2027-01-01",
+      "details": "Borrow magazines.",
+      "additional_sources": [
+        {
+          "quote": "Libby Books, Audiobooks, Magazines 10 items at a time 21 day loan period",
+          "url": "https://www.cheshirelibrary.org/downloads/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Downloadable Collection Overdrive · Libby Checkouts: 10 items at a time Holds: 10 items at a time Renewals: 1 if there are no holds Loan period: 21 days",
+          "url": "https://www.cheshirelibrary.org/borrowing/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Kanopy is the leading video streaming service that allows everyone to Stream Smarter with access to thousands of films for free, thanks to the generous support of public libraries or universities.",
+      "url": "https://www.cheshirelibrary.org/downloads/",
+      "date_read": "2027-01-01",
+      "details": "Stream films for free."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "EBSCOhost",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "This collection offers full text titles with unlimited access designed specifically for public libraries. Featuring fiction and nonfiction titles for adults and juveniles as well as containing a wide range of subjects and topics to meet patron’s research and recreational needs.",
+      "url": "https://www.cheshirelibrary.org/downloads/",
+      "date_read": "2027-01-01",
+      "details": "Use the unlimited full-text public library e-book collection.",
+      "additional_sources": [
+        {
+          "quote": "Select eBook Public Library Collection (EBSCOhost)",
+          "url": "https://www.cheshirelibrary.org/downloads/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Library Extension",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "As you browse books and e-books, the Library Extension can check your library’s online catalog and display the availability of that item on the same page.",
+      "url": "https://www.cheshirelibrary.org/downloads/",
+      "date_read": "2027-01-01",
+      "details": "Check library availability while browsing online."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds",
+      "limits": "Five business days.",
+      "restrictions": "unknown",
+      "quote": "Holds put you on a list to receive an item. Once the item is available, it is set aside for FIVE (5) business days waiting for you to check it out.",
+      "url": "https://www.cheshirelibrary.org/borrowing/",
+      "date_read": "2027-01-01",
+      "details": "Reserve items for pickup."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary Loan",
+      "limits": "unknown",
+      "restrictions": "Cheshire cardholders.",
+      "quote": "An interlibrary Loan (ILL) transaction is a request to borrow material not owned by Cheshire Public Library or held by any member library in the consortium to which the library belongs. This service is available to Cheshire cardholders.",
+      "url": "https://www.cheshirelibrary.org/borrowing/",
+      "date_read": "2027-01-01",
+      "details": "Request items unavailable from Cheshire or its consortium."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "American Ancestors",
+      "limits": "unknown",
+      "restrictions": "In-library use only.",
+      "quote": "Databases are available to all patrons (resident and non-resident) from the library’s public computers.",
+      "url": "https://www.cheshirelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Use New England Historic Genealogical Society records.",
+      "additional_sources": [
+        {
+          "quote": "American Ancestors Genealogy database by the New England Historical Genealogical Society. Available only from inside the library.",
+          "url": "https://www.cheshirelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "limits": "unknown",
+      "restrictions": "In-library use only.",
+      "quote": "Databases are available to all patrons (resident and non-resident) from the library’s public computers.",
+      "url": "https://www.cheshirelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Search family history records.",
+      "additional_sources": [
+        {
+          "quote": "Ancestry Library Search billions of records & discover your family’s history. Available only from inside the library.",
+          "url": "https://www.cheshirelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "limits": "unknown",
+      "restrictions": "Remote access for Cheshire residents may require a card number. Available on library computers to all patrons.",
+      "quote": "These online resources are available from home to Cheshire residents and may require your library card number. Databases are available to all patrons (resident and non-resident) from the library’s public computers.",
+      "url": "https://www.cheshirelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Study American Sign Language and other languages.",
+      "additional_sources": [
+        {
+          "quote": "ASL Inside Learn American Sign Language (ASL) through Mango Languages.",
+          "url": "https://www.cheshirelibrary.org/research/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Mango Languages Traveling to another country? Need help with a class? Over 70 languages available.",
+          "url": "https://www.cheshirelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "AtoZdatabases",
+      "limits": "unknown",
+      "restrictions": "Remote access for Cheshire residents may require a card number. Available on library computers to all patrons.",
+      "quote": "These online resources are available from home to Cheshire residents and may require your library card number. Databases are available to all patrons (resident and non-resident) from the library’s public computers.",
+      "url": "https://www.cheshirelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Search businesses, people, mailing lists and job postings.",
+      "additional_sources": [
+        {
+          "quote": "AtoZdatabases Search businesses, people, mailing lists and sales leads, jobs, and more.",
+          "url": "https://www.cheshirelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Cheshire Herald",
+      "limits": "unknown",
+      "restrictions": "Remote access for Cheshire residents may require a card number. Available on library computers to all patrons.",
+      "quote": "These online resources are available from home to Cheshire residents and may require your library card number. Databases are available to all patrons (resident and non-resident) from the library’s public computers.",
+      "url": "https://www.cheshirelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Read the local newspaper online from 2006 onward.",
+      "additional_sources": [
+        {
+          "quote": "Cheshire Herald Cheshire’s weekly newspaper online. Coverage: 2006 – present.",
+          "url": "https://www.cheshirelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Cheshire History",
+      "limits": "unknown",
+      "restrictions": "Remote access for Cheshire residents may require a card number. Available on library computers to all patrons.",
+      "quote": "These online resources are available from home to Cheshire residents and may require your library card number. Databases are available to all patrons (resident and non-resident) from the library’s public computers.",
+      "url": "https://www.cheshirelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Explore historical resources and the local obituary index.",
+      "additional_sources": [
+        {
+          "quote": "Cheshire History Historical print resources, Cheshire Herald obituary index & more!",
+          "url": "https://www.cheshirelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports",
+      "limits": "unknown",
+      "restrictions": "Remote access for Cheshire residents may require a card number. Available on library computers to all patrons.",
+      "quote": "These online resources are available from home to Cheshire residents and may require your library card number. Databases are available to all patrons (resident and non-resident) from the library’s public computers.",
+      "url": "https://www.cheshirelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Check consumer product ratings and reviews.",
+      "additional_sources": [
+        {
+          "quote": "Consumer Reports Products ratings and reviews for consumers.",
+          "url": "https://www.cheshirelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Educate Station",
+      "limits": "unknown",
+      "restrictions": "Remote access for Cheshire residents may require a card number. Available on library computers to all patrons.",
+      "quote": "These online resources are available from home to Cheshire residents and may require your library card number. Databases are available to all patrons (resident and non-resident) from the library’s public computers.",
+      "url": "https://www.cheshirelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Learning plans and worksheets for pre-K to grade 5.",
+      "additional_sources": [
+        {
+          "quote": "Educate Station Educate Station is an educational platform that provides learning plans and printable worksheets for homeschool families, teachers, and young learners from pre-k through fifth grade.",
+          "url": "https://www.cheshirelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "FamilySearch",
+      "limits": "unknown",
+      "restrictions": "In-library use only.",
+      "quote": "Databases are available to all patrons (resident and non-resident) from the library’s public computers.",
+      "url": "https://www.cheshirelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Access additional genealogy images with an email account.",
+      "additional_sources": [
+        {
+          "quote": "Family Search Provides genealogical information from U.S. and international sources. As a FamilySearch Affiliate Library, the library has access to millions of additional digital images not available to the general public. Set up an account with an email address to gain access. Available only from inside the library.",
+          "url": "https://www.cheshirelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "findIT CT",
+      "limits": "unknown",
+      "restrictions": "Remote access for Cheshire residents may require a card number. Available on library computers to all patrons.",
+      "quote": "These online resources are available from home to Cheshire residents and may require your library card number. Databases are available to all patrons (resident and non-resident) from the library’s public computers.",
+      "url": "https://www.cheshirelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Search the statewide catalog.",
+      "additional_sources": [
+        {
+          "quote": "findIT CT Statewide library catalog. Books, ebooks, audiobooks.",
+          "url": "https://www.cheshirelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Hartford Courant",
+      "limits": "unknown",
+      "restrictions": "Remote access for Cheshire residents may require a card number. Available on library computers to all patrons.",
+      "quote": "These online resources are available from home to Cheshire residents and may require your library card number. Databases are available to all patrons (resident and non-resident) from the library’s public computers.",
+      "url": "https://www.cheshirelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Search historical coverage from 1764 to 1922.",
+      "additional_sources": [
+        {
+          "quote": "Historic Hartford Courant Online, easily-searchable first-hand accounts of politics, society and events. Coverage: 1764 – 1922.",
+          "url": "https://www.cheshirelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse JobNow",
+      "limits": "unknown",
+      "restrictions": "Remote access for Cheshire residents may require a card number. Available on library computers to all patrons.",
+      "quote": "These online resources are available from home to Cheshire residents and may require your library card number. Databases are available to all patrons (resident and non-resident) from the library’s public computers.",
+      "url": "https://www.cheshirelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Get resume, interview and career assessment resources.",
+      "additional_sources": [
+        {
+          "quote": "JobNow Resume resources, job interview skills, career assessment.",
+          "url": "https://www.cheshirelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Meriden Record-Journal",
+      "limits": "unknown",
+      "restrictions": "Remote access for Cheshire residents may require a card number. Available on library computers to all patrons.",
+      "quote": "These online resources are available from home to Cheshire residents and may require your library card number. Databases are available to all patrons (resident and non-resident) from the library’s public computers.",
+      "url": "https://www.cheshirelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Read coverage from 1997 onward.",
+      "additional_sources": [
+        {
+          "quote": "Meriden Record-Journal Daily newspaper of central Connecticut. Coverage 1997 – present.",
+          "url": "https://www.cheshirelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "New Haven Register",
+      "limits": "unknown",
+      "restrictions": "Remote access for Cheshire residents may require a card number. Available on library computers to all patrons.",
+      "quote": "These online resources are available from home to Cheshire residents and may require your library card number. Databases are available to all patrons (resident and non-resident) from the library’s public computers.",
+      "url": "https://www.cheshirelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Read coverage from 1986 onward.",
+      "additional_sources": [
+        {
+          "quote": "New Haven Register The second-largest daily newspaper in Connecticut. Coverage 1986 – present.",
+          "url": "https://www.cheshirelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "NewsBank",
+      "limits": "unknown",
+      "restrictions": "Remote access for Cheshire residents may require a card number. Available on library computers to all patrons.",
+      "quote": "These online resources are available from home to Cheshire residents and may require your library card number. Databases are available to all patrons (resident and non-resident) from the library’s public computers.",
+      "url": "https://www.cheshirelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Search newspaper archives.",
+      "additional_sources": [
+        {
+          "quote": "Newsbank A news database that provides archives of media publications. Includes access to the Cheshire Herald, Meriden Record-Journal, and New Haven Register.",
+          "url": "https://www.cheshirelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList",
+      "limits": "unknown",
+      "restrictions": "Remote access for Cheshire residents may require a card number. Available on library computers to all patrons.",
+      "quote": "These online resources are available from home to Cheshire residents and may require your library card number. Databases are available to all patrons (resident and non-resident) from the library’s public computers.",
+      "url": "https://www.cheshirelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Find reviews, sample chapters and read-alikes.",
+      "additional_sources": [
+        {
+          "quote": "NoveList Reviews, sample chapters, suggestions & read-alikes.",
+          "url": "https://www.cheshirelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "researchIT CT",
+      "limits": "unknown",
+      "restrictions": "Remote access for Cheshire residents may require a card number. Available on library computers to all patrons.",
+      "quote": "These online resources are available from home to Cheshire residents and may require your library card number. Databases are available to all patrons (resident and non-resident) from the library’s public computers.",
+      "url": "https://www.cheshirelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Search journals and genealogy databases.",
+      "additional_sources": [
+        {
+          "quote": "researchIT CT Online reference databases: newspapers, magazines, journals, genealogy & more",
+          "url": "https://www.cheshirelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "researchIT CT",
+      "limits": "unknown",
+      "restrictions": "Remote access for Cheshire residents may require a card number. Available on library computers to all patrons.",
+      "quote": "These online resources are available from home to Cheshire residents and may require your library card number. Databases are available to all patrons (resident and non-resident) from the library’s public computers.",
+      "url": "https://www.cheshirelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Access newspapers and magazines.",
+      "additional_sources": [
+        {
+          "quote": "researchIT CT Online reference databases: newspapers, magazines, journals, genealogy & more",
+          "url": "https://www.cheshirelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Library",
+      "limits": "unknown",
+      "restrictions": "Remote access for Cheshire residents may require a card number. Available on library computers to all patrons.",
+      "quote": "These online resources are available from home to Cheshire residents and may require your library card number. Databases are available to all patrons (resident and non-resident) from the library’s public computers.",
+      "url": "https://www.cheshirelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Use test preparation and academic or career resources.",
+      "additional_sources": [
+        {
+          "quote": "LearningExpress Library Academic skill-building, test prep and career-related resources",
+          "url": "https://www.cheshirelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Scholar+ Library Edition",
+      "limits": "unknown",
+      "restrictions": "In-library use only.",
+      "quote": "Databases are available to all patrons (resident and non-resident) from the library’s public computers.",
+      "url": "https://www.cheshirelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Research genealogy and history.",
+      "additional_sources": [
+        {
+          "quote": "Scholar+ Library Edition This database from Godfrey Memorial Library provides access to thousands of online resources for researching genealogy and history, including the American Genealogical and Biographical Index (AGBI). Available only from inside the library.",
+          "url": "https://www.cheshirelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Value Line",
+      "limits": "unknown",
+      "restrictions": "Remote access for Cheshire residents may require a card number. Available on library computers to all patrons.",
+      "quote": "These online resources are available from home to Cheshire residents and may require your library card number. Databases are available to all patrons (resident and non-resident) from the library’s public computers.",
+      "url": "https://www.cheshirelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Find investment information and education.",
+      "additional_sources": [
+        {
+          "quote": "ValueLine Investment information and education.",
+          "url": "https://www.cheshirelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Accessibility PC",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "We have an Accessibility PC on the lower level. The Accessibility PC includes an extra-large monitor, adjustable height desk, high contrast keyboard, and several adaptive mice options.",
+      "url": "https://www.cheshirelibrary.org/printing-and-technology/",
+      "date_read": "2027-01-01",
+      "details": "Use a large monitor, adjustable desk, high-contrast keyboard and adaptive mice."
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Magnifiers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "We also have a desktop magnifier and a handheld magnifier for use on the lower level.",
+      "url": "https://www.cheshirelibrary.org/printing-and-technology/",
+      "date_read": "2027-01-01",
+      "details": "Desktop and handheld magnifiers on the lower level."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "unknown",
+      "restrictions": "Teen room grades 6–12 and children’s room through age 12.",
+      "quote": "Access Windows computers and iMacs on the lower level, the Teen room (grades 6-12), or the Children’s room (ages 12 and under). No library card or guest pass is required.",
+      "url": "https://www.cheshirelibrary.org/printing-and-technology/",
+      "date_read": "2027-01-01",
+      "details": "Access Windows PCs and iMacs without a card or guest pass."
+    },
+    {
+      "type": "other",
+      "name": "Charging cords",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The library has charging cords available for in-library use at the front desk.",
+      "url": "https://www.cheshirelibrary.org/printing-and-technology/",
+      "date_read": "2027-01-01",
+      "details": "Get charging cords at the front desk for in-library use."
+    },
+    {
+      "type": "document_services",
+      "name": "Copying",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "A high-speed copy machine is available on the library’s lower level.",
+      "url": "https://www.cheshirelibrary.org/printing-and-technology/",
+      "date_read": "2027-01-01",
+      "details": "Use a high-speed copier on the lower level."
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Digital microfilm reader",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "We have a digital microfilm reader on the lower level for viewing our collection of The Cheshire Herald (1953-2017) or viewing your own microfilm. Send files to USB, email, Google Drive, Microsoft OneDrive, or Dropbox.",
+      "url": "https://www.cheshirelibrary.org/printing-and-technology/",
+      "date_read": "2027-01-01",
+      "details": "View personal microfilm or Cheshire Herald issues from 1953–2017 and export files."
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "limits": "unknown",
+      "restrictions": "Cash only.",
+      "quote": "Outgoing fax services are available on the lower level.",
+      "url": "https://www.cheshirelibrary.org/printing-and-technology/",
+      "date_read": "2027-01-01",
+      "details": "Send outgoing faxes at $1 per page.",
+      "additional_sources": [
+        {
+          "quote": "Faxes cost $1 per page (cash only)",
+          "url": "https://www.cheshirelibrary.org/printing-and-technology/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "Unpaid mobile print jobs remain queued up to 24 hours.",
+      "restrictions": "unknown",
+      "quote": "The Library’s full printing services are available on the lower level. We accept cash, card, and tap-to-pay. You can print from library computers or print from your own device.",
+      "url": "https://www.cheshirelibrary.org/printing-and-technology/",
+      "date_read": "2027-01-01",
+      "details": "Print from public or personal devices. Letter or legal costs $0.10 black and white or $0.50 color per page. Tabloid costs $0.50 black and white or $1 color.",
+      "additional_sources": [
+        {
+          "quote": "Standard letter size (8 ½” x 11”) or legal size (8 ½” x 14) Black & White: 10¢ per page Color: 50¢ per page Tabloid size (11” x 17”) Black & White: 50¢ per page Color: $1.00 per page",
+          "url": "https://www.cheshirelibrary.org/printing-and-technology/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You can print from your own device by uploading files to our mobile print portal using the link below. You can customize with color, two-sided printing, page range printing, and multiple copies. Once you’ve submitted your print job, visit the Information Desk or the self-service print kiosk on the lower level to purchase and pick up your prints. Jobs are printed at the time of payment. Unpaid jobs remain in the print queue for up to 24 hours.",
+          "url": "https://www.cheshirelibrary.org/printing-and-technology/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The library copier is also a high-speed scanner. Scanning to your own USB flash drive is free. Scanning to email is free. Our ScannX system offers a feeder for scanning multiple pages as well as a high resolution flatbed scanner. Scans can be sent to a flash drive, email or Google Drive free of charge.",
+      "url": "https://www.cheshirelibrary.org/printing-and-technology/",
+      "date_read": "2027-01-01",
+      "details": "Scan to USB, email or Google Drive for free."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Bring your laptop or other device and connect to the wifi network Cheshire Public Library.",
+      "url": "https://www.cheshirelibrary.org/printing-and-technology/",
+      "date_read": "2027-01-01",
+      "details": "Connect to the library wireless network."
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Homebound Services",
+      "limits": "unknown",
+      "restrictions": "Cheshire residents who have difficulty leaving home.",
+      "quote": "Homebound Services is a program that provides library materials to Cheshire residents who have difficulty leaving their homes. Temporary arrangements can also be made if needed. Requests can be placed by phone. When the requested materials have been gathered, we will make arrangements to deliver them to you. Books of all kinds are available including large print and audio books.",
+      "url": "https://www.cheshirelibrary.org/get-home-delivery/",
+      "date_read": "2027-01-01",
+      "details": "Request delivery by phone, including temporary arrangements."
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Large print books",
+      "limits": "unknown",
+      "restrictions": "Cheshire residents who have difficulty leaving home.",
+      "quote": "Homebound Services is a program that provides library materials to Cheshire residents who have difficulty leaving their homes. Temporary arrangements can also be made if needed. Requests can be placed by phone. When the requested materials have been gathered, we will make arrangements to deliver them to you. Books of all kinds are available including large print and audio books.",
+      "url": "https://www.cheshirelibrary.org/get-home-delivery/",
+      "date_read": "2027-01-01",
+      "details": "Request large print books for home delivery."
+    },
+    {
+      "type": "seed_library",
+      "name": "Seed Library",
+      "limits": "Four packets.",
+      "restrictions": "Log packet counts and types.",
+      "quote": "Just like the rest of the library, the Seed Library is here to make free resources available to you, our community. Visitors will find flower, herb, and vegetable seeds to take home and plant in their own containers and gardens. You’ll find the seed library on the lower level of our building near the Gardening section of books. You may take up to four packets of seeds and peruse our garden resources while you’re here!",
+      "url": "https://www.cheshirelibrary.org/seed-library/",
+      "date_read": "2027-01-01",
+      "details": "Free flower, herb and vegetable seeds. No checkout or return required.",
+      "additional_sources": [
+        {
+          "quote": "All we ask is that you fill out the log giving us an idea of how many packages youtook and which types. You don’t have to check anything out or bring anything back, although we are happy to take donations if you find you have extra seeds lying around!",
+          "url": "https://www.cheshirelibrary.org/seed-library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.cheshirelibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.cheshirelibrary.org/lot/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.cheshirelibrary.org/downloads/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.cheshirelibrary.org/borrowing/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.cheshirelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.cheshirelibrary.org/printing-and-technology/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.cheshirelibrary.org/get-home-delivery/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.cheshirelibrary.org/seed-library/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
