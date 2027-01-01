@@ -1,0 +1,823 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "quote": "To get a Case Memorial Library card, you must be a resident of Orange.",
+      "url": "https://casememoriallibrary.org/getting-a-library-card/",
+      "date_read": "2027-01-01",
+      "details": "Orange residency is required for a local card."
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "quote": "If you live elsewhere in Connecticut you can use your up-to-date hometown public library card to borrow materials from the Case Memorial Library after completing a simple registration process.",
+      "url": "https://casememoriallibrary.org/getting-a-library-card/",
+      "date_read": "2027-01-01",
+      "details": "Other Connecticut residents can register a current hometown card to borrow materials."
+    },
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Barnes Museum",
+      "limits": "Two days. One pass per family.",
+      "restrictions": "Connecticut library card required. No reservations. Call for a one-hour hold on an available pass.",
+      "quote": "Check out a museum pass using your library card and present the pass when you visit the museum to receive free or discounted admission. Passes can be checked out by any Connecticut library cardholder for a two day period. Only one pass may be checked out per family at any given time. Passes may not be placed on reserve, but available passes can be held for up to one hour by calling the Circulation Desk at 203-891-2170.",
+      "url": "https://casememoriallibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "details": "Free admission for up to 2 adults and 2 children.",
+      "additional_sources": [
+        {
+          "quote": "Barnes Museum* Southington Free admission for up to 2 adults and 2 children.",
+          "url": "https://casememoriallibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Connecticut’s Beardsley Zoo",
+      "limits": "Two days. One pass per family.",
+      "restrictions": "Connecticut library card required. No reservations. Call for a one-hour hold on an available pass.",
+      "quote": "Check out a museum pass using your library card and present the pass when you visit the museum to receive free or discounted admission. Passes can be checked out by any Connecticut library cardholder for a two day period. Only one pass may be checked out per family at any given time. Passes may not be placed on reserve, but available passes can be held for up to one hour by calling the Circulation Desk at 203-891-2170.",
+      "url": "https://casememoriallibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "details": "$10 admission for up to 6 individuals of any age.",
+      "additional_sources": [
+        {
+          "quote": "Connecticut’s Beardsley Zoo* Bridgeport $10 admission for up to 6 individuals of any age.",
+          "url": "https://casememoriallibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Connecticut Science Center",
+      "limits": "Two days. One pass per family.",
+      "restrictions": "Connecticut library card required. No reservations. Call for a one-hour hold on an available pass.",
+      "quote": "Check out a museum pass using your library card and present the pass when you visit the museum to receive free or discounted admission. Passes can be checked out by any Connecticut library cardholder for a two day period. Only one pass may be checked out per family at any given time. Passes may not be placed on reserve, but available passes can be held for up to one hour by calling the Circulation Desk at 203-891-2170.",
+      "url": "https://casememoriallibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "details": "Pass provides a 20% discount off general admission for up to 4 people.",
+      "additional_sources": [
+        {
+          "quote": "Connecticut Science Center Hartford Pass provides a 20% discount off general admission for up to 4 people.",
+          "url": "https://casememoriallibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Connecticut’s Old State House",
+      "limits": "Two days. One pass per family.",
+      "restrictions": "Connecticut library card required. No reservations. Call for a one-hour hold on an available pass.",
+      "quote": "Check out a museum pass using your library card and present the pass when you visit the museum to receive free or discounted admission. Passes can be checked out by any Connecticut library cardholder for a two day period. Only one pass may be checked out per family at any given time. Passes may not be placed on reserve, but available passes can be held for up to one hour by calling the Circulation Desk at 203-891-2170.",
+      "url": "https://casememoriallibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "details": "Admits up to 4 people.",
+      "additional_sources": [
+        {
+          "quote": "Connecticut’s Old State House Hartford Admits up to 4 people.",
+          "url": "https://casememoriallibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Discovery Science Center & Planetarium",
+      "limits": "Two days. One pass per family.",
+      "restrictions": "Connecticut library card required. No reservations. Call for a one-hour hold on an available pass.",
+      "quote": "Check out a museum pass using your library card and present the pass when you visit the museum to receive free or discounted admission. Passes can be checked out by any Connecticut library cardholder for a two day period. Only one pass may be checked out per family at any given time. Passes may not be placed on reserve, but available passes can be held for up to one hour by calling the Circulation Desk at 203-891-2170.",
+      "url": "https://casememoriallibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "details": "Admits up to 4 children under age 18 with one paid adult admission.",
+      "additional_sources": [
+        {
+          "quote": "Discovery Science Center & Planetarium* Bridgeport Admits up to 4 children under age 18 with one paid adult admission.",
+          "url": "https://casememoriallibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Florence Griswold Museum",
+      "limits": "Two days. One pass per family.",
+      "restrictions": "Connecticut library card required. No reservations. Call for a one-hour hold on an available pass.",
+      "quote": "Check out a museum pass using your library card and present the pass when you visit the museum to receive free or discounted admission. Passes can be checked out by any Connecticut library cardholder for a two day period. Only one pass may be checked out per family at any given time. Passes may not be placed on reserve, but available passes can be held for up to one hour by calling the Circulation Desk at 203-891-2170.",
+      "url": "https://casememoriallibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "details": "Admits up to 2 adults and 2 children under age 12.",
+      "additional_sources": [
+        {
+          "quote": "Florence Griswold Museum* Old Lyme Admits up to 2 adults and 2 children under age 12.",
+          "url": "https://casememoriallibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Hill-Stead Museum",
+      "limits": "Two days. One pass per family.",
+      "restrictions": "Connecticut library card required. No reservations. Call for a one-hour hold on an available pass.",
+      "quote": "Check out a museum pass using your library card and present the pass when you visit the museum to receive free or discounted admission. Passes can be checked out by any Connecticut library cardholder for a two day period. Only one pass may be checked out per family at any given time. Passes may not be placed on reserve, but available passes can be held for up to one hour by calling the Circulation Desk at 203-891-2170.",
+      "url": "https://casememoriallibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "details": "50% off general admission for 2 adults and 2 children under the age of 18.",
+      "additional_sources": [
+        {
+          "quote": "Hill-Stead Museum* Farmington 50% off general admission for 2 adults and 2 children under the age of 18.",
+          "url": "https://casememoriallibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Lyman Allyn Art Museum",
+      "limits": "Two days. One pass per family.",
+      "restrictions": "Connecticut library card required. No reservations. Call for a one-hour hold on an available pass.",
+      "quote": "Check out a museum pass using your library card and present the pass when you visit the museum to receive free or discounted admission. Passes can be checked out by any Connecticut library cardholder for a two day period. Only one pass may be checked out per family at any given time. Passes may not be placed on reserve, but available passes can be held for up to one hour by calling the Circulation Desk at 203-891-2170.",
+      "url": "https://casememoriallibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "details": "Free admission for up to 6 people, including access to special exhibits.",
+      "additional_sources": [
+        {
+          "quote": "Lyman Allyn Art Museum New London Free admission for up to 6 people, including access to special exhibits. 10% discount in the Museum Shop",
+          "url": "https://casememoriallibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Mark Twain House & Museum",
+      "limits": "Two days. One pass per family.",
+      "restrictions": "Connecticut library card required. No reservations. Call for a one-hour hold on an available pass.",
+      "quote": "Check out a museum pass using your library card and present the pass when you visit the museum to receive free or discounted admission. Passes can be checked out by any Connecticut library cardholder for a two day period. Only one pass may be checked out per family at any given time. Passes may not be placed on reserve, but available passes can be held for up to one hour by calling the Circulation Desk at 203-891-2170.",
+      "url": "https://casememoriallibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "details": "2 adult tickets for the price of 1, or 1 adult and 2 child tickets for the price of 1 adult ticket, or up to 3 Living History Tour tickets at a discounted rate.",
+      "additional_sources": [
+        {
+          "quote": "Mark Twain House & Museum Hartford 2 adult tickets for the price of 1, or 1 adult and 2 child tickets for the price of 1 adult ticket, or up to 3 Living History Tour tickets at a discounted rate.",
+          "url": "https://casememoriallibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Mystic Seaport",
+      "limits": "Two days. One pass per family.",
+      "restrictions": "Connecticut library card required. No reservations. Call for a one-hour hold on an available pass.",
+      "quote": "Check out a museum pass using your library card and present the pass when you visit the museum to receive free or discounted admission. Passes can be checked out by any Connecticut library cardholder for a two day period. Only one pass may be checked out per family at any given time. Passes may not be placed on reserve, but available passes can be held for up to one hour by calling the Circulation Desk at 203-891-2170.",
+      "url": "https://casememoriallibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "details": "50% off admission for 2 adults and 3 children.",
+      "additional_sources": [
+        {
+          "quote": "Mystic Seaport Mystic 50% off admission for 2 adults and 3 children.",
+          "url": "https://casememoriallibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "New Britain Museum of American Art",
+      "limits": "Two days. One pass per family.",
+      "restrictions": "Connecticut library card required. No reservations. Call for a one-hour hold on an available pass.",
+      "quote": "Check out a museum pass using your library card and present the pass when you visit the museum to receive free or discounted admission. Passes can be checked out by any Connecticut library cardholder for a two day period. Only one pass may be checked out per family at any given time. Passes may not be placed on reserve, but available passes can be held for up to one hour by calling the Circulation Desk at 203-891-2170.",
+      "url": "https://casememoriallibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "details": "Admits up to 4 people, children under 16 must be accompanied by an adult.",
+      "additional_sources": [
+        {
+          "quote": "New Britain Museum of American Art* New Britain Admits up to 4 people, children under 16 must be accompanied by an adult.",
+          "url": "https://casememoriallibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "PEZ Visitor Center",
+      "limits": "Two days. One pass per family.",
+      "restrictions": "Connecticut library card required. No reservations. Call for a one-hour hold on an available pass.",
+      "quote": "Check out a museum pass using your library card and present the pass when you visit the museum to receive free or discounted admission. Passes can be checked out by any Connecticut library cardholder for a two day period. Only one pass may be checked out per family at any given time. Passes may not be placed on reserve, but available passes can be held for up to one hour by calling the Circulation Desk at 203-891-2170.",
+      "url": "https://casememoriallibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "details": "Admits up to 4 general admission passes. Tours are self-guided.",
+      "additional_sources": [
+        {
+          "quote": "PEZ Visitor Center Orange Admits up to 4 general admission passes. Tours are self-guided.",
+          "url": "https://casememoriallibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Roger Williams Park Zoo",
+      "limits": "Two days. One pass per family.",
+      "restrictions": "Connecticut library card required. No reservations. Call for a one-hour hold on an available pass.",
+      "quote": "Check out a museum pass using your library card and present the pass when you visit the museum to receive free or discounted admission. Passes can be checked out by any Connecticut library cardholder for a two day period. Only one pass may be checked out per family at any given time. Passes may not be placed on reserve, but available passes can be held for up to one hour by calling the Circulation Desk at 203-891-2170.",
+      "url": "https://casememoriallibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "details": "Day-based pass from Library allows guests to earn $5 off admission for up to 4 tickets.",
+      "additional_sources": [
+        {
+          "quote": "Roger Williams Park Zoo* Providence, Rhode Island Day-based pass from Library allows guests to earn $5 off admission for up to 4 tickets. Guests have the option to buy tickets online or in-person at the Zoo’s entrance. See pass for details.",
+          "url": "https://casememoriallibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "park_passes",
+      "name": "State Parks and Forests Day Pass",
+      "limits": "Two days. One pass per family.",
+      "restrictions": "Connecticut library card required. No reservations. Call for a one-hour hold on an available pass.",
+      "quote": "Check out a museum pass using your library card and present the pass when you visit the museum to receive free or discounted admission. Passes can be checked out by any Connecticut library cardholder for a two day period. Only one pass may be checked out per family at any given time. Passes may not be placed on reserve, but available passes can be held for up to one hour by calling the Circulation Desk at 203-891-2170.",
+      "url": "https://casememoriallibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "details": "Waives entrance fee for 2 adults and 4 children (12 years and under) to the center or historic buildings at Dinosaur State Park, For Trumbull State Park, and Gillette Castle State Park.",
+      "additional_sources": [
+        {
+          "quote": "State Parks and Forests Day Pass Various Locations Waives entrance fee for 2 adults and 4 children (12 years and under) to the center or historic buildings at Dinosaur State Park, For Trumbull State Park, and Gillette Castle State Park.",
+          "url": "https://casememoriallibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Stepping Stones Museum",
+      "limits": "Two days. One pass per family.",
+      "restrictions": "Connecticut library card required. No reservations. Call for a one-hour hold on an available pass.",
+      "quote": "Check out a museum pass using your library card and present the pass when you visit the museum to receive free or discounted admission. Passes can be checked out by any Connecticut library cardholder for a two day period. Only one pass may be checked out per family at any given time. Passes may not be placed on reserve, but available passes can be held for up to one hour by calling the Circulation Desk at 203-891-2170.",
+      "url": "https://casememoriallibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "details": "Valid for 1 free admission with each purchase of 1 one admission at regular price. Maximum of 3 free admissions per pass.",
+      "additional_sources": [
+        {
+          "quote": "Stepping Stones Museum* Norwalk Valid for 1 free admission with each purchase of 1 one admission at regular price. Maximum of 3 free admissions per pass.",
+          "url": "https://casememoriallibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "The Wadsworth",
+      "limits": "Two days. One pass per family.",
+      "restrictions": "Connecticut library card required. No reservations. Call for a one-hour hold on an available pass.",
+      "quote": "Check out a museum pass using your library card and present the pass when you visit the museum to receive free or discounted admission. Passes can be checked out by any Connecticut library cardholder for a two day period. Only one pass may be checked out per family at any given time. Passes may not be placed on reserve, but available passes can be held for up to one hour by calling the Circulation Desk at 203-891-2170.",
+      "url": "https://casememoriallibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "details": "1 free general admission or up to two free Youth general admission with the purchase of one Adult or Senior admission.",
+      "additional_sources": [
+        {
+          "quote": "The Wadsworth Hartford 1 free general admission or up to two free Youth general admission with the purchase of one Adult or Senior admission.",
+          "url": "https://casememoriallibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Board games",
+      "limits": "14 days, one per household.",
+      "restrictions": "unknown",
+      "quote": "Board Games and Video Games circulate for 14 days, one per household at a time.",
+      "url": "https://casememoriallibrary.org/collections/library-of-things/",
+      "date_read": "2027-01-01",
+      "details": "Borrow board games."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Video games",
+      "limits": "14 days, one per household.",
+      "restrictions": "unknown",
+      "quote": "Board Games and Video Games circulate for 14 days, one per household at a time.",
+      "url": "https://casememoriallibrary.org/collections/library-of-things/",
+      "date_read": "2027-01-01",
+      "details": "Borrow video games."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Library of Things",
+      "limits": "Seven days.",
+      "restrictions": "Some items require a waiver.",
+      "quote": "Items under the Library of Things heading below circulate for 7 days. Some of these items require a written waiver. Please stop by the Reference Desk to check-out one of these items and to learn more.",
+      "url": "https://casememoriallibrary.org/collections/library-of-things/",
+      "date_read": "2027-01-01",
+      "details": "Check out nontraditional items at the reference desk."
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Hotspot",
+      "limits": "Seven days.",
+      "restrictions": "Age 18 or older with signed waiver.",
+      "quote": "Some items are considered “specialty” items and can only be checked out by our 18+ patrons due to legal and/or safety concerns.",
+      "url": "https://casememoriallibrary.org/collections/library-of-things/",
+      "date_read": "2027-01-01",
+      "details": "Borrow a hotspot as a specialty item.",
+      "additional_sources": [
+        {
+          "quote": "Items under the Library of Things heading below circulate for 7 days. Some of these items require a written waiver. Please stop by the Reference Desk to check-out one of these items and to learn more.",
+          "url": "https://casememoriallibrary.org/collections/library-of-things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Some items are considered “specialty” items and can only be checked out by our 18+ patrons due to legal and/or safety concerns. Specialty items required a signed waiver to be checked out. Specialty items include: Cordless Drill Cricut Easy Press Drill Bit Set Heavy Duty Sewing Machine Hotspot Metal Detector Web Conferencing Camera",
+          "url": "https://casememoriallibrary.org/collections/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "seed_library",
+      "name": "Seed library",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Jigsaw puzzles and the seed library are on the honor system. No checkout required.",
+      "url": "https://casememoriallibrary.org/collections/library-of-things/",
+      "date_read": "2027-01-01",
+      "details": "Take seeds on the honor system without checkout."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Jigsaw puzzles",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Jigsaw puzzles and the seed library are on the honor system. No checkout required.",
+      "url": "https://casememoriallibrary.org/collections/library-of-things/",
+      "date_read": "2027-01-01",
+      "details": "Take puzzles on the honor system without checkout."
+    },
+    {
+      "type": "other",
+      "name": "Local History Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Library’s Local History Collection provides a collection of books, photographs, videos, and maps with an emphasis on the history of the Orange community, its people, and its institutions.",
+      "url": "https://casememoriallibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Explore books, photos, videos and maps about Orange."
+    },
+    {
+      "type": "other",
+      "name": "Ask a Librarian",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Our professional librarians can help you find the answers to your brief, factual questions or offer suggestions for resources that will help you with your in-depth research questions.",
+      "url": "https://casememoriallibrary.org/research/",
+      "date_read": "2027-01-01",
+      "details": "Get answers to factual questions or research suggestions."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Academic Search Premier",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Academic Search Premier is a peer-reviewed multi-disciplinary database with full text for more than 4,600 journals, including full text for nearly 3,900 peer-reviewed titles.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Search peer-reviewed material across disciplines."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "limits": "unknown",
+      "restrictions": "In-library use only.",
+      "quote": "Ancestry Library is the leading online resource for tracing your family’s history, making accessible through one simple search more than 500 million names contained in the most comprehensive and diverse collection of online genealogical databases available.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Research family history.",
+      "additional_sources": [
+        {
+          "quote": "Ancestry Library (in-library use only)",
+          "url": "https://casememoriallibrary.org/research/databases/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Biography Reference Bank",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Wilson’s largest biography database contains in-depth and original biography profiles, features articles, interviews, essays, book reviews, performance reviews, speeches, and obituaries covering over 500,000 people and includes over 36,000 images.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Find detailed biographies."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Biography Reference Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Containing many of the top-ranked biographical reference collections and magazines, this database offers a comprehensive collection of more than 450,000 full-text biographies as well as thousands of unique narrative biographies.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Search biographical references."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Connecticut Consumer Health Information",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Connecticut Consumer Health Information, also known as HealthNet, is the University of Connecticut Health Center Library’s consumer health information program for Connecticut residents and public libraries.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Find Connecticut consumer health information."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Connecticut Digital Collections",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Search individually, or as a combined search, the digital collections of the Connecticut State Library, Connecticut History Online, Newspapers of Connecticut, and Treasures of Connecticut Libraries.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Search Connecticut digital collections together or individually."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Connecticut History Online",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Connecticut History Online is a digital collection of over 15,000 digital primary sources, including photographs, maps, broadsides, oral histories, manuscripts and oral histories as well as associated interpretive and educational material.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Explore digital primary sources."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Connecticut Physician Profiles",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Connecticut Physician Profiles is an online renewal, verification and credential management system that provides information on Connecticut licensed physicians their specialty, education, languages spoken, board certification, and any malpractice actions.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Look up physician credentials."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Connecticut State Library’s Digital Collections",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Connecticut State Library’s Digital Collections is a collection of materials from the Connecticut State Library and the State Archives, including court documents, law and legal materials, photographs, farms, roads, bridges and more.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Explore Connecticut State Library materials."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Search for full ratings and recommendations on thousands of products and services in a wide variety of categories from Consumer Reports.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Compare product ratings and recommendations."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ERIC",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "ERIC, the Education Resource Information Center, contains more than 1.3 million records and links to more than 323,000 full-text documents included in the Current Index of Journals in Education and Resources in Education Index dating back to 1996.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Search education research."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "GreenFILE",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "GreenFILE offers well-researched information covering all aspects of human impact on the environment.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Research environmental issues."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "History Reference Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "History Reference Center features full text for more than 1,620 reference books, encyclopedias, and nonfiction books from leading history publishers; full text for more than 150 leading history periodicals; nearly 57,000 historical documents; more than 78,000 biographies of historical figures; more than 113,000 historical photos and maps; and more than 80 hours of historical video.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Read history reference works."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Legal Information Reference Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Legal Information Reference Center provides online full-text access for many of the top consumer legal reference books, more than 225 full-text publications, and thousands of legal forms.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Access consumer legal reference books."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MainFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "MainFile is a multi-disciplinary database providing full-text and indexing and abstracting for more than 12,000 publications.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Search multidisciplinary full text and abstracts."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "MAS Ultra",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Designed specifically for high school libraries, MAS Ultra contains full text for nearly 500 popular high school magazines.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Read high school periodicals."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MasterFile Premier",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Designed specifically for public libraries, this multidisciplinary database provides full text for nearly 1,700 periodicals with full-text information dating as far back as 1975.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Search a multidisciplinary full-text collection."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MedlinePlus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The National Library of Medicine’s MedlinePlus is a Web-based database designed to assist you in locating authoritative health information on diseases and conditions, hospitals, physicians, and medical drugs.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Look up health information."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Middle Search Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Middle Search Plus provides full text for more than 140 popular middle school magazines.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Read middle school magazines."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newspaper Source Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Newspaper Source Plus includes more than 860 full-text newspapers, providing more than 35 million full-text articles.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Read full-text newspapers."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Library has thousands of downloadable e-books and audiobooks for your enjoyment.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Download e-books and audiobooks."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Primary Search",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Primary Search provides full-text coverage for more than 70 popular magazines for elementary school research.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Read elementary school magazines."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Professional Development Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Designed for professional educators, Professional Development Collection is the most comprehensive collection of full-text education journals in the world.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Research education topics."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "PubMed",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "PubMed includes over 22 million citations for biomedical literature from MedLine, life science journals, and online books.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Find biomedical literature citations."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Referencia Latina",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Referencia Latina is a general reference resource for Spanish speakers covering issues of particular relevance for Latin America, Spain, and the United States.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Look up general references in Spanish."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "researchIT CT Newsstand",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Search Christian Science Monitor, Hartford Courant, Hartford Courant Historical, Los Angeles Times, New York Times, Wall Street Journal, and Washington Post all at once.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Search seven current and historical newspaper collections together."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "researchIT CT OneSearch",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "ResearchIT CT OneSearch simultaneously searches all of the ResearchIT CT databases together in a simple interface, including Academic OneFile, Biography Reference Center, History Reference Center, MainFile, MasterFILE Premier, and National Newspapers.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Search researchIT CT databases together."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "researchIT CT OneSearch Business Profile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "researchIT CT OneSearch Business Profile simultaneously searches all researchIT CT databases and limits your search results to only business and management-related information.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Search business information across researchIT CT."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Science Reference Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Science Reference Center is a comprehensive research database that provides easy access to a multitude of full-text science-oriented content.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Search science reference materials."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Teacher Reference Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Teacher Reference Center provides indexing and abstracts for 280 of the most popular teacher and administrator journals and magazines to assist professional educators.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Find teaching journals and abstracts."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "TOPICsearch",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "TOPICsearch is a current events database on social, political, and economic issues including controversial opinions and viewpoints.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Research current social, political and economic issues."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Treasures of Connecticut Libraries",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Treasures of Connecticut Libraries is a collection of more than 1,500 items from Connecticut libraries and partnering institutions, including Civil War letters, historical photographs, postcards, pamphlets, films and more.",
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "details": "Explore materials from Connecticut libraries."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "First come, first served. Sessions may be limited to 30 minutes during high demand.",
+      "restrictions": "unknown",
+      "quote": "The 13 public computers on the first floor of the Library are available for adults and students in grade seven or above. To use a public computer in the main computer area you can log on to an open computer with your Library card or by using a Guest Pass. Guest Passes are available at the Circulation Desk.",
+      "url": "https://casememoriallibrary.org/services/computer-use/",
+      "date_read": "2027-01-01",
+      "details": "Adults and students in grade seven or higher can use 13 computers with a library card or guest pass.",
+      "additional_sources": [
+        {
+          "quote": "Public computers are available on a first-come, first-served basis. Sessions may be limited to 30 minutes in times of high demand.",
+          "url": "https://casememoriallibrary.org/services/computer-use/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Children’s computers",
+      "limits": "unknown",
+      "restrictions": "Children under seven require an adult.",
+      "quote": "The three public computers in the Children’s Department are available for children through sixth grade and their caregivers. Children under age seven must be accompanied by an adult when using the computers.",
+      "url": "https://casememoriallibrary.org/services/computer-use/",
+      "date_read": "2027-01-01",
+      "details": "Three computers for children through sixth grade and caregivers."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "AWE Early Literacy Stations",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Children’s Department is also pleased to offer two AWE Early Literacy Stations that are loaded with fun and educational software for children ages 2-10.",
+      "url": "https://casememoriallibrary.org/services/computer-use/",
+      "date_read": "2027-01-01",
+      "details": "Two stations with educational software for ages 2–10."
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Black & white printing is available for 15 cents per page. Color printing is available for 35 cents per page from files supplied on flash drives.",
+      "url": "https://casememoriallibrary.org/services/computer-use/",
+      "date_read": "2027-01-01",
+      "details": "Black and white costs $0.15 per page. Color from flash drives costs $0.35 per page."
+    },
+    {
+      "type": "document_services",
+      "name": "Remote printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Remote printing from home is also available.",
+      "url": "https://casememoriallibrary.org/services/computer-use/",
+      "date_read": "2027-01-01",
+      "details": "Send print jobs from home."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Free wireless (802.11b/g) access is available in the library and on library grounds.",
+      "url": "https://casememoriallibrary.org/services/computer-use/",
+      "date_read": "2027-01-01",
+      "details": "Free wireless access in the library and on its grounds."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://casememoriallibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://casememoriallibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://casememoriallibrary.org/collections/library-of-things/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://casememoriallibrary.org/getting-a-library-card/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-card-04.txt.gz"
+    },
+    {
+      "url": "https://casememoriallibrary.org/research/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://casememoriallibrary.org/collections/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://casememoriallibrary.org/research/databases/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://casememoriallibrary.org/services/computer-use/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
