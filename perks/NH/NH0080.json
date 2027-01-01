@@ -1,0 +1,451 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free for Plainfield residents.",
+      "quote": "All residents of Plainfield are invited to complete an application form to receive a free library card.",
+      "url": "https://plainfieldlibraries.org/circulation",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Annual fee required.",
+      "quote": "Non-residents are eligible for library cards upon payment of an annual fee established by the Board of Trustees.",
+      "url": "https://plainfieldlibraries.org/circulation",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Library materials may be renewed after the initial loan period, provided there are no reserves for them.",
+      "quote": "Library materials may be renewed after the initial loan period, provided there are no reserves for them.",
+      "url": "https://plainfieldlibraries.org/circulation",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Patrons can place a hold on an item either in person, by phone, email or through their Evergreen account.",
+      "quote": "Patrons can place a hold on an item either in person, by phone, email or through their Evergreen account.",
+      "url": "https://plainfieldlibraries.org/circulation",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Replacement copies",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The library will accept a replacement copy of similar quality and condition in lieu of a fee.",
+      "quote": "The library will accept a replacement copy of similar quality and condition in lieu of a fee.",
+      "url": "https://plainfieldlibraries.org/circulation",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Lost or damaged items are assessed at their current, full replacement costs.",
+          "url": "https://plainfieldlibraries.org/circulation",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "limits": "Items less than six months old generally excluded.",
+      "restrictions": "unknown",
+      "details": "Request items from New Hampshire public and academic libraries.",
+      "quote": "Patrons of the Plainfield Public Libraries may request material through inter-library loan (ILL).",
+      "url": "https://plainfieldlibraries.org/ill",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Our libraries have access to items owned by other New Hampshire public and academic libraries.",
+          "url": "https://plainfieldlibraries.org/ill",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Materials that are less than 6 months old are generally not requested from another library, but we will consider purchasing new titles that we do not own.",
+          "url": "https://plainfieldlibraries.org/ill",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You may request an interlibrary loan in person, by phone, or through email.",
+          "url": "https://plainfieldlibraries.org/ill",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Purchase consideration",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Materials that are less than 6 months old are generally not requested from another library, but we will consider purchasing new titles that we do not own.",
+      "quote": "Materials that are less than 6 months old are generally not requested from another library, but we will consider purchasing new titles that we do not own.",
+      "url": "https://plainfieldlibraries.org/ill",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Vermont Institute of Natural Science at Philip Read Memorial Library",
+      "limits": "unknown",
+      "restrictions": "Pass available at Philip Read Memorial Library.",
+      "details": "$5 admission price for ages 4 and up with pass.",
+      "quote": "$5 admission price for ages 4 and up with pass.",
+      "url": "https://plainfieldlibraries.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Plainfield Public Libraries offer our patrons passes for admission to area museums.",
+          "url": "https://plainfieldlibraries.org/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "*Passes are available at Philip Read Memorial Library",
+          "url": "https://plainfieldlibraries.org/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Vermont Institute of Natural Science (VINS), Quechee, VT",
+          "url": "https://plainfieldlibraries.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "NH Telephone Museum at Philip Read Memorial Library",
+      "limits": "unknown",
+      "restrictions": "Pass available at Philip Read Memorial Library.",
+      "details": "Library passes admit up to 4 people to the museum during regular museum hours for free.",
+      "quote": "Library passes admit up to 4 people to the museum during regular museum hours for free.",
+      "url": "https://plainfieldlibraries.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Plainfield Public Libraries offer our patrons passes for admission to area museums.",
+          "url": "https://plainfieldlibraries.org/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "*Passes are available at Philip Read Memorial Library",
+          "url": "https://plainfieldlibraries.org/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "NH Telephone Museum, Warner, NH",
+          "url": "https://plainfieldlibraries.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Billings Farm and Museum at Meriden Library",
+      "limits": "unknown",
+      "restrictions": "Pass available at Meriden Library.",
+      "details": "Free admission for 4 people, ages 4 and up with pass (Children under 3 receive free admission).",
+      "quote": "Free admission for 4 people, ages 4 and up with pass (Children under 3 receive free admission).",
+      "url": "https://plainfieldlibraries.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Plainfield Public Libraries offer our patrons passes for admission to area museums.",
+          "url": "https://plainfieldlibraries.org/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "*Passes are available at the Meriden Library",
+          "url": "https://plainfieldlibraries.org/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Billings Farm and Museum, Woodstock, VT",
+          "url": "https://plainfieldlibraries.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Vermont Institute of Natural Science at Meriden Library",
+      "limits": "unknown",
+      "restrictions": "Pass available at Meriden Library.",
+      "details": "$10.00 per person admission price for ages 4 and up with the pass.",
+      "quote": "$10.00 per person admission price for ages 4 and up with the pass.",
+      "url": "https://plainfieldlibraries.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Plainfield Public Libraries offer our patrons passes for admission to area museums.",
+          "url": "https://plainfieldlibraries.org/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "*Passes are available at the Meriden Library",
+          "url": "https://plainfieldlibraries.org/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Vermont Institute of Natural Science (VINS), Quechee, VT",
+          "url": "https://plainfieldlibraries.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Anker SoundCore 2 Bluetooth Speaker",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Anker SoundCore 2 Bluetooth Speaker available to borrow.",
+      "quote": "A Library of Things (LOT) is a collection of items that library patrons can check out which expands the definition of traditional library materials.",
+      "url": "https://plainfieldlibraries.org/Library%20of%20Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Anker SoundCore 2 Bluetooth Speaker",
+          "url": "https://plainfieldlibraries.org/Library%20of%20Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Telescope",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Telescope available to borrow.",
+      "quote": "A Library of Things (LOT) is a collection of items that library patrons can check out which expands the definition of traditional library materials.",
+      "url": "https://plainfieldlibraries.org/Library%20of%20Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Telescope",
+          "url": "https://plainfieldlibraries.org/Library%20of%20Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Omron Blood Pressure Monitor",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Omron Blood Pressure Monitor available to borrow.",
+      "quote": "A Library of Things (LOT) is a collection of items that library patrons can check out which expands the definition of traditional library materials.",
+      "url": "https://plainfieldlibraries.org/Library%20of%20Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Omron Blood Pressure Monitor",
+          "url": "https://plainfieldlibraries.org/Library%20of%20Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Kill-A-Watt",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Kill-A-Watt available to borrow.",
+      "quote": "A Library of Things (LOT) is a collection of items that library patrons can check out which expands the definition of traditional library materials.",
+      "url": "https://plainfieldlibraries.org/Library%20of%20Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Kill-A-Watt",
+          "url": "https://plainfieldlibraries.org/Library%20of%20Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Adventure Backpack: Microscope",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Adventure Backpack: Microscope available to borrow.",
+      "quote": "A Library of Things (LOT) is a collection of items that library patrons can check out which expands the definition of traditional library materials.",
+      "url": "https://plainfieldlibraries.org/Library%20of%20Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Adventure Backpack: Microscope",
+          "url": "https://plainfieldlibraries.org/Library%20of%20Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Adventure backpack: baking",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Adventure backpack: baking available to borrow.",
+      "quote": "A Library of Things (LOT) is a collection of items that library patrons can check out which expands the definition of traditional library materials.",
+      "url": "https://plainfieldlibraries.org/Library%20of%20Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Adventure backpack: baking",
+          "url": "https://plainfieldlibraries.org/Library%20of%20Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Adventure backpack: nature",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Adventure backpack: nature available to borrow.",
+      "quote": "A Library of Things (LOT) is a collection of items that library patrons can check out which expands the definition of traditional library materials.",
+      "url": "https://plainfieldlibraries.org/Library%20of%20Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Adventure backpack: nature",
+          "url": "https://plainfieldlibraries.org/Library%20of%20Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Adventure Backpack: Building toys/ QUBIX",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Adventure Backpack: Building toys/ QUBIX available to borrow.",
+      "quote": "A Library of Things (LOT) is a collection of items that library patrons can check out which expands the definition of traditional library materials.",
+      "url": "https://plainfieldlibraries.org/Library%20of%20Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Adventure Backpack: Building toys/ QUBIX",
+          "url": "https://plainfieldlibraries.org/Library%20of%20Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Adventure Backpack: Building toys/ Building blocks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Adventure Backpack: Building toys/ Building blocks available to borrow.",
+      "quote": "A Library of Things (LOT) is a collection of items that library patrons can check out which expands the definition of traditional library materials.",
+      "url": "https://plainfieldlibraries.org/Library%20of%20Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Adventure Backpack: Building toys/ Building blocks",
+          "url": "https://plainfieldlibraries.org/Library%20of%20Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Adventure Backpack: Building toys/ Picasso TILES",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Adventure Backpack: Building toys/ Picasso TILES available to borrow.",
+      "quote": "A Library of Things (LOT) is a collection of items that library patrons can check out which expands the definition of traditional library materials.",
+      "url": "https://plainfieldlibraries.org/Library%20of%20Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Adventure Backpack: Building toys/ Picasso TILES",
+          "url": "https://plainfieldlibraries.org/Library%20of%20Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Adventure Backpacks: Building toys/ Marble run blocks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Adventure Backpacks: Building toys/ Marble run blocks available to borrow.",
+      "quote": "A Library of Things (LOT) is a collection of items that library patrons can check out which expands the definition of traditional library materials.",
+      "url": "https://plainfieldlibraries.org/Library%20of%20Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Adventure Backpacks: Building toys/ Marble run blocks",
+          "url": "https://plainfieldlibraries.org/Library%20of%20Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Toniebox: starter set",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Toniebox: starter set available to borrow.",
+      "quote": "A Library of Things (LOT) is a collection of items that library patrons can check out which expands the definition of traditional library materials.",
+      "url": "https://plainfieldlibraries.org/Library%20of%20Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Toniebox: starter set",
+          "url": "https://plainfieldlibraries.org/Library%20of%20Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://plainfieldlibraries.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://plainfieldlibraries.org/plainfield",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://plainfieldlibraries.org/circulation",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://plainfieldlibraries.org/ill",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://plainfieldlibraries.org/museum-passes",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://plainfieldlibraries.org/Library%20of%20Things",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://plainfieldlibraries.org/research",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://plainfieldlibraries.org/reading",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}

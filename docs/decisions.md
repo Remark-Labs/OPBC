@@ -2624,3 +2624,24 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - MI0095. Eau Claire describes yearly paid membership but its fee card table gives 24 months and no amount. No price or term inferred.
 - MI0098. The Borrow folder led to an excluded target. Kept the seven successful Elk Rapids pages and omitted the denied destination.
 - MI0092 follow-up. Eastpointe’s city department page worked. Resolved the menu filenames under the city library directory. Excluded the printer code, standalone copy and notary rates and general social service links.
+
+### Shard 3 · New Hampshire · Batch 15
+
+- NH0059 · Museum passes are explicitly suspended for the fiscal year. The digital collection sentence names no vendor. Tax-Aide is an appointment service.
+- NH0065 · The town robots endpoint redirected to its homepage. No independent official library site was confirmed for Groveton. Stopped on this host and deferred the record.
+- NH0071 · The Town of Orford identifies the Free Library separately from the Social Library. Its service list contains no sentences establishing offers. Omitted those entries.
+- NH0060 · The robots endpoint timed out twice on reads with an 18-second timeout. No content pages were requested.
+- NH0061 · Mount Washington Observatory was labeled as coming in May without a confirmed year. Excluded it.
+- NH0063 · Children’s Museum appeared in a sponsorship note but not in the current list of admission offers. Kept only the five listed venues. The homepage explicitly ends curbside service.
+- NH0064 · Excluded pass entries where the supplied season ended in 2026. The service page confirms home delivery only as a list label, so omitted it.
+- NH0076 · The Piermont library homepage returned HTTP 403 after an allowed robots check. Stopped on this host and deferred the record.
+- NH0067 · Bath’s catalog includes a notice of suspended electronic access. Kept the town’s general digital media statement without assuming individual subscriptions are currently accessible.
+- NH0072 · Omitted museum listings with only 2026 hours or terms and the Aviation Museum entry that did not specify a benefit beyond paid admission.
+- NH0077 · Pittsburg’s town listing provided location and hours contact information only.
+- NH0079 · Pittsfield confirms digital and technology services without identifying formats in the supporting sentence. Kept both under other.
+- NH0080 · The roster includes one branch and the shared Plainfield site covers Philip Read and Meriden. The museum page gives different VINS prices by pickup location. Preserved each separately.
+- NH0082 · Plaistow explicitly offers reimbursement for two museums despite having no passes for them. Recorded the receipt-based benefit and annual limit.
+- NH0084 · Used Portsmouth’s specific borrower requirements for equipment. The general introduction mentions all cardholders, but the loan terms require an account in good standing and a borrower over 18. Omitted resources marked as free external recommendations.
+- NH0085 · Raymond’s page explicitly offers porch pickup. Omitted the temporary quarantine-related extension of loan periods.
+- NH0087 · The Lego club is an event. The separate sentence offering take-home LEGO loans with a library card supports a borrowing perk.
+- NH0088 · Belmont’s eligibility text says residents over six receive free cards. Its policy allows cards starting at six. The fee at exactly six remains unconfirmed.
