@@ -2536,3 +2536,28 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - IL0049. The Illinois Senate district pass uses a separate application tied to legislative residency. Omitted it from local card benefits. The library lists several digital platforms only in format tables, so recorded general downloads and services with explanatory sentences.
 - IL0051. The services page lists prices for fax, notary and copying without sentences explaining those services. Omitted those entries. Recorded remote printing based on the explicit ePrint instruction.
 - IL0053. The [University of Illinois](https://www.library.illinois.edu/inp/participant_results_wp.php?location=Bluffs+Public+Library) and [Illinois directory](https://publiclibraries.com/state/illinois/) match the location and phone in [Find a Library](https://findalibrary.net/illinois/bluffs/bluffs-public-library/), which explicitly reports no site found. No official site surfaced in name and phone searches.
+
+### Shard 6 · Michigan starting at MI0067
+
+- MI0067. Coloma gives different desk instructions for study space and different hotspot deactivation dates. Retained both sets of source passages and omitted disputed instructions and dates from summaries.
+- MI0068. Colon provides document prices and parking-lot Wi-Fi as labels only. Excluded those and the network credential.
+- MI0069. Columbia Township gives loan periods and prices as standalone entries. Kept the interlibrary loan period as supplementary evidence to its MeLCat sentence. School resources use descriptive names when logos lack text.
+- MI0070. Comstock gives an old seasonal seed library closure with no confirmed reopening. Omitted current seed availability. The $35 full-access option explicitly includes digital collections despite a general resident download note.
+- MI0072. The local Activity Pass link resolves to a statewide page without explicit Coopersville membership. Did not assign it locally. Hotspot eligibility and technology appointment text were truncated, so only complete statements were used.
+- MI0074. Crawford County prints both a dollar sign and “cents” for black-and-white and scanning charges. Preserved the rate rows without normalizing those amounts. The Libby page establishes a tutorial only.
+- MI0077. Kept the explicit Kanopy invitation, room policy, interlibrary loan and energy meter sentences. The remaining service lists have labels only. The literature and film page returned 404.
+- MI0078. The fourth-grade federal pass is independent of library membership. No discount is stated for the Repertory Theater. Omitted those and the label-only fax tariff. The color print rate mixes dollars and cents, so no converted price was assigned.
+- MI0080. The detailed DVD policy distinguishes paid entertainment rentals from free educational titles. Used that distinction. Excluded unrelated external resources, embedded previews, and authentication instructions.
+- MI0081. Delton describes one Ford Museum pass per month for the library, without specifying an individual monthly allowance. The MeLCat text ends mid-sentence.
+- MI0083. Detroit lists both 60 and 90 days for laptop loans. Saved both and left the term unknown. The desktop guest fee has a COVID emergency exception. Faxing is explicitly unavailable. Excluded bare database descriptions without a sentence establishing a benefit.
+- MI0084. Dexter’s Special Collections inventory supplements the homepage sentence. The inventory alone was not used to infer additional loans. The circulation page supplies renewal terms and a loan schedule.
+- MI0088. The directory and public listings match Dowling Public Library in Hastings. The TLS connection closed during the robots check. Deferred without assigning an outage status.
+- MI0085. Dickinson County specifies a first-90-day restriction on MeLCat and a distance test for Books by Mail. Kept the full eligibility passages. Recorded the standing reading incentives separately from events.
+- MI0087. Dowagiac lists $5 for a nonresident card without a term. The digital page contains navigation only. Online registration describes downloadable materials and holds.
+- MI0091. White Cloud’s account link resolved to a public catalog activity page. The Lakeland link redirected to a robots-excluded host. No content was read there. The OverDrive redirect did not yield a readable page. Generic statewide and vendor pages did not document local eligibility.
+- MI0092. The WorldCat city URL redirected to a 404. The Suburban Library Cooperative lists a separate municipal department path at the matching Oak Avenue address.
+- MI0093. The zoo pass appears as a label without admission terms or a supporting sentence. The school ID registration and educator benefits have separate text.
+- MI0094. Eaton Rapids’ FAQ references another library’s printer. Used the local technology page for document services and excluded a third-party enrollment code.
+- MI0095. Eau Claire describes yearly paid membership but its fee card table gives 24 months and no amount. No price or term inferred.
+- MI0098. The Borrow folder led to an excluded target. Kept the seven successful Elk Rapids pages and omitted the denied destination.
+- MI0092 follow-up. Eastpointe’s city department page worked. Resolved the menu filenames under the city library directory. Excluded the printer code, standalone copy and notary rates and general social service links.
