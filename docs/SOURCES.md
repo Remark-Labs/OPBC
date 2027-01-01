@@ -1,0 +1,32 @@
+# Library roster
+
+Downloaded **2027-01-01 UTC** from the Institute of Museum and Library Services
+[Public Libraries Survey](https://www.imls.gov/research-evaluation/surveys/public-libraries-survey-pls).
+**FY 2024** was the latest posted survey. The [CSV archive](https://www.imls.gov/sites/default/files/2026-06/pls_fy2024_csv.zip)
+contains the public-use administrative entity file `CSV/PLS_FY24_AE_pud24i.csv`
+(Windows-1252). We use that file alone. See the archive README and
+[IMLS data documentation](https://www.imls.gov/sites/default/files/2026-06/PublicLibrariesSurvey_FiscalYear2024_DataDocumentationandUsersGuide.pdf)
+for counts, imputation and definitions.
+
+| Output | Survey field | Meaning |
+| --- | --- | --- |
+| id | FSCSKEY | IMLS system identifier, retained as text |
+| name | LIBNAME | Survey name |
+| state, city, county | STABR, CITY, CNTY | Physical location of the administrative entity |
+| website | unavailable | null for all 9,249 records |
+| population_served | POPU_LSA | Legal service area population, including survey imputations |
+| branches | BRANLIB | Branches only, excluding central libraries and bookmobiles |
+
+Negative survey codes become JSON null (40 populations, 5 branch counts).
+Zero remains zero. Source SHA-256 is
+`73910b723f23d5ab6a45d472195621d5733a26c79e089494ae1e45f908bbbb8c`.
+
+To reproduce the roster and assignments from the repository root:
+
+```sh
+curl -fLSs https://www.imls.gov/sites/default/files/2026-06/pls_fy2024_csv.zip -o /tmp/pls_fy2024_csv.zip
+python3 scripts/build.py /tmp/pls_fy2024_csv.zip
+python3 scripts/validate.py
+```
+
+If the checksum changes, review the new release before replacing any data.

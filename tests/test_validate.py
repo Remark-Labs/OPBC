@@ -1,0 +1,46 @@
+import gzip
+import tempfile
+import unittest
+from pathlib import Path
+
+from scripts.validate import CARD, check_record
+
+
+class RecordTests(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.folder = Path(tmp.name)
+        source = dict(url="https://library.example/perks", date_read="2026-01-31")
+        quote = "Borrow a drill for seven days."
+        (self.folder / "things.txt.gz").write_bytes(gzip.compress(quote.encode()))
+        self.perk = dict(type="library_of_things", name="Drill", details="Tool loan",
+                         limits="Seven days", restrictions="unknown", quote=quote, **source)
+        self.record = dict(status="done", card=dict.fromkeys(CARD, "unknown"),
+                           perks=[self.perk], pages_read=[dict(snapshot="things.txt.gz", **source)])
+
+    def test_valid(self):
+        check_record(self.record, self.folder)
+        self.record.update(status="nothing_found", perks=[])
+        check_record(self.record, self.folder)
+        self.record.update(status="no_website", pages_read=[])
+        check_record(self.record, self.folder)
+
+    def test_bad_perk(self):
+        for field, value in [("type", "tools"), ("url", ""), ("url", "not a link"),
+                             ("quote", " "), ("quote", "Invented."), ("limits", None),
+                             ("date_read", "2026-02-30")]:
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                check_record({**self.record, "perks": [{**self.perk, field: value}]}, self.folder)
+
+    def test_bad_record(self):
+        for change in [dict(status="pending"), dict(card={}), dict(pages_read=[]),
+                       dict(perks=[]), dict(extra=True),
+                       dict(card={**self.record["card"], "residents": "yes"})]:
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                check_record({**self.record, **change}, self.folder)
+
+    def test_missing_snapshot(self):
+        self.record["pages_read"][0]["snapshot"] = None
+        with self.assertRaises(ValueError):
+            check_record(self.record, self.folder)
