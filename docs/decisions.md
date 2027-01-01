@@ -1,5 +1,34 @@
 # Decisions
 
+## 2027-01-01 · Minnesota from Rushford through Harmony
+
+- Continued shard 4 in reverse roster order for MN0091 through MN0076.
+  Matched local hosts to the [SELCO member directory](https://www.selco.info/find-a-library/).
+  All 16 systems had substantive local reads. SELCO lists Pine Island
+  under its city name and the local card page identifies Van Horn.
+- [Rochester](https://www.rplmn.org/borrow/apply-for-a-library-card/)
+  lists visitor cards at $6 for 28 days without Libby e-book checkout.
+  Kept instant digital eligibility separate from photo ID verification
+  for physical materials. Used the dated October 2026 two-renewal update
+  over the older one-renewal instructions. Omitted Kanopy because its
+  service page describes a 2026 pilot with 2027 still under review.
+  The seed library is seasonal and closed on the reading date.
+- [Red Wing](https://redwing.lib.mn.us/1207/Digital-Resources) requires
+  a purchased card for Kanopy users outside Goodhue County even though
+  its free card eligibility is broader. Kept that limit on both Kanopy
+  entries. The park pass excludes parking and camping costs.
+- Kept [Lake City’s fee table](https://lakecity.lib.mn.us/about/fees-services/)
+  in the snapshot. The card prices lack a supporting sentence, so the
+  card fields remain unknown. Omitted Hokah’s A–Z item labels and
+  Rochester’s equipment headings without offer sentences. Paired
+  Preston’s collection description and Owatonna’s card benefits with
+  their specific listing entries. Used only the statewide collection
+  description from Rushford’s older Ebooks MN pilot notice.
+- Corrected a duplicate Rochester citation on Rushford’s partner entry
+  during validation. Rechecked the app citations on the primary loans.
+  Verified 601 excerpts across 84 snapshots and checked the cached rules
+  for all 119 page entries.
+
 ## 2027-01-01 · Access and partner review through #187
 
 - Added 57 benefits for 22 systems in Illinois, Massachusetts, Michigan,
