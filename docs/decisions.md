@@ -1,5 +1,27 @@
 # Decisions
 
+## 2027-01-01 · Pennsylvania statewide and regional benefits
+
+- The [State Library](https://www.pa.gov/agencies/statelibrary/programs-and-services/statewide-library-card-program)
+  limits reciprocal borrowing to eligible municipalities. A free POWER
+  Library e-card is also available to residents outside that program.
+  Kept the statewide Libby collection separate from
+  [Juniata’s district collection](https://www.juniatalibrary.org/programs-services/ebooks-main).
+  The latter has both an address policy and a live-or-learn rule.
+- Used the [POWER Library catalog](https://powerlibrary.org/e-resources/?ID=PL7321)
+  for current statewide subscriptions. Omitted Contemporary Authors,
+  marked unavailable there, even though a local guide lists it.
+  Used only complete supporting sentences. Six detail pages returned
+  no readable content. Limited Allegheny County findings to its eLibrary.
+- [Pennsylvania DCNR](https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks)
+  confirms free state park entry. Searches for library loans of entry
+  or parking passes and a review of state park and library offerings
+  yielded no qualifying program. One museum pass page excluded the
+  crawler. Recorded park passes as `not_found`, leaving open the
+  possibility of a regional program.
+- Checked 86 excerpts for 39 benefits against six saved texts and
+  verified the robots rules for all eight content pages.
+
 ## 2027-01-01 · Local coverage after #181 and #183
 
 - Reviewed NY0113, NY0114, NY0116, NY0123 and NY0128 from #181.

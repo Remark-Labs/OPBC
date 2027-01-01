@@ -1,0 +1,831 @@
+{
+  "coverage": {
+    "databases": "documented",
+    "park_passes": "not_found",
+    "shared_ebooks": "documented",
+    "reciprocal_cards": "documented"
+  },
+  "perks": [
+    {
+      "topic": "reciprocal_cards",
+      "type": "borrowing_holds_and_fines",
+      "name": "Access Pennsylvania Statewide Library Card Program",
+      "scope": "Participating Pennsylvania public libraries.",
+      "details": "Apply in person for a free card at another participating library. Bring the home library card and other identification.",
+      "limits": "Borrowing privileges depend on registering with the other library.",
+      "restrictions": "Residents of Pennsylvania municipalities supporting a state-aided library for their residents.",
+      "quote": "The Statewide Library Card Program increases the availability of library materials for Pennsylvanians by allowing eligible residents to register for a free library card in person at any participating public library.The program is designed so that you can use the library that is most convenient to you, be it one near your workplace, your family, or while you travel in the commonwealth.",
+      "url": "https://www.pa.gov/agencies/statelibrary/programs-and-services/statewide-library-card-program",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "If your library participates in the Statewide Library Card Program, and you live in an eligible service area, an Access Pennsylvania logo should be displayed on the library card. After you have a library card at the library in your home area, you can use the card, along with other identification, to apply for a library card with borrowing privileges at other Access Pennsylvania libraries.",
+          "url": "https://www.pa.gov/agencies/statelibrary/programs-and-services/statewide-library-card-program",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "To be eligible to participate, Pennsylvania residents must live in a municipality that supports a state-aided public library for its residents (as outlined in the Pennsylvania Public Library Code).",
+          "url": "https://www.pa.gov/agencies/statelibrary/programs-and-services/statewide-library-card-program",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "POWER Library E-Card",
+      "scope": "Pennsylvania statewide.",
+      "details": "Residents outside the Statewide Library Card Program can register for free access to state-funded electronic resources.",
+      "limits": "This card does not provide Statewide Library Card Program benefits.",
+      "restrictions": "Pennsylvania residents ineligible for statewide borrowing can apply.",
+      "quote": "Pennsylvania residents who are not eligible to participate in the Statewide Library Card Program may register for a free POWER Library E-Card to use state-funded POWER Library e-resources. Or, they may investigate whether a nearby library offers a non-resident library card option for free or purchase. Note that these types of cards do not offer Statewide Library Card Program benefits.",
+      "url": "https://www.pa.gov/agencies/statelibrary/programs-and-services/statewide-library-card-program",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "databases",
+      "type": "other",
+      "name": "Chat with a Librarian",
+      "scope": "Pennsylvania statewide.",
+      "details": "Ask a librarian by live chat, text or email.",
+      "limits": "Live chat is available 24/7.",
+      "restrictions": "unknown",
+      "quote": "Chat with a librarian is Pennsylvania’s statewide, live chat reference service, available 24/7. Chat has three components to help you when you need it, where you need it, and how you need it: Chat with a Librarian, Text a Librarian, or Email a Librarian.",
+      "url": "https://powerlibrary.org/about/faqs/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "All residents of Pennsylvania can ask a librarian a question or search for a title, read an article, look through photos and documents, or find information that may not appear anywhere else on the web.",
+          "url": "https://powerlibrary.org/about/faqs/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "PA Photos and Documents",
+      "scope": "Pennsylvania statewide.",
+      "details": "Search digitized Pennsylvania collections for free.",
+      "limits": "unknown",
+      "restrictions": "No library card or authentication needed.",
+      "quote": "PA Photos and Documents enables Pennsylvanians to search and browse the content digitized by libraries and other organizations across Pennsylvania. Digitizing aging and rare historical materials is important to preserving our collective history and traditions and to making them broadly available for research and study.",
+      "url": "https://powerlibrary.org/about/faqs/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Access to PA Photos and Documents is available for free, without the need for a library card or other form of authentication, and is available at:\nhttps://powerlibrary.org/collections/",
+          "url": "https://powerlibrary.org/about/faqs/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Auto Repair Source",
+      "scope": "Pennsylvania statewide.",
+      "details": "Look up service and repair information for domestic and imported vehicles.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "Auto Repair Source\nMoney-Saving Auto Service and Repair Information – Discover the most accurate, authoritative and up-to-date service and repair information for thousands of domestic and imported vehicles.",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Small Engine Repair Source",
+      "scope": "Pennsylvania statewide.",
+      "details": "Find maintenance help and instructions for engine and transmission repairs.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "Small Engine Repair Source\nCovering All Types of Maintenance and Repairs – Small Engine Repair Source offers assistance in providing routine maintenance (tune-ups, brake service) as well as extensive repairs (engine and transmission disassembly).",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Gale Academic OneFile Select",
+      "scope": "Pennsylvania statewide.",
+      "details": "Research topics using journal, newspaper and magazine articles.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "Academic OneFile Select (GALE)\nGale Academic OneFile provides access to millions of articles from scholarly journals, magazines, newspapers, and other authoritative sources across a wide range of subjects.",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "newspapers_and_magazines",
+      "name": "AP Newsroom",
+      "scope": "Pennsylvania statewide.",
+      "details": "Consult Associated Press stories, photographs, graphics and audio.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "AP Newsroom\nAP Newsroom provides access to news stories, photographs, graphics, and audio content produced by the Associated Press (AP), one of the world’s leading news organizations.",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "BookFlix",
+      "scope": "Pennsylvania statewide.",
+      "details": "Use an interactive reading collection for young readers, particularly prekindergarten through third grade.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "BookFLIX\nStories That Bring Reading to Life – BookFLIX is an interactive digital reading resource designed for young readers, particularly children in prekindergarten through third grade.",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "POWER Library E-Book Collection",
+      "scope": "Pennsylvania statewide.",
+      "details": "Search across EBSCO, Gale, OverDrive/Libby and ProQuest e-books in one place.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "E-Book Collection\nSearch the POWER Library e-book and audiobook collections in one place! This e-resource searches the e-books available in EBSCO E-Books, GALE E-Books, OverDrive/Libby, and ProQuest E-Book Central.",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "newspapers_and_magazines",
+      "name": "EBONY Magazine Archive",
+      "scope": "Pennsylvania statewide.",
+      "details": "Read coverage of civil rights, education and entrepreneurship in the 1945–2014 archive.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "EBONY Magazine Archive: 1945-2014\nThis magazine covers civil rights, education, entrepreneurship and other social topics with an African-American focus.",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Elementary",
+      "scope": "Pennsylvania statewide.",
+      "details": "Find reference materials for kindergarten through grade five.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "Elementary (GALE In Context)\nElementary students in kindergarten through grade five will find age-appropriate content covering a broad range of educational topics such as animals, arts, geography, health, literature, people, social studies, technology, etc.",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Middle School",
+      "scope": "Pennsylvania statewide.",
+      "details": "Research history, geography, literature, science and social issues.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "Middle School (GALE In Context)\nDiscover reliable and trusted information on a variety of topics to support middle school student research for government, U.S and world history, geography, literature, sciences, and social issues.",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "SIRS Discoverer",
+      "scope": "Pennsylvania statewide.",
+      "details": "Research topics including health, language arts, mathematics and social studies.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "SIRS Discoverer\nThis database provides coverage in areas including history, health, language arts, math, science, social studies, and technology.",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "newspapers_and_magazines",
+      "name": "Time Magazine Archive",
+      "scope": "Pennsylvania statewide.",
+      "details": "Read cover-to-cover issues from March 1923 through December 2000.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "Time Magazine Archive 1923-2000\nThis archive presents an extensive collection of the prominent weekly news magazine dating back to its first issue in March 1923 through December 2000, presented in a comprehensive cover-to-cover format.",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "newspapers_and_magazines",
+      "name": "U.S. News & World Report Magazine Archive",
+      "scope": "Pennsylvania statewide.",
+      "details": "Read the 1926–1984 archive covering politics, business and current events.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "U.S. News & World Report Magazine Archive: 1926-1984\nThis magazine features a broad variety of topics in current events, politics and business, and is well known for its ranked lists of businesses and institutions.",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Pennsylvania Job Resources",
+      "scope": "Pennsylvania statewide.",
+      "details": "Find resources for Pennsylvania job seekers and employers.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "Pennsylvania Job Resources\nDiscover job resources for Pennsylvania job seekers and employers.",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Black Freedom Struggle in the United States",
+      "scope": "Pennsylvania statewide.",
+      "details": "Explore primary sources on African American history.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "Black Freedom Struggle in the United States: A Selection of Primary Sources\nThe Black Freedom Struggle resource is provided complimentary by ProQuest. It features select primary source documents related to critical people and events in African American history.",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "Gale E-Books",
+      "scope": "Pennsylvania statewide.",
+      "details": "Explore encyclopedias and reference books in the combined e-book collection.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "Gale E-Books (E-Books for this E-Resource are now found in the E-Book Collection)\nExplore encyclopedias and specialized reference sources on a variety of topics from history, government, environment, math, and more!",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Introduction to U.S. History: Slavery in America",
+      "scope": "Pennsylvania statewide.",
+      "details": "Research slavery and its impact on American society and culture.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "Introduction to U.S. History: Slavery in America\nThis resource provides a significant account of the issue of slavery and its impact on American society and culture.",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Introduction to U.S. History: The Civil War",
+      "scope": "Pennsylvania statewide.",
+      "details": "Explore documentation of the Civil War and the end of slavery.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "Introduction to U.S. History: The Civil War\nThis resource documents the war that transformed America, ended slavery, and unified the nation around the principles of freedom.",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "scope": "Pennsylvania statewide.",
+      "details": "Download e-books and audiobooks for free through OverDrive.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "OverDrive\nAll Pennsylvanians now have FREE access to downloadable e-books and audiobooks through OverDrive/Libby. You can enjoy titles on your smartphone, tablet, e-reader, PC, or Mac.",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Libby, by OverDrive\nLibby, by OverDrive, include titles that are available with either your local public library card, or an E-Card issued by POWER Library.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "ProQuest E-Book Central",
+      "scope": "Pennsylvania statewide.",
+      "details": "Read 112 titles on diversity, equity and inclusion within the combined e-book collection.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "ProQuest E-Book Central (E-Books for this E-Resource are now found in the E-Book Collection)\nThis resource includes 112 titles on diversity, equity, and inclusion, and cover subjects such as business, education, fine arts, history, political science, social science, juvenile literature, and sports and recreation.",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "GreenFILE",
+      "scope": "Pennsylvania statewide.",
+      "details": "Research connections between the environment and agriculture, education, law, health and technology.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "GreenFILE\nThis comprehensive e-resource draws on the connections between the environment and a variety of disciplines such as agriculture, education, law, health and technology.",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "Science Reference E-Book Collection",
+      "scope": "Pennsylvania statewide.",
+      "details": "Explore more than 230 full-text science e-books.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "Science Reference E-Book Collection\nExplore science from over 230 full-text E-Books!",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Science Reference Source",
+      "scope": "Pennsylvania statewide.",
+      "details": "Research science using full-text encyclopedias, periodicals and reference books.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "Science Reference Source\nPerform research from hundreds of full text science encyclopedias, reference books, periodicals, and other reliable sources.",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Britannica School PreK – 5th",
+      "scope": "Pennsylvania statewide.",
+      "details": "Explore encyclopedia articles, images, videos and magazine articles for young readers.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "Britannica School PreK – 5th\nThis comprehensive resource is for younger learners pre-K to grade 5. It includes encyclopedia articles, images, videos, and magazine articles.",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "online_learning_and_tutoring",
+      "name": "KidSpeak Languages by Transparent Language",
+      "scope": "Pennsylvania statewide.",
+      "details": "Young learners can study Chinese, English, French, German, Italian and Spanish.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "KidSpeak Languages by Transparent Language\nLearn Chinese, English, French, German, Italian, and Spanish, with this easy-to-use language-learning program for young learners.",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "EBSCO E-Books",
+      "scope": "Pennsylvania statewide.",
+      "details": "Read from more than 16,000 e-books in the combined collection.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "EBSCO E-Books (E-Books for this E-Resource are now found in the E-Book Collection)\nSelect from over 16,000 e-books from the world’s leading publishers across all major subject areas.",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Access PA Catalog",
+      "scope": "Pennsylvania statewide.",
+      "details": "Search the combined holdings of over 800 Pennsylvania libraries.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "Books, movies and more in a PA library (Access PA Catalog)\nSearch a single catalog reflecting the holdings of over 800 Pennsylvania libraries and their combined collections of over 35 million books, audio materials, reference materials, movies, and much more.",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "cloudLibrary",
+      "scope": "Pennsylvania statewide.",
+      "details": "Browse nearly 750 audiobooks across genres.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "CloudLibrary\nYour next great listen starts here! Browse nearly 750 audiobooks spanning every mood and genre—from unforgettable classics and edge-of-your-seat thrillers to inspiring biographies, sweeping romances, fantasy adventures, westerns, and beyond.",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "MyHeritage Library Edition",
+      "scope": "Pennsylvania statewide.",
+      "details": "Search family history records, historical photos and public documents.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "MyHeritage Library Edition\nThis multilingual family history research database includes billions of historical documents from 48 countries, millions of historical photos, public records, indexes, and additional resources that span the past five centuries.",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "LISTA",
+      "scope": "Pennsylvania statewide.",
+      "details": "Search an index of library science and technology journals, books, reports and proceedings.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "LISTA\nThis e-resource indexes more than 700 journals in library science & technology plus books, research reports and proceedings. Coverage extends back as far as the mid-1960’s.",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "online_learning_and_tutoring",
+      "name": "PA Online Learning",
+      "scope": "Pennsylvania statewide.",
+      "details": "Take free tutorials on software, social media and library resources.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "PA Online Learning\nPA Online Learning is a FREE growing collection of tutorials on how to use software, social media, and library resources, such as POWER Library!",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Teacher Reference Center",
+      "scope": "Pennsylvania statewide.",
+      "details": "Search journal indexes and abstracts for educators.",
+      "limits": "unknown",
+      "restrictions": "Pennsylvanians can access the collection with a local library card or e-card.",
+      "quote": "Teacher Reference Center\nThis e-resource for teachers provides indexing and abstracts for 280 peer-reviewed journals.",
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Commonwealth Libraries has purchased subscriptions to these resources to provide Pennsylvanians with easy access to what they want to know when they want to know it. As a Pennsylvanian, you enjoy 24/7 access simply by using your local library card or registering for an e-card.",
+          "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Ancestry",
+      "scope": "Allegheny County eLibrary.",
+      "details": "Research genealogy and local history.",
+      "limits": "In-library use only.",
+      "restrictions": "unknown",
+      "quote": "Ancestry\nA comprehensive source of information for genealogical and local history research. This resource is available for In-library use only.",
+      "url": "https://elibrarycals.org/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Welcome to Allegheny County’s eLibrary! Browse and borrow thousands of items from the digital collections or search databases for current and reliable research information. All available for FREE with your library card!",
+          "url": "https://elibrarycals.org/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "AP Images",
+      "scope": "Allegheny County eLibrary.",
+      "details": "Search current and historical photographs and graphics by date, place and subject.",
+      "limits": "unknown",
+      "restrictions": "Library card needed.",
+      "quote": "AP Images\nMore than 500,000 current and historical photographs and graphics searchable by date, place and subject. More than 800 photographs added daily. Library card needed.",
+      "url": "https://elibrarycals.org/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Welcome to Allegheny County’s eLibrary! Browse and borrow thousands of items from the digital collections or search databases for current and reliable research information. All available for FREE with your library card!",
+          "url": "https://elibrarycals.org/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "scope": "Juniata County Library in the Central Pennsylvania District with Mifflin, Centre and Clearfield counties.",
+      "details": "Borrow e-books and audiobooks. The district shares its e-book collection.",
+      "limits": "An Access PA sticker alone does not qualify. Cards with out-of-district addresses are excluded under the address policy.",
+      "restrictions": "Library card and PIN. The FAQ limits access to patrons who live or learn in Juniata, Mifflin, Centre or Clearfield County.",
+      "quote": "Libby by OverDrive is a free service offered by your library that lets you borrow digital content (like ebooks and audiobooks) anytime, anywhere. Every Libby collection is slightly different because each library picks the digital content they want for their users. We are part of the Central Pennsylvania District, which shares eBooks with libraries in Mifflin, Centre, and Clearfield counties.",
+      "url": "https://www.juniatalibrary.org/programs-services/ebooks-main",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To further secure patron accounts, logging into Libby will require the library card PIN starting on Thursday, October 15th.",
+          "url": "https://www.juniatalibrary.org/programs-services/ebooks-main",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Library cards with an address outside of our district (Juniata/Mifflin/Centre/Clearfield counties) will not be able to access Libby.",
+          "url": "https://www.juniatalibrary.org/programs-services/ebooks-main",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "A. Yes. Libby is only available to patrons who live or learn in Juniata/Clearfield/Mifflin/Centre Counties.",
+          "url": "https://www.juniatalibrary.org/programs-services/ebooks-main",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "A. Having the Access PA statewide library card sticker on your card does mean that you can get a library card here at the Juniata County Library. However, the guidelines provided by the state Office of Commonwealth Libraries note that libraries are not required to offer their electronic resources to those outside of their service area. Due to the high cost of these items, electronic resources are only available to those in our district.",
+          "url": "https://www.juniatalibrary.org/programs-services/ebooks-main",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "scope": "Juniata County Library in the Central Pennsylvania District with Mifflin, Centre and Clearfield counties.",
+      "details": "Read thousands of free magazines alongside e-books and audiobooks.",
+      "limits": "An Access PA sticker alone does not qualify. Cards with out-of-district addresses are excluded under the address policy.",
+      "restrictions": "Library card and PIN. The FAQ limits access to patrons who live or learn in Juniata, Mifflin, Centre or Clearfield County.",
+      "quote": "Our Libby subscription now gives you access to thousands of free magazines! You can find magazines like The New Yorker, National Geographic, Good Housekeeping, and many more all accessed through the Libby app right alongside the eBooks and eAudiobooks you already love.",
+      "url": "https://www.juniatalibrary.org/programs-services/ebooks-main",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To further secure patron accounts, logging into Libby will require the library card PIN starting on Thursday, October 15th.",
+          "url": "https://www.juniatalibrary.org/programs-services/ebooks-main",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Library cards with an address outside of our district (Juniata/Mifflin/Centre/Clearfield counties) will not be able to access Libby.",
+          "url": "https://www.juniatalibrary.org/programs-services/ebooks-main",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "A. Yes. Libby is only available to patrons who live or learn in Juniata/Clearfield/Mifflin/Centre Counties.",
+          "url": "https://www.juniatalibrary.org/programs-services/ebooks-main",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "A. Having the Access PA statewide library card sticker on your card does mean that you can get a library card here at the Juniata County Library. However, the guidelines provided by the state Office of Commonwealth Libraries note that libraries are not required to offer their electronic resources to those outside of their service area. Due to the high cost of these items, electronic resources are only available to those in our district.",
+          "url": "https://www.juniatalibrary.org/programs-services/ebooks-main",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Libby by OverDrive is a free service offered by your library that lets you borrow digital content (like ebooks and audiobooks) anytime, anywhere. Every Libby collection is slightly different because each library picks the digital content they want for their users. We are part of the Central Pennsylvania District, which shares eBooks with libraries in Mifflin, Centre, and Clearfield counties.",
+          "url": "https://www.juniatalibrary.org/programs-services/ebooks-main",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.pa.gov/agencies/statelibrary/programs-and-services/statewide-library-card-program",
+      "date_read": "2027-01-01",
+      "snapshot": "pa-card.txt.gz"
+    },
+    {
+      "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks",
+      "date_read": "2027-01-01",
+      "snapshot": "pa-park.txt.gz"
+    },
+    {
+      "url": "https://powerlibrary.org/about/faqs/",
+      "date_read": "2027-01-01",
+      "snapshot": "pa-power.txt.gz"
+    },
+    {
+      "url": "https://librarians.powerlibrary.org/eresources",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.pennlib.org/power-library/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://powerlibrary.org/e-resources/?ID=PL7321",
+      "date_read": "2027-01-01",
+      "snapshot": "pa-list.txt.gz"
+    },
+    {
+      "url": "https://elibrarycals.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "pa-cals.txt.gz"
+    },
+    {
+      "url": "https://www.juniatalibrary.org/programs-services/ebooks-main",
+      "date_read": "2027-01-01",
+      "snapshot": "pa-juniata.txt.gz"
+    }
+  ]
+}
