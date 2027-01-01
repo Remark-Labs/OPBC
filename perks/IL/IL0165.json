@@ -1,0 +1,596 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "in_person_services",
+      "name": "Notary",
+      "details": "Get documents notarized at no charge.",
+      "limits": "Availability varies by hour.",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/services",
+      "date_read": "2027-01-01",
+      "quote": "The library has a number of legal notaries. This service is provided free of charge. Please note that a notary is not available certain hours."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse HelpNow",
+      "details": "Get online academic support and live tutoring.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Brainfuse HelpNow offers a comprehensive suite of online academic services designed to support many learning needs and styles. Providing live tutoring in our online classroom, the ability to upload assignments for review, and many more tools to help you master your classes."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "EBSCO Explora",
+      "details": "Search reference material across school subjects.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Search Explora for reliable information on a variety of topics: art, music, literature, history, social studies, world cultures and languages, science, technology, health, and more! Log in with your entire 14 digit Ella Johnson Library barcode."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Gale Presents: Peterson’S Test Prep",
+      "details": "Practice for standardized assessments including the SAT and ACT.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Prepare for standardized tests with Gale Presents: Peterson’s Test Prep. This valuable resource includes full-length practice tests for GED, SAT, ACT, AP, PSAT, GRE, LSAT, MCAT, TOEFL, U.S. citizenship, and more. It offers information on undergraduate and graduate programs and tuition and scholarship assistance, as well as a resume builder and interviewing advice. Whether you’re a student planning for college or a professional embarking on a new career path, Gale Presents: Peterson’s Test Prep can help you along the way."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList K-8 Plus",
+      "details": "Find similar books and authors for children.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "A NoveList just for kids! Use this resource to find another author like your favorite! Have you read the last book in a series and are looking for a similar series? NoveList Plus read-alikes are the perfect solution. With recommendations for fiction, nonfiction, and even audiobooks consider NoveList your one-stop guide to great reading!"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Scholastic Teachables",
+      "details": "Find lesson plans, printable worksheets and learning games.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Scholastic Teachables offers worksheets, lesson plans, learning games, and more! Find printable activities for any subject: math, science, reading comprehension, STEM, writing, and beyond. Download printable lesson plans, reading passages, games and puzzles, clip art, bulletin board ideas, and skills sheets for kids in any grade."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Transparent Language Online",
+      "details": "Study with more than 100 online language courses.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Transparent Language Online offers unlimited access to more than 100 online language courses, packed with pronunciation, speech, grammar, writing and vocabulary-building lessons. Patrons have the ability to write or speak their answers, practice pronunciation by slowing down the on-screen examples, and converse with native speakers though interactive videos. Patrons can learn on their own time, at their own pace in the library, in the comfort of their own home, or on the go with the Transparent Language app."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "TumbleBookLibrary",
+      "details": "Read children’s ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Check out Tumblebooks, an online ebook library just for kids!"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "World Book",
+      "details": "Access coursework and educational materials.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "World Book Online allows students the chance to access coursework and other educational materials anytime, anywhere. With three different levels: kids, student, and advanced, World Book offers age appropriate information and facts. The timelines resource offers in depth history information on countries, people, and more! Log in with your 14-digit library card number."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "details": "Use the worldwide edition of Ancestry.",
+      "limits": "unknown",
+      "restrictions": "In-library use only.",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "This is the worldwide edition of Ancestry.com (in library use only)."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Chicago Community Coverage Newspapers",
+      "details": "Read current and archived Chicago-area newspapers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Explore current and archived issues of newspapers including the Northwest Herald, Elgin Courier, Chicago Sun-Times, and more with full-color newspaper pages, full-text articles and content only published online!"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Creativebug",
+      "details": "Take video classes on arts and crafts.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Creativebug is the number one inspirational resource for DIY, crafters and makers. Creativebug.com has more than 1,000 award-winning art & craft video classes taught by recognized design experts and artists. You’ll find projects for every occasion. Enjoy unlimited access to instructional videos and nourish your creative soul. Log in with your library card number and PIN."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "EBSCO Small Business Reference Center",
+      "details": "Search full-text business reference books and magazines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Small Business Reference Center contains hundreds of full-text reference books and full-text magazines. This database provides the everyday user with the necessary tools and detailed “how-to” instructions to independently address a wide range of small business topics including buying/selling a business, managing employees, writing a business plan, understanding legal information, marketing a business, and much more! Log in with your entire 14 digit Ella Johnson Library barcode."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "HeritageHub",
+      "details": "Research family history and obituaries.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Explore genealogical records from 1824 – today, including hard-to-find obituary content from the mid 1900’s, coverage from all 50 states, and original obituary images from historical newspapers. Access is available 24/7."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Illinois Legal Aid Online",
+      "details": "Explore Illinois law and free legal forms.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Learn about Illinois law and take action with free legal forms, referrals and clear information on issues dealing with family, housing, debt, work, and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "The Biography Reference eBook Collection",
+      "details": "Consult biographies of well-known people.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "A companion to the Biography Reference Source database, this encompasses a rich selection of biographic titles, covering popular and important figures in business, film, history, music, politics, sports and more."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Book Collection: Nonfiction",
+      "details": "Read nonfiction on core subjects and careers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Designed for public libraries, thousands of books cover core subject areas as well as information on careers, health, sports, adventure, technology, life skills and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business Source Elite",
+      "details": "Search full-text business journals.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "This database provides full-text coverage of top business, management and economics journals and periodicals. These valuable publications cover topics such as accounting, banking, finance, international business, marketing, sales and more."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "EBSCO eBooks Business Subscription Collection",
+      "details": "Access business ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Equip students and faculty with access to thousands of e-books dedicated to the study of business."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "EBSCO eBooks Cricket Media Subscription Collection",
+      "details": "Access reading materials for pre-K through eighth grade.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Build strong literacy skills in students from pre-K to 8th grade by offering digital access to award-winning, short-form fiction and nonfiction titles."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "EBSCO eBooks High School Subscription Collection",
+      "details": "Access ebooks for high school students and educators.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Give students, educators, and administrators on-the-go access to popular e-books. This robust collection includes a selection of classic literary works, important historical documents, and general reference materials."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "EBSCO eBooks K-5 Subscription Collection",
+      "details": "Read elementary school ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "This e-book collection supports a quality learning experience for K-5 students across all subject areas taught in elementary and middle schools."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "EBSCO eBooks 6-8 Subscription Collection",
+      "details": "Read middle school ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "This e-book collection supports a quality learning experience for 6-8 students across all subject areas taught in elementary and middle schools."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ethnic Diversity Source",
+      "details": "Research cultures and traditions.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "This full-text database is a dedicated resource covering the culture, traditions, social treatment and lived experiences of di􀆯erent ethnic groups in America."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "EBSCO eBooks Diversity & Ethnic Studies Subscription Collection",
+      "details": "Explore ebooks on diversity and ethnic studies.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "This groundbreaking collection includes over 6,000 high-quality e-books on the topic of diversity, equity, and inclusion."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "History Reference Source",
+      "details": "Research US and world history.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Covering topics in U.S. and world history from the earliest civilizations through the 21st century, this database contains full-text journals, magazines, reference books and thousands of primary source documents."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "History Reference eBook Subscription",
+      "details": "Consult historical reference ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "A companion to the History Reference Source database, this contains a rich selection of historical titles, covering global topics from the ancient world through today."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Hobbies & Crafts Source",
+      "details": "Research art, hobbies, games and crafts.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Subject areas include arts & crafts; games & electronics; models; needlework; outdoors & nature; and scrapbooking & paper craft."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Computer Skills Center",
+      "details": "Learn computer and internet skills.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Help patrons and students learn the fundamentals of computers, the internet and popular software applications a user-friendly e-learning platform that contains more than 100 selfpaced video tutorials."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "LGBTQ+ Source",
+      "details": "Research LGBTQ+ studies.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "LGBTQ+ Source is the definitive database for LGBTQ+ studies. It provides scholarly and popular LGBTQ+ publications in full text, plus historically important primary sources, including monographs, magazines, newspapers, and videos. It also includes a specialized LGBTQ+ thesaurus containing thousands of terms."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MAS Reference eBook Subscription",
+      "details": "Use high school reference titles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "This encompasses a rich selection of titles covering a broad range of general reference subjects, including biography, careers, language arts, literature, government, math, science, current events, and social-emotional health."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Science Reference eBook Subscription",
+      "details": "Read science and technology reference titles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "This encompasses a rich selection of titles covering science, technology, engineering, and mathematics."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Beacon News Collection",
+      "details": "Explore Aurora history through news coverage.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Explore Aurora history through local news, events and people with the Kane County Chronicle Collection. Search current and archived issues with full-color newspaper pages, full-text articles and content only published online. Remote access is available 24/7 on any device."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Chicago Sun-Times Historical and Current Collection",
+      "details": "Research Chicago history in the Sun-Times.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Research Chicago history through the Chicago Sun-Times Historical and Current Collection with coverage from 1929 through current. Study trends, issues, events, advertisements, companies and more through historical and current full newspaper pages, full-text articles and content only published online. Available remotely 24/7 on any device."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Chicago Daily News Historical Archive",
+      "details": "Research Chicago history in the Daily News archive.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Research Chicago history through the Chicago Daily News Historical Archive Collection with coverage from 1875-1978. Primary source information to examine events, issues and daily life in the context of the historical period, featuring archived full newspaper pages. Available remotely 24/7 on any device."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Daily Herald Collection - 1995-Current",
+      "details": "Read Arlington Heights news coverage.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Explore Arlington Heights history through local news, events and people with the Daily Herald Collection. Search current and archived issues with full-color newspaper pages, full-text articles and content only published online. Also available remotely 24/7 on any device."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Elgin Courier News",
+      "details": "Search full-text Elgin news articles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Search full-text articles on local news, issues, events, people and more from current and archived issues of the Elgin Courier News. Also available remotely 24/7 on any device."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Hispanic Life in America",
+      "details": "Explore reporting about Hispanic Americans.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Explore and gain a deeper understanding of the Hispanic American experience as recorded by the news media, 1704 through today. Remote access is available 24/7"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Kane County Chronicle Collection",
+      "details": "Research Kane County through local news.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Explore Kane County history through local news, events and people with the Kane County Chronicle Collection. Search current and archived issues with full-color newspaper pages, full-text articles and content only published online. Also available remotely 24/7 on any device."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Northwest Herald Collection - 2005-Current",
+      "details": "Read Crystal Lake news coverage.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Explore Crystal Lake history through local news, events and people with the Northwest Herald Collection. Search current and archived issues with full-color newspaper pages, full-text articles and content only published online. Also available remotely 24/7 on any device."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Virtual Reference",
+      "details": "Use Gale’s virtual reference library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Gale Virtual Reference Library provides access to a world of reliable information for students, academics, and the general public. This includes titles in areas such as arts, biography, business, history, law, literature, medicine, geography, religion, science, technology, and more. Gale Virtual Reference is available in the library or from any remote location. If asked to enter your password please use your entire 14 digit Ella Johnson Library barcode."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Wall Street Journal",
+      "details": "Read The Wall Street Journal online.",
+      "limits": "Three days per activation.",
+      "restrictions": "Account required.",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Access The Wall Street Journal from anywhere. Simply create your login credentials at the landing page. Your access will be available for the next 3 day. At the conclusion of the 3-day period, simply login on the landing page as an existing user with the credentials you created."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "WorldCat Catalog",
+      "details": "Search a shared online library catalog.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "WorldCat is an online library catalog that searches for books, movies, audiobooks, music, eresources, and more available in libraries worldwide. Ella Johnson library cardholders can request that items found in WorldCat be borrowed through interlibrary loan. Requests can be made using an online form, in person, by telephone, or by e-mail."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports",
+      "details": "Consult product ratings and reviews.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "ConsumerReports.org enables consumers to make better purchasing decisions on the products they are shopping for. In addition to product ratings and reviews, users will find in-depth advice, tips and trends written by Consumer Reports experts. Frequently updated articles, blogs and video content allow consumers to peruse the latest consumer news. If asked to enter your Patron ID please use your entire 14 digit Ella Johnson Library barcode."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Novelist Plus",
+      "details": "Find similar books and authors across age groups.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "quote": "Looking for another author like your favorite? Have you read the last book in a series and are looking for a similar series? NoveList Plus read-alikes are the perfect solution. With recommendations for all ages in fiction, nonfiction, and even audiobooks consider NoveList your one-stop guide to great reading!"
+    },
+    {
+      "type": "document_services",
+      "name": "Document preparation area",
+      "details": "Use the document preparation area.",
+      "limits": "unknown",
+      "restrictions": "All library users.",
+      "url": "https://www.ellajohnsonlibrary.org/technology",
+      "date_read": "2027-01-01",
+      "quote": "Ella Johnson offers a document preparation area for any library user."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Request materials from local and Illinois libraries.",
+      "limits": "Statewide ordering for items missing locally and over three months old.",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/inter-library-loan",
+      "date_read": "2027-01-01",
+      "quote": "We request items from other libraries in our local group and from libraries in the state of Illinois. Libraries fill our requests at their discretion. A special delivery service distributes inter-library loans across the state of the Illinois. We ship and receive buckets of books and media 5 times a week. When you are done with the item, you can return it to us and we will return the item to its home library. Easy, right?",
+      "additional_sources": [
+        {
+          "quote": "If an item you are looking for is not in the local catalog (Vega) & more than 3 months old, then the next step is to try ordering from the statewide catalog. Last year we borrowed about 200 items through this system.",
+          "url": "https://www.ellajohnsonlibrary.org/inter-library-loan",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Vega",
+      "details": "Search, place holds and check your library account.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/inter-library-loan",
+      "date_read": "2027-01-01",
+      "quote": "You can search, place holds and check your account for this group through this link for Vega."
+    },
+    {
+      "type": "document_services",
+      "name": "Self-service copying",
+      "details": "Make copies.",
+      "limits": "Cash only. 10 cents black and white or 50 cents color.",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/copy-scan-or-fax-at-our-business-center",
+      "date_read": "2027-01-01",
+      "quote": "The Library has a self-serve photocopier available for patrons to use. Copying fees, payable by cash, are as follows: Black and White: $.10 per copy Color: $.50 per copy"
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Scan documents to email, cloud or USB.",
+      "limits": "Email, USB and Google Drive are free.",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/copy-scan-or-fax-at-our-business-center",
+      "date_read": "2027-01-01",
+      "quote": "The Library has a public scanner available. Users have the option to print, email, fax or save files to cloud storage or USB Drive.",
+      "additional_sources": [
+        {
+          "quote": "Scan to Email: Free Save to USB or Google Drive: Free",
+          "url": "https://www.ellajohnsonlibrary.org/copy-scan-or-fax-at-our-business-center",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Scan to print",
+      "details": "Print scanned files.",
+      "limits": "10 cents per black and white page or 50 cents color.",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/copy-scan-or-fax-at-our-business-center",
+      "date_read": "2027-01-01",
+      "quote": "The Library has a public scanner available. Users have the option to print, email, fax or save files to cloud storage or USB Drive.",
+      "additional_sources": [
+        {
+          "quote": "Scan to Print: $.10 per page B/W, $.50 per page Color",
+          "url": "https://www.ellajohnsonlibrary.org/copy-scan-or-fax-at-our-business-center",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "details": "Send and receive faxes.",
+      "limits": "50 cents per page in either direction.",
+      "restrictions": "unknown",
+      "url": "https://www.ellajohnsonlibrary.org/copy-scan-or-fax-at-our-business-center",
+      "date_read": "2027-01-01",
+      "quote": "The library offers faxing services to the public. Outgoing faxes can be sent on the public scanner (above). Incoming faxes may be sent to 847-683-4493. Fees: Outgoing faxes: $.50 per page Incoming faxes: $.50 per page"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.ellajohnsonlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.ellajohnsonlibrary.org/how-do-i",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.ellajohnsonlibrary.org/services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.ellajohnsonlibrary.org/digital-library",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.ellajohnsonlibrary.org/all-databases",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.ellajohnsonlibrary.org/technology",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.ellajohnsonlibrary.org/inter-library-loan",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.ellajohnsonlibrary.org/copy-scan-or-fax-at-our-business-center",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
