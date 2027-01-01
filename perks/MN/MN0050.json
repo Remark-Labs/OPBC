@@ -1,0 +1,561 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free in the five-county service area. Apply at any location or online.",
+      "quote": "Library cards are required to borrow materials from the library and for the use of designated library services available in library buildings. If you live within our 5 counties you can apply for a free library card at any of our 10 locations or by using the online card application.",
+      "url": "https://nwrlib.org/frequently-asked-questions/",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Out-of-state residents can buy a card.",
+      "quote": "Non-resident cards may be purchased for an annual fee of $30 for those residing outside the state of Minnesota.",
+      "url": "https://nwrlib.org/",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": {
+      "details": "$30 per year for out-of-state residents.",
+      "quote": "Non-resident cards may be purchased for an annual fee of $30 for those residing outside the state of Minnesota.",
+      "url": "https://nwrlib.org/",
+      "date_read": "2027-01-01"
+    },
+    "statewide": {
+      "details": "Other Minnesota library cardholders can register with a home card, except residents of Clarkfield, Crosby, East Grand Forks and Taylors Falls, who can buy a fee card.",
+      "quote": "Patrons of other Minnesota library systems may create an account at any of our branches using the card from their home library. Residents of the cities of Clarkfield, Crosby, East Grand Forks, and Taylors Falls are not eligible for these accounts but may purchase a fee card.",
+      "url": "https://nwrlib.org/",
+      "date_read": "2027-01-01"
+    },
+    "reciprocal": {
+      "details": "Lake Agassiz Regional Library cards are accepted throughout the system.",
+      "quote": "Lake Agassiz Regional Library patrons can use their card at any of our branches.",
+      "url": "https://nwrlib.org/",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": {
+      "details": "Residents of the five-county area can use the online card application.",
+      "quote": "Library cards are required to borrow materials from the library and for the use of designated library services available in library buildings. If you live within our 5 counties you can apply for a free library card at any of our 10 locations or by using the online card application.",
+      "url": "https://nwrlib.org/frequently-asked-questions/",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "cloudLibrary",
+      "details": "Borrow digital books and audiobooks remotely.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "These great digital resources are available to all patrons of the Northwest Regional Library in addition to the materials in our catalog. You may need your library card number and PIN in order to log in.\nGo to cloudLibrary™\ncloudLibrary™\nBorrow eBooks and audiobooks\nanytime, anywhere",
+      "url": "https://nwrlib.org/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "cloudLibrary™ Fiction & Nonfiction\neBooks and audiobooks with separate collections for children and teens.",
+          "url": "https://nwrlib.org/digital-and-online-resources/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "CloudLibrary™ Fiction & Nonfiction\neBooks and audiobooks with separate collections for children, teens, and adults.",
+          "url": "https://nwrlib.org/digital-and-online-resources-for-adults/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "CloudLibrary™ Fiction & Nonfiction\neBooks and audiobooks with separate collections for children, teens, and adults.",
+          "url": "https://nwrlib.org/digital-and-online-resources-for-kids/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Ebooks Minnesota",
+      "details": "Statewide digital books for all ages.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "These great digital resources are available to all patrons of the Northwest Regional Library in addition to the materials in our catalog. You may need your library card number and PIN in order to log in.\nGo to cloudLibrary™\ncloudLibrary™\nBorrow eBooks and audiobooks\nanytime, anywhere\nGo to Ebooks MN\nEbooks MN\nStatewide ebook collection for readers of all ages",
+      "url": "https://nwrlib.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "park_passes",
+      "name": "Minnesota State Parks Library Program",
+      "details": "Access any Minnesota state park.",
+      "limits": "One week.",
+      "restrictions": "unknown",
+      "quote": "State Park Passes\nPasses last for 1 week and can be used to enter any MN State Park",
+      "url": "https://nwrlib.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Children’s life jackets",
+      "details": "Borrow children’s life jackets at Warroad.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Life Jackets\nWarroad Public Library allows patrons to check out children's life jackets",
+      "url": "https://nwrlib.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Mobile printing",
+      "details": "Mobile printing is available within the system.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Mobile printing, conference rooms, and more services are offered throughout NWRL branches.",
+      "url": "https://nwrlib.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Conference rooms",
+      "details": "Conference rooms are available within the system.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Mobile printing, conference rooms, and more services are offered throughout NWRL branches.",
+      "url": "https://nwrlib.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Temporary accounts",
+      "details": "Temporary residents may apply for a limited-access account.",
+      "limits": "Duration of stay.",
+      "restrictions": "unknown",
+      "quote": "Residents of our 5 counties are eligible to register for NWRL library cards at all of our branches. Temporary residents may apply for a limited-access account good for the duration of their stay.",
+      "url": "https://nwrlib.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Shared catalog holds",
+      "details": "Request materials from the Northwest and Lake Agassiz catalog for local pickup with arrival notification.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "If you wish to request an item from the library catalog located at another branch, follow these steps to have it delivered to your library for pickup. You will be notified when it arrives at your library.\nFor materials in the Northwest Regional Library and Lake Agassiz Regional Library shared catalog:\nAfter finding the item, click “Place Hold.”\nIf not already logged in, enter your library card barcode number and PIN, then click “Submit.”\nSelect the NWRL Branch library where you will pick up the materials, choose how you want to be notified, then click “Submit.”\nYou will receive a confirmation of your hold where you chose to be notified.",
+      "url": "https://nwrlib.org/frequently-asked-questions/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Find great stories and information across all of our libraries. You can browse and request materials by going to our online catalog.",
+          "url": "https://nwrlib.org/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Automatic renewals",
+      "details": "Northwest and Lake Agassiz materials renew automatically twice for three weeks each.",
+      "limits": "No renewal if on hold. MNLINK renewals require lender permission.",
+      "restrictions": "unknown",
+      "quote": "Items owned by Northwest Regional Library or Lake Agassiz Regional Library are automatically renewed twice for three weeks each unless there are holds on them. We cannot renew items requested through MNLINK without the permission of the owning library.",
+      "url": "https://nwrlib.org/frequently-asked-questions/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Email notices",
+      "details": "Get hold pickup, due date, overdue and bill notices.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "NWRL offers e-mail notifications when the material you requested are ready for pick-up. We also send out Courtesy Notices a few days before your items are due, along with overdue notices and bill notices.",
+      "url": "https://nwrlib.org/frequently-asked-questions/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Overdue fees",
+      "details": "After 21 days overdue, each item incurs a $2 late fee and $3 processing fee.",
+      "limits": "On return, the late fee is waived for youth, institutional, homebound, staff and ILL library accounts. Returning the item clears the processing fee, providing a duplicate does not.",
+      "restrictions": "unknown",
+      "quote": "Late Fee: After 21 days overdue, a $2 late fee will be assessed on each item overdue.\nIf a patron is registered as Adult, Reciprocal, or Fee Card, the late fee will not be waived when an item is returned overdue.\nIf a patron is registered as Youth, Institutional, Homebound, Staff, or ILL Library, the late fee will be waived when an item is returned overdue.\nProcessing Fee: After 21 days overdue, a $3 processing fee will be added to each item overdue.\nThis fee will be waived when the item is returned.\nThis fee will not be waived if an EXACT duplicate of the item lost is provided by the patron. (This EXACT duplicate must be in good condition.)\nDamaged Materials: Charges will be assessed to repair damaged materials at the discretion of the local librarian. Items not able to be replaced will incur the full replacement cost.",
+      "url": "https://nwrlib.org/frequently-asked-questions/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Borrowing suspension",
+      "details": "At $30 in unpaid charges, borrowing and services are suspended systemwide.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "If any charges of an individual total thirty dollars ($30.00) or more, his/her record will be considered delinquent. Charges will remain on the borrower’s record until cleared. Borrowing privileges and services at all NWRL libraries will be suspended when unpaid fees reach $30.00.",
+      "url": "https://nwrlib.org/frequently-asked-questions/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Online fine payment",
+      "details": "Pay fines over $2 online using Discover, Mastercard or Visa.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "You can pay any fine over $2.00 online using the following: Discover, MasterCard, Visa, MasterCard Debit, and Visa Debit. Here is how to do so by logging in to your account:",
+      "url": "https://nwrlib.org/frequently-asked-questions/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Laptops",
+      "details": "Available for local checkout.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Northwest Regional Library offers a great selection of materials for you to check out from your local branch.",
+      "url": "https://nwrlib.org/materials-at-your-library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "What kind of materials are available at my local branch?",
+          "url": "https://nwrlib.org/materials-at-your-library/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Laptops",
+          "url": "https://nwrlib.org/materials-at-your-library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Large print books",
+      "details": "Available for local checkout.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Northwest Regional Library offers a great selection of materials for you to check out from your local branch.",
+      "url": "https://nwrlib.org/materials-at-your-library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "What kind of materials are available at my local branch?",
+          "url": "https://nwrlib.org/materials-at-your-library/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Large Print Books",
+          "url": "https://nwrlib.org/materials-at-your-library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Magazines",
+      "details": "Available for local checkout.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Northwest Regional Library offers a great selection of materials for you to check out from your local branch.",
+      "url": "https://nwrlib.org/materials-at-your-library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "What kind of materials are available at my local branch?",
+          "url": "https://nwrlib.org/materials-at-your-library/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Magazines",
+          "url": "https://nwrlib.org/materials-at-your-library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Wi-Fi hotspot",
+      "details": "Available for local checkout.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Northwest Regional Library offers a great selection of materials for you to check out from your local branch.",
+      "url": "https://nwrlib.org/materials-at-your-library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "What kind of materials are available at my local branch?",
+          "url": "https://nwrlib.org/materials-at-your-library/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "WiFi Hotspots",
+          "url": "https://nwrlib.org/materials-at-your-library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "AskMN",
+      "details": "Chat with a librarian 24 hours a day, seven days a week.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "AskMN\nAskMN is an instant chat service allowing you to seek live help from an experienced librarian anytime, day or night, seven days a week. Within minutes, a professional can respond to your question, linking you to reliable information and resources.",
+      "url": "https://nwrlib.org/digital-and-online-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "AskMN\nAskMN is an instant chat service allowing you to seek live help from an experienced librarian anytime, day or night, seven days a week. Within minutes, a professional can respond to your question, linking you to reliable information and resources.",
+          "url": "https://nwrlib.org/resources-from-minnesota/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "eLibrary Minnesota",
+      "details": "Access articles, ebooks, reference sources, career information and practice tests.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "eLibrary Minnesota\nELM contains magazine, newspaper, journal articles, eBooks, and information from reference sources. It also includes information about careers, practice tests for professional licensing, and for college entrance testing.",
+      "url": "https://nwrlib.org/digital-and-online-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "eLibrary Minnesota\nELM contains magazine, newspaper, journal articles, eBooks, and information from reference sources. It also includes information about careers, practice tests for professional licensing, and for college entrance testing.",
+          "url": "https://nwrlib.org/resources-from-minnesota/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Library",
+      "details": "Children, teen and adult encyclopedia editions.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Encyclopedia Britannica\nBritannica Online Public Library Edition contains comprehensive content in three editions for children, teens, or adults.",
+      "url": "https://nwrlib.org/digital-and-online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Minnesota Digital Library",
+      "details": "Explore images, text, audio and film from Minnesota heritage organizations.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Minnesota Digital Library\nA database of digitized original materials shared by cultural heritage organizations across Minnesota. These materials include images, text, audio, film, and more, with new items added on a regular basis. The resources found on this site support research for scholars, educators, students, and the public.",
+      "url": "https://nwrlib.org/digital-and-online-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Minnesota Digital Library\nA database of digitized original materials shared by cultural heritage organizations across Minnesota. These materials include images, text, audio, film, and more, with new items added on a regular basis. The resources found on this site support research for scholars, educators, students, and the public.",
+          "url": "https://nwrlib.org/resources-from-minnesota/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Minnesota Libraries Publishing Project",
+      "details": "Create and format ebooks and print-ready books free with online guides.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Minnesota Libraries Publishing Project\nThanks to your library, you can now create, edit, format and generate print-ready and eBook formats for your book—all for free. Includes instructions and online video guides to support independent authors and small publishers.",
+      "url": "https://nwrlib.org/digital-and-online-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Minnesota Libraries Publishing Project\nThanks to your library, you can now create, edit, format and generate print-ready and eBook formats for your book—all for free. Includes instructions and online video guides to support independent authors and small publishers.",
+          "url": "https://nwrlib.org/resources-from-minnesota/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "MNLINK",
+      "details": "Request books, DVDs, CDs and more from Minnesota libraries for free local delivery when unavailable locally.",
+      "limits": "Renewal requires permission from the lending library.",
+      "restrictions": "unknown",
+      "quote": "MNLINK\nMNLINK allows you to request books, DVDs, CDs, and other items from more than 600 public, school, and college libraries in Minnesota. If NWRL doesn't have what you are looking for, get it delivered to your local branch at no charge.",
+      "url": "https://nwrlib.org/digital-and-online-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Items owned by Northwest Regional Library or Lake Agassiz Regional Library are automatically renewed twice for three weeks each unless there are holds on them. We cannot renew items requested through MNLINK without the permission of the owning library.",
+          "url": "https://nwrlib.org/frequently-asked-questions/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "MNLINK\nIf NWRL doesn’t have an item in our catalog, patrons can search using MNLINK and gain access to the materials of all Minnesota Libraries.\nWe recommend searching our catalog first before using MNLINK to get the fastest results.",
+          "url": "https://nwrlib.org/materials-at-your-library/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "If you don’t see what you’re looking for in our catalog you can request it from other libraries throughout Minnesota using MNLINK.",
+          "url": "https://nwrlib.org/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "MNLINK\nMNLINK allows you to request books, DVDs, CDs, and other items from more than 600 public, school, and college libraries in Minnesota. If NWRL doesn't have what you are looking for, get it delivered to your local branch at no charge.",
+          "url": "https://nwrlib.org/resources-from-minnesota/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Accelerated Reader",
+      "details": "Look up books and Accelerated Reader information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Through your library you can access all the great resources below or view the resources by the categories seen in the buttons below.",
+      "url": "https://nwrlib.org/digital-and-online-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Accelerated Reader\nA website to help find accelerated reader information and books.",
+          "url": "https://nwrlib.org/digital-and-online-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "HippoCampus",
+      "details": "Free educational videos for middle school through college students.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Through your library you can access all the great resources below or view the resources by the categories seen in the buttons below.",
+      "url": "https://nwrlib.org/digital-and-online-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "HippoCampus\nFree educational videos for middle school to college students.",
+          "url": "https://nwrlib.org/digital-and-online-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "MN Writes MN Reads",
+      "details": "Publish and share ebooks as a Minnesota writer or read independent authors.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Through your library you can access all the great resources below or view the resources by the categories seen in the buttons below.",
+      "url": "https://nwrlib.org/digital-and-online-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "MN Writes, MN Reads\nFor Minnesota writers interested in publishing and sharing eBooks, and readers looking for eBooks published by independent local and national authors.",
+          "url": "https://nwrlib.org/digital-and-online-resources/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "MN Writes, MN Reads\nFor Minnesota writers interested in publishing and sharing eBooks, and readers looking for eBooks published by independent local and national authors.",
+          "url": "https://nwrlib.org/resources-from-minnesota/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "New York Times Book Reviews",
+      "details": "Book reviews, interviews, essays and bestseller lists.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Through your library you can access all the great resources below or view the resources by the categories seen in the buttons below.",
+      "url": "https://nwrlib.org/digital-and-online-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "New York Times Book Reviews\nBook reviews, author interviews, best-seller lists, essays, and articles about reading and writing.",
+          "url": "https://nwrlib.org/digital-and-online-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NPR Books",
+      "details": "Interviews, reviews, selections and podcasts.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Through your library you can access all the great resources below or view the resources by the categories seen in the buttons below.",
+      "url": "https://nwrlib.org/digital-and-online-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "NPR Books\nNational Public Radio author interviews, book reviews, best books of the year, reader favorites, and podcasts.",
+          "url": "https://nwrlib.org/digital-and-online-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "WorldCat",
+      "details": "Search library catalogs worldwide.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Through your library you can access all the great resources below or view the resources by the categories seen in the buttons below.",
+      "url": "https://nwrlib.org/digital-and-online-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "WorldCat\nThousands of library catalogs from around the world searchable in one place.",
+          "url": "https://nwrlib.org/digital-and-online-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "PCHS",
+      "details": "Cemetery and obituary research for Pennington, Red Lake and Marshall counties.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Check out all of these great resources and tools provided to you through the state of Minnesota",
+      "url": "https://nwrlib.org/resources-from-minnesota/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "PCHS\nCemetery & Obituary Research for Pennington, Red lake and Marshall Counties compiled through an LSTA grant and maintained by the Northwest Regional Library.",
+          "url": "https://nwrlib.org/resources-from-minnesota/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://nwrlib.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mn050.txt.gz"
+    },
+    {
+      "url": "https://nwrlib.org/frequently-asked-questions/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mn050c.txt.gz"
+    },
+    {
+      "url": "https://nwrlib.org/materials-at-your-library/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mn050m.txt.gz"
+    },
+    {
+      "url": "https://nwrlib.org/digital-and-online-resources/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mn050e.txt.gz"
+    },
+    {
+      "url": "https://nwrlib.org/digital-and-online-resources-for-adults/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mn050d.txt.gz"
+    },
+    {
+      "url": "https://nwrlib.org/digital-and-online-resources-for-kids/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mn050k.txt.gz"
+    },
+    {
+      "url": "https://nwrlib.org/resources-from-minnesota/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mn050s.txt.gz"
+    },
+    {
+      "url": "https://nwrlib.org/policies/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}

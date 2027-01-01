@@ -1,5 +1,33 @@
 # Decisions
 
+## 2027-01-01 · Minnesota from Pioneerland through Scott County
+
+- Continued shard 4 from the end of the roster with six systems and 144
+  benefits. Matched MN0051 in Willmar and MN0050 in Thief River Falls
+  against their system pages. Stillwater and Bayport are separate survey
+  systems even though both share Washington County services. MELSA names
+  both counties. Scott County refused robots access, so MN0045 has partner
+  evidence only and remains outside the local read count.
+- Pioneerland links its registration policy as a file. Left unsupported
+  card terms unknown and kept Willmar offerings specific to Willmar.
+  Northwest quotes $30 annually for out-of-state cards. No price was
+  assigned to the four Minnesota cities excluded from free registration.
+- The county’s [digital library](https://www.washingtoncountymn.gov/3831/Digital-Library)
+  requires Washington County residency, age 18 or older and a county,
+  Bayport or Stillwater card for Kanopy. Cross-referenced MN0046 from
+  the two shorter local listings. Preserved the conflicting educator card
+  renewal periods and the different online application response times.
+  MELSA’s lower hold limit starts February 1. Omitted default PIN patterns,
+  Wi-Fi credentials and printer identifiers.
+- Added 15 regional benefits and extended two MELSA citations. Verified
+  34 excerpts for the affected regional entries. Checked 309 local
+  excerpts across 42 saved texts and cached rules for all 49 local page
+  entries, including New Milford.
+- Recounted after #208 and #209. BCCLS lists New Milford, but NJ0042
+  remains a provisional outage alongside IL0329 and IL0333. Logged the
+  Martinsville directory checks. Kept Filger open because the readable
+  homepage supplied labels only. No same-day attempts counted as retries.
+
 ## 2027-01-01 · Partner evidence after #203–205
 
 - Added 74 benefits across 26 Illinois, Massachusetts and Michigan records.
