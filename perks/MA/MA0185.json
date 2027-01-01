@@ -1,0 +1,532 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Use an existing CW MARS card in Millbury.",
+      "quote": "If you already have a CW MARS library card, great! You can use it in Millbury too. We're all in the same network!",
+      "url": "https://www.millburylibrary.org/",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": {
+      "details": "Start the form online and complete registration in person with ID showing the current address.",
+      "quote": "Save time and pre-fill out the form here, then come in with your ID with current address to complete the process. Let us know that you filled out a form online when you come in.",
+      "url": "https://www.millburylibrary.org/",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eCard",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access ebooks with a digital card if you do not already hold a library card.",
+      "quote": "If you're only interested in digital content like e-books or our other e-resources, apply for an eCard! Do this if you do not already have a library card. Upgrade later if you want!",
+      "url": "https://www.millburylibrary.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Mobile card",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Store a card on a phone and check the account.",
+      "quote": "Don't have your library card with you? Put your library card on your phone, check your account and more!",
+      "url": "https://www.millburylibrary.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Reading recommendations",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Call circulation for personalized reading recommendations.",
+      "quote": "Or, just call the Circulation Desk! Tell us what you like, and we can make a recommendation!",
+      "url": "https://www.millburylibrary.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Discovery Museum",
+      "limits": "Generally due the next day, with exceptions.",
+      "restrictions": "Generally checked out with a CW MARS card.",
+      "details": "Half price for up to three people.",
+      "quote": "Passes are generally checked out on your CWMARS library card and returned by the next day (with some exceptions).",
+      "url": "https://www.millburylibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Discovery Museum (NEW)\nActon, MA\nAdmits up to three people at half price.\n(children under 1 and teachers free.)\nReserve a pass for a specific day by calling the library.",
+          "url": "https://www.millburylibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Boston Children's Museum",
+      "limits": "Generally due the next day, with exceptions.",
+      "restrictions": "Generally checked out with a CW MARS card.",
+      "details": "Half price for up to four. Reserve by phone and buy corresponding tickets online.",
+      "quote": "Passes are generally checked out on your CWMARS library card and returned by the next day (with some exceptions).",
+      "url": "https://www.millburylibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Boston Children's Museum\nBoston, MA\nAdmits up to four people at half price.\nReserve a pass for a specific day by calling the library.\nThen purchase \"discount tickets\" online for that same day by following the instructions on the pass.\nBring both library pass and your tickets with you to the museum.",
+          "url": "https://www.millburylibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Mystic Seaport Museum",
+      "limits": "Generally due the next day, with exceptions.",
+      "restrictions": "Generally checked out with a CW MARS card.",
+      "details": "50% off for up to two adults and three children.",
+      "quote": "Pass gives 50% off for up to two adults and 3 children (children under 4 free.)",
+      "url": "https://www.millburylibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Passes are generally checked out on your CWMARS library card and returned by the next day (with some exceptions).",
+          "url": "https://www.millburylibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Mystic Seaport Museum",
+          "url": "https://www.millburylibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Roger Williams Park Zoo",
+      "limits": "Generally due the next day, with exceptions.",
+      "restrictions": "Generally checked out with a CW MARS card.",
+      "details": "$3 off each of up to four tickets.",
+      "quote": "Passes are generally checked out on your CWMARS library card and returned by the next day (with some exceptions).",
+      "url": "https://www.millburylibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Roger Williams Park Zoo\nProvidence, RI\nPass gives $3.00 off each ticket for up to four tickets. Receive a discount code from the library when you pick up your pass in order to redeem online when you purchase your tickets for timed entry.",
+          "url": "https://www.millburylibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "USS Constitution",
+      "limits": "Generally due the next day, with exceptions.",
+      "restrictions": "Generally checked out with a CW MARS card.",
+      "details": "Free museum entry for up to nine people. Ship admission separate.",
+      "quote": "Passes are generally checked out on your CWMARS library card and returned by the next day (with some exceptions).",
+      "url": "https://www.millburylibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "USS Constitution\nBoston, MA\nPass gives free entrance to up to 9 people. Pass valid for museum only. Ship admission is separate.",
+          "url": "https://www.millburylibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Davis Farmland and Davis Mega Maze",
+      "limits": "Generally due the next day, with exceptions.",
+      "restrictions": "Generally checked out with a CW MARS card.",
+      "details": "Discounted gate admission for up to four guests, weather permitting April through October.",
+      "quote": "Passes are generally checked out on your CWMARS library card and returned by the next day (with some exceptions).",
+      "url": "https://www.millburylibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Davis Farmland and Davis Mega Maze\nSterling, MA\nPurchase tickets at the gate with your pass. Admits up to 4 guests to Davis Farmland or Davis Mega Maze with a savings of 10.00 off the at-the-gate admission rate. Open weather permitting April-October.",
+          "url": "https://www.millburylibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "EcoTarium",
+      "limits": "Generally due the next day, with exceptions.",
+      "restrictions": "Generally checked out with a CW MARS card.",
+      "details": "50% off for two adults and two children. Planetarium and train excluded.",
+      "quote": "Passes are generally checked out on your CWMARS library card and returned by the next day (with some exceptions).",
+      "url": "https://www.millburylibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "EcoTarium\nWorcester, MA\nDiscount is 50% off for 2 adults and 2 children (children under two are always free). Does not include the Planetarium or Train. Closed Mondays.",
+          "url": "https://www.millburylibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "New England Botanical Garden at Tower Hill",
+      "limits": "Generally due the next day, with exceptions.",
+      "restrictions": "Generally checked out with a CW MARS card.",
+      "details": "Half-price admission for two.",
+      "quote": "Passes are generally checked out on your CWMARS library card and returned by the next day (with some exceptions).",
+      "url": "https://www.millburylibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "New England Botanical Garden at Tower Hill\nBoylston, MA\nDiscount is half price admission for 2 individuals.",
+          "url": "https://www.millburylibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Old Sturbridge Village",
+      "limits": "Generally due the next day, with exceptions.",
+      "restrictions": "Generally checked out with a CW MARS card.",
+      "details": "50% off daytime admission for up to four. Night events excluded.",
+      "quote": "Passes are generally checked out on your CWMARS library card and returned by the next day (with some exceptions).",
+      "url": "https://www.millburylibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Old Sturbridge Village\nSturbridge, MA\nDiscount is 50% off daytime admission for up to 4 individuals. Passes not valid for night events.",
+          "url": "https://www.millburylibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "park_passes",
+      "name": "State Parks Pass",
+      "limits": "Generally due the next day, with exceptions.",
+      "restrictions": "Generally checked out with a CW MARS card.",
+      "details": "Free parking at participating MassParks facilities. Camping and some parks excluded.",
+      "quote": "Passes are generally checked out on your CWMARS library card and returned by the next day (with some exceptions).",
+      "url": "https://www.millburylibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "State Parks Pass\nAllows free parking at MassParks facilities that charge a parking fee. (Not valid for camping and certain parks.) Full Listing of State Parks.",
+          "url": "https://www.millburylibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "MA State Police Museum and Learning Center",
+      "limits": "Generally due the next day, with exceptions.",
+      "restrictions": "Generally checked out with a CW MARS card.",
+      "details": "Free admission for up to two.",
+      "quote": "Passes are generally checked out on your CWMARS library card and returned by the next day (with some exceptions).",
+      "url": "https://www.millburylibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "MA State Police Museum and Learning Center\nFree admission for up to 2 people (ages 16 and under always free).",
+          "url": "https://www.millburylibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Worcester Art Museum",
+      "limits": "Generally due the next day, with exceptions.",
+      "restrictions": "Generally checked out with a CW MARS card.",
+      "details": "50% off for up to two adults. Special events excluded.",
+      "quote": "Passes are generally checked out on your CWMARS library card and returned by the next day (with some exceptions).",
+      "url": "https://www.millburylibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Worcester Art Museum\nWorcester, MA\nDiscount is for 50% off for up to 2 adults (children 17 & under are free). Admission is already FREE on the first Sunday of each month.\nLearn more about Free Days\nNot valid during special events including Flora in Winter. Closed Mondays & Tuesdays.",
+          "url": "https://www.millburylibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Catalog requests",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search for materials and request items.",
+      "quote": "Search for Books, Audiobooks, DVDs, CDs, and more to see availability and request items. Search only our Millbury Public Library or expand your search to libraries throughout Central and Western Massachusetts to see availability and request items.",
+      "url": "https://www.millburylibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Commonwealth Catalog",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Request from participating libraries across Massachusetts for local pickup.",
+      "quote": "With access to millions of titles, the Commonwealth Catalog extends your library’s reach to all participating libraries throughout Massachusetts, with convenient pick-up at your local library.",
+      "url": "https://www.millburylibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find reading recommendations.",
+      "quote": "Access a number of helpful online resources including Novelist to help you find your next great read. Additionally, explore a number of Massachusetts Statewide Databases made available through the Massachusetts Board of Library Commissioners.",
+      "url": "https://www.millburylibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "HeritageQuest Online",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research genealogy from home.",
+      "quote": "Uncover your ancestors with Ancestry.com within the library or from the convenience of your home with HeritageQuest Online, powered by Ancestry.com.",
+      "url": "https://www.millburylibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research family history in the library.",
+      "quote": "Uncover your ancestors with Ancestry.com within the library or from the convenience of your home with HeritageQuest Online, powered by Ancestry.com.",
+      "url": "https://www.millburylibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "World Book",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use an online encyclopedia.",
+      "quote": "Choose World Book for an online encyclopedia that uses trusted sources to provide you with accurate information, clear descriptions, and beautiful pictures. The Millbury Public Library has access to three of their databases--free for our patrons to use! Click on the link(s) below, enter your card number, and begin your search.",
+      "url": "https://www.millburylibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Fiero Code",
+      "limits": "unknown",
+      "restrictions": "Millbury library card required for account creation.",
+      "details": "Learn programming and web development.",
+      "quote": "People of all ages can learn how to program with Fiero Code. Create and design your own video games, build your own websites, and get the skills you need to land a job in web development! Learn Python, SQL, HTML and more through step-by-step lessons and hands-on projects. Fiero Code makes learning accessible and fun.",
+      "url": "https://www.millburylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Access these for free if you have a Millbury Public Library card!\nEven if you already have a CWMARS card from another town, you will need specifically the barcode number from a Millbury Public Library card to create an account.",
+          "url": "https://www.millburylibrary.org/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse HelpNow",
+      "limits": "unknown",
+      "restrictions": "Millbury library card required for account creation.",
+      "details": "Get live tutoring, writing support and test preparation.",
+      "quote": "HelpNow features include live online tutoring for homework help, skills building, and test preparation; an online writing lab to receive writing support without connecting with a live tutor; study and collaboration tools; and the Adult Learning Center, designed specifically to support adult learners.",
+      "url": "https://www.millburylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Access these for free if you have a Millbury Public Library card!\nEven if you already have a CWMARS card from another town, you will need specifically the barcode number from a Millbury Public Library card to create an account.",
+          "url": "https://www.millburylibrary.org/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "CollegeNow",
+      "limits": "unknown",
+      "restrictions": "Millbury library card required for account creation.",
+      "details": "Get online college admissions guidance and financial aid resources.",
+      "quote": "CollegeNow provides support with the college admissions process through live online meetings with expert online guidance counselors and resources to help students and families with college applications, financial aid, and admissions interviews.",
+      "url": "https://www.millburylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Access these for free if you have a Millbury Public Library card!\nEven if you already have a CWMARS card from another town, you will need specifically the barcode number from a Millbury Public Library card to create an account.",
+          "url": "https://www.millburylibrary.org/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "limits": "unknown",
+      "restrictions": "Millbury library card required for account creation.",
+      "details": "Learn more than 70 languages including ASL and ESL.",
+      "quote": "Learn 70+ languages on your phone or tablet, including American Sign Language and ESL. Translate web pages using the Mango Reader for Chrome. Kids can learn from an animated panda using Little Pim.",
+      "url": "https://www.millburylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Access these for free if you have a Millbury Public Library card!\nEven if you already have a CWMARS card from another town, you will need specifically the barcode number from a Millbury Public Library card to create an account.",
+          "url": "https://www.millburylibrary.org/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Freegal",
+      "limits": "unknown",
+      "restrictions": "Millbury library card required for account creation.",
+      "details": "Stream or download ad-free music.",
+      "quote": "Freegal Music+ is a free music service which offers download or streaming access to more than 18 million songs, including today’s top music and yesterday’s hits, all ad-free!",
+      "url": "https://www.millburylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Access these for free if you have a Millbury Public Library card!\nEven if you already have a CWMARS card from another town, you will need specifically the barcode number from a Millbury Public Library card to create an account.",
+          "url": "https://www.millburylibrary.org/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "AtoZdatabases",
+      "limits": "unknown",
+      "restrictions": "Millbury library card required for account creation.",
+      "details": "Find job listings and conduct market research.",
+      "quote": "AtoZdatabases are ideal for finding jobs, friends, relatives, sales leads, mailing lists, market research, and a whole lot of other possibilities. When you use AtoZdatabases’ jobs database to find and apply for jobs (over 7 million jobs), you have a one-stop shop for building your career. Search Nationwide, by City, State, or by ZIP code and city radius. Research companies, including people to contact and even use resume templates, get job search advice and more.",
+      "url": "https://www.millburylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Access these for free if you have a Millbury Public Library card!\nEven if you already have a CWMARS card from another town, you will need specifically the barcode number from a Millbury Public Library card to create an account.",
+          "url": "https://www.millburylibrary.org/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Main Meeting Room",
+      "limits": "Free for nonprofits, $50 for for-profit organizations.",
+      "restrictions": "Meeting room form required.",
+      "details": "Room for up to 60 people.",
+      "quote": "Our Main Meeting Room is available for groups up to 60 people. We have a projector and laptop available for use, if needed. Please call 508-865-1181 for more information.",
+      "url": "https://www.millburylibrary.org/meeting-space",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Use of the rooms is free for non-profit organizations;\nfor-profit organizations pay $50.00.",
+          "url": "https://www.millburylibrary.org/meeting-space",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You will need to provide a Meeting Room Form before you use the room (which may be filled out on the day of your meeting.)\nFood and drink are only allowed in the Craft Room.",
+          "url": "https://www.millburylibrary.org/meeting-space",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Craft Room",
+      "limits": "Free for nonprofits, $50 for for-profit organizations.",
+      "restrictions": "Meeting room form required.",
+      "details": "Room for up to 20 people.",
+      "quote": "The Craft Room can hold up to 20 people. Please call 508-865-1181 for more information.",
+      "url": "https://www.millburylibrary.org/meeting-space",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Use of the rooms is free for non-profit organizations;\nfor-profit organizations pay $50.00.",
+          "url": "https://www.millburylibrary.org/meeting-space",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You will need to provide a Meeting Room Form before you use the room (which may be filled out on the day of your meeting.)\nFood and drink are only allowed in the Craft Room.",
+          "url": "https://www.millburylibrary.org/meeting-space",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Local History Room",
+      "limits": "Free for nonprofits, $50 for for-profit organizations.",
+      "restrictions": "Meeting room form required.",
+      "details": "Room for up to 8 people.",
+      "quote": "The Local History Room can hold up to 8 people. Please call 508-865-1181 for more information.",
+      "url": "https://www.millburylibrary.org/meeting-space",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Use of the rooms is free for non-profit organizations;\nfor-profit organizations pay $50.00.",
+          "url": "https://www.millburylibrary.org/meeting-space",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You will need to provide a Meeting Room Form before you use the room (which may be filled out on the day of your meeting.)\nFood and drink are only allowed in the Craft Room.",
+          "url": "https://www.millburylibrary.org/meeting-space",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.millburyma.gov/1310/Library",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.millburyma.gov/1681/How-Do-I",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.millburylibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.millburylibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.millburylibrary.org/databases",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.millburylibrary.org/meeting-space",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.millburylibrary.org/copy-of-mission-and-policies",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.millburylibrary.org/youth-services",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}

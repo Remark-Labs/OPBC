@@ -2398,6 +2398,37 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-01 · Worker 5 · Batch 23
+
+- MA0175 lists future equipment alongside current tools. Excluded machines marked coming soon and used the badge rules with current equipment listings. In-library laptops are separate from circulating hotspots.
+- MA0176 uses the free lending statement, borrower rules and individual item names together. Counted Nintendo Switch 2 once and ignored a duplicated speaker description under Projector Screen. The digital card FAQ does not specify online signup. Excluded general third-party educational links and the empty museum pass page.
+- MA0177 describes statewide eligibility only for the digital card. Excluded separate Boston Public Library services, duplicate archive links and database labels without explanatory sentences.
+- MA0178 combines the explicit pass offer with individual admission terms and the separate resident reservation policy. The online resource names and two catalog links do not identify further benefits in complete sentences.
+- MA0181 says a deposit may be required for nonresident borrowing but gives no amount. Left the fee unknown. Excluded job and home-learning link lists without evidence of a library benefit.
+- MA0182 names three services together without separating formats. Recorded combined digital borrowing and left streaming and card eligibility unknown.
+- MA0187 remains pending after HTTP 403 at the robots file. No site content requested.
+- MA0189 matches the state directory entry at 3B School Street in Monroe Bridge. It lists contact details and hours without a website. No official library site surfaced in town or library searches. Excluded the New Hampshire namesake.
+- MA0186 explicitly discontinued Freegal. Omitted empty pass and room booking pages and policies available only as files. Recorded printing prices separately to omit printer setup identifiers.
+- MA0193 had two connection timeouts on the municipal host while attempting to retrieve robots.txt. No HTTP response was received, so counted the site as unreachable and read no content.
+- MA0179 records individual passes with the shared eligibility and loan rules, without assuming an admission discount. Excluded the separate Boston eCard. Used the explicit metal detector description to resolve the inventory typo.
+- MA0183 distinguishes Middleton-only physical cards, registering another library’s card with ID and the statewide MVLC eCard. Omitted the network password and used only the public Wi-Fi offer.
+- MA0188 excludes faxing because the FAQ expressly says there is no public fax machine. Copying is paid but the amount is unknown. The temporary card supports reservations without a stated duration.
+- MA0180 links the general lending sentence to each inventory row and its individual term, including waivers. Applied the $6 request charge only to the extended reference search. Left the separate Card to Culture program out because participation alone does not establish a library card benefit.
+- MA0201 uses the CW MARS site listed in the state directory. Its robots rules block ChatGPT-User for the entire site.
+- MA0184 distinguishes online CW MARS eligibility from physical card documentation. Milford states that museum passes are available without naming venues in the reviewed HTML. Did not infer admission terms.
+- MA0200 distinguishes free and discounted passes without assigning rates to individual venues. Left venue-specific rates unknown. Omitted title-only database entries, the policy placeholder and the catalog account redirect.
+- MA0190 excludes a resource with credentials on the page, and separate Boston and Worcester card programs. Preserved the posted room fee schedule without treating all community use as free.
+- MA0202 keeps the Massachusetts vehicle restriction specific to DCR passes. Used the computer page for free printing and per-page charges. Omitted internet access by Wi-Fi because only a label and fragment describe it.
+- MA0191 excludes a Barton Cove listing restricted to Erving cardholders with 2022 season dates. Omitted the Carnegie workstation count because the headline and device breakdown disagree.
+- MA0194 remains pending after HTTP 403 at robots.txt. No access attempted beyond that response.
+- MA0185 follows the new Millbury municipal host linked by the legacy town domain and includes both municipal pages in the eight-page budget. Limited the local barcode requirement to special access accounts.
+- MA0192 omits the Berkshire Museum pass because the listing reports closure for renovations. Preserved the Trustees pass return exception. Classified general digital borrowing as other when formats were not stated.
+- MA0203 uses the explicit fee rows matching the January 1 printing notice. The library lends passes for free but admission itself may be discounted. Kept those terms separate.
+- MA0195 uses the pass program’s statement that cards are free for anyone, including visitors. Omitted the local equipment gallery, which lists links without lending sentences. No online signup claim from the application button alone.
+- MA0196 remains pending because the HTTP 200 response for robots.txt contained HTML instead of a verifiable policy.
+- MA0204 preserves both the five-film and twelve-credit Kanopy limits as stated, with no inferred conversion. Used individual inventory terms and in-library labels. The card page excludes eCards from the general Minuteman pass offer.
+- MA0205 pairs the free online resources statement with each named listing. Left item-specific access icons unconfirmed. Omitted the 2025 seed limit and museum ticket instructions without an admission benefit.
+
 ## 2027-01-01 · Worker 5 · Batch 22
 
 - MA0137 uses the FAQ’s starred local restrictions for three passes. Left online card enrollment unknown because the eCard link alone does not establish eligibility.
