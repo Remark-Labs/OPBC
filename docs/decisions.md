@@ -1,5 +1,28 @@
 # Decisions
 
+## 2027-01-01 · Georgia statewide and regional programs
+
+- The [state park agency](https://gastateparks.org/LibraryLoan) confirms
+  that libraries lend both passes. Its [current parking guidance](https://gastateparks.org/ParkPass)
+  excludes historic sites. Keep parking and admission separate. For the
+  historic site pass, [Sequoyah](https://www.sequoyahregionallibrary.org/experience-passes)
+  lists two people and [Screven-Jenkins](https://www.sjrls.org/resources.html)
+  lists up to four. Attribute both limits and avoid a statewide headcount.
+- [GALILEO](https://about.galileo.usg.edu/about/the-initiative/) requires
+  public access but allows local arrangements. Scope products to libraries
+  offering each one. Preserve the on-site restriction for Ancestry.
+- Peach reports statewide availability of eRead Kids. Collection sizes differ
+  across libraries, so omit the totals. Limit Georgia Download Destination to
+  members confirmed by its directory. Include accessible talking books under
+  shared reading, with the Georgia Library Service eligibility restriction.
+- The PINES program site disallows automated reading. Reused archived
+  member pages for borrowing, returns and delivery. Catoosa specifies
+  full-time employment where Ocmulgee Regional says employment. Retain the
+  distinction and attribute out-of-state prices to their source libraries.
+- Recounted the new Missouri records. Lockwood remains open for independent
+  website review. Wright County has no record yet and remains in the missing
+  count while its initial connection failures are investigated.
+
 ## 2027-01-01 · South Dakota from Bowdle through Chamberlain
 
 - Matched Kimball Centennial Library to the city's Kimball Library listing
