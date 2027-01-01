@@ -3113,3 +3113,21 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - MI0173. Strawberry Hill Seed Library had only a policy link. The digital collection page confirms reciprocal access without identifying formats, so it is classified as other.
 - MI0178. Used the card page for free-card eligibility. The history page also mentions Moscow Township but does not confirm free cards there. The seed library was closed for winter, with reopening planned for March 2027. The teen page pairs a genealogy description with a high school e-book label, so that entry was omitted.
 - MI0179. The card page allows online renewals for adults but does not establish initial online registration. The room reservation page confirms capacity and approval requirements, and the services page gives the daily price.
+
+## 2027-01-01 · Worker 1 · Twelfth batch
+
+- NY0083 and NY0084. Both libraries use STLS-hosted sites linking to the shared digital resource guide. I reused the cached guide, kept system digital signup separate from local eligibility and omitted the historical post office designation.
+- NY0086. Dormann’s service page specifies new printing rates on January 1, 2027. I used the updated amounts. Its two room pages differ on closed or paid nonprofit meetings, so I recorded only the consistent rates for private, commercial and free public nonprofit use.
+- NY0088. The systemwide Beyond Books page lists many libraries. I kept only items explicitly attributed to Corning and counted the repeated Makey Makey kit once. The Empire Pass fee is more specific than the general overdue policy.
+- NY0090. Hornell’s opening sentence is completed by the Library of Things list, preserved as a continuous passage with the registration policy for new users. The delivery page had only a registration heading. Omitted database login instructions.
+- NY0091. The library confirms a Hornell mailing address and a physical location in the Town of Howard. Its homepage explicitly confirms delivery from STLS to Howard.
+- NY0092. The state directory hostname failed DNS resolution. [211 Helpline](https://search.211helpline.org/search/280026ab-2af4-568d-a072-b90c75a2d565) identifies Jasper Free Library in Jasper, NY. The [STLS-hosted site](https://jasper.stls.org/) confirms the library identity and Libby service.
+- NY0093. The current services page states $0.25 per sheet but the 2009 computer policy describes a different rate and exceptions. I kept both quotations and left the effective price unresolved.
+- NY0095. The local page says 48 hours for virtual reference and the system guide says 24 hours. I preserved both quotations without promising a response time.
+- NY0097. The [Branchport library homepage](https://branchportlibrary.org/) returned HTTP 500 twice on 2027-01-01 with backoff after successful robots checks. Recorded site_unreachable for coordinator retry.
+- NY0098. I retained the continuous service list that completes “At Dundee Library you can”. The 3D printing rates leave exactly five hours unspecified.
+- NY0099. Two connection timeouts on 2027-01-01 at https://www.pypl.org/robots.txt with backoff prevented any page request. Recorded site_unreachable pending coordinator checks.
+- NY0104. The local services page had an embedded area without readable details. The local catalog page and CEFLS listing connect Champlain to system digital resources. The regional physical inventory does not confirm local holdings, so I left those items out.
+- NY0106. Flag for coordinator review as partner-only. CEFLS names the library and provides its catalog, but the local profile has only contact information, hours and links to documents or social media. No local card terms confirmed.
+- NY0107. Flag for coordinator review as partner-only. Mooers links to CEFLS, but its local application page only had a heading and its policy was a file. I used the CEFLS membership page and system terms, leaving card fields unknown.
+- NY0110. The state directory path returned 404. The village homepage links to the current department and services pages. The free card statement does not define a residency rule. The instrument program does not specify loan or ownership terms.
