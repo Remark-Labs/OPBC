@@ -1,5 +1,21 @@
 # Decisions
 
+## 2027-01-01 · State sources under the shared robots defaults
+
+- The narrower check of archived worker sources used OPBC, OPBCResearch
+  and ChatGPT-User. Running all shared defaults also found GPTBot exclusions
+  on five hosts. Apply the more conservative rule consistently to the
+  archived state evidence. No requests to these sites.
+- Remove Coolidge, Ocmulgee Regional, Roddenbery, Keller and Brentwood
+  sources. Replace the Pinal County example with Eloy's own policy.
+  Retain Georgia PINES fees only for Catoosa. Pair Screven-Jenkins and
+  Azalea for accessible books. Nevada Public Library and the program
+  directory still support Missouri Libraries 2Go. Drop the Brentwood
+  reciprocal claim. These changes supersede the earlier source notes.
+- Checked each of the remaining 186 state page entries against cached
+  rules using all shared defaults. No denied or unmatched entries remain
+  in this snapshot. This check covers state records only.
+
 ## 2027-01-01 · Idaho statewide and regional programs
 
 - [Youth Explorer Passes](https://libraries.idaho.gov/summer-learning/youth-explorer-passes/)

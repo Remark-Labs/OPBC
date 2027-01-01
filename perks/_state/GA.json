@@ -265,9 +265,9 @@
       "type": "other",
       "name": "PINES",
       "scope": "Participating Georgia PINES libraries.",
-      "details": "Use one card to borrow across member libraries and return materials to participating locations. Georgia residents, property owners and students qualify for free cards. Georgia employment may also qualify.",
-      "limits": "For other out-of-state applicants, Ocmulgee Regional and Catoosa list $25 per year. Catoosa also lists $12.50 for six months.",
-      "restrictions": "Catoosa specifies full-time employment for the employment route. Check proof requirements with the issuing library.",
+      "details": "Borrow across participating libraries and return items at other member libraries. Catoosa lists free cards for Georgia residents and people who attend school, own property or work full-time in Georgia.",
+      "limits": "Catoosa lists $25 yearly for out-of-state applicants who do not qualify for a free card or $12.50 for six months.",
+      "restrictions": "Check proof requirements with the issuing library.",
       "quote": "West Georgia Regional Library System is a member of the PINES system, a statewide network of 300 libraries that allow reciprocal borrowing.",
       "url": "https://wgrls.org/services/librarycard/",
       "date_read": "2027-01-01",
@@ -275,11 +275,6 @@
         {
           "quote": "You can return items to any PINES participating library. They will be checked in and routed to their home library.",
           "url": "https://wgrls.org/services/librarycard/",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Library cards are free to all residents of Georgia. Persons who attend school, own property or are employed in Georgia are eligible for a free PINES card. Patrons of both PINES and non-participating Georgia public libraries may receive a PINES card. PINES cards are valid for 2 years. Property owners who do not reside in Georgia may be required to show proof of ownership, such as a tax bill or deed. Persons employed in Georgia or attending school in Georgia may be required to show proof of employment or enrollment.\nOut-of-state cards are available to persons living outside Georgia who do not meet the above criteria for a $25 annual fee, payable at the time the card is issued.",
-          "url": "https://orls.org/borrowing/library-card/",
           "date_read": "2027-01-01"
         },
         {
@@ -349,11 +344,11 @@
       "type": "accessible_reading_and_technology",
       "name": "Georgia Library Service for the Blind and Print Disabled",
       "scope": "Georgia statewide network of cooperating library systems.",
-      "details": "Free access to talking books, braille and other adapted reading materials.",
+      "details": "Access free talking books, braille and magazines in adapted formats.",
       "limits": "unknown",
       "restrictions": "For people who are blind or whose physical abilities require adapted formats.",
-      "quote": "Georgia Library Service (GLS) for the Blind and Print Disabled is a free braille and talking book library service for individuals who are blind or whose physical abilities require the use of books and magazines in audio, braille or other adapted formats.",
-      "url": "https://rmlibrary.org/our-services/",
+      "quote": "​Formerly known as GLASS, the Georgia Library Service for the Blind and Print Disabled (GLS) provides library services for the blind and others whose physical abilities require the use of books and magazines ​in audio format or in braille.",
+      "url": "https://www.sjrls.org/",
       "date_read": "2027-01-01",
       "additional_sources": [
         {
@@ -456,11 +451,6 @@
       "snapshot": "west-georgia.txt.gz"
     },
     {
-      "url": "https://orls.org/borrowing/library-card/",
-      "date_read": "2027-01-01",
-      "snapshot": "ocmulgee.txt.gz"
-    },
-    {
       "url": "https://www.catoosacountylibrary.org/getacard",
       "date_read": "2027-01-01",
       "snapshot": "catoosa.txt.gz"
@@ -476,9 +466,9 @@
       "snapshot": "live-oak.txt.gz"
     },
     {
-      "url": "https://rmlibrary.org/our-services/",
+      "url": "https://www.sjrls.org/",
       "date_read": "2027-01-01",
-      "snapshot": "roddenbery.txt.gz"
+      "snapshot": "screven-gls.txt.gz"
     }
   ]
 }
