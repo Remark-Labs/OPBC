@@ -256,3 +256,14 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AZ0048. The Navajo County directory lists Whiteriver as a member. Included shared digital services explicitly offered to cardholders. The participating Culture Pass branch list omits Whiteriver, so no pass was recorded.
 - AZ0064. The card page and the digital collection page disagree about Kanopy and Kanopy Kids allowances. Both services are confirmed. Left the limits unknown.
 - AZ0086 and AZ0088. Each directory-listed host timed out twice while connecting for robots.txt. These were connection timeouts before an HTTP response, so the two-timeout rule applies. No content pages were read.
+
+## 2027-01-01 · Worker 3, second batch
+
+- CO0048 · Library homepage returned HTTP 403 after robots allowed the path. Stopped on this host and deferred the record.
+- CO0049 · The gcpld.org homepage returned HTTP 403 after robots allowed the path. Stopped on this host and deferred the record.
+- CO0058 · Hugo’s town page links to Lincoln County’s site. The latter disallows ChatGPT-User. The town credits its local bookmobile stop to a different library, so it was not attributed to Hugo.
+- CO0061 · The town’s library page displayed an image with no service descriptions in its text. No supported perk was recorded.
+- CO0059 · The older county library link returned 404 and jacksoncounty.colorado.gov denied the robots request with HTTP 403. Stopped on this host and deferred the record.
+- CO0067 · The temporary visitor deposit is refundable. I left the nonresident fee unknown and did not treat a deposit as a fee.
+- CO0070 · The town’s page lists opening hours and contact information only. The directory links to the same Lincoln County site as CO0058, so I reused the robots decision.
+- CO0041–CO0070 · Rechecked batch 2 against the four new service categories before submitting. The coordinator’s earlier corrections on main added three perks to the first batch’s count.
