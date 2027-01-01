@@ -3880,3 +3880,28 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - MI0286. The Free Seed Bank permits checkout help without a card. Kept the five-packet daily limit and did not impose an absolute card requirement.
 - MI0290. Local and full-cooperative nonresident accounts have different prices and coverage. Courtesy cards do not authorize holds or interlibrary loans. The Richmond Review dates distinguish the digital collection and CD-ROM listing.
 - MI0292. The site uses Riverview Veterans Memorial Library and Riverview Public Library and matches the directory’s address and telephone number. Skipped the closed seed collection and fishing poles that will only become available in May. The MeLCat page contained a catalog label without an offer.
+
+### 2027-01-01 · Shard 3 · New Hampshire and New Jersey · Batch 21
+
+- NH0247 · Robots returned HTTP 403. No content read. Stopped on this host and deferred the record.
+- NH0244 · Gilsum lists events and book club copies at the desk. No ongoing borrowing terms or other qualifying service found.
+- NH0246 · The [town notice](https://www.townofshelburnenh.gov/community-room) says Shelburne closed its library after the March 2026 vote. Excluded the replacement municipal room and used nothing_found.
+- NH0254 · Reused the three NH0196 pages from Andover Public Libraries. The joint site names East Andover and specifically directs patrons to Bachelder for equipment availability.
+- NH0253 · Excluded Boston passes reserved through Durham and an independent preschool book mailing program. Madbury's site describes those services without confirming a Madbury card benefit.
+- NJ0006 · Northfield’s former library domain redirected robots to an unrelated domain. Did not follow the redirect. Current official site unresolved. Stopped on this host and deferred the record.
+- NJ0001 · Stopped all requests when the eighth page attempt, /hotspots/, returned HTTP 429. Saved evidence from the seven successful pages. Hotspot terms come exclusively from the borrowing policy. The databases index had no individual listings in its static text.
+- NJ0003 · Used the official Atlantic City hostname without www after the www certificate failed hostname verification. Checked its separate robots policy before reading content.
+- NJ0004 · Linwood returned HTTP 429 on the seventh attempted page, /about-us/. Stopped all requests. Recorded only the six successful pages. COIL membership alone did not establish reciprocal eligibility.
+- NJ0005 · Margate lists 19 venues under the cardholder pass program. Kept the exact program sentence and the corresponding venue terms for each. Did not attribute a general newspaper database description to the New York Times.
+- NJ0012 · Cliffside Park returned HTTP 511 with an access stop on its homepage. No content read. Stopped on this host and deferred the record.
+- NJ0019 · Rejected a same-name Illinois homepage before using any evidence. The [New Jersey directory](https://librarylinknj.org/library/2416) identifies 210 Lee Street, Elmwood Park, NJ 07407. Counted the discarded homepage against the request budget.
+- NJ0008 · Printing is explicitly available from three desktops. The source sentence has no terminal punctuation. The equipment page supplies named items and loan periods under a shared eligibility sentence.
+- NJ0009 · Preserved each loan-period and pickup row with the collection's borrowing sentence. Merged overlapping children's and general listings. Kept discounts for showing a card separate from reserved museum passes.
+- NJ0011 · Stopped the queue after HTTP 429 on the newspaper page. Recorded the homepage, using-the-library page and learning/research directory only. Newspaper database evidence is from the directory.
+- NJ0013 · Closter lists an annual $600 nonresident fee and limits paid cards to its own materials. Applied the BCCLS statement to resident cards and retained the separate resident requirement for passes. The homepage has complete imperatives without terminal punctuation for digital services.
+- NJ0014 · Cresskill's resident eligibility sentence specifies age five and proof of residence. The following free-card fragment lacks its subject, so no resident fee was inferred.
+- NJ0015 · Demarest lists both under 18 and under five for Storm King child admission. Preserved both passages and omitted the disputed age limit from the summary.
+- NJ0017 · East Rutherford lists notary service as temporarily suspended. Omitted it. Used the mobile hotspot policy text and omitted any claim based solely on the hoopla link.
+- NJ0018 · Edgewater repeats Newark Museum in the pass list. Counted it once. Retained the source's unusual fax price spelling without interpreting it.
+- NJ0019 · The verified Elmwood Park page gives a separate annual subscription fee and a local courtesy card. Preserved the exact labeled fee schedule. Seven New Jersey pages plus one discarded Illinois match exhausted the page budget.
+- NJ0020 · Emerson's museum page lists a $10 daily late fee while the loan table says $15. Preserved both quotations and did not select a fee. Excluded the unavailable notary service and a national park program unrelated to holding a library card.

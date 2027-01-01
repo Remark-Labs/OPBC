@@ -1,0 +1,602 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Atlantic County residents need current ID and proof of address. Children 13 and under need permission.",
+      "quote": "All Atlantic County Residents\nCurrent ID and proof of address.There is no minimum age to join. Children 13 and under must have a parent or legal guardian’s permission.",
+      "url": "https://atlanticlibrary.org/join-the-library/",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "If a patron does not live in a member municipality, but owns a business or property in a member municipality, he/she is eligible for a free library card.",
+      "quote": "If a patron does not live in a member municipality, but owns a business or property in a member municipality, he/she is eligible for a free library card.",
+      "url": "https://atlanticlibrary.org/join-the-library/",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": {
+      "details": "$60 yearly, $25 for four months or $10 for one month for applicants outside eligibility categories.",
+      "quote": "Those who do not meet the above criteria are able to pay a fee to join our library system. We offer a $60 yearly membership, a $25 seasonal membership, which expires four months from registration date, and a $10 one month membership. Purchased memberships can be shared with immediate family members but follow same checkout limits as a single user.",
+      "url": "https://atlanticlibrary.org/join-the-library/",
+      "date_read": "2027-01-01"
+    },
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Requires a participating system card and proof of residency in a member community.",
+      "quote": "Members of county library systems that have reciprocal agreements with Atlantic County Library System. The individual must have a library card with one of the following reciprocal library systems and show proof of residency in a member community of that library system:\nBurlington County Library (All communities except Moorestown, Mount Laurel, Willingboro)",
+      "url": "https://atlanticlibrary.org/join-the-library/",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": {
+      "details": "Apply for a temporary 60 day library card using our online form.",
+      "quote": "Apply for a temporary 60 day library card using our online form.",
+      "url": "https://atlanticlibrary.org/join-the-library/",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "research_and_reference_databases",
+      "name": "Temporary digital access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Temporary ACLS cards give users access to digital media and databases only.",
+      "quote": "Temporary ACLS cards give users access to digital media and databases only.",
+      "url": "https://atlanticlibrary.org/join-the-library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Any cards not picked up within 60 days of the applicant being notified will be deactivated.",
+          "url": "https://atlanticlibrary.org/join-the-library/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Apply for a temporary 60 day library card using our online form.",
+          "url": "https://atlanticlibrary.org/join-the-library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Loans, holds and branch returns",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Each library account is allowed a total of 50 borrowed items and 50 hold requests.",
+      "quote": "Each library account is allowed a total of 50 borrowed items and 50 hold requests.",
+      "url": "https://atlanticlibrary.org/borrowing-policy/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Borrowed items may be returned at any branch.",
+          "url": "https://atlanticlibrary.org/borrowing-policy/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Books: A total of 50 may be borrowed.",
+          "url": "https://atlanticlibrary.org/borrowing-policy/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Loan period is typically 21 days but may vary depending on item type.",
+          "url": "https://atlanticlibrary.org/borrowing-policy/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "A maximum of 3 books on one topic may be borrowed at one time.",
+          "url": "https://atlanticlibrary.org/borrowing-policy/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Audiobooks: A total of 6 may be borrowed for 21 days.",
+          "url": "https://atlanticlibrary.org/borrowing-policy/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Music CDs: A total of 6 may be borrowed for 21 days.",
+          "url": "https://atlanticlibrary.org/borrowing-policy/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "DVDs: A total of 4 may be borrowed for 7 days.",
+          "url": "https://atlanticlibrary.org/borrowing-policy/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Borrower must be 18 years old.",
+          "url": "https://atlanticlibrary.org/borrowing-policy/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Playaway Audiobooks: A total of 6 may be borrowed for 21 days.",
+          "url": "https://atlanticlibrary.org/borrowing-policy/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Borrowing privileges will be suspended on accounts with fines of $6.00 or more and/or with overdue Juvenile items.",
+          "url": "https://atlanticlibrary.org/borrowing-policy/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "2BOOKS2GO and 2MOVIES2GO",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "2BOOKS2GO (Special collection of new and popular books): A total of 2 may be borrowed for 7 days.",
+      "quote": "2BOOKS2GO (Special collection of new and popular books): A total of 2 may be borrowed for 7 days.",
+      "url": "https://atlanticlibrary.org/borrowing-policy/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "2MOVIES2GO (Current, in demand, DVDs): A total of 2 may be borrowed for 2 days.",
+          "url": "https://atlanticlibrary.org/borrowing-policy/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Borrower must be 18.",
+          "url": "https://atlanticlibrary.org/borrowing-policy/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Items from the “2Books2Go” and “2Movies2Go” collections may not be renewed.",
+          "url": "https://atlanticlibrary.org/borrowing-policy/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Magazine loans",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Magazines: A total of 10, with a maximum of 3 of any title, may be borrowed for 21 days.",
+      "quote": "Magazines: A total of 10, with a maximum of 3 of any title, may be borrowed for 21 days.",
+      "url": "https://atlanticlibrary.org/borrowing-policy/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "All items, except Interlibrary Loan (ILL) materials, may be renewed as long as they are not on request by another person, have not reached their renewal limit, and/or the patron’s account has not been blocked.",
+      "quote": "All items, except Interlibrary Loan (ILL) materials, may be renewed as long as they are not on request by another person, have not reached their renewal limit, and/or the patron’s account has not been blocked.",
+      "url": "https://atlanticlibrary.org/borrowing-policy/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Books, Audiobooks, Magazines and Music CDs may be renewed up to 4 times.",
+          "url": "https://atlanticlibrary.org/borrowing-policy/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Items from the “2Books2Go” and “2Movies2Go” collections may not be renewed.",
+          "url": "https://atlanticlibrary.org/borrowing-policy/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "DVDs and Playaway Views may only be renewed one time for an additional 7 days if there are no holds on the items.",
+          "url": "https://atlanticlibrary.org/borrowing-policy/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "If there are no holds on the item, or if the patron is not “blocked,” all Juvenile material will automatically be renewed on the due date.",
+          "url": "https://atlanticlibrary.org/borrowing-policy/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Juvenile Books, Audiobooks, Magazines and Music CDs will renew up to 3 more times.",
+          "url": "https://atlanticlibrary.org/borrowing-policy/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Juvenile DVDs and Playaways will renew 1 more time.",
+          "url": "https://atlanticlibrary.org/borrowing-policy/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "ACLS Mobile App",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Browse the catalog, place holds, renew checkouts, and more.",
+      "quote": "Browse the catalog, place holds, renew checkouts, and more.",
+      "url": "https://atlanticlibrary.org/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Computers and Wi-Fi",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "All ACLS branches have free Wi-Fi as well as public computers that provide access to the internet, industry standard programs like Microsoft Office, and printers.",
+      "quote": "All ACLS branches have free Wi-Fi as well as public computers that provide access to the internet, industry standard programs like Microsoft Office, and printers.",
+      "url": "https://atlanticlibrary.org/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "ACLS is part of a cooperative lending program (ILL) which allows our patrons access to millions of items nationwide.",
+      "quote": "ACLS is part of a cooperative lending program (ILL) which allows our patrons access to millions of items nationwide.",
+      "url": "https://atlanticlibrary.org/library-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "ILL Items: 5¢ per day, $6.00 no pick-up fee.",
+          "url": "https://atlanticlibrary.org/borrowing-policy/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Charges for Interlibrary Loan items are set by, and paid to, the original lending library.",
+          "url": "https://atlanticlibrary.org/borrowing-policy/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting rooms",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Meeting rooms provide a space for bringing the community together.",
+      "quote": "Meeting rooms provide a space for bringing the community together.",
+      "url": "https://atlanticlibrary.org/library-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "They may be used by groups holding gatherings of a civic, cultural, or educational nature.",
+          "url": "https://atlanticlibrary.org/library-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Mobile printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Securely print from a mobile phone, tablet, PC, or laptop, both remotely and at any ACLS branch.",
+      "quote": "Securely print from a mobile phone, tablet, PC, or laptop, both remotely and at any ACLS branch.",
+      "url": "https://atlanticlibrary.org/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Fiero Code",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Build a website, video game, app or animations with this learn-to-code software program designed for ages 8-18.",
+      "quote": "Your ACLS card gets you access to all these services 24/7.",
+      "url": "https://atlanticlibrary.org/online-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Build a website, video game, app or animations with this learn-to-code software program designed for ages 8-18.",
+          "url": "https://atlanticlibrary.org/online-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Freegal Music",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Download or stream music from over 28,000 labels that originate in over 80 countries plus the complete Sony digital music collection.",
+      "quote": "Your ACLS card gets you access to all these services 24/7.",
+      "url": "https://atlanticlibrary.org/online-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Download or stream music from over 28,000 labels that originate in over 80 countries plus the complete Sony digital music collection.",
+          "url": "https://atlanticlibrary.org/online-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Hoopla books and comics",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Discover audiobooks, eBooks, music, movies, TV shows, comics/graphic novels & magazines.",
+      "quote": "Your ACLS card gets you access to all these services 24/7.",
+      "url": "https://atlanticlibrary.org/online-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Discover audiobooks, eBooks, music, movies, TV shows, comics/graphic novels & magazines.",
+          "url": "https://atlanticlibrary.org/online-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla music and video",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Discover audiobooks, eBooks, music, movies, TV shows, comics/graphic novels & magazines.",
+      "quote": "Your ACLS card gets you access to all these services 24/7.",
+      "url": "https://atlanticlibrary.org/online-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Discover audiobooks, eBooks, music, movies, TV shows, comics/graphic novels & magazines.",
+          "url": "https://atlanticlibrary.org/online-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Hoopla magazines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Discover audiobooks, eBooks, music, movies, TV shows, comics/graphic novels & magazines.",
+      "quote": "Your ACLS card gets you access to all these services 24/7.",
+      "url": "https://atlanticlibrary.org/online-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Discover audiobooks, eBooks, music, movies, TV shows, comics/graphic novels & magazines.",
+          "url": "https://atlanticlibrary.org/online-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby eBooks & Audiobooks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "eBook and eAudiobook collection available to patrons 24/7 through ACLS’s partnership with the South Jersey Regional Library Consortium.",
+      "quote": "Your ACLS card gets you access to all these services 24/7.",
+      "url": "https://atlanticlibrary.org/online-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "eBook and eAudiobook collection available to patrons 24/7 through ACLS’s partnership with the South Jersey Regional Library Consortium.",
+          "url": "https://atlanticlibrary.org/online-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby eMagazines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "A digital service which allows users to search, browse & checkout 3,000+ downloadable magazines in 18+ different languages.",
+      "quote": "Your ACLS card gets you access to all these services 24/7.",
+      "url": "https://atlanticlibrary.org/online-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "A digital service which allows users to search, browse & checkout 3,000+ downloadable magazines in 18+ different languages.",
+          "url": "https://atlanticlibrary.org/online-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Language-learning system that teaches conversation skills for over 70 languages, as well as a variety of English as a Second Language courses.",
+      "quote": "Your ACLS card gets you access to all these services 24/7.",
+      "url": "https://atlanticlibrary.org/online-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Language-learning system that teaches conversation skills for over 70 languages, as well as a variety of English as a Second Language courses.",
+          "url": "https://atlanticlibrary.org/online-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mometrix eLibrary",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Online study guides, flashcards, tutorials & practice tests for over 1000 different standardized exams.",
+      "quote": "Your ACLS card gets you access to all these services 24/7.",
+      "url": "https://atlanticlibrary.org/online-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Online study guides, flashcards, tutorials & practice tests for over 1000 different standardized exams.",
+          "url": "https://atlanticlibrary.org/online-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Northstar Online Learning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Learn or improve your computer & digital literacy skills.",
+      "quote": "Your ACLS card gets you access to all these services 24/7.",
+      "url": "https://atlanticlibrary.org/online-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Learn or improve your computer & digital literacy skills.",
+          "url": "https://atlanticlibrary.org/online-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "TumbleBook Library",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Animated talking books, eBooks, read-alongs, videos, audiobooks & games for pre-school & K-3 level kids.",
+      "quote": "Your ACLS card gets you access to all these services 24/7.",
+      "url": "https://atlanticlibrary.org/online-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Animated talking books, eBooks, read-alongs, videos, audiobooks & games for pre-school & K-3 level kids.",
+          "url": "https://atlanticlibrary.org/online-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Tutor.com",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Provides homework help with certified tutors and assessment quizzes as well as resume and cover letter templates, interview guidelines and more for job seekers.",
+      "quote": "Your ACLS card gets you access to all these services 24/7.",
+      "url": "https://atlanticlibrary.org/online-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Provides homework help with certified tutors and assessment quizzes as well as resume and cover letter templates, interview guidelines and more for job seekers.",
+          "url": "https://atlanticlibrary.org/online-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Books by Mail",
+      "limits": "unknown",
+      "restrictions": "Registered Outreach patrons.",
+      "details": "With our Books-By-Mail service, you have a FREE lending library right in your mailbox!",
+      "quote": "With our Books-By-Mail service, you have a FREE lending library right in your mailbox!",
+      "url": "https://atlanticlibrary.org/booksbymail/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Best sellers, paperbacks, DVDs, CDs, and Playaways are all available for the asking.",
+          "url": "https://atlanticlibrary.org/booksbymail/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "In fact, just about every item owned by the library system may be requested — the exception is Reference materials which must be used in the library.",
+          "url": "https://atlanticlibrary.org/booksbymail/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Once we receive and can fill your request, we’ll mail the books directly to your home complete with all you need to send them back to us.",
+          "url": "https://atlanticlibrary.org/booksbymail/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Our Books-by-Mail service is available for qualifying patrons.",
+          "url": "https://atlanticlibrary.org/booksbymail/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "User must be registered as an Outreach patron for items to be delivered through Books-By-Mail.",
+          "url": "https://atlanticlibrary.org/booksbymail/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Large print books by mail",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Large print books and audiobooks are the most frequently requested items.",
+      "quote": "Large print books and audiobooks are the most frequently requested items.",
+      "url": "https://atlanticlibrary.org/booksbymail/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "With our Books-By-Mail service, you have a FREE lending library right in your mailbox!",
+          "url": "https://atlanticlibrary.org/booksbymail/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Once we receive and can fill your request, we’ll mail the books directly to your home complete with all you need to send them back to us.",
+          "url": "https://atlanticlibrary.org/booksbymail/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "User must be registered as an Outreach patron for items to be delivered through Books-By-Mail.",
+          "url": "https://atlanticlibrary.org/booksbymail/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Wi-Fi hotspot",
+      "limits": "One device for 14 days. One 14-day renewal without holds.",
+      "restrictions": "Borrowers must be 18.",
+      "details": "Wi-Fi Hotspot: 1 device may be borrowed per patron for 14 days.",
+      "quote": "Wi-Fi Hotspot: 1 device may be borrowed per patron for 14 days.",
+      "url": "https://atlanticlibrary.org/borrowing-policy/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Borrowers must be 18.",
+          "url": "https://atlanticlibrary.org/borrowing-policy/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Wi-Fi Hotspots may be renewed for an additional 14 days, up to 1 time, if there are no holds on the item.",
+          "url": "https://atlanticlibrary.org/borrowing-policy/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Wi-Fi Hotpots: $1 per day, maximum fine $10 per item.",
+          "url": "https://atlanticlibrary.org/borrowing-policy/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://atlanticlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://atlanticlibrary.org/join-the-library/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://atlanticlibrary.org/borrowing-policy/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://atlanticlibrary.org/library-services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://atlanticlibrary.org/online-services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://atlanticlibrary.org/databases/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://atlanticlibrary.org/booksbymail/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    }
+  ]
+}
