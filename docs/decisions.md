@@ -1,5 +1,26 @@
 # Decisions
 
+## 2027-01-01 · Initial outage evidence and shared lending access
+
+- Matched the nine missing initial failures to the logs for
+  [Connecticut](workers/1.md), [Indiana](workers/5.md) and
+  [Missouri](workers/3.md). West Woodstock's robots endpoint returned
+  HTTP 500 twice. Brook and the seven Missouri endpoints each timed
+  out twice before responding. Keep January 1 as the initial day.
+  All 52 open outages in this snapshot have dated URLs. No later-day
+  retries are credited yet.
+- [eGO CT](https://egoct.org/), the [Indiana Digital Library](https://idl.overdrive.com/support/card)
+  and [Missouri Libraries 2Go](https://molib2go.overdrive.com/support/card)
+  identify 37 systems with unavailable local sources, including all nine
+  outages above and 28 exclusions. Preserve the exclusions and the retry
+  obligations. Count no local reads for these partner records. Reuse
+  the archived collection descriptions and retain the directory entry
+  for each system. No requests went to excluded library hosts.
+- Match by system and state. Use the additional Stockton and Waynesville
+  entries to disambiguate Cedar and Pulaski counties. Distinguish
+  Washington Carnegie from Washington Township, Oregon Public from
+  Oregon County, Bloomfield from Brookfield and La Porte from Porter.
+
 ## 2027-01-01 · Nevada systems NV0028 through NV0020
 
 - The [Silver Star directory](https://silverstarcoop.overdrive.com/support/card)
