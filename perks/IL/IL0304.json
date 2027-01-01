@@ -1,0 +1,196 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Bring state-issued ID showing identity and residence in the district.",
+      "url": "https://www.mhfglibrary.org/librarycard",
+      "date_read": "2027-01-01",
+      "quote": "If you reside within our District's limits, great! Just come on by with your state-issued ID to show us who you are and where you live. We'll sign you up!"
+    },
+    "non_residents": {
+      "details": "Staff can help people who live outside all library districts seek access.",
+      "url": "https://www.mhfglibrary.org/librarycard",
+      "date_read": "2027-01-01",
+      "quote": "If your residence does not fall under ANY library's district, we can still help you gain access. Stop by and we will help you through the process."
+    },
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Use a home library card to borrow books when living in another district.",
+      "url": "https://www.mhfglibrary.org/librarycard",
+      "date_read": "2027-01-01",
+      "quote": "Even if you reside in another district, you will be able to check out books at our branch. You just have to use your home library's card to do so. Visit your local library to update your card and ask for help requesting materials."
+    },
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Replacement card",
+      "details": "Replace a card for free.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.mhfglibrary.org/circulation-policies",
+      "date_read": "2027-01-01",
+      "quote": "There is no fee for a replacement card."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary Loan",
+      "details": "Request materials outside the collection.",
+      "limits": "Local loan periods apply. Renewals may be unavailable. Borrower pays any overdue or replacement charges and out-of-state postage.",
+      "restrictions": "unknown",
+      "url": "https://www.mhfglibrary.org/circulation-policies",
+      "date_read": "2027-01-01",
+      "quote": "Materials that are not part of our collection, but requested by patrons, can be borrowed from other libraries through interlibrary loan. The loan period is the same as that of our library. The lending library may NOT renew interlibrary loan materials.",
+      "additional_sources": [
+        {
+          "quote": "Overdue fees and replacement costs for lost or damaged materials are the responsibility of the borrower.",
+          "url": "https://www.mhfglibrary.org/circulation-policies",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Mailing fees for out-of-state materials are the responsibility of the borrower.",
+          "url": "https://www.mhfglibrary.org/circulation-policies",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Loan Period Books: 14 Days Magazines: 14 Days Audio Books: 14 Days DVD's/CD's: 7 Days",
+          "url": "https://www.mhfglibrary.org/circulation-policies",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free borrowing",
+      "details": "No overdue fines for local items.",
+      "limits": "Lost and damaged items remain chargeable.",
+      "restrictions": "unknown",
+      "url": "https://www.mhfglibrary.org/circulation-policies",
+      "date_read": "2027-01-01",
+      "quote": "We are a fine-free library! Lost & damaged items will still need to be paid for."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "details": "Renew in person, by email, phone or online.",
+      "limits": "Two loan periods. Books, magazines and audiobooks circulate for 14 days and DVDs and CDs for seven days.",
+      "restrictions": "unknown",
+      "url": "https://www.mhfglibrary.org/circulation-policies",
+      "date_read": "2027-01-01",
+      "quote": "All materials may be renewed for two loan periods. Materials can be renewed at the library, by email, by telephone, or online by borrower using their User ID and PIN.",
+      "additional_sources": [
+        {
+          "quote": "Loan Period Books: 14 Days Magazines: 14 Days Audio Books: 14 Days DVD's/CD's: 7 Days",
+          "url": "https://www.mhfglibrary.org/circulation-policies",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Cricut",
+      "details": "Computer-controlled cutting with mat, tools and sticker printer.",
+      "limits": "Reserve after library certification.",
+      "restrictions": "Bring a device with Cricut Design Space and staff-approved materials.",
+      "url": "https://www.mhfglibrary.org/makerspace-policies",
+      "date_read": "2027-01-01",
+      "quote": "The Cricut is a computer-controlled cutting machine that allows patrons to create designs for crafting or personalizing items such as shirts, mugs, greeting cards, etc.",
+      "additional_sources": [
+        {
+          "quote": "A 12” x 12” cutting mat and other basic tools, such as scissors, are available when using the Cricut. An Inkjet printer is also available for sticker printing.",
+          "url": "https://www.mhfglibrary.org/makerspace-policies",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Patrons must provide their own materials to be cut. Patrons must have their own device with Cricut Design Space downloaded to use the Cricut.",
+          "url": "https://www.mhfglibrary.org/makerspace-policies",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Materials used in the Cricut must be approved by library staff. To reserve the Cricut, one must first successfully complete the library’s Cricut certification class.",
+          "url": "https://www.mhfglibrary.org/makerspace-policies",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Once certified, patrons can use the Cricut Cutting Machine by visiting in-person or calling during our open hours (Not all materials are adhesive. Be mindful of the materials your project requires when selecting materials to purchase.)",
+          "url": "https://www.mhfglibrary.org/makerspace-policies",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Borrow ebooks and audiobooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.mhfglibrary.org/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "The Libby app was built with [love] for readers to enjoy ebooks, audiobooks, and magazines from their library. Inspired by user and library feedback, Libby was designed to get people reading as quickly and seamlessly as possible."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "details": "Read digital magazines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.mhfglibrary.org/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "The Libby app was built with [love] for readers to enjoy ebooks, audiobooks, and magazines from their library. Inspired by user and library feedback, Libby was designed to get people reading as quickly and seamlessly as possible."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Digital book loans",
+      "details": "Borrow digital audiobooks and ebooks through the app.",
+      "limits": "Five at a time.",
+      "restrictions": "unknown",
+      "url": "https://www.mhfglibrary.org/ebooks",
+      "date_read": "2027-01-01",
+      "quote": "You can borrow up to 5 digital audiobooks or eBooks at a time. Download the app to your device and then search for items inside the app to get started. This is an app only reading app. you can read on a Kindle Fire or like device, but not Paperwhite Kindle devices."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.mhfglibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.mhfglibrary.org/librarycard",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.mhfglibrary.org/in-person-services",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.mhfglibrary.org/circulation-policies",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.mhfglibrary.org/makerspace-policies",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.mhfglibrary.org/ebooks",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.mhfglibrary.org/kids-online",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.mhfglibrary.org/specialbooks",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}
