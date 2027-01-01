@@ -1835,6 +1835,32 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-01 · Worker 5 · Batch 17
+
+- MA0019 describes several databases and streaming services without stating the vendor in the sentence. Used descriptive names and omitted inferred brands. The card page confirms immediate electronic access without quoting a fee.
+- MA0018 uses the municipal site after the directory address failed TLS. The pass page contains no offer sentence. The services list promises future delivery information and does not confirm hotspot loan terms. Omitted those services.
+- MA0011 distinguishes catalog requests on the Library of Things page from system-wide holds excluded by policy. Preserved the two conditions without claiming transfers between branches. Used the published rule for Kanopy play credits without converting them to tickets.
+- MA0012 meeting policy specifies in-person requests while a separate resources page mentions online booking. Recorded the shared circulation desk option. Service names on the About page without a supporting sentence were omitted.
+- MA0020 Sturgis gives conflicting meeting room maxima of 30 and 50. Retained both passages and reported only the shared minimum. Used the registration page for out-of-state eligibility.
+- MA0022 applied the specific games and puzzles renewal exception over the general Things rule. Omitted Smith College’s no-pass admission and the USS Constitution Museum during its stated January closure. Did not infer free admission from a group size alone.
+- MA0031 returned 403 for robots.txt. Left pending because neither a disallow rule nor an outage was confirmed.
+- MA0014 suspended local hoopla as of September 1, 2026. Omitted offerings tied to a separate Boston Public Library eCard.
+- MA0015 links to two versions of its museum page. Counted the passes once. The state park pass is for parking only, and its separate overdue rate overrides the general museum rate.
+- MA0016 confirms adult hotspot eligibility and overdue charges on the circulation policy page. Used the linked 2022 loan announcement for duration and device count. Historical blog posts from 2014–16 did not establish current database subscriptions.
+- MA0032 links to two URL variants serving identical pass instructions. Recorded both visits and cited the first once. Omitted digital platforms appearing only in navigation.
+- MA0024 quotes two days for museum passes on Borrowing and three library days on Museum Passes. Omitted the disputed term. The FAQ requires parental permission under 13 while Borrowing specifies through 14. Kept the shared youth application requirements without a cutoff. Delivery explicitly unavailable.
+- MA0033 lists games, STEM kits, Chromebooks, cake pans and telescopes in the collection without confirming checkout. Omitted those loans. Museum link returned 404 and database listings did not confirm current access.
+- MA0015 omits price-only or label-only lines for copies, notary, Wi-Fi and microfilm. The general services introduction does not independently establish these offerings.
+- MA0034 gives conflicting replacement billing dates (19 and 30 days). Recorded only the consistent fine and fee terms.
+- MA0028 uses municipal policies. The linked catalog disallowed crawling. Omitted device and telescope policy links without loan terms.
+- MA0029 deferred. The directory domain labels its content an incomplete archive demo, and the municipal library page denied access.
+- MA0025 uses Bellingham’s municipal library site because the directory domain reset both connections. Excluded the separately issued Boston eCard and public Project Gutenberg collection.
+- MA0035 omits discontinued hoopla, unavailable seasonal rentals, and museum price tables without supporting sentences. Physical and digital card benefits are distinguished.
+- MA0030 deferred for incomplete text on all eight pages. Navigation alone cannot establish services.
+- MA0036 museum reservation page contained no service text. The returns policy mentions passes without stating admission terms. Omitted a pass claim.
+- MA0039 omits a network access sentence containing a credential. Only the explicitly described public laptops are included for computer access.
+- MA0038 uses the current town library site. The pass page establishes eligibility for MVLC cardholders but does not establish general reciprocal borrowing.
+
 ## 2027-01-01 · Worker 5 · Batch 16
 
 - IN0234 gives nonresident and PLAC prices in a list only. Left those card fields unknown. The off-site resource redirect was not followed.

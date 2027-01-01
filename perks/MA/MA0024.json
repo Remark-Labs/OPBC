@@ -1,0 +1,603 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Belchertown residents can apply with ID and proof of address.",
+      "quote": "All Belchertown residents are eligible for a Library Card. Please come to the library with ID & proof of address to request a card. If you have a card from a CWMARS library you can continue to use your card with us.",
+      "url": "https://clapplibrary.org/borrow/",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Residents of towns with noncertified libraries are excluded from borrowing.",
+      "quote": "The Clapp Memorial Library does not extend borrowing privileges to residents of cities or towns with a noncertified library, nor to the decertified library itself. This policy is based on reciprocal borrowing policies established by the Massachusetts Board of Library Commissioners:",
+      "url": "https://clapplibrary.org/borrow/",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Any C/WMARS member card in good standing accepted.",
+      "quote": "A library card in good standing from any C/WMARS member library may be used here. To get a new card, present a picture ID and fill out a library application. The card is free. While there is no minimum age for a library card, a Parental Permission form must be completed and signed for children under 13.",
+      "url": "https://clapplibrary.org/faq/",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": {
+      "details": "An eCard gives access to most online collections. Upgrade in person for full borrowing privileges.",
+      "quote": "Patrons who want access to our online resources online, such as Overdrive, can sign up for an eCard. This card allows access to most of our online collections and resources. This card can be updated to a regular card with full library borrowing privileges by visiting us in person.",
+      "url": "https://clapplibrary.org/faq/",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "hotspots_and_devices",
+      "name": "Mobile Wi-Fi hotspots",
+      "limits": "14 days without renewal. Hand back at Clapp circulation and wait 24 hours to borrow again. Deactivation and replacement charges after five days overdue.",
+      "restrictions": "Ages 16+, card in good standing and signed agreement.",
+      "details": "Borrow one hotspot per household for up to ten devices.",
+      "quote": "The Clapp Memorial Library offers the loan of a mobile wi-fi hotspot to patrons ages 16+, limited to one hotspot per household per loan period. Up to 10 devices can be connected to a hotspot at one time.\nLibrary cardholders in good standing may check out a hotspot for 14 days, no renewals.\nBorrowers must complete and sign the Clapp Memorial Library Hotspot Borrowing Agreement.\nPresentation of a library card is required to check out the hotspot.",
+      "url": "https://clapplibrary.org/hotspot/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The hotspot must be returned to the Clapp Memorial Library ONLY and handed directly to a circulation staff member. Patron must wait while staff member checks for parts. Book drop returns are not allowed. Hotspots will not be sent through delivery to another library.\nIf overdue, after 5 days, the hotspot will be deactivated and full replacement cost and accessories will be charged to the cardholder’s account.\nThe hotspot cannot be “claimed returned.”\nIn order to promote and facilitate access of this service, on returning a Hotspot, Patrons must wait 24 hours before borrowing an additional Hotspot.",
+          "url": "https://clapplibrary.org/hotspot/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Digital books",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access streaming audiobooks and children’s ebooks.",
+      "quote": "In addition to our books, CDs, DVDs and robot or computer kits, we are pleased to offer a large and vibrant collection of digital and online materials!\nFrom streaming audio books to language learning programs, comic books to feature films, downloadable digital magazines to resources for genealogical research — we’ve got it.\nWe also have e-Books for kids, video / storybook pairings, and access to 10 online newspapers in Western Massachusetts.",
+      "url": "https://clapplibrary.org/e-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Digital periodicals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read digital magazines and ten western Massachusetts newspapers.",
+      "quote": "In addition to our books, CDs, DVDs and robot or computer kits, we are pleased to offer a large and vibrant collection of digital and online materials!\nFrom streaming audio books to language learning programs, comic books to feature films, downloadable digital magazines to resources for genealogical research — we’ve got it.\nWe also have e-Books for kids, video / storybook pairings, and access to 10 online newspapers in Western Massachusetts.",
+      "url": "https://clapplibrary.org/e-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Language learning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use online language learning programs.",
+      "quote": "In addition to our books, CDs, DVDs and robot or computer kits, we are pleased to offer a large and vibrant collection of digital and online materials!\nFrom streaming audio books to language learning programs, comic books to feature films, downloadable digital magazines to resources for genealogical research — we’ve got it.\nWe also have e-Books for kids, video / storybook pairings, and access to 10 online newspapers in Western Massachusetts.",
+      "url": "https://clapplibrary.org/e-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Genealogy resources",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use online family history resources.",
+      "quote": "In addition to our books, CDs, DVDs and robot or computer kits, we are pleased to offer a large and vibrant collection of digital and online materials!\nFrom streaming audio books to language learning programs, comic books to feature films, downloadable digital magazines to resources for genealogical research — we’ve got it.\nWe also have e-Books for kids, video / storybook pairings, and access to 10 online newspapers in Western Massachusetts.",
+      "url": "https://clapplibrary.org/e-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Digital films",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Watch feature films.",
+      "quote": "In addition to our books, CDs, DVDs and robot or computer kits, we are pleased to offer a large and vibrant collection of digital and online materials!\nFrom streaming audio books to language learning programs, comic books to feature films, downloadable digital magazines to resources for genealogical research — we’ve got it.\nWe also have e-Books for kids, video / storybook pairings, and access to 10 online newspapers in Western Massachusetts.",
+      "url": "https://clapplibrary.org/e-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find recommendations, reviews and book lists.",
+      "quote": "NoveList—Find your next read, make book lists, check out reviews, and more!",
+      "url": "https://clapplibrary.org/e-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Borrowing limit",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Up to 50 items at one time.",
+      "quote": "You are allowed a maximum of 50 items checked out on your card at any given time. Otherwise, we do not limit the number of items that can be borrowed.",
+      "url": "https://clapplibrary.org/faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Loans and renewals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Books and music CDs circulate three weeks, DVDs and magazines one week. One automatic renewal.",
+      "quote": "The loan period for books and music CDs is 3 weeks. DVDs and magazines circulate for one week. These items will automatically renew for 1 additional loan period.",
+      "url": "https://clapplibrary.org/faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Book drop",
+      "limits": "Desk-only returns include hotspots, ukuleles and telescopes.",
+      "restrictions": "unknown",
+      "details": "Return most materials any time at the front entrance.",
+      "quote": "The dropbox at the front entrance of the Library is currently open 24 hours/day. Most materials can be returned in the dropbox except those specifically designated as circulation desk return only (hotspot, ukulele, telescope, etc.).",
+      "url": "https://clapplibrary.org/faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Overdue fines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Generally fine free. Listed specialty items including hotspots, telescope, museum passes, Finch Robots and Makey Makeys incur $1 per day. Lost items billed at replacement cost.",
+      "quote": "The Clapp Memorial Library has gone fine free.\nAn exception exists for some specialty items such as Hotspots, Telescope, Museum Passes, Finch Robots, and Makey Makey’s accrue $1.00 per day overdue fines. Lost items are billed for replacement cost.",
+      "url": "https://clapplibrary.org/borrow/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Computers and Wi-Fi",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Free public computers for cardholders and free Wi-Fi inside and outside.",
+      "quote": "Yes to both. The Library has high speed internet access computers available to Library cardholders. WiFi is available inside and outside the Library.",
+      "url": "https://clapplibrary.org/faq/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "We also offer free WiFi, public computers, and a variety of online resources – for genealogy, learning languages, digital magazines, and animated picture books for kids.",
+          "url": "https://clapplibrary.org/borrow/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Don’t have a computer? Our public computers are free for our patrons to use. More info here.",
+          "url": "https://clapplibrary.org/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Card renewal",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Renew for two years by verifying contact details.",
+      "quote": "To ensure that our records are accurate, cards expire every two years. We will verify your contact information and renew your card for an additional two years.",
+      "url": "https://clapplibrary.org/faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "C/WMARS requests",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Request network delivery for local pickup online or at circulation.",
+      "quote": "Yes. You can browse and request books and other library materials through the C/WMARS online catalog and request delivery to our library for pickup. Requests can also be made at the circulation desk.",
+      "url": "https://clapplibrary.org/faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Network pickup and returns",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Pick up and return items at a C/WMARS library of choice.",
+      "quote": "Yes. You can pick up and return borrowed items at the C/WMARS library of your choice.",
+      "url": "https://clapplibrary.org/faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Children’s Room and Teen Section",
+      "limits": "unknown",
+      "restrictions": "Children must be supervised. Under tens need a caregiver age 14 or older.",
+      "details": "Spaces for children and for grades seven through twelve. Accompanying visitors and borrowers from the collections may enter.",
+      "quote": "The Children’s Room is reserved for use by children, their parent(s) or caregiver(s), and patrons who wish to borrow materials from that area. Children must always be supervised throughout the library. Children under 10 years of age may not be left in the library without a caregiver at least 14 years of age. (also see Unattended Child Policy)\nThe Teen Section is reserved for patrons in grades seven through twelve, those who accompany them, and patrons who wish to borrow materials from that area.",
+      "url": "https://clapplibrary.org/library-policies/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Library of Things",
+      "limits": "Return directly to circulation.",
+      "restrictions": "unknown",
+      "details": "Borrow a ukulele or tabletop telescope.",
+      "quote": "Library of Things: Items included in this category are typically considered “nontraditional” materials. While the range of possibilities is seemingly endless, Clapp offerings are very limited due to the extreme space constraints of the building. The Library currently loans a ukulele, a tabletop telescope, and mobile hotspots. New items will be added dependent upon available storage space.",
+      "url": "https://clapplibrary.org/library-policies/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The dropbox at the front entrance of the Library is currently open 24 hours/day. Most materials can be returned in the dropbox except those specifically designated as circulation desk return only (hotspot, ukulele, telescope, etc.).",
+          "url": "https://clapplibrary.org/faq/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Children’s Museum at Holyoke",
+      "limits": "First come, first served. One pass at a time and one per family daily. No reservations or renewals. Lost envelope $3. Borrower pays for lost museum pass.",
+      "restrictions": "unknown",
+      "details": "Half price for up to six. Under one free. Excludes special events, workshops and programs.",
+      "quote": "The Clapp Memorial Library loans passes to local museums and parks. Thank you to the Friends of the Library for sponsorship of the Museum Pass Program!",
+      "url": "https://clapplibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Passes are loaned on a first come first served basis.\nThey may not be reserved or renewed.\nA pass is loaned for 3 library days and is due back at the end of business on the third day.\nPasses may be returned in the book drop.\nOnly one pass may be checked out at a time. Limit one pass per family per day.\nPasses must be returned in their cases. $3 replacement fee for lost envelopes.\nBorrowers are responsible for the replacement cost of a lost museum pass.",
+          "url": "https://clapplibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Children’s Museum at Holyoke\nHalf price admission for up to 6 visitors, children under 12 months are free.\nPass cannot be used for special events, workshops, or programs.",
+          "url": "https://clapplibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "The Clark Art Institute",
+      "limits": "First come, first served. One pass at a time and one per family daily. No reservations or renewals. Lost envelope $3. Borrower pays for lost museum pass.",
+      "restrictions": "unknown",
+      "details": "One adult per day, single entry.",
+      "quote": "The Clapp Memorial Library loans passes to local museums and parks. Thank you to the Friends of the Library for sponsorship of the Museum Pass Program!",
+      "url": "https://clapplibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Passes are loaned on a first come first served basis.\nThey may not be reserved or renewed.\nA pass is loaned for 3 library days and is due back at the end of business on the third day.\nPasses may be returned in the book drop.\nOnly one pass may be checked out at a time. Limit one pass per family per day.\nPasses must be returned in their cases. $3 replacement fee for lost envelopes.\nBorrowers are responsible for the replacement cost of a lost museum pass.",
+          "url": "https://clapplibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The Clark Art Institute\nAdmits 1 adult per day and may not be used for multiple entries.",
+          "url": "https://clapplibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Eric Carle Museum of Picture Book Art",
+      "limits": "First come, first served. One pass at a time and one per family daily. No reservations or renewals. Lost envelope $3. Borrower pays for lost museum pass.",
+      "restrictions": "unknown",
+      "details": "Two adults and four children.",
+      "quote": "The Clapp Memorial Library loans passes to local museums and parks. Thank you to the Friends of the Library for sponsorship of the Museum Pass Program!",
+      "url": "https://clapplibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Passes are loaned on a first come first served basis.\nThey may not be reserved or renewed.\nA pass is loaned for 3 library days and is due back at the end of business on the third day.\nPasses may be returned in the book drop.\nOnly one pass may be checked out at a time. Limit one pass per family per day.\nPasses must be returned in their cases. $3 replacement fee for lost envelopes.\nBorrowers are responsible for the replacement cost of a lost museum pass.",
+          "url": "https://clapplibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Eric Carle Museum of Picture Book Art\nAdmits 2 adults & 4 children",
+          "url": "https://clapplibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Historic Deerfield",
+      "limits": "First come, first served. One pass at a time and one per family daily. No reservations or renewals. Lost envelope $3. Borrower pays for lost museum pass.",
+      "restrictions": "unknown",
+      "details": "Four visitors.",
+      "quote": "The Clapp Memorial Library loans passes to local museums and parks. Thank you to the Friends of the Library for sponsorship of the Museum Pass Program!",
+      "url": "https://clapplibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Passes are loaned on a first come first served basis.\nThey may not be reserved or renewed.\nA pass is loaned for 3 library days and is due back at the end of business on the third day.\nPasses may be returned in the book drop.\nOnly one pass may be checked out at a time. Limit one pass per family per day.\nPasses must be returned in their cases. $3 replacement fee for lost envelopes.\nBorrowers are responsible for the replacement cost of a lost museum pass.",
+          "url": "https://clapplibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Historic Deerfield\nAdmits 4 visitors",
+          "url": "https://clapplibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Magic Wings Butterfly Conservatory & Gardens",
+      "limits": "First come, first served. One pass at a time and one per family daily. No reservations or renewals. Lost envelope $3. Borrower pays for lost museum pass.",
+      "restrictions": "unknown",
+      "details": "One free visitor per checkout.",
+      "quote": "The Clapp Memorial Library loans passes to local museums and parks. Thank you to the Friends of the Library for sponsorship of the Museum Pass Program!",
+      "url": "https://clapplibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Passes are loaned on a first come first served basis.\nThey may not be reserved or renewed.\nA pass is loaned for 3 library days and is due back at the end of business on the third day.\nPasses may be returned in the book drop.\nOnly one pass may be checked out at a time. Limit one pass per family per day.\nPasses must be returned in their cases. $3 replacement fee for lost envelopes.\nBorrowers are responsible for the replacement cost of a lost museum pass.",
+          "url": "https://clapplibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Magic Wings Butterfly Conservatory & Gardens\nFree admission for one visitor.\nPunch card membership pass, one punch per check out.",
+          "url": "https://clapplibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "park_passes",
+      "name": "Massachusetts DCR Parks Pass",
+      "limits": "First come, first served. One pass at a time and one per family daily. No reservations or renewals. Lost envelope $3. Borrower pays for lost museum pass.",
+      "restrictions": "unknown",
+      "details": "Free parking for one vehicle at DCR facilities with parking fees.",
+      "quote": "The Clapp Memorial Library loans passes to local museums and parks. Thank you to the Friends of the Library for sponsorship of the Museum Pass Program!",
+      "url": "https://clapplibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Passes are loaned on a first come first served basis.\nThey may not be reserved or renewed.\nA pass is loaned for 3 library days and is due back at the end of business on the third day.\nPasses may be returned in the book drop.\nOnly one pass may be checked out at a time. Limit one pass per family per day.\nPasses must be returned in their cases. $3 replacement fee for lost envelopes.\nBorrowers are responsible for the replacement cost of a lost museum pass.",
+          "url": "https://clapplibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Massachusetts DCR Parks Pass\nFree parking for one vehicle at DCR facilities that charge a parking fee (see www.mass.gov/dcr for a full listing of locations).",
+          "url": "https://clapplibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "MASS MoCA",
+      "limits": "First come, first served. One pass at a time and one per family daily. No reservations or renewals. Lost envelope $3. Borrower pays for lost museum pass.",
+      "restrictions": "unknown",
+      "details": "Two adults and two children.",
+      "quote": "The Clapp Memorial Library loans passes to local museums and parks. Thank you to the Friends of the Library for sponsorship of the Museum Pass Program!",
+      "url": "https://clapplibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Passes are loaned on a first come first served basis.\nThey may not be reserved or renewed.\nA pass is loaned for 3 library days and is due back at the end of business on the third day.\nPasses may be returned in the book drop.\nOnly one pass may be checked out at a time. Limit one pass per family per day.\nPasses must be returned in their cases. $3 replacement fee for lost envelopes.\nBorrowers are responsible for the replacement cost of a lost museum pass.",
+          "url": "https://clapplibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "MASS MoCA\nAdmits 2 adults & 2 children",
+          "url": "https://clapplibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Norman Rockwell Museum",
+      "limits": "First come, first served. One pass at a time and one per family daily. No reservations or renewals. Lost envelope $3. Borrower pays for lost museum pass.",
+      "restrictions": "unknown",
+      "details": "Under 19s free. Ten percent off in the store and seasonal café on the visit day.",
+      "quote": "The Clapp Memorial Library loans passes to local museums and parks. Thank you to the Friends of the Library for sponsorship of the Museum Pass Program!",
+      "url": "https://clapplibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Passes are loaned on a first come first served basis.\nThey may not be reserved or renewed.\nA pass is loaned for 3 library days and is due back at the end of business on the third day.\nPasses may be returned in the book drop.\nOnly one pass may be checked out at a time. Limit one pass per family per day.\nPasses must be returned in their cases. $3 replacement fee for lost envelopes.\nBorrowers are responsible for the replacement cost of a lost museum pass.",
+          "url": "https://clapplibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Norman Rockwell Museum\n$10 admission for two patrons, children 18 and under are free.\n10% discount in Museum store and in the Terrace Café (seasonal) on day of visit.",
+          "url": "https://clapplibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "local_discounts_and_partnerships",
+      "name": "Pioneer Valley Symphony",
+      "limits": "First come, first served. One pass at a time and one per family daily. No reservations or renewals. Lost envelope $3. Borrower pays for lost museum pass.",
+      "restrictions": "unknown",
+      "details": "Up to four tickets per event.",
+      "quote": "The Clapp Memorial Library loans passes to local museums and parks. Thank you to the Friends of the Library for sponsorship of the Museum Pass Program!",
+      "url": "https://clapplibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Passes are loaned on a first come first served basis.\nThey may not be reserved or renewed.\nA pass is loaned for 3 library days and is due back at the end of business on the third day.\nPasses may be returned in the book drop.\nOnly one pass may be checked out at a time. Limit one pass per family per day.\nPasses must be returned in their cases. $3 replacement fee for lost envelopes.\nBorrowers are responsible for the replacement cost of a lost museum pass.",
+          "url": "https://clapplibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Pioneer Valley Symphony\nPass is good for up to four tickets per event (adults or children)",
+          "url": "https://clapplibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Springfield Museums",
+      "limits": "First come, first served. One pass at a time and one per family daily. No reservations or renewals. Lost envelope $3. Borrower pays for lost museum pass.",
+      "restrictions": "unknown",
+      "details": "Pay full price for one admission and get half off a second of equal or lesser value. Once daily for groups up to six. Exclusions apply. No advance online registration.",
+      "quote": "The Clapp Memorial Library loans passes to local museums and parks. Thank you to the Friends of the Library for sponsorship of the Museum Pass Program!",
+      "url": "https://clapplibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Passes are loaned on a first come first served basis.\nThey may not be reserved or renewed.\nA pass is loaned for 3 library days and is due back at the end of business on the third day.\nPasses may be returned in the book drop.\nOnly one pass may be checked out at a time. Limit one pass per family per day.\nPasses must be returned in their cases. $3 replacement fee for lost envelopes.\nBorrowers are responsible for the replacement cost of a lost museum pass.",
+          "url": "https://clapplibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Springfield Museums\nBuy one full price admission and receive a 50% discount on the second admission of equal or lesser value. Pass may only be used once per day. Pass cannot be used for groups larger than six.\nDoes not apply to special exhibitions, program or planetarium fees, and cannot be combined with other discount rates or coupons.\nLibrary patrons cannot register online in advance. They must show the Library Pass in our Welcome Center",
+          "url": "https://clapplibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "The Zoo in Forest Park and Education Center",
+      "limits": "First come, first served. One pass at a time and one per family daily. No reservations or renewals. Lost envelope $3. Borrower pays for lost museum pass.",
+      "restrictions": "unknown",
+      "details": "Five guests free excluding parking and special events. Ten percent off in gift shop except animal feed.",
+      "quote": "The Clapp Memorial Library loans passes to local museums and parks. Thank you to the Friends of the Library for sponsorship of the Museum Pass Program!",
+      "url": "https://clapplibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Passes are loaned on a first come first served basis.\nThey may not be reserved or renewed.\nA pass is loaned for 3 library days and is due back at the end of business on the third day.\nPasses may be returned in the book drop.\nOnly one pass may be checked out at a time. Limit one pass per family per day.\nPasses must be returned in their cases. $3 replacement fee for lost envelopes.\nBorrowers are responsible for the replacement cost of a lost museum pass.",
+          "url": "https://clapplibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The Zoo in Forest Park and Education Center\nFree admission for five guests. Does not include parking or special events.\n10% discount in gift shop (excludes animal feed)",
+          "url": "https://clapplibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Youth applications",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "No minimum age. Child or teen must be present and younger children require a signature.",
+      "quote": "Patrons age 14 and younger require a parent/guardian signature. The child or teen must be present at the time of application. There is no minimum age for a card.",
+      "url": "https://clapplibrary.org/borrow/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Games",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow two games per card. Most circulate for 21 days with one renewal.",
+      "quote": "Most books, audio books and games circulate for 21 days with 1 renewal for 21 days. Limit of two games per library card.",
+      "url": "https://clapplibrary.org/borrow/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Makey Makey",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow a kit for seven days. Walk-in loans and desk returns only.",
+      "quote": "Makey Makeys circulate for 7 days, walk-in loan only. LaunchPad tablets circulate for 14 days, walk-in loan only. WhaZoodle speakers circulate for 21 days, walk-in loan only. Makey Makeys, LaunchPads, and WhaZoodles may NOT be returned to the book drop; they must be returned at the desk.",
+      "url": "https://clapplibrary.org/borrow/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "LaunchPad",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow a tablet for 14 days. Walk-in loans and desk returns only.",
+      "quote": "Makey Makeys circulate for 7 days, walk-in loan only. LaunchPad tablets circulate for 14 days, walk-in loan only. WhaZoodle speakers circulate for 21 days, walk-in loan only. Makey Makeys, LaunchPads, and WhaZoodles may NOT be returned to the book drop; they must be returned at the desk.",
+      "url": "https://clapplibrary.org/borrow/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "WhaZoodle",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow a speaker for 21 days. Walk-in loans and desk returns only.",
+      "quote": "Makey Makeys circulate for 7 days, walk-in loan only. LaunchPad tablets circulate for 14 days, walk-in loan only. WhaZoodle speakers circulate for 21 days, walk-in loan only. Makey Makeys, LaunchPads, and WhaZoodles may NOT be returned to the book drop; they must be returned at the desk.",
+      "url": "https://clapplibrary.org/borrow/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Kill A Watt",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow the kit for seven days in person. No book drop returns.",
+      "quote": "The Kill A Watt kit circulates for 7 days, walk-in loan only, and may not be returned in the book drop.",
+      "url": "https://clapplibrary.org/borrow/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Commonwealth Catalog",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Request materials outside C/W MARS through the statewide catalog. Ask at circulation if neither catalog has the item.",
+      "quote": "If an item is not available through the C/W MARS catalog, patrons can request materials online through the statewide Commonwealth Catalog. Requested items will be delivered to your local library for pickup.\nTo request materials not found in the C/W MARS Catalog or the Commonwealth Catalog, please visit the Circulation Desk for assistance.",
+      "url": "https://clapplibrary.org/borrow/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Account blocks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Expiration, charges over $10, a billed item or 50 checkouts block borrowing.",
+      "quote": "Patrons are blocked from borrowing by the system when:\n1. Account registration expires. Stop in at the Circulation Desk to update your registration. Accounts expire every two years.\n2. Fines or replacement costs exceeding $10.00 are charged to the account.\n3. An item on the account shows a billed status (overdue for over 3 weeks).\n4. 50 or more items are checked out on the account.",
+      "url": "https://clapplibrary.org/borrow/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Copy and fax",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Black and white copies cost $0.10 per page or $0.15 double-sided. Faxing costs $1 per page.",
+      "quote": "We offer black & white copying at $.10 / page, or $.15 for double-sided. We also offer faxing at $1/page. More info here.",
+      "url": "https://clapplibrary.org/services/",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://clapplibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://clapplibrary.org/hotspot/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://clapplibrary.org/e-library/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://clapplibrary.org/faq/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://clapplibrary.org/library-policies/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://clapplibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://clapplibrary.org/borrow/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://clapplibrary.org/services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}

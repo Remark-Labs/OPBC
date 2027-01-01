@@ -1,0 +1,594 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Apply at any circulation desk with photo ID and proof of Massachusetts residence.",
+      "quote": "Apply for a physical library card at the circulation desk in any BPL location.\nCome with picture ID and proof of Massachusetts residency, which can be either a physical document or an official document available on an electronic device. A Massachusetts driver’s license or ID card satisfies both requirements.",
+      "url": "https://www.bpl.org/get-a-library-card/",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "People who work or own property in Massachusetts and students living in the state while attending school qualify.",
+      "quote": "If you live, own property, or work in Massachusetts, you can get a BPL card. Students who live here while attending school are also eligible.",
+      "url": "https://www.bpl.org/get-a-library-card/",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": "unknown",
+    "statewide": {
+      "details": "Massachusetts residents, students residing part-time, property owners and workers may qualify for an eCard.",
+      "quote": "eCards are available to anyone who lives, resides part-time to attend school, owns property, or works in Massachusetts.",
+      "url": "https://www.bpl.org/ecard/",
+      "date_read": "2027-01-01"
+    },
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Massachusetts residents without an existing card may register online. Limit one active card. Upgrade at any location.",
+      "quote": "If you are a Massachusetts resident and don't already have a Boston Public Library card, you can register for one online.\nPlease note that you are only allowed one active card of any kind (physical or eCard) at a time.\nA physical card offers the same digital access as an eCard plus additional benefits, including the ability to borrow physical items such as books, DVDs, CDs, and museum passes.\nThe physical card must be renewed in-person and expires after 4 years. The eCard can be renewed online and expires after 2 years.\nIf you already have an eCard, you can upgrade to a physical card at any Boston Public Library location.",
+      "url": "https://www.bpl.org/ecard/",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Card renewals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Renew a physical card in person after four years or an eCard online after two years.",
+      "quote": "The physical card must be renewed in-person and expires after 4 years. The eCard can be renewed online and expires after 2 years.",
+      "url": "https://www.bpl.org/ecard/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Physical card required for printing.",
+      "quote": "Requesting and borrowing physical materials, including museum passes and printing, requires a physical card. eCards can be upgraded to physical cards at any BPL location.",
+      "url": "https://www.bpl.org/ecard/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Research card",
+      "limits": "Photo ID and a document with current address required.",
+      "restrictions": "unknown",
+      "details": "Free for on-site research at Central in Copley Square. Short-term residents can apply in person.",
+      "quote": "If you are a short-term resident staying in Massachusetts you are not eligible for an eCard. However, you can visit any of our locations and apply for a research card in-person at the Central Library in Copley Square.",
+      "url": "https://www.bpl.org/ecard/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You can get a research card at the Central Library in Copley Square at either the Special Collections Desk (take the Glass Elevator near the Boylston Street entrance to \"3U\") or the Delivery Desk (Level Two of the McKim building). This card is free and allows use of materials inside the library. To get this card, you need a photo ID and a document that states your current address. A driver's license or state ID should fulfill both requirements.",
+          "url": "https://www.bpl.org/get-a-library-card/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Property owner eCard",
+      "limits": "Timeshares excluded.",
+      "restrictions": "unknown",
+      "details": "Named owners of a Massachusetts residence may qualify.",
+      "quote": "Our mission is to serve residents of Massachusetts, but we recognize that people who own a residence in the state pay real estate taxes here. If your name is listed on the deed of a residence in Massachusetts, either as an owner or a current trustee of a residence held in trust, you likely qualify for this exception.\nIf the residence you have in mind doesn't list you on the deed, but is owned by other family members, you likely do not qualify.\nTimeshare ownership does not qualify an individual for the property owner exception to residency.",
+      "url": "https://www.bpl.org/ecard/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Worker eCard",
+      "limits": "Remote workers who never work in the state are excluded.",
+      "restrictions": "unknown",
+      "details": "Primary place of work must be physically in Massachusetts.",
+      "quote": "Our mission is to serve residents of Massachusetts, but we recognize that people who live in neighboring states may pay Massachusetts income tax because they work for an employer in Massachusetts. You are eligible for a digital access card (eCard) if your primary place of work is physically in Massachusetts.\nRemote workers who never physically work in Massachusetts are not eligible for a digital access card.",
+      "url": "https://www.bpl.org/ecard/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Online registration and renewal",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "eCard registrations and renewals are only accepted from within the United States.",
+      "quote": "We're unable to accept eCard registrations and renewals submitted from outside the country due to security and licensing concerns. Please submit the form when you've returned from your trip.",
+      "url": "https://www.bpl.org/ecard/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access Libby online with a Boston eCard.",
+      "quote": "An eCard is a Boston Public Library card that you can sign up for online, opens a new window and which provides access to all online resources, including Libby and Palace.",
+      "url": "https://www.bpl.org/ecard/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Library of Things",
+      "limits": "Two loans at a time, 14 days, no renewals. Up to four holds.",
+      "restrictions": "Physical teen or adult MBLN card in good standing. No book drop returns.",
+      "details": "Borrow nontraditional items and return to the pickup desk.",
+      "quote": "The BPL’s Library of Things is a circulating collection of non-traditional materials! The Library of Things is ever changing; keep checking back for the current items available to you with your library card!\nRequesting, Picking Up, and Returning Things\nTo borrow or request an item, you must have a physical adult or teen MBLN card in good standing (e-Cards & Research Cards are not allowed)\nItems must be returned to the pickup location (either the Borrower Services Desk or Circulation Desk at a participating branch).\nItems cannot be placed in a book drop.",
+      "url": "https://www.bpl.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Patrons can borrow items for 14 days, with no renewals. If a patron does not return an item, a block will be placed on their card with the added replacement fee until they have returned it. Please see the Replacement Cost Chart. Patrons may borrow up to two Library of Things items at a time.\nWho can borrow an item?\nAll teen (ages 13-17) and adult (ages 18+) MBLN cardholders in good standing may check out these materials.",
+          "url": "https://www.bpl.org/library-of-things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Patrons can have up to 4 holds on Library of Things items.",
+          "url": "https://www.bpl.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "seed_library",
+      "name": "Seed Library",
+      "limits": "Selection varies and supplies are limited.",
+      "restrictions": "unknown",
+      "details": "Pick up vegetable, herb and flower seeds at participating branches.",
+      "quote": "The Boston Public Library’s Seed Library invites you to create your own garden! Grow your own vegetables, herbs, and flowers to get your garden started. You can pick up seeds today at a participating branch listed below:\nBrighton, Chinatown, Codman, Connolly, East Boston, Egleston Square, Faneuil, Fields Corner, Hyde Park, Jamaica Plain, Mattapan, Parker Hill, Roslindale, South Boston, Uphams Corner, West End, and West Roxbury.\nSeed selection may vary by location and is available while supplies last. Be sure to share your garden pictures and stories with us using #BPLSeedLibrary",
+      "url": "https://www.bpl.org/library-of-things/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Online resources",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access hundreds of online platforms, apps and databases free with a library card.",
+      "quote": "Your Boston Public Library card gets you free access to hundreds of online platforms, apps, and databases. If you don't already have a card, register for an eCard online to gain access to these resources.",
+      "url": "https://www.bpl.org/popular-online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Online courses",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore online courses through the library.",
+      "quote": "Check out online courses available through the Boston Public Library!",
+      "url": "https://www.bpl.org/popular-online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Test preparation",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use online test preparation resources.",
+      "quote": "Check out test prep online resources available through the Boston Public Library!",
+      "url": "https://www.bpl.org/popular-online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "limits": "12 tickets each month without rollover. Movies require zero to five tickets per viewing. Kids titles use none.",
+      "restrictions": "unknown",
+      "details": "Stream movies and unlimited Kanopy Kids titles.",
+      "quote": "Each month BPL patrons receive 12 tickets. These tickets reset each month and do not roll over to the next month.\nDepending on the length and viewing period of each title, movies in Kanopy will require between 0-5 tickets per viewing.\nYou can see your remaining tickets for the month in the top-right corner of the homepage.\nNote: Kanopy Kids doesn't use tickets. You can access an unlimited number of Kanopy Kids titles each month.",
+      "url": "https://www.bpl.org/popular-online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "The Palace Project",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read eBooks and listen to audiobooks from Libby and the Palace Marketplace.",
+      "quote": "The Palace Project is a one-stop shop for the BPL’s eBooks and audiobooks. It contains the digital collections from Overdrive/Libby as well as titles purchased directly from the Palace Marketplace, which include indie titles and exclusive titles from Audible and Amazon Publishing.",
+      "url": "https://www.bpl.org/popular-online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Freegal Music",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Stream and download music for free.",
+      "quote": "Freegal Music is the Boston Public Library’s free music streaming and download application. It offers access to millions of songs from a wide variety of artists and genres.",
+      "url": "https://www.bpl.org/popular-online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Research assistance",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Get help finding and accessing research materials online and in person.",
+      "quote": "Our research team helps patrons get started, find resources, and access materials in person and online.",
+      "url": "https://www.bpl.org/research/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Research guides",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use librarian-compiled research guides and booklists.",
+      "quote": "Our staff regularly compile research guides and booklists on popular research topics to help you get started.",
+      "url": "https://www.bpl.org/research/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "CQ Researcher",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research health, social trends, criminal justice and international affairs.",
+      "quote": "CQ Researcher is noted for its in-depth, unbiased coverage of health, social trends, criminal justice, international affairs, and more.",
+      "url": "https://www.bpl.org/research/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Children’s cards",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Children age 12 and under need a parent or guardian signature.",
+      "quote": "Kids ages 12 and under can get a card with the signature of a parent or guardian.",
+      "url": "https://www.bpl.org/get-a-library-card/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Guest computers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Request temporary computer access at any service desk without a card.",
+      "quote": "Use of our facilities is free to all. You do not need a library card to visit the BPL, and you can request a guest pass at any service desk to use our computers on a temporary basis.",
+      "url": "https://www.bpl.org/get-a-library-card/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Shelter letters",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Area shelters may provide official letters supporting card eligibility.",
+      "quote": "If you want to borrow from our collections, you’ll need to get a card. Many area shelters can provide official letters vouching for your eligibility for a Boston Public Library card.",
+      "url": "https://www.bpl.org/get-a-library-card/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Bird Watching Kit",
+      "limits": "14 days without renewal. Two Library of Things items at once.",
+      "restrictions": "Physical adult or teen MBLN card in good standing. Return to pickup location.",
+      "details": "Borrow a bird watching kit.",
+      "quote": "Check out a Bird Watching Kit and explore the wildlife hidden throughout the city.",
+      "url": "https://www.bpl.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To borrow or request an item, you must have a physical adult or teen MBLN card in good standing (e-Cards & Research Cards are not allowed)\nItems must be returned to the pickup location (either the Borrower Services Desk or Circulation Desk at a participating branch).\nItems cannot be placed in a book drop.",
+          "url": "https://www.bpl.org/library-of-things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Patrons can borrow items for 14 days, with no renewals. If a patron does not return an item, a block will be placed on their card with the added replacement fee until they have returned it. Please see the Replacement Cost Chart. Patrons may borrow up to two Library of Things items at a time.\nWho can borrow an item?\nAll teen (ages 13-17) and adult (ages 18+) MBLN cardholders in good standing may check out these materials.",
+          "url": "https://www.bpl.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Portable Blu-ray player",
+      "limits": "14 days without renewal. Two Library of Things items at once.",
+      "restrictions": "Physical adult or teen MBLN card in good standing. Return to pickup location.",
+      "details": "Borrow a portable player.",
+      "quote": "Check out a portable Blu-ray player and enjoy movies anywhere you go.",
+      "url": "https://www.bpl.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To borrow or request an item, you must have a physical adult or teen MBLN card in good standing (e-Cards & Research Cards are not allowed)\nItems must be returned to the pickup location (either the Borrower Services Desk or Circulation Desk at a participating branch).\nItems cannot be placed in a book drop.",
+          "url": "https://www.bpl.org/library-of-things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Patrons can borrow items for 14 days, with no renewals. If a patron does not return an item, a block will be placed on their card with the added replacement fee until they have returned it. Please see the Replacement Cost Chart. Patrons may borrow up to two Library of Things items at a time.\nWho can borrow an item?\nAll teen (ages 13-17) and adult (ages 18+) MBLN cardholders in good standing may check out these materials.",
+          "url": "https://www.bpl.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Thermal imager",
+      "limits": "14 days without renewal. Two Library of Things items at once.",
+      "restrictions": "Physical adult or teen MBLN card in good standing. Return to pickup location.",
+      "details": "Borrow a handheld imager to find heat loss.",
+      "quote": "Check out a handheld thermal imager and spot heat loss, drafts or hidden hot spots around your home.",
+      "url": "https://www.bpl.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To borrow or request an item, you must have a physical adult or teen MBLN card in good standing (e-Cards & Research Cards are not allowed)\nItems must be returned to the pickup location (either the Borrower Services Desk or Circulation Desk at a participating branch).\nItems cannot be placed in a book drop.",
+          "url": "https://www.bpl.org/library-of-things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Patrons can borrow items for 14 days, with no renewals. If a patron does not return an item, a block will be placed on their card with the added replacement fee until they have returned it. Please see the Replacement Cost Chart. Patrons may borrow up to two Library of Things items at a time.\nWho can borrow an item?\nAll teen (ages 13-17) and adult (ages 18+) MBLN cardholders in good standing may check out these materials.",
+          "url": "https://www.bpl.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Oral history backpack",
+      "limits": "14 days without renewal. Two Library of Things items at once.",
+      "restrictions": "Physical adult or teen MBLN card in good standing. Return to pickup location.",
+      "details": "Pick up a backpack at one of nine listed locations.",
+      "quote": "Pick up an oral history backpack at Central, Brighton, Codman Sq., Connolly, East Boston, Faneuil, Lower Mills, Roslindale, or Shaw-Roxbury.",
+      "url": "https://www.bpl.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To borrow or request an item, you must have a physical adult or teen MBLN card in good standing (e-Cards & Research Cards are not allowed)\nItems must be returned to the pickup location (either the Borrower Services Desk or Circulation Desk at a participating branch).\nItems cannot be placed in a book drop.",
+          "url": "https://www.bpl.org/library-of-things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Patrons can borrow items for 14 days, with no renewals. If a patron does not return an item, a block will be placed on their card with the added replacement fee until they have returned it. Please see the Replacement Cost Chart. Patrons may borrow up to two Library of Things items at a time.\nWho can borrow an item?\nAll teen (ages 13-17) and adult (ages 18+) MBLN cardholders in good standing may check out these materials.",
+          "url": "https://www.bpl.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Sewing machine",
+      "limits": "14 days without renewal. Two Library of Things items at once.",
+      "restrictions": "Physical adult or teen MBLN card in good standing. Return to pickup location.",
+      "details": "Borrow a sewing machine for projects.",
+      "quote": "Check out a sewing machine and bring your DIY projects to life.",
+      "url": "https://www.bpl.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To borrow or request an item, you must have a physical adult or teen MBLN card in good standing (e-Cards & Research Cards are not allowed)\nItems must be returned to the pickup location (either the Borrower Services Desk or Circulation Desk at a participating branch).\nItems cannot be placed in a book drop.",
+          "url": "https://www.bpl.org/library-of-things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Patrons can borrow items for 14 days, with no renewals. If a patron does not return an item, a block will be placed on their card with the added replacement fee until they have returned it. Please see the Replacement Cost Chart. Patrons may borrow up to two Library of Things items at a time.\nWho can borrow an item?\nAll teen (ages 13-17) and adult (ages 18+) MBLN cardholders in good standing may check out these materials.",
+          "url": "https://www.bpl.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Orion StarBlast",
+      "limits": "14 days without renewal. Two Library of Things items at once.",
+      "restrictions": "Physical adult or teen MBLN card in good standing. Return to pickup location.",
+      "details": "Borrow a reflector telescope.",
+      "quote": "Check out an Orion StarBlast 4.5 Astro Reflector Telescope from the library!",
+      "url": "https://www.bpl.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To borrow or request an item, you must have a physical adult or teen MBLN card in good standing (e-Cards & Research Cards are not allowed)\nItems must be returned to the pickup location (either the Borrower Services Desk or Circulation Desk at a participating branch).\nItems cannot be placed in a book drop.",
+          "url": "https://www.bpl.org/library-of-things/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Patrons can borrow items for 14 days, with no renewals. If a patron does not return an item, a block will be placed on their card with the added replacement fee until they have returned it. Please see the Replacement Cost Chart. Patrons may borrow up to two Library of Things items at a time.\nWho can borrow an item?\nAll teen (ages 13-17) and adult (ages 18+) MBLN cardholders in good standing may check out these materials.",
+          "url": "https://www.bpl.org/library-of-things/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum passes",
+      "limits": "unknown",
+      "restrictions": "Active physical card required.",
+      "details": "Reserve online or by phone. Each pass once every 30 days and one pass per day.",
+      "quote": "You can find a list of all the current museum and attraction passes we offer on our Museum Passes page.\nReserve most museum passes online via LibCal, opens a new window. We allow patrons to reserve passes over the phone (with a library card number) and in person. You are also welcome to use our computers to make a reservation.\nPatrons may book each pass once in a 30 day period. Patrons may only book one pass per day.",
+      "url": "https://www.bpl.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You need an active physical library card to reserve a pass. You cannot use an eCard to reserve a pass.",
+          "url": "https://www.bpl.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "park_passes",
+      "name": "Hale South Beach",
+      "limits": "unknown",
+      "restrictions": "Active physical card required.",
+      "details": "One day of beach access. Three loans per household per calendar year with a card in good standing.",
+      "quote": "Hale’s South Beach Library Pass Program provides patrons of participating libraries with one-day access to South Beach. Passes may be borrowed by library cardholders in good standing and are limited to a maximum of three (3) loans per household per calendar year to ensure equitable community access. Patrons who anticipate continued or frequent use of Hale’s South Beach are encouraged to purchase a Family & Community Program Season Pass directly from Hale. Eligible households are encouraged to apply for financial assistance. Borrowers are responsible for complying with all Hale rules and regulations, including signing in and completing a required liability waiver upon arrival. All participants under the age of sixteen (16) must be accompanied and supervised by a parent, legal guardian, or other responsible adult at all times. Passes are non-transferable, may not be duplicated, sold, or shared outside the borrowing household, and must be returned by the designated due date; overdue, lost, or damaged passes may result in replacement fees and suspension of borrowing privileges. Neither Hale nor participating libraries guarantee parking availability, admission during periods of high capacity, or access during weather-related or operational closures, and both reserve the right to modify or discontinue the program at any time.",
+      "url": "https://www.bpl.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You need an active physical library card to reserve a pass. You cannot use an eCard to reserve a pass.",
+          "url": "https://www.bpl.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "New England Aquarium",
+      "limits": "unknown",
+      "restrictions": "Active physical card required.",
+      "details": "Free for up to four on the specified date. Excludes group and school visits, combination tickets and other offers.",
+      "quote": "All branches of the Boston Public Library system offer individuals who have an active physical BPL card a coupon that allows free admission to the New England Aquarium for up to four people on a specific day. This offer is valid only on the day printed on the coupon.\nIt cannot be combined with other offers or coupons and cannot be applied to admission + movie combination tickets or school or group visits.",
+      "url": "https://www.bpl.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You need an active physical library card to reserve a pass. You cannot use an eCard to reserve a pass.",
+          "url": "https://www.bpl.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Sandwich Glass Museum",
+      "limits": "unknown",
+      "restrictions": "Active physical card required.",
+      "details": "Half-price regular admission for up to two adults.",
+      "quote": "This pass admits up to two adults at 50% off regular adult admission to the Sandwich Glass Museum.",
+      "url": "https://www.bpl.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You need an active physical library card to reserve a pass. You cannot use an eCard to reserve a pass.",
+          "url": "https://www.bpl.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "USS Constitution Museum",
+      "limits": "unknown",
+      "restrictions": "Active physical card required.",
+      "details": "Free admission for up to nine people per day. One pass per party.",
+      "quote": "USS Constitution Museum\nDiscount: Pass holders will receive free admission to the museum. One pass allows free admission for up to 9 people per day. One pass per party, please.",
+      "url": "https://www.bpl.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You need an active physical library card to reserve a pass. You cannot use an eCard to reserve a pass.",
+          "url": "https://www.bpl.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Institute of Contemporary Art",
+      "limits": "unknown",
+      "restrictions": "Active physical card required.",
+      "details": "Up to two $10 admission tickets through Central or Jamaica Plain. Excludes performances, events and films.",
+      "quote": "Institute of Contemporary Art, Boston (ICA) (Central Library, Jamaica Plain)\nEach Library Pass is valid for up to two museum admission tickets at the discounted Library Pass price of $10 per ticket.\nLibrary Passes are not valid for performances, events, or films.",
+      "url": "https://www.bpl.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You need an active physical library card to reserve a pass. You cannot use an eCard to reserve a pass.",
+          "url": "https://www.bpl.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Larz Anderson Museum",
+      "limits": "unknown",
+      "restrictions": "Active physical card required.",
+      "details": "Free for up to four including Summer Lawn Events. Return physical pass to branch.",
+      "quote": "Larz Anderson Museum (Connolly, Jamaica Plain, West Roxbury)\nDiscount: Free admission each for up to 4 visitors. Children under 6 years old are always free. This includes access to the Museum and Summer Lawn Events.\nType of Pass: Physical pass, must be returned to library branch.",
+      "url": "https://www.bpl.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You need an active physical library card to reserve a pass. You cannot use an eCard to reserve a pass.",
+          "url": "https://www.bpl.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Trustees GO Pass",
+      "limits": "unknown",
+      "restrictions": "Active physical card required.",
+      "details": "Family membership admission rates for two adults and children under 18. One-time use. Advance booking required.",
+      "quote": "Trustees GO Pass (Central Library, Jamaica Plain)\nDiscount: Coupon allows two adults and children under 18 entry at family membership rates.\nType of Pass: Disposable pass\nNeed to Book in Advance? REQUIRED\nInstructions:\nPass is valid for one-time use at any of 116 properties that collect an admission fee.\nPass holder will pay an admission fee equivalent to that of a Trustees Family level membership.\nGO Passes are valid for admission only; not valid for discounts at parking kiosks, stores, cafes, Inns, Campgrounds, at special events or programs, on equipment rentals, or in place of any permits or passes.",
+      "url": "https://www.bpl.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You need an active physical library card to reserve a pass. You cannot use an eCard to reserve a pass.",
+          "url": "https://www.bpl.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Zoo New England",
+      "limits": "unknown",
+      "restrictions": "Active physical card required.",
+      "details": "40% off daytime admission for up to six people. Excludes Zoolights and Boston Lights.",
+      "quote": "Zoo New England (Central Library, Chinatown, East Boston, Egleston Square, Faneuil, Grove Hall (repurchasing), Jamaica Plain, Lower Mills, Roslindale, South Boston, Uphams Corner (repurchasing), West Roxbury)\nDiscount: Zoo New England will accept any passes with a good expiration date on them, with the old price of $9.00 for an adult and $6.00 for a child for up to 6 people; under 2 is free.\nAs of July 1, 2026, passes will be 40% off day time (door price) admission tickets for up to 6 people, adults, seniors (ages 65 plus) and child rates (ages 2-12) apply, under 2 is free.",
+      "url": "https://www.bpl.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You need an active physical library card to reserve a pass. You cannot use an eCard to reserve a pass.",
+          "url": "https://www.bpl.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Can’t be used for Zoolights or Boston Lights.",
+          "url": "https://www.bpl.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.bpl.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.bpl.org/ecard/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.bpl.org/library-of-things/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.bpl.org/popular-online-resources/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.bpl.org/research/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.bpl.org/about-the-bpl/official-policies/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.bpl.org/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.bpl.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}

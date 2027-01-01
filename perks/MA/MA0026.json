@@ -1,0 +1,652 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Minuteman Mobile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use a digital card and self-checkout. Present card when borrowing.",
+      "quote": "Once you have your card, download the Minuteman Mobile App to use your digital card and self-checkout feature. Please present your card when borrowing materials.",
+      "url": "https://belmontpubliclibrary.net/borrow/library-cards/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Email notices",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Receive hold and overdue notifications.",
+      "quote": "Add your email address to receive hold and overdue email notifications.",
+      "url": "https://belmontpubliclibrary.net/borrow/library-cards/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "limits": "No renewals for blocked accounts, items with holds, Speed Reads or Speed Views.",
+      "restrictions": "unknown",
+      "details": "Renewable items automatically renewed twice. Renew in app, online or by phone.",
+      "quote": "All renewable items will be renewed automatically two times each. Speed Reads, Speed Views and items with pending holds receive one loan period only. Items are not renewed when an account is blocked. You can renew items through your library account, the Minuteman Mobile app, or by calling the Library staff at (617) 993-2855.",
+      "url": "https://belmontpubliclibrary.net/borrow/library-cards/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Library of Things",
+      "limits": "Checkout and return only in Belmont.",
+      "restrictions": "unknown",
+      "details": "Borrow gaming consoles and digital conversion hardware. Belmont cardholders may place holds.",
+      "quote": "The Library of Things (LoT) is a growing collection of non-traditional items that can be checked out the same way as ordinary library media. Current items available for checkout include e-readers, gaming and entertainment consoles, and digital conversion hardware. Be on the lookout for new additions coming soon!\nLoT items must be checked out from and returned to a Belmont location. They cannot be requested for pickup at other Minuteman locations. Belmont cardholders can check the availability and place a hold on any of our things by clicking on its image. You may also call the reference desk at 617-993-2870 for more information or assistance.",
+      "url": "https://belmontpubliclibrary.net/borrow/library-of-things/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "E-readers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow e-readers at Belmont locations. Return locally.",
+      "quote": "The Library of Things (LoT) is a growing collection of non-traditional items that can be checked out the same way as ordinary library media. Current items available for checkout include e-readers, gaming and entertainment consoles, and digital conversion hardware. Be on the lookout for new additions coming soon!\nLoT items must be checked out from and returned to a Belmont location. They cannot be requested for pickup at other Minuteman locations. Belmont cardholders can check the availability and place a hold on any of our things by clicking on its image. You may also call the reference desk at 617-993-2870 for more information or assistance.",
+      "url": "https://belmontpubliclibrary.net/borrow/library-of-things/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Boston Globe",
+      "limits": "500 simultaneous users.",
+      "restrictions": "unknown",
+      "details": "Free unlimited 72-hour access passes for Minuteman resident and academic cardholders.",
+      "quote": "Boston Globe\nThe Minuteman Library Network and the Belmont Public Library now provide free unlimited access to bostonglobe.com to resident cardholders of all member libraries through a 72-hour access pass, for up to 500 users at a time.*There is no limit for code redemptions per account, only the limit of 500 spots at a time.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Our Globe subscription provides 500 user spots at a time. You may encounter the message \"Currently all Minuteman Library Network spots for Boston Globe access are being used. Please come back and try again later.\" In that case please try again at another time.\nThis service is limited to resident and academic cardholders of Minuteman member libraries.",
+          "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Commonwealth Catalog",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Request materials across Massachusetts networks free with a library card and PIN.",
+      "quote": "Utilize the Commonwealth Catalog to search in other library networks in Massachusetts. The Commonwealth Catalog is free of charge, and you can use your library card and pin number to request items, just like you would do through the Minuteman Network.",
+      "url": "https://belmontpubliclibrary.net/borrow/books/interlibrary-loan/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Books On Wheels",
+      "limits": "One month without late fines. Interlibrary loans may have different terms.",
+      "restrictions": "unknown",
+      "details": "Free monthly delivery of books, films, audiobooks and music for homebound Belmont patrons.",
+      "quote": "The Belmont Public Library and Beech Street Center are offering a service for the citizens of Belmont called “Books On Wheels” which includes:\nAccess to our books, movies, and audiobooks\nFree monthly delivery, 4th Thursday, 9:30am – 11:30am\nThis program will offer delivery of library materials to patrons unable to get out of their home. Books, films, audiobooks, and music will be available for delivery. All items may be taken for one month, and no late fines will be charged if returned after the due date. Items obtained through inter-library loan may still be subject to owning library’s borrowing rules and loan periods. Information packets are available at the library. Ask a friend, family member or neighbor to come to the library and pick up the packet for you which will include:",
+      "url": "https://belmontpubliclibrary.net/borrow/books/homebound-delivery/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Creativebug",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "details": "Over 1,000 video classes on arts and crafts.",
+      "quote": "CreativeBug\nLibrary Card Required\nCreativebug offers over 1000 video classes in drawing, painting, sketchbooking, sewing, quilting, knitting, jewelry making, and much more, taught by the world’s top artists, designers and crafters.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "limits": "Seven titles per month with automatic return.",
+      "restrictions": "Library card required.",
+      "details": "Stream or download music and video.",
+      "quote": "Hoopla\nLibrary Card Required\nhoopla is like free Netflix, PLUS music and e-audiobooks. Users can stream (or download to the app) up to 7 titles a month. Browse thousands of titles and watch on your smartphone, tablet or computer. There’s no waiting to borrow and automatic return eliminates all late fees. Create an account with your library card number.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "limits": "Seven titles per month with automatic return.",
+      "restrictions": "Library card required.",
+      "details": "Borrow digital audiobooks without a wait.",
+      "quote": "Hoopla\nLibrary Card Required\nhoopla is like free Netflix, PLUS music and e-audiobooks. Users can stream (or download to the app) up to 7 titles a month. Browse thousands of titles and watch on your smartphone, tablet or computer. There’s no waiting to borrow and automatic return eliminates all late fees. Create an account with your library card number.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "details": "Borrow Minuteman eBooks and audiobooks.",
+      "quote": "Libby\nLibrary Card Required\nFormerly called Overdrive. Borrow popular ebooks, audiobooks, magazines, and streaming video from Minuteman’s shared collection. Read or listen on a mobile device with the Libby App from OverDrive.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "details": "Borrow digital magazines.",
+      "quote": "Libby\nLibrary Card Required\nFormerly called Overdrive. Borrow popular ebooks, audiobooks, magazines, and streaming video from Minuteman’s shared collection. Read or listen on a mobile device with the Libby App from OverDrive.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "details": "Borrow streaming video.",
+      "quote": "Libby\nLibrary Card Required\nFormerly called Overdrive. Borrow popular ebooks, audiobooks, magazines, and streaming video from Minuteman’s shared collection. Read or listen on a mobile device with the Libby App from OverDrive.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "PressReader",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "details": "Read 7,000 newspapers and magazines.",
+      "quote": "PressReader\nLibrary Card Required\nPressReader offers 7000 daily newspapers and magazines from 120+ countries in 60 languages using a computer or mobile app.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Best of eBooks",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "details": "Search electronic reference books.",
+      "quote": "Gale Best of eBooks\nLibrary Card Required\nGale Best of eBooks is a searchable Virtual Reference library of electronic reference books. It is a great place to start to get an overview of your topic. It has more than 13,000 academic eBooks, optimized for search, discovery, and integrated tools.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "details": "Learn conversational languages and English.",
+      "quote": "Mango Languages\nLibrary Card Required\nMango is designed to equip you with conversational abilities from the very start. Mango immerses you in real, everyday conversations in a wide variety of foreign languages. It also features ESL instruction in English, tailored for speakers of more than a dozen languages.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "limits": "15 tickets per month.",
+      "restrictions": "Library card required.",
+      "details": "Stream films and television with a Belmont card.",
+      "quote": "Kanopy\nLibrary Card Required\nThe Belmont Public Library offers streaming film & TV through Kanopy. This service allows Belmont patrons to view Criterion Collection films, documentaries, Great Courses, TV series, foreign films, and more; patron receive 15 tickets per month to use as they see fit! Sign up for a free account today with your Belmont library card.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Boston Consumers’ Checkbook",
+      "limits": "In-library use only.",
+      "restrictions": "unknown",
+      "details": "Compare local service quality and prices.",
+      "quote": "Boston Consumers’ Checkbook\nAvailable in Library Only\nConsumers' Checkbook is an independent, nonprofit consumer organization founded in 1974 with the help of funding from the U.S. Office of Consumer Affairs. The Boston Consumers' Checkbook evaluates the quality and prices of local service firms and stores, such as auto repair shops, plumbers, dentists, veterinarians, banks, insurance companies, and many more. Checkbook's special health guides provide you with critical ratings and reports on doctors, hospitals, and health plans.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "PowerSearch",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search over 20 Gale databases together.",
+      "quote": "PowerSearch\nSearch multiple Gale databases at the same time\nSearch over 20 databases at once--or select ones of interest--to easily and efficiently search periodical, reference, and primary source information.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Fine Arts and Music Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research drama, music, art history and filmmaking.",
+      "quote": "Fine Arts and Music Collection\nWith more than 100 full-text magazines and journals covered in databases such as the Wilson Art Index and RILM, this collection provide resources to support research in areas such as drama, music, art history, and filmmaking.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research business, accounting and marketing.",
+      "quote": "Business Collection\nThis collection contains articles on accounting, marketing and management, and related fields.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Economics and Theory Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research economics.",
+      "quote": "Economics and Theory Collection\nThis collection provides academic journals and magazines focusing on topics in economics. Perfect for business classes, users will find more than 150 full-text journals to support their research.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LinkedIn Learning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Watch business and technology video courses.",
+      "quote": "Linkedin Learning (formerly Lynda.com)\nLinkedin Learning (formerly Lynda.com) is a helpful resource for learning about technology, business, and other topics. Linkedin Learning courses are taught by industry experts, who break down their subject into short and understandable video \"segments.\" You set the pace yourself, watching an entire course, or just the segment(s) that interest you.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Morningstar",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research stocks and funds.",
+      "quote": "Morningstar Investment Research Center\nMorningstar Investment Research Center offers accurate, up-to-date data on 35,000 stocks and funds, along with industry and market data. The database lets users build and test portfolio ideas online, and provides financial education through its Investing Classroom.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Reference Solutions",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search business listings.",
+      "quote": "Reference Solutions\nReference Solutions, former ReferenceUSA, is a directory of nearly 14 million U.S. businesses. Search by name, yellow page heading, or SIC code. Create lists of local, regional, or national business using dozens of criteria choices. Look up a friend's phone number, a franchise location, or create lists of consumers for direct marketing.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Value Line Research Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research investments.",
+      "quote": "Value Line Research Center\nValue Line's trusted, independent market research is online. Access Market Daily Updates, the latest reports, summaries, and analysis. Access PDFs to view Value Line reports in the traditional print layout.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "BookFlix",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Develop literacy skills.",
+      "quote": "BookFlix\nScholastic BookFlix is an interactive literacy resource that pairs classic fictional video storybooks from Weston Woods with nonfiction eBooks from Scholastic to reinforce reading skills and develop essential real-world knowledge and understanding.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Britannica Fundamentals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore early learning activities.",
+      "quote": "Britannica Fundamentals\nBritannica Fundamentals gives teachers an online tool designed specifically for the needs of ages 4 to 7. Learning Zone is a classroom-tested, interactive learning environment that gives early learners enjoyable, engaging, and developmentally appropriate activities to help grow their minds, their spirits, and their intellectual horizons.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "PebbleGo",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore animals and biographies for grades K–3.",
+      "quote": "PebbleGo\nPebbleGo is a curricular content hub for children in grades kindergarten through 3, offering interactive modules on animals and biographies.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research consumer products.",
+      "quote": "Consumer Reports\nConsumer Reports is published by Consumers Union, an independent, nonprofit testing and information organization. Since 1936, CU's mission has been to test products, inform the public and protect consumers. It is a comprehensive source for unbiased advice about products and services, personal finance, health and nutrition, and other consumer concerns.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Environmental Studies & Policy Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research environmental studies.",
+      "quote": "Environmental Studies & Policy Collection\nEnvironmental Studies & Policy Collection provides robust coverage of the field of environmental issues and policy, this collection, which includes nearly 200 journals, provides instant access to the multiple viewpoints of this volatile field of study, including perspectives from the scientific community, governmental policy makers, as well as corporate interests.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "High School Edition OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find high school research material.",
+      "quote": "High School Edition OneFile\nStudent Edition is designed for the research needs of high school students, with access to a variety of indexed and full-text magazines, newspapers and reference books for information on current events, the arts, science, popular culture, health, people, government, history, sports and more.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "New York Times Research Database",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search articles from 1985 onward.",
+      "quote": "New York Times Research Database\nThis database includes full-text of the New York Times from January 1, 1985 to the present.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Opposing Viewpoints in Context",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research contrasting perspectives.",
+      "quote": "Opposing Viewpoints in Context\nCovers timely issues, from capital punishment to immigration to marijuana. This cross-curricular resource supports science, social studies, current events, and language arts classes. Informed, differing views help learners develop critical-thinking skills and draw their own conclusions.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Salem History & Current Events",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research history and current events.",
+      "quote": "Salem History & Current Events\nSalem History & Current Events provides online access to: The 50 States; Decades; Defining Documents in American History; Great Athletes; Great Events from History; Milestone Documents; Musicians and Composers. It also has essays to help students explore current events.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Academic OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search academic journals.",
+      "quote": "Academic OneFile\nAcademic OneFile contains 8,000 academic journals, the majority in full-text, available in HTML and PDF formats. In addition it contains hundreds of podcasts and transcripts from NPR, CNN, and the CBC, as well as full-text New York Times content (including the Book Review and Magazine) from 1985.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "HeritageHub",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find death notices.",
+      "quote": "HeritageHub\nHeritageHub provides access to hundreds of years of obituaries and death notices from thousands of newspapers across the United States.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gender Studies OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research gender studies.",
+      "quote": "Gender Studies OneFile\nThis collection of journals aims to provide balanced coverage of this significant aspect of our culture, covering such topics as gender studies, family and marital issues, health aspects, and many more.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Reference Center Academic",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find medical reference material.",
+      "quote": "Health Reference Center Academic\nWith Health Reference Center Academic find articles on: Fitness, Pregnancy, Medicine, Nutrition, Diseases, Public Health, Occupational Health & Safety, Alcohol and Drug Abuse, HMOs, Prescription Drugs, etc. The material contained in this database is intended for informational purposes only.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Physical Therapy and Sports Medicine Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research physical therapy and sports medicine.",
+      "quote": "Physical Therapy and Sports Medicine Collection\nPhysical Therapy and Sports Medicine Collection includes over 100 titles covering the fields of physical therapy and sports medicine, providing researchers with access to topics discussed in the field, including proven treatment techniques, experimental research theses, and many more.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Diversity Studies Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research diversity.",
+      "quote": "Diversity Studies Collection\nA must-have for social science, history and liberal arts coursework, this collection explores cultural differences, contributions and influences in our global community. This set includes 150 journals.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale in Context: U.S. History",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research US history.",
+      "quote": "Gale in Context: U.S. History\nLearn how to research America’s past and present using Gale in Context: U.S. History.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale in Context: World History",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research world history.",
+      "quote": "Gale in Context: World History\nUncover information on hundreds of the most significant people, events, and topics in world history from a variety of sources with Gale in Context: World History.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Historical Boston Globe",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "View historical newspaper images from 1872 to 1979.",
+      "quote": "Historical Boston Globe\nHistorical Boston Globe is a full-image archive offering complete coverage from 1872-1979. Every issue of this title includes the complete paper - cover to cover - with full-page and article images in downloadable PDF.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Historical New York Times",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search articles and images from 1851 to three years ago.",
+      "quote": "Historical New York Times\nThe Historical New York Times provides the full image of articles published in the New York Times from its first issue in 1851 (to three years prior to the current year). Includes illustrations and advertisements. The title changed from the New York Daily Times to the New York Times in 1857.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Culinary Arts Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research cooking and nutrition.",
+      "quote": "Culinary Arts Collection\nThe Culinary Arts Collection includes 150 of the major cooking and nutrition magazines from 1980 to present. Coverage includes thousands of searchable recipes, restaurant reviews, and industry information.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gardening, Landscape and Horticulture Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read gardening journals.",
+      "quote": "Gardening, Landscape and Horticulture Collection\nGardening, Landscape and Horticulture Collection is a collection of more than 80 journals focused on key issues in gardening, landscaping, and other areas of horticulture, with the addition of over 20 subject specific reference sources from Delmar, this collection provides information for gardening enthusiasts and professionals alike.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Home Improvement Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research home improvement.",
+      "quote": "Home Improvement Collection\nEven the smallest home improvement project can be daunting: with the Home Improvement Collection of nearly 100 home improvement focused titles, hobbyists and professional carpenters alike will immediately put their projects on a more solid foundation. Coverage includes such topics as architectural techniques, tool and material selection, zoning requirements, and many more.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Transparent Language Online",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Learn from over 120 languages.",
+      "quote": "Transparent Language\nLearn over 120 languages with interactive lessons, vocabulary practice, pronunciation tools, and progress tracking.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Criminal Justice Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research criminal justice.",
+      "quote": "Criminal Justice Collection\nThe Criminal Justice Collection database focuses on all aspects of the criminal justice field. Publications include: American Criminal Law Review; Corrections Today; Criminal Justice; Criminal Justice Ethics; Forensic Examiner; Psychology Today; and more.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "BookPage",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Discover new books.",
+      "quote": "BookPage\nBookPage is a discovery tool for readers, highlighting the best new books across all genres. BookPage is editorially independent; only books we highly recommend are featured.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Literature Resource Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research biographies and literary criticism.",
+      "quote": "Literature Resource Center\nFind up-to-date biographical information, overviews, full-text literary criticism and reviews on more than 130,000 writers in all disciplines, from all time periods and from around the world. The optional MLA International Bibliography module adds citations for hundreds of thousands of books, articles and dissertations from 1926 to the present, linked to full text where available.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find similar books.",
+      "quote": "NoveList\nNoveList allows readers to use a favorite author or title as a template to locate other authors and titles of interest. Readers can also enter words that describe the contents of a book they would like to read, and NoveList retrieves a list of matching titles. Users can browse over 1,200 theme-oriented book lists, 150 award lists and 1,000 fiction related web-sites. NoveList contains materials for all ages.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Boston Metropolitan Newspaper Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search Boston area newspapers.",
+      "quote": "Boston Metropolitan Newspaper Collection\nSearch a total of 266 Boston Metro news sources including full-color image editions of the Boston Herald, Cape Cod Times and Worcester Telegram and Gazette. This extensive collection is available in the library and remotely with your library card on an easy-to-use mobile responsive interface. Includes easy citation tools, article sharing and email capability for your convenience.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Escolar",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use a Spanish-language encyclopedia.",
+      "quote": "Britannica Escolar\nBritannica Escolar ofrece dos productos en uno - una colección de referencia para las edades de 6 a 12 y otra para las edades de secundaria y universitarios. Páginas separadas para cada nivel permiten a las escuelas y bibliotecas para adaptar el producto a las necesidades de sus usuarios, por lo que es la única base de datos en línea en español que ofrece contenido apropiado a la edad para todos.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Online Public Library Edition",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore four encyclopedias.",
+      "quote": "Britannica Online Public Library Edition\nBritannica Online Public Library Edition contains 4 full encyclopedias, the Encyclopedia Britannica, Compton's by Britannica, Britannica Elementary Encyclopedia, and Britannica Concise Encyclopedia. It also contains full-text magazine articles, Web sites that have been reviewed and verified by Britannica editors, a homework help section for students, a world atlas, Merriam-Webster dictionaries and thesauri for children and adults, a Spanish-English dictionary, video and audio content, daily content updates, and more.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Salem Science",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search science reference works.",
+      "quote": "Salem Science\nSalem Science provides fully searchable access to these eBooks: Applied Science, Encyclopedia of Energy, Encyclopedia of Environmental Issues, Forensic Science, and The Solar System.",
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Free unlimited online access with 72-hour remote passes.",
+      "quote": "The Minuteman Library Network and the Belmont Public Library now provide free unlimited access to nytimes.com, and 72-hour remote access through our library’s websites with a promo code.",
+      "url": "https://belmontpubliclibrary.net/borrow/books/ebooks-eaudiobooks/",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://belmontpubliclibrary.net/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://belmontpubliclibrary.net/borrow/library-cards/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://belmontpubliclibrary.net/borrow/library-of-things/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://belmontpubliclibrary.net/explore/your-digital-library/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://belmontpubliclibrary.net/borrow/books/interlibrary-loan/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://belmontpubliclibrary.net/visit/services/policies/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://belmontpubliclibrary.net/borrow/books/homebound-delivery/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://belmontpubliclibrary.net/borrow/books/ebooks-eaudiobooks/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
