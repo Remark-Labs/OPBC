@@ -1,0 +1,836 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free with proof of Demarest residency. Children need a guardian with proof of address.",
+      "quote": "Getting a library card is free and easy. Just provide proof that you live in Demarest. Adults can bring a driver’s license or state ID. Children need a guardian who has proof of residence with them to get a card.",
+      "url": "https://www.demarestlibrary.org/services/using-our-library",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Your card works at all 78 BCCLS libraries in Bergen, Essex, Hudson and Passaic Counties.",
+      "quote": "Your card works at all 78 BCCLS libraries in Bergen, Essex, Hudson and Passaic Counties.",
+      "url": "https://www.demarestlibrary.org/services/using-our-library",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free borrowing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "We do not charge fines on any of our materials except museum passes.",
+      "quote": "We do not charge fines on any of our materials except museum passes.",
+      "url": "https://www.demarestlibrary.org/services/using-our-library",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Other libraries in BCCLS charge fines at their own rates on items they own.",
+          "url": "https://www.demarestlibrary.org/services/using-our-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Automatic renewals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Items will renew automatically if no one is waiting for them.",
+      "quote": "Items will renew automatically if no one is waiting for them.",
+      "url": "https://www.demarestlibrary.org/services/using-our-library",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "New books and movies can be renewed once; all other items can be renewed twice.",
+          "url": "https://www.demarestlibrary.org/services/using-our-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum passes cannot be renewed.",
+          "url": "https://www.demarestlibrary.org/services/using-our-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "BCCLS app",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use the BCCLS app to check your account, place requests, and access the library’s digital resources.",
+      "quote": "Use the BCCLS app to check your account, place requests, and access the library’s digital resources.",
+      "url": "https://www.demarestlibrary.org/services/using-our-library",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The BCCLS app can also be used to check out instead of your physical library card.",
+          "url": "https://www.demarestlibrary.org/services/using-our-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Self checkout and meeScan",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "You can use the self checkout machine (upstairs in the adult reading room) or download meeScan and check out with your mobile device.",
+      "quote": "You can use the self checkout machine (upstairs in the adult reading room) or download meeScan and check out with your mobile device.",
+      "url": "https://www.demarestlibrary.org/services/using-our-library",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Frick Collection",
+      "limits": "Three days, one pass at a time per household. No renewal.",
+      "restrictions": "Demarest residents with a card in good standing. $25 daily late fee.",
+      "details": "Admits: 4 people. Ages 10 - 17 are free. Children under 10 are not allowed.",
+      "quote": "The Frick Collection Pass is available to borrow for Demarest residents only.",
+      "url": "https://www.demarestlibrary.org/services/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Demarest Free Public Library offers free passes to the Frick Collection, Guggenheim, Intrepid Air & Space Museum, the Museum of Modern Art, and the Storm King Art Center.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Only one pass may be borrowed at a time per household.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "It can be borrowed for 3 days.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "To borrow a museum pass, your library card must be in good standing – not expired or blocked for fines or fees.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Bring your library card and photo ID to the library on the day you have reserved the pass.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Return the museum pass to the Demarest Library on or before the due date to avoid late fees – you will be charged $25.00 a day if the pass is overdue!",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum passes must be returned inside the library.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum passes cannot be renewed.",
+          "url": "https://www.demarestlibrary.org/services/using-our-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Admits: 4 people. Ages 10 - 17 are free. Children under 10 are not allowed.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Guggenheim",
+      "limits": "Three days, one pass at a time per household. No renewal.",
+      "restrictions": "Demarest residents with a card in good standing. $25 daily late fee.",
+      "details": "Admits: 4 people",
+      "quote": "The Guggenheim Museum Pass is available to borrow for Demarest residents only.",
+      "url": "https://www.demarestlibrary.org/services/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Demarest Free Public Library offers free passes to the Frick Collection, Guggenheim, Intrepid Air & Space Museum, the Museum of Modern Art, and the Storm King Art Center.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Only one pass may be borrowed at a time per household.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "It can be borrowed for 3 days.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "To borrow a museum pass, your library card must be in good standing – not expired or blocked for fines or fees.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Bring your library card and photo ID to the library on the day you have reserved the pass.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Return the museum pass to the Demarest Library on or before the due date to avoid late fees – you will be charged $25.00 a day if the pass is overdue!",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum passes must be returned inside the library.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum passes cannot be renewed.",
+          "url": "https://www.demarestlibrary.org/services/using-our-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Admits: 4 people",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Intrepid Air & Space Museum",
+      "limits": "Three days, one pass at a time per household. No renewal.",
+      "restrictions": "Demarest residents with a card in good standing. $25 daily late fee.",
+      "details": "Admits: 2 adults and 2 children",
+      "quote": "The Intrepid Museum Pass is available to borrow for Demarest residents only.",
+      "url": "https://www.demarestlibrary.org/services/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Demarest Free Public Library offers free passes to the Frick Collection, Guggenheim, Intrepid Air & Space Museum, the Museum of Modern Art, and the Storm King Art Center.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Only one pass may be borrowed at a time per household.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "It can be borrowed for 3 days.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "To borrow a museum pass, your library card must be in good standing – not expired or blocked for fines or fees.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Bring your library card and photo ID to the library on the day you have reserved the pass.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Return the museum pass to the Demarest Library on or before the due date to avoid late fees – you will be charged $25.00 a day if the pass is overdue!",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum passes must be returned inside the library.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum passes cannot be renewed.",
+          "url": "https://www.demarestlibrary.org/services/using-our-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Admits: 2 adults and 2 children",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum of Modern Art",
+      "limits": "Three days, one pass at a time per household. No renewal.",
+      "restrictions": "Demarest residents with a card in good standing. $25 daily late fee.",
+      "details": "Admits: 5 people",
+      "quote": "The MoMA Passes are available to borrow for Demarest residents only.",
+      "url": "https://www.demarestlibrary.org/services/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Demarest Free Public Library offers free passes to the Frick Collection, Guggenheim, Intrepid Air & Space Museum, the Museum of Modern Art, and the Storm King Art Center.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Only one pass may be borrowed at a time per household.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "It can be borrowed for 3 days.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "To borrow a museum pass, your library card must be in good standing – not expired or blocked for fines or fees.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Bring your library card and photo ID to the library on the day you have reserved the pass.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Return the museum pass to the Demarest Library on or before the due date to avoid late fees – you will be charged $25.00 a day if the pass is overdue!",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum passes must be returned inside the library.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum passes cannot be renewed.",
+          "url": "https://www.demarestlibrary.org/services/using-our-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Admits: 5 people",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Storm King Art Center",
+      "limits": "Three days, one pass at a time per household. No renewal.",
+      "restrictions": "Demarest residents with a card in good standing. $25 daily late fee.",
+      "details": "Free museum pass.",
+      "quote": "The Storm King Art center pass is available to borrow for Demarest residents only.",
+      "url": "https://www.demarestlibrary.org/services/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Demarest Free Public Library offers free passes to the Frick Collection, Guggenheim, Intrepid Air & Space Museum, the Museum of Modern Art, and the Storm King Art Center.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Only one pass may be borrowed at a time per household.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "It can be borrowed for 3 days.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "To borrow a museum pass, your library card must be in good standing – not expired or blocked for fines or fees.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Bring your library card and photo ID to the library on the day you have reserved the pass.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Return the museum pass to the Demarest Library on or before the due date to avoid late fees – you will be charged $25.00 a day if the pass is overdue!",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum passes must be returned inside the library.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum passes cannot be renewed.",
+          "url": "https://www.demarestlibrary.org/services/using-our-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Admits: up to 2 adults in a single vehicle, and all children under age 18 living in the same household.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Free admission for up to 2 adults in a single vehicle with accompanying children under 5 years-old.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "local_discounts_and_partnerships",
+      "name": "Liberty Science Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Liberty Science Center offers a $3 discount on walk-up admission fees if you present your valid Demarest Library card.",
+      "quote": "Liberty Science Center offers a $3 discount on walk-up admission fees if you present your valid Demarest Library card.",
+      "url": "https://www.demarestlibrary.org/services/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Discount applies to cardholder only.",
+          "url": "https://www.demarestlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby ebooks and audiobooks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "You can borrow eBooks, digital audiobooks, and digital magazines through the Libby app.",
+      "quote": "You can borrow eBooks, digital audiobooks, and digital magazines through the Libby app.",
+      "url": "https://www.demarestlibrary.org/services/digital-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby magazines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "You can borrow eBooks, digital audiobooks, and digital magazines through the Libby app.",
+      "quote": "You can borrow eBooks, digital audiobooks, and digital magazines through the Libby app.",
+      "url": "https://www.demarestlibrary.org/services/digital-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla books and comics",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow and enjoy audiobooks, eBooks, comics, movies, TV, magazines, or music everywhere you have a screen – your computer, your phone, your car, even your TV.",
+      "quote": "Borrow and enjoy audiobooks, eBooks, comics, movies, TV, magazines, or music everywhere you have a screen – your computer, your phone, your car, even your TV.",
+      "url": "https://www.demarestlibrary.org/services/digital-services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "For Demarest cardholders only.",
+          "url": "https://www.demarestlibrary.org/services/digital-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "hoopla magazines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow and enjoy audiobooks, eBooks, comics, movies, TV, magazines, or music everywhere you have a screen – your computer, your phone, your car, even your TV.",
+      "quote": "Borrow and enjoy audiobooks, eBooks, comics, movies, TV, magazines, or music everywhere you have a screen – your computer, your phone, your car, even your TV.",
+      "url": "https://www.demarestlibrary.org/services/digital-services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "For Demarest cardholders only.",
+          "url": "https://www.demarestlibrary.org/services/digital-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla movies, TV and music",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow and enjoy audiobooks, eBooks, comics, movies, TV, magazines, or music everywhere you have a screen – your computer, your phone, your car, even your TV.",
+      "quote": "Borrow and enjoy audiobooks, eBooks, comics, movies, TV, magazines, or music everywhere you have a screen – your computer, your phone, your car, even your TV.",
+      "url": "https://www.demarestlibrary.org/services/digital-services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "For Demarest cardholders only.",
+          "url": "https://www.demarestlibrary.org/services/digital-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "BingPass puzzles",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "With BingPass, you can borrow magazines and get access to online word games, crossword puzzles, and sudoku.",
+      "quote": "With BingPass, you can borrow magazines and get access to online word games, crossword puzzles, and sudoku.",
+      "url": "https://www.demarestlibrary.org/services/digital-services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "For Demarest cardholders only.",
+          "url": "https://www.demarestlibrary.org/services/digital-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Stream thousands of films and TV series for free without ads.",
+      "quote": "Stream thousands of films and TV series for free without ads.",
+      "url": "https://www.demarestlibrary.org/services/digital-services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Kanopy’s collection includes documentaries, foreign films, the Great Courses, and Sesame Street.",
+          "url": "https://www.demarestlibrary.org/services/digital-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Enjoy everything The New York Times has to offer through their website or app for 72 hours.",
+      "quote": "Enjoy everything The New York Times has to offer through their website or app for 72 hours.",
+      "url": "https://www.demarestlibrary.org/services/digital-services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "When your access expires, come back and renew.",
+          "url": "https://www.demarestlibrary.org/services/digital-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Test preparation",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Your library card gives you access to databases, scholarly articles, test-prep tools, and more – and find librarian-recommended online resources.",
+      "quote": "Your library card gives you access to databases, scholarly articles, test-prep tools, and more – and find librarian-recommended online resources.",
+      "url": "https://www.demarestlibrary.org/services/digital-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Research databases",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Your library card gives you access to databases, scholarly articles, test-prep tools, and more – and find librarian-recommended online resources.",
+      "quote": "Your library card gives you access to databases, scholarly articles, test-prep tools, and more – and find librarian-recommended online resources.",
+      "url": "https://www.demarestlibrary.org/services/digital-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The library has two PCs available for public use in the adult section, one Mac in the teen room, and one Mac in the children’s room.",
+      "quote": "The library has two PCs available for public use in the adult section, one Mac in the teen room, and one Mac in the children’s room.",
+      "url": "https://www.demarestlibrary.org/services/technology",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The children’s room and teen room computers are not available for adult use.",
+          "url": "https://www.demarestlibrary.org/services/technology",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The children’s room computer is for completing homework, catalog searches, and age-appropriate recreation.",
+          "url": "https://www.demarestlibrary.org/services/technology",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Children completing schoolwork receive priority computer access.",
+          "url": "https://www.demarestlibrary.org/services/technology",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "All computers are equipped with Microsoft Office and Open Office.",
+          "url": "https://www.demarestlibrary.org/services/technology",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "WiFi is available throughout the library.",
+      "quote": "WiFi is available throughout the library.",
+      "url": "https://www.demarestlibrary.org/services/technology",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Printing is available on all public computers.",
+      "quote": "Printing is available on all public computers.",
+      "url": "https://www.demarestlibrary.org/services/technology",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Visit the upstairs main desk to make payment and have your print job released.",
+          "url": "https://www.demarestlibrary.org/services/technology",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Printing ends with computer use ten minutes prior to the library’s closing.",
+          "url": "https://www.demarestlibrary.org/services/technology",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Princh remote printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "You do not need to be connected to the library’s WiFi to submit a document to print, so you can send jobs from home if needed.",
+      "quote": "You do not need to be connected to the library’s WiFi to submit a document to print, so you can send jobs from home if needed.",
+      "url": "https://www.demarestlibrary.org/services/technology",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To print using our new service, visit print.princh.com.",
+          "url": "https://www.demarestlibrary.org/services/technology",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Print jobs will be held for 24 hours before automatic deletion.",
+          "url": "https://www.demarestlibrary.org/services/technology",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Photocopying",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "A photocopier is available upstairs for self-serve public use.",
+      "quote": "A photocopier is available upstairs for self-serve public use.",
+      "url": "https://www.demarestlibrary.org/services/technology",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Please make payment at the main desk.",
+          "url": "https://www.demarestlibrary.org/services/technology",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Copying ends ten minutes prior to the library’s closing, at which time the photocopier is turned off.",
+          "url": "https://www.demarestlibrary.org/services/technology",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Free scanning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Documents can be scanned at the photocopier upstairs.",
+      "quote": "Documents can be scanned at the photocopier upstairs.",
+      "url": "https://www.demarestlibrary.org/services/technology",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You will be prompted to enter an email address to which the document will be sent when completed.",
+          "url": "https://www.demarestlibrary.org/services/technology",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Scanning is free.",
+          "url": "https://www.demarestlibrary.org/services/technology",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting room",
+      "limits": "Up to 15 people. Reserve one day to one month in advance.",
+      "restrictions": "No private study or tutoring.",
+      "details": "The Demarest Free Public Library has a meeting room and other spaces available, as a community service, to nonprofit organizations, local civic groups, and in approved cases, private individuals.",
+      "quote": "The Demarest Free Public Library has a meeting room and other spaces available, as a community service, to nonprofit organizations, local civic groups, and in approved cases, private individuals.",
+      "url": "https://www.demarestlibrary.org/services/meeting-rooms",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Priority will be given to Demarest-based groups.",
+          "url": "https://www.demarestlibrary.org/services/meeting-rooms",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Groups larger than fifteen (15) people cannot be accommodated.",
+          "url": "https://www.demarestlibrary.org/services/meeting-rooms",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Reservations are made on a first-come, first-served basis, but not more than one month and not less than one day in advance.",
+          "url": "https://www.demarestlibrary.org/services/meeting-rooms",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The meeting room shall be used only for non-commercial, tax-exempt, non-religious, cultural, civic, professional, educational, or governmental purposes.",
+          "url": "https://www.demarestlibrary.org/services/meeting-rooms",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The meeting room may not be used for profit-making purposes, and no admission fees may be charged to any activity or program.",
+          "url": "https://www.demarestlibrary.org/services/meeting-rooms",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Individuals may reserve the library’s meeting room for private meetings, such as college interviews, at the library’s discretion.",
+          "url": "https://www.demarestlibrary.org/services/meeting-rooms",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Spaces may not be reserved for private study or tutoring.",
+          "url": "https://www.demarestlibrary.org/services/meeting-rooms",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Any group of minors wishing to reserve a meeting room must be supervised by an adult over 21 years of age.",
+          "url": "https://www.demarestlibrary.org/services/meeting-rooms",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Notary public",
+      "limits": "unknown",
+      "restrictions": "By appointment. Original English documents only.",
+      "details": "The Library is happy to provide basic free Notary service to our patrons.",
+      "quote": "The Library is happy to provide basic free Notary service to our patrons.",
+      "url": "https://www.demarestlibrary.org/services/notary",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "We offer notary services - available by appointment only.",
+          "url": "https://www.demarestlibrary.org/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Identification Needed:A current driver’s license, government photo ID, or passport is required.",
+          "url": "https://www.demarestlibrary.org/services/notary",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The person whose signature is being notarized must be present with appropriate ID.",
+          "url": "https://www.demarestlibrary.org/services/notary",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The Notary will only attest to original documents (not copies) signed in their presence and presented with a valid photo ID with signature.",
+          "url": "https://www.demarestlibrary.org/services/notary",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Signers and Witnesses:The library does not supply witnesses.",
+          "url": "https://www.demarestlibrary.org/services/notary",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The Notary will not notarize documents that require specialized legal, financial, or technical knowledge such as mortgage or real estate documents, deeds, wills, living wills, living trusts, codicils, depositions, prenuptial agreements, or beneficiary documents.",
+          "url": "https://www.demarestlibrary.org/services/notary",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "This facility will notarize documents written in English only.",
+          "url": "https://www.demarestlibrary.org/services/notary",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Exam proctoring",
+      "limits": "At least one week of advance notice.",
+      "restrictions": "unknown",
+      "details": "The reference staff of the Demarest Free Public Library may provide free proctoring service to assist students in the completion of their educational degree requirements.",
+      "quote": "The reference staff of the Demarest Free Public Library may provide free proctoring service to assist students in the completion of their educational degree requirements.",
+      "url": "https://www.demarestlibrary.org/about/policies/proctoring",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "A minimum of one-week advance notice is required.",
+          "url": "https://www.demarestlibrary.org/about/policies/proctoring",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "In addition, all test taking requirements must be received from the issuing education institution before any tests are taken.",
+          "url": "https://www.demarestlibrary.org/about/policies/proctoring",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Exams will be scheduled during normal library hours of service.",
+          "url": "https://www.demarestlibrary.org/about/policies/proctoring",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.demarestlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://www.demarestlibrary.org/services/using-our-library",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.demarestlibrary.org/services/museum-passes",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.demarestlibrary.org/services/digital-services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.demarestlibrary.org/services/technology",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.demarestlibrary.org/services/meeting-rooms",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.demarestlibrary.org/services/notary",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.demarestlibrary.org/about/policies/proctoring",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
