@@ -2414,3 +2414,25 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - IL0024. The [University of Illinois directory](https://www.library.illinois.edu/inp/participant_results_wp.php?location=Astoria+Public+Library+District) identifies the Weebly site at the roster location. Robots disallow access.
 - IL0027. The services page and adult page list different print rates. The services page calls faxing free but also lists a per-page price. Left both prices unknown. The online card heading says coming soon, so online signup remains unknown.
 - IL0011 update. The [University of Illinois directory](https://www.library.illinois.edu/inp/participant_results_wp.php?location=Pankhurst+Memorial+Library) lists the [library site](https://amboy.lib.il.us/) separately from the catalog. Its services page names Pankhurst, and the card page confirms Amboy. Used only that permitted site, leaving the catalog untouched.
+
+### Shard 3 · New Hampshire · Batch 14
+
+- NH0026 · Corrected Dolly Parton’s Imagination Library to other as listed in the taxonomy. Families keep these books.
+- NH0032 · Only the library title was readable. Searches located PDF files but no usable HTML service descriptions. Left card rules unknown and flagged the incomplete read.
+- NH0037 · The town library page returned HTTP 403 after an allowed robots check. Stopped on this host and deferred the record.
+- NH0038 · The town library page returned HTTP 403 after an allowed robots check. Stopped on this host and deferred the record.
+- NH0034 · The application uses both “6yrs of age or older” and “over the age of 6”. Preserved that uncertainty. The museum program reimburses admission subject to available funds.
+- NH0035 · The city page links to Manchester City Library. Stopped at HTTP 429 on the visitor page after six successful pages. No retry or further request to this site. Left card eligibility unknown. The download page lists three instant borrows and four total hoopla checkouts per month, so retained the two labels separately.
+- NH0039 · The card rules expressly exclude nonresident cards from Libby and hoopla. Applied this restriction across their media types.
+- NH0042 · Milford’s municipal library page explicitly confirms card eligibility and six services. Used only that page. The linked Wadleigh site disallows ChatGPT-User, so no content was requested from it.
+- NH0041 · Both town sites identify the joint Dummer–Milan library. Dummer explicitly includes Milan in its ebook program. Retained the Milan roster ID and did not change the separate Dummer record.
+- NH0044 · The card page excludes nonresident digital access while the policy page mentions a fee. Kept Libby eligibility for nonresidents unknown, preserved both statements and used the specific Milton-only rule for hoopla.
+- NH0047 · The FAQ lists $15 per year for a nonresident card and the About page lists $100. The fee remains unknown. The FAQ wording “fine fee” was too ambiguous to establish a fine waiver.
+- NH0053 · The New Castle town library page returned HTTP 403 after an allowed robots check. Stopped on this host and deferred the record.
+- NH0051 · Museum and Library of Things pages showed headings only. The seed page was password-protected. Omitted all three offers.
+- NH0052 · The membership page limits digital borrowing to Newbury residents. The digital page also includes property owners. Left digital eligibility for nonresident property owners unresolved.
+- NH0054 · Omitted seven listings marked hidden on the museum page, including the NH State Parks pass. The $10 nonresident card has no stated term.
+- NH0055 · Excluded expired 2026 promotions and the June-only train discount. Used the general pass offer and each attraction’s named benefit and price.
+- NH0056 · Bartlett labels the borrowing and renewal page “meeting-rooms” in the URL. Recorded only borrowing services from its text.
+- NH0057 · Two passes lack a named venue in the visible text. Omitted those and the June train promotion.
+- NH0058 · The print and public computing pages contain policy links without service sentences. The Nintendo Switch is for on-site use only.
