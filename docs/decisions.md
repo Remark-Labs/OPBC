@@ -3552,3 +3552,29 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - NH0200 lists fractional cents for some printing and fax charges. Kept the prices verbatim without correcting the units.
 - NH0202 uses only the town page naming Gilmanton Corner Public Library. Iron Works and Year-Round are separate libraries.
 - NH0206 welcomes visitors regardless of residence, which does not establish card eligibility. Only the explicitly named park pass was counted.
+
+## Shard 6 · Michigan starting at MI0240
+
+- MI0240. The Using the Library page returned HTTP 404. The senior book bin description gives 15–20 books, while the FAQ states 20. Kept the monthly delivery but omitted a fixed count.
+- MI0241 · Deferred Negaunee after the municipal library homepage returned HTTP 403. No bypass attempted.
+- MI0246. The North Adams robots file excludes GPTBot across the site. No content requested.
+- MI0247. North Branch excludes OPBCResearch across the site. No content requested.
+- MI0249. The roster spells the city “Centrevile”. The public directory and official contact listing identify the same Nottawa Township Library at 685 East Main Street in Centreville, St. Joseph County.
+- MI0243. The eLibrary link returned HTTP 404. The services page identifies the available collection and the dedicated Libby page states the borrowing limits. Retained the library’s stated fax regions and fees.
+- MI0244. The curbside page states masks and distancing are required. Preserved the wording as a page-specific condition. The meeting room listing does not give an hourly unit for its $15 other rate.
+- MI0242. Resolved duplicated relative path segments on MacDonald’s internal links against the site root. Kept courtesy card restrictions separate from full-use privileges.
+- MI0245. Niles says a patron can hold books or movies and immediately states that movie holds are unavailable. Recorded book holds only. The dedicated maker page lists a 3D printing fee despite the broader free-services statement.
+- MI0248. The loan table shows 14 days and $2 daily for the telescope, while Unique Things to Borrow says seven days and $5 daily. The hotspot replacement amounts also disagree. Kept both sources and omitted the conflicting terms. Did not infer eligibility from truncated inventory descriptions.
+- MI0249. The MeLCat link led to the statewide home page. Only the library’s own card terms establish the local interlibrary offer.
+- MI0250. The FAQ states that a nonresident card has an annual fee but does not give an amount. Online registration is limited to adult residents, and the unconverted digital card lasts one year.
+- MI0251. The municipal homepage provided only navigation and event headings. Used indexed, same-host library service pages under the same robots review and eight-page cap.
+- MI0260 · The home page returned HTTP 403. Local review remains open.
+- MI0256. The school library offers “Interlibrary log-on” but does not say that another library supplies materials. Omitted interlibrary loan and left card eligibility unknown.
+- MI0253. The home page quotes two tickets per film while the FAQ describes title-specific costs. Kept the shared monthly allowance and free children’s films. The copy price tiers overlap at ten pages. Omitted those rates. The card application does not state eligibility or confirm online issuance.
+- MI0254. The services page gives prices for faxes and copies as labels only. Kept the complete scanning statement. The Wi-Fi sentence states that no password is necessary.
+- MI0255. Used the computer page for the resident-only device terms. Omitted the out-of-order DVD recorder and resource listings without a supporting sentence.
+- MI0259. The Ford Museum section names Grand Rapids Children’s Museum in its first sentence, then identifies the Ford pass. Omitted the ambiguous children’s museum offer. Kept the annual checkout limit separate from the monthly visit language.
+- MI0264. Pathfinder lists a $12 nonresident fee without a period. The fax and movie rental price rows do not independently establish those services in a sentence.
+- MI0263. The specific hoopla entry restricts access to district residents. Applied that restriction even though the broader digital page also mentions students. Excluded the discontinued notary service.
+- MI0266. The laptop policy describes front desk use with a two-hour limit and does not confirm take-home use. Classified it under public computing.
+- MI0267. The roster uses Township and the card page uses District. The library’s own online resources page uses Township. Kept the card page’s service boundaries. Truncated resource previews support provider availability only where a complete sentence names the service.
