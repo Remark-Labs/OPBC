@@ -1704,6 +1704,24 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-01 · Worker 5 · Batch 16
+
+- IN0234 gives nonresident and PLAC prices in a list only. Left those card fields unknown. The off-site resource redirect was not followed.
+- IN0242 Joyce Public Library in Orland has no website listed by the Indiana State Library. Searches by name, location and street address identified third-party listings only. Recorded no_website for coordinator review.
+- IN0235 lists two-year borrower cards with free renewal and separately quotes a $72 annual nonresident fee. Kept the annual fee in card data.
+- Removed the IN0221 scheduled book sale and trimmed the IN0223 snapshot after PR #151 removed three recurring storytimes. IN0234 records the play space and computers only. IN0232 retains the on-request class visit service.
+- IN0228 links to an external registration form and digital services without describing their terms. Left card fields unknown and omitted link-only digital services.
+- IN0241 fax notice lists prices but no sentence establishing the service. Omitted it. The catalog FAQ separately confirms legal forms and test preparation through Libby.
+- IN0229 uses the local circulation policy for checkout and pickup limits. It gives two different overdue rates without clearly assigning the second to an item type, so the rate was omitted.
+- IN0243 museum overview says six but describes seven museums individually. The Library of Things also names all seven. Recorded individual passes without claiming a total.
+- IN0235 describes backpack contents but provides no sentence establishing take-home borrowing. Omitted the backpack.
+- MA0001 calls the temporary eCard registration link inactive. Left online signup unknown. Omitted ambiguous loan table columns and used the written adult OCLN requirement for passes.
+- MA0006 municipal site and MBLC directory confirm the children’s library at Town Hall. Recorded its West Stockbridge loan partnership and three family passes. No general adult borrowing inferred.
+- IN0239 uses the explicit four-person total for Mesker Park Zoo. Deposit amounts are branch-specific where published.
+- MA0017 says its seed library is hibernating for winter. The page describes donations without stating current borrowing terms, so seed distribution is omitted.
+- IN8007 Yorktown’s current hours page confirms closure during flood reconstruction. The FAQ warns its answers may be inaccurate. Used the separate database and off-site newspaper pages only. Left card terms and the availability of physical and outreach services unconfirmed.
+- MA0008 distinguishes printable passes from physical passes. The active-card and fee threshold appears under printable passes only. The card page also limits reciprocal acceptance of cards issued to out-of-state residents or residents of non-certified towns.
+
 ## 2027-01-01 · Worker 5 · Batch 15
 
 - IN0208 lists card types and prices only in a table. Left eligibility and fees unknown without a supporting sentence. Used the separate room availability and circulation statements.
