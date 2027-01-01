@@ -8,7 +8,7 @@ verbatim sentence and a link to its source.
 <!-- coverage:start -->
 **Data as of 2027-01-01 UTC** · 9,249 systems listed · 1,240 records · 922 libraries read · 17,376 local perks documented.
 
-State and DC research covers 72 of 204 topics with 330 documented benefits.
+State and DC research covers 76 of 204 topics with 381 documented benefits.
 
 Precision and recall are **not yet measured**. See the [audit plan](docs/ACCURACY.md)
 and [checkpoint counts](docs/PROGRESS.md). Missing records are pending. A record
