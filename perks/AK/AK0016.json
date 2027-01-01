@@ -20,7 +20,7 @@
   },
   "perks": [
     {
-      "type": "makerspace_and_equipment",
+      "type": "public_computers_and_wifi",
       "name": "Public computers and Wi-Fi",
       "details": "Use public computers and Wi-Fi for free.",
       "limits": "unknown",
@@ -60,7 +60,7 @@
       "quote": "Did you know our library has thousands of ebooks and audiobooks? You can borrow them, instantly, for free, using just the device."
     },
     {
-      "type": "other",
+      "type": "interlibrary_loan",
       "name": "Interlibrary loan",
       "details": "Request items from other libraries.",
       "limits": "Two weeks with one renewal unless the lender specifies otherwise. Pickup within 10 days.",
@@ -70,7 +70,7 @@
       "quote": "Cordova Public Library provides interlibrary loans as a service to our patrons."
     },
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "Overdue fine elimination",
       "details": "No overdue fines on local loans.",
       "limits": "unknown",
@@ -80,7 +80,7 @@
       "quote": "The Cordova Public Library is no longer charging overdue fines."
     },
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "Phone renewals",
       "details": "Renew items by phone.",
       "limits": "One renewal.",
@@ -90,7 +90,7 @@
       "quote": "You may renew items by phone."
     },
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "Reservations",
       "details": "Reserve items and receive a pickup notice.",
       "limits": "Five working days to collect.",

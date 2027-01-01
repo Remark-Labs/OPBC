@@ -35,7 +35,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "Fine-free borrowing",
       "limits": "unknown",
       "restrictions": "unknown",
@@ -152,6 +152,26 @@
       "quote": "Access full-color scanned yearbooks from Berlin High School available online, 1936 to 2010.",
       "details": "View scanned yearbooks from 1936 to 2010.",
       "url": "https://berlinpeck.org/borrowing/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Automatic renewals",
+      "details": "Eligible items renew automatically a few days before the due date.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "As long as your item is eligible for renewal, the Library will automatically renew it for you. Renewals happen a few days before the due date. You will receive an email that says “Courtesy Renewals” if your item has been renewed, or “Library Items Due Soon” if it has not been renewed.",
+      "url": "https://berlinpeck.org/borrowing/loans/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Reserve consortium items in the catalog or request other titles by phone or at the desk.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Connecticut’s BorrowIT service allows us to share our materials with libraries all over the state! Items available from other libraries in our consortium, Library Connections Inc. (LCI), can be found and easily reserved using Berlin-Peck’s online catalog. To reserve items that are not available from any libraries in our catalog, call (860) 828-7126 or visit the desk. In most cases, you’ll be able to pick up your items here at Berlin-Peck.",
+      "url": "https://berlinpeck.org/borrowing/loans/",
       "date_read": "2027-01-01"
     }
   ],

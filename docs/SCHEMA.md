@@ -119,3 +119,19 @@ flags a title-only, navigation-only or otherwise incomplete read. Reference the
 page in `url` and describe the gap in `details`. It remains outside read counts
 and condition 2 until a substantive review replaces the flag. Keep the original
 worker file so another worker does not accidentally duplicate the investigation.
+
+## Common service boundaries
+
+Use the following keys when a record documents these services, even if its
+source groups them under a broader heading.
+
+| Type | Include | Keep separate |
+| --- | --- | --- |
+| `interlibrary_loan` | Requests fulfilled by a different library through the home library, including consortium delivery | In-person reciprocal cards, local holds and purchase suggestions |
+| `public_computers_and_wifi` | Public terminals, on-site laptops, guest computer passes, internet and Wi-Fi | Take-home devices and hotspots, equipment for creative work |
+| `document_services` | Printing, faxing, copying and ordinary document scanning, including remote print jobs | 3D printers, studio equipment and archival digitization |
+| `borrowing_holds_and_fines` | Local borrowing terms, renewals, hold management and waived late fees | Eligibility and registration fees belong in `card`. Keep unrelated delivery services separate. |
+
+Use the actual service name. If one sentence supports more than one distinct
+benefit, cite it for each. A question, menu heading or mention of a service
+that is unavailable does not establish access.

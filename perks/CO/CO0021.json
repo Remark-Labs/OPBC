@@ -10,7 +10,7 @@
   },
   "perks": [
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "Physical loans",
       "limits": "Three weeks for books and audiobooks, one week for DVDs",
       "restrictions": "unknown",
@@ -20,7 +20,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "No overdue fines",
       "limits": "unknown",
       "restrictions": "unknown",
@@ -40,7 +40,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "public_computers_and_wifi",
       "name": "Wi-Fi",
       "limits": "24 hours a day, seven days a week",
       "restrictions": "unknown",
@@ -50,7 +50,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "public_computers_and_wifi",
       "name": "Internet access",
       "limits": "unknown",
       "restrictions": "First come, first served",
@@ -97,6 +97,16 @@
       "details": "Geography, travel and culture reference covering 174 countries",
       "quote": "Explore the world's most extensive country-by-country resource for learning about culture, travel, history, customs, and language across 174 countries!",
       "url": "https://www.cortezco.gov/471/Databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Automatic renewals",
+      "details": "The library describes automatic renewal of items.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "For your convenience, our items automatically renewal.",
+      "url": "https://www.cortezco.gov/145/Services",
       "date_read": "2027-01-01"
     }
   ],

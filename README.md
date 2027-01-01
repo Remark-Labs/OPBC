@@ -6,7 +6,7 @@ streaming, classes and research databases. Each published benefit needs a
 verbatim sentence and a link to its source.
 
 <!-- coverage:start -->
-**Data as of 2027-01-01 UTC** · 9,249 systems listed · 112 records · 88 libraries read · 717 local perks documented.
+**Data as of 2027-01-01 UTC** · 9,249 systems listed · 137 records · 101 libraries read · 809 local perks documented.
 
 State and DC research covers 28 of 204 topics with 29 documented benefits.
 
@@ -25,7 +25,7 @@ assigning a status. See [sources and reproduction](docs/SOURCES.md).
 ## Contributing
 
 1. Read the [worker instructions](docs/WORKERS.md), [record format](docs/SCHEMA.md)
-   and [15 perk types](data/taxonomy.json).
+   and [perk taxonomy](data/taxonomy.json).
 2. Work in your assigned [shard](shards/). Keep quoted evidence and source
    snapshots together. Document judgment calls in [decisions](docs/decisions.md).
 3. Run the same offline checks as the pull request workflow using Python 3.11+

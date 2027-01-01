@@ -65,12 +65,22 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "Automatic renewal",
       "limits": "Most materials may be renewed twice.",
       "restrictions": "unknown",
       "quote": "If an item is eligible for renewal, it will automatically be renewed.",
       "details": "Eligible loans renew automatically.",
+      "url": "https://cantonpubliclibrary.org/how-do-i-2/borrowing-information/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Request material through interlibrary loan.",
+      "limits": "Renewal depends on the owning library.",
+      "restrictions": "unknown",
+      "quote": "Items obtained through the interlibrary loan system may or may not be renewable, depending on the owning library’s policies.",
       "url": "https://cantonpubliclibrary.org/how-do-i-2/borrowing-information/",
       "date_read": "2027-01-01"
     }

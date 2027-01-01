@@ -15,7 +15,7 @@
   },
   "perks": [
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "Borrowing for children under six",
       "limits": "unknown",
       "restrictions": "Use a parent’s card",
@@ -45,7 +45,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "interlibrary_loan",
       "name": "Interlibrary loan",
       "limits": "unknown",
       "restrictions": "unknown",
@@ -55,7 +55,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "public_computers_and_wifi",
       "name": "Public computers",
       "limits": "unknown",
       "restrictions": "unknown",
@@ -75,7 +75,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "Automatic renewals",
       "limits": "unknown",
       "restrictions": "No outstanding hold on the item",
@@ -85,7 +85,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "No overdue fines",
       "limits": "unknown",
       "restrictions": "unknown",
@@ -102,6 +102,16 @@
       "details": "Free access to the hoopla app with a library card",
       "quote": "Getting started with the Hoopla app is easy and free with a library card.",
       "url": "https://akron.colibraries.org/online-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing and scanning",
+      "details": "The public computers connect to a printer and scanner.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Our five public access computers are in constant demand. All are Internet accessible, loaded with Microsoft Office, and are equipped with CD drives and USB ports. All are connected to a printer/scanner.",
+      "url": "https://akron.colibraries.org/about-your-library/library-services/",
       "date_read": "2027-01-01"
     }
   ],

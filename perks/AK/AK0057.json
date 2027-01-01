@@ -15,7 +15,7 @@
   },
   "perks": [
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "Renewals",
       "details": "Renew materials once unless another patron has requested them.",
       "limits": "unknown",
@@ -25,7 +25,7 @@
       "quote": "Material may be renewed one time unless it has been requested by another person."
     },
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "Holds",
       "details": "Reserve physical and digital materials.",
       "limits": "10 physical and 10 digital holds. Seven days to collect.",
@@ -35,7 +35,7 @@
       "quote": "You can request up to 10 physical and 10 digital holds."
     },
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "Overdue fine elimination",
       "details": "No overdue fines for Petersburg cardholders on local items.",
       "limits": "Replacement and processing charges apply after one month.",
