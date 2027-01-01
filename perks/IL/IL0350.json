@@ -1,0 +1,109 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Magazines",
+      "details": "Read current issues in the library. Borrow older issues.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://odellpubliclibrary.com/wp/borrowing",
+      "date_read": "2027-01-01",
+      "quote": "New magazines may only be read in the library. Older issues may be checked out."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Loan periods and fines",
+      "details": "Two weeks for most materials.",
+      "limits": "$0.10 per overdue day.",
+      "restrictions": "Valid library card required.",
+      "url": "https://odellpubliclibrary.com/wp/borrowing",
+      "date_read": "2027-01-01",
+      "quote": "The loan period for most materials is two weeks. A fine of 10 cents/day will be charged for overdue materials.",
+      "additional_sources": [
+        {
+          "quote": "A valid library card must be used to check out materials. Library Card Policy",
+          "url": "https://odellpubliclibrary.com/wp/borrowing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Discovery Book Packs",
+      "details": "Themed backpack with five to seven books, literacy activities and educational toy.",
+      "limits": "Two weeks. Holds through PrairieCat Vega.",
+      "restrictions": "unknown",
+      "url": "https://odellpubliclibrary.com/wp/discovery-book-packs",
+      "date_read": "2027-01-01",
+      "quote": "Discovery Book Packs are themed children’s literature bundles of 5-7 books, early literacy tips and activities, and an educational toy or manipulative to encourage further learning through play. Everything is packaged in an easy-grab backpack and has a 2-week checkout period. Holds may be placed on these materials through PrairieCat Vega."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Genealogy room",
+      "details": "Research with cemetery and naturalization records, maps, microfilm and digitized yearbooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://odellpubliclibrary.com/wp/genealogy",
+      "date_read": "2027-01-01",
+      "quote": "The genealogy room at the Odell Public Library offers a variety of materials to aid patrons in their researches in genealogy.",
+      "additional_sources": [
+        {
+          "quote": "Below is a list of some of the resources available. Cemetery records Naturalization records Veteran information Historical architectural drawings Historical maps of Morrison Microfilm Digitized Morrison High School yearbooks",
+          "url": "https://odellpubliclibrary.com/wp/genealogy",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://odellpubliclibrary.com/wp/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://odellpubliclibrary.com/wp/policies-library-card",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://odellpubliclibrary.com/wp/borrowing",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://odellpubliclibrary.com/wp/services",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://odellpubliclibrary.com/wp/e-library",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://odellpubliclibrary.com/wp/resources",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://odellpubliclibrary.com/wp/discovery-book-packs",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://odellpubliclibrary.com/wp/genealogy",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}

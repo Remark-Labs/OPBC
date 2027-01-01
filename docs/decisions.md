@@ -4061,6 +4061,34 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - IL0323. Certificate verification failed for both marrowbonepld.com and www.marrowbonepld.com. Used the Village of Bethany’s library page, which names the district and confirms interlibrary service.
 - IL0324. Kept copy and fax prices distinct from unspecified printing charges. Excluded account setup instructions and a general Imagination Library mission statement.
 
+## Worker 2, 2027-01-01, twenty-fifth batch
+
+- IL0325. The temporary card form mentions city or library district residency while the courtesy card policy mentions school district residency. Preserved both descriptions. Excluded ambiguous copy prices mixing dollars and cents. Seed Library has no service sentence.
+- IL0326. The [Illinois L2 directory](https://librarylearning.org/martinsville-public-library-district) confirms the address and phone with no website listed. Searches by district name, county, address and phone yielded directories and an IHLS hours page only.
+- IL0327. Used the detailed 3D printing policy's per-gram rate. Omitted student account identifiers and a truncated obituary database description.
+- IL0329. Two connection timeouts requesting the Matteson robots policy. Recorded site_unreachable.
+- IL0334 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Graves-Hume Public Library District](https://graveshume.org/). Robots endpoint returned HTTP 403. No content requested.
+- IL0330. Kept the $80 family fee separate from funding-dependent Reader’s Bridge assistance. Recorded digital restrictions for reciprocal borrowers.
+- IL0331. Paired the database page’s card access sentence with each named service and its description. Homebound eligibility does not require medical certification.
+- IL0333. [Illinois L2](https://librarylearning.org/melvin-public-library) identifies the Melvin domain. After separate robots checks, both bare and www homepages returned 404.
+- IL0335. Paired each database entry with the explicit home and onsite access sentence. Used the nonresident assistance statement without assuming an applicant qualifies.
+- IL0336. No payment period given for the $35 county nonresident card. Did not infer one from property owner renewals.
+- IL0337. Chromebook and hotspot page gives one week with one possible renewal, while the circulation table gives two weeks without renewals. Preserved both and left the actual terms unknown.
+- IL0338. [Illinois L2](https://librarylearning.org/milford-district-library) links the Milford domain. Historical room renovations do not confirm current reservations.
+- IL0339. Omitted expired summer tracking, kept the staff book bundle request service.
+- IL0340. Recorded the annual taxable-value formula without estimating a dollar fee. Excluded generic public-domain sites from cardholder offerings.
+- IL0341. [Illinois L2](https://librarylearning.org/mineral-gold-public-library-district) lists only the library’s social profile. Its robots rules deny access. No profile content requested.
+- IL0342. Recorded the local Imagination Library description as a book gift. The website does not identify which app supplies individual magazine titles.
+- IL0343. The Filger homepage showed a Libby heading and collection labels. FAQ, Links and Resources, and About returned HTTP 410. No service sentence confirmed. Flag for review.
+- IL0344. Separated the Braille printer and magnifier from general makerspace equipment. Used stated supply charges only, without assuming any other equipment fee.
+- IL0345. Followed the library’s ebook redirect to Digital Library. Recorded the visible meeting-room rates by organization and configuration.
+- IL0346. The Explore More Illinois URL presents Museum Adventure Pass terms. Applied the one-week limit only to the named Museum Adventure Pass. Preserved the accessibility policy for curbside document services.
+- IL0347. Several digital resource previews end mid-sentence. Used complete consortium and database descriptions and the dedicated hoopla page. Sensory room is a trial service.
+- IL0348. [Illinois L2](https://librarylearning.org/moore-memorial-library-district) identifies a Facebook profile for Hillsdale. Its robots rules deny access. No profile content requested.
+- IL0349. Applied the one-week term to Museum Adventure Pass only. Homebound delivery requires a current card and district residence.
+- IL0350. Confirmed the [Morrison location](https://librarylearning.org/odell-public-library) to distinguish it from Odell village. The services list did not independently state individual benefits in sentences.
+- IL0351. The Kitchell fee list does not contain a service sentence for document services. Recorded only confirmed collection loans and interlibrary borrowing.
+
 ## 2027-01-01 · Worker 1 · Thirteenth batch
 
 - NY0112. The homebound announcement has a title only. The FAQ mentions ECHO in a question but only the services page identifies current passes. Kept the four-day term for the two passes named in both places. Used the current system guide for digital services and omitted the older RBDigital reference.
