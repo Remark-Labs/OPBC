@@ -903,3 +903,27 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - KY0017. The e-book and video pages give conflicting music loan periods in blocks of labels. No period inferred. The account page describes the in-person procedure but does not state geographic eligibility or fee amounts. The FAQ directs interlibrary returns to the desk, so do not infer that such loans can use the 24-hour book drop.
 - KY0018. Campbell County’s new Ohio nonresident card has a January 3, 2027 start date. Did not claim those future borrowing rights on January 1. Its emergency bus passes explicitly require proof of need and do not require residency or a library card. The database list repeats in subject groups, so cited each distinct benefit once.
 - KY0019. A Kentucky library card is listed as one possible proof of address, subject to verification. This is not an explicit statewide or reciprocal agreement. No fee period stated for the out-of-county family card. Followed the host’s 60-second crawl delay.
+
+## 2027-01-01 · Worker 1 · Fifth Connecticut batch
+
+- CT0112 explicitly limits digital collections to Connecticut residents. I cited the FAQ alongside the digital offerings and kept the separate eligibility rule for physical loans to out-of-state workers.
+- CT0113 identifies itself as independent from the Norwalk Public Library System. I excluded government service links from its e-resources page and kept its hall rates separate from card fees.
+- CT0115’s Library of Things catalog mixes checkout and on-site items without a sentence confirming which loans are available. I excluded the individual listings.
+- CT0116’s Connecticut parks pass says “12 years and under” in the description and “under the age of 12” in the summary. I retained both passages and left the child age cutoff unknown. The Wadsworth description also refers to buying a free adult ticket, so I only recorded the unambiguous adult offer.
+- CT0115 describes researchIT CT as available from home, but its link says in-library only. I left its location restriction unknown.
+- CT0118 separates resident cards from teacher cards for eligible people who live or work in Old Saybrook. I kept that exception distinct from reciprocal borrowing. I omitted the printer identifier from the preserved text.
+- CT0119 states that logos distinguish Orange-only databases from other resources. The text did not preserve those logos. I left individual access restrictions unknown except the explicit in-library restriction on Ancestry.
+- CT0120 describes a Science Center coupon for “20% of general admission”. I did not interpret this as 20% off. The online card form only prefills information and still requires in-person proof of residency.
+- CT0121’s young adult heading says 13–17, while the instructions specify age 16 or older. I did not assign a minimum age for that card.
+- CT0121 lists a $3 replacement on the card page and $2 in the FAQ. I omitted the conflicting replacement fee. I also excluded the FAQ’s shared login instructions from both the record and the snapshot.
+- CT0126’s robots endpoint returned HTTP 202 and HTML containing a CAPTCHA redirect. The parser treated that as an empty rules file and made one homepage request, which yielded no content. I did not follow the CAPTCHA or retry. I deferred this ID and changed the reader to stop on HTTP 202, HTML robots responses, and recognized challenge pages.
+- CT0129 explicitly names local participation in Laptop ConneCT. I kept that evidence with the local eligibility rules. I removed the Wi-Fi credential from the text before saving evidence.
+- CT0131 describes a $1 per-page charge as copying under the fax heading but gives separate copying rates below. I omitted the ambiguous fax rate.
+- CT0132 allowed the robots check but the linked town library page returned HTTP 403. I deferred it without retrying or assigning an outage status.
+- CT0134’s primary reader resumed after a supplemental pass with a stale count. It fetched an unintended ninth page (/about-the-library/about-us/), overwriting the museum cache. I excluded that extra response from research and used the first eight pages only. I recovered museum excerpts from text already displayed before the overwrite, omitted incomplete offers, and made no further requests to Ridgefield.
+- The page-count fix checks the shared request history before each content read and uses it for cache indexes. A simulated reader resumed with seven supplemental pages and made no ninth request. Supplemental reads are also gated on the primary reader moving on to a later library.
+- CT0135’s directory link redirected to a missing page (404). I used the current Rocky Hill Library site. Its robots rules denied the database listing at /az.php, so I skipped that path and checked the other public guides separately.
+- CT0136’s homepage, card page and pass page loaded, but its Digital Library page returned an access challenge. I stopped there and kept only the supported local findings.
+- CT0138 lists a Berkshire Botanical Garden pass valid only through October 30, 2026. I omitted it. The card form shows an out-of-state fee as form labels without a sentence, so I left it unknown.
+- CT0139 lists the Wadsworth pass twice, with differing treatment of children. I retained the two adult admissions supported by both passages. I kept the Mystic Aquarium membership discount separate from museum entry.
+- CT0141’s directory-listed site returned HTTP 500 on both robots requests. I recorded site_unreachable without reading content.

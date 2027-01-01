@@ -1,0 +1,1453 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "quote": "Bring proof of Ridgefield residency which must include your Ridgefield address: For example, ID, utility bill, house closing papers",
+      "url": "https://libguides.ridgefieldlibrary.org/services/librarycard",
+      "date_read": "2027-01-01",
+      "details": "Bring proof of residency showing a Ridgefield address."
+    },
+    "non_residents": {
+      "quote": "Ridgefield Library offers an out-of-state Family Library card that affords your family the same privileges as a Ridgefield Resident Card.",
+      "url": "https://libguides.ridgefieldlibrary.org/services/librarycard",
+      "date_read": "2027-01-01",
+      "details": "Out-of-state family cards have the same privileges as resident cards."
+    },
+    "non_resident_fee": {
+      "quote": "Out-of-state Family Library cards need to be renewed yearly for $100 (effective March 1, 2026)",
+      "url": "https://libguides.ridgefieldlibrary.org/services/librarycard",
+      "date_read": "2027-01-01",
+      "details": "Out-of-state family cards renew for $100 per year effective March 1, 2026."
+    },
+    "statewide": "unknown",
+    "reciprocal": {
+      "quote": "Through the Connecticut State borrowIT CT program, you are able to borrow physical items from the Ridgefield Library using your hometown Library Card.",
+      "url": "https://libguides.ridgefieldlibrary.org/services/librarycard",
+      "date_read": "2027-01-01",
+      "details": "Other Connecticut residents may borrow physical items using their hometown card."
+    },
+    "online_signup": {
+      "quote": "Fill out this form online or visit the Circulation Desk on the Main Level of the Library",
+      "url": "https://libguides.ridgefieldlibrary.org/services/librarycard",
+      "date_read": "2027-01-01",
+      "details": "Fill out the form online or visit the circulation desk."
+    }
+  },
+  "perks": [
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "limits": "Five at once.",
+      "restrictions": "unknown",
+      "quote": "Download up to 5 items at once, including eBooks, audiobooks, magazines, comics and read-along books.",
+      "url": "https://ridgefieldlibrary.org/",
+      "date_read": "2027-01-01",
+      "details": "Borrow e-books, audiobooks, comics and read-alongs."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "limits": "Five at once.",
+      "restrictions": "unknown",
+      "quote": "Download up to 5 items at once, including eBooks, audiobooks, magazines, comics and read-along books.",
+      "url": "https://ridgefieldlibrary.org/",
+      "date_read": "2027-01-01",
+      "details": "Read magazines."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "limits": "Five per month.",
+      "restrictions": "Ridgefield card required.",
+      "quote": "Download up to 5 items a month, choosing from thousands of audiobooks, eBooks, comics, music, movies, and television.",
+      "url": "https://ridgefieldlibrary.org/",
+      "date_read": "2027-01-01",
+      "details": "Borrow audiobooks, e-books and comics.",
+      "additional_sources": [
+        {
+          "quote": "Instantly borrow free digital movies, music, downloadable audiobooks, comics, eBooks and more, 24/7 with your Ridgefield Library card.",
+          "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "limits": "Five per month.",
+      "restrictions": "Ridgefield card required.",
+      "quote": "Download up to 5 items a month, choosing from thousands of audiobooks, eBooks, comics, music, movies, and television.",
+      "url": "https://ridgefieldlibrary.org/",
+      "date_read": "2027-01-01",
+      "details": "Borrow music, film and television.",
+      "additional_sources": [
+        {
+          "quote": "Instantly borrow free digital movies, music, downloadable audiobooks, comics, eBooks and more, 24/7 with your Ridgefield Library card.",
+          "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "limits": "Five films a month.",
+      "restrictions": "unknown",
+      "quote": "Watch up to five films a month with unlimited plays on Kanopy kids and The Great Courses.",
+      "url": "https://ridgefieldlibrary.org/",
+      "date_read": "2027-01-01",
+      "details": "Watch films online."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy Kids",
+      "limits": "Unlimited plays.",
+      "restrictions": "unknown",
+      "quote": "Watch up to five films a month with unlimited plays on Kanopy kids and The Great Courses.",
+      "url": "https://ridgefieldlibrary.org/",
+      "date_read": "2027-01-01",
+      "details": "Stream children’s content."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "The Great Courses",
+      "limits": "Unlimited plays.",
+      "restrictions": "unknown",
+      "quote": "Watch up to five films a month with unlimited plays on Kanopy kids and The Great Courses.",
+      "url": "https://ridgefieldlibrary.org/",
+      "date_read": "2027-01-01",
+      "details": "Watch courses through Kanopy."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "The Palace Project",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Access ebooks, audiobooks, and digital resources from your library in one app.",
+      "url": "https://ridgefieldlibrary.org/",
+      "date_read": "2027-01-01",
+      "details": "Access e-books and audiobooks."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Indie Author Project",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Indie Author Project lets readers discover and enjoy ebooks and audiobooks by independent authors through their local library.",
+      "url": "https://ridgefieldlibrary.org/",
+      "date_read": "2027-01-01",
+      "details": "Read or listen to titles by independent authors."
+    },
+    {
+      "type": "other",
+      "name": "Ridgefield Library digital guides",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Explore free digital guides and publications created by Ridgefield Library to help you learn, discover, and explore new topics.",
+      "url": "https://ridgefieldlibrary.org/",
+      "date_read": "2027-01-01",
+      "details": "Read free digital library guides."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "NewsBank",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Search over 3,000 U.S. news sources for local news and information, obituaries and more on NewsBank.",
+      "url": "https://ridgefieldlibrary.org/",
+      "date_read": "2027-01-01",
+      "details": "Search more than 3,000 U.S. news sources."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "AtoZ World Food",
+      "limits": "unknown",
+      "restrictions": "Card required.",
+      "quote": "A to Z World Food is the only food database that contains traditional recipes for 174 countries of the world in all course categories: appetizers, soups, salads, breads, main courses, side dishes, desserts, snacks, and beverages.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Find traditional recipes from around the world.",
+      "additional_sources": [
+        {
+          "quote": "Remote Access Card Required View Library",
+          "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ABI/INFORM Collection",
+      "limits": "unknown",
+      "restrictions": "Card required.",
+      "quote": "ABI/INFORM Collection includes thousands of important full-text journals and sought-after titles from the business press as well as key trade publications, newspapers, dissertations, conference proceedings, and market reports.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Search business press and journal articles.",
+      "additional_sources": [
+        {
+          "quote": "Remote Access Card Required View Library",
+          "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Academic Search Premier",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Academic Search Premier is the third largest database in the Academic Search family.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Search academic journal collections."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "AmericanAncestors.org",
+      "limits": "unknown",
+      "restrictions": "Library only. Card required.",
+      "quote": "Search more than 500 databases maintained by the New England Historic Genealogical Society (NEHGS).",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Search New England Historic Genealogical Society databases.",
+      "additional_sources": [
+        {
+          "quote": "Library Only Card Required View Library",
+          "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Candid",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Access Foundation Directory Online (FDO) and GuideStar to research grantmakers, funding opportunities, and detailed nonprofit profiles, including financials, leadership, and impact information.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Research grants and charities."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Connecticut Digital Collections",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Explore Connecticut’s Digital Collections with links to historic newspapers, archival documents, photos, and cultural heritage materials from the Connecticut State Library and partner institutions.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Explore Connecticut digital collections."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Connecticut State Library Collections in Ancestry.com",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Create an individual account and search Connecticut records only.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Search Connecticut records with an individual account."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports",
+      "limits": "unknown",
+      "restrictions": "Card required.",
+      "quote": "Search for products, find ratings, recommendations, information on reliability, and buying guides.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Find ratings, recommendations and buying guides.",
+      "additional_sources": [
+        {
+          "quote": "Remote Access Card Required View Reports",
+          "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "FamilySearch",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Search billions of ancestor profiles, photographs, and historical documents at once.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Search family history profiles and historical documents."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Fiero Code",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Fiero Code is a self-guided online software program that teaches you how to code through hundreds of coding tutorials and dozens of real-world projects.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Learn coding with tutorials and projects."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Foundation Directory Online (FDO)",
+      "limits": "unknown",
+      "restrictions": "Library only.",
+      "quote": "Search the Foundation Directory Online to find grantmakers, foundation funding data, and nonprofit grant opportunities to support fundraising and research efforts.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Find grantmakers and nonprofit grant opportunities.",
+      "additional_sources": [
+        {
+          "quote": "Library Only View Directory",
+          "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Foundation Grants to Individuals Online",
+      "limits": "unknown",
+      "restrictions": "Library only.",
+      "quote": "Find funding for artists, students and other individuals.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Find funding for individuals.",
+      "additional_sources": [
+        {
+          "quote": "Library Only View Grants",
+          "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Funk & Wagnalls New World Encyclopedia",
+      "limits": "unknown",
+      "restrictions": "Card required.",
+      "quote": "Access the Funk & Wagnalls New World Encyclopedia, a comprehensive reference source offering clear, reliable information on history, science, culture, and current events for research and general knowledge.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Consult the encyclopedia.",
+      "additional_sources": [
+        {
+          "quote": "Remote Access Card Required View Encyclopedia",
+          "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "GuideStar",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Find and check a charity using Candid’s GuideStar.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Look up charities."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse JobNow",
+      "limits": "unknown",
+      "restrictions": "Card required.",
+      "quote": "Use Resume Lab to submit your resume and receive feedback from a resume expert, usually within one business day.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Get expert résumé feedback.",
+      "additional_sources": [
+        {
+          "quote": "Remote Access Card Required Get Job Help Now",
+          "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Legal Information Reference Source",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Search 225 legal reference sources in full text including Nolo books.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Search legal reference books."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MedlinePlus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "MedlinePlus is a service of the National Library of Medicine (NLM), the world’s largest medical library, which is part of the National Institutes of Health (NIH).",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Access the National Library of Medicine service."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newspaper Source Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Search 860 full text newspapers.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Search full-text newspapers."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList K-8 Plus",
+      "limits": "unknown",
+      "restrictions": "Card required.",
+      "quote": "Find fiction and nonfiction books for school projects and for pleasure.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Find children’s fiction and nonfiction.",
+      "additional_sources": [
+        {
+          "quote": "Remote Access Card Required Find fiction and nonfiction books for Kids",
+          "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "limits": "unknown",
+      "restrictions": "Card required.",
+      "quote": "Browse fiction and nonfiction; view read-alikes and recommended reading lists.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Browse reading recommendations.",
+      "additional_sources": [
+        {
+          "quote": "Remote Access Card Required Browse fiction and nonfiction",
+          "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "ProQuest News and Newspapers",
+      "limits": "unknown",
+      "restrictions": "Card required.",
+      "quote": "Search all eight researchIT CT newspapers together: Christian Science Monitor, Harford Courant, Los Angeles Times, New York Times, Wall Street Journal, and Washington Post, along with other national newspapers.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Search newspapers together.",
+      "additional_sources": [
+        {
+          "quote": "Remote Access Card Required Search News and Newspapers",
+          "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "researchIT CT",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "ResearchIT CT (formerly iConn) offers free online resources as a service of the Connecticut State Library.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Access free online research resources."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Ridgefield Press archive",
+      "limits": "unknown",
+      "restrictions": "Library only.",
+      "quote": "Searchable online access to the Ridgefield Press is available in the Library through the Ridgefield Historical Society.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Search historic Ridgefield Press issues in the library.",
+      "additional_sources": [
+        {
+          "quote": "Library Only Read the Ridgefield Press",
+          "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Ridgefield Press via NewsBank",
+      "limits": "unknown",
+      "restrictions": "Card required.",
+      "quote": "Search The Ridgefield Press from April 2003 to present through America’s News by NewsBank.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Search Ridgefield Press issues from April 2003 onward.",
+      "additional_sources": [
+        {
+          "quote": "Remote Access Card Required Read the Ridgefield Press",
+          "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ridgefield Timeline",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Ridgefield Timeline is arranged by year and contains of thousands of events during Ridgefield’s first three hundred years.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Explore local history by year."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Science Reference Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Search 640 science encyclopedias, reference books, and periodicals.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Search science encyclopedias and periodicals."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Teacher Reference Center",
+      "limits": "unknown",
+      "restrictions": "Card required.",
+      "quote": "Search 280 education periodicals for teachers, administrators, and other educational professionals.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Search education periodicals.",
+      "additional_sources": [
+        {
+          "quote": "Remote Access Card Required Search articles, books, journals & more",
+          "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "TOPICsearch",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Search more than 50 selected topics such as gun control and abortion rights.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Search current issues."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "U.S. Major Dailies",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "U.S. Major Dailies provides access to the five most respected U.S. national and regional newspapers, including The New York Times and Washington Post, co-exclusive access to The Wall Street Journal, and exclusive access to Los Angeles Times and Chicago Tribune.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Access national newspapers."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Value Line Investment Survey",
+      "limits": "unknown",
+      "restrictions": "Card required.",
+      "quote": "Check the status of stocks, mutual funds and other securities.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Check investments and market trends.",
+      "additional_sources": [
+        {
+          "quote": "Remote Access Card Required View Investment Survey",
+          "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times Digital",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Once you have created your account (or have logged in), you will receive an email confirmation of your 72-hour, unlimited access to New York Times Digital.",
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "details": "Remote digital access for 72 hours with an account."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "American Museum of Natural History",
+      "limits": "One pass for two nights. $5 per day late up to $50.",
+      "restrictions": "First come, first served. No reservations or renewals.",
+      "quote": "The Museum Pass Program offers free or discounted admission to premiere educational and cultural institutions in Connecticut, Massachusetts and New York.",
+      "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+      "date_read": "2027-01-01",
+      "details": "Free admission for two people (includes one special exhibition).",
+      "additional_sources": [
+        {
+          "quote": "Free admission for two people (includes one special exhibition).",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Passes are located at the Circulation Desk. They may be borrowed for two nights and are available on a first come, first served basis only. Overdue Fines are $5 per day with a maximum of $50. Passes cannot be reserved or renewed.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum Passes (Limit 1): 2-Night/3-Day Loan with No Renewals",
+          "url": "https://libguides.ridgefieldlibrary.org/services/borrowmaterials",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Beardsley Zoo",
+      "limits": "One pass for two nights. $5 per day late up to $50.",
+      "restrictions": "First come, first served. No reservations or renewals.",
+      "quote": "The Museum Pass Program offers free or discounted admission to premiere educational and cultural institutions in Connecticut, Massachusetts and New York.",
+      "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+      "date_read": "2027-01-01",
+      "details": "Discounted admission of $10 per person for up to six guests.",
+      "additional_sources": [
+        {
+          "quote": "Discounted admission of $10 per person for up to six guests.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Passes are located at the Circulation Desk. They may be borrowed for two nights and are available on a first come, first served basis only. Overdue Fines are $5 per day with a maximum of $50. Passes cannot be reserved or renewed.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum Passes (Limit 1): 2-Night/3-Day Loan with No Renewals",
+          "url": "https://libguides.ridgefieldlibrary.org/services/borrowmaterials",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Connecticut Science Center",
+      "limits": "One pass for two nights. $5 per day late up to $50.",
+      "restrictions": "First come, first served. No reservations or renewals.",
+      "quote": "The Museum Pass Program offers free or discounted admission to premiere educational and cultural institutions in Connecticut, Massachusetts and New York.",
+      "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+      "date_read": "2027-01-01",
+      "details": "Discount of 20% off general admission for up to four people.",
+      "additional_sources": [
+        {
+          "quote": "Discount of 20% off general admission for up to four people.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Passes are located at the Circulation Desk. They may be borrowed for two nights and are available on a first come, first served basis only. Overdue Fines are $5 per day with a maximum of $50. Passes cannot be reserved or renewed.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum Passes (Limit 1): 2-Night/3-Day Loan with No Renewals",
+          "url": "https://libguides.ridgefieldlibrary.org/services/borrowmaterials",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "park_passes",
+      "name": "Connecticut State Parks & Forest",
+      "limits": "One pass for two nights. $5 per day late up to $50.",
+      "restrictions": "First come, first served. No reservations or renewals.",
+      "quote": "The Museum Pass Program offers free or discounted admission to premiere educational and cultural institutions in Connecticut, Massachusetts and New York.",
+      "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+      "date_read": "2027-01-01",
+      "details": "Day pass waives vehicle entrance fees for driver’s vehicle only. Valid for private passenger vehicles carrying fewer than 12 passengers.",
+      "additional_sources": [
+        {
+          "quote": "Day pass waives vehicle entrance fees for driver’s vehicle only. Valid for private passenger vehicles carrying fewer than 12 passengers.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Passes are located at the Circulation Desk. They may be borrowed for two nights and are available on a first come, first served basis only. Overdue Fines are $5 per day with a maximum of $50. Passes cannot be reserved or renewed.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum Passes (Limit 1): 2-Night/3-Day Loan with No Renewals",
+          "url": "https://libguides.ridgefieldlibrary.org/services/borrowmaterials",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Earthplace",
+      "limits": "One pass for two nights. $5 per day late up to $50.",
+      "restrictions": "First come, first served. No reservations or renewals.",
+      "quote": "The Museum Pass Program offers free or discounted admission to premiere educational and cultural institutions in Connecticut, Massachusetts and New York.",
+      "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+      "date_read": "2027-01-01",
+      "details": "Free admission for two adults and up to three children.",
+      "additional_sources": [
+        {
+          "quote": "Free admission for two adults and up to three children.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Passes are located at the Circulation Desk. They may be borrowed for two nights and are available on a first come, first served basis only. Overdue Fines are $5 per day with a maximum of $50. Passes cannot be reserved or renewed.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum Passes (Limit 1): 2-Night/3-Day Loan with No Renewals",
+          "url": "https://libguides.ridgefieldlibrary.org/services/borrowmaterials",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Eric Carle Museum of Picture Book Art",
+      "limits": "One pass for two nights. $5 per day late up to $50.",
+      "restrictions": "First come, first served. No reservations or renewals.",
+      "quote": "The Museum Pass Program offers free or discounted admission to premiere educational and cultural institutions in Connecticut, Massachusetts and New York.",
+      "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+      "date_read": "2027-01-01",
+      "details": "Free admission for two adults and up to four children.",
+      "additional_sources": [
+        {
+          "quote": "Free admission for two adults and up to four children.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Passes are located at the Circulation Desk. They may be borrowed for two nights and are available on a first come, first served basis only. Overdue Fines are $5 per day with a maximum of $50. Passes cannot be reserved or renewed.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum Passes (Limit 1): 2-Night/3-Day Loan with No Renewals",
+          "url": "https://libguides.ridgefieldlibrary.org/services/borrowmaterials",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Everwonder Children's Museum",
+      "limits": "One pass for two nights. $5 per day late up to $50.",
+      "restrictions": "First come, first served. No reservations or renewals.",
+      "quote": "The Museum Pass Program offers free or discounted admission to premiere educational and cultural institutions in Connecticut, Massachusetts and New York.",
+      "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+      "date_read": "2027-01-01",
+      "details": "50% off regular admission for up to two adults and up to four children. Children under one are admitted free.",
+      "additional_sources": [
+        {
+          "quote": "50% off regular admission for up to two adults and up to four children. Children under one are admitted free.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Passes are located at the Circulation Desk. They may be borrowed for two nights and are available on a first come, first served basis only. Overdue Fines are $5 per day with a maximum of $50. Passes cannot be reserved or renewed.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum Passes (Limit 1): 2-Night/3-Day Loan with No Renewals",
+          "url": "https://libguides.ridgefieldlibrary.org/services/borrowmaterials",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Intrepid Museum",
+      "limits": "One pass for two nights. $5 per day late up to $50.",
+      "restrictions": "First come, first served. No reservations or renewals.",
+      "quote": "The Museum Pass Program offers free or discounted admission to premiere educational and cultural institutions in Connecticut, Massachusetts and New York.",
+      "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+      "date_read": "2027-01-01",
+      "details": "Free admission for two adults and two children.",
+      "additional_sources": [
+        {
+          "quote": "Free admission for two adults and two children.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Passes are located at the Circulation Desk. They may be borrowed for two nights and are available on a first come, first served basis only. Overdue Fines are $5 per day with a maximum of $50. Passes cannot be reserved or renewed.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum Passes (Limit 1): 2-Night/3-Day Loan with No Renewals",
+          "url": "https://libguides.ridgefieldlibrary.org/services/borrowmaterials",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Institute for American Indian Studies",
+      "limits": "One pass for two nights. $5 per day late up to $50.",
+      "restrictions": "First come, first served. No reservations or renewals.",
+      "quote": "The Museum Pass Program offers free or discounted admission to premiere educational and cultural institutions in Connecticut, Massachusetts and New York.",
+      "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+      "date_read": "2027-01-01",
+      "details": "1/2 price museum admission up to five people in a group. Children under 3 are free.",
+      "additional_sources": [
+        {
+          "quote": "1/2 price museum admission up to five people in a group. Children under 3 are free.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Passes are located at the Circulation Desk. They may be borrowed for two nights and are available on a first come, first served basis only. Overdue Fines are $5 per day with a maximum of $50. Passes cannot be reserved or renewed.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum Passes (Limit 1): 2-Night/3-Day Loan with No Renewals",
+          "url": "https://libguides.ridgefieldlibrary.org/services/borrowmaterials",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Katonah Museum of Art",
+      "limits": "One pass for two nights. $5 per day late up to $50.",
+      "restrictions": "First come, first served. No reservations or renewals.",
+      "quote": "The Museum Pass Program offers free or discounted admission to premiere educational and cultural institutions in Connecticut, Massachusetts and New York.",
+      "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+      "date_read": "2027-01-01",
+      "details": "Free admission for up to two adults and six children.",
+      "additional_sources": [
+        {
+          "quote": "Free admission for up to two adults and six children.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Passes are located at the Circulation Desk. They may be borrowed for two nights and are available on a first come, first served basis only. Overdue Fines are $5 per day with a maximum of $50. Passes cannot be reserved or renewed.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum Passes (Limit 1): 2-Night/3-Day Loan with No Renewals",
+          "url": "https://libguides.ridgefieldlibrary.org/services/borrowmaterials",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Keeler Tavern Museum",
+      "limits": "One pass for two nights. $5 per day late up to $50.",
+      "restrictions": "First come, first served. No reservations or renewals.",
+      "quote": "The Museum Pass Program offers free or discounted admission to premiere educational and cultural institutions in Connecticut, Massachusetts and New York.",
+      "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+      "date_read": "2027-01-01",
+      "details": "Free admission for two children with a paid adult admission.",
+      "additional_sources": [
+        {
+          "quote": "Free admission for two children with a paid adult admission.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Passes are located at the Circulation Desk. They may be borrowed for two nights and are available on a first come, first served basis only. Overdue Fines are $5 per day with a maximum of $50. Passes cannot be reserved or renewed.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum Passes (Limit 1): 2-Night/3-Day Loan with No Renewals",
+          "url": "https://libguides.ridgefieldlibrary.org/services/borrowmaterials",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Sacred Heart Discovery Science Center & Planetarium",
+      "limits": "One pass for two nights. $5 per day late up to $50.",
+      "restrictions": "First come, first served. No reservations or renewals.",
+      "quote": "The Museum Pass Program offers free or discounted admission to premiere educational and cultural institutions in Connecticut, Massachusetts and New York.",
+      "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+      "date_read": "2027-01-01",
+      "details": "Up to four free child admissions with one paid adult admission.",
+      "additional_sources": [
+        {
+          "quote": "Up to four free child admissions with one paid adult admission.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Passes are located at the Circulation Desk. They may be borrowed for two nights and are available on a first come, first served basis only. Overdue Fines are $5 per day with a maximum of $50. Passes cannot be reserved or renewed.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum Passes (Limit 1): 2-Night/3-Day Loan with No Renewals",
+          "url": "https://libguides.ridgefieldlibrary.org/services/borrowmaterials",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Stamford Museum and Nature Center",
+      "limits": "One pass for two nights. $5 per day late up to $50.",
+      "restrictions": "First come, first served. No reservations or renewals.",
+      "quote": "The Museum Pass Program offers free or discounted admission to premiere educational and cultural institutions in Connecticut, Massachusetts and New York.",
+      "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+      "date_read": "2027-01-01",
+      "details": "Free admission for two adults and children of their household under 18. Additional charge for planetarium.",
+      "additional_sources": [
+        {
+          "quote": "Free admission for two adults and children of their household under 18. Additional charge for planetarium.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Passes are located at the Circulation Desk. They may be borrowed for two nights and are available on a first come, first served basis only. Overdue Fines are $5 per day with a maximum of $50. Passes cannot be reserved or renewed.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum Passes (Limit 1): 2-Night/3-Day Loan with No Renewals",
+          "url": "https://libguides.ridgefieldlibrary.org/services/borrowmaterials",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Storm King Art Center",
+      "limits": "One pass for two nights. $5 per day late up to $50.",
+      "restrictions": "First come, first served. No reservations or renewals.",
+      "quote": "The Museum Pass Program offers free or discounted admission to premiere educational and cultural institutions in Connecticut, Massachusetts and New York.",
+      "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+      "date_read": "2027-01-01",
+      "details": "Free for two adults and children under the age 18 living in the same household.",
+      "additional_sources": [
+        {
+          "quote": "Free for two adults and children under the age 18 living in the same household.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Passes are located at the Circulation Desk. They may be borrowed for two nights and are available on a first come, first served basis only. Overdue Fines are $5 per day with a maximum of $50. Passes cannot be reserved or renewed.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum Passes (Limit 1): 2-Night/3-Day Loan with No Renewals",
+          "url": "https://libguides.ridgefieldlibrary.org/services/borrowmaterials",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Wadsworth Atheneum Museum of Art",
+      "limits": "One pass for two nights. $5 per day late up to $50.",
+      "restrictions": "First come, first served. No reservations or renewals.",
+      "quote": "The Museum Pass Program offers free or discounted admission to premiere educational and cultural institutions in Connecticut, Massachusetts and New York.",
+      "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+      "date_read": "2027-01-01",
+      "details": "Free adult or senior or 2 youth admissions for free with the purchase of one adult or senior admission.",
+      "additional_sources": [
+        {
+          "quote": "Free adult or senior or 2 youth admissions for free with the purchase of one adult or senior admission.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Passes are located at the Circulation Desk. They may be borrowed for two nights and are available on a first come, first served basis only. Overdue Fines are $5 per day with a maximum of $50. Passes cannot be reserved or renewed.",
+          "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum Passes (Limit 1): 2-Night/3-Day Loan with No Renewals",
+          "url": "https://libguides.ridgefieldlibrary.org/services/borrowmaterials",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Overdue fine policy",
+      "limits": "unknown",
+      "restrictions": "Exceptions include museum passes and interlibrary loans.",
+      "quote": "The Ridgefield Library does not charge overdue fines on most items checked out at our library, with a few exceptions indicated in the chart below.",
+      "url": "https://libguides.ridgefieldlibrary.org/services/borrowmaterials",
+      "date_read": "2027-01-01",
+      "details": "Most checkouts have no overdue fines.",
+      "additional_sources": [
+        {
+          "quote": "Museum Passes (Limit 1): 2-Night/3-Day Loan with No Renewals Overdue Fines: $5/day with a maximum of $50 Interlibrary Loan Materials: 21 days with no renewals Overdue Fines: 50¢ per day with no maximum",
+          "url": "https://libguides.ridgefieldlibrary.org/services/borrowmaterials",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Automatic renewals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Most items will automatically renew 1 or 2 times, unless an item has has been requested by another patron.",
+      "url": "https://libguides.ridgefieldlibrary.org/services/borrowmaterials",
+      "date_read": "2027-01-01",
+      "details": "Most items renew automatically once or twice if no one has requested them."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Bibliomation",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Ridgefield Library is part of the Bibliomation consortium, a group of Connecticut libraries that share materials with each other. If materials are unavailable in the Ridgefield Library catalog, select “Bibliomation” at the top of the “Library” drop-down menu at the top of the catalog screen to request the item from one of our consortium libraries. These items will be delivered to the Ridgefield Library and held at the Circulation Desk.",
+      "url": "https://libguides.ridgefieldlibrary.org/services/borrowmaterials",
+      "date_read": "2027-01-01",
+      "details": "Request consortium items for delivery to the circulation desk."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary Loan",
+      "limits": "21 days without renewal. $0.50 per day overdue without a maximum.",
+      "restrictions": "unknown",
+      "quote": "Materials can also be requested from other Connecticut libraries outside of the Bibliomation consortium.",
+      "url": "https://libguides.ridgefieldlibrary.org/services/borrowmaterials",
+      "date_read": "2027-01-01",
+      "details": "Request materials from Connecticut libraries outside Bibliomation.",
+      "additional_sources": [
+        {
+          "quote": "Interlibrary Loan Materials: 21 days with no renewals Overdue Fines: 50¢ per day with no maximum",
+          "url": "https://libguides.ridgefieldlibrary.org/services/borrowmaterials",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Upper Level computers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Computer stations on the Upper Level are in areas shared by patrons of all ages and are not filtered.",
+      "url": "https://libguides.ridgefieldlibrary.org/services/technology",
+      "date_read": "2027-01-01",
+      "details": "Unfiltered computer stations in shared areas."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Children’s Room computers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Computers in the Children’s Room provide filtered access to the Internet. These computers are intended for children in Grades K-5 and their accompanying caregiver.",
+      "url": "https://libguides.ridgefieldlibrary.org/services/technology",
+      "date_read": "2027-01-01",
+      "details": "Filtered internet for grades K–5 and caregivers."
+    },
+    {
+      "type": "document_services",
+      "name": "Wireless printing",
+      "limits": "$0.20 per black-and-white page or $0.50 per color page.",
+      "restrictions": "unknown",
+      "quote": "Upload the document or documents that you need to print and adjust to your preferred settings. Visit the Adult Service Desk to pay for and release your print job.",
+      "url": "https://libguides.ridgefieldlibrary.org/services/technology",
+      "date_read": "2027-01-01",
+      "details": "Upload print jobs and release them at the adult service desk.",
+      "additional_sources": [
+        {
+          "quote": "Cost for Prints & Copies Black & White: 20¢ per page Color: 50¢ per page",
+          "url": "https://libguides.ridgefieldlibrary.org/services/technology",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Scan documents by email, flash drive or paper*",
+      "url": "https://libguides.ridgefieldlibrary.org/services/technology",
+      "date_read": "2027-01-01",
+      "details": "Scan to email, flash drive or paper at no charge.",
+      "additional_sources": [
+        {
+          "quote": "No charge for scanning",
+          "url": "https://libguides.ridgefieldlibrary.org/services/technology",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Microfilm machine",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The microfilm machine is located on the Upper Level.",
+      "url": "https://libguides.ridgefieldlibrary.org/services/technology",
+      "date_read": "2027-01-01",
+      "details": "Use the microfilm machine on the upper level."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study rooms",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Library has several Study Rooms located on the Main and Upper levels that can accommodate 4-6 people.",
+      "url": "https://libguides.ridgefieldlibrary.org/services/room",
+      "date_read": "2027-01-01",
+      "details": "Main and upper level rooms for four to six people."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Board room",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Library has one reservable board room located on the Upper level that can accommodate between 10-12 people.",
+      "url": "https://libguides.ridgefieldlibrary.org/services/room",
+      "date_read": "2027-01-01",
+      "details": "Reserve an upper level room for ten to twelve people."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Program rooms",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Library has two larger program rooms located on the Lower level that can accommodate between 20-230 people.",
+      "url": "https://libguides.ridgefieldlibrary.org/services/room",
+      "date_read": "2027-01-01",
+      "details": "Two lower level program rooms accommodate 20 to 230 people."
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Embroidery Machine",
+      "limits": "Two-hour reservations.",
+      "restrictions": "Connecticut library cardholders ages 12 and up. An adult must accompany anyone under 14.",
+      "quote": "The Baby Lock Flare embroidery machine has 293 built-in designs and 12 built-in fonts to choose from.",
+      "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+      "date_read": "2027-01-01",
+      "details": "The Baby Lock Flare embroidery machine has 293 built-in designs and 12 built-in fonts to choose from.",
+      "additional_sources": [
+        {
+          "quote": "The STEAM Corner at Ridgefield Library is located in the Donofrio Family Technology Center. The STEAM Corner is restricted to use by CT library cardholders 12 years of age or older, and those under the age of 14 must be accompanied by an adult. Individuals wishing to use the equipment can reserve a two-hour time slot during our STEAM Corner hours or email a project request. To learn more read: Ridgefield Library STEAM Corner Policy",
+          "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Sewing & Embroidery Machine",
+      "limits": "Two-hour reservations.",
+      "restrictions": "Connecticut library cardholders ages 12 and up. An adult must accompany anyone under 14.",
+      "quote": "The Baby Lock Aurora sewing and embroidery machine has 303 built-in embroidery designs, 13 built-in fonts and 191 stitches to choose from.",
+      "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+      "date_read": "2027-01-01",
+      "details": "The Baby Lock Aurora sewing and embroidery machine has 303 built-in embroidery designs, 13 built-in fonts and 191 stitches to choose from.",
+      "additional_sources": [
+        {
+          "quote": "The STEAM Corner at Ridgefield Library is located in the Donofrio Family Technology Center. The STEAM Corner is restricted to use by CT library cardholders 12 years of age or older, and those under the age of 14 must be accompanied by an adult. Individuals wishing to use the equipment can reserve a two-hour time slot during our STEAM Corner hours or email a project request. To learn more read: Ridgefield Library STEAM Corner Policy",
+          "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Serger",
+      "limits": "Two-hour reservations.",
+      "restrictions": "Connecticut library cardholders ages 12 and up. An adult must accompany anyone under 14.",
+      "quote": "The Baby Lock Vibrant has 4/3/2 thread serging for garment sewers who want truly finished edges.",
+      "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+      "date_read": "2027-01-01",
+      "details": "The Baby Lock Vibrant has 4/3/2 thread serging for garment sewers who want truly finished edges.",
+      "additional_sources": [
+        {
+          "quote": "The STEAM Corner at Ridgefield Library is located in the Donofrio Family Technology Center. The STEAM Corner is restricted to use by CT library cardholders 12 years of age or older, and those under the age of 14 must be accompanied by an adult. Individuals wishing to use the equipment can reserve a two-hour time slot during our STEAM Corner hours or email a project request. To learn more read: Ridgefield Library STEAM Corner Policy",
+          "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Cricut Maker 3",
+      "limits": "Two-hour reservations.",
+      "restrictions": "Connecticut library cardholders ages 12 and up. An adult must accompany anyone under 14.",
+      "quote": "The Cricut Maker 3 cuts 300+ materials (including paper, fabric, leather, and basswood), writes, scores, foils, engraves, embosses & more.",
+      "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+      "date_read": "2027-01-01",
+      "details": "The Cricut Maker 3 cuts 300+ materials (including paper, fabric, leather, and basswood), writes, scores, foils, engraves, embosses & more.",
+      "additional_sources": [
+        {
+          "quote": "The STEAM Corner at Ridgefield Library is located in the Donofrio Family Technology Center. The STEAM Corner is restricted to use by CT library cardholders 12 years of age or older, and those under the age of 14 must be accompanied by an adult. Individuals wishing to use the equipment can reserve a two-hour time slot during our STEAM Corner hours or email a project request. To learn more read: Ridgefield Library STEAM Corner Policy",
+          "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Button Makers",
+      "limits": "Two-hour reservations.",
+      "restrictions": "Connecticut library cardholders ages 12 and up. An adult must accompany anyone under 14.",
+      "quote": "Create custom 1\", 1.5\" or 2.25\" metal buttons.",
+      "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+      "date_read": "2027-01-01",
+      "details": "Create custom 1\", 1.5\" or 2.25\" metal buttons.",
+      "additional_sources": [
+        {
+          "quote": "The STEAM Corner at Ridgefield Library is located in the Donofrio Family Technology Center. The STEAM Corner is restricted to use by CT library cardholders 12 years of age or older, and those under the age of 14 must be accompanied by an adult. Individuals wishing to use the equipment can reserve a two-hour time slot during our STEAM Corner hours or email a project request. To learn more read: Ridgefield Library STEAM Corner Policy",
+          "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Coil Book Binding",
+      "limits": "Two-hour reservations.",
+      "restrictions": "Connecticut library cardholders ages 12 and up. An adult must accompany anyone under 14.",
+      "quote": "The TruBind Manual Coil Binding Machine can punch up to 20 sheets and bind up to 440 sheets with a 6mm or 10mm coil.",
+      "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+      "date_read": "2027-01-01",
+      "details": "The TruBind Manual Coil Binding Machine can punch up to 20 sheets and bind up to 440 sheets with a 6mm or 10mm coil.",
+      "additional_sources": [
+        {
+          "quote": "The STEAM Corner at Ridgefield Library is located in the Donofrio Family Technology Center. The STEAM Corner is restricted to use by CT library cardholders 12 years of age or older, and those under the age of 14 must be accompanied by an adult. Individuals wishing to use the equipment can reserve a two-hour time slot during our STEAM Corner hours or email a project request. To learn more read: Ridgefield Library STEAM Corner Policy",
+          "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "VHS / DVD Converter",
+      "limits": "Two-hour reservations.",
+      "restrictions": "Connecticut library cardholders ages 12 and up. An adult must accompany anyone under 14.",
+      "quote": "Convert home videos from VHS, VHS-C, 8mm Tape, DVD, or Mini DVD to either DVD or digital format.",
+      "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+      "date_read": "2027-01-01",
+      "details": "Convert home videos from VHS, VHS-C, 8mm Tape, DVD, or Mini DVD to either DVD or digital format.",
+      "additional_sources": [
+        {
+          "quote": "The STEAM Corner at Ridgefield Library is located in the Donofrio Family Technology Center. The STEAM Corner is restricted to use by CT library cardholders 12 years of age or older, and those under the age of 14 must be accompanied by an adult. Individuals wishing to use the equipment can reserve a two-hour time slot during our STEAM Corner hours or email a project request. To learn more read: Ridgefield Library STEAM Corner Policy",
+          "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "8 mm Film Converter",
+      "limits": "Two-hour reservations.",
+      "restrictions": "Connecticut library cardholders ages 12 and up. An adult must accompany anyone under 14.",
+      "quote": "Convert home videos from 8 mm or Super 8 Film to DVD or digital format.",
+      "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+      "date_read": "2027-01-01",
+      "details": "Convert home videos from 8 mm or Super 8 Film to DVD or digital format.",
+      "additional_sources": [
+        {
+          "quote": "The STEAM Corner at Ridgefield Library is located in the Donofrio Family Technology Center. The STEAM Corner is restricted to use by CT library cardholders 12 years of age or older, and those under the age of 14 must be accompanied by an adult. Individuals wishing to use the equipment can reserve a two-hour time slot during our STEAM Corner hours or email a project request. To learn more read: Ridgefield Library STEAM Corner Policy",
+          "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Photo Scanner",
+      "limits": "Two-hour reservations.",
+      "restrictions": "Connecticut library cardholders ages 12 and up. An adult must accompany anyone under 14.",
+      "quote": "Create digital copies of your photos measuring: 3x5, 4x6, 5x7, 8x10, Polaroid photos and panoramic up to 8.5x36\".",
+      "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+      "date_read": "2027-01-01",
+      "details": "Create digital copies of your photos measuring: 3x5, 4x6, 5x7, 8x10, Polaroid photos and panoramic up to 8.5x36\".",
+      "additional_sources": [
+        {
+          "quote": "The STEAM Corner at Ridgefield Library is located in the Donofrio Family Technology Center. The STEAM Corner is restricted to use by CT library cardholders 12 years of age or older, and those under the age of 14 must be accompanied by an adult. Individuals wishing to use the equipment can reserve a two-hour time slot during our STEAM Corner hours or email a project request. To learn more read: Ridgefield Library STEAM Corner Policy",
+          "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Slide Scanner",
+      "limits": "Two-hour reservations.",
+      "restrictions": "Connecticut library cardholders ages 12 and up. An adult must accompany anyone under 14.",
+      "quote": "Create digital copies of your 35 mm mounted slides, 35 mm film strips or medium format strips (6x22 cm).",
+      "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+      "date_read": "2027-01-01",
+      "details": "Create digital copies of your 35 mm mounted slides, 35 mm film strips or medium format strips (6x22 cm).",
+      "additional_sources": [
+        {
+          "quote": "The STEAM Corner at Ridgefield Library is located in the Donofrio Family Technology Center. The STEAM Corner is restricted to use by CT library cardholders 12 years of age or older, and those under the age of 14 must be accompanied by an adult. Individuals wishing to use the equipment can reserve a two-hour time slot during our STEAM Corner hours or email a project request. To learn more read: Ridgefield Library STEAM Corner Policy",
+          "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Bambu Lab X1E",
+      "limits": "Two-hour reservations.",
+      "restrictions": "Connecticut library cardholders ages 12 and up. An adult must accompany anyone under 14.",
+      "quote": "The Bambu Lab X1E desktop 3D printer uses standard PLA filament.",
+      "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+      "date_read": "2027-01-01",
+      "details": "The Bambu Lab X1E desktop 3D printer uses standard PLA filament.",
+      "additional_sources": [
+        {
+          "quote": "The STEAM Corner at Ridgefield Library is located in the Donofrio Family Technology Center. The STEAM Corner is restricted to use by CT library cardholders 12 years of age or older, and those under the age of 14 must be accompanied by an adult. Individuals wishing to use the equipment can reserve a two-hour time slot during our STEAM Corner hours or email a project request. To learn more read: Ridgefield Library STEAM Corner Policy",
+          "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Carbide Nomad 3",
+      "limits": "Two-hour reservations.",
+      "restrictions": "Connecticut library cardholders ages 12 and up. An adult must accompany anyone under 14.",
+      "quote": "Create computer-generated designs with incredible, intricate detail with the Nomad 3 CNC mill.",
+      "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+      "date_read": "2027-01-01",
+      "details": "Create computer-generated designs with incredible, intricate detail with the Nomad 3 CNC mill.",
+      "additional_sources": [
+        {
+          "quote": "The STEAM Corner at Ridgefield Library is located in the Donofrio Family Technology Center. The STEAM Corner is restricted to use by CT library cardholders 12 years of age or older, and those under the age of 14 must be accompanied by an adult. Individuals wishing to use the equipment can reserve a two-hour time slot during our STEAM Corner hours or email a project request. To learn more read: Ridgefield Library STEAM Corner Policy",
+          "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Cassette to MP3 Converter",
+      "limits": "unknown",
+      "restrictions": "Supply a USB flash drive and headphones.",
+      "quote": "Create a digital copy of your cassette tapes.",
+      "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+      "date_read": "2027-01-01",
+      "details": "Create a digital copy of your cassette tapes.",
+      "additional_sources": [
+        {
+          "quote": "Must provide your own USB flash drive and headphones.",
+          "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Cricut Maker",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Cricut Maker cuts through hundreds of materials including paper, fabric, leather, and basswood.",
+      "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+      "date_read": "2027-01-01",
+      "details": "The Cricut Maker cuts through hundreds of materials including paper, fabric, leather, and basswood."
+    },
+    {
+      "type": "library_of_things",
+      "name": "External CD/DVD Drive",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The External CD/DVD Drive can be used to play both CDs and DVDs on a laptop or desktop computer.",
+      "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+      "date_read": "2027-01-01",
+      "details": "The External CD/DVD Drive can be used to play both CDs and DVDs on a laptop or desktop computer."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Light Pad",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The light pad can be used as a tracer for drawing, sketching, 2D animation, embossing, quilting and much more.",
+      "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+      "date_read": "2027-01-01",
+      "details": "The light pad can be used as a tracer for drawing, sketching, 2D animation, embossing, quilting and much more."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Personal CD Player",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Take your favorite CD's with you wherever you go.",
+      "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+      "date_read": "2027-01-01",
+      "details": "Take your favorite CD's with you wherever you go."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Pop-Up Home Theater Kit",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Pop-Up Home Theater Kit includes a 480p resolution projector, a 120-inch inflatable projection screen, a Bluetooth party speaker, and everything else you need for your movie night.",
+      "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+      "date_read": "2027-01-01",
+      "details": "The Pop-Up Home Theater Kit includes a 480p resolution projector, a 120-inch inflatable projection screen, a Bluetooth party speaker, and everything else you need for your movie night."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Sewing Machine",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Schoolmate sewing machine has 15 built-in stitches to choose from.",
+      "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+      "date_read": "2027-01-01",
+      "details": "Schoolmate sewing machine has 15 built-in stitches to choose from."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://ridgefieldlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://ridgefieldlibrary.org/resources/database-a-z/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://libguides.ridgefieldlibrary.org/museumpasses",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://libguides.ridgefieldlibrary.org/services/librarycard",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-card-04.txt.gz"
+    },
+    {
+      "url": "https://libguides.ridgefieldlibrary.org/services/borrowmaterials",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://libguides.ridgefieldlibrary.org/services/technology",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://libguides.ridgefieldlibrary.org/services/room",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://libguides.ridgefieldlibrary.org/steamcorner",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
