@@ -1,0 +1,69 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive",
+      "details": "Borrow digital titles, place holds and create a wish list.",
+      "limits": "unknown",
+      "restrictions": "Library card.",
+      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+      "url": "https://andersonlibrary.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Support - Anderson County Library - OverDrive",
+          "url": "https://andersonlibrary.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Anderson County Library",
+          "url": "https://andersonlibrary.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "SCLENDS",
+      "details": "Search the shared catalog and request delivery from another participating library.",
+      "limits": "Available circulating items.",
+      "restrictions": "unknown",
+      "quote": "SCLENDS is a consortium of 30 county libraries and the State Library that has agreed to share resources and circulating materials.\nSCLENDS libraries share a single catalog allowing patrons to search for items in all of the libraries as easily as you search for items in your home library. Requesting items is as simple as clicking a button. Within a few days, any available circulating item can be delivered from any SCLENDS library across the state.",
+      "url": "https://www.statelibrary.sc.gov/index.php/south-carolinians/sclends",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Anderson County Main Library",
+          "url": "https://www.statelibrary.sc.gov/index.php/south-carolinians/sclends",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://andersonlibrary.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sc-andcard.txt.gz"
+    },
+    {
+      "url": "https://andersonlibrary.overdrive.com/support/members",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.statelibrary.sc.gov/index.php/south-carolinians/sclends",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sc-lends.txt.gz"
+    }
+  ]
+}
