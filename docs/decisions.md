@@ -1,5 +1,22 @@
 # Decisions
 
+## 2027-01-01 · Minnesota from Watonwan County through St. Charles
+
+- Continued shard 4 in descending roster order. Matched 16 systems to
+  Traverse des Sioux or SELCO. Fourteen had substantive local reads.
+  Comfrey’s municipal listing gave no specific borrowing terms and Winona
+  excludes GPTBot. Both retain only regional benefits and stay in review.
+- Sleepy Eye describes both in-person registration and a temporary online
+  number. Recorded the review period and required physical pickup. Hanska’s
+  phone example names Arlington, so omitted that instruction. Used Watonwan’s
+  resources page for the color copy price because its FAQ contains a typo.
+- New Ulm refunds the $25 transient card charge when visitors return the
+  card and materials. Its Libby residency rule is separate. Omitted
+  Stewartville’s forthcoming hoopla service and kept checkout restrictions
+  specific to each collection.
+- Matched 389 excerpts to 68 saved texts. Rechecked all 95 page entries
+  against cached robots rules. No denied pages were used.
+
 ## 2027-01-01 · Missing websites and partner evidence through #178
 
 - Corrected IL0167. The [directory entry](https://www.library.illinois.edu/inp/participant_results_wp.php?location=Morrison+and+Mary+Wiley+Library)
