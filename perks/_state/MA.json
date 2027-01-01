@@ -8,7 +8,7 @@
   "perks": [
     {
       "topic": "reciprocal_cards",
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "Massachusetts public library borrowing",
       "scope": "Public libraries across Massachusetts",
       "details": "Check out materials at other public libraries.",
@@ -22,13 +22,65 @@
       "topic": "shared_ebooks",
       "type": "ebooks_and_audiobooks",
       "name": "Libby",
-      "scope": "Eight Massachusetts library networks participating in Library eBooks and Audiobooks (LEA)",
-      "details": "Borrow e-books and audiobooks from the statewide collection.",
+      "scope": "Massachusetts networks: Boston Public Library, CLAMS, CW MARS, Minuteman Library Network, Merrimack Valley Library Consortium, NOBLE: North of Boston Library Exchange, Old Colony Library Network, SAILS Library Network.",
+      "details": "Borrow e-books and audiobooks in Libby. Each network lists all seven others for partner borrowing. NOBLE lists Beverly Public Library as a member.",
       "limits": "unknown",
       "restrictions": "Use a local library card.",
       "quote": "Borrow eBooks and audiobooks instantly using your local library card – and now with LEA (Library eBooks and Audiobooks), Massachusetts library users can borrow from a statewide collection of more than 1.6 million items, thanks to an innovative collaboration from eight participating library networks.",
       "url": "https://libraries.state.ma.us/libby",
-      "date_read": "2027-01-01"
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://bpl.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "You can use your Boston Public Library card to borrow titles from these partner libraries:\nCLAMS\nCW MARS\nMerrimack Valley Library Consortium\nMinuteman Library Network\nNOBLE: North of Boston Library Exchange\nOld Colony Library Network\nSAILS Library Network"
+        },
+        {
+          "url": "https://clamsnet.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "You can use your CLAMS card to borrow titles from these partner libraries:\nBoston Public Library\nCW MARS\nMerrimack Valley Library Consortium\nMinuteman Library Network\nNOBLE: North of Boston Library Exchange\nOld Colony Library Network\nSAILS Library Network"
+        },
+        {
+          "url": "https://cwmars.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "You can use your CW MARS card to borrow titles from these partner libraries:\nBoston Public Library\nCLAMS\nMerrimack Valley Library Consortium\nMinuteman Library Network\nNOBLE: North of Boston Library Exchange\nOld Colony Library Network\nSAILS Library Network"
+        },
+        {
+          "url": "https://minuteman.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "You can use your Minuteman Library Network card to borrow titles from these partner libraries:\nBoston Public Library\nCLAMS\nCW MARS\nMerrimack Valley Library Consortium\nNOBLE: North of Boston Library Exchange\nOld Colony Library Network\nSAILS Library Network"
+        },
+        {
+          "url": "https://mvlc.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "You can use your Merrimack Valley Library Consortium card to borrow titles from these partner libraries:\nBoston Public Library\nCLAMS\nCW MARS\nMinuteman Library Network\nNOBLE: North of Boston Library Exchange\nOld Colony Library Network\nSAILS Library Network"
+        },
+        {
+          "url": "https://noble.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "You can use your NOBLE: North of Boston Library Exchange card to borrow titles from these partner libraries:\nBoston Public Library\nCLAMS\nCW MARS\nMerrimack Valley Library Consortium\nMinuteman Library Network\nOld Colony Library Network\nSAILS Library Network"
+        },
+        {
+          "url": "https://noble.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card."
+        },
+        {
+          "url": "https://noble.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "Beverly Public Library"
+        },
+        {
+          "url": "https://ocln.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "You can use your Old Colony Library Network card to borrow titles from these partner libraries:\nBoston Public Library\nCLAMS\nCW MARS\nMerrimack Valley Library Consortium\nMinuteman Library Network\nNOBLE: North of Boston Library Exchange\nSAILS Library Network"
+        },
+        {
+          "url": "https://sails.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "You can use your SAILS Library Network card to borrow titles from these partner libraries:\nBoston Public Library\nCLAMS\nCW MARS\nMerrimack Valley Library Consortium\nMinuteman Library Network\nNOBLE: North of Boston Library Exchange\nOld Colony Library Network"
+        }
+      ]
     },
     {
       "topic": "park_passes",
@@ -53,6 +105,135 @@
       "quote": "The Massachusetts Libraries public portal gives residents instant free access a wide array of reliable research and reference sources suitable for all ages.",
       "url": "https://mblc.state.ma.us/resource-sharing/database-licensing.php",
       "date_read": "2027-01-01"
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "newspapers_and_magazines",
+      "name": "OverDrive",
+      "scope": "Massachusetts networks: Boston Public Library, CLAMS, CW MARS, Minuteman Library Network, Merrimack Valley Library Consortium, NOBLE: North of Boston Library Exchange, Old Colony Library Network, SAILS Library Network.",
+      "details": "Each of the eight networks lists a digital magazine collection.",
+      "limits": "unknown",
+      "restrictions": "Participating library card. Access documented for the home collection.",
+      "url": "https://bpl.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+      "additional_sources": [
+        {
+          "url": "https://bpl.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "Support - Boston Public Library - OverDrive"
+        },
+        {
+          "url": "https://bpl.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "MAGAZINES"
+        },
+        {
+          "url": "https://clamsnet.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list."
+        },
+        {
+          "url": "https://clamsnet.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "Support - CLAMS - OverDrive"
+        },
+        {
+          "url": "https://clamsnet.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "MAGAZINES"
+        },
+        {
+          "url": "https://cwmars.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list."
+        },
+        {
+          "url": "https://cwmars.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "Support - CW MARS - OverDrive"
+        },
+        {
+          "url": "https://cwmars.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "Magazines"
+        },
+        {
+          "url": "https://minuteman.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list."
+        },
+        {
+          "url": "https://minuteman.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "Support - Minuteman Library Network - OverDrive"
+        },
+        {
+          "url": "https://minuteman.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "Magazines"
+        },
+        {
+          "url": "https://mvlc.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list."
+        },
+        {
+          "url": "https://mvlc.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "Support - Merrimack Valley Library Consortium - OverDrive"
+        },
+        {
+          "url": "https://mvlc.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "Magazines"
+        },
+        {
+          "url": "https://noble.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list."
+        },
+        {
+          "url": "https://noble.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "Support - NOBLE: North of Boston Library Exchange - OverDrive"
+        },
+        {
+          "url": "https://noble.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "MAGAZINES"
+        },
+        {
+          "url": "https://ocln.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list."
+        },
+        {
+          "url": "https://ocln.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "Support - Old Colony Library Network - OverDrive"
+        },
+        {
+          "url": "https://ocln.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "MAGAZINES"
+        },
+        {
+          "url": "https://sails.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list."
+        },
+        {
+          "url": "https://sails.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "Support - SAILS Library Network - OverDrive"
+        },
+        {
+          "url": "https://sails.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "MAGAZINES"
+        }
+      ]
     }
   ],
   "pages_read": [
@@ -80,6 +261,46 @@
       "url": "https://mblc.state.ma.us/news/news-releases/2026/nr260126.php",
       "date_read": "2027-01-01",
       "snapshot": null
+    },
+    {
+      "url": "https://bpl.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "ma-bpl.txt.gz"
+    },
+    {
+      "url": "https://clamsnet.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "ma-clams.txt.gz"
+    },
+    {
+      "url": "https://cwmars.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "ma-cwmars.txt.gz"
+    },
+    {
+      "url": "https://minuteman.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "ma-min.txt.gz"
+    },
+    {
+      "url": "https://mvlc.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "ma-mvlc.txt.gz"
+    },
+    {
+      "url": "https://noble.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "ma-noble.txt.gz"
+    },
+    {
+      "url": "https://ocln.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "ma-ocln.txt.gz"
+    },
+    {
+      "url": "https://sails.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "ma-sails.txt.gz"
     }
   ]
 }

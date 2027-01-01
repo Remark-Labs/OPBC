@@ -1,5 +1,36 @@
 # Decisions
 
+## 2027-01-01 · Michigan and Massachusetts digital lending review
+
+- Matched 21 systems by name to digital lending directories. Added 60
+  local benefits, including [Berkley’s ParksPass](https://www.mass.gov/info-details/find-where-you-can-borrow-a-parkspass).
+  Rechecked 298 local and 34 regional excerpts in 30 snapshots. Kept
+  all 22 local access reviews open, including Beverly. No increase in
+  local reads or reduction in the retry queue.
+- [Lyon Township](https://tln.overdrive.com/support/card) and
+  [Lyons Township District](https://woodlands.overdrive.com/support/card)
+  appear in different collections. The separate Roscommon Area Lyon
+  Township branch is not a match. [Flint](https://flint.overdrive.com/support/card)
+  lists books and audiobooks. No partner borrowing or magazines inferred
+  there. The [Michigan log](workers/6.md) records the access failures.
+  Retained Lincoln Township’s two timeouts and original date.
+- Verified all 56 directed links among the eight Massachusetts digital
+  collections. Kept magazine access specific to home collections.
+  Classified statewide physical borrowing under circulation. The
+  [NOBLE list](https://noble.overdrive.com/support/card) confirms Beverly.
+  Retained the eight title-only local visits in MA0030 and recorded
+  membership with the regional evidence. No extra local request.
+- The [Massachusetts log](workers/5.md) reports that Cushman’s listed
+  domain displayed an archive demo. Retained the five visits without
+  accepting that content as current. [CW MARS](https://cwmars.overdrive.com/support/card)
+  lists the Bernardston library by name. Billerica’s robots response
+  was 403, which establishes neither an exclusion nor an outage.
+- Reviewed the [Illinois update](workers/2.md). Excluded the incomplete
+  visits at Forsyth and Rick Warren Memorial in Elkville from local read
+  counts. The [First Judicial Circuit](https://firstcircuitil.org/court-community-directory/legal-help-centers/)
+  names Rick Warren Memorial as a legal self-help center. Reused the
+  previously checked court directory without a new request.
+
 ## 2027-01-01 · Tennessee statewide and regional benefits
 
 - Reviewed all four topics. Verified 49 benefits and 129 quoted passages

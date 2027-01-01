@@ -1,5 +1,5 @@
 {
-  "status": "nothing_found",
+  "status": "done",
   "card": {
     "residents": "unknown",
     "non_residents": "unknown",
@@ -8,7 +8,25 @@
     "reciprocal": "unknown",
     "online_signup": "unknown"
   },
-  "perks": [],
+  "perks": [
+    {
+      "type": "other",
+      "name": "First Judicial Circuit legal self-help center",
+      "details": "Access online information about Illinois law and court procedures at the library. Some cases include pleadings.",
+      "limits": "unknown",
+      "restrictions": "Intended for people representing themselves in court.",
+      "quote": "Help Centers inside Public Libraries\nThe internet-based centers provide legal information to individuals who are not able or do not wish to retain the services of an attorney to represent them in court. By providing accurate and current information on Illinois law and court operations, including legal pleadings in some cases, the centers are intended to help alleviate some of the problems which the courts and self-represented litigants are experiencing.",
+      "url": "https://firstcircuitil.org/court-community-directory/legal-help-centers/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Rick Warren Memorial Public Library District\n618.568.1843\n114 S 4th Street\n​Elkville, IL 62932",
+          "url": "https://firstcircuitil.org/court-community-directory/legal-help-centers/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
   "pages_read": [
     {
       "url": "https://www.rickwarren.lib.il.us/home",
@@ -19,6 +37,11 @@
       "url": "https://www.rickwarren.lib.il.us/services",
       "date_read": "2027-01-01",
       "snapshot": null
+    },
+    {
+      "url": "https://firstcircuitil.org/court-community-directory/legal-help-centers/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-circuit1.txt.gz"
     }
   ]
 }
