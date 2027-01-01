@@ -3250,3 +3250,27 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - NH0170 · The first request timed out. The retry returned Cornish’s Stowell Free Library page. The LUV Coop collection is physical media, with no streaming claim.
 - NH0172 · Danville calculates its fee annually using a per capita rate, without publishing a dollar amount on the card page. Excluded its limited summer reimbursement program.
 - NH0154 · The two circulation pages disagree about magazine renewals and new DVD loan periods. Omitted the disputed terms. Excluded the temporarily unavailable Butterfly Place and weather station, and the aquarium rate marked 2026.
+
+### Shard 6 · Michigan starting at MI0180
+
+- MI0180. The cached robots policy disallows ChatGPT-User on all paths. No content requested.
+- MI0184 and MI0187. Used the public library sections of the school districts’ sites. Preserved wrapped sentences. L’Anse lists Libby by name without describing its benefits. Lake Linden-Hubbell explicitly offers digital downloads. Omitted sign-in instructions.
+- MI0186. GPTBot is disallowed sitewide. No content requested.
+- MI0188, MI0190 and MI0191. All paths were excluded for GPTBot at Lake Odessa and Lawrence Memorial and for OPBCResearch at Lapeer. No content requested.
+- MI0195. The public directory uses Lenawee County Library. The Lenawee District Library main branch matches the directory’s 4459 W US 223 address in Adrian, and the county lists the district library.
+- MI0206. The public directory shortens the name to Marion District Library. The Mid-Michigan Library League identifies Marion Area District Library at the same 120 East Main Street address in Marion.
+- MI0181. Printing, copying and fax prices are suggested donations. The collection overview lists Libby movie downloads and the streaming page separately documents Kanopy.
+- MI0182. The Using the Library link redirected to the homepage, recorded once. The eCard page contained only a registration heading. The PerkPass page explicitly offers online application. Eligibility for a new card remains unknown. Beyond Books inventory rows and checkout terms are saved alongside the loan sentence. General admission offers unrelated to library cards were excluded.
+- MI0192. The office page prints “$25 cents” for black and white copies and uses unclear units for email. Omitted those amounts and retained the unambiguous color copy and fax rates.
+- MI0199 · Deferred Litchfield after a hostname mismatch on the robots TLS certificate. No content requested.
+- MI0203, MI0204 and MI0205. GPTBot was excluded across Luther and Lyons. OPBCResearch was excluded across Lyon. No content requested.
+- MI0193. The Library of Things explicitly invites checkout and lists items under each category. Saved each inventory entry and relevant headings with the checkout sentence. The general description of Imagination Library did not confirm local eligibility.
+- MI0194. Excluded bare in-house service and price labels, including ambiguous fractional-cent amounts. The room descriptions explicitly state reservation terms.
+- MI0195. The FAQ says 28 days for interloans other than CDs or movies, while the dedicated page says 21 days for books. Preserved both passages and omitted a book term. Both sources agree on seven days for CDs and DVDs.
+- MI0198. Two connections to the official host timed out at robots.txt, several minutes apart. Recorded site_unreachable after the second timeout. No library content obtained.
+- MI0197. The library lists devices but does not clearly establish that they may be taken home. Omitted device loans.
+- MI0201. Nonresident cards exclude e-book downloads, remote databases and requests from other libraries. Kanopy lists charges to the library, so they were not treated as patron fees.
+- MI0206. Policy links point to files and were not opened. The mobile Wi-Fi box is mentioned without a clear loan statement. The list of genealogy materials has no service sentence.
+- MI0207. The FAQ excludes visitors from book checkout but does not give a broader rule for all nonresidents. The card entry reflects only that answer.
+- MI0208. Mackinaw lists Otsego and St Ignace separately as places to show a card to obtain another card. The other listed partners accept the Mackinaw card directly.
+- MI0210. The Detroit Zoo partnership sells discounted tickets online without specifying a pass. Recorded a partner discount. The Library of Things gives examples of typical collections, so individual items remain unconfirmed.
