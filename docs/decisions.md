@@ -1,5 +1,12 @@
 # Decisions
 
+## 2027-01-01 · Arrowhead Library System and MN0030 through MN0025
+
+- Matched the [Arrowhead directory](https://www.alslib.info/connect-with-your-public-library-website/) to the six roster names and cities, including the abbreviated Mt. Iron entry at OverDrive. Used named memberships and the regional application for Arrowhead terms. Counted local reads for Virginia, Two Harbors, Mountain Iron and Moose Lake. Checked all 173 local and 27 regional excerpts against the saved text.
+- Silver Bay’s municipal robots redirect led to an excluded host. Marble’s library link led to sign-in. Stopped at both. Marble’s city listing confirms membership only. Kept both reviews open, with no local read credit.
+- Virginia lists six computers in the FAQ and seven in Media. Left the count unspecified. Kept Virginia’s named resource descriptions with the sentence establishing online access. Excluded unsupported equipment labels. For Moose Lake the city FAQ supplied actual loan terms and honor-system paperbacks.
+- Two Harbors requires an in-person application locally. Arrowhead separately accepts regional online applications. The visitor card is free and the suggested quarterly donation is optional. Used the formal policy for identification because its exclusion of personal mail conflicts with the short guide. No access identifiers were retained from the printing instructions.
+
 ## 2027-01-01 · Minnesota regional borrowing and access reviews through PR #220
 
 - Continued shard 4 in reverse roster order at Lake Agassiz, Great River and East Central. Checked 315 local and 25 regional excerpts against the saved pages. The 12 regional entries preserve separate MNLINK limits of 15, 25 and 20 active requests respectively. Great River restricts digital borrowing to its six counties. Lake Agassiz includes specific North Dakota cards for physical borrowing. Its registration policy supplies the East Grand Forks exception to the county summary. East Central lists a separate fee for Taylors Falls.
