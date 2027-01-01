@@ -4383,3 +4383,27 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - Shard 6 · MI0350 and MI0369 · Great Lakes Digital Libraries explicitly lists both Wakefield and Whitefish Township. Reused the same support page. Whitefish’s external catalog disallows OPBCResearch. A computer service objective in the mission statement alone does not confirm access.
 - Shard 6 · MI0371 · Counted the repeated Hobbies & Crafts Reference Center once. Omitted the Felting kit because its description repeats Arduino. The Maker Kits page explicitly states the loan terms for all kits. Equipment access depends on tiers, so no individual tier was inferred from color coding.
 - Shard 6 · MI0372 · Aitkin’s archive page returned only a heading and markup. The services and Ancestry pages establish local history database access and the in-library restriction for Ancestry.
+
+## 2027-01-01 · Worker 3 · Batch 23
+
+- NJ0046 · The natural history museum vouchers cost $7 each. For the other museums, distinguished first-come pass distribution from timed-entry bookings at the venue.
+- NJ0048 · The [BCCLS directory](https://catalog.bccls.org/polaris/custom/member_libraries/system-library-information.php) lists oradell.bccls.org. Its robots endpoint timed out twice. The official borough library page was accessible and confirms local history collections and ongoing programs. Did not infer card terms.
+- NJ0049 · The services page gives daily late charges of $3 for passes and $5 for hotspots. The dedicated pages say $10 and $1 respectively. Hotspot replacement prices also conflict. Retained the source text and left the applicable amounts unknown.
+- NJ0050 · The family subscription fee is $450 for one year. Courtesy cards have separate eligibility restrictions. Hotspots are for residents without home internet.
+- NJ0051 · Park Ridge lists first-day pickup and a return before 1 pm two days later, with closure exceptions. Recorded the two box-office or online discounts separately from pass loans.
+- NJ0052 · Ramsey’s pass policy clarifies the incomplete “seven (7) period” as seven days. Excluded the Atari system, floppy drive, acoustic guitar and telescopes marked unavailable for repair.
+- NJ0054 · The Friends paragraph confirms museum and mobile internet lending programs. Museum descriptions alone did not establish admission amounts.
+- NJ0055 · Ridgewood lists $450 Gold and $275 Silver annual nonresident cards. Only Gold is explicitly included in museum pass eligibility. No inference about Silver beyond its listed benefits.
+- NJ0056 · River Edge confirms annual discounted natural history vouchers without giving a price. Its hotspot heading alone did not establish borrowing conditions.
+- NJ0057 · River Vale’s general equipment policy and device agreements differ on exact age and fine thresholds. Kept both texts without choosing a threshold. The news archive description credits Johnson Public Library, so omitted it here.
+- NJ0059 · Rutherford describes one Thing per household on its overview and one per card excluding hotspots in the detailed terms. Preserved both statements and the separate household hotspot limit.
+- NJ0060 · Saddle Brook excludes passes, hotspots and board games from its general fine waiver. Recorded the exceptions with their loan terms.
+- NJ0061 · Teaneck’s directory repeats the same access sentence under many headings. Kept each heading with the access statement and omitted access codes.
+- NJ0062 · Tenafly’s services page says 18+ for laptops while its policy says 16+. Preserved both. The $125 annual courtesy fee applies to Alpine residents with an explicit school/work exemption.
+- NJ0063 · Upper Saddle River lists a $5 natural history voucher with its passes. Kept the family voucher limit separate from the physical pass policy.
+- NJ0064 · Waldwick quotes $2.50 per page for nonresident notary service on Services and per signature in its policy. Preserved both. The $20 pass deposit is refundable and distinct from the $5 natural history ticket.
+- NJ0065 · Wallington lists natural history vouchers but reports being out as of November 2, 2026. Preserved the notice without assuming current inventory. Its Liberty Science Center coupon covers membership.
+- NJ0066 · Township of Washington returned only page titles for its homepage, Digital Resources, Adults and Children. No service sentences were readable without executing site code. Recorded nothing_found.
+- NJ0068 · Wood-Ridge’s device page describes general access. The specific Moonachie household card excludes digital collections and subscription databases. Retained that restriction and the $60 one-year household terms.
+- NJ0069 · Wyckoff’s hotspot page allows fines not exceeding $10 while the general borrowing page blocks cards at $10 or more. Preserved both sentences. The research page gives some product names only as images, so used descriptive names for those services.
+- NJ0070 · Burlington County confirms payment for household membership without a quoted price in the reviewed text. Kept the fee amount unknown. Its Ocean County section describes applications both ways but calls the agreement unilateral, so recorded only the application terms alongside that caveat.

@@ -1,0 +1,601 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Palisades Park residents may apply for a free library card.",
+      "quote": "Palisades Park residents may apply for a free library card.",
+      "url": "https://www.palparklibrary.org/about/library-cards/",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Pay Cards are available for patrons who do not live in Palisades Park but visit frequently.",
+      "quote": "Pay Cards are available for patrons who do not live in Palisades Park but visit frequently.",
+      "url": "https://www.palparklibrary.org/about/library-cards/",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": {
+      "details": "Pay cards cost $125 per year.",
+      "quote": "Pay Cards are available for patrons who do not live in Palisades Park but visit frequently.\nIf you live in a nearby town with a BCCLS library, you must obtain a card from your home library.\nAnnual fee: $125 per year",
+      "url": "https://www.palparklibrary.org/about/library-cards/",
+      "date_read": "2027-01-01"
+    },
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Youth cards",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Patrons 17 and under must be accompanied by a parent or legal guardian to receive a library card.",
+      "quote": "Patrons 17 and under must be accompanied by a parent or legal guardian to receive a library card.",
+      "url": "https://www.palparklibrary.org/about/library-cards/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Card renewal",
+      "limits": "Cards are valid for three years.",
+      "restrictions": "unknown",
+      "details": "You may renew your card by presenting your library card and proof of address.",
+      "quote": "You may renew your card by presenting your library card and proof of address.",
+      "url": "https://www.palparklibrary.org/about/library-cards/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Cards are valid for three years.",
+          "url": "https://www.palparklibrary.org/about/library-cards/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Free replacement cards",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "There is currently no fee for a replacement card.",
+      "quote": "There is currently no fee for a replacement card.",
+      "url": "https://www.palparklibrary.org/about/library-cards/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Temporary cards",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Temporary cards are valid for up to one year, depending on the length of residency.",
+      "quote": "Temporary cards are valid for up to one year, depending on the length of residency.",
+      "url": "https://www.palparklibrary.org/about/library-cards/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Temporary residents are those visiting for less than one year and who do not have proof of permanent residency.",
+          "url": "https://www.palparklibrary.org/about/library-cards/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Nonresident pay cards",
+      "limits": "Annual fee: $125 per year",
+      "restrictions": "Pay Card holders may only check out items from Palisades Park Public Library. They may not use the BCCLS collection, museum passes, or the eBCCLS collection.",
+      "details": "Pay Cards are available for patrons who do not live in Palisades Park but visit frequently.",
+      "quote": "Pay Cards are available for patrons who do not live in Palisades Park but visit frequently.",
+      "url": "https://www.palparklibrary.org/about/library-cards/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "If you live in a nearby town with a BCCLS library, you must obtain a card from your home library.",
+          "url": "https://www.palparklibrary.org/about/library-cards/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Pay Card holders may only check out items from Palisades Park Public Library.",
+          "url": "https://www.palparklibrary.org/about/library-cards/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "They may not use the BCCLS collection, museum passes, or the eBCCLS collection.",
+          "url": "https://www.palparklibrary.org/about/library-cards/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Annual fee: $125 per year",
+          "url": "https://www.palparklibrary.org/about/library-cards/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Payment: Cash or check payable to Palisades Park Public Library",
+          "url": "https://www.palparklibrary.org/about/library-cards/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Employee courtesy cards",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Courtesy Cards are free for patrons who do not live in Palisades Park or a BCCLS member town,\nbut who work in Palisades Park and can provide proof of employment.",
+      "quote": "Courtesy Cards are free for patrons who do not live in Palisades Park or a BCCLS member town,\nbut who work in Palisades Park and can provide proof of employment.",
+      "url": "https://www.palparklibrary.org/about/library-cards/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Borrowing limits",
+      "limits": "50 total, with up to six each of CDs, DVDs/Blu-Rays and audiobooks.",
+      "restrictions": "Must present a valid BCCLS library card",
+      "details": "Up to 50 items may be checked out at one time",
+      "quote": "Up to 50 items may be checked out at one time",
+      "url": "https://www.palparklibrary.org/borrowing-rules/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Must present a valid BCCLS library card",
+          "url": "https://www.palparklibrary.org/borrowing-rules/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Up to 6 CDs",
+          "url": "https://www.palparklibrary.org/borrowing-rules/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Up to 6 DVDs/Blu-Rays",
+          "url": "https://www.palparklibrary.org/borrowing-rules/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Up to 6 Audiobooks",
+          "url": "https://www.palparklibrary.org/borrowing-rules/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "BCCLS returns",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Items may be returned to any BCCLS library",
+      "quote": "Items may be returned to any BCCLS library",
+      "url": "https://www.palparklibrary.org/borrowing-rules/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Online renewals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Renew online through your BCCLS account",
+      "quote": "Renew online through your BCCLS account",
+      "url": "https://www.palparklibrary.org/borrowing-rules/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum passes",
+      "limits": "Seven days including pickup.",
+      "restrictions": "Palisades Park residents 21 or older with a library card in good standing.",
+      "details": "These passes allow Palisades Park residents to visit museums with FREE admission.",
+      "quote": "These passes allow Palisades Park residents to visit museums with FREE admission.",
+      "url": "https://www.palparklibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Museum Pass Rules-Passes must be reserved online using Museum Key-Passes must be picked up on first day of reservation. They cannot be picked up early. If you are a day or more late to pick up your pass, your reservation may be canceled, and you will have to submit your reservation for the next available date.-Patron must be 21 & over to reserve a pass-Must be a Palisades Park resident with a library card in good standing (no fines, overdue items, etc.)-Passes will be loaned out for 7 days, including day of pick up-$10.00 per day will be charged to your account if the pass is returned late-Please return passes in person at the library circulation desk. A $10 fee will be charged to your library card if the pass is not returned to the library circulation desk. -If passes are lost or not returned, your account will be charged $100 to cover the replacement cost of the pass-You may reserve up to 3 passes at a time-Passes are non-transferable-You must bring your library card with you to the museum",
+          "url": "https://www.palparklibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Museum Pass Rules-Passes must be reserved online using Museum Key-Patron must be 21 & over to reserve a pass-Must be a Palisades Park resident with a library card in good standing (no fines, overdue items, etc.)-Passes will be loaned out for 7 days, including day of pick up-$3.00 per day will be charged to your account if the pass is returned late-You may only reserve 1 pass at a time-If passes are lost or not returned, your account will be charged $100 to cover the replacement cost of the pass-Passes must be returned inside of the library and may not be placed in the book drop.",
+          "url": "https://www.palparklibrary.org/services/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Pay Card holders may only check out items from Palisades Park Public Library.",
+          "url": "https://www.palparklibrary.org/about/library-cards/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "They may not use the BCCLS collection, museum passes, or the eBCCLS collection.",
+          "url": "https://www.palparklibrary.org/about/library-cards/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "local_discounts_and_partnerships",
+      "name": "Liberty Science Center membership",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Show your library card at the box office to take 10% off a Liberty Science Center Membership",
+      "quote": "Show your library card at the box office to take 10% off a Liberty Science Center Membership",
+      "url": "https://www.palparklibrary.org/museum-passes/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Mobile hotspots",
+      "limits": "Only one hotspot may be borrowed at a time per household. Requests can only be made 14 days after your first request.",
+      "restrictions": "Lending is open to Palisades Park residents, 18 and older, with a valid Palisades Park Public Library card with no fines or overdue materials.",
+      "details": "Hotspots may be borrowed for 14 days with no renewals.",
+      "quote": "Hotspots may be borrowed for 14 days with no renewals.",
+      "url": "https://www.palparklibrary.org/hotspots/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Lending is open to Palisades Park residents, 18 and older, with a valid Palisades Park Public Library card with no fines or overdue materials.",
+          "url": "https://www.palparklibrary.org/hotspots/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Only one hotspot may be borrowed at a time per household.",
+          "url": "https://www.palparklibrary.org/hotspots/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Hotspots cannot be reserved if you have one actively checked out on your library card.",
+          "url": "https://www.palparklibrary.org/hotspots/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Requests can only be made 14 days after your first request.",
+          "url": "https://www.palparklibrary.org/hotspots/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Mobile Hotspot kits can only be checked out and returned in person at the Palisades Park Public Library circulation desk.",
+          "url": "https://www.palparklibrary.org/hotspots/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "There is a $1 fee for each day the hotspot is not returned on time.",
+          "url": "https://www.palparklibrary.org/hotspots/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Service will be turned off if the kit is not returned by the due date.",
+          "url": "https://www.palparklibrary.org/hotspots/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "If the device is lost, stolen, or broken beyond repair, a $70 fine will be charged to your library account.",
+          "url": "https://www.palparklibrary.org/hotspots/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "There is a $5 late fee for each day the hotspot is not returned on time.",
+          "url": "https://www.palparklibrary.org/services/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "If the device is lost, stolen, or broken beyond repair, a $120 fine will be charged to your library account.",
+          "url": "https://www.palparklibrary.org/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Beanstack",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Track your reading progress and join fun challenges!",
+      "quote": "Track your reading progress and join fun challenges!",
+      "url": "https://www.palparklibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Beanstack is used for all ages, all year round, but you’ll especially want to have your account reading for Summer Reading.",
+          "url": "https://www.palparklibrary.org/digital-library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Hoopla audiobooks, ebooks and comics",
+      "limits": "You can borrow up to 7 titles per month.",
+      "restrictions": "unknown",
+      "details": "Audiobooks, ebook, and comics can be borrowed for 21 days.",
+      "quote": "Audiobooks, ebook, and comics can be borrowed for 21 days.",
+      "url": "https://www.palparklibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "eBooks, Movies, and MoreHoopla",
+          "url": "https://www.palparklibrary.org/digital-library/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You can borrow up to 7 titles per month.",
+          "url": "https://www.palparklibrary.org/digital-library/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "There are no holds and no wait times!",
+          "url": "https://www.palparklibrary.org/digital-library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla movies and television",
+      "limits": "You can borrow up to 7 titles per month.",
+      "restrictions": "unknown",
+      "details": "Movies and television can be borrowed for 3 days.",
+      "quote": "Movies and television can be borrowed for 3 days.",
+      "url": "https://www.palparklibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "eBooks, Movies, and MoreHoopla",
+          "url": "https://www.palparklibrary.org/digital-library/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You can borrow up to 7 titles per month.",
+          "url": "https://www.palparklibrary.org/digital-library/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "There are no holds and no wait times!",
+          "url": "https://www.palparklibrary.org/digital-library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla music",
+      "limits": "You can borrow up to 7 titles per month.",
+      "restrictions": "unknown",
+      "details": "Music can be borrowed for 7 days.",
+      "quote": "Music can be borrowed for 7 days.",
+      "url": "https://www.palparklibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "eBooks, Movies, and MoreHoopla",
+          "url": "https://www.palparklibrary.org/digital-library/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You can borrow up to 7 titles per month.",
+          "url": "https://www.palparklibrary.org/digital-library/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "There are no holds and no wait times!",
+          "url": "https://www.palparklibrary.org/digital-library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Kanopy offers the ability to give your patrons a collection of films a majority of which they actually can’t find elsewhere online.",
+      "quote": "Kanopy offers the ability to give your patrons a collection of films a majority of which they actually can’t find elsewhere online.",
+      "url": "https://www.palparklibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "This unique collection has close to 30,000 films!",
+          "url": "https://www.palparklibrary.org/digital-library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby ebooks and audiobooks",
+      "limits": "Five titles monthly for 14 days. No renewals.",
+      "restrictions": "unknown",
+      "details": "You can borrow up to 5 titles per month.",
+      "quote": "You can borrow up to 5 titles per month.",
+      "url": "https://www.palparklibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Audiobooks can be borrowed for 14 days.",
+          "url": "https://www.palparklibrary.org/digital-library/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "eBooks can be borrowed for 14 days.",
+          "url": "https://www.palparklibrary.org/digital-library/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "It is not possible to renew items.",
+          "url": "https://www.palparklibrary.org/digital-library/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You can use Libby on your smartphone or use OverDrive on your desk top!",
+          "url": "https://www.palparklibrary.org/digital-library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby magazines",
+      "limits": "Magazines check out for 14 days.",
+      "restrictions": "unknown",
+      "details": "All magazines are available as simultaneous use without circulation caps and do not count against the 5 checkouts limit.",
+      "quote": "All magazines are available as simultaneous use without circulation caps and do not count against the 5 checkouts limit.",
+      "url": "https://www.palparklibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You can use Libby on your smartphone or use OverDrive on your desk top!",
+          "url": "https://www.palparklibrary.org/digital-library/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Magazines check out for 14 days.",
+          "url": "https://www.palparklibrary.org/digital-library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Mango is the only personalized, adaptive language-learning experience that provides the tools and guidance you need to expand your language skills wherever and however you learn best.",
+      "quote": "Mango is the only personalized, adaptive language-learning experience that provides the tools and guidance you need to expand your language skills wherever and however you learn best.",
+      "url": "https://www.palparklibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Choose from over 70 world languages, including English.",
+          "url": "https://www.palparklibrary.org/digital-library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Peterson’s Test and Career Prep",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search thousands of college and graduate schools, identify scholarships, take practice tests, create resumes, and explore careers.",
+      "quote": "Search thousands of college and graduate schools, identify scholarships, take practice tests, create resumes, and explore careers.",
+      "url": "https://www.palparklibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Peterson’s Test & Career Prep",
+          "url": "https://www.palparklibrary.org/digital-library/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Using the link below will give you access to the database via JerseyClicks, brought to you by the New Jersey State Library!",
+          "url": "https://www.palparklibrary.org/digital-library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "unknown",
+      "restrictions": "To access the computers, patrons must have a valid Palisades Park library card or a valid BCCLS library card.",
+      "details": "The Palisades Park Public Library has computers for public use.",
+      "quote": "The Palisades Park Public Library has computers for public use.",
+      "url": "https://www.palparklibrary.org/services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To access the computers, patrons must have a valid Palisades Park library card or a valid BCCLS library card.",
+          "url": "https://www.palparklibrary.org/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "unknown",
+      "restrictions": "Patrons can only print from our public computers.",
+      "details": "Printing is available for patrons who have a valid Palisades Park Library Card or a valid BCCLS library card.",
+      "quote": "Printing is available for patrons who have a valid Palisades Park Library Card or a valid BCCLS library card.",
+      "url": "https://www.palparklibrary.org/services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Patrons can only print from our public computers.",
+          "url": "https://www.palparklibrary.org/services/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "We do not offer wireless printing from personal devices.",
+          "url": "https://www.palparklibrary.org/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Faxing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Patrons are able to fax from the library at the front desk.",
+      "quote": "Patrons are able to fax from the library at the front desk.",
+      "url": "https://www.palparklibrary.org/services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting room",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "To encourage this, the meeting room is maintained in the Library.",
+      "quote": "To encourage this, the meeting room is maintained in the Library.",
+      "url": "https://www.palparklibrary.org/services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Palisades Park Public Library is a community resource providing access to information and a facility where ideas are exchanged.",
+          "url": "https://www.palparklibrary.org/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.palparklibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.palparklibrary.org/about/library-cards/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.palparklibrary.org/borrowing-rules/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.palparklibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.palparklibrary.org/hotspots/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.palparklibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.palparklibrary.org/databases/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.palparklibrary.org/services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
