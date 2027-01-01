@@ -927,3 +927,14 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - CT0138 lists a Berkshire Botanical Garden pass valid only through October 30, 2026. I omitted it. The card form shows an out-of-state fee as form labels without a sentence, so I left it unknown.
 - CT0139 lists the Wadsworth pass twice, with differing treatment of children. I retained the two adult admissions supported by both passages. I kept the Mystic Aquarium membership discount separate from museum entry.
 - CT0141’s directory-listed site returned HTTP 500 on both robots requests. I recorded site_unreachable without reading content.
+
+## 2027-01-01 · Worker 3, sixth batch
+
+- MO0037, MO0040, MO0041, MO0043 and MO0045 · Each host timed out twice while connecting to robots.txt, before any HTTP response. The initial logs truncate the exception name. Request timing confirms the 18-second connection timeout after each five-second pause. Applied the two-timeout rule and read no content. The worker log links each endpoint.
+- MO0044 lists both a $200 combined fee and deposit and a $100 use charge. Recorded only the explicit qualifying free room use and nonprofit deposit. The card policy supplies the individual nonresident rate. The separate family rate is outside that figure.
+- MO0050, MO0051 and MO0054 · Two independent connection timeouts on each robots endpoint. No HTTP status was received. No content was read.
+- MO0047 · The fee page contains labels and prices only. Left the card fields unknown and omitted standalone computer and document fees. The homepage identifies an app and eLibrary without specifying formats. The building description establishes spaces only, with no reservation terms.
+- MO0048 · The card page gives free eligibility groups and nonresident prices as lists without a full supporting sentence. Left those fields unknown. The request process does not specify interlibrary loan, so classified those requests as other.
+- MO0060 · Two connection timeouts on the official robots endpoint, with no HTTP response. Applied the two-timeout rule and read no content.
+- MO0055 · Maryville’s Library of Things announcement returned a headline only, and seed collection instructions addressed donations. Neither established a specific lending benefit in a complete sentence.
+- MO0061 · The homepage calls a conference space private, while the meeting room policy disclaims privacy. Recorded the room under the specific policy without promising privacy. The homepage lists a PS4 and STEM kits without establishing take-home lending.
