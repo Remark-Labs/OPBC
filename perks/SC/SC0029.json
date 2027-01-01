@@ -1,0 +1,97 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free with photo ID and proof of residency. Children through 14 need a local parent or guardian signature. Ages 15 and up may register independently.",
+      "quote": "Residents of Marion County may get a library card at no cost. Photo ID and proof of residency are required to get a library card. Examples of proof include (but are not limited to) a SC driver’s license, business letter addressed to you, rental agreement, or paystub.\n​\nNon-residents may get a library card by paying a fee of $10 per year.\n​\nUnder 18\nChildren birth to age 14 are welcome to sign up for a library card with the signature of a parent or guardian. Parents and guardians must be residents of Marion County.\n​\nTeens aged 15 and older may obtain a library card without a parent’s signature.",
+      "url": "https://www.marioncountylibrary.org/library-card",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Nonresidents can purchase a card.",
+      "quote": "Non-residents may get a library card by paying a fee of $10 per year.",
+      "url": "https://www.marioncountylibrary.org/library-card",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": {
+      "details": "$10 per year.",
+      "quote": "Non-residents may get a library card by paying a fee of $10 per year.",
+      "url": "https://www.marioncountylibrary.org/library-card",
+      "date_read": "2027-01-01"
+    },
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "in_person_services",
+      "name": "Replacement cards",
+      "details": "Request a replacement library card.",
+      "limits": "$1.",
+      "restrictions": "unknown",
+      "quote": "If you need to replace your card, you can request one at any branch. Replacement cards are $1.00.",
+      "url": "https://www.marioncountylibrary.org/library-card",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Digital Archive",
+      "details": "Search the archive and view detailed records, images and scanned text.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Items are all links to view more detailed information including in many cases images of the items themselves.\n​\nTo search the archive use the search box located on the bar within the Archive Application.\n​\nThe box located left of the search box allows you to specify what items to search for the test entered. Many Items may use meta tags not visible on the item itself.\n​\nWhen viewing scanned text you may search the text by clicking the magnifying glass on the image or by pressing \"ctrl + f\" together on your keyboard.",
+      "url": "https://www.marioncountylibrary.org/digital",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "SCLENDS",
+      "details": "Search the shared catalog and request delivery from another participating library.",
+      "limits": "Available circulating items.",
+      "restrictions": "unknown",
+      "quote": "SCLENDS is a consortium of 30 county libraries and the State Library that has agreed to share resources and circulating materials.\nSCLENDS libraries share a single catalog allowing patrons to search for items in all of the libraries as easily as you search for items in your home library. Requesting items is as simple as clicking a button. Within a few days, any available circulating item can be delivered from any SCLENDS library across the state.",
+      "url": "https://www.statelibrary.sc.gov/index.php/south-carolinians/sclends",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Marion County Library",
+          "url": "https://www.statelibrary.sc.gov/index.php/south-carolinians/sclends",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.marioncountylibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.marioncountylibrary.org/research-categories",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.marioncountylibrary.org/services",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.marioncountylibrary.org/library-card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sc29-library-card.txt.gz"
+    },
+    {
+      "url": "https://www.marioncountylibrary.org/digital",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sc29-digital.txt.gz"
+    },
+    {
+      "url": "https://www.statelibrary.sc.gov/index.php/south-carolinians/sclends",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sc-lends.txt.gz"
+    }
+  ]
+}

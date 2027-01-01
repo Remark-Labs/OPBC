@@ -1,5 +1,22 @@
 # Decisions
 
+## 2027-01-01 · South Carolina, Greenwood through Marion
+
+- Continued from the end of shard 4 using the [state directory](https://www.statelibrary.sc.gov/south-carolinians/south-carolina-public-libraries).
+  Of 15 systems, 11 have local evidence and three have consortium evidence
+  with open local reviews. Orangeburg returned HTTP 403 on robots, Saluda
+  timed out once and Abbeville exposed links without policy text.
+  Richland (SC0035) stays pending after HTTP 403 on the robots request.
+- Pair catalog entries with the applicable borrowing rule or service
+  statement. Leave out unconfirmed test prep, price tables without a
+  supporting sentence and Oconee's currently unavailable 3D printing.
+  Keep Go Passes and children's museum passes under their listed names.
+  The library does not specify a venue in these descriptions.
+- Scope reciprocal rules to the library issuing each card. Preserve the
+  download exclusions in Pickens and Oconee and the York hold limit.
+  Sumter lists physical borrowing through Palmetto. Marlboro describes
+  Palmetto digital access separately from its July 2026 SCLENDS membership.
+
 ## 2027-01-01 · South Carolina programs
 
 - [Discus](https://scdiscus.org/accessing-discus) offers free resident
