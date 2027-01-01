@@ -1,5 +1,44 @@
 # Decisions
 
+## 2027-01-01 · Nevada systems NV0012 through NV0001
+
+- All 21 survey IDs in Nevada have a file. Fifteen have a substantive
+  local read. Five have only partner evidence and Douglas County's
+  [robots rules](https://library.douglascountynv.gov/robots.txt)
+  exclude a covered crawler. No Douglas County content was requested.
+  Keep all six local access questions open.
+- [Henderson](https://hendersonlibraries.com/library-card) allows Nevada
+  residents to register an existing card. Its digital materials require
+  Henderson residence. Preserve [OverDrive's partner route](https://lasvegas.overdrive.com/support/members)
+  separately for Las Vegas-Clark County cards. It does not establish
+  general Henderson digital privileges or borrowing in both directions.
+  Use the [district card guide](https://thelibrarydistrict.org/getcarded/)
+  for loan periods and its service pages for the more specific restrictions
+  on device loans and individual attraction passes. The A–Z index alone
+  does not establish terms for every database.
+- [Mybrary](https://www.exploremybrary.org/257/Get-a-Library-Card)
+  offers a two-item temporary card with out-of-state ID and a local
+  mailing address. Books Express has separate eligibility. Exclude the
+  bookmobile while it is off the road for repairs. [Pahrump](https://www.pahrumplibrary.org/apply-card)
+  describes a one-year nonresident fee as minimal. No dollar amount
+  appeared in the reviewed text. A printable application and online
+  management of an existing account do not establish online signup.
+- Keep [Churchill County's recognition of cooperative cards](https://churchillcountylibrary.org/faq)
+  separate from eligibility for new cards. Exclude shared access
+  credentials from archived text. [Boulder City](https://www.bclibrary.org/makerspace-13685)
+  reports a flood closure until January with no confirmed reopening date.
+  Omit the equipment list from active claims. Do not assume remote printing
+  has resumed. Use the specific [pass policy](https://www.bclibrary.org/library-of-things-10467)
+  for local limits and avoid conflicting park totals.
+- [Beatty](https://beattynvlibrary.org/) confirms interlibrary loans
+  but gives no card price. The old Amargosa .com robots request ended
+  without an HTTP response. Matched the [current site](https://www.amargosalibrary.org/)
+  by name and Nevada street address. The [pantry page](https://www.amargosalibrary.org/senior-food-pantry)
+  says over 60 while [adult services](https://www.amargosalibrary.org/adults)
+  says 60 and older. Preserve both statements and leave age 60 unresolved.
+- Reviewed incoming batch 105. Keep the documented on-request interpreting
+  services distinct from the programs at which they can be used.
+
 ## 2027-01-01 · Nevada systems NV0019 through NV0013 and access follow-up
 
 - [Carson City](https://carsoncitylibrary.org/cards-accounts/) requires
