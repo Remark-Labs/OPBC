@@ -1,5 +1,26 @@
 # Decisions
 
+## 2027-01-01 · Montana MT0022 through MT0015
+
+- [Denton's listing](https://findalibrary.net/montana/denton/denton-public-library/)
+  links to the town's library page. [Town rules](https://dentonmt.gov/robots.txt)
+  exclude a covered agent. Stopped there. No directory-generated claims used.
+  The state directory's timeouts were separate from the local site.
+- The [Kohrs site](https://kohrslibrarymt.wixsite.com/library) describes a free
+  public library without establishing eligibility. [Conrad's services](https://www.conradlibrary.com/services)
+  exposed headings and an image counter. Kept both local reviews open and
+  documented only benefits supported by MontanaLibrary2Go membership.
+- [Darby](https://www.darbylibrary.net/new-patrons/) says cards are free
+  and visitors may qualify for a temporary card. It gives no separate
+  visitor price. Kept the fee unknown. [McCone](https://mcconecountylibrary.org/)
+  confirms adult access to devices but does not specify take-home loans.
+  Kept those as access only. Excluded event listings and credentials.
+- [Stillwater](https://stillwatercountylibrary.org/borrowing-electronic-devices/)
+  allows hotspots alongside other devices. Retained the household limit,
+  exception, age and good-standing requirements. [Choteau](https://choteau-tetonpubliclibrary.com/black-bear-trunk)
+  lends its educational trunk to educators. Its card policy is a file link
+  so eligibility remains unknown. Verified 130 literal excerpts offline.
+
 ## 2027-01-01 · Local access and shared collections through #150
 
 - Removed three recurring storytimes at IN0223. Retained the rooms and
