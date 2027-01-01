@@ -1,5 +1,5 @@
 {
-  "status": "blocked_by_robots",
+  "status": "done",
   "card": {
     "residents": "unknown",
     "non_residents": "unknown",
@@ -8,6 +8,72 @@
     "reciprocal": "unknown",
     "online_signup": "unknown"
   },
-  "perks": [],
-  "pages_read": []
+  "perks": [
+    {
+      "type": "interlibrary_loan",
+      "name": "PrairieCat systemwide holds",
+      "details": "Place holds across the PrairieCat network directly.",
+      "limits": "unknown",
+      "restrictions": "Patrons of a fully participating member library.",
+      "quote": "Fully Participating members have the option of using the full suite of products that PrairieCat offers. Fully participating members perform all of their circulation transactions on PrairieCat. Their patrons are eligible to use patron-initiated systemwide holds.",
+      "url": "https://support.prairiecat.info/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Galena Public Library District\nAddress\n601 South Bench Street\nGalena, IL 61036-2322",
+          "url": "https://support.prairiecat.info/library/galena-public-library-district",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "PrairieCat Status\nFull",
+          "url": "https://support.prairiecat.info/library/galena-public-library-district",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Agency Name\nGalena Public Library District\nLibrary Type\nPublic",
+          "url": "https://support.prairiecat.info/library/galena-public-library-district",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "PrairieCat catalog",
+      "details": "Check ownership and availability, manage the account, track reading history and pay fines by credit card.",
+      "limits": "unknown",
+      "restrictions": "Patrons of a fully participating member library.",
+      "quote": "PrairieCat maintains an online consortium catalog for its members. The catalog lists more than one million titles of books, periodicals, cassettes, videos, CDs, DVDs, electronic resources and other library materials. The catalog shows which libraries own a given title and if the item is currently on the shelf. Through the catalog, patrons of fully participating libraries can manage their own accounts, place holds, track their reading history, and pay fines with a credit card.",
+      "url": "https://support.prairiecat.info/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Galena Public Library District\nAddress\n601 South Bench Street\nGalena, IL 61036-2322",
+          "url": "https://support.prairiecat.info/library/galena-public-library-district",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "PrairieCat Status\nFull",
+          "url": "https://support.prairiecat.info/library/galena-public-library-district",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Agency Name\nGalena Public Library District\nLibrary Type\nPublic",
+          "url": "https://support.prairiecat.info/library/galena-public-library-district",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://support.prairiecat.info/library/galena-public-library-district",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-pc198.txt.gz"
+    },
+    {
+      "url": "https://support.prairiecat.info/about",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-pcabout.txt.gz"
+    }
+  ]
 }

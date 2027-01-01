@@ -1,5 +1,5 @@
 {
-  "status": "site_unreachable",
+  "status": "done",
   "card": {
     "residents": "unknown",
     "non_residents": "unknown",
@@ -8,6 +8,131 @@
     "reciprocal": "unknown",
     "online_signup": "unknown"
   },
-  "perks": [],
-  "pages_read": []
+  "perks": [
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive",
+      "details": "Borrow e-books and audiobooks and place holds through CW MARS.",
+      "limits": "unknown",
+      "restrictions": "Participating library card required.",
+      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+      "url": "https://cwmars.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Support - CW MARS - OverDrive",
+          "url": "https://cwmars.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "EBOOKS",
+          "url": "https://cwmars.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "AUDIOBOOKS",
+          "url": "https://cwmars.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
+          "url": "https://cwmars.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Hudson Public Library",
+          "url": "https://cwmars.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "OverDrive",
+      "details": "Read digital magazines through CW MARS.",
+      "limits": "unknown",
+      "restrictions": "Participating library card required.",
+      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+      "url": "https://cwmars.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Support - CW MARS - OverDrive",
+          "url": "https://cwmars.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Magazines",
+          "url": "https://cwmars.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
+          "url": "https://cwmars.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Hudson Public Library",
+          "url": "https://cwmars.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive partner borrowing",
+      "details": "Borrow titles from the 7 listed partner collections.",
+      "limits": "unknown",
+      "restrictions": "CW MARS card.",
+      "quote": "You can use your CW MARS card to borrow titles from these partner libraries:\nBoston Public Library\nCLAMS\nMerrimack Valley Library Consortium\nMinuteman Library Network\nNOBLE: North of Boston Library Exchange\nOld Colony Library Network\nSAILS Library Network",
+      "url": "https://cwmars.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+          "url": "https://cwmars.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
+          "url": "https://cwmars.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Hudson Public Library",
+          "url": "https://cwmars.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "park_passes",
+      "name": "ParksPass",
+      "details": "Borrow a free parking pass to avoid daily state park parking fees.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Visit state parks and avoid daily parking fees. Check your local library or recreation center for free parking passes.",
+      "url": "https://www.mass.gov/info-details/find-where-you-can-borrow-a-parkspass",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Hudson Public LibraryHudson",
+          "url": "https://www.mass.gov/info-details/find-where-you-can-borrow-a-parkspass",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://cwmars.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-ma-cwmars.txt.gz"
+    },
+    {
+      "url": "https://www.mass.gov/info-details/find-where-you-can-borrow-a-parkspass",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-ma-parks.txt.gz"
+    }
+  ]
 }
