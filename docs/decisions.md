@@ -1192,3 +1192,23 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 ## 2027-01-01 · Worker 3, robots corrections
 
 - CO0144, MO0048 and MO0058 · The cached rules for [Delta County](https://www.deltalibraries.org/robots.txt), [Cape Girardeau](https://www.capelibrary.org/robots.txt) and [North Kansas City](https://www.nkcpl.org/robots.txt) each contain a second wildcard group with `Disallow: /`. It covers every recorded URL on those hosts. Removed 72 perks, all card claims, 24 page entries and 21 snapshots. The three records now have status `blocked_by_robots`. This supersedes the earlier MO0048 interpretation. No new requests were made to these sites during the audit.
+
+## Worker 2, 2027-01-01, seventh batch
+
+- CA0125. Deferred [Santa Clara City Library](https://www.sclibrary.org/) via the [city directory](https://www.santaclaraca.gov/i-want-to/stay-informed/accessing-city-services). Both the library and city robots requests returned HTTP 403.
+- CA0129. Deferred [Santa Maria city library](https://www.cityofsantamaria.org/services/departments/public-library/library-locations). The city robots request returned HTTP 403.
+- CA0143. Deferred [Sunnyvale](https://www.library.sunnyvale.ca.gov/). Both city and library robots requests returned HTTP 403.
+- CA0144. Deferred [Sutter County](https://www.sutter.gov/government/county-departments/library). The robots request returned HTTP 403.
+- CA0146. Deferred [Torrance](https://www.library.torranceca.gov/). The robots request returned HTTP 403.
+- CA0149. Deferred [Tulare Public Library](https://www.tulare.ca.gov/government/departments/community-services/tulare-public-library). The robots request returned HTTP 403.
+- CA0150. Deferred [Tuolumne County](https://tuolumnecounty.ca.gov/416/Library). The library page returned HTTP 403 after the robots check.
+- CA0154. Deferred [Whittier](https://www.whittierlibrary.org/). The robots request returned HTTP 403.
+- CA0160. Deferred [Coronado](https://www.coronado.ca.us/). The robots request returned HTTP 403.
+- CA0128. Both attempts to read the Santa Fe Springs robots file failed during TLS setup. Recorded the outage without inferring any robots rules.
+- CA0136. The Discover & Go page says the Bay Area Discovery Museum paused pass donations. The program remains listed with that exception.
+- CA0138. Excluded the burger promotion with an October 2026 end date.
+- CA0139. The two prices for residents and nonresidents apply to interlibrary loans. Left card fees unknown where unsupported.
+- CA0140. The services page lists Modesto and Salida for passport acceptance. The dedicated page lists Salida and Turlock. Recorded only Salida, which both pages confirm.
+- CA0145. Excluded interlibrary loans because the research page reports a pause from January 15, 2026. Retained the dated Red Bluff printer outage with the email alternative. The pages disagree on payment methods.
+- CA0147. The policies request timed out after seven successful pages. Used only the accessible pages and omitted the default PIN instructions.
+- CA0152. The initial parser missed a second wildcard group disallowing all paths on the Ventura County Library site. Eight pages were fetched in error. Discarded all page text and the draft before committing, marked blocked_by_robots, and updated the request gate to combine matching groups, apply wildcard and end anchors, and honor the longest delay. An offline check found no denied URLs in existing shard records for hosts with cached rules.

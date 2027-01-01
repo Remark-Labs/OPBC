@@ -1,0 +1,256 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Get a free library card at a branch.",
+      "url": "https://sonomalibrary.org/join/getacard",
+      "date_read": "2027-01-01",
+      "quote": "A Sonoma County Library card is your free ticket to amazing resources. Come into any branch to get your free library card."
+    },
+    "non_residents": {
+      "details": "Out-of-state adult visitors can apply for a limited card with photo ID.",
+      "url": "https://sonomalibrary.org/join/getacard",
+      "date_read": "2027-01-01",
+      "quote": "Limited Use Cards: Limited Use Cards are available for adults who live out of state and are just visiting Sonoma County, or for youth under 18 without the approval of a parent/guardian. These cards allow the user to borrow up to 4 items at a time and use other library resources. Adults need to provide a photo ID when applying for this card."
+    },
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "County residents can create an online eCard for electronic resources. It expires after 120 days.",
+      "url": "https://sonomalibrary.org/join/getacard",
+      "date_read": "2027-01-01",
+      "quote": "eCards: eCards are temporary cards that can be created online by residents of Sonoma County. eCards can be used only for borrowing and using electronic resources. These cards automatically expire after 120 days. eCard users can convert their eCard to a general library card by visiting a library branch. Sign up for a library eCard."
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Limited Use borrowing",
+      "details": "Borrow up to four items at once.",
+      "limits": "unknown",
+      "restrictions": "Out-of-state adult visitors or minors without parental approval.",
+      "url": "https://sonomalibrary.org/join/getacard",
+      "date_read": "2027-01-01",
+      "quote": "Limited Use Cards: Limited Use Cards are available for adults who live out of state and are just visiting Sonoma County, or for youth under 18 without the approval of a parent/guardian. These cards allow the user to borrow up to 4 items at a time and use other library resources. Adults need to provide a photo ID when applying for this card."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Discover & Go",
+      "details": "Reserve free and discounted admission to museums, zoos, theaters and science centers.",
+      "limits": "Two reserved passes per card, up to three months ahead.",
+      "restrictions": "Sonoma County residents age 15 or older with general library cards.",
+      "url": "https://sonomalibrary.org/elibrary/a-z/discover-go",
+      "date_read": "2027-01-01",
+      "quote": "Discover & Go is a community partnership program that provides access to free and low-cost tickets to museums, science centers, zoos, theaters, and other local cultural venues.",
+      "additional_sources": [
+        {
+          "quote": "Have your general library card ready (Don't have one? Visit any Sonoma County Library location to sign up for a general library card.)",
+          "url": "https://sonomalibrary.org/elibrary/a-z/discover-go",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You may have up to 2 reserved passes per library card at a time. Reserve a pass (You must be at least 15 years old and you must live in Sonoma County.) You may have up to 2 reserved passes per library card at a time. Make reservations up to 3 months in advance.",
+          "url": "https://sonomalibrary.org/elibrary/a-z/discover-go",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Printing and copying",
+      "details": "Print from a library computer or submit jobs remotely.",
+      "limits": "Up to $5 in free printing daily per person with a card. Black and white is $0.25 a page and color is $0.50.",
+      "restrictions": "Email submissions do not qualify for the free allowance.",
+      "url": "https://sonomalibrary.org/visit/inbranchservices/eprinting",
+      "date_read": "2027-01-01",
+      "quote": "Use your library card for up to $5 free printing each day, per person. Print from a library computer, or send print jobs ahead of time via the ePrinting website or app.",
+      "additional_sources": [
+        {
+          "quote": "Printing and copying are available at your local library. Send your print jobs to the library using the ePrinting service below, or print from one of the library’s computers. Printing/copying is $0.25 per page (black & white) and $0.50 per page (color). Cash and card payments accepted. *",
+          "url": "https://sonomalibrary.org/visit/inbranchservices/eprinting",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "ePrinting can also be accessed via email; however, the daily $5 free printing allowance cannot be used for print jobs sent via email.",
+          "url": "https://sonomalibrary.org/visit/inbranchservices/eprinting",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "3D printing",
+      "details": "Request free 3D prints online or in person.",
+      "limits": "One at a time, up to 100 MB and four hours. Staff may limit requests to four per person per month.",
+      "restrictions": "Provide your own design and accept the printing policy.",
+      "url": "https://sonomalibrary.org/visit/inbranchservices/eprinting",
+      "date_read": "2027-01-01",
+      "quote": "Sonoma County Library provides access to 3D printing services as part of our commitment to providing access to a variety of technologies to acquire new skills, explore new possibilities, and promote creativity and innovation. This is a free service.",
+      "additional_sources": [
+        {
+          "quote": "You can request a 3D print online or in your local library branch. The library uses Prusa MK4 3D printers for all 3D printing services.",
+          "url": "https://sonomalibrary.org/visit/inbranchservices/eprinting",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Users of this service must agree to the library’s 3D Printing Policy Print requests are handled on a first come/first serve basis The library will schedule one print per patron at a time In the event of a high volume of requests, staff reserve the right to limit prints to 4 requests per month per person Design Patrons must supply their own design files for printing and will be responsible for editing and troubleshooting their files Files must be in either .stl, .obj or .3MF format The limit for file sizes is 100 MB. Maximum print time: 4 hours",
+          "url": "https://sonomalibrary.org/visit/inbranchservices/eprinting",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Digital film and television",
+      "details": "Access digital films and TV shows.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sonomalibrary.org/elibrary",
+      "date_read": "2027-01-01",
+      "quote": "Enjoy thousands of films, TV shows, eBooks, eAudiobooks, databases, magazines, newspapers, classes, and more."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Borrow eBooks, eAudiobooks and comics.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sonomalibrary.org/elibrary",
+      "date_read": "2027-01-01",
+      "quote": "Borrow and download eBooks, eAudiobooks, eMagazines and comics."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Science Interactive",
+      "details": "Explore three-dimensional science models.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sonomalibrary.org/elibrary/elearning",
+      "date_read": "2027-01-01",
+      "quote": "Manipulate and explore 3D models in biology, chemistry, earth and space science."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Hoopla Fret Zealot",
+      "details": "Learn guitar, bass or ukulele with more than 100 courses.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sonomalibrary.org/elibrary/elearning",
+      "date_read": "2027-01-01",
+      "quote": "Learn how to play your favorite songs at your own pace. Browse over 100 courses covering all styles of guitar, bass, and ukulele."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "TeachingBooks",
+      "details": "Explore teaching resources for K–12 literature.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sonomalibrary.org/elibrary/elearning",
+      "date_read": "2027-01-01",
+      "quote": "Explore educator tools and student resources with fiction and nonfiction books used in the K–12 environment."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Tutor.com",
+      "details": "Get one-to-one tutoring in over 40 subjects and test preparation areas.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sonomalibrary.org/elibrary/elearning",
+      "date_read": "2027-01-01",
+      "quote": "Access more than 3,600 expert tutors for one-to-one, real-time tutoring in over 40 subjects and test preparation areas. Spanish language materials too."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Press Democrat",
+      "details": "Read local news online.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sonomalibrary.org/elibrary/newspapers-magazines",
+      "date_read": "2027-01-01",
+      "quote": "Explore local news, events and people online with the Press Democrat."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Access World News",
+      "details": "Explore international newspapers through NewsBank.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sonomalibrary.org/elibrary/newspapers-magazines",
+      "date_read": "2027-01-01",
+      "quote": "America’s News has been upgraded to Access World News via NewsBank offering a wider collection of newspapers from across the world. Includes same day access to issues of the Santa Rosa Press Democrat and San Francisco Chronicle.."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby magazines",
+      "details": "Download unlimited magazines from more than 3,000 titles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sonomalibrary.org/elibrary/newspapers-magazines",
+      "date_read": "2027-01-01",
+      "quote": "Borrow and download unlimited magazines, from over 3,000 titles."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Petaluma Argus Courier",
+      "details": "Search current and archived articles and full-color pages.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sonomalibrary.org/elibrary/newspapers-magazines",
+      "date_read": "2027-01-01",
+      "quote": "Search current and archived issues with full-color newspaper pages and full-text articles."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ProQuest eLibrary",
+      "details": "Search periodical and digital media content.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://sonomalibrary.org/elibrary/newspapers-magazines",
+      "date_read": "2027-01-01",
+      "quote": "ProQuest eLibrary is a general reference tool that delivers collections of periodical and digital media content designed to support every range of user."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://sonomalibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://sonomalibrary.org/join/getacard",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://sonomalibrary.org/elibrary/a-z/discover-go",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://sonomalibrary.org/visit/inbranchservices/accessibility",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://sonomalibrary.org/visit/inbranchservices/eprinting",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://sonomalibrary.org/elibrary",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://sonomalibrary.org/elibrary/elearning",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://sonomalibrary.org/elibrary/newspapers-magazines",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}

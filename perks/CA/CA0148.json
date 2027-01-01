@@ -1,0 +1,668 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Apply for an eCard for instant digital access.",
+      "url": "https://www.tularecountylibrary.org/digital-library",
+      "date_read": "2027-01-01",
+      "quote": "Don’t have a library card? Apply for an eCard to get instant access to our entire eLibrary."
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Library card",
+      "details": "Get a library card at no cost.",
+      "limits": "unknown",
+      "restrictions": "Bring photo ID and proof of home address. Minors must attend with a parent or guardian.",
+      "url": "https://www.tularecountylibrary.org/library-card",
+      "date_read": "2027-01-01",
+      "quote": "​Acquiring a library card has no cost.",
+      "additional_sources": [
+        {
+          "quote": "Visit your local Tulare County Library branch. You will be asked to provide information by filling out a library card application. A photo ID and proof of current home address is required. If the card is for a minor (under 18 years of age), both the parent or guardian and child will need to be present.",
+          "url": "https://www.tularecountylibrary.org/library-card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "details": "Renew most items twice if there are no reserves.",
+      "limits": "DVDs renew once. Interlibrary loans depend on the lender.",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/borrowing-info",
+      "date_read": "2027-01-01",
+      "quote": "Most items renew twice provided there are no reserves placed on the item.",
+      "additional_sources": [
+        {
+          "quote": "DVDs can only be renewed once.",
+          "url": "https://www.tularecountylibrary.org/borrowing-info",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Interlibrary Loans (ILL) are dependent upon Lender.",
+          "url": "https://www.tularecountylibrary.org/borrowing-info",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds",
+      "details": "Reserve circulating items at branches in person or by phone.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/borrowing-info",
+      "date_read": "2027-01-01",
+      "quote": "Circulating item may be reserved at any Branch Library in person or by telephone during open hours. Or, access your account online."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Internet and Wi-Fi",
+      "details": "Access the Internet and Wi-Fi at every branch.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/computer-services",
+      "date_read": "2027-01-01",
+      "quote": "All Tulare County Libraries offer Internet access, WiFi access, and computer services.Contact your local Tulare County Library for more information."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "AWE Learning",
+      "details": "Use educational game computers at select branches.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/computer-services",
+      "date_read": "2027-01-01",
+      "quote": "AWE Learning computers (educational games) for children are available at select Tulare County Library branches."
+    },
+    {
+      "type": "document_services",
+      "name": "Visalia Computer Lab",
+      "details": "Print, copy and send faxes.",
+      "limits": "Black-and-white copies and prints cost $0.10 per page, color prints $0.50 per page and outgoing faxes $1 per five pages.",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/computer-services",
+      "date_read": "2027-01-01",
+      "quote": "​The Visalia Library has a Computer Lab with print services, photo copying and faxing out services.",
+      "additional_sources": [
+        {
+          "quote": "Photo Copying $0.10 per page - black & white ​ Printing ​$0.10 per page - black & white $0.50 per page - color Faxing Out $1.00 for every 5 pages",
+          "url": "https://www.tularecountylibrary.org/computer-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Use library computers.",
+      "limits": "One hour per day with an additional hour on request.",
+      "restrictions": "Use your own valid card. Children under 14 need parental permission.",
+      "url": "https://www.tularecountylibrary.org/computer-services",
+      "date_read": "2027-01-01",
+      "quote": "All Tulare County Libraries offer Internet access, WiFi access, and computer services.Contact your local Tulare County Library for more information.",
+      "additional_sources": [
+        {
+          "quote": "There is a limit of one session per patron per day. Sessions are for a maximum of one hour.",
+          "url": "https://www.tularecountylibrary.org/computer-services",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Extended time up to one extra hour is available upon request. Patrons must notify the Computer Lab desk before their one hour is up for extended time.",
+          "url": "https://www.tularecountylibrary.org/computer-services",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Children under 14 must have parental permission to use the computer.",
+          "url": "https://www.tularecountylibrary.org/computer-services",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Use your valid library card in your name to log into the computer.",
+          "url": "https://www.tularecountylibrary.org/computer-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Borrow books, CDs, DVDs and articles from outside the library system.",
+      "limits": "Six titles at a time. $5 per title even if not collected.",
+      "restrictions": "Return to the pickup branch.",
+      "url": "https://www.tularecountylibrary.org/interlibrary-loans",
+      "date_read": "2027-01-01",
+      "quote": "Borrow books, music CDs, DVDs, articles and more from libraries outside the San Joaquin Valley Library System.",
+      "additional_sources": [
+        {
+          "quote": "No more than 6 titles may be requested at a time.",
+          "url": "https://www.tularecountylibrary.org/interlibrary-loans",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "$5.00 per title at checkout. The fee will be charged to your account whether or not the item is picked up.",
+          "url": "https://www.tularecountylibrary.org/interlibrary-loans",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Return all titles to the same Tulare County Branch Library where you picked it up.",
+          "url": "https://www.tularecountylibrary.org/interlibrary-loans",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Beanstack",
+      "details": "Track reading challenges.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/digital-library",
+      "date_read": "2027-01-01",
+      "quote": "The Beanstack Tracker App is a convenient way to participate in reading challenges. Manage each member of your family's reading log and achievements."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive",
+      "details": "Borrow ebooks and audiobooks.",
+      "limits": "Up to 10 items.",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/digital-library",
+      "date_read": "2027-01-01",
+      "quote": "​Overdrive has thousands of eBooks and eAudiobooks available for our patrons.",
+      "additional_sources": [
+        {
+          "quote": "Borrow up to 10 items. eBooks automatically expire at the end of the lending period – no returns necessary and you’ll never have to worry about overdue fines.",
+          "url": "https://www.tularecountylibrary.org/digital-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "cloudLibrary",
+      "details": "Borrow ebooks and audiobooks.",
+      "limits": "Up to 3 items.",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/digital-library",
+      "date_read": "2027-01-01",
+      "quote": "CloudLibrary has thousands of eBooks and audiobooks available to read or listen in a web browser or on a mobile device using the cloudLibrary app.",
+      "additional_sources": [
+        {
+          "quote": "Borrow up to 3 items. eBooks automatically expire at the end of the lending period – no returns necessary and you’ll never have to worry about overdue fines.",
+          "url": "https://www.tularecountylibrary.org/digital-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Borrow ebooks and audiobooks.",
+      "limits": "Up to 10 items.",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/digital-library",
+      "date_read": "2027-01-01",
+      "quote": "Libby has thousands of eBooks and eAudiobooks available for our patrons.",
+      "additional_sources": [
+        {
+          "quote": "Borrow up to 10 items. eBooks automatically expire at the end of the lending period – no returns necessary and you’ll never have to worry about overdue fines.",
+          "url": "https://www.tularecountylibrary.org/digital-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Valley Cat",
+      "details": "View your account and digital card and search the catalog.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/digital-library",
+      "date_read": "2027-01-01",
+      "quote": "The Valley Cat app enables you to see your account information, access a digital copy of your library card, search our catalogue."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ChiltonLibrary",
+      "details": "Look up vehicle service and repair information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "ChiltonLibrary provides access to repair, maintenance and service information on the most popular cars, trucks, vans and SUVs on the road today, as well as, many new vehicles."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Academic OneFile",
+      "details": "Search scholarly journals.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Easily search over 17,000 publications from scholarly journals and other authoritative sources covering biology, chemistry, criminal justice, economics, environmental sciences, history, marketing, political sciences, and psychology. Access articles from Nature, the Economist, the New York Times, and thousands of podcasts and transcripts from NPR and CNN as well as videos from BBC Worldwide Learning."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Books and Authors",
+      "details": "Find fiction and nonfiction.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Gale Books and Authors makes exploration of genre fiction and essential non-fiction fun! By leveraging our entire award-winning What Do I Read Next? collection, patrons and students alike can be sure that their next big read comes with a BIG recommendation."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Business: Insights",
+      "details": "Explore international business information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Business Insights: Global is a unique source for international business intelligence offering the most comprehensive and convenient way to find case studies, in-depth statistical data coupled with deep research, and the ability to compare global economies, countries and industries."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Business: Entrepreneurship",
+      "details": "Research starting and managing a business.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Search Gale Business: Entrepreneurship to learn how to plan, fund, start or manage your small business. Resources include; sample business plans, how to guides, articles, and websites."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale General OneFile",
+      "details": "Search magazines and serials.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Gale General OneFile provides access to an unprecedented number of general reference magazines and key serials in a single resource. This database is useful to users conducting general reference queries, business searches, and current event research."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Health and Wellness",
+      "details": "Search medical journals and health references.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Gale Health and Wellness offers access to thousands of full-text medical journals, magazines, reference works, multimedia, and more. Perfect for researchers at all levels, this comprehensive consumer health resource provides authoritative information on the full range of health-related issues, from current disease and disorder information to in-depth coverage of alternative medical practices, and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Biography",
+      "details": "Research biographical information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Gale In Context: Biography offers authoritative reference content alongside magazine and journal articles, primary sources, videos, audio podcasts, and images. Covering a vast array of people from historically significant figures to present-day newsmakers, it’s continuously updated to ensure researchers have access to the very latest information."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Elementary",
+      "details": "Find age-appropriate digital sources for elementary students.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Gale In Context: Elementary delivers trusted, age-appropriate digital content. Through newspaper and magazine articles, videos, images, and graphics, elementary students can learn about everything from animals and outer space to famous artists and favorite athletes. The database is visual and intuitive, and rewards students’ efforts by developing comprehension and research skills to prepare them for middle school—and a lifetime of learning."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Environmental Studies",
+      "details": "Explore environmental issues.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Gale In Context: Environmental Studies focuses on the physical and social aspects of environmental issues. Topic, organization, state and province portals form research centers around issues covering earth systems, global change, land and water use, populations, legislation, and more. Portal overviews provide essential information, supplemented by academic journals, news, case studies, conferences, statistics, and rich multimedia."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Global Issues",
+      "details": "Compare international perspectives.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Gale In Context: Global Issues offers international viewpoints on a broad spectrum of global issues, topics, and current events. Featured are hundreds of continuously updated issue and country portals that bring together a variety of specially selected, relevant sources for analysis of these issues. Rich multimedia - including podcasts, video, and interactive graphs - enhance each portal."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: High School",
+      "details": "Find reference material for high school.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Gale In Context: High School is an engaging online experience for those seeking contextual information on a wide array of subjects. The solution merges Gale's authoritative and continuously updated reference content with full-text magazines, academic journals, news articles, primary source documents, images, videos, audio files and links to vetted websites organized into a user-friendly portal experience."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Middle School",
+      "details": "Research with middle school resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Gale In Context: Middle School combines the best of Gale's reference content with age-appropriate videos, newspapers, magazines, primary sources, and much more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Opposing Viewpoints",
+      "details": "Compare views on political and social issues.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Having a clear, compelling point of view on today’s most debated political and social issues requires finding the most credible facts and insights. Gale In Context: Opposing Viewpoints simplifies your search by bringing together thousands of resources to provide authoritative articles, research reports, videos, and statistics. This database steers you away from unreliable content that online browsers sometimes serve up and helps you draw your own conclusions about global warming, the minimum wage, and hundreds of other debated topics."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Science",
+      "details": "Explore science topics.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Gale In Context: Science is an engaging online experience for those seeking contextual information on hundreds of today's most significant science topics. The solution merges Gale's authoritative and continuously updated reference content with full-text magazines, academic journals, news articles, experiments, images, videos, audio files and links to vetted websites organized into a user-friendly portal experience."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: U.S. History",
+      "details": "Research US history.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Gale In Context: U.S. History is an engaging online experience for those seeking contextual information on hundreds of the most significant people, events and topics in U.S. History."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: World History",
+      "details": "Research world history.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Gale In Context: World History is an engaging online experience for those seeking contextual information on hundreds of the most significant people, events and topics in World History."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Legal Forms",
+      "details": "Create legal documents.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Take the law into your own hands and create accurate, reliable legal documents with no hassle with Gale LegalForms. It offers California specific “attorney forms” – officially approved forms actually used by law firms. Many of the forms and documents are available in Word and Adobe format so you just need to simply “fill in the blanks.”"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Literature Research Center",
+      "details": "Research literature and authors.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "When it comes to literature topics and literary research, finding the most diverse, evidence-based perspectives on any given author is important. Gale Literature Resource Center provides exactly that. In addition to critical analysis, primary sources, and detailed work overviews, this database brings together in-depth biographical, bibliographical, and contextual information. There are more than 165,000 complete entries from popular literature series, including two award-winning series, Gale Literature: Contemporary Authors and Gale Literature: Dictionary of Literary Biography."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Literature: LitFinder",
+      "details": "Access literary works.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Gale Literature: LitFinder provides access to literary works and authors throughout history and includes more than 130,000 full-text poems and 650,000+ poetry citations, as well as short stories, speeches, and plays."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Business",
+      "details": "Research business topics.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Gale OneFile: Business contains full-text coverage of all business disciplines, including accounting, economics, finance, marketing, management and strategy, and business theory and practice. Users will understand the activities of companies and industries worldwide through leading business and trade publications, which are updated daily. Complementing these titles is a selection of international, U.S., and regional news publications."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Diversity Studies",
+      "details": "Research diversity in the social sciences and history.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Gale OneFile: Diversity Studies prepares researchers for social science, history, and liberal arts coursework. This collection explores cultural differences, contributions, and influences in the global community."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Gardening and Horticulture",
+      "details": "Study gardening and horticulture.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Gale OneFile: Gardening and Horticulture focuses on the practical aspects and the scientific theory of horticulture studies. Gardening and Horticulture offers biotechnologists, farmers, hobbyists, and landscape architects access to important content relevant to their pursuits."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Gender Studies",
+      "details": "Research gender studies.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Gale OneFile: Gender Studies provides balanced coverage of this significant aspect of culture and society. This database includes topics related to gender studies, family and marital issues, and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Health and Medicine",
+      "details": "Research medicine and health.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Gale OneFile: Health and Medicine includes information created specifically for students, knowledgeable consumer health researchers, and health care professionals. This database is the perfect resource for up-to-date information on a complete range of healthcare topics."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Home Improvement",
+      "details": "Explore home improvement resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Gale OneFile: Home Improvement places the research of hobbyists and professionals on a solid foundation with articles from more than 200 home improvement-focused titles. Home Improvement covers topics such as architectural techniques, tool and material selection, zoning requirements, and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Informe Academico",
+      "details": "Search Spanish and Portuguese publications.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Meet the research needs of Spanish-speaking users with a wide range of full-text Spanish and Portuguese-language scholarly journals and magazines both from and about Latin America."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: LegalTrac",
+      "details": "Search legal publications.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Gale OneFile: LegalTrac provides indexing for law reviews, legal newspapers, specialty publications, Bar Association journals, and international legal journals. The American Association of Law Libraries endorses LegalTrac, and its special advisory committee selects, reviews, and enhances the content of this resource."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Gale OneFile: News",
+      "details": "Search full-text newspaper articles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "This innovative full-text newspaper resource allows users to search articles instantly by title, headline, date, author, newspaper section, or other fields. Gale OneFile: News provides access to major U.S. regional, national, and local newspapers as well as leading titles from around the world. News also includes thousands of images, radio, and TV broadcasts, and transcripts."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "details": "Read news with a library card.",
+      "limits": "Renewable 72-hour access.",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Access live news, investigations, opinion, photos and video by the journalists of The New York Times from more than 150 countries around the world with your library card. Logins provide access for 72 hours, and can be renewed after the 72 hours has expired."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Gale test preparation",
+      "details": "Prepare for standardized tests.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Prepare for upcoming standardized tests with Testing & Education Reference Center from Gale. This valuable resource includes full-length practice tests for GED, SAT, ACT, PSAT, GRE, LSAT, MCAT, TOEFL, U.S. citizenship, and more. It offers information on undergraduate and graduate programs and tuition and scholarship assistance, as well as resume, interviewing and networking advice."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "ProCitizen",
+      "details": "Prepare for the US citizenship test.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Prepare for the U.S. Citizenship Test."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Pronunciator",
+      "details": "Study over 80 languages.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Learn 80+ languages with instructions in your native language. Interactive learning. Join ProLive online weekly conversation sessions."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Gale Presents: Udemy",
+      "details": "Take on-demand video courses.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Gale Presents: Udemy is a collection of over 25,000 on-demand video courses spanning across 75 categories in business, technology, design, and more."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Tutor.com",
+      "details": "Get scheduled or on-demand tutoring.",
+      "limits": "1–10 p.m. Pacific daily except holidays.",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Tutors are available 1pm-10pm Pacific Time, seven days a week, excluding holidays. Patrons can access on-demand or scheduled tutoring in hundreds of subjects and test-prep areas, including AP subjects, algebra, writing, programming languages, world languages, and web design. Practice tests for the SAT and ACT are available for students pursuing higher education."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Tutor.com test preparation",
+      "details": "Access free practice tests for graduate and professional exams.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "quote": "Tutor.com is for adult learners, too! Patrons can also access job and career resources and free practice tests for the GRE, GMAT, LSAT, MCAT, and NCLEX."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting rooms",
+      "details": "Reserve a meeting room for free.",
+      "limits": "During open hours, up to one month in advance.",
+      "restrictions": "Nonprofit, educational, cultural or charitable organizations with attendance open beyond membership. Restrictions apply to event topics.",
+      "url": "https://www.tularecountylibrary.org/meeting-rooms",
+      "date_read": "2027-01-01",
+      "quote": "There is no fee to reserve a meeting room.",
+      "additional_sources": [
+        {
+          "quote": "Room reservations are limited to non-profit, educational, cultural or charitable organizations who will not restrict attendance to only members of their group.",
+          "url": "https://www.tularecountylibrary.org/meeting-rooms",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Meeting rooms cannot be used for events related to promotions, sales, religion, politics, or study rooms.",
+          "url": "https://www.tularecountylibrary.org/meeting-rooms",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Rooms are available only during open hours.",
+          "url": "https://www.tularecountylibrary.org/meeting-rooms",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Reservations may be made one month in advance.",
+          "url": "https://www.tularecountylibrary.org/meeting-rooms",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.tularecountylibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.tularecountylibrary.org/library-card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.tularecountylibrary.org/borrowing-info",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.tularecountylibrary.org/computer-services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.tularecountylibrary.org/interlibrary-loans",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.tularecountylibrary.org/digital-library",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.tularecountylibrary.org/research",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.tularecountylibrary.org/meeting-rooms",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
