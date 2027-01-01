@@ -1,0 +1,531 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free to Lake Villa Township residents with identity and address proof. Under 16 requires a parent or legal guardian signature.",
+      "url": "https://www.lvdl.org/services/get-a-card",
+      "date_read": "2027-01-01",
+      "quote": "Library cards are issued to residents of Lake Villa Township. There is no fee. What You Need Identification that shows who you are and where you live. Examples: A driver’s license State ID card Utility bill Voter registration card Banking check Property tax bill Library cards for people under the age of 16 require a parent or legal guardian’s signature."
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Borrow at most Illinois public libraries. Other Illinois library cardholders show ID to borrow here.",
+      "url": "https://www.lvdl.org/services/get-a-card",
+      "date_read": "2027-01-01",
+      "quote": "Your LVDL card allows you to borrow material from most public libraries in Illinois. If you have a library card from another library in Illinois, we will let you borrow our materials, but we will ask to see an ID."
+    },
+    "online_signup": {
+      "details": "Apply online for a number by email and a physical card mailed within two to three business days.",
+      "url": "https://www.lvdl.org/services/get-a-card",
+      "date_read": "2027-01-01",
+      "quote": "Don't have a library card? No problem! We can email you a library card number so you can access all of our digital collection and online resources. Just fill out the online application and we'll be in touch. A physical card will be mailed to you within 2-3 business days."
+    }
+  },
+  "perks": [
+    {
+      "type": "document_services",
+      "name": "Copying",
+      "details": "Use business center equipment.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lvdl.org/services",
+      "date_read": "2027-01-01",
+      "quote": "Our business center has all the equipment you need to copy, fax, scan and print."
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "details": "Use business center equipment.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lvdl.org/services",
+      "date_read": "2027-01-01",
+      "quote": "Our business center has all the equipment you need to copy, fax, scan and print."
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Use business center equipment.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lvdl.org/services",
+      "date_read": "2027-01-01",
+      "quote": "Our business center has all the equipment you need to copy, fax, scan and print."
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Use business center equipment.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lvdl.org/services",
+      "date_read": "2027-01-01",
+      "quote": "Our business center has all the equipment you need to copy, fax, scan and print."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Windows desktops in the building.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lvdl.org/services",
+      "date_read": "2027-01-01",
+      "quote": "Windows desktops and free wifi available in the building."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Free in-building Wi-Fi.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lvdl.org/services",
+      "date_read": "2027-01-01",
+      "quote": "Windows desktops and free wifi available in the building."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Test proctoring",
+      "details": "Free exam proctoring.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lvdl.org/services",
+      "date_read": "2027-01-01",
+      "quote": "Lake Villa District Library provides test proctoring, free of charge."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Voter registration",
+      "details": "Register to vote.",
+      "limits": "unknown",
+      "restrictions": "Lake County residents.",
+      "url": "https://www.lvdl.org/services",
+      "date_read": "2027-01-01",
+      "quote": "Lake Villa District Library provides Voter Registration to Lake County residents."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Digital books and audiobooks.",
+      "limits": "unknown",
+      "restrictions": "LVDL cardholders.",
+      "url": "https://www.lvdl.org/read-watch-listen",
+      "date_read": "2027-01-01",
+      "quote": "We have digital books, audiobooks, comics, music, magazines, movies, and TV shows available for LVDL cardholders.",
+      "additional_sources": [
+        {
+          "quote": "Libby/OverDrive Ebooks & Audiobooks",
+          "url": "https://www.lvdl.org/read-watch-listen",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "details": "Digital books and audiobooks.",
+      "limits": "unknown",
+      "restrictions": "LVDL cardholders.",
+      "url": "https://www.lvdl.org/read-watch-listen",
+      "date_read": "2027-01-01",
+      "quote": "We have digital books, audiobooks, comics, music, magazines, movies, and TV shows available for LVDL cardholders.",
+      "additional_sources": [
+        {
+          "quote": "Hoopla - ebooks Ebooks & Audiobooks",
+          "url": "https://www.lvdl.org/read-watch-listen",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby magazines",
+      "details": "Digital magazines.",
+      "limits": "unknown",
+      "restrictions": "LVDL cardholders.",
+      "url": "https://www.lvdl.org/read-watch-listen",
+      "date_read": "2027-01-01",
+      "quote": "We have digital books, audiobooks, comics, music, magazines, movies, and TV shows available for LVDL cardholders.",
+      "additional_sources": [
+        {
+          "quote": "Libby, by OverDrive Magazines",
+          "url": "https://www.lvdl.org/read-watch-listen",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Flipster",
+      "details": "Digital magazines.",
+      "limits": "unknown",
+      "restrictions": "LVDL cardholders.",
+      "url": "https://www.lvdl.org/read-watch-listen",
+      "date_read": "2027-01-01",
+      "quote": "We have digital books, audiobooks, comics, music, magazines, movies, and TV shows available for LVDL cardholders.",
+      "additional_sources": [
+        {
+          "quote": "Flipster Magazines",
+          "url": "https://www.lvdl.org/read-watch-listen",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "details": "Movies and television.",
+      "limits": "unknown",
+      "restrictions": "LVDL cardholders.",
+      "url": "https://www.lvdl.org/read-watch-listen",
+      "date_read": "2027-01-01",
+      "quote": "We have digital books, audiobooks, comics, music, magazines, movies, and TV shows available for LVDL cardholders.",
+      "additional_sources": [
+        {
+          "quote": "Kanopy Movies & Television",
+          "url": "https://www.lvdl.org/read-watch-listen",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla movies",
+      "details": "Movies and television.",
+      "limits": "unknown",
+      "restrictions": "LVDL cardholders.",
+      "url": "https://www.lvdl.org/read-watch-listen",
+      "date_read": "2027-01-01",
+      "quote": "We have digital books, audiobooks, comics, music, magazines, movies, and TV shows available for LVDL cardholders.",
+      "additional_sources": [
+        {
+          "quote": "Hoopla - movies Movies & Television",
+          "url": "https://www.lvdl.org/read-watch-listen",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla music",
+      "details": "Digital music.",
+      "limits": "unknown",
+      "restrictions": "LVDL cardholders.",
+      "url": "https://www.lvdl.org/read-watch-listen",
+      "date_read": "2027-01-01",
+      "quote": "We have digital books, audiobooks, comics, music, magazines, movies, and TV shows available for LVDL cardholders.",
+      "additional_sources": [
+        {
+          "quote": "Hoopla - music Music",
+          "url": "https://www.lvdl.org/read-watch-listen",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Freegal Music",
+      "details": "Digital music.",
+      "limits": "unknown",
+      "restrictions": "LVDL cardholders.",
+      "url": "https://www.lvdl.org/read-watch-listen",
+      "date_read": "2027-01-01",
+      "quote": "We have digital books, audiobooks, comics, music, magazines, movies, and TV shows available for LVDL cardholders.",
+      "additional_sources": [
+        {
+          "quote": "Freegal Music",
+          "url": "https://www.lvdl.org/read-watch-listen",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fresh Fiction",
+      "details": "Automatic holds for new books by popular authors.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lvdl.org/read-watch-listen",
+      "date_read": "2027-01-01",
+      "quote": "With LVDL’s Fresh Fiction program, we automatically place new books by popular authors on hold for you."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Book Club in a Bag",
+      "details": "Request multiple copies of one book.",
+      "limits": "Up to ten copies.",
+      "restrictions": "LVDL cardholders.",
+      "url": "https://www.lvdl.org/read-watch-listen",
+      "date_read": "2027-01-01",
+      "quote": "LVDL cardholders can request up to 10 copies of a book with Book Club in a Bag."
+    },
+    {
+      "type": "other",
+      "name": "Personal reading list",
+      "details": "Receive personalized book recommendations.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lvdl.org/read-watch-listen",
+      "date_read": "2027-01-01",
+      "quote": "Tell us what you like to read, and we'll give you a list of books we personally recommend."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Chicago Tribune",
+      "details": "Digital edition and online archives.",
+      "limits": "72 hours with Tribune account or 24 hours anonymously.",
+      "restrictions": "unknown",
+      "url": "https://www.lvdl.org/resources",
+      "date_read": "2027-01-01",
+      "quote": "Full, unlimited access to the Chicago Tribune website. Access the E-edition of today's newspaper and web articles dating back to the 2000s. Sign-in with a Chicago Tribune account for 72 hours of unlimited access across devices or choose to browse anonymously for 24 hours of access.",
+      "additional_sources": [
+        {
+          "quote": "Chicago Tribune",
+          "url": "https://www.lvdl.org/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Explore More Illinois",
+      "details": "Discounts at museums, zoos and other attractions.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lvdl.org/resources",
+      "date_read": "2027-01-01",
+      "quote": "Explore More Illinois A cultural pass program that provides discounts at museums, historical societies, zoos, arts centers, recreational facilities, and more around the state. Locations added often."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Legal Forms",
+      "details": "Customizable legal forms and state law summaries.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lvdl.org/resources",
+      "date_read": "2027-01-01",
+      "quote": "Access a comprehensive collection of customizable legal forms, including bill of sale, contracts, divorce, employment, landlord-tenant, real estate, taxes, name change, power of attorney, last will and testament, and living wills. Includes Spanish-language forms, legal definitions, Q&A with attorneys, and summaries of state laws to guide you through legal processes with confidence.",
+      "additional_sources": [
+        {
+          "quote": "Gale Legal Forms",
+          "url": "https://www.lvdl.org/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Notary",
+      "details": "Free notarization.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lvdl.org/resources",
+      "date_read": "2027-01-01",
+      "quote": "Did you know? The library provides free notary services. Check out the services page for more details."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Got Resume Builder",
+      "details": "Export, email or share a resume.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lvdl.org/resources",
+      "date_read": "2027-01-01",
+      "quote": "Download your resume in PDF, Word, or HTML. Send your resume by email or share online.",
+      "additional_sources": [
+        {
+          "quote": "Got Resume Builder Customizable resume templates, with a step by step resume writing guide Manage multiple resumes to tailor each one to a specific job",
+          "url": "https://www.lvdl.org/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum Adventure Pass",
+      "details": "Free or reduced admission to Chicago-area museums and zoos. Pick up at reference desks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lvdl.org/resources",
+      "date_read": "2027-01-01",
+      "quote": "Museum Adventure Pass Free or discounted admission to Chicagoland museums, zoos, and cultural institutions. Available for checkout at the Adult and youth Reference Desks."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newspapers.com",
+      "details": "Search full-page historical newspaper images.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lvdl.org/resources",
+      "date_read": "2027-01-01",
+      "quote": "Newspapers.com Library Edition Thousands of historical newspapers dating from the early 1700s into the early 2000s. The database contains full runs and portions of runs of well-known regional and state titles as well as small local newspapers from the United States and other countries. View full-page images with searchable full text."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Wall Street Journal",
+      "details": "Digital edition and over 15 years of archives.",
+      "limits": "Three days with unlimited renewals.",
+      "restrictions": "Account required.",
+      "url": "https://www.lvdl.org/resources",
+      "date_read": "2027-01-01",
+      "quote": "Wall Street Journal Full, unlimited access to The Wall Street Journal website. Access the E-edition of today's newspaper and over 15 years of archives. Create an account or sign-in with an existing one and get full access for 3 days. Can be renewed an unlimited number of times."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary Loan",
+      "details": "Books and journal articles from US libraries and audiovisual items from Illinois libraries.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lvdl.org/resources",
+      "date_read": "2027-01-01",
+      "quote": "Let us help you find items we don't have at LVDL. Get books and journal articles from other US libraries and AV material from other Illinois libraries. Not at the library? Request materials here.",
+      "additional_sources": [
+        {
+          "quote": "WorldCat [Only Available In The Library]",
+          "url": "https://www.lvdl.org/resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Social Story",
+      "details": "Preview the library before visiting.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lvdl.org/accessibility",
+      "date_read": "2027-01-01",
+      "quote": "Read our Social Story to get an idea of what the library is like inside and what you can expect to see and do when you visit."
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Accessible computers",
+      "details": "Accessibility tools on public computers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lvdl.org/accessibility",
+      "date_read": "2027-01-01",
+      "quote": "Public computers - All public computers have accessibility features and tools."
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Listen Everywhere",
+      "details": "Request an assistive listening receiver in the main level program room.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lvdl.org/accessibility",
+      "date_read": "2027-01-01",
+      "quote": "Listen Everywhere Technology - Available in the main level program room. Assistive listening receivers are available upon request."
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Curbside pickup",
+      "details": "Call after parking in a curbside space for delivery to the car.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lvdl.org/accessibility",
+      "date_read": "2027-01-01",
+      "quote": "Curbside Pickup - Park in a curbside spot, give us a call and we'll bring your items to you."
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Talking Book and Braille Service",
+      "details": "Audio and braille by mail or download.",
+      "limits": "unknown",
+      "restrictions": "Illinois residents unable to read standard print due to temporary or permanent visual or physical disability.",
+      "url": "https://www.lvdl.org/accessibility",
+      "date_read": "2027-01-01",
+      "quote": "Talking Book and Braille Service (TBBS) - Provides audio and braille library service via mail or digital download to any Illinois resident who is unable to read standard print material due to a permanent or temporary visual or physical disability. Learn more about Talking Book and Braille Service."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study rooms",
+      "details": "Ten rooms for four to five people each.",
+      "limits": "Up to eight hours daily.",
+      "restrictions": "LVDL cardholders may reserve one day ahead. Others reserve in person.",
+      "url": "https://www.lvdl.org/services/reserve-a-room",
+      "date_read": "2027-01-01",
+      "quote": "LVDL has ten study rooms that can each accommodate 4 to 5 people. Study Room reservations can be made for up to 8 hours per day. Study Rooms are available on a first-come, first-served basis. LVDL cardholders can reserve a study room one day in advance. Non-LVDL cardholders must reserve a study room in person at the reference desks. Each study room is equipped with WIFI, table & chairs. Some study rooms are equipped with 48\" monitors with HDMI and USB-C connectors."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting and conference rooms",
+      "details": "Reserve rooms for up to 36 people six months ahead.",
+      "limits": "One to eight hours per reservation. Six bookings and 16 hours monthly.",
+      "restrictions": "LVDL cardholders. No social gatherings, private parties or sales meetings.",
+      "url": "https://www.lvdl.org/services/reserve-a-room",
+      "date_read": "2027-01-01",
+      "quote": "LVDL cardholders have access to the following meeting rooms: AS Conference Room can accommodate up to 12 people. AS Meeting Room can accommodate up to 36 people. YS Conference Room can accommodate up to 8 people. YS Meeting Room can accommodate up to 36 people. Reservations can be made up to six months in advance. Meeting Room reservations can be made in 1- 8-hour blocks, up to 6 reservations per month with a 16-hour per month maximum. Each room is equipped with WIFI, projection equipment, table & chairs.",
+      "additional_sources": [
+        {
+          "quote": "Please note, social gatherings, private parties and meetings involving sales, regardless of purpose, are prohibited. For more information, see LVDL’s Meeting Room Policy.",
+          "url": "https://www.lvdl.org/services/reserve-a-room",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Program rooms",
+      "details": "Reserve space for up to 156 people three months ahead.",
+      "limits": "One to eight hours per booking. Two bookings and eight hours monthly.",
+      "restrictions": "LVDL cardholders. No social gatherings, private parties or sales meetings.",
+      "url": "https://www.lvdl.org/services/reserve-a-room",
+      "date_read": "2027-01-01",
+      "quote": "LVDL cardholders looking for large-capacity meeting space have access to the program rooms: AS Program Room A can accommodate up to 66 people. AS Program Room B can accommodate up to 91 people. AS Program Room A/B can accommodate up to 156 people. Reservations can be made up to three months in advance. Program Room reservations can be made in 1-8-hour blocks, up to 2 reservations per month with an 8-hour per month maximum. Each room is equipped with WIFI, projection equipment, table & chairs, and a kitchenette with a sink, microwave, and refrigerator. Please note, social gatherings, private parties and meetings involving sales, regardless of purpose, are prohibited. For more information, see LVDL’s Meeting Room Policy."
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Home delivery",
+      "details": "Free delivery of books, music and movies with personal or staff selection.",
+      "limits": "unknown",
+      "restrictions": "LVDL cardholders living within the district.",
+      "url": "https://www.lvdl.org/services/home-delivery",
+      "date_read": "2027-01-01",
+      "quote": "Lake Villa District Library offers free home delivery of books, music, and movies to LVDL cardholders who reside within the library’s district boundaries. While this service may be especially helpful for those with temporary or permanent disabilities, limited mobility, transportation challenges, or care-giving responsibilities, it is available to all LVDL cardholders who reside within the library district’s boundaries. Choose the option that works for you: Self-Managed: Take control of your library experience. Select your own materials, manage your account, and receive deliveries to your doorstep. Library-Managed: Let us take the lead. A library staff member will manage your account and select materials on your behalf to be delivered by appointment."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.lvdl.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.lvdl.org/services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.lvdl.org/read-watch-listen",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.lvdl.org/resources",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.lvdl.org/accessibility",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.lvdl.org/services/reserve-a-room",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.lvdl.org/services/get-a-card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.lvdl.org/services/home-delivery",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}

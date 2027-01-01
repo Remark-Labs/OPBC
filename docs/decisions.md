@@ -3867,6 +3867,33 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - IL0268. The fee table alone does not establish a service sentence for printing or faxing. The school district child exemption is distinct from family card pricing.
 - IL0269. The city page identifies the library site. The ebook page names Palace but does not identify the second platform in its text.
 
+## Worker 2, 2027-01-01, twenty-third batch
+
+- IL0270. The homepage lists computers and Wi-Fi without a service sentence. Recorded staff help finding materials. RAILS membership alone does not establish loan terms.
+- IL0271. The Village of Ladd lists the library as an event location and links only to a social profile in its business directory. Independent searches found no public library website.
+- IL0273. The equipment page specifies a three-week circulation period for ages 12 and older. The borrowing page separately confirms holds and excludes renewals.
+- IL0274. The delivery service is provided every other Saturday. Recorded the delivery, excluding scheduled group activities. The room policy link goes to an attachment, so only the Services page supports booking terms.
+- IL0275. The $85 nonresident price has no stated period. The 1,000 Books benefit is self-paced with prizes for each 100 books.
+- IL0276. Reciprocal users may borrow available things in person. Only local cardholders may reserve them. Student cards exclude items requiring a waiver.
+- IL0277. The A–Z resource list gives names only. Kept separately documented services and the three-month online applicant access.
+- IL0278. The detailed delivery page confirms free delivery for all district-resident cardholders, regardless of disability.
+- IL0279. The Learning page advertises children’s cards and leveled books without specifying eligibility by residency.
+- IL0280. The nonresident fee has no stated period. Excluded shared sign-in information and unsupported title lists from evidence.
+- IL0281. Used service sentences from department pages. The price list and service headings alone do not establish fax or delivery terms.
+- IL0282. Community Roots had no offer text. The expanded home delivery eligibility is temporary during renovation.
+- IL0287 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Lena Community District Library](https://lena-library.org/). The homepage returned HTTP 403 after a permitted robots check. Stopped without accessing any other pages.
+- IL0283. LaSalle permits Library of Things borrowing with qualifying cards from any library from age 14. Hotspots are limited to LaSalle patrons 18 and older with established borrowing. The hotspot sentence trails off, so no additional conditions inferred.
+- IL0284 and IL0295. The combined robots rules deny access at the root. No content requested.
+- IL0285. The Lebanon site lists a different street number from the directory, with matching phone and city. Kept only the services described on its homepage.
+- IL0286. Lemont’s Library of Things page shows items without a lending sentence. The museum page names Explore More but leaves its separate weekly pass unnamed. The EBSCO Discovery description repeats.
+- IL0288. The history page explicitly describes continuing talking book service and interlibrary loans. Recorded no terms from the historical narrative.
+- IL0290. The specific Logan County condition appears on the card page. The partner links alone do not establish benefits.
+- IL0292. Lisle’s ILL page describes free service, then specifies potential out-of-state charges and a per-page article fee. Preserved those exceptions.
+- IL0293. The Services page permits two renewals and the circulation policy permits one. Count left unknown. Both support two-week ordinary loans. The library does not participate in SHARE.
+- IL0294. The Links page confirms Libby and online renewals. The order request does not specify a source library. Excluded retired comfort dog service.
+- IL0296. PrairieCat lists two catalogs and no local library website. Independent searches found directories with matching contact details but no separate site.
+- IL0297. Projectors are restricted to Lovington cardholders. The site does not specify whether they can be taken home. Policy documents were excluded.
+
 ## 2027-01-01 · Worker 1 · Thirteenth batch
 
 - NY0112. The homebound announcement has a title only. The FAQ mentions ECHO in a question but only the services page identifies current passes. Kept the four-day term for the two passes named in both places. Used the current system guide for digital services and omitted the older RBDigital reference.

@@ -1,0 +1,970 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Apply with photo ID and proof of residence. Under 18 must bring a parent or guardian cardholder to sign. Address verified every three years.",
+      "url": "https://www.lemontlibrary.org/services/get-library-card",
+      "date_read": "2027-01-01",
+      "quote": "You may obtain a library card by completing an application, showing a valid photo ID and showing proof of current residency. (a current driver's license, utility bill or bank statement will fulfill this requirement) If you are over 18 years old and do not fulfill the above requirements, you may purchase a non-resident card if you do not pay taxes to any other library and the Lemont Public Library is the geographically closest library to you. If you are under 18 years old, to get a library card you must be accompanied by a parent or guardian who has a library card and signs the application for you. Library cards must be verified for current address every three years."
+    },
+    "non_residents": {
+      "details": "Applicants over 18 who do not pay taxes to another library may buy a card when Lemont is the closest library.",
+      "url": "https://www.lemontlibrary.org/services/get-library-card",
+      "date_read": "2027-01-01",
+      "quote": "If you are over 18 years old and do not fulfill the above requirements, you may purchase a non-resident card if you do not pay taxes to any other library and the Lemont Public Library is the geographically closest library to you."
+    },
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Temporary card",
+      "details": "Request materials before visiting to receive a physical card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/services/get-library-card",
+      "date_read": "2027-01-01",
+      "quote": "Temporary Library Card - You may register for a temporary library card prior to visiting the library to get your actual card. This will allow you to request materials in the mean time."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Chicago-area attraction passes",
+      "details": "Admission or discounts at participating destinations. Pick up at information or children’s services.",
+      "limits": "One pass weekly.",
+      "restrictions": "Library card.",
+      "url": "https://www.lemontlibrary.org/museums",
+      "date_read": "2027-01-01",
+      "quote": "Use your library card to receive admission or a special discount at participating Chicago area cultural destinations! Learn more below! You can check out one pass per week, please visit the info desk or children's service desk to start your adventure!"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Explore More Illinois",
+      "details": "Online access to free and discounted cultural tickets.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/museums",
+      "date_read": "2027-01-01",
+      "quote": "Explore More Illinois is a free service provided by your library that provides instant online access to free and discounted tickets to museums, science centers, sporting events, zoos, park districts, theatres, and other fun and local cultural venues."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Free ebooks and audiobooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Libby is the newer library reading app by OverDrive, loved by millions of readers worldwide! Borrow ebooks, audiobooks, magazines, and more from your local library for free!"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "details": "Free digital magazines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Libby is the newer library reading app by OverDrive, loved by millions of readers worldwide! Borrow ebooks, audiobooks, magazines, and more from your local library for free!"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "details": "Ebooks, comics, manga and audiobooks. Free without ads or late fees.",
+      "limits": "unknown",
+      "restrictions": "Library card.",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Use Hoopla to access more than 1.5million audiobooks, eBooks, comics and manga, music, movies, TV, and more with BingePass. Read, listen, and watch 24/7 without ads or late fees, free with your library card!"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "details": "Music, movies and TV. Free without ads or late fees.",
+      "limits": "unknown",
+      "restrictions": "Library card.",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Use Hoopla to access more than 1.5million audiobooks, eBooks, comics and manga, music, movies, TV, and more with BingePass. Read, listen, and watch 24/7 without ads or late fees, free with your library card!"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business Source Elite",
+      "details": "Business research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Business Source Elite encompasses a selection of business disciplines, offering access to 492 active full-text journals, along with abstracted and indexed journals."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business Source Premier",
+      "details": "Business research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Business Source Premier is the third largest database in the Business Source family. It offers access to 1,018 active full-text journals with a journal retail value of $649,775.19. It is a popular resource found in many business research settings worldwide."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Job & Career Accelerator",
+      "details": "Career exploration and job search.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Learning Express Library Job & Career Accelerator gives job seekers the tools they need to explore careers, find open positions, apply for jobs and get hired."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Professional Development Collection",
+      "details": "Full-text professional development research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Professional Development Collection is a highly specialized database of full-text electronic information especially for educators, professional librarians and education researchers."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Regional Business News",
+      "details": "US and Canadian business publications.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Regional Business News provides full-text regional business publications for the United States and Canadian provinces. Users can search newspapers, magazines and other resources from trusted news sources."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Small Business Source",
+      "details": "Small business reference books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Small Business Source offers exclusive full text for many top consumer small business reference books, as well as tools to understand and address a wide variety of small business topics. The database includes business videos, case studies, help and advice, a start-up kit and tips for writing business plans."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Vocational Search & Career Collection",
+      "details": "Trade and industry periodicals.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Vocational Search & Career Collection provides full-text coverage for trade and industry-related periodicals for high schools, community colleges, trade institutions and the general public."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Auto Repair Source",
+      "details": "Vehicle repair information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Auto Repair Source provides library users with the most accurate, authoritative and up-to-date “do-it-yourself” service and repair information for thousands of domestic and imported cars, SUVs, vans and light trucks."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Health Complete",
+      "details": "Health and wellness information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Consumer Health Complete is designed to help users gain an overall understanding of key topics across the health and wellness spectrum — from mainstream medicine to complementary, holistic and integrated medicine."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "FinancialFit Multilingual",
+      "details": "Personal finance lessons.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "FinancialFit Multilingual offers short, easy-to-understand personal finance lessons, videos and interactive tools that help learners of all backgrounds build financial literacy, make informed money decisions and work toward long-term financial goals."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Home Improvement Source",
+      "details": "Home improvement instructions.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Home Improvement Source provides detailed, user-friendly “how-to” information covering a variety of do-it-yourself home improvement and repair projects."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "details": "Courses in more than 70 languages.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Mango Languages provides courses on over 70 languages, including Arabic, Portuguese, French, German, Italian, Japanese, and English. Its courses include sections on both listening and reading."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Small Engine Repair Source",
+      "details": "Small engine repair guides.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Small Engine Repair Source provides detailed, user-friendly repair guides for all manner of small engines, from motorcycles and ATVs to generators and outdoor power equipment."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eBook Business Collection",
+      "details": "Business ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "eBook Business Collection contains thousands of e-books dedicated to the study of business."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eBook Collection",
+      "details": "Academic ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "eBook Collection includes thousands of e-books covering a large selection of academic subjects and features e-books from leading publishers and university presses."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eBook High School Collection",
+      "details": "Literature and historical documents.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "eBook High School Collection includes a selection of classic literary works, important historical documents and general reference materials."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eBook K-8 Collection",
+      "details": "Ebooks for elementary and middle school.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "eBook K-8 Collection contains more than 15,000* e-books chosen to support a quality learning experience for K-8 students across all subject areas taught in elementary and middle schools."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eBook Public Library Collection",
+      "details": "Ebooks for adult and juvenile readers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "eBook Public Library Collection features titles for both adults and juveniles, as well as best-selling and recommended titles from leading publishers."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Cricket Media Collection",
+      "details": "Digital short fiction and nonfiction.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Cricket Media Collection offers digital access to award-winning, short-form fiction and nonfiction titles. This unique e-book collection explores a wide range of subjects to help young readers explore and expand their worlds."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Diversity & Ethnic Studies",
+      "details": "Diversity and ethnic studies ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "eBook Subscription Diversity & Ethnic Studies includes thousands of high-quality e-books assessed by EBSCO Collection Development Librarians on the topic of diversity, equity, and inclusion."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Schools 6–8 Collection",
+      "details": "Middle school ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "eBook Subscription Schools : 6-8 Collection offers unlimited user access to thousands of juvenile fiction and non-fiction e-books. These e-books support a quality learning experience for students in grades 6-8, across a wide range of academic subjects."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Schools K–5 Collection",
+      "details": "Elementary school ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "eBook Subscription Schools : K-5 Collection offers unlimited user access to thousands of juvenile fiction and non-fiction e-books. These e-books support a quality learning experience for K-5 students across a wide range of academic subjects."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "History Reference Source eBook Subscription",
+      "details": "History ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "History Reference Source eBook Subscription includes everything from introductory texts for undergraduate coursework to more complex and detailed works for advanced scholars."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "details": "Reading recommendations.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Novelist Plus is a database of books centered around finding new reads. It breaks books down into appeal terms which allow you to search for other books that incorporate similar elements and has built-in read-a-like recommendations for many titles and authors. It also has regularly made recommendation lists."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList K-8",
+      "details": "Reading recommendations for children and teens.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Novelist K-8 is Novelist Plus, but geared toward kids and teens."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "details": "Genealogy resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Ancestry Library Edition brings the world’s most popular consumer online genealogy resource to your library. It’s an unprecedented online collection of individuals from North America, the United Kingdom, Europe, Australia, and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "HeritageQuest Online",
+      "details": "Primary sources and family history.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "HeritageQuest Online resources is a comprehensive treasure —rich in unique primary sources, local and family histories, convenient research guides, interactive census maps, and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Lemont Public Library District Online Archives",
+      "details": "Local history.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Lemont Public Library District Online Archives is a resource which makes priceless Lemont history available from your home. The online archive includes oral history interviews of Lemont residents, scanned newspapers, and even home video footage of our town."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Academic Search Elite",
+      "details": "Academic literature.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Academic Search Elite encompasses a selection of academic disciplines, offering access to 1,359 active full-text journals, along with abstracted and indexed journals."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "AGRICOLA",
+      "details": "Agricultural citations.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "AGRICOLA provides millions of citations relating to the field of agriculture. Citations are comprised of journal articles, book chapters, theses, patents, software, audiovisual materials and technical reports to support agricultural research."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "EBSCO Discovery Service",
+      "details": "Research search tool.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "EBSCO Discovery Service is an all-inclusive search solution that makes in-depth research easy."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ERIC",
+      "details": "Education research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "ERIC (Education Resources Information Center) is an authoritative database of indexed and full-text education literature and resources. Sponsored by the Institute of Education Sciences of the U.S. Department of Education, it is an essential tool for education researchers of all kinds."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ethnic Diversity Source",
+      "details": "Research on ethnic groups.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Ethnic Diversity Source is a dedicated resource covering the culture, traditions, social treatment and lived experiences of different ethnic groups in America. It provides full text from a growing list of sources including peer-reviewed journals, magazines, newspapers, e-books, biographies and primary source documents."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Illinois Reliable Information Sources",
+      "details": "Statewide research resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Illinois Reliable Information Sources (IRIS) is a site where every Illinois resident can get free and easy access to valuable information and resources. Find thousands of journals, magazines, e-books, and online databases on various topics, from education and health to business and personal growth. You can search or browse databases alphabetically, by subject, or in a special collection just for K-12 students."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Legal Source",
+      "details": "Legal research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Legal Source stands as the flagship database for legal research with 1,076 active full-text law journals with a retail value of $133,615.82. Legal Source is the definitive resource for keeping up to date with current legal issues, studies, thoughts, and trends. It serves as an invaluable tool for attorneys, educators, business professionals, law librarians, students, paralegals, and all individuals engaged with the intricacies of the law."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "LGBTQ+ Source",
+      "details": "LGBTQ+ studies.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "LGBTQ+ Source is the definitive database for LGBTQ+ studies. It provides scholarly and popular LGBTQ+ publications in full text, plus historically important primary sources, including monographs, magazines, newspapers and videos. It also includes a specialized LGBTQ+ thesaurus containing thousands of terms."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Library & Information Science Source",
+      "details": "Library science research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Library & Information Science Source stands as the premier full-text database for studies in library and information science. Housing a collection of 322 active full-text journals, a substantial portion of which undergo peer review, this database encompasses a broad spectrum of related topics, such as librarianship, classification, information management, and the history of library studies."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "MasterFILE Complete",
+      "details": "Full-text periodicals.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "MasterFILE Complete offers the highest quality collection of popular full-text magazines, reference books, videos and other sources covering virtually every subject area."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "MasterFILE Premier",
+      "details": "Full-text magazines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "MasterFILE Premier provides a robust collection of full-text magazines, e-books and primary source documents. It also includes an extensive image collection."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Middle Search Plus",
+      "details": "Middle school research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Middle Search Plus is a full-text database providing popular middle school magazines, reference e-books, and thousands of primary source documents and videos. Subjects include history, current events, science and sports."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Primary Search",
+      "details": "Elementary school research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Primary Search is a full-text database of carefully curated content for elementary school libraries. It includes full text for the most popular children's magazines, e-books, and easy-to-read encyclopedic entries written specifically for kids."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Primary Search Reference eBook Collection",
+      "details": "Reference ebooks for young students.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "The Primary Search Reference eBook Collection is offered as a companion to Primary Search, containing reference books from top educational publishers and presses. This encompasses a broad range of general reference subject coverage for primary school students, with topics like social studies, history, language arts, geography, culture, math and science."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Public Records",
+      "details": "County, state and federal information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Public Records gathers information from Illinois Counties, State of Illinois, and Federal Government sources."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Religion & Philosophy Collection",
+      "details": "Religion and philosophy research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Religion & Philosophy Collection is an essential full-text database for theology and philosophy research. It includes hundreds of full-text journals and magazines covering many religious and philosophical topics, including world religions, religious history, political philosophy and philosophy of language."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Science Reference eBook Collection",
+      "details": "Science reference ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "The Science Reference eBook Collection is offered as a companion to Science Reference Source, containing reference books from top educational publishers and university presses. This encompasses a rich selection of titles covering science, technology, engineering and mathematics."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "TOPICsearch",
+      "details": "Current events and social issues.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Use TOPICsearch to explore current events, social, political and economic issues, scientific discoveries and other popular topics frequently discussed in the classroom."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Alt HealthWatch",
+      "details": "Alternative health research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Alt Healthwatch is a full-text alternative health research database focused on complementary, holistic and integrated approaches to health care and wellness. It offers the latest information about the evolving practice of holistic medicine and therapies."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Source Consumer Edition",
+      "details": "Consumer health information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Health Source: Consumer Edition is a rich collection of consumer health information and provides access to full-text consumer health magazines. It also includes searchable full text for current health pamphlets."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Source Nursing/Academic Edition",
+      "details": "Health research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Health Source: Nursing/Academic Edition is a trusted full-text database covering nursing and allied health topics, including pediatric nursing, critical care, mental health, nursing management, medical law and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Psychology & Behavioral Sciences Collection",
+      "details": "Behavioral sciences research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Psychology & Behavioral Sciences Collection is an essential full-text database for psychologists, counselors, researchers and students. It provides hundreds of full-text psychology journals, including many indexed in APA PsycInfo. It offers particularly strong coverage in child and adolescent psychology and counseling."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Biography Reference Bank",
+      "details": "Biographical profiles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Biography Reference Bank offers in-depth profiles from Current Biography and World Authors, the periodical coverage of Biography Index and specialist content of Junior Authors & Illustrators. It provides full-text articles, images and abstracts from today’s leading magazines and journals."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Biography Reference Source",
+      "details": "Full-text biographies.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Biography Reference Source provides thousands of unique and reliable full-text biographies, including the complete full text of Biography and Biography Today. In addition to keyword search, users can locate biographies by subject occupation, activity, nationality, gender, birthplace and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Biography Reference Ultimate",
+      "details": "Biographical research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Biography Reference Ultimate is a premier biography database offers an unparalleled collection of authoritative biographies and rich contextual information. It includes full-text reference books, in-depth magazine articles, and scholarly coverage of international figures, both past and present."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Funk & Wagnalls New World Encyclopedia",
+      "details": "Encyclopedia entries.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Funk & Wagnalls New World Encyclopedia provides over 25,000 encyclopedic entries covering a variety of subject areas, searchable by keyword and subject."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "History Reference Source",
+      "details": "History research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "History Reference Source is a research database containing full-text journals, magazines, reference books and thousands of primary source documents."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Literary Reference Plus",
+      "details": "Literary research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Literary Reference Plus is a full-text literary database providing a complete collection of reference works across all genres and time periods. It contains thousands of poems, short stories, classic novels, plot summaries, critical analysis essays, literary journals, reference books and author biographies, plus lesson plans and literary study guides."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Literary Reference eBook Collection",
+      "details": "Literature reference ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "The Literary Reference eBook Collection is offered as a companion to Literary Reference Source databases, containing reference books from top educational publishers and presses, as well as several classic fiction titles. This encompasses a broad range of literary-related subject coverage, with selections including literary criticism, study guides, and classics such as Emma, Dracula and Frankenstein."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Literary Reference Source",
+      "details": "Full-text literary research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Literary Reference Source is a rich full-text literary database covering all genres and time periods. It includes thousands of synopses, critical essays, book reviews, literary journals and author biographies, plus full-text classic novels, short stories and poems."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Literary Reference Ultimate",
+      "details": "English language arts research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Literary Reference Ultimate is the all-in-one database for English Language Arts. It includes an extensive full-text collection of popular literary magazines, journals, videos, e-books and literary works — including poems, short fiction and critical analyses — as well as resources for film studies, journalism and theater studies."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Points of View Reference Source",
+      "details": "Research contrasting views for persuasive writing.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Points of View Reference Source provides rich content that can help students assess and develop persuasive arguments and essays, better understand controversial issues and develop analytical thinking skills."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Points of View Reference Ultimate",
+      "details": "Political magazines and newspapers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Points of View Reference Ultimate contains political magazines, newspapers, news transcripts, blog posts, primary sources, reference books and educational videos. Points of View Ultimate supports in-depth research into global issues, helping users analyze controversial topics, develop critical thinking and improve digital literacy."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Read It!",
+      "details": "Reading support for students and adults.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Read It! is designed for middle and high school students and adults who have a basic foundation in English grammar and reading but need adapted reading material for a variety of subjects. It offers resources to help build background knowledge, conduct research and improve study skills."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Science Reference Center",
+      "details": "Search science resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Science Reference Center allows users to conduct keyword searches or browse topics by branch of science. Topics include biology, chemistry, earth and space science, environmental science, health and medicine, life science, mathematics, physics, science and society, science as inquiry, scientists, technology and wildlife."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Chicago Community Coverage",
+      "details": "Search Chicago-area news.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Chicago Community Coverage - Search Chicago Metro news sources. This extensive collection is available in the library and remotely with your library card on an easy-to-use mobile responsive interface. Includes easy citation tools, article sharing and email capability for your convenience."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Chicago Sun-Times Historical and Current Collection",
+      "details": "Chicago news and history.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Chicago Sun-Times Historical and Current Collection - Research Chicago history through the Chicago Sun-Times Historical and Current Collection with coverage from 1929 through current. Study trends, issues, events, advertisements, companies and more through historical and current full newspaper pages, full-text articles and content only published online. Available remotely 24/7 on any device."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Daily Southtown Collection",
+      "details": "News from 2004 onward.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Daily Southtown Collection – 2004-Current - Explore Chicago history through local news, events and people with the Daily Southtown Collection. Search current and archived issues with full-color newspaper pages, full-text articles and content only published online. Also available remotely 24/7 on any device."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Chicago Daily News Historical Archive",
+      "details": "Historical Chicago news.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Chicago Daily News Historical Archive - Research Chicago history through the Chicago Daily News Historical Archive Collection with coverage from 1875-1978. Primary source information to examine events, issues and daily life in the context of the historical period, featuring archived full newspaper pages. Available remotely 24/7 on any device."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Daily Herald Collection",
+      "details": "News from 1995 onward.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Daily Herald Collection – 1995-Current - Explore DuPage and Arlington Heights history through local news, events and people with the Daily Herald Collection. Search current and archived issues with full-color newspaper pages, full-text articles and content only published online. Also available remotely 24/7 on any device."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Naperville Sun Collection",
+      "details": "News from 1997 onward.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Naperville Sun Collection – 1997-Current - Explore Naperville history through local news, events and people with the Naperville Sun Collection. Search current and archived issues with full-color newspaper pages, full-text articles and content only published online. Also available remotely 24/7 on any device."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Doings",
+      "details": "Full-text local news.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "The Doings - Search full-text articles on local news, issues, events, people and more from current and archived issues of The Doings. Also available remotely 24/7 on any device."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Lemont Suburban Life",
+      "details": "Full-text local news.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Lemont Suburban Life - Search full-text articles on local news, issues, events, people and more from current and archived issues of Lemont Suburban Life. Also available remotely 24/7 on any device."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newspaper Source Plus",
+      "details": "News articles and broadcast transcripts.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Newspaper Source Plus provides a full-text digital collection of the world's major news content. It includes millions of articles from newspapers and newswires and offers television and radio transcripts and ongoing daily updates from popular news sources."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newswire",
+      "details": "Full-text news reports.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "quote": "Newswire is a full-text database that contains harvested news from the Associated Press. When a link to a news story is clicked, you are brought to the Detailed Record and HTML Full Text of the story."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Test proctoring",
+      "details": "Exam supervision by appointment.",
+      "limits": "Free for Lemont cardholders in good standing or $15 per exam otherwise. $5 to reschedule. Students cover printing and postage.",
+      "restrictions": "Bring a personal laptop with required software if a secure browser is needed.",
+      "url": "https://www.lemontlibrary.org/other-services-0",
+      "date_read": "2027-01-01",
+      "quote": "Test proctoring is available by appointment only. The time must be convenient for both the student and the librarian proctoring the test. Please call or email the Adult Services Department to schedule your test. There is no test fee for Lemont Public Library cardholders in good standing. Others will be charged a $15.00 fee per test. If the test is online and requires the use of a secure browser that is prescribed by the student's institution, the student must bring their own laptop and download the required software in order to take the test. The library will not download secure browser software onto the public computers. It is incumbent upon the student to determine in advance of scheduling the proctored test whether or not a secure browser is necessary. Any postage or printing charges will be the responsibility of the test taker. If you reschedule a test appointment, a $5.00 rescheduling fee will be assessed and must be paid prior to taking your test."
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Print in monochrome or color.",
+      "limits": "$0.20 per black and white page or $0.50 color. Card payments for jobs over $3.",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/printing-copying-scanning-faxing",
+      "date_read": "2027-01-01",
+      "quote": "Select Color or Black and White Printer (Color is $.50 per page, B/W is $.20 per page) and print.",
+      "additional_sources": [
+        {
+          "quote": "Pay at the kiosk. The kiosk takes change and small bills.",
+          "url": "https://www.lemontlibrary.org/printing-copying-scanning-faxing",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "(you can also pay with card if your print is over $3. If you need to pay by card, see the librarian at the Info Desk)",
+          "url": "https://www.lemontlibrary.org/printing-copying-scanning-faxing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Copying",
+      "details": "No library card needed.",
+      "limits": "$0.20 per black and white page or $0.50 color.",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/printing-copying-scanning-faxing",
+      "date_read": "2027-01-01",
+      "quote": "The library charges $.20 per page for black and white pages and $.50 for color pages for copying.",
+      "additional_sources": [
+        {
+          "quote": "You do not need a library card to use the copier.",
+          "url": "https://www.lemontlibrary.org/printing-copying-scanning-faxing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Free to USB or email without a library card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/printing-copying-scanning-faxing",
+      "date_read": "2027-01-01",
+      "quote": "The library has a scanning station that can scan to email or usb. Scanning to email or usb is free.",
+      "additional_sources": [
+        {
+          "quote": "You do not need a library card to use the scanning station.",
+          "url": "https://www.lemontlibrary.org/printing-copying-scanning-faxing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "details": "Fax without a library card.",
+      "limits": "$1 per page except listed toll-free numbers.",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/printing-copying-scanning-faxing",
+      "date_read": "2027-01-01",
+      "quote": "The library has a scanning station that can scan to fax. Faxing costs $1.00 per page unless faxing to a toll free number (800, 844, 855, 866, 877, & 888).",
+      "additional_sources": [
+        {
+          "quote": "You do not need a library card to fax.",
+          "url": "https://www.lemontlibrary.org/printing-copying-scanning-faxing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "3D printing",
+      "details": "Staff print designs in PLA and confirm pricing before printing.",
+      "limits": "STL format. Maximum 220 × 220 × 250 mm and seven hours.",
+      "restrictions": "unknown",
+      "url": "https://www.lemontlibrary.org/3d-printing",
+      "date_read": "2027-01-01",
+      "quote": "3d Printing is a fantastic way to bring your imagination to life! We will print your designs using our Bambu Labs P2S in a colorful selection of PLA filament.",
+      "additional_sources": [
+        {
+          "quote": "All submissions must be in .STL file formats (exported from Tinkercad or other modeling apps) Maximum dimensions are 220 x 220 x 250 mm. We will not resize models. Maximum print time: 7 hours",
+          "url": "https://www.lemontlibrary.org/3d-printing",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "After you submit a file, a staff member will review the request and contact you to confirm the price before printing.",
+          "url": "https://www.lemontlibrary.org/3d-printing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.lemontlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.lemontlibrary.org/services/get-library-card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.lemontlibrary.org/libraryofthings",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.lemontlibrary.org/museums",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.lemontlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.lemontlibrary.org/other-services-0",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.lemontlibrary.org/printing-copying-scanning-faxing",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.lemontlibrary.org/3d-printing",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
