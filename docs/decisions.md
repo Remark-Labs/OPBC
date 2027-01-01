@@ -1,5 +1,21 @@
 # Decisions
 
+## 2027-01-01 · Local access and partner evidence after batches 94 and 96
+
+- Butte and Imperial county court pages establish partner evidence only.
+  Butte's robots endpoint returned HTML. Imperial's returned 503 twice on
+  January 1, one initial day for the retry schedule. Preserve the 2024
+  Westlaw announcement as a dated pilot with current availability unknown.
+  Neither court page counts as reading the library's own website.
+- For Shasta, checked the [California Courts directory](https://selfhelp.courts.ca.gov/court-basics/law-libraries)
+  and the worker's 211 and retired county link findings. Searches by
+  exact name, street address and telephone number yielded no active
+  library service site. Retain the no_website finding.
+- During reconciliation, [Kentucky Libraries Unbound](https://kyunbound.overdrive.com/support/card)
+  confirmed Taylor County and [Maryland’s Digital Library](https://maryland.overdrive.com/support/card)
+  confirmed Anne Arundel County. Both local robots exclusions remain
+  open. Neither site was contacted for these additions.
+
 ## 2027-01-01 · Remaining South Carolina records
 
 - All 42 South Carolina systems now have records. Nine local reviews
