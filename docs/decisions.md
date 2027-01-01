@@ -3200,3 +3200,23 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - NY0106. Flag for coordinator review as partner-only. CEFLS names the library and provides its catalog, but the local profile has only contact information, hours and links to documents or social media. No local card terms confirmed.
 - NY0107. Flag for coordinator review as partner-only. Mooers links to CEFLS, but its local application page only had a heading and its policy was a file. I used the CEFLS membership page and system terms, leaving card fields unknown.
 - NY0110. The state directory path returned 404. The village homepage links to the current department and services pages. The free card statement does not define a residency rule. The instrument program does not specify loan or ownership terms.
+
+### Shard 3 · New Hampshire · Batch 18
+
+- NH0151 · Brentwood names Hoopla and states seven monthly loans. Its temporary COVID-19 bonus collection is not recorded as a current entitlement. The passes page confirms cardholder access, but the individual list is an embedded file. Recorded the general benefit only.
+- NH0153 · Bristol’s Borrow, Services and Research pages provided navigation only. Used the separate delivery page for homebound registration and borrowing rules. Retained museum admission terms and dates without assuming winter availability. Omitted uncited snowshoe lending terms.
+- NH0154 · Brookline redirects robots to a hosted file on cms2.revize.com. Its host rules allowed the target, which returned 404. Treated this as a missing robots file.
+- NH0175 · The library’s standing notice describes honor-system checkout and two ways to register. It gives no specific residency or fee rule. Did not treat the registration instructions as evidence of online sign-up.
+- NH0158 · Elkins states that the items immediately following its Library of Things introduction are free to borrow for one week. Saved the introduction with each named item and collapsed repeated identical listings.
+- NH0160 · Nichols links to several external services without stating borrowing or access terms. Retained its explicit in-library Ancestry statement. Card and loan policies are PDFs. The library being open to all does not establish free nonresident cards.
+- NH0161 · Silsby requests proof of employment from nonresident workers and separately lists a $35 annual nonresident fee. No employee fee waiver inferred.
+- NH0162 · Chesterfield’s digital resources page says Ancestry is limited to library computers and separately describes remote access after catalog authentication. Kept both quotations, confirmed on-site access, and left restrictions unknown.
+- NH0163 · The official town page lists services as links without access statements. The separate catalog disallows all paths. Kept the permitted town page as a read with no supported benefit.
+- NH0166 · Colebrook’s copying, fax and scan price line lacks clear service labels. Kept the original line as context without assigning a separate rate to any of the three.
+- NH0167 · Concord explicitly dates the end of its Hoopla subscription to June 30, 2026. Omitted Hoopla. The Borrowing, Services and Research landing pages returned navigation without service text.
+- NH0157 · The annual Observatory membership price was not identified as a patron fee. Excluded it, the June travel promotions, and a third-party 30-day trial.
+- NH0168 · Conway mentions a 2026 anniversary discount for Squam Lakes. Omitted this dated offer and the June-only promotions. Retained the regular seasonal Observatory pass with its dates.
+- NH0169 · Pope Memorial’s nonresident cards and its Fryeburg and Brownfield patrons are expressly excluded from the digital catalog. Kept those restrictions with Libby. The children’s device descriptions do not confirm take-home loans.
+- NH0170 · The first request timed out. The retry returned Cornish’s Stowell Free Library page. The LUV Coop collection is physical media, with no streaming claim.
+- NH0172 · Danville calculates its fee annually using a per capita rate, without publishing a dollar amount on the card page. Excluded its limited summer reimbursement program.
+- NH0154 · The two circulation pages disagree about magazine renewals and new DVD loan periods. Omitted the disputed terms. Excluded the temporarily unavailable Butterfly Place and weather station, and the aquarium rate marked 2026.

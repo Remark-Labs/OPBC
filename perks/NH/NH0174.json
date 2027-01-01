@@ -1,0 +1,340 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby / OverDrive",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Ebooks and audiobooks.",
+      "quote": "Access the library’s digital collection of eBooks, downloadable audiobooks, and magazines through OverDrive or Libby.",
+      "url": "https://gilmanlibrary.org/electronic-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby / OverDrive",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Magazines.",
+      "quote": "Access the library’s digital collection of eBooks, downloadable audiobooks, and magazines through OverDrive or Libby.",
+      "url": "https://gilmanlibrary.org/electronic-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry.com Library Edition",
+      "limits": "unknown",
+      "restrictions": "Library computers only.",
+      "details": "Explore family history research resources.",
+      "quote": "Explore family history research resources.",
+      "url": "https://gilmanlibrary.org/electronic-resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Ancestry.com Library Edition",
+          "url": "https://gilmanlibrary.org/electronic-resources",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Log in automatically from Gilman Library computers.",
+          "url": "https://gilmanlibrary.org/electronic-resources",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "This service is not available from your home computer.",
+          "url": "https://gilmanlibrary.org/electronic-resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "LibriVox",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Public domain recordings of public domain literature.",
+      "quote": "Public domain recordings of public domain literature.",
+      "url": "https://gilmanlibrary.org/electronic-resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "LibriVox",
+          "url": "https://gilmanlibrary.org/electronic-resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Project Gutenberg",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Download to your own device using PDFs, HTML, epub, Mobipocket and more.",
+      "quote": "Download to your own device using PDFs, HTML, epub, Mobipocket and more.",
+      "url": "https://gilmanlibrary.org/electronic-resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Project Gutenberg",
+          "url": "https://gilmanlibrary.org/electronic-resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "NoveList Plus is a readers’ advisory database from EBSCO.",
+      "quote": "NoveList Plus is a readers’ advisory database from EBSCO.",
+      "url": "https://gilmanlibrary.org/electronic-resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "This service presents reading recommendations, reviews, articles, lists, and more, for fiction, nonfiction and audio books.",
+          "url": "https://gilmanlibrary.org/electronic-resources",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Log in automatically from library computers, or log in from home with your patron ID number.",
+          "url": "https://gilmanlibrary.org/electronic-resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Catalog holds",
+      "limits": "Unlimited local reserves.",
+      "restrictions": "unknown",
+      "details": "Please continue to place your reserves first through our catalog, for titles that we hold in the Gilman Library.",
+      "quote": "Please continue to place your reserves first through our catalog, for titles that we hold in the Gilman Library.",
+      "url": "https://gilmanlibrary.org/ill-requests-1",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "There is no limit on these reserves.",
+          "url": "https://gilmanlibrary.org/ill-requests-1",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "limits": "Three requests per week.",
+      "restrictions": "All interlibrary loan requests must be for items older than six months.",
+      "details": "If we do not own the title, then proceed with your interlibrary loan request.",
+      "quote": "If we do not own the title, then proceed with your interlibrary loan request.",
+      "url": "https://gilmanlibrary.org/ill-requests-1",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "All interlibrary loan requests must be for items older than six months.",
+          "url": "https://gilmanlibrary.org/ill-requests-1",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You are limited to three interlibrary loan requests per week.",
+          "url": "https://gilmanlibrary.org/ill-requests-1",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Agnes Thompson Meeting Room",
+      "limits": "130 including standing room, about 60 seated without tables.",
+      "restrictions": "All meetings are to be not-for-profit and open to the public.",
+      "details": "Many community groups and organizations book their meetings in our Agnes Thompson Meeting room on the lower level.",
+      "quote": "Many community groups and organizations book their meetings in our Agnes Thompson Meeting room on the lower level.",
+      "url": "https://gilmanlibrary.org/meeting-room",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You are welcome to host your meeting here.",
+          "url": "https://gilmanlibrary.org/meeting-room",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "All meetings are to be not-for-profit and open to the public.",
+          "url": "https://gilmanlibrary.org/meeting-room",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Fees and admission must not be charged.",
+          "url": "https://gilmanlibrary.org/meeting-room",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You may collect reimbursement from attendees for supplies used.",
+          "url": "https://gilmanlibrary.org/meeting-room",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "If a tuition for classes is charged - this must be collected off-site.",
+          "url": "https://gilmanlibrary.org/meeting-room",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The Agnes Thompson room is authorized to allow 130 people by fire-code standards.",
+          "url": "https://gilmanlibrary.org/meeting-room",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "This would include standing room.",
+          "url": "https://gilmanlibrary.org/meeting-room",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You might comfortably seat 60 , but far less if you set up any tables.",
+          "url": "https://gilmanlibrary.org/meeting-room",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "If you wish to reserve, you will need to call with your group name and contact information.",
+          "url": "https://gilmanlibrary.org/meeting-room",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You will need to come into the library during open hours to sign out a key for after-hours usage.",
+          "url": "https://gilmanlibrary.org/meeting-room",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Year-round discarded book sale",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Also houses our ongoing-year-round discarded book sale.",
+      "quote": "Also houses our ongoing-year-round discarded book sale.",
+      "url": "https://gilmanlibrary.org/meeting-room",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Our library discards and some community discards.",
+          "url": "https://gilmanlibrary.org/sales-and-swaps-1",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Suggested donation is a $1 a bag.",
+          "url": "https://gilmanlibrary.org/sales-and-swaps-1",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "'A Bag of Books for a Buck.\" Donate more if you wish.",
+          "url": "https://gilmanlibrary.org/sales-and-swaps-1",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Book swap",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Book Swaps do not go on your library account.",
+      "quote": "Book Swaps do not go on your library account.",
+      "url": "https://gilmanlibrary.org/sales-and-swaps-1",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Non-members may also take them.",
+          "url": "https://gilmanlibrary.org/sales-and-swaps-1",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Simply tell us how many you are taking out or bringing in.",
+          "url": "https://gilmanlibrary.org/sales-and-swaps-1",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Puzzle swap",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Puzzles located in the Meeting Room.",
+      "quote": "Puzzles located in the Meeting Room.",
+      "url": "https://gilmanlibrary.org/sales-and-swaps-1",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Works just like the Book Swap.",
+          "url": "https://gilmanlibrary.org/sales-and-swaps-1",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You do do not need to use your library account.",
+          "url": "https://gilmanlibrary.org/sales-and-swaps-1",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Circulating magazines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Barcoded magazines belong to the library and circulate for one week.",
+      "quote": "Barcoded magazines belong to the library and circulate for one week.",
+      "url": "https://gilmanlibrary.org/sales-and-swaps-1",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://gilmanlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://gilmanlibrary.org/about-gilman-library",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://gilmanlibrary.org/library-policies",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://gilmanlibrary.org/electronic-resources",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://gilmanlibrary.org/ill-requests-1",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://gilmanlibrary.org/meeting-room",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://gilmanlibrary.org/sales-and-swaps-1",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://gilmanlibrary.org/sit-and-tarry-garden",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}
