@@ -40,3 +40,17 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
   perk and a separate topic for reciprocal cards and regional arrangements.
 - Record dated access reviews outside worker files to avoid concurrent edits.
   Reconcile a recovered site's review and record in the same pull request.
+
+## 2027-01-01 · Colorado and access restrictions
+
+- Count the Colorado State Library's searchable historic newspaper database
+  under databases, with the newspaper taxonomy type. Its source describes
+  free access. Do not claim a card is required. CLiC's purchasing catalog
+  alone does not prove that a database subscription reaches a patron.
+- Preserve participation limits for both e-book consortia, reciprocal
+  borrowing and the state park program. Do not infer universal access.
+- The Georgia Public Library Service host allowed the research agent under
+  its general rule but disallowed ChatGPT-User. Discarded the one fetched
+  content page, stopped reading that host and made no Georgia claims.
+  Check both the research agent and relevant AI-specific rules before
+  reading content. Seek independent public sources for Georgia.
