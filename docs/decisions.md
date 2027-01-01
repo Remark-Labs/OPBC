@@ -1,5 +1,16 @@
 # Decisions
 
+## 2027-01-01 · Southworth Library scope review
+
+- Removed the monthly Adult Book Club and its meeting text from NY0002
+  after reviewing the saved [FAQ](https://southworthlibrary.org/faqs/).
+  Discussion copies were offered specifically for that event. Retain
+  independently borrowable book club kits elsewhere.
+- The [card page](https://southworthlibrary.org/get-a-library-card/)
+  allows computer access regardless of account status. The FAQ specifies
+  a valid card for internet use. Keep those statements separate so the
+  computer entry does not imply unrestricted internet access.
+
 ## 2027-01-01 · Montana statewide and regional programs
 
 - [MontanaLibrary2Go](https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/)
