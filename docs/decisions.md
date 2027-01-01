@@ -768,3 +768,22 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - MO0029 · The card price lacks a clear currency, period and residence category. Left the nonresident fee unknown. The Library of Things page explicitly says jigsaw puzzles are available at the desk. Kept its sentence without adding terminal punctuation.
 - MO0030 · The hotspot service ended in February 2026. Included the explicit statement confirming continued on-site computer and Wi-Fi access. Applied the city residence or property requirement only to hoopla.
 - MO0035 · Card fees and geographic eligibility are listed as table cells without complete sentences. Left card fields unknown. The digital collection and room pages provide separate evidence for limits on established services.
+
+## Worker 2, 2027-01-01, fifth batch
+
+- CA0060. Deferred [Lompoc](https://www.cityoflompoc.com/government/departments/library). The robots request returned HTTP 403.
+- CA0063. Deferred [Los Angeles Public Library](https://www.lapl.org/) via the [city directory](https://lacity.gov/directory). The robots request returned HTTP 403.
+- CA0064. Deferred [Madera County](https://www.maderacounty.com/government/madera-county-library). The robots request returned HTTP 403.
+- CA0068. Deferred [Merced County library directory](https://www.countyofmerced.com/1301/Library-Locations-Hours). The robots request returned HTTP 403.
+- CA0072. Deferred [City of Monrovia](https://www.monroviaca.gov/your-government/library). The robots request returned HTTP 403.
+- CA0073. Deferred [County of Monterey](https://www.countyofmonterey.gov/government/departments-i-z/library/about-us-our-library). The robots request returned HTTP 403.
+- CA0061. Used the January 1, 2027 hoopla and Kanopy limits over older text. Excluded expired Mango Languages and off-site ABCmouse access.
+- CA0076. Deferred [Mountain View](https://library.mountainview.gov/). The robots request returned HTTP 403.
+- CA0078. Deferred [National City](https://www.nationalcityca.gov/government/library/). The robots request returned HTTP 403.
+- CA0071. Excluded LearningExpress because the page dates access only through September 2022. The similarly named Mono County planning department library was unrelated and excluded.
+- CA0082. Deferred [Oceanside Library](https://www.oceansidelibrary.org/). Robots returned HTTP 403.
+- CA0087. Deferred [City of Oxnard](https://www.oxnard.gov/cultural-community-services/oxnard-public-library). The library home page returned HTTP 403 after readable robots.
+- CA0085. Deferred [Orange Public Library](https://www.orangepubliclibrary.org/). The robots request returned HTTP 403.
+- CA0090. Deferred [Palm Springs](https://www.palmspringsca.gov/government/departments/library). The robots request returned HTTP 403.
+- CA0093. The DVD policy states a one-day loan and a three-day maximum without explaining how to extend the loan. Retained both citations and recorded only the unambiguous fee, age and quantity.
+- CA0094. Pasadena lists three STEAM kits on its kit page and five in its general policy. Omitted the quantity. The technology page both denies wireless printing and describes how to use it, so only printing prices were included.

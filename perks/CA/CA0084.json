@@ -1,0 +1,422 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "park_passes",
+      "name": "California State Library Parks Pass",
+      "details": "Backpack with a park pass, binoculars and pocket guides.",
+      "limits": "Two backpacks per card for three weeks, no renewals.",
+      "restrictions": "Full-privileges card in good standing.",
+      "url": "https://libraries.oc.gov/books-more/library-things",
+      "date_read": "2027-01-01",
+      "quote": "Get ready to explore! Each backpack comes with a California State Parks Pass, pocket guides, and a set of binoculars."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Kindergarten Readiness Backpack",
+      "details": "Borrow a backpack with books and school readiness materials.",
+      "limits": "Two backpacks per card for three weeks, no renewals.",
+      "restrictions": "Full-privileges card in good standing.",
+      "url": "https://libraries.oc.gov/books-more/library-things",
+      "date_read": "2027-01-01",
+      "quote": "Get ready for school with OC Public Libraries Kindergarten Readiness Backpack! Each backpack contains 1 backpack, 2 books, and supplemental materials to support different Kindergarten Readiness developmental areas."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Sensory backpack",
+      "details": "Borrow games and toys for sensory play.",
+      "limits": "Two backpacks per card for three weeks, no renewals.",
+      "restrictions": "Full-privileges card in good standing.",
+      "url": "https://libraries.oc.gov/books-more/library-things",
+      "date_read": "2027-01-01",
+      "quote": "Engage in sensory play and learning at home with games and toys that support motor skill growth, regulation, and social emotional development."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Book club kits",
+      "details": "Borrow multiple copies of a title and discussion questions.",
+      "limits": "Two kits per card for six weeks, no renewals.",
+      "restrictions": "Full-privileges card in good standing.",
+      "url": "https://libraries.oc.gov/books-more/library-things",
+      "date_read": "2027-01-01",
+      "quote": "Hosting your own book club? Check out these book club kits providing multiple copies of selected titles and discussion questions."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Blood pressure monitors",
+      "details": "Borrow a kit for monitoring blood pressure.",
+      "limits": "Five items per card for three weeks, no holds or renewals.",
+      "restrictions": "Age 18 or older. Full-privileges card in good standing.",
+      "url": "https://libraries.oc.gov/books-more/library-things",
+      "date_read": "2027-01-01",
+      "quote": "In collaboration with the American Heart Association, kits are available for checkout to accurately monitor your blood pressure at home."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Musical instruments",
+      "details": "Borrow musical instruments and accessories.",
+      "limits": "Five items per card for three weeks, no holds or renewals.",
+      "restrictions": "Age 18 or older. Full-privileges card in good standing.",
+      "url": "https://libraries.oc.gov/books-more/library-things",
+      "date_read": "2027-01-01",
+      "quote": "Discover your musical talents! Check out our collection of musical instruments and accessories including drums, guitars, keyboards, metronomes, synthesizers and more."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Media equipment",
+      "details": "Borrow a projector, karaoke machine or record player.",
+      "limits": "Five items per card for three weeks, no holds or renewals.",
+      "restrictions": "Age 18 or older. Full-privileges card in good standing.",
+      "url": "https://libraries.oc.gov/books-more/library-things",
+      "date_read": "2027-01-01",
+      "quote": "Checkout a projector for movie night, a karaoke machine for music night, or play those old LP's on a record player."
+    },
+    {
+      "type": "seed_library",
+      "name": "Seed library",
+      "details": "Seed packets at participating branches while supplies last.",
+      "limits": "Three packets per month, one checkout per variety each month.",
+      "restrictions": "Adults.",
+      "url": "https://libraries.oc.gov/books-more/library-things",
+      "date_read": "2027-01-01",
+      "quote": "Adult patrons can borrow up to three seed packets per month."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Jigsaw puzzles",
+      "details": "Borrow puzzles with 80–1,000 pieces.",
+      "limits": "Three weeks, renewable if there are no holds.",
+      "restrictions": "Full-privileges card in good standing.",
+      "url": "https://libraries.oc.gov/books-more/library-things",
+      "date_read": "2027-01-01",
+      "quote": "Check out our collection of jigsaw puzzles from 80 pieces to 1,000 pieces."
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Chromebook",
+      "details": "Borrow an Acer Chromebook.",
+      "limits": "One per user for three weeks, no renewal.",
+      "restrictions": "Full-privileges card in good standing. Signed agreement required. Ages 18 and older.",
+      "url": "https://libraries.oc.gov/books-more/library-things",
+      "date_read": "2027-01-01",
+      "quote": "Check out an Acer Chromebook netbook to access the Internet using Google Chrome. Materials provided by the California State Library and the Southern California Library Cooperative."
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Wi-Fi hotspots",
+      "details": "Hotspots at branches and the Mobile Library.",
+      "limits": "One per user for three weeks, no renewal.",
+      "restrictions": "Full-privileges card in good standing. Signed agreement required. Parent or guardian must sign for minors.",
+      "url": "https://libraries.oc.gov/books-more/library-things",
+      "date_read": "2027-01-01",
+      "quote": "As part of the Internet Access Initiative, Wifi hotspots are available at OC Public Libraries branches and Mobile Library."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Request books, articles and microfilm. OC charges no fee but lenders may charge.",
+      "limits": "Usually three weeks. One renewal request where allowed.",
+      "restrictions": "Items unavailable locally. Return to pickup branch.",
+      "url": "https://libraries.oc.gov/books-more/interlibrary-loan-services",
+      "date_read": "2027-01-01",
+      "quote": "Interlibrary Loan provides access to books, magazine and newspaper articles, and microfilm that are not available from the OC Public Libraries."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Alexander Street",
+      "details": "Stream performing arts recordings and world music.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://libraries.oc.gov/digital-library-resources",
+      "date_read": "2027-01-01",
+      "quote": "This resource offers over 5,000 theatre, music and dance performance videos and audio performances and over 3,000 world music albums."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "America’s News",
+      "details": "Read local and national reporting.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://libraries.oc.gov/digital-library-resources",
+      "date_read": "2027-01-01",
+      "quote": "Explore and stay informed on local and national topics, people and events with information from credible, vetted U.S. news sources, including the OC Register (image edition)."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "details": "Research genealogy at library branches.",
+      "limits": "unknown",
+      "restrictions": "Full-privileges card required.",
+      "url": "https://libraries.oc.gov/digital-library-resources",
+      "date_read": "2027-01-01",
+      "quote": "Ancestry Library Edition is a genealogy research tool with the most comprehensive, international genealogical information available online."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Blackstone Unlimited",
+      "details": "Listen to audiobooks with a card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://libraries.oc.gov/digital-library-resources",
+      "date_read": "2027-01-01",
+      "quote": "Use your library card to sign up, and listen to audiobooks anytime."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse HelpNow",
+      "details": "Live tutoring daily from 1 to 10 p.m.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://libraries.oc.gov/digital-library-resources",
+      "date_read": "2027-01-01",
+      "quote": "Access live homework help daily from 1pm -10pm."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica School",
+      "details": "School reference resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://libraries.oc.gov/digital-library-resources",
+      "date_read": "2027-01-01",
+      "quote": "Britannica School is the go-to site for learning more about any subject—for all grades and all reading abilities—offering thousands of up-to-date resources."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "CultureGrams",
+      "details": "Research cultures worldwide.",
+      "limits": "unknown",
+      "restrictions": "Full-privileges card required.",
+      "url": "https://libraries.oc.gov/digital-library-resources",
+      "date_read": "2027-01-01",
+      "quote": "CultureGrams is a leading reference for concise, reliable, and up-to-date cultural information on countries across the globe."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Fold3",
+      "details": "Research military records.",
+      "limits": "unknown",
+      "restrictions": "Full-privileges card required.",
+      "url": "https://libraries.oc.gov/digital-library-resources",
+      "date_read": "2027-01-01",
+      "quote": "Fold3 provides convenient access to military records, including the stories, photos, and personal documents of the men and women who served."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Freegal Music",
+      "details": "Stream or download music with a card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://libraries.oc.gov/digital-library-resources",
+      "date_read": "2027-01-01",
+      "quote": "Stream music, or download to your computer or mobile device with your library card."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "HeritageQuest Online",
+      "details": "Genealogy sources and census maps.",
+      "limits": "unknown",
+      "restrictions": "Full-privileges card required.",
+      "url": "https://libraries.oc.gov/digital-library-resources",
+      "date_read": "2027-01-01",
+      "quote": "HeritageQuest Online is a comprehensive treasury of American genealogical sources—rich in unique primary sources, local and family histories, convenient research guides, interactive census maps, and more."
+    },
+    {
+      "type": "other",
+      "name": "Historical Sheet Music Collection",
+      "details": "Free access to digitized sheet music published before 1923.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://libraries.oc.gov/digital-library-resources",
+      "date_read": "2027-01-01",
+      "quote": "OC Public Libraries has digitized and made available for free a selection of sheet music published before 1923."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "details": "Watch curated collections including documentaries and world cinema.",
+      "limits": "Unlimited viewing.",
+      "restrictions": "unknown",
+      "url": "https://libraries.oc.gov/digital-library-resources",
+      "date_read": "2027-01-01",
+      "quote": "Enjoy the following collections: British Cinema & TV, Diversity, Documentaries, Episodic Titles, Easy Watching, Favorites, Kanopy Kids, and World Cinema."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Borrow digital books and audiobooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://libraries.oc.gov/digital-library-resources",
+      "date_read": "2027-01-01",
+      "quote": "Borrow ebooks, audiobooks, and magazines to read on your phone or tablet using the Libby app by OverDrive."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "details": "Borrow digital magazines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://libraries.oc.gov/digital-library-resources",
+      "date_read": "2027-01-01",
+      "quote": "Borrow ebooks, audiobooks, and magazines to read on your phone or tablet using the Libby app by OverDrive."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "details": "Renewable three-day online access.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://libraries.oc.gov/digital-library-resources",
+      "date_read": "2027-01-01",
+      "quote": "Get a renewable 3 day pass to access the nytimes.com online."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "details": "Find similar titles and recommendations.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://libraries.oc.gov/digital-library-resources",
+      "date_read": "2027-01-01",
+      "quote": "Find Read-alikes and expert reading recommendations for fiction, nonfiction, graphic novels, and audiobooks."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "NewsBank",
+      "details": "Read the OC Register back to 1987.",
+      "limits": "unknown",
+      "restrictions": "Full-privileges card required.",
+      "url": "https://libraries.oc.gov/digital-library-resources",
+      "date_read": "2027-01-01",
+      "quote": "Newsbank contains the OC Register from 1987-current as well as other California and US newspapers."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Orange County Public Law Library",
+      "details": "Free legal information, publications and forms.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://libraries.oc.gov/digital-library-resources",
+      "date_read": "2027-01-01",
+      "quote": "Access free legal information, full-text publications, and legal forms courtesy of the Orange County Law Library."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Peterson’s Test & Career Prep",
+      "details": "Test preparation with courses, e-books and practice tests.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://libraries.oc.gov/digital-library-resources",
+      "date_read": "2027-01-01",
+      "quote": "Prepare for standardized tests with eBooks, online courses, and full-length practice tests for GED, SAT, ACT, AP, PSAT, GRE, LSAT, MCAT, TOEFL, U.S. citizenship, and more in Gale Presents: Peterson’s Test and Career Prep."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "PressReader",
+      "details": "Read over 3,000 newspapers in more than 60 languages.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://libraries.oc.gov/digital-library-resources",
+      "date_read": "2027-01-01",
+      "quote": "Access over 3,000 newspapers in 60+ languages in the original, full‑page layout on any device."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ProQuest",
+      "details": "Search six databases of journals, books, media and dissertations.",
+      "limits": "unknown",
+      "restrictions": "Full-privileges card required.",
+      "url": "https://libraries.oc.gov/digital-library-resources",
+      "date_read": "2027-01-01",
+      "quote": "Search 6 databases containing scholarly journals, books, videos & audio, dissertations & theses, newspapers and more."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "ProQuest U.S. Major Dailies",
+      "details": "Read five major newspapers in full text.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://libraries.oc.gov/digital-library-resources",
+      "date_read": "2027-01-01",
+      "quote": "US Major Dailies provides access to the country’s five most respected national and regional newspapers in full-text format and offers users historic and current coverage of local, national, and global events."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Value Line",
+      "details": "Investment research services and tools.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://libraries.oc.gov/digital-library-resources",
+      "date_read": "2027-01-01",
+      "quote": "Value Line offers a large selection of investment research services and tools."
+    },
+    {
+      "type": "document_services",
+      "name": "Smart ALEC cloud printing",
+      "details": "Print at a self-service kiosk.",
+      "limits": "15¢ per single-sided black and white letter page.",
+      "restrictions": "unknown",
+      "url": "https://libraries.oc.gov/services/wireless-printing",
+      "date_read": "2027-01-01",
+      "quote": "The job(s) will then be released to the printer.",
+      "additional_sources": [
+        {
+          "quote": "Letter size Single-siding printing Black & White $0.15 / page",
+          "url": "https://libraries.oc.gov/services/wireless-printing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://libraries.oc.gov/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://libraries.oc.gov/books-more/library-things",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://libraries.oc.gov/books-more/interlibrary-loan-services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://libraries.oc.gov/services",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://libraries.oc.gov/digital-library-resources",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://libraries.oc.gov/digital-library-resources/digital-resources/books-literature",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://libraries.oc.gov/digital-library-resources/digital-resources/movies-music",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://libraries.oc.gov/services/wireless-printing",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
