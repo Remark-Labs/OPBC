@@ -1,5 +1,26 @@
 # Decisions
 
+## 2027-01-01 · Remaining South Carolina records
+
+- All 42 South Carolina systems now have records. Nine local reviews
+  remain open. Anderson and Richland have direct OverDrive listings.
+  Richland's Blythewood and Cooper entries also match the
+  [state directory](https://www.statelibrary.sc.gov/south-carolinians/south-carolina-public-libraries).
+  Keep its robots HTTP 403 unresolved. The Anderson and ABBE hosts
+  explicitly exclude access under the shared rules.
+- ABBE Regional in Aiken is distinct from Abbeville County. Its November
+  2025 hoopla partnership announcement does not establish current access.
+  Do not assign that service or infer a replacement without current evidence.
+- Berkeley's free card for Dorchester residents has independent evidence.
+  Preserve the possible nonresident digital restriction. Do not apply the
+  terms of the reverse agreement to this card. Retain the exact late rate
+  printed by Berkeley rather than interpret the decimal and cent sign.
+- Beaufort's FAQ gives a six-month hold protection period with a four-month
+  example. Its research directory and FAQ differ on whether Tutor.com needs
+  an account. Preserve both statements and avoid resolving either conflict
+  without more evidence. Do not treat the headings on Calhoun's services
+  page as evidence for document, passport or notary services.
+
 ## 2027-01-01 · Charleston County and Chapin Memorial Library
 
 - Treat the live statewide and local directory entries as offers only
