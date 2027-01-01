@@ -1,0 +1,756 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Bring ID and proof of address to the library for full access.",
+      "quote": "For a full-access library card, please come into the library with ID and proof of address and we'll get you set up with a new library card.",
+      "url": "https://www.leverettlibrary.org/p/1085/Library-Cards",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Immediate digital access for applicants without a CW MARS card. Upgrade in person with ID and proof of address.",
+      "quote": "NEW! Electronic Access Only cards: You are eligible to get an ecard if you don't already have a library card from a CW / Mars library. Fill out this form https://leverett.cwmars.org/MyAccount/eCARD and start using our digital content right away!\nUsing either card, you can read ebooks and download eaudiobooks from our app: Libby. You can also stream movies on our new streaming service, Kanopy.\nIf you would like to upgrade an ecard to a regular library card, just stop in the library with your ID and proof of address and we'll be happy to help.",
+      "url": "https://www.leverettlibrary.org/p/1085/Library-Cards",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read ebooks and download audiobooks with either card.",
+      "quote": "Using either card, you can read ebooks and download eaudiobooks from our app: Libby. You can also stream movies on our new streaming service, Kanopy.",
+      "url": "https://www.leverettlibrary.org/p/1085/Library-Cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Stream movies with either card.",
+      "quote": "Using either card, you can read ebooks and download eaudiobooks from our app: Libby. You can also stream movies on our new streaming service, Kanopy.",
+      "url": "https://www.leverettlibrary.org/p/1085/Library-Cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Massachusetts borrowing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow books from across Massachusetts with a full-access card.",
+      "quote": "Your full-access library card includes econtent as well as access to millions of books that you can borrow from all across Massachusetts. We offer discounted museum passes, kits, DVDs, books, instruments, and much more.",
+      "url": "https://www.leverettlibrary.org/p/1085/Library-Cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Get tailored reading recommendations with a CW MARS card.",
+      "quote": "NoveList Plus : Click here to login with your CW MARS library card to get tailored book recommendations.",
+      "url": "https://www.leverettlibrary.org/p/31/Databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Boston Public Library eCard",
+      "limits": "unknown",
+      "restrictions": "Separate free Boston eCard for Massachusetts residents, workers and students.",
+      "details": "Access academic databases and journals.",
+      "quote": "Massachusetts residents have access to a wide range of free, high-quality digital resources through the Boston Public Library (BPL), many of which can serve as alternatives to those no longer available through statewide systems. With a free BPL eCard--available to anyone who lives, works, or goes to school in Massachusetts-- you can access academic databases, online learning tools, newspapers, journals, and more.",
+      "url": "https://www.leverettlibrary.org/p/31/Databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Lego Kits",
+      "limits": "Most items cannot be placed on regular hold. Call for a hold of a few hours when available.",
+      "restrictions": "unknown",
+      "details": "Borrow from the Library of Things.",
+      "quote": "Leverett Library is growing its collection of borrowable Library of Things. Though most of these items cannot be placed on hold, you can always call us and we'll hold them for a few hours if they are available.",
+      "url": "https://www.leverettlibrary.org/p/43/Library-of-Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Lego Kits",
+          "url": "https://www.leverettlibrary.org/p/43/Library-of-Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Puzzles",
+      "limits": "Most items cannot be placed on regular hold. Call for a hold of a few hours when available.",
+      "restrictions": "unknown",
+      "details": "Borrow from the Library of Things.",
+      "quote": "Leverett Library is growing its collection of borrowable Library of Things. Though most of these items cannot be placed on hold, you can always call us and we'll hold them for a few hours if they are available.",
+      "url": "https://www.leverettlibrary.org/p/43/Library-of-Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Puzzles",
+          "url": "https://www.leverettlibrary.org/p/43/Library-of-Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Games",
+      "limits": "Most items cannot be placed on regular hold. Call for a hold of a few hours when available.",
+      "restrictions": "unknown",
+      "details": "Borrow from the Library of Things.",
+      "quote": "Leverett Library is growing its collection of borrowable Library of Things. Though most of these items cannot be placed on hold, you can always call us and we'll hold them for a few hours if they are available.",
+      "url": "https://www.leverettlibrary.org/p/43/Library-of-Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Games",
+          "url": "https://www.leverettlibrary.org/p/43/Library-of-Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Chemistry Kits",
+      "limits": "Most items cannot be placed on regular hold. Call for a hold of a few hours when available.",
+      "restrictions": "unknown",
+      "details": "Borrow from the Library of Things.",
+      "quote": "Leverett Library is growing its collection of borrowable Library of Things. Though most of these items cannot be placed on hold, you can always call us and we'll hold them for a few hours if they are available.",
+      "url": "https://www.leverettlibrary.org/p/43/Library-of-Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Chemistry Kits",
+          "url": "https://www.leverettlibrary.org/p/43/Library-of-Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Early Learning Kits",
+      "limits": "Most items cannot be placed on regular hold. Call for a hold of a few hours when available.",
+      "restrictions": "unknown",
+      "details": "Borrow from the Library of Things.",
+      "quote": "Leverett Library is growing its collection of borrowable Library of Things. Though most of these items cannot be placed on hold, you can always call us and we'll hold them for a few hours if they are available.",
+      "url": "https://www.leverettlibrary.org/p/43/Library-of-Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Early Learning Kits",
+          "url": "https://www.leverettlibrary.org/p/43/Library-of-Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Toy Kits",
+      "limits": "Most items cannot be placed on regular hold. Call for a hold of a few hours when available.",
+      "restrictions": "unknown",
+      "details": "Borrow from the Library of Things.",
+      "quote": "Leverett Library is growing its collection of borrowable Library of Things. Though most of these items cannot be placed on hold, you can always call us and we'll hold them for a few hours if they are available.",
+      "url": "https://www.leverettlibrary.org/p/43/Library-of-Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Toy Kits",
+          "url": "https://www.leverettlibrary.org/p/43/Library-of-Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Curiosity Kits for Adults and Teens",
+      "limits": "Most items cannot be placed on regular hold. Call for a hold of a few hours when available.",
+      "restrictions": "unknown",
+      "details": "Borrow from the Library of Things.",
+      "quote": "Leverett Library is growing its collection of borrowable Library of Things. Though most of these items cannot be placed on hold, you can always call us and we'll hold them for a few hours if they are available.",
+      "url": "https://www.leverettlibrary.org/p/43/Library-of-Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Curiosity Kits for Adults and Teens",
+          "url": "https://www.leverettlibrary.org/p/43/Library-of-Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Ukuleles",
+      "limits": "Most items cannot be placed on regular hold. Call for a hold of a few hours when available.",
+      "restrictions": "unknown",
+      "details": "Borrow from the Library of Things.",
+      "quote": "Leverett Library is growing its collection of borrowable Library of Things. Though most of these items cannot be placed on hold, you can always call us and we'll hold them for a few hours if they are available.",
+      "url": "https://www.leverettlibrary.org/p/43/Library-of-Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Ukuleles",
+          "url": "https://www.leverettlibrary.org/p/43/Library-of-Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Telescope",
+      "limits": "Most items cannot be placed on regular hold. Call for a hold of a few hours when available.",
+      "restrictions": "unknown",
+      "details": "Borrow from the Library of Things.",
+      "quote": "Leverett Library is growing its collection of borrowable Library of Things. Though most of these items cannot be placed on hold, you can always call us and we'll hold them for a few hours if they are available.",
+      "url": "https://www.leverettlibrary.org/p/43/Library-of-Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Telescope",
+          "url": "https://www.leverettlibrary.org/p/43/Library-of-Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Air quality monitor",
+      "limits": "Most items cannot be placed on regular hold. Call for a hold of a few hours when available.",
+      "restrictions": "unknown",
+      "details": "Borrow from the Library of Things.",
+      "quote": "Leverett Library is growing its collection of borrowable Library of Things. Though most of these items cannot be placed on hold, you can always call us and we'll hold them for a few hours if they are available.",
+      "url": "https://www.leverettlibrary.org/p/43/Library-of-Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Air quality monitor",
+          "url": "https://www.leverettlibrary.org/p/43/Library-of-Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Kilowatt meter",
+      "limits": "Most items cannot be placed on regular hold. Call for a hold of a few hours when available.",
+      "restrictions": "unknown",
+      "details": "Borrow from the Library of Things.",
+      "quote": "Leverett Library is growing its collection of borrowable Library of Things. Though most of these items cannot be placed on hold, you can always call us and we'll hold them for a few hours if they are available.",
+      "url": "https://www.leverettlibrary.org/p/43/Library-of-Things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Kilowatt meter",
+          "url": "https://www.leverettlibrary.org/p/43/Library-of-Things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "American Ancestors",
+      "limits": "unknown",
+      "restrictions": "CW MARS library card.",
+      "details": "Listed in the reference database collection after funding reductions.",
+      "quote": "Click here to access these Gale Reference Databases by logging in with your C/W Mars library card.",
+      "url": "https://www.leverettlibrary.org/p/31/Databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "American Ancestors",
+          "url": "https://www.leverettlibrary.org/p/31/Databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note that these resources have been reduced as of July 1, 2025 due to loss of federal funding.",
+          "url": "https://www.leverettlibrary.org/p/31/Databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Escolar",
+      "limits": "unknown",
+      "restrictions": "CW MARS library card.",
+      "details": "Listed in the reference database collection after funding reductions.",
+      "quote": "Click here to access these Gale Reference Databases by logging in with your C/W Mars library card.",
+      "url": "https://www.leverettlibrary.org/p/31/Databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Brittanica Escolar",
+          "url": "https://www.leverettlibrary.org/p/31/Databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note that these resources have been reduced as of July 1, 2025 due to loss of federal funding.",
+          "url": "https://www.leverettlibrary.org/p/31/Databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Library",
+      "limits": "unknown",
+      "restrictions": "CW MARS library card.",
+      "details": "Listed in the reference database collection after funding reductions.",
+      "quote": "Click here to access these Gale Reference Databases by logging in with your C/W Mars library card.",
+      "url": "https://www.leverettlibrary.org/p/31/Databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Brittanica Library",
+          "url": "https://www.leverettlibrary.org/p/31/Databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note that these resources have been reduced as of July 1, 2025 due to loss of federal funding.",
+          "url": "https://www.leverettlibrary.org/p/31/Databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica School",
+      "limits": "unknown",
+      "restrictions": "CW MARS library card.",
+      "details": "Listed in the reference database collection after funding reductions.",
+      "quote": "Click here to access these Gale Reference Databases by logging in with your C/W Mars library card.",
+      "url": "https://www.leverettlibrary.org/p/31/Databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Brittanica School",
+          "url": "https://www.leverettlibrary.org/p/31/Databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note that these resources have been reduced as of July 1, 2025 due to loss of federal funding.",
+          "url": "https://www.leverettlibrary.org/p/31/Databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Academic OneFile and OneFile Collections",
+      "limits": "unknown",
+      "restrictions": "CW MARS library card.",
+      "details": "Listed in the reference database collection after funding reductions.",
+      "quote": "Click here to access these Gale Reference Databases by logging in with your C/W Mars library card.",
+      "url": "https://www.leverettlibrary.org/p/31/Databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Gale Academic OneFile + OneFile Collections",
+          "url": "https://www.leverettlibrary.org/p/31/Databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note that these resources have been reduced as of July 1, 2025 due to loss of federal funding.",
+          "url": "https://www.leverettlibrary.org/p/31/Databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context Opposing Viewpoints",
+      "limits": "unknown",
+      "restrictions": "CW MARS library card.",
+      "details": "Listed in the reference database collection after funding reductions.",
+      "quote": "Click here to access these Gale Reference Databases by logging in with your C/W Mars library card.",
+      "url": "https://www.leverettlibrary.org/p/31/Databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Gale in Context: Opposing Viewpoints",
+          "url": "https://www.leverettlibrary.org/p/31/Databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note that these resources have been reduced as of July 1, 2025 due to loss of federal funding.",
+          "url": "https://www.leverettlibrary.org/p/31/Databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Excel Adult High School",
+      "limits": "unknown",
+      "restrictions": "CW MARS library card.",
+      "details": "Listed in the reference database collection after funding reductions.",
+      "quote": "Click here to access these Gale Reference Databases by logging in with your C/W Mars library card.",
+      "url": "https://www.leverettlibrary.org/p/31/Databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Excel Adult Highschool",
+          "url": "https://www.leverettlibrary.org/p/31/Databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note that these resources have been reduced as of July 1, 2025 due to loss of federal funding.",
+          "url": "https://www.leverettlibrary.org/p/31/Databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "limits": "unknown",
+      "restrictions": "CW MARS library card.",
+      "details": "Listed in the reference database collection after funding reductions.",
+      "quote": "Click here to access these Gale Reference Databases by logging in with your C/W Mars library card.",
+      "url": "https://www.leverettlibrary.org/p/31/Databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "New York Times",
+          "url": "https://www.leverettlibrary.org/p/31/Databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note that these resources have been reduced as of July 1, 2025 due to loss of federal funding.",
+          "url": "https://www.leverettlibrary.org/p/31/Databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "PebbleGo",
+      "limits": "unknown",
+      "restrictions": "CW MARS library card.",
+      "details": "Listed in the reference database collection after funding reductions.",
+      "quote": "Click here to access these Gale Reference Databases by logging in with your C/W Mars library card.",
+      "url": "https://www.leverettlibrary.org/p/31/Databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Pebble Go",
+          "url": "https://www.leverettlibrary.org/p/31/Databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note that these resources have been reduced as of July 1, 2025 due to loss of federal funding.",
+          "url": "https://www.leverettlibrary.org/p/31/Databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Transparent Language",
+      "limits": "unknown",
+      "restrictions": "CW MARS library card.",
+      "details": "Listed in the reference database collection after funding reductions.",
+      "quote": "Click here to access these Gale Reference Databases by logging in with your C/W Mars library card.",
+      "url": "https://www.leverettlibrary.org/p/31/Databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Transparent Languages",
+          "url": "https://www.leverettlibrary.org/p/31/Databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please note that these resources have been reduced as of July 1, 2025 due to loss of federal funding.",
+          "url": "https://www.leverettlibrary.org/p/31/Databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Boston Public Library eCard",
+      "limits": "unknown",
+      "restrictions": "Separate free Boston eCard for Massachusetts residents, workers and students.",
+      "details": "Use online learning tools.",
+      "quote": "Massachusetts residents have access to a wide range of free, high-quality digital resources through the Boston Public Library (BPL), many of which can serve as alternatives to those no longer available through statewide systems. With a free BPL eCard--available to anyone who lives, works, or goes to school in Massachusetts-- you can access academic databases, online learning tools, newspapers, journals, and more.",
+      "url": "https://www.leverettlibrary.org/p/31/Databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Boston Public Library eCard",
+      "limits": "unknown",
+      "restrictions": "Separate free Boston eCard for Massachusetts residents, workers and students.",
+      "details": "Read newspapers.",
+      "quote": "Massachusetts residents have access to a wide range of free, high-quality digital resources through the Boston Public Library (BPL), many of which can serve as alternatives to those no longer available through statewide systems. With a free BPL eCard--available to anyone who lives, works, or goes to school in Massachusetts-- you can access academic databases, online learning tools, newspapers, journals, and more.",
+      "url": "https://www.leverettlibrary.org/p/31/Databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Brattleboro Museum & Art Center",
+      "limits": "First come, first served for three days. Pick up and return at Leverett.",
+      "restrictions": "CWMARS card in good standing.",
+      "details": "Free group admission.",
+      "quote": "The Library offers passes for free or discounted admission to several local museums and attractions. In order to borrow a pass, you must be a CWMARS card holder and your account must be in good standing. Passes are available on a first-come, first-served basis and are checked out for three days. Passes must be picked up and returned to the Leverett Library.",
+      "url": "https://www.leverettlibrary.org/p/26/Museum-Passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Brattleboro Museum & Art Center - Pass admits group for free. www.brattleboromuseum.org/",
+          "url": "https://www.leverettlibrary.org/p/26/Museum-Passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Children’s Museum of Holyoke",
+      "limits": "First come, first served for three days. Pick up and return at Leverett.",
+      "restrictions": "CWMARS card in good standing.",
+      "details": "Half price for up to six people.",
+      "quote": "The Library offers passes for free or discounted admission to several local museums and attractions. In order to borrow a pass, you must be a CWMARS card holder and your account must be in good standing. Passes are available on a first-come, first-served basis and are checked out for three days. Passes must be picked up and returned to the Leverett Library.",
+      "url": "https://www.leverettlibrary.org/p/26/Museum-Passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Children’s Museum of Holyoke - Pass admits up to 6 people at half price. www.childrensmuseumholyoke.org",
+          "url": "https://www.leverettlibrary.org/p/26/Museum-Passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Clark Art Institute (Williamstown)",
+      "limits": "First come, first served for three days. Pick up and return at Leverett.",
+      "restrictions": "CWMARS card in good standing.",
+      "details": "One free adult admission. Free for all January through March.",
+      "quote": "The Library offers passes for free or discounted admission to several local museums and attractions. In order to borrow a pass, you must be a CWMARS card holder and your account must be in good standing. Passes are available on a first-come, first-served basis and are checked out for three days. Passes must be picked up and returned to the Leverett Library.",
+      "url": "https://www.leverettlibrary.org/p/26/Museum-Passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Clark Art Institute (Williamstown) - Pass admits one adult for free. (Free for all in Jan/Feb/March) www.clarkart.edu",
+          "url": "https://www.leverettlibrary.org/p/26/Museum-Passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Emily Dickinson Museum",
+      "limits": "First come, first served for three days. Pick up and return at Leverett.",
+      "restrictions": "CWMARS card in good standing.",
+      "details": "Half price for two adults. Ages 17 and younger free. Reserve tour by phone.",
+      "quote": "The Library offers passes for free or discounted admission to several local museums and attractions. In order to borrow a pass, you must be a CWMARS card holder and your account must be in good standing. Passes are available on a first-come, first-served basis and are checked out for three days. Passes must be picked up and returned to the Leverett Library.",
+      "url": "https://www.leverettlibrary.org/p/26/Museum-Passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Emily Dickinson Museum - Pass admits two adults for half price. Visitors ages 17 and under are free. Please reserve a tour time by phone at 413-542-8161.",
+          "url": "https://www.leverettlibrary.org/p/26/Museum-Passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Eric Carle Museum of Picture Book Art (South Amherst)",
+      "limits": "First come, first served for three days. Pick up and return at Leverett.",
+      "restrictions": "CWMARS card in good standing.",
+      "details": "Free for up to two adults and four children.",
+      "quote": "The Library offers passes for free or discounted admission to several local museums and attractions. In order to borrow a pass, you must be a CWMARS card holder and your account must be in good standing. Passes are available on a first-come, first-served basis and are checked out for three days. Passes must be picked up and returned to the Leverett Library.",
+      "url": "https://www.leverettlibrary.org/p/26/Museum-Passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Eric Carle Museum of Picture Book Art (South Amherst) - Pass admits up to two adults and four children for free. www.carlemuseum.org",
+          "url": "https://www.leverettlibrary.org/p/26/Museum-Passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Historic Deerfield",
+      "limits": "First come, first served for three days. Pick up and return at Leverett.",
+      "restrictions": "CWMARS card in good standing.",
+      "details": "Free for up to four people.",
+      "quote": "The Library offers passes for free or discounted admission to several local museums and attractions. In order to borrow a pass, you must be a CWMARS card holder and your account must be in good standing. Passes are available on a first-come, first-served basis and are checked out for three days. Passes must be picked up and returned to the Leverett Library.",
+      "url": "https://www.leverettlibrary.org/p/26/Museum-Passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Historic Deerfield - Pass admits up to four people for free. www.historic-deerfield.org",
+          "url": "https://www.leverettlibrary.org/p/26/Museum-Passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "park_passes",
+      "name": "Mass Annual State Parks Pass",
+      "limits": "First come, first served for three days. Pick up and return at Leverett.",
+      "restrictions": "CWMARS card in good standing.",
+      "details": "Free parking for one carload at over 50 participating facilities.",
+      "quote": "The Library offers passes for free or discounted admission to several local museums and attractions. In order to borrow a pass, you must be a CWMARS card holder and your account must be in good standing. Passes are available on a first-come, first-served basis and are checked out for three days. Passes must be picked up and returned to the Leverett Library.",
+      "url": "https://www.leverettlibrary.org/p/26/Museum-Passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Mass Annual State Parks Pass- entitles borrower to free parking for one carload of visitors at over 50 facilities in the parks system that charge a day-use parking fee. www.mass.gov/dcr",
+          "url": "https://www.leverettlibrary.org/p/26/Museum-Passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "MASS MoCA (North Adams)",
+      "limits": "First come, first served for three days. Pick up and return at Leverett.",
+      "restrictions": "CWMARS card in good standing.",
+      "details": "Free gallery admission for up to two adults and two children under 16.",
+      "quote": "The Library offers passes for free or discounted admission to several local museums and attractions. In order to borrow a pass, you must be a CWMARS card holder and your account must be in good standing. Passes are available on a first-come, first-served basis and are checked out for three days. Passes must be picked up and returned to the Leverett Library.",
+      "url": "https://www.leverettlibrary.org/p/26/Museum-Passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "MASS MoCA (North Adams) - Pass admits up to 2 adults and 2 children (under 16) for free. Gallery admission only. www.massmoca.org",
+          "url": "https://www.leverettlibrary.org/p/26/Museum-Passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Mike's Maze",
+      "limits": "First come, first served for three days. Pick up and return at Leverett.",
+      "restrictions": "CWMARS card in good standing.",
+      "details": "Two free admissions.",
+      "quote": "The Library offers passes for free or discounted admission to several local museums and attractions. In order to borrow a pass, you must be a CWMARS card holder and your account must be in good standing. Passes are available on a first-come, first-served basis and are checked out for three days. Passes must be picked up and returned to the Leverett Library.",
+      "url": "https://www.leverettlibrary.org/p/26/Museum-Passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Mike's Maze - Pass admits 2 people for free. https://www.mikesmaze.com/",
+          "url": "https://www.leverettlibrary.org/p/26/Museum-Passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "New Salem Museum",
+      "limits": "First come, first served for three days. Pick up and return at Leverett.",
+      "restrictions": "CWMARS card in good standing.",
+      "details": "Admits two adults and two children.",
+      "quote": "The Library offers passes for free or discounted admission to several local museums and attractions. In order to borrow a pass, you must be a CWMARS card holder and your account must be in good standing. Passes are available on a first-come, first-served basis and are checked out for three days. Passes must be picked up and returned to the Leverett Library.",
+      "url": "https://www.leverettlibrary.org/p/26/Museum-Passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "New Salem Museum - Pass admits 2 adults and 2 children https://www.newsalemmuseum.com/",
+          "url": "https://www.leverettlibrary.org/p/26/Museum-Passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Pioneer Valley Symphony",
+      "limits": "First come, first served for three days. Pick up and return at Leverett.",
+      "restrictions": "CWMARS card in good standing.",
+      "details": "Up to four free tickets.",
+      "quote": "The Library offers passes for free or discounted admission to several local museums and attractions. In order to borrow a pass, you must be a CWMARS card holder and your account must be in good standing. Passes are available on a first-come, first-served basis and are checked out for three days. Passes must be picked up and returned to the Leverett Library.",
+      "url": "https://www.leverettlibrary.org/p/26/Museum-Passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Pioneer Valley Symphony - Pass may be redeemed for up to 4 free tickets. https://www.pvsoc.org/",
+          "url": "https://www.leverettlibrary.org/p/26/Museum-Passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Springfield Museums",
+      "limits": "First come, first served for three days. Pick up and return at Leverett.",
+      "restrictions": "CWMARS card in good standing.",
+      "details": "Buy one full-price admission and get 50% off another. Show both card and pass.",
+      "quote": "The Library offers passes for free or discounted admission to several local museums and attractions. In order to borrow a pass, you must be a CWMARS card holder and your account must be in good standing. Passes are available on a first-come, first-served basis and are checked out for three days. Passes must be picked up and returned to the Leverett Library.",
+      "url": "https://www.leverettlibrary.org/p/26/Museum-Passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Springfield Museums - This pass provides a 50% discount on one admission with the purchase of one full-price admission. * Please note, you will need to show your library card as well as the museum pass. If you need a physical library card, just ask us!",
+          "url": "https://www.leverettlibrary.org/p/26/Museum-Passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Outreach Delivery Service",
+      "limits": "unknown",
+      "restrictions": "People unable to visit the library in person.",
+      "details": "Arrange home delivery and get suggestions and help placing holds.",
+      "quote": "This program provides books to the community unable to visit the library in person.\nIf you are stuck at home for any reason and need your books, movies, or town newsletter delivered, please call or email us.\nWhat we do:\nPlace holds for specific books, audiobooks, large print books, magazines or movies.\nSuggest library materials that you might wish to try.\nDeliver library materials to your house by prearrangment.",
+      "url": "https://www.leverettlibrary.org/p/23/Outreach-Delivery-Service",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.leverettlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.leverettlibrary.org/p/1085/Library-Cards",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.leverettlibrary.org/p/43/Library-of-Things",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.leverettlibrary.org/p/31/Databases",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.leverettlibrary.org/p/25/Resources",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.leverettlibrary.org/p/36/Research",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.leverettlibrary.org/p/26/Museum-Passes",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.leverettlibrary.org/p/23/Outreach-Delivery-Service",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
