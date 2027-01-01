@@ -120,3 +120,15 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - CT0024’s card policy says every resident may apply, while the borrowing guide specifies age five and older. Recorded the fee and proof requirements from the policy and left the minimum age unresolved.
 - CT0026’s museum page lists a coupon expiring in 2014. Retained the general pass policy and omitted that coupon.
 - CT0027 returned HTTP 403. As with CT0001, I deferred the library without assigning an outage or robots status.
+
+## 2027-01-01 · Worker 3
+
+- AS0001, CO0001, CO0003, CO0004 · The roster omits URLs. I used government or directory listings to confirm each library. The first few AS0001 requests preceded publication of the five-second interval and used shorter pauses. Subsequent requests use at least five seconds.
+- CO0004 · The eContent change notice describes discontinued subscriptions. I omitted cloudLibrary and Mango Languages and left platform names unspecified where the supporting sentences describe formats only.
+- CO0010 · Pine River Library returned HTTP 403 for robots.txt on www.prlibrary.org. I stopped requests to that host and deferred the record because no robots directive was available.
+- CO0009 · The Library of Things page contained category labels and placeholder text. I omitted equipment loans without a supporting sentence.
+- CO0012, CO0015, CO0020 · The robots files expressly disallow ChatGPT-User on all paths. I stopped before reading content. For CO0015 I used the non-www address in the local directory after the www host failed TLS verification.
+- CO0022 · Robots allowed the library path but the site returned HTTP 403. I stopped and left this ID pending because an access denial alone does not establish a robots prohibition or outage.
+- CO0024 · The county host denied access to robots.txt with HTTP 403. I deferred the record.
+- CO0039 · The www.evld.org robots request returned HTTP 403. Stopped on that host and deferred the record.
+- CO0040 · The chamber directory lists Pines & Plains Libraries for Elbert County. Its robots file disallows ChatGPT-User on all paths.

@@ -1,0 +1,65 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Makerspaces",
+      "limits": "unknown",
+      "restrictions": "Under 18 requires direct supervision by a parent, guardian or approved staff member.",
+      "details": "Makerspaces at selected branches",
+      "quote": "The Aurora Public Library features innovative makerspaces at select library locations.",
+      "url": "https://auroraco.libnet.info/makerspace",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Makerspace classes",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Workshops, classes and open lab hours",
+      "quote": "These locations also host workshops, classes and open lab hours to help users of all skill levels learn new techniques and connect with fellow makers.",
+      "url": "https://auroraco.libnet.info/makerspace",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting and community rooms",
+      "limits": "Up to 120 days ahead, four hours maximum and two reservations per facility monthly.",
+      "restrictions": "unknown",
+      "details": "Low-cost meeting rooms at city libraries",
+      "quote": "The City of Aurora is committed to providing the public with low-cost meeting and community room spaces at city libraries and select fire stations through this online reservation system.",
+      "url": "https://auroraco.libnet.info/meetingrooms",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://auroraco.libnet.info/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://auroraco.libnet.info/makerspace",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://auroraco.libnet.info/museum",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://auroraco.libnet.info/meetingrooms",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    }
+  ]
+}
