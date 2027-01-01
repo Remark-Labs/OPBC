@@ -1,13 +1,114 @@
 {
-  "status": "blocked_by_robots",
+  "status": "done",
   "card": {
-    "residents": "unknown",
+    "residents": {
+      "url": "https://cefls.org/how-do-i/",
+      "date_read": "2027-01-01",
+      "quote": "All residents of Clinton, Essex, or Franklin county are eligible to receive a free library card and library services, even if the town they live in does not have a library.",
+      "details": "CEFLS offers free cards to all Clinton, Essex and Franklin County residents, including people in towns without a library."
+    },
     "non_residents": "unknown",
     "non_resident_fee": "unknown",
     "statewide": "unknown",
     "reciprocal": "unknown",
     "online_signup": "unknown"
   },
-  "perks": [],
-  "pages_read": []
+  "perks": [
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Free ebooks and downloadable audiobooks with a library card.",
+      "limits": "unknown",
+      "restrictions": "Participating library card required.",
+      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+      "url": "https://cefls.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Support - Clinton Essex Franklin Library System - OverDrive",
+          "url": "https://cefls.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "eBooks",
+          "url": "https://cefls.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Audiobooks",
+          "url": "https://cefls.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
+          "url": "https://cefls.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Malone Wead Library",
+          "url": "https://cefls.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Your library card is your admission ticket to thousands of free, quality ebooks, downloadable audiobooks, and also digital magazines. See a tutorial on how to browse and checkout items in our collection using OverDrive’s Libby app.",
+          "url": "https://cefls.org/library-patrons/overdrive/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "details": "Free digital magazines with a library card.",
+      "limits": "unknown",
+      "restrictions": "Participating library card required.",
+      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+      "url": "https://cefls.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Support - Clinton Essex Franklin Library System - OverDrive",
+          "url": "https://cefls.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Magazines",
+          "url": "https://cefls.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
+          "url": "https://cefls.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Malone Wead Library",
+          "url": "https://cefls.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Your library card is your admission ticket to thousands of free, quality ebooks, downloadable audiobooks, and also digital magazines. See a tutorial on how to browse and checkout items in our collection using OverDrive’s Libby app.",
+          "url": "https://cefls.org/library-patrons/overdrive/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://cefls.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-ny-cef.txt.gz"
+    },
+    {
+      "url": "https://cefls.org/library-patrons/overdrive/",
+      "date_read": "2027-01-01",
+      "snapshot": "cef-1.txt.gz"
+    },
+    {
+      "url": "https://cefls.org/how-do-i/",
+      "date_read": "2027-01-01",
+      "snapshot": "cef-7.txt.gz"
+    }
+  ]
 }
