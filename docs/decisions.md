@@ -1,5 +1,24 @@
 # Decisions
 
+## 2027-01-01 · Michigan and Illinois access reviews after #190 and #191
+
+- Added 52 benefits from named partner collections for 20 systems. No
+  additional local reads. Retained 12 robots exclusions. Three Illinois
+  robots requests timed out on January 1 (IL0247, IL0255, IL0256). Keep
+  those outages provisional with retries due on separate days, January 2
+  and 3 UTC at the earliest, even with partner evidence.
+- Matched Kansas Community Memorial Library in Illinois (IL0266) at 107
+  North Front Street. Its robots response was HTML. Richland Township
+  Library in Vestaburg (MI0289) failed TLS verification and is distinct
+  from Richland Community (MI0288). Both local reviews remain open.
+  MI0285 provided contacts and an attachment only. No attachment was opened.
+- Kept local no-website findings for Jonesboro (IL0262) and Pittsford
+  (MI0272) after checking directory entries and searching independently.
+  Pittsford's county listing points to social media. Expanded the saved
+  Woodlands excerpt to document magazines and partner borrowing.
+  Retained substantive local evidence on MI0281 and MI0282 collected
+  before redirects to excluded destinations.
+
 ## 2027-01-01 · Minnesota from Rushford through Harmony
 
 - Continued shard 4 in reverse roster order for MN0091 through MN0076.
