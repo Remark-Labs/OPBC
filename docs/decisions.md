@@ -1,5 +1,21 @@
 # Decisions
 
+## 2027-01-01 · Delaware statewide and regional benefits
+
+- [Delaware DNREC](https://dnrec.delaware.gov/environmental-justice/resources/)
+  confirms the resident day pass through the [Museum Pass program](https://lib.de.us/museum/).
+  Kept adult card eligibility and reservation limits separate from admission terms.
+  Stopped at the robots endpoints for answers.delawarelibraries.org and
+  delawarelibraries.libcal.com.
+- Frankford and Rehoboth both describe a $25 annual nonresident fee. Kept
+  local exceptions and limits with the issuing library. Kent County's
+  restricted services apply only to cards from that system or its mobile library.
+- [Kanopy](https://lib.de.us/kanopy/) uses tickets and [hoopla](https://lib.de.us/hoopla/)
+  counts borrows. Preserved the children's content and end-of-month exemptions.
+  The [January 20 PIN change](https://lib.de.us/eMedia/) is a future requirement.
+  Checked all 122 source excerpts against 24 saved pages and reviewed their
+  cached robots rules.
+
 ## 2027-01-01 · New York statewide and regional sources
 
 - Used [OWWL's NOVELny directory](https://novelny.owwl.org/) for 50
@@ -2809,6 +2825,27 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - MI0122. The library links to the general Michigan Activity Pass and hoopla sites and a regional OverDrive catalog. None of those pages names Pere Marquette, so they were logged as read without inferring local participation. The One Library Card page explicitly documents reciprocal use.
 - MI0116. The linked Suburban Library Cooperative directory explicitly names Fraser. Used complete service statements, including imperatives without terminal punctuation. Omitted label-only entries and incomplete descriptions.
 - MI0123. Genesee distinguishes online registration from nonresident card purchases. The free out-of-area option is conditional. Kept the MeLCat exclusion on paid nonresident cards and the in-branch restrictions on Ancestry and Candid. Classroom sets are borrowing privileges, distinct from themed kits.
+
+### Shard 3 · New Hampshire · Batch 16
+
+- NH0090 · City sources distinguish East Rochester from the downtown Rochester library. Searches for the East Rochester library and catalog yielded historical notices, third-party listings and unrelated New York results. No public site identified. Did not attribute NH0089 services to this institution.
+- NH0091 · The New & Current Book Lists page offers the possibility of borrowing from another library. Preserved the tentative wording and the original sentence without terminal punctuation.
+- NH0093 · The dedicated museum page returned a title only. No pass recorded. The homebound delivery section confirms delivery options and eligible groups.
+- NH0094 · The homepage states four Hoopla checkouts monthly and the downloads page states three. Kept both sentences and marked the limit unknown. Snowshoes are listed as coming soon.
+- NH0095 · The museum page explicitly covers reservations in 2026. No evidence of 2027 availability was present.
+- NH0101 · The city library homepage returned HTTP 403 after a successful robots check. Stopped on this host and deferred the record.
+- NH0107 · Hill Library’s robots endpoint timed out on the first attempt and returned HTTP 409 on the second. No usable rules or content pages. Stopped on this host and deferred the record.
+- NH0099 · The museum and services URL displayed Friends membership information. The home page has a museum passes heading without supporting details. No pass recorded.
+- NH0097 · The town robots endpoint redirected to webgen1files1.revize.com/sandwichnh/robots.txt. The destination host’s wildcard disallow covers the redirected path. Stopped before retrieving that path, leaving the town’s own policy unresolved. Stopped on this host and deferred the record.
+- NH0106 · Omitted the Mariposa pass marked as coming soon. The technology page lists iPads but does not establish take-home borrowing. Recorded availability under other.
+- NH0110 · The services page states the nonresident fees in sentences and the fee table agrees. The compressed borrowing table does not provide full loan-policy sentences. Omitted those values.
+- NH0111 · The services page is a list of headings. Recorded only resources described on the dedicated pages.
+- NH0113 · Richardson’s public pages contain library updates, contact details and meeting notices. No sentence supporting a cardholder benefit was found.
+- NH0116 · Surry lists its general book collection and events. No borrowing terms or additional qualifying service was stated.
+- NH0118 · Swanzey’s public library page gives building history without service terms. The separate catalog host [disallows all paths](https://strattonfreelnh.booksys.net/robots.txt). No catalog content read. Status reflects the accessible municipal page.
+- NH0115 · The Library of Things page describes six specific items in sentences. Omitted the other label-only entries. Museum reimbursement may supplement an admission pass.
+- NH0121 · Squam Lakes was marked closed for winter. Excluded that offer and retained year-round listings with explicit terms.
+- NH0122 · Kept the public resource descriptions and omitted access credentials. Neither a login nor a form submission was attempted.
 
 ## Worker 2, 2027-01-01, sixteenth batch
 
