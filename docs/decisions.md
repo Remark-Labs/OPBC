@@ -1,5 +1,21 @@
 # Decisions
 
+## 2027-01-01 · Kentucky membership and site review after batch 7
+
+- Matched eleven systems by name to the saved [Kentucky Libraries
+  Unbound directory](https://kyunbound.overdrive.com/support/card).
+  The [state directory](https://kdla.ky.gov/Library-Support/Pages/Public-Library-Directory.aspx)
+  identifies Anderson Public Library in Lawrenceburg, Goodnight Memorial
+  in Franklin and the Pike County main office on Lee Avenue in Pikeville.
+  Keep nine robots exclusions and the Goodnight 403 review open. Pike's
+  two January 1 timeouts do not count toward later retry days.
+- For Owsley County, the state directory lists a social profile. The
+  [association directory](https://kpla.org/public-library-directory/)
+  confirms the same phone number. Independently searched name, town,
+  address, phone, catalog and online resource terms. No dedicated public
+  site or catalog surfaced. Keep the documented no_website disposition.
+  No digital membership inferred for Owsley or Menifee.
+
 ## 2027-01-01 · Independent evidence after shard 3 corrections
 
 - Matched 31 systems to the saved Missouri Libraries 2Go member list,
