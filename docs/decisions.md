@@ -1600,6 +1600,19 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-01 · Worker 5 · Batch 15
+
+- IN0208 lists card types and prices only in a table. Left eligibility and fees unknown without a supporting sentence. Used the separate room availability and circulation statements.
+- IN0189 announces new printing prices effective January 11, 2027. Did not use those future rates as current terms.
+- IN0217 used the library’s YouSeeMore pages after the directory address failed certificate verification twice. Its meeting room policy names the directory domain. No certificate checks were disabled.
+- IN0214 lists $70 for PLAC on its card page and $65 on Policies & Fees. Left the price unresolved. Digital links without service sentences were omitted.
+- IN0218 confirms database access at both branches. Resource icons did not survive text extraction, so individual remote access terms are included only when stated in words.
+- IN0219 uses ambiguous decimal cent amounts for copy and fax charges. Left rates unknown.
+- IN0223 explicitly discontinues Chilton Library and Gale Courses on its research page. Excluded both services.
+- IN0215 lists Library of Things categories and browsing instructions but gives no borrowing sentence on that page. Omitted the lending claim.
+- IN0224 robots rules exclude /about, including FAQ and policies. Used the allowed service and resource pages only. The cake pan page supplied no lending sentence.
+- IN0233 circulation policy is a PDF. Left card eligibility unknown and omitted the temporarily unavailable Annex.
+
 ## 2027-01-01 · Worker 5 · Batch 14
 
 - IN0169 used Dublin’s posted Evergreen circulation policy, amended in 2014. Excluded the recommendation tool requiring a different library’s card.
