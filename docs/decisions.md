@@ -2949,6 +2949,21 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - IL0106. The [Illinois L2 directory](https://librarylearning.org/willow-branch-township-library) confirms Willow Branch Township Library in Cisco and its website.
 - IL0107. Clarendon Hills explicitly limits button makers, the Brother sewing machine and Cricut to in-library use. Applied those exceptions to the general two-week borrowing rule.
 
+## Worker 2, 2027-01-01, seventeenth batch
+
+- IL0108. Clayton lists Kindles for patron use without confirming take-home borrowing. Used other for this equipment and left checkout terms unknown.
+- IL0110. Clover lists Boundless for digital borrowing. Preserved the named offering without inferring a replacement platform. The FAQ confirms paid nonresident cards without a price.
+- IL0116 and IL0125. Cook Memorial and Crystal Lake each timed out on two separate connection attempts for robots.txt. No content was requested. Both are provisional outages.
+- IL0110. The resource page offers nonprofits free use even after hours. The community room page lists $15 per hour outside opening hours without addressing exceptions. Retained both and left the after-hours nonprofit rate unknown.
+- IL0129. Danville’s posted nonresident fee expired April 30, 2026. Recorded it as historical and left the current amount unknown.
+- IL0134 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Deerfield Public Library](https://www.deerfieldlibrary.org/). The robots endpoint returned HTTP 403. Deferred without reading content.
+- IL0120. Dry Point’s pages offered labels without sentences confirming services. The separate catalog host disallows access, so no catalog content was read.
+- IL0123. Omitted the orchestra offer referring to the 2025–26 season. Storytime-to-Go is a take-home kit.
+- IL0126, IL0136 and IL0137. Directory and locality searches found no library website for Cutler, Goose Creek or Ayer. Social profiles were not treated as public library sites.
+- IL0128. The [Illinois L2 listing](https://librarylearning.org/danvers-township-library) confirms the Danvers site. Used the FAQ for card terms.
+- IL0129. The loan policy mentions tablets for high school students without identifying the model. Did not apply those terms to the separately advertised Kindle Fire books collection.
+- IL0135. Used the first database results page within the eight-page limit. Omitted listings marked coming soon.
+
 ## 2027-01-01 · Worker 1 · Eleventh batch
 
 - NY0057. The subject and verb introducing the Mayville services list apply to the seven items that follow. I kept the whole passage, used the separate meeting room policy for room access and omitted digital menu labels.
