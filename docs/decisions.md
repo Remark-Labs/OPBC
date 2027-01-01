@@ -1,5 +1,29 @@
 # Decisions
 
+## 2027-01-01 · Montana systems MT0083 through MT0075
+
+- [Belt](https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=919)
+  lists www.beltlibrary.org. Both robots attempts failed certificate
+  hostname validation. Keep TLS checks enabled and retry on later dates.
+  [Wibaux](https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=882)
+  lists a catalog whose robots rules exclude collection. No catalog pages
+  requested. Keep partner evidence and flag local access.
+- [Petroleum County](https://petroleumcolibrary.wixsite.com/petroleum-county)
+  explicitly serves the surrounding public. The [state directory](https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=660)
+  classifies it as public. Exclude school services. [Roosevelt County](https://rooseveltcountylibrary.org/services)
+  waives interlibrary loan charges but separately charges for items left
+  uncollected. Preserve both terms. At [Meagher](https://www.meaghercountycitylibrary.org/online-library-resources.html)
+  record the seven monthly hoopla checkouts. Its broad Libby wording
+  does not settle individual title limits.
+- [West Yellowstone](https://westyellowstonepubliclibrary.org/librarycard/)
+  specifies a fee for Island Park and select Yellowstone areas. Do not
+  apply it to all nonresidents. The age rules cover under and over 12
+  without settling age 12. The local resource links do not imply free
+  attraction admission. [Madison County](https://madisoncountymt.gov/295/Thompson-Hickman-County-Library)
+  uses an introductory clause completed by its list. Preserve that
+  continuous passage for the services it identifies. The local museum
+  description does not promise cardholder entry.
+
 ## 2027-01-01 · Montana public systems MT0807 through MT0801
 
 - [Woodenlegs](https://woodenlegslibrary.com/about) explicitly serves the
