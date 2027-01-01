@@ -50,7 +50,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "Fine-free borrowing",
       "limits": "unknown",
       "restrictions": "unknown",
@@ -60,7 +60,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "Renewals",
       "limits": "Two renewals.",
       "restrictions": "Excludes museum passes and items with holds.",
@@ -70,7 +70,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "public_computers_and_wifi",
       "name": "Public computers",
       "limits": "unknown",
       "restrictions": "unknown",
@@ -80,7 +80,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "interlibrary_loan",
       "name": "Interlibrary loan",
       "limits": "unknown",
       "restrictions": "unknown",
@@ -110,7 +110,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "document_services",
       "name": "Copier",
       "limits": "unknown",
       "restrictions": "unknown",
@@ -120,12 +120,22 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "in_person_services",
+      "type": "document_services",
       "name": "Fax service",
       "limits": "unknown",
       "restrictions": "unknown",
       "quote": "The library also offers fax sending and receipt services.",
       "details": "Send and receive faxes.",
+      "url": "https://burlingtonctlibrary.org/about-the-library/library-services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Black and white and color computer printouts are available.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Computer printouts are .20 cents per black and white page and .50 cents per color page.",
       "url": "https://burlingtonctlibrary.org/about-the-library/library-services/",
       "date_read": "2027-01-01"
     }

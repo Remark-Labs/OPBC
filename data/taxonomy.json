@@ -69,9 +69,29 @@
     "examples": ["Vegetable seed packets", "Native wildflower seed exchange"],
     "services": ["Seed Library", "Seed Exchange"]
   },
+  "interlibrary_loan": {
+    "definition": "Request an item from another library or consortium for pickup through the home library.",
+    "examples": ["Interlibrary book request", "Consortium lending"],
+    "services": ["Interlibrary Loan", "Prospector", "AspenCat", "South Dakota Share-It"]
+  },
+  "public_computers_and_wifi": {
+    "definition": "Use the library’s computers, on-site laptops, internet connections or wireless network.",
+    "examples": ["Guest computer pass", "Parking lot wireless access"],
+    "services": ["Wi-Fi", "Public computers", "Computer User Card"]
+  },
+  "document_services": {
+    "definition": "Print, copy, fax or scan ordinary documents locally or through a remote print service.",
+    "examples": ["Mobile printing", "Scan to email", "Fax service"],
+    "services": ["Princh", "PrinterOn", "SmartALEC", "ePRINTit"]
+  },
+  "borrowing_holds_and_fines": {
+    "definition": "Local circulation benefits including borrowing privileges, reservations, renewals and relief from overdue fines.",
+    "examples": ["Suspending a hold", "Automatic renewals", "Fine-free borrowing"],
+    "services": ["My First Library Card", "Courtesy Renewals", "Lucky Day"]
+  },
   "other": {
     "definition": "A documented patron benefit that fits none of the named categories.",
-    "examples": ["Fine forgiveness program", "Home delivery of holds"],
-    "services": ["Books by Mail", "Food for Fines"]
+    "examples": ["Bookmobile", "Home delivery of holds"],
+    "services": ["Books by Mail", "Talking Book Service"]
   }
 }

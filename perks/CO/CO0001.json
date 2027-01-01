@@ -20,7 +20,7 @@
   },
   "perks": [
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "Physical borrowing",
       "limits": "250 items at once",
       "restrictions": "unknown",
@@ -30,7 +30,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "public_computers_and_wifi",
       "name": "Computer access",
       "limits": "unknown",
       "restrictions": "unknown",
@@ -50,7 +50,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "in_person_services",
+      "type": "document_services",
       "name": "Printing",
       "limits": "$5 or 50 pages per day",
       "restrictions": "unknown",
@@ -60,7 +60,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "Fine-free borrowing",
       "limits": "unknown",
       "restrictions": "unknown",
@@ -197,6 +197,16 @@
       "details": "Films and documentaries",
       "quote": "Watch high-quality and award-winning films and documentaries from around the world.",
       "url": "https://www.anythinklibraries.org/digital-library/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Automatic renewals",
+      "details": "Most items automatically renew when no one is waiting.",
+      "limits": "Up to three times.",
+      "restrictions": "unknown",
+      "quote": "Friendly reminder: Most items renew automatically up to 3 times as long as no one else is waiting for them.",
+      "url": "https://www.anythinklibraries.org/get-a-library-card/",
       "date_read": "2027-01-01"
     }
   ],

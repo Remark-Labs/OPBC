@@ -15,7 +15,7 @@
   },
   "perks": [
     {
-      "type": "other",
+      "type": "public_computers_and_wifi",
       "name": "Public computers",
       "limits": "unknown",
       "restrictions": "unknown",
@@ -25,7 +25,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "Automatic renewal",
       "limits": "One renewal.",
       "restrictions": "Excludes new materials and items on hold.",
@@ -35,7 +35,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "in_person_services",
+      "type": "document_services",
       "name": "Faxing",
       "limits": "unknown",
       "restrictions": "unknown",
@@ -45,7 +45,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "in_person_services",
+      "type": "document_services",
       "name": "Scanning",
       "limits": "unknown",
       "restrictions": "unknown",
@@ -55,7 +55,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "Fine-free borrowing",
       "limits": "unknown",
       "restrictions": "unknown",

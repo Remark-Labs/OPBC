@@ -16,7 +16,7 @@
   "perks": [
     {
       "name": "Public computers",
-      "type": "makerspace_and_equipment",
+      "type": "public_computers_and_wifi",
       "details": "Those with Established Cards, E-Cards, or Internet Cards are all able to use our computers.",
       "quote": "Those with Established Cards, E-Cards, or Internet Cards are all able to use our computers.",
       "url": "https://marcolibrary.org/faq/",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Printing assistance",
-      "type": "in_person_services",
+      "type": "document_services",
       "details": "Our printer is available for patron and non-patron use. Staff is more than happy to help anyone use the printer.",
       "quote": "Our printer is available for patron and non-patron use. Staff is more than happy to help anyone use the printer.",
       "url": "https://marcolibrary.org/faq/",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Online reservations",
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "details": "Reserve items through the online catalog.",
       "quote": "Yes! To reserve an item online, you need to go to our Catalog and sign in to your account. From there, you can search for whichever item(s) you’re looking for. Once you click on it, it will bring up that item’s record in our system.",
       "url": "https://marcolibrary.org/faq/",
@@ -73,6 +73,36 @@
       "date_read": "2027-01-01",
       "limits": "unknown",
       "restrictions": "unknown"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Internet Card",
+      "details": "Free computer-only card for visitors without library cards.",
+      "limits": "Valid for one year.",
+      "restrictions": "Valid ID or driver’s license. Out-of-state ID accepted.",
+      "quote": "If you do not have a card with us, we can create a free Internet Card for you. These are good for a year and are only for computer use. To get one, all you need to bring in is a valid ID or driver’s license. It does not have to be an Arkansas ID.",
+      "url": "https://marcolibrary.org/faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Fax service",
+      "details": "Fax documents at the library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Can I print something at the Library? Can I fax or scan something?\nYes, yes, and yes!",
+      "url": "https://marcolibrary.org/faq/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Scan documents at the library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Can I print something at the Library? Can I fax or scan something?\nYes, yes, and yes!",
+      "url": "https://marcolibrary.org/faq/",
+      "date_read": "2027-01-01"
     }
   ],
   "pages_read": [

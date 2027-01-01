@@ -15,7 +15,7 @@
   },
   "perks": [
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "Overdue fine elimination",
       "details": "No overdue fines on APL materials.",
       "limits": "unknown",
@@ -172,6 +172,16 @@
       "restrictions": "unknown",
       "quote": "Science Reference Center is a research database that provides access to hundreds of science encyclopedias, reference books, periodicals, and other sources.",
       "url": "https://www.anchoragelibrary.org/resources/research/databases-a-to-z/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Internet computers",
+      "details": "Use internet computers with a library account.",
+      "limits": "unknown",
+      "restrictions": "Library account.",
+      "quote": "With a library account, you can check out books and movies, use Internet computers, and download e-books, audio books, and music!",
+      "url": "https://www.anchoragelibrary.org/about/using-the-library/library-cards-borrowing/",
       "date_read": "2027-01-01"
     }
   ],

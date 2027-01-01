@@ -1,5 +1,21 @@
 # Decisions
 
+## 2027-01-01 · Recurring services in the first 137 records
+
+- The first 137 merged library records used `other`, in-person help and
+  makerspace equipment for recurring services. Added four types after reading
+  the saved evidence. Reclassified 61 public computing and internet claims,
+  41 document services, 25 interlibrary loans and 54 circulation benefits.
+  The [schema](SCHEMA.md#common-service-boundaries) records their boundaries.
+- Searched the saved main text for additional descriptions, including common
+  spelling variants. Reviewed matches in context and added 25 claims from
+  original snapshots with their original URLs and dates. A disallowed visitor
+  loan or a mention of an unavailable service does not qualify. No library
+  site was revisited for this work.
+- The second Alaska batch reported title-only visits at Sutton, Talkeetna,
+  Willow and Trapper Creek. Flagged all four for substantive reading. Logged
+  Skagway's two initial timeouts as one failure day.
+
 ## 2027-01-01 · Shard 4 coordinator coverage
 
 - The worker stopped after 14 unmerged Alabama drafts. Work down from

@@ -80,7 +80,7 @@
       "quote": "All Alaska residents can use SLED databases, which are supported by the Alaska State Library."
     },
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "Renewals",
       "details": "Renew online, by phone or in person.",
       "limits": "Most items can be renewed twice.",
@@ -90,7 +90,7 @@
       "quote": "Library items may be renewed online, in person, or by phone."
     },
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "Overdue fine elimination",
       "details": "No late fines for items returned in good condition.",
       "limits": "unknown",
@@ -98,6 +98,16 @@
       "url": "https://www.valdezak.gov/178/Library-Policies",
       "date_read": "2027-01-01",
       "quote": "No fines will be charged for late items, as long as they are returned in good condition."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Materials can be borrowed through interlibrary loan.",
+      "limits": "Renewals follow the lending library’s rules.",
+      "restrictions": "unknown",
+      "quote": "Items borrowed from another Library through the interlibrary loan (ILL) process or as holds from another Alaska Library Network member library are subject to the lending library's renewal policies.",
+      "url": "https://www.valdezak.gov/178/Library-Policies",
+      "date_read": "2027-01-01"
     }
   ],
   "pages_read": [

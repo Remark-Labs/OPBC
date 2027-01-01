@@ -15,7 +15,7 @@
   },
   "perks": [
     {
-      "type": "other",
+      "type": "interlibrary_loan",
       "name": "Interlibrary loan",
       "details": "Request materials nationwide. A $3 postage donation is suggested.",
       "limits": "Lending library policies apply.",
@@ -25,7 +25,7 @@
       "quote": "Interlibrary Loan Service (ILL) is a network of participating libraries that allows cardholders with full borrowing privileges the ability to request materials from libraries across the country."
     },
     {
-      "type": "makerspace_and_equipment",
+      "type": "public_computers_and_wifi",
       "name": "Public computers and internet",
       "details": "Free computer and internet access for community members and visitors.",
       "limits": "30 minutes with an extension possible if no one is waiting.",
@@ -35,7 +35,7 @@
       "quote": "The Gustavus Public Library offers free access to computers and internet to all community members and visitors."
     },
     {
-      "type": "in_person_services",
+      "type": "document_services",
       "name": "Printing and copying",
       "details": "Black and white text costs $0.25 per page, color text $0.50 and color graphics $1.",
       "limits": "During library hours.",
@@ -45,7 +45,7 @@
       "quote": "Printing and copying are available for public use during library hours at a cost of 25 cents per page for black and white text, 50 cents a page for colored text, and $1 per page for color images or graphics."
     },
     {
-      "type": "in_person_services",
+      "type": "document_services",
       "name": "Fax",
       "details": "Public fax service costs $1 per fax regardless of length.",
       "limits": "unknown",
@@ -55,7 +55,7 @@
       "quote": "The library fax is available for public use at a rate of $1 per fax, regardless of the number of pages being faxed."
     },
     {
-      "type": "in_person_services",
+      "type": "document_services",
       "name": "Scanning",
       "details": "Scan to email or USB for free.",
       "limits": "unknown",
@@ -65,7 +65,7 @@
       "quote": "Scanning to email or USB is free of charge."
     },
     {
-      "type": "in_person_services",
+      "type": "document_services",
       "name": "Free document printing",
       "details": "Print government or legal documents for free.",
       "limits": "Up to four pages.",

@@ -10,17 +10,17 @@
   },
   "perks": [
     {
-      "type": "makerspace_and_equipment",
-      "name": "Public computers and equipment",
-      "details": "Use computers, scanners, printers and copiers.",
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Computers are available at both libraries.",
       "limits": "unknown",
       "restrictions": "unknown",
       "url": "https://monsen.biblionix.com/catalog/",
       "date_read": "2027-01-01",
-      "quote": "BOTH LIBRARIES HAVE COMPUTERS, SCANNERS, PRINTERS, and COPY MACHINES"
+      "quote": "BOTH LIBRARIES HAVE COMPUTERS, SCANNERS,\nPRINTERS, and COPY MACHINES"
     },
     {
-      "type": "other",
+      "type": "public_computers_and_wifi",
       "name": "Wi-Fi",
       "details": "Wireless access in the parking lot and near the library.",
       "limits": "24/7",
@@ -28,6 +28,16 @@
       "url": "https://monsen.biblionix.com/catalog/",
       "date_read": "2027-01-01",
       "quote": "WIFI is available 24/7 \"without a password,\" at both library’s parking lot and near the library buildings."
+    },
+    {
+      "type": "document_services",
+      "name": "Printing, scanning and copying",
+      "details": "Both libraries have printers, scanners and copy machines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "BOTH LIBRARIES HAVE COMPUTERS, SCANNERS,\nPRINTERS, and COPY MACHINES",
+      "url": "https://monsen.biblionix.com/catalog/",
+      "date_read": "2027-01-01"
     }
   ],
   "pages_read": [

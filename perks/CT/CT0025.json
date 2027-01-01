@@ -30,7 +30,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "document_services",
       "name": "Black and white printing",
       "limits": "unknown",
       "restrictions": "unknown",
@@ -40,7 +40,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "document_services",
       "name": "Color printing",
       "limits": "unknown",
       "restrictions": "unknown",
@@ -50,12 +50,32 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "in_person_services",
+      "type": "document_services",
       "name": "Fax service",
       "limits": "unknown",
       "restrictions": "Residents.",
       "quote": "Fax service is available to residents.",
       "details": "Residents can send faxes.",
+      "url": "https://www.chaplinpubliclibrary.org/services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers and Wi-Fi",
+      "details": "Free computer access with internet, wireless networking and office software.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Free computer access with Internet, wifi, scanning and office software.",
+      "url": "https://www.chaplinpubliclibrary.org/services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Scanning is available with free computer access.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Free computer access with Internet, wifi, scanning and office software.",
       "url": "https://www.chaplinpubliclibrary.org/services/",
       "date_read": "2027-01-01"
     }

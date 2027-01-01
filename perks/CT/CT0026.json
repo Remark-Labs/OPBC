@@ -125,7 +125,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "public_computers_and_wifi",
       "name": "Internet computers",
       "limits": "One hour per session.",
       "restrictions": "unknown",
@@ -135,7 +135,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "public_computers_and_wifi",
       "name": "Wi-Fi",
       "limits": "unknown",
       "restrictions": "unknown",
@@ -145,32 +145,52 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "document_services",
       "name": "Printing",
       "limits": "unknown",
       "restrictions": "unknown",
-      "quote": "A printer is available at a cost of $0.15 per page for black and white printed, $.25 for color.",
-      "details": "Print in black and white for $0.15 or color for $0.25 per page.",
+      "quote": "A printer is available at a cost of $0.15 per page for black and white printed, $.25 for color. Wireless printing is also available.",
+      "details": "Print in black and white for $0.15 per page or color for $0.25. Wireless printing available.",
       "url": "https://www.chesterctlibrary.com/resources",
       "date_read": "2027-01-01"
     },
     {
-      "type": "in_person_services",
+      "type": "document_services",
       "name": "Fax service",
       "limits": "unknown",
       "restrictions": "unknown",
-      "quote": "Fax service is also available for outbound faxing only.",
+      "quote": "Fax service is also available for outbound faxing only. The cost for this service is $1.00 per page.",
       "details": "Outbound faxing for $1 per page.",
       "url": "https://www.chesterctlibrary.com/resources",
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "interlibrary_loan",
       "name": "Interlibrary loan",
       "limits": "unknown",
       "restrictions": "unknown",
       "quote": "If Chester Library doesn’t own an item that you want, it is quite likely that it can be borrowed from another library through Interlibrary Loan (ILL).",
       "details": "Request items from other libraries.",
+      "url": "https://www.chesterctlibrary.com/resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Photocopying",
+      "details": "A self-service photocopier is available.",
+      "limits": "$0.15 per black and white page.",
+      "restrictions": "unknown",
+      "quote": "A black & white, self-serve photocopier is available for use at a cost of $0.15 per page for black and white, $.25 per page for color.",
+      "url": "https://www.chesterctlibrary.com/resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Scan to email",
+      "details": "Scan documents to email using the copier.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Our copier also has the capability to scan documents to your email.",
       "url": "https://www.chesterctlibrary.com/resources",
       "date_read": "2027-01-01"
     }

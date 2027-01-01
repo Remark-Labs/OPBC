@@ -30,7 +30,7 @@
   },
   "perks": [
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "Automatic renewals",
       "details": "Eligible loans renew three days before the due date with a text or email notice.",
       "limits": "Most items can renew three times. Excludes Rapid Reads and items with holds.",
@@ -40,7 +40,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "Overdue fine elimination",
       "details": "Late fees have been discontinued.",
       "limits": "Lost or damaged items incur replacement charges.",
@@ -50,7 +50,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "My First Library Card",
       "details": "Children can borrow physical materials and use library databases.",
       "limits": "Up to 50 children’s items. Excludes Libby and Kanopy. Expires every three years.",
@@ -60,7 +60,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "Hold suspension",
       "details": "Freeze an existing hold without losing the position in line.",
       "limits": "Until reactivation or one year from the original freeze.",
@@ -130,7 +130,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "interlibrary_loan",
       "name": "Interlibrary loan",
       "details": "Request an item outside the library collection.",
       "limits": "unknown",
