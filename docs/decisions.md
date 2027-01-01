@@ -1,5 +1,25 @@
 # Decisions
 
+## 2027-01-01 · South Carolina systems SC0018 through SC0014
+
+- Read five systems in descending order using the state directory and the
+  existing SCLENDS roster. Fairfield and Colleton list policies without
+  readable card terms on their HTML policy pages. Dillon's borrowing
+  page describes account use but does not establish signup rules.
+  Leave unsupported answers unknown. No linked documents were opened.
+- Retain Dorchester's complete question and answer on loan periods,
+  including the table headings and units. Apply the separate $2 daily
+  late fee only to interlibrary loans. Berkeley reciprocal borrowers need
+  an upgrade for SCLENDS. The separate research page timed out.
+- Keep Dillon's ambiguous decimal-cent printing and fax rates verbatim.
+  Darlington documents an exemption for enrolled students living locally
+  without stating the general nonresident price. Its digital collection
+  and reciprocal cards are independently supported on the county site.
+- Checked the Alaska and California exclusions after #86 and the earlier
+  shard 3 corrections against state and partner citations. No additional
+  denied sources found. Calexico retains library evidence independent of
+  the excluded city host. West Plains retains its city evidence.
+
 ## 2027-01-01 · Indiana borrowing fees and access boundaries
 
 - The [state PLAC rules](https://www.in.gov/library/about/general-information/policies-of-the-indiana-state-library/plac-rules-and-guidelines/)

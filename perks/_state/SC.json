@@ -1832,13 +1832,20 @@
       "topic": "shared_ebooks",
       "type": "ebooks_and_audiobooks",
       "name": "Palmetto Library Consortium digital collection",
-      "scope": "Marlboro County library users.",
+      "scope": "Marlboro and Darlington county library users.",
       "details": "Access e-books and e-audiobooks through the consortium. Contact the library for account setup information.",
       "limits": "unknown",
       "restrictions": "unknown",
       "quote": "Access to thousands of eBooks and eAudiobooks through the Palmetto Library Consortium. Call the library for more info on setting up your account!",
       "url": "https://edelmanpubliclibrary.org/index.html",
-      "date_read": "2027-01-01"
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Digital Books & Audiobooks for Adults - Libby & the Palmetto Consortium\nPalmetto Library Consortium\nBorrow e-books and e-audiobooks for free with Libby, an easy to use reading app from Overdrive, and your library card.\nThere are thousands of e-books and e-audiobooks, hand-selected by the Library’s staff, available for reading or listening. Explore the collection through Libby.",
+          "url": "https://darlington-lib.org/resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
     },
     {
       "topic": "reciprocal_cards",
@@ -1886,6 +1893,44 @@
         {
           "quote": "+ Reciprocal Counties\nFor: Residents of Anderson, Laurens, Pickens, or Spartanburg County\nCost: Free\nRequired: Photo ID, proof of address, verification of home county library membership in good standing\nCheckout limits if found to be in good standing with home Library System: Standard with the following exceptions:\nCannot Access\nInterlibrary Loan\nMuseum & Park Passes\nDownload & Streaming Services\nReserve a Meeting Room (available on walk-in basis only)\nCard update: Every year",
           "url": "https://www.greenvillelibrary.org/get-a-card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "other",
+      "name": "Dorchester reciprocal card for Berkeley County residents",
+      "scope": "Berkeley County residents at Dorchester County Library.",
+      "details": "Apply for a free one-year card at the library or bookmobile with identification and address proof.",
+      "limits": "Local materials only. SCLENDS access is $35 per year.",
+      "restrictions": "unknown",
+      "quote": "A Dorchester County Library card can be obtained at one of our branch locations or from the Bookmobile. Library cards are free for Dorchester County residents, Dorchester County property owners, active duty military members, Dorchester District 2 & 4 teachers and students, and Berkeley County residents (through a reciprocal borrowing agreement)*.\nTo receive a card, you must complete an application and present current identification with proof of address indicating residence or property ownership within Dorchester County or Berkeley County. Teachers will be asked to show current proof of employment, and students will be asked to show current school identification.\nWith proper identification, a card will be issued and ready to use the same day. Cards for Dorchester County residents and property owners are valid for two years from date of issue or renewal. All other cards are valid for one year from date of issue or renewal.",
+      "url": "https://www.dorchesterlibrarysc.org/how-do-i/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "*Berkeley County Residents are restricted to borrowing Dorchester County Library materials under the reciprocal agreement. You have the option to access materials from all SCLends libraries for an annual fee of $35.00.",
+          "url": "https://www.dorchesterlibrarysc.org/how-do-i/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "other",
+      "name": "Darlington reciprocal borrowing",
+      "scope": "Partner consortium and reciprocal library cardholders at Darlington County Library System.",
+      "details": "Register for a non-fee card by presenting a current home card.",
+      "limits": "unknown",
+      "restrictions": "Home card in good standing.",
+      "quote": "A non-resident customer from a consortium member or an individual library with which we have reciprocal borrowing agreement must present a current, valid card from their home library at the time of registration.\nA Library card is valid for three years. The Library reserves the right to annually confirm a customer’s residency status and contact information.\nResident Non-fee Card\nStandard card issued to a resident, property owner, someone employed in Darlington County, or a holder of a card from a consortium member or an individual library with which we have a reciprocal borrowing agreement.",
+      "url": "https://darlington-lib.org/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To Qualify for a Darlington County Library System Card\nReside at a valid address within the county.\nOwn property within the county and show a current real estate property tax receipt.\nEmployed within the County and provide proof of that employment.\nA library card holder in good standing with a consortium member or an individual library with which the Library has a reciprocal borrowing agreement.",
+          "url": "https://darlington-lib.org/get-a-library-card/",
           "date_read": "2027-01-01"
         }
       ]
@@ -2001,6 +2046,21 @@
       "url": "https://www.greenvillelibrary.org/download-stream",
       "date_read": "2027-01-01",
       "snapshot": "sc21-dig.txt.gz"
+    },
+    {
+      "url": "https://www.dorchesterlibrarysc.org/how-do-i/",
+      "date_read": "2027-01-01",
+      "snapshot": "sc-dorhow.txt.gz"
+    },
+    {
+      "url": "https://darlington-lib.org/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "snapshot": "sc-darcard.txt.gz"
+    },
+    {
+      "url": "https://darlington-lib.org/resources/",
+      "date_read": "2027-01-01",
+      "snapshot": "sc-darres.txt.gz"
     }
   ]
 }
