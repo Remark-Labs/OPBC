@@ -1,5 +1,25 @@
 # Decisions
 
+## 2027-01-01 · Nevada statewide and regional access
+
+- Use the [state library's license guide](https://nsla.nv.gov/databases-librarystaff/home)
+  together with the [EBSCO directory](https://ns019054.stacksplatform.com/databases).
+  Of 28 entries, 22 explicitly include public libraries. Do not count
+  the remaining six as public offers. Preserve the stated June 2027
+  contract end dates. LinkedIn Learning has a separate annual renewal
+  and only five named participating systems. Candid is on site only.
+- [State card rules](https://nsla.nv.gov/library-cards-and-policies/library-card-application)
+  distinguish access to the Nevada State Library collection from
+  [Silver Star](https://silverstarcoop.overdrive.com/support/card).
+  The state card cannot be used for Silver Star. Use each program's
+  own member list. Keep Carson City digital limits local and record
+  Henderson registration separately from Boulder City eligibility.
+- The [park pass](https://parks.nv.gov/about/library-pass) is available
+  through participating libraries. Preserve museum admission, one-vehicle
+  capacity and separate activity fees. Do not assign it to every system.
+  An alternate Henderson host failed TLS hostname verification. No
+  content was read there and verification remained enabled.
+
 ## 2027-01-01 · Local access and partner evidence after batches 94 and 96
 
 - Butte and Imperial county court pages establish partner evidence only.
