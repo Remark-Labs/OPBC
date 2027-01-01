@@ -1,5 +1,25 @@
 # Decisions
 
+## 2027-01-01 · Maryland state and regional benefits
+
+- The [Eastern Shore](https://www.esrl.org/pages/services.html) and
+  [Southern Maryland](https://smrla.org/our-services/) networks describe
+  different borrowing and digital services. Kept local Marina loan
+  limits and registration rules with their issuing systems. Western
+  Maryland's shared catalog alone did not establish reciprocal privileges.
+- [Kent County](https://kentcountylibrary.org/explore-discover-and-find/library-of-things.php)
+  explicitly lends an annual pass. The state park reading program and
+  retail pass terms do not establish statewide library admission.
+- [Maryland’s Digital Library](https://maryland.overdrive.com/support/card)
+  names Anne Arundel, Cecil, Harford, Wicomico and Worcester.
+  [Montgomery County](https://mcplmd.overdrive.com/support/card) has its
+  own collection. Credited only the named partners. All six local reviews
+  remain open, including the unresolved robots 403 at Wicomico.
+- Stopped at crawler exclusions for www.slrc.info and
+  www.marylanddcdl.org, including the Sailor redirect to SLRC. Used
+  archived public library descriptions and the state agency's account
+  of its oversight. Kept the Somerset Libby instructions local.
+
 ## 2027-01-01 · Montana MT0074 through MT0064 and local read accounting
 
 - After the New Hampshire merge, added the initial failures for NH0005,
