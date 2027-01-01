@@ -1,5 +1,5 @@
 {
-  "status": "blocked_by_robots",
+  "status": "done",
   "card": {
     "residents": "unknown",
     "non_residents": "unknown",
@@ -8,6 +8,45 @@
     "reciprocal": "unknown",
     "online_signup": "unknown"
   },
-  "perks": [],
-  "pages_read": []
+  "perks": [
+    {
+      "type": "interlibrary_loan",
+      "name": "PrairieCat staff requests",
+      "details": "Library staff request materials for patrons from other PrairieCat libraries.",
+      "limits": "Staff-initiated holds.",
+      "restrictions": "Patrons of a Union List member.",
+      "quote": "Union List members have their holdings in the PrairieCat database, and share their resources with other PrairieCat libraries. Union List libraries use staff-initiated holds to request materials for their users from other PrairieCat libraries.",
+      "url": "https://support.prairiecat.info/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Moore Memorial Library District\nAddress\n509 Main Street\nPost Office Box 325\nHillsdale, IL 61257",
+          "url": "https://support.prairiecat.info/library/moore-memorial-library-district",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "PrairieCat Status\nUnion Listing",
+          "url": "https://support.prairiecat.info/library/moore-memorial-library-district",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Agency Name\nMoore Memorial Library District\nLibrary Type\nPublic",
+          "url": "https://support.prairiecat.info/library/moore-memorial-library-district",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://support.prairiecat.info/library/moore-memorial-library-district",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-moore.txt.gz"
+    },
+    {
+      "url": "https://support.prairiecat.info/about",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-pcabout.txt.gz"
+    }
+  ]
 }

@@ -77,6 +77,60 @@
           "date_read": "2027-01-01"
         }
       ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "PrairieCat systemwide holds",
+      "details": "Place holds across the PrairieCat network directly.",
+      "limits": "unknown",
+      "restrictions": "Patrons of a fully participating member library.",
+      "quote": "Fully Participating members have the option of using the full suite of products that PrairieCat offers. Fully participating members perform all of their circulation transactions on PrairieCat. Their patrons are eligible to use patron-initiated systemwide holds.",
+      "url": "https://support.prairiecat.info/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Lena Community District Library\nAddress\n300 West Mason Street\nPost Office Box 756\nLena, IL 61048-0756",
+          "url": "https://support.prairiecat.info/library/lena-community-district-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "PrairieCat Status\nFull",
+          "url": "https://support.prairiecat.info/library/lena-community-district-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Agency Name\nLena Community District Library\nLibrary Type\nPublic",
+          "url": "https://support.prairiecat.info/library/lena-community-district-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "PrairieCat catalog",
+      "details": "Check ownership and availability, manage the account, track reading history and pay fines by credit card.",
+      "limits": "unknown",
+      "restrictions": "Patrons of a fully participating member library.",
+      "quote": "PrairieCat maintains an online consortium catalog for its members. The catalog lists more than one million titles of books, periodicals, cassettes, videos, CDs, DVDs, electronic resources and other library materials. The catalog shows which libraries own a given title and if the item is currently on the shelf. Through the catalog, patrons of fully participating libraries can manage their own accounts, place holds, track their reading history, and pay fines with a credit card.",
+      "url": "https://support.prairiecat.info/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Lena Community District Library\nAddress\n300 West Mason Street\nPost Office Box 756\nLena, IL 61048-0756",
+          "url": "https://support.prairiecat.info/library/lena-community-district-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "PrairieCat Status\nFull",
+          "url": "https://support.prairiecat.info/library/lena-community-district-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Agency Name\nLena Community District Library\nLibrary Type\nPublic",
+          "url": "https://support.prairiecat.info/library/lena-community-district-library",
+          "date_read": "2027-01-01"
+        }
+      ]
     }
   ],
   "pages_read": [
@@ -84,6 +138,16 @@
       "url": "https://omnilibraries.overdrive.com/support/card",
       "date_read": "2027-01-01",
       "snapshot": "2027-01-01-il-omni.txt.gz"
+    },
+    {
+      "url": "https://support.prairiecat.info/library/lena-community-district-library",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-pc287.txt.gz"
+    },
+    {
+      "url": "https://support.prairiecat.info/about",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-pcabout.txt.gz"
     }
   ]
 }

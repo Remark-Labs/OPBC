@@ -6,9 +6,9 @@ streaming, classes and research databases. Each published benefit needs a
 verbatim sentence and a link to its source.
 
 <!-- coverage:start -->
-**Data as of 2027-01-01 UTC** · 9,249 systems listed · 2,974 records · 2,244 libraries read · 49,024 local perks documented.
+**Data as of 2027-01-01 UTC** · 9,249 systems listed · 3,004 records · 2,263 libraries read · 50,107 local perks documented.
 
-State and DC research covers 128 of 204 topics with 1014 documented benefits.
+State and DC research covers 128 of 204 topics with 1017 documented benefits.
 
 Precision and recall are **not yet measured**. See the [audit plan](docs/ACCURACY.md)
 and [checkpoint counts](docs/PROGRESS.md). Missing records are pending. A record

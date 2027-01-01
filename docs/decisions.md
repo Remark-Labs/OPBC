@@ -1,5 +1,31 @@
 # Decisions
 
+## 2027-01-01 · Illinois and Massachusetts partner reviews through #211
+
+- Added 69 local benefits across 27 records. Five previously deferred
+  Illinois systems now have partner evidence. Their local sites still need
+  review. Every Illinois roster ID through IL0350 has a file. A shared
+  catalog alone does not establish a local read.
+- Matched public PrairieCat members by name, city and street. Ten Full
+  members support patron holds and account management. Mineral-Gold and
+  Moore have Union Listing status, which supports staff requests only.
+  The social profiles remain excluded. Matched Six Mile by the Granite
+  City directory address and phone. Recorded its membership once at the
+  system level. Matteson listings agree on 801 School Avenue.
+- Added Media On Demand borrowing and magazines and SHARE requests to the
+  regional record. Expanded Rolling Prairie member evidence. Forsyth had
+  used the local page allowance, so its partner evidence stays regional.
+  Kept the Martinsville website finding and the sparse IL0343 page review.
+- Verified six Massachusetts members and their seven partner collections.
+  DCR lists libraries in Hudson, Huntington, Ludlow and Marlborough. The
+  Mansfield and Marblehead entries name recreation departments, so neither
+  library gets a pass claim. Kept Huntington’s move notice and exclusion.
+  Hudson, Ludlow and Marlborough join the retry list. Multiple attempts on
+  January 1 earn no later-day credit. Preserved both Illinois outages.
+- Checked 427 local and 48 regional excerpts in the changed records and
+  benefits against archived text and cached permissions. This offline
+  check does not count toward the independent accuracy audits.
+
 ## 2027-01-01 · Minnesota from Pioneerland through Scott County
 
 - Continued shard 4 from the end of the roster with six systems and 144
