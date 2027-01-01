@@ -1,0 +1,577 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "60 minutes per session.",
+      "restrictions": "unknown",
+      "details": "Seven computers.",
+      "quote": "The Library has 7 personal computers available. Computer sessions are currently limited to 60 minutes.",
+      "url": "https://easthamlibrary.org/computer-wifi-printing/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Public access throughout the building, parking lot and grounds.",
+      "quote": "The Library has public access WiFi all throughout the building, parking lot, and along the grounds of the Library.",
+      "url": "https://easthamlibrary.org/computer-wifi-printing/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Wi-Fi hotspots",
+      "limits": "No advance reservations.",
+      "restrictions": "Adults age 18 or older.",
+      "details": "25 hotspots available first come, first served.",
+      "quote": "The Library also has 25 WiFi hotspots available for checkout. Hotspots cannot be reserved in advance and must be checked out to adult at least 18 years of age.",
+      "url": "https://easthamlibrary.org/computer-wifi-printing/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Eastham Library has 25 WiFi Hotspots available for checkout. Hotspots are first come, first serve--they are not able to be reserved in advance. Must be at least 18 years of age to check out a hotspot.",
+          "url": "https://easthamlibrary.libguides.com/c.php?g=1147288",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Print in black and white for $0.10 per page or color for $0.25 per page. Wireless printing available.",
+      "quote": "A public printer/copier/scanner is available next to the bulletin board and new book area. Printing is 10 cents per page for black and white and 25 cents per page for color. Wireless printing is available from your personal devices.",
+      "url": "https://easthamlibrary.org/computer-wifi-printing/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Copying",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Public copier near the bulletin board.",
+      "quote": "A public printer/copier/scanner is available next to the bulletin board and new book area. Printing is 10 cents per page for black and white and 25 cents per page for color. Wireless printing is available from your personal devices.",
+      "url": "https://easthamlibrary.org/computer-wifi-printing/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Public scanner near the bulletin board.",
+      "quote": "A public printer/copier/scanner is available next to the bulletin board and new book area. Printing is 10 cents per page for black and white and 25 cents per page for color. Wireless printing is available from your personal devices.",
+      "url": "https://easthamlibrary.org/computer-wifi-printing/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Free outgoing fax service only.",
+      "quote": "The library provides a free faxing service. Ask for assistance at the front desk. The library cannot receive incoming faxes.",
+      "url": "https://easthamlibrary.org/computer-wifi-printing/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Technology appointments",
+      "limits": "unknown",
+      "restrictions": "Masks required.",
+      "details": "One-on-one help with library technologies.",
+      "quote": "Need help with one of our library technologies? Fill out this form and one of our librarians will contact you about setting up a one-on-one appointment.\n**Please note that masks will be required for one-on-one technology help due to the nature of this service. Thank you for your understanding!",
+      "url": "https://easthamlibrary.org/request-technology-help-from-a-librarian/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Boston Museum of Science",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Half off for four.",
+      "quote": "Boston Museum of Science\nBoston Museum of Science passes are good for 4 people at 50% off admission.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1142602&p=8349679",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Isabella Stewart Gardner Museum",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Reduced admission for up to four.",
+      "quote": "Isabella Stewart Gardiner Museum (Boston)\nIsabella Stewart Gardner passes offer reduced admission for up to 4 people.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1142602&p=8349679",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Pilgrim Monument and Provincetown Museum",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Pass for six.",
+      "quote": "Pilgrim Monument and Provincetown Museum\nPMPM passes are good for 6 people.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1142602&p=8349679",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Cape Cod Maritime Museum",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Admission for one family.",
+      "quote": "Cape Cod Maritime Museum\nCape Cod Maritime Museum passes are good for admittance of 1 family.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1142602&p=8349679",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Harvard Museum of Science & Culture",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Half off for up to four. Pass covers all four museums.",
+      "quote": "Harvard Museum of Science & Culture\nHMSC passes are good for 50% off admission prices for up to 4 people. One pass will cover all 4 of Harvard's museums.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1142602&p=8349679",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Cobb House Museum",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Two free admissions.",
+      "quote": "Cobb House Museum\nThe Brewster Historical Society/Cobb House Museum Pass is good for 2 FREE ADMISSIONS.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1142602&p=8349679",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Peabody Essex Museum",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Discounted admission.",
+      "quote": "The Peabody Essex Museum pass allows for discounted admission to the museum.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1142602&p=8349679",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Peabody Essex Museum",
+          "url": "https://easthamlibrary.libguides.com/c.php?g=1142602&p=8349679",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "park_passes",
+      "name": "Wellfleet Bay Wildlife Sanctuary",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Pass for up to four.",
+      "quote": "Mass Audubon Society, Wellfleet Bay Wildlife Sanctuary\nWellfleet Bay Wildlife Sanctuary passes are good for up to 4 people.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1142602&p=8349679",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum of Fine Arts, Boston",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Reduced admission for two.",
+      "quote": "Boston Museum of Fine Arts\nBoston Museum of Fine Arts passes are good for reduced admission for 2 people.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1142602&p=8349679",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "New England Aquarium",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Half off per person from September 1 to May 31 only.",
+      "quote": "New England Aquarium\nNew England Aquarium passes offer a 50% ticket price reduction per person.\n(Available September 1 - May 31 only.)",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1142602&p=8349679",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "park_passes",
+      "name": "DCR Parks Pass",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Free admission for one vehicle at DCR parks charging admission.",
+      "quote": "DCR Parks Pass\nOur DCR Annual Parks Pass is good for free admittance of one vehicle at any DCR Park that charges admission.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1142602&p=8349679",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "USS Constitution Museum",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Free admission for up to nine. Collect the physical pass at the library.",
+      "quote": "USS Constitution Museum\n• One pass allows free admission for up to 9 people to the USS Constitution Museum\n• Passes are available as physical cards picked up at the library.\n• A copy of the pass must be shown upon arrival\nPass Type: Returnable Pass",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1142602&p=8349679",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Sandwich Glass Museum",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Free admission for up to two.",
+      "quote": "Sandwich Glass Museum\nOur Sandwich Glass Museum pass is good for free admission for up to 2 people.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1142602&p=8349679",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "local_discounts_and_partnerships",
+      "name": "JFK Hyannis Museum",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Show a physical or digital library card for half off. Children under 12 enter free.",
+      "quote": "JFK Museum\nAll patrons of the Eastham Library will be able to visit the JFK Hyannis Museum for a reduced rate. Public library card holders will receive a 50% discount when they show their physical or digital library card at the door. No physical pass is necessary from the library.\nKids under 12 are free\nPass Type: Just show your library card!",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1142602&p=8349679",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Sandwich Heritage Museum & Gardens",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Pass for up to six.",
+      "quote": "Sandwich Heritage Museum & Gardens\nHeritage Museum and Garden passes are good for up to 6 individuals.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1142602&p=8349679",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Plimoth Patuxet Museums",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Reduced admission for up to six.",
+      "quote": "Plimoth Patuxet Museums\nPlimoth Patuxet passes offer reduced admission for up to 6 people.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1142602&p=8349679",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Cahoon Museum of American Art",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Pass for up to two adults and four children.",
+      "quote": "Cahoon Museum of American Art\nCahoon Museum of Art passes are good for up to 2 adults / 4 children.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1142602&p=8349679",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Whydah Pirate Museum",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Discounted tickets at $16 each.",
+      "quote": "Whydah Pirate Museum\nPass is good for a discounted ticket price at $16.00 a piece.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1142602&p=8349679",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Edward Gorey House",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "One free or two half-price admissions during regular hours.",
+      "quote": "Edward Gorey House\nThis pass allows for ONE FREE ADMISSION or TWO HALF-PRICED ADMISSIONS to the Edward Gorey House Museum during regular museum hours.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1142602&p=8349679",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Salem Witch Museum",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Reduced admission for up to six.",
+      "quote": "This pass allows the bearer a discounted admission rate for up to 6 people.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1142602&p=8349679",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Salem Witch Museum",
+          "url": "https://easthamlibrary.libguides.com/c.php?g=1142602&p=8349679",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Academic OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find scholarly journal articles.",
+      "quote": "Academic OneFile (Gale) This link opens in a new window\nQuickly access articles from a database of scholarly journals and other trusted periodicals. Best for academic research.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1140652",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "GetSetUp",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Live and on-demand classes for older adults.",
+      "quote": "GetSetUp\nAccess live and on-demand classes, designed for and taught by older adults, to enhance skills and foster social connections.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1140652",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Hoopla",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow free audiobooks with a library card.",
+      "quote": "Hoopla Digital allows you to borrow free video, music, and audiobooks with your library card. Enjoy on your computer at hoopladigital.com or enjoy on your tablet or smartphone with the Hoopla Digital app (available in your App Store).",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1140652",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow video and music free with a library card.",
+      "quote": "Hoopla Digital allows you to borrow free video, music, and audiobooks with your library card. Enjoy on your computer at hoopladigital.com or enjoy on your tablet or smartphone with the Hoopla Digital app (available in your App Store).",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1140652",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Stream over 30,000 titles.",
+      "quote": "Stream over 30,000 titles with Kanopy.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1140652",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MedlinePlus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Health information for patients and families.",
+      "quote": "MedlinePlus is an online health information resource for patients and their families and friends.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1140652",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Opposing Viewpoints",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research social issues through news, overviews and opinions.",
+      "quote": "Opposing Viewpoints (Gale in Context) This link opens in a new window\nFind overviews, news, and opinions on hundreds of today's important social issues.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1140652",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "State House News Service",
+      "limits": "unknown",
+      "restrictions": "In-library use only.",
+      "details": "Massachusetts state government news.",
+      "quote": "State House News Service\nCurrent news about the Massachusetts State Government. In-house use only.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1140652",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "OverDrive Help",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Online device tutorials and troubleshooting.",
+      "quote": "New device? New to Overdrive? OverDrive Help offers online tutorials for all types of devices and provides troubleshooting tips.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1140652",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Freading",
+      "limits": "Two weeks without wait times.",
+      "restrictions": "unknown",
+      "details": "Read ebooks in the browser or app.",
+      "quote": "Read eBooks with Freading! 2-week check out, no wait times! Read in your web browser or download the Freading app to your smartphone or tablet to get started.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1140652",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "Eastham library card.",
+      "details": "Borrow ebooks and audiobooks.",
+      "quote": "Libby is the digital reading app created by OverDrive. Download the Libby app on your smartphone or tablet to access eBooks, eAudiobooks, eMagazines, and streaming video with your Eastham Library card.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1140652",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Use OverDrive on your computer to access eBooks, eAudiobooks, eMagazines, and streaming video with your Eastham Library card. You can also use OverDrive to download library titles onto your Kindle!",
+          "url": "https://easthamlibrary.libguides.com/c.php?g=1140652",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "Eastham library card.",
+      "details": "Stream video.",
+      "quote": "Libby is the digital reading app created by OverDrive. Download the Libby app on your smartphone or tablet to access eBooks, eAudiobooks, eMagazines, and streaming video with your Eastham Library card.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1140652",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Use OverDrive on your computer to access eBooks, eAudiobooks, eMagazines, and streaming video with your Eastham Library card. You can also use OverDrive to download library titles onto your Kindle!",
+          "url": "https://easthamlibrary.libguides.com/c.php?g=1140652",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "Eastham library card.",
+      "details": "Read digital magazines.",
+      "quote": "Libby is the digital reading app created by OverDrive. Download the Libby app on your smartphone or tablet to access eBooks, eAudiobooks, eMagazines, and streaming video with your Eastham Library card.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1140652",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Use OverDrive on your computer to access eBooks, eAudiobooks, eMagazines, and streaming video with your Eastham Library card. You can also use OverDrive to download library titles onto your Kindle!",
+          "url": "https://easthamlibrary.libguides.com/c.php?g=1140652",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Transparent Language",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Learn over 140 languages.",
+      "quote": "Transparent Language Online delivers flexible learning in 140+ languages. Patrons learn what they want, when they want so each learner can explore their specific interests or needs. This resource is provided to our library by the Massachusetts Board of Library Commissioners State Database program.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1140652&p=8321715",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Rocket Languages",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Self-paced language learning with an Eastham card.",
+      "quote": "Rocket Languages\nLearn a language on your own terms and on your own time. Get started with your Eastham Library card today!",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1140652&p=8321715",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "American Ancestors",
+      "limits": "unknown",
+      "restrictions": "In-house use only.",
+      "details": "Genealogy research.",
+      "quote": "American Ancestors\nAmerican Ancestors by the New England Historic Genealogical Society. This database is available in-house only.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1140652&p=8321715",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "HeritageQuest",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search vital, census and military records.",
+      "quote": "Heritage Quest Genealogical Database. Search birth, death, marriage, census, military records and more.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1140652&p=8321715",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MACRIS",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research Massachusetts historic properties and areas.",
+      "quote": "The Massachusetts Cultural Resource Information System (MACRIS) allows you to search the Massachusetts Historical Commission database for information on historic properties and areas in the Commonwealth.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1140652&p=8321715",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "CredibleMind",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Eastham and other listed residents can explore curated mental health and self-care resources.",
+      "quote": "CredibleMind is a digital platform that provides expert-curated and scientifically-backed mental health and self-care resources that are specifically chosen to match your unique needs and preferences.\nmore...\nless...\nResidents of Brewster, Chatham, Eastham, Harwich, Orleans, Provincetown, Truro and Wellfleet can visit lowercape.crediblemind.com to explore hundreds of curated videos, articles, podcasts, apps, and books on topics such as stress, anxiety, sleep, parenting, grief, and substance use.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1140652&p=8321715",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Freegal",
+      "limits": "Three downloads per week and three hours of streaming per day.",
+      "restrictions": "unknown",
+      "details": "Download and stream music.",
+      "quote": "Download 3 songs per week from the collection of 6 million songs and Stream 3 hours per day with Freegal Music.",
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1140652&p=8321723",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://easthamlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://easthamlibrary.org/computer-wifi-printing/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://easthamlibrary.org/request-technology-help-from-a-librarian/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1142602&p=8349679",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1147288",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1140652",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1140652&p=8321715",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://easthamlibrary.libguides.com/c.php?g=1140652&p=8321723",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
