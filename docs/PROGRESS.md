@@ -6,10 +6,10 @@ The coordinator uses `--write` to refresh this report and the README together.
 
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
-| 1. Final library statuses | 1,188 | 8,061 | Missing files: 8,009. Provisional outages: 52. |
-| 2. Site coverage | 944 | 8,305 | 8,009 missing and 296 access reviews open. Outstanding retry days: 104. |
-| 3. Perk evidence | 17,757 perks checked | 8,009 systems and 128 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
-| 4. Card fields | 1,240 systems | 8,009 systems | 1,669 quoted answers, 1,669 checked against archived text. 591 records have all six answers unknown. |
+| 1. Final library statuses | 1,219 | 8,030 | Missing files: 7,978. Provisional outages: 52. |
+| 2. Site coverage | 971 | 8,278 | 7,978 missing and 300 access reviews open. Outstanding retry days: 104. |
+| 3. Perk evidence | 18,298 perks checked | 7,978 systems and 128 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
+| 4. Card fields | 1,271 systems | 7,978 systems | 1,738 quoted answers, 1,738 checked against archived text. 603 records have all six answers unknown. |
 | 5. State and DC records | 19 | 32 | Files: 19. Topics reviewed: 76/204. Supported benefits: 381. |
 | 6. Accuracy audits | 0 precision, 0 recall | 100 precision, 30 recall | Awaiting a complete sampling frame and independent reviews. |
 | 7. README | 2 fields | 2 fields | Counts and as-of date computed. Both measured figures pending. |
@@ -21,12 +21,12 @@ The coordinator uses `--write` to refresh this report and the README together.
 | 1 | 1,548 | 175 | 163 | 1,373 |
 | 2 | 1,536 | 225 | 175 | 1,311 |
 | 3 | 1,536 | 251 | 132 | 1,285 |
-| 4 | 1,549 | 160 | 132 | 1,389 |
-| 5 | 1,537 | 225 | 164 | 1,312 |
+| 4 | 1,549 | 166 | 135 | 1,383 |
+| 5 | 1,537 | 250 | 188 | 1,287 |
 | 6 | 1,543 | 204 | 156 | 1,339 |
-| **All** | 9,249 | 1,240 | 922 | 8,009 |
+| **All** | 9,249 | 1,271 | 949 | 7,978 |
 
-`blocked_by_robots` 116 · `done` 1,052 · `no_website` 18 · `nothing_found` 33 · `site_unreachable` 21
+`blocked_by_robots` 117 · `done` 1,081 · `no_website` 18 · `nothing_found` 34 · `site_unreachable` 21
 
 ## Evidence checks
 
@@ -34,10 +34,10 @@ The offline validator checks source URLs and dates. It matches all perk quotes
 and archived card quotes to saved text after normalizing whitespace. A match cannot establish that a claim
 is true. [Independent audits](ACCURACY.md) test meaning and missed benefits separately.
 A read requires a content page. Flagged title-only or navigation-only visits stay unread.
-Partner evidence supports benefits for 149 systems without a substantive local read.
+Partner evidence supports benefits for 152 systems without a substantive local read.
 Of these, 7 have no identifiable local website,
 0 remained unreachable after retries and
-142 still need local review. These systems stay outside the read count.
+145 still need local review. These systems stay outside the read count.
 Of the 52 provisional outages, 31 have partner evidence.
 A missing website, blocked visit or outage
 requires individual site review. Outages also remain provisional for condition 1 until
@@ -192,6 +192,7 @@ two later, distinct UTC retry days are documented.
 - IN0046 — `blocked_by_robots`
 - IN0054 — `blocked_by_robots`
 - IN0068 — `blocked_by_robots`
+- IN0094 — `blocked_by_robots`
 - KY0003 — `done` — local site blocked by robots ([review](../data/reviews/KY0003.json))
 - KY0008 — `done` — local site blocked by robots ([review](../data/reviews/KY0008.json))
 - KY0010 — `done` — local site blocked by robots ([review](../data/reviews/KY0010.json))
@@ -313,6 +314,9 @@ two later, distinct UTC retry days are documented.
 - MO0205 — `blocked_by_robots`
 - MO0227 — `site_unreachable` — initial failure details needed
 - MO0233 — `blocked_by_robots`
+- NV0020 — `done` — substantive read pending ([review](../data/reviews/NV0020.json))
+- NV0024 — `done` — substantive read pending ([review](../data/reviews/NV0024.json))
+- NV0027 — `done` — substantive read pending ([review](../data/reviews/NV0027.json))
 - SC0002 — `blocked_by_robots`
 - SC0004 — `done` — local site blocked by robots ([review](../data/reviews/SC0004.json))
 - SC0010 — `done` — local site blocked by robots ([review](../data/reviews/SC0010.json))

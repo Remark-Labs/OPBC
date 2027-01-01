@@ -1,0 +1,94 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Silver Star eLibrary (OverDrive)",
+      "details": "Borrow digital books and audiobooks, place holds and keep a wish list.",
+      "limits": "unknown",
+      "restrictions": "Participating library card.",
+      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+      "url": "https://silverstarcoop.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Support - Nevada Library Cooperative - OverDrive",
+          "url": "https://silverstarcoop.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "EBOOKS",
+          "url": "https://silverstarcoop.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "AUDIOBOOKS",
+          "url": "https://silverstarcoop.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Tonopah Library District",
+          "url": "https://silverstarcoop.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "*Nevada State Library cards do not work with the Silver Star eLibrary (Nevada Library Cooperative).",
+          "url": "https://nsla.nv.gov/library-cards-and-policies/library-card-application",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Nevada State Library borrowing",
+      "details": "Check out materials from the state library with a Nevada Library Cooperative card.",
+      "limits": "unknown",
+      "restrictions": "Active card from a participating library.",
+      "quote": "In order to check out material from the NSL, a person must have an active library card issued by either the NSL or a card issued by a library participating in the Nevada Library Cooperative (the CoOp). Please note: if you are already a patron of a CoOp library, do not register for a NSL account. To change your home library system from another CoOp library to the NSL, please contact us.",
+      "url": "https://nsla.nv.gov/library-cards-and-policies/library-card-application",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Nevada Library Cooperative",
+          "url": "https://nsla.nv.gov/c.php?g=1324954&p=11302847",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Tonopah Library District",
+          "url": "https://nsla.nv.gov/c.php?g=1324954&p=11302847",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.tonopahnevada.com/tonopahlibrary/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-nvl-tono.txt.gz"
+    },
+    {
+      "url": "https://silverstarcoop.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-nvs-star.txt.gz"
+    },
+    {
+      "url": "https://nsla.nv.gov/c.php?g=1324954&p=11302847",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-nvs-cooplist.txt.gz"
+    },
+    {
+      "url": "https://nsla.nv.gov/library-cards-and-policies/library-card-application",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-nvs-card.txt.gz"
+    }
+  ]
+}
