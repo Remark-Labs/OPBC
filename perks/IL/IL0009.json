@@ -1,0 +1,159 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free within Altamont city limits.",
+      "url": "https://altamontpubliclibrary.com/information/",
+      "date_read": "2027-01-01",
+      "quote": "Your library card is free if you reside within the city limits of Altamont."
+    },
+    "non_residents": {
+      "details": "Families outside city limits may apply for a paid family card.",
+      "url": "https://altamontpubliclibrary.com/information/",
+      "date_read": "2027-01-01",
+      "quote": "Any family, not residents of Altamont, upon application and payment of the required fee, may be issued a library card which entitles the members of said family to use the facilities of the library and borrow books according to the rules of the library."
+    },
+    "non_resident_fee": {
+      "details": "$60 per family annually.",
+      "url": "https://altamontpubliclibrary.com/information/",
+      "date_read": "2027-01-01",
+      "quote": "Families who reside outside of the city limits may purchase a family card for an annual fee of $60"
+    },
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Current Illinois Heartland Library System cards accepted in good standing.",
+      "url": "https://altamontpubliclibrary.com/information/",
+      "date_read": "2027-01-01",
+      "quote": "The library will honor cards from the Illinois Heartland Library System if the cards have not expired and the patron is in good standing. It may be necessary to call the other libraries to verify status."
+    },
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Loan periods",
+      "details": "Borrow most books for 14 days and videos and DVDs for seven days.",
+      "limits": "Most fines $0.15 daily up to item cost. Overdue history limits borrowing to one item for a three-month probation period.",
+      "restrictions": "unknown",
+      "url": "https://altamontpubliclibrary.com/information/",
+      "date_read": "2027-01-01",
+      "quote": "Most books circulate for (14) fourteen days. Videos and DVD’s are checked out for (7) seven days.",
+      "additional_sources": [
+        {
+          "quote": "To encourage the prompt return of library materials, we charge fines. Most fines are ($0.15) fifteen cents per day. Your fine will not exceed the cost of that item. If there is a history of overdue books, the privilege of borrowing material from our library will be limited to one item for a 3 month probation period. This probation time will restore privileges if patron follows rules.",
+          "url": "https://altamontpubliclibrary.com/information/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Borrowing with a library card",
+      "details": "Borrow materials with a valid card.",
+      "limits": "unknown",
+      "restrictions": "Under 18 requires parent or guardian signature for card issuance.",
+      "url": "https://altamontpubliclibrary.com/information/",
+      "date_read": "2027-01-01",
+      "quote": "Patrons must have a valid library card to borrow material from the library. Children under 18 years of age are required to obtain the signature of a parent or guardian to receive a library card."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Illinois Heartland Library System",
+      "details": "Order books and other materials through the library.",
+      "limits": "Average wait one week.",
+      "restrictions": "Borrower responsible for return.",
+      "url": "https://altamontpubliclibrary.com/information/",
+      "date_read": "2027-01-01",
+      "quote": "The library will order books and other materials from the Illinois Heartland Library System, but the patron who orders the items will be responsible for the return of said items.",
+      "additional_sources": [
+        {
+          "quote": "Inter-library loan requests averages one week to receive material.",
+          "url": "https://altamontpubliclibrary.com/on-line-catalog/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Home catalog",
+      "details": "Check due dates, renew books, place holds and request books from home.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://altamontpubliclibrary.com/on-line-catalog/",
+      "date_read": "2027-01-01",
+      "quote": "The Altamont Public Library has the technology that will now allow you to perform the following from your home computer: Search for books Request book for checkout Place holds on books Renew books online Check due dates Check your accounts Ask a reference question"
+    },
+    {
+      "type": "other",
+      "name": "Online reference",
+      "details": "Ask a reference question from home.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://altamontpubliclibrary.com/on-line-catalog/",
+      "date_read": "2027-01-01",
+      "quote": "The Altamont Public Library has the technology that will now allow you to perform the following from your home computer: Search for books Request book for checkout Place holds on books Renew books online Check due dates Check your accounts Ask a reference question"
+    },
+    {
+      "type": "other",
+      "name": "Genealogy department",
+      "details": "Research ancestry and local history using cemetery records, family histories and pension files.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://altamontpubliclibrary.com/genealogy/",
+      "date_read": "2027-01-01",
+      "quote": "If you are interested in finding information about your ancestry or information about the town of Altamont come to the Altamont Public Library. We have a nice genealogy department which includes: The Altamont News from 1887-Present Copy of all Altamont histories Cemetery records for all Effingham county cemeteries Tombstone inscriptions Personal family histories that have been turned in Histories of surrounding counties Various immigration books War pension files (1812, Indian, Civil War) Genealogy Newsletters"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Altamont News",
+      "details": "Consult local newspapers dating to 1887.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://altamontpubliclibrary.com/genealogy/",
+      "date_read": "2027-01-01",
+      "quote": "If you are interested in finding information about your ancestry or information about the town of Altamont come to the Altamont Public Library. We have a nice genealogy department which includes: The Altamont News from 1887-Present"
+    },
+    {
+      "type": "other",
+      "name": "Used Book Room",
+      "details": "Browse an ongoing used book sale.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://altamontpubliclibrary.com/used-books/",
+      "date_read": "2027-01-01",
+      "quote": "We now offer used books for sale continuously in our Used Book Room"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://altamontpubliclibrary.com/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://altamontpubliclibrary.com/information/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://altamontpubliclibrary.com/other-services/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://altamontpubliclibrary.com/on-line-catalog/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://altamontpubliclibrary.com/genealogy/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://altamontpubliclibrary.com/used-books/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    }
+  ]
+}
