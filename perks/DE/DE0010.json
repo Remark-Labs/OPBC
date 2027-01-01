@@ -1,0 +1,791 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "quote": "All Delaware residents are eligible for a Delaware Library Card issued through their local public library. Registration includes completing a registration form and presenting a valid photo ID. If you do not have a Delaware photo ID, please contact your local library for card registration requirements. Children under the age of 18 must have a parent or guardian present for signature.",
+      "url": "https://lewes.lib.de.us/services/faqs/",
+      "date_read": "2027-01-01",
+      "details": "Delaware residents register locally with a form and valid photo ID. Applicants under 18 need a parent or guardian present to sign."
+    },
+    "non_residents": {
+      "quote": "Delaware non-residents may apply for a non-resident card by submitting the registration form and a $25.00 fee to a member public library of the Delaware Library Catalog. Non-resident property owners in the State of Delaware are eligible to receive a Delaware Library card. Please contact your local public library for registration requirements.",
+      "url": "https://lewes.lib.de.us/services/faqs/",
+      "date_read": "2027-01-01",
+      "details": "Nonresidents may apply at a member public library. Nonresident Delaware property owners are eligible."
+    },
+    "non_resident_fee": {
+      "quote": "A Non-Resident card is available for $25.00. It is valid for a year and allows full library use for patrons 18 yrs. or older, or with parental /legal guardian signature for patrons 17 yrs and younger. A visitor card is valid for 30 days and is available for $10.00 for patrons 18 yrs. or older. It includes borrowing privileges limited to 2 items at one time for a circulation period of one week.",
+      "url": "https://lewes.lib.de.us/services/faqs/",
+      "date_read": "2027-01-01",
+      "details": "USD 25 per year for full use with parent or guardian signature for minors. Visitors aged 18 or older may pay USD 10 for 30 days with two items at once for a week."
+    },
+    "statewide": {
+      "quote": "No matter where you apply for your card, your Delaware Library card works at all Delaware Public Libraries and for all online services.",
+      "url": "https://lewes.lib.de.us/services/faqs/",
+      "date_read": "2027-01-01",
+      "details": "The card works at all Delaware public libraries and for online services."
+    },
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "document_services",
+      "name": "Wireless printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Wireless printing from home also is available.",
+      "url": "https://lewes.lib.de.us/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Send print jobs from home."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Book drop",
+      "limits": "unknown",
+      "restrictions": "Do not bring returns inside.",
+      "quote": "Our book drop is OPEN 24/7 to return items. Please do not bring returns into the library.",
+      "url": "https://lewes.lib.de.us/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Return materials to the book drop at any time."
+    },
+    {
+      "type": "other",
+      "name": "Ask a Librarian DE",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Use “Ask a Librarian DE” service, call the library at (302)645-2733 or send us an lewes.library@gmail.com (Please do not leave a message as messages are not retrieved)",
+      "url": "https://lewes.lib.de.us/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Ask for help through the reference service."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Catalog holds",
+      "limits": "99 holds per adult card or 12 per FirstCard or KidsCard.",
+      "restrictions": "unknown",
+      "quote": "Place a hold on items through the Delaware Library Catalog Once we receive your item, depending on how you requested to be notified, you will receive an email, text or phone call that the item is ready for pick-up.",
+      "url": "https://lewes.lib.de.us/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Place catalog holds and receive pickup notices by email, text or phone.",
+      "additional_sources": [
+        {
+          "quote": "Holds Limits 99 items per Adult Card 12 items per FirstCard or KidsCard",
+          "url": "https://lewes.lib.de.us/services/faqs/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eBooks and eAudiobooks",
+      "limits": "unknown",
+      "restrictions": "Delaware Library Card.",
+      "quote": "eMedia/Online resources: eBooks, eAudiobooks, eMagazines, streaming movies and more are available at DelawareLibraries.org/emedia all for free with your Delaware Library Card!",
+      "url": "https://lewes.lib.de.us/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Free access to eBooks and eAudiobooks."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "eMagazines",
+      "limits": "unknown",
+      "restrictions": "Delaware Library Card.",
+      "quote": "eMedia/Online resources: eBooks, eAudiobooks, eMagazines, streaming movies and more are available at DelawareLibraries.org/emedia all for free with your Delaware Library Card!",
+      "url": "https://lewes.lib.de.us/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Free access to eMagazines."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Streaming movies",
+      "limits": "unknown",
+      "restrictions": "Delaware Library Card.",
+      "quote": "eMedia/Online resources: eBooks, eAudiobooks, eMagazines, streaming movies and more are available at DelawareLibraries.org/emedia all for free with your Delaware Library Card!",
+      "url": "https://lewes.lib.de.us/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Free access to Streaming movies."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newspaper Archive",
+      "limits": "unknown",
+      "restrictions": "Remote access requires a Lewes card. Also available on library computers.",
+      "quote": "Newspaper Archive – Over 350 newspapers from Delaware, Maryland, and Virginia with publication dates ranging from the 1860s to 2020. Remote access is provided with a Lewes Public Library card. The service can also be accessed from the Lewes library computers. You can find the complete newspaper listing and the number of pages by clicking here.",
+      "url": "https://lewes.lib.de.us/resources/",
+      "date_read": "2027-01-01",
+      "details": "Access over 350 newspapers from Delaware, Maryland and Virginia, from the 1860s to 2020."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Universal Class",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Universal Class – Over 500 online continuing education courses are available.",
+      "url": "https://lewes.lib.de.us/resources/",
+      "date_read": "2027-01-01",
+      "details": "Access more than 500 online continuing education courses."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "Two hours daily, extendable if nobody is waiting.",
+      "restrictions": "unknown",
+      "quote": "30 public computers are available – 18 for general use, 6 for teens, and 6 for children. There are also two Early Literacy Stations in the Children’s Room. These computers have Internet access, the full Microsoft Office Suite, and a DVD/CDR drive.",
+      "url": "https://lewes.lib.de.us/services/technology/",
+      "date_read": "2027-01-01",
+      "details": "Use 30 computers with internet and Microsoft Office.",
+      "additional_sources": [
+        {
+          "quote": "Use is limited to 2 hours per day. Time may be extended if there is nobody waiting for a computer.",
+          "url": "https://lewes.lib.de.us/services/technology/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Early Literacy Stations",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "There are also two Early Literacy Stations in the Children’s Room.",
+      "url": "https://lewes.lib.de.us/services/technology/",
+      "date_read": "2027-01-01",
+      "details": "Use two early literacy stations in the Children’s Room."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "limits": "unknown",
+      "restrictions": "Acceptable Use Policy agreement required.",
+      "quote": "Wireless Internet access is available after agreeing to our Acceptable Use Policy. Wireless Internet is available 24-hours in the Library parking lot.",
+      "url": "https://lewes.lib.de.us/services/technology/",
+      "date_read": "2027-01-01",
+      "details": "Parking lot Wi-Fi is available 24 hours a day."
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "$0.20 per black-and-white page or $0.35 per color page.",
+      "restrictions": "unknown",
+      "quote": "Black and white/color printing is available from all public access Internet computers. Wireless printing also is available. Black & white printing is $.20/page. Color printing is $.35/page.",
+      "url": "https://lewes.lib.de.us/services/technology/",
+      "date_read": "2027-01-01",
+      "details": "Print from public computers."
+    },
+    {
+      "type": "document_services",
+      "name": "Photocopying",
+      "limits": "$0.20 per letter-size page.",
+      "restrictions": "unknown",
+      "quote": "A copy machine is available for single sided black and white copies. Letter sized copies are $.20/page.",
+      "url": "https://lewes.lib.de.us/services/technology/",
+      "date_read": "2027-01-01",
+      "details": "Make single-sided black-and-white copies."
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "A scanner is available for patron use.",
+      "url": "https://lewes.lib.de.us/services/technology/",
+      "date_read": "2027-01-01",
+      "details": "Use the library scanner."
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Magnifier",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "A magnifier is available in the Delaware Room to assist patrons with visual difficulties.",
+      "url": "https://lewes.lib.de.us/services/technology/",
+      "date_read": "2027-01-01",
+      "details": "Use a magnifier in the Delaware Room."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "In-library laptop loans",
+      "limits": "unknown",
+      "restrictions": "Leave a driver’s license at the circulation desk.",
+      "quote": "Laptops may be loaned out for use in the Library. You’ll be required to leave your driver’s license at the Circ. Desk.",
+      "url": "https://lewes.lib.de.us/services/technology/",
+      "date_read": "2027-01-01",
+      "details": "Borrow a laptop for use in the library."
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Teen Tech Suite",
+      "limits": "unknown",
+      "restrictions": "Ages 12–18.",
+      "quote": "Teen Tech Suite Open to teens 12 – 18 to create & complete individual, group, or school projects. Equipped with a green screen wall and drape for props as well as Smart Board technology.",
+      "url": "https://lewes.lib.de.us/services/technology/",
+      "date_read": "2027-01-01",
+      "details": "Create projects with green screen and Smart Board technology."
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Chromebooks",
+      "limits": "Three renewals if no holds.",
+      "restrictions": "Delaware Library Card.",
+      "quote": "Chromebooks and WiFi hotspots are available to borrow with a Delaware Library Card for one week at a time. They can be renewed if there is nobody waiting to check one out.",
+      "url": "https://lewes.lib.de.us/services/technology/",
+      "date_read": "2027-01-01",
+      "details": "Borrow Chromebooks for one week.",
+      "additional_sources": [
+        {
+          "quote": "Technology items such as WiFi Hotspots, Chromebooks, and Tonie Boxes can be borrowed for 1 week, with 3 renewals if there are no holds.",
+          "url": "https://lewes.lib.de.us/services/faqs/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Wi-Fi hotspots",
+      "limits": "Three renewals if no holds. One per household.",
+      "restrictions": "Delaware Library Card.",
+      "quote": "Chromebooks and WiFi hotspots are available to borrow with a Delaware Library Card for one week at a time. They can be renewed if there is nobody waiting to check one out.",
+      "url": "https://lewes.lib.de.us/services/technology/",
+      "date_read": "2027-01-01",
+      "details": "Borrow Wi-Fi hotspots for one week.",
+      "additional_sources": [
+        {
+          "quote": "Technology items such as WiFi Hotspots, Chromebooks, and Tonie Boxes can be borrowed for 1 week, with 3 renewals if there are no holds.",
+          "url": "https://lewes.lib.de.us/services/faqs/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "1 WiFi Hotspot per Household",
+          "url": "https://lewes.lib.de.us/services/faqs/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Video equipment",
+      "limits": "unknown",
+      "restrictions": "Teen Tech Suite, ages 12–18.",
+      "quote": "Video equipment is available for in studio use, but can be taken off site with prior permission. Video camera is a Canon Vixia HR R700.",
+      "url": "https://lewes.lib.de.us/services/technology/",
+      "date_read": "2027-01-01",
+      "details": "Use video equipment in the studio or off site with advance permission.",
+      "additional_sources": [
+        {
+          "quote": "Teen Tech Suite Open to teens 12 – 18 to create & complete individual, group, or school projects.",
+          "url": "https://lewes.lib.de.us/services/technology/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Camera equipment",
+      "limits": "unknown",
+      "restrictions": "Teen Tech Suite, ages 12–18.",
+      "quote": "Camera equipment is available for in studio use, but can be taken off site with prior permission. Camera is a Nikon D3200.",
+      "url": "https://lewes.lib.de.us/services/technology/",
+      "date_read": "2027-01-01",
+      "details": "Use camera equipment in the studio or off site with advance permission.",
+      "additional_sources": [
+        {
+          "quote": "Teen Tech Suite Open to teens 12 – 18 to create & complete individual, group, or school projects.",
+          "url": "https://lewes.lib.de.us/services/technology/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "iMac",
+      "limits": "unknown",
+      "restrictions": "Teen Tech Suite, ages 12–18.",
+      "quote": "An iMac is available for student use. Adobe Photoshop and Premiere Elements are included as well as the full suite of Mac applications.",
+      "url": "https://lewes.lib.de.us/services/technology/",
+      "date_read": "2027-01-01",
+      "details": "Students can use an iMac with Photoshop and Premiere Elements.",
+      "additional_sources": [
+        {
+          "quote": "Teen Tech Suite Open to teens 12 – 18 to create & complete individual, group, or school projects.",
+          "url": "https://lewes.lib.de.us/services/technology/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Wii and games",
+      "limits": "unknown",
+      "restrictions": "Teen Tech Suite, ages 12–18.",
+      "quote": "A Wii and Wii games are available for use in the Teen Tech Suite.",
+      "url": "https://lewes.lib.de.us/services/technology/",
+      "date_read": "2027-01-01",
+      "details": "Play Wii games in the Teen Tech Suite.",
+      "additional_sources": [
+        {
+          "quote": "Teen Tech Suite Open to teens 12 – 18 to create & complete individual, group, or school projects.",
+          "url": "https://lewes.lib.de.us/services/technology/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study rooms",
+      "limits": "Two hours per reservation, four hours daily.",
+      "restrictions": "Groups of two to four get preference from 4 to 6 p.m. during the school year.",
+      "quote": "The library has four study rooms which seat up to four people. The use of these rooms is free of charge. These rooms are reserved for individual study, tutoring, or small meetings and are not to be used as on-going personal or office space. Reservations may be made for a maximum of four hours per day and for only two hours at a time. During the school year, preference is given to groups of 2 – 4 in the Study Rooms from 4 PM – 6 PM. Please call 645-2733 for more information or to reserve a Study Room.",
+      "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+      "date_read": "2027-01-01",
+      "details": "Four free rooms for study, tutoring or small meetings with up to four people."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Meeting room laptop",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "All rooms are fitted with a projector or monitor for displays of presentations. The library will provide a laptop and instruction on use of the system, if requested in advance.",
+      "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+      "date_read": "2027-01-01",
+      "details": "Request a presentation laptop and instruction in advance."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Small meeting room",
+      "limits": "First four hours $42 standard or $42 for current 501(c)(3) or 501(c)(4) groups. Additional hours $12 each.",
+      "restrictions": "Reserve up to 120 days ahead with up to 12 active reservations. Payment due two weeks before the meeting.",
+      "quote": "A SMALL room with a collaboration station seating 8. The fee is $42 for first four hours, $12 each additional hour.",
+      "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+      "date_read": "2027-01-01",
+      "details": "Collaboration station with seating for eight.",
+      "additional_sources": [
+        {
+          "quote": "The library has several meeting spaces available for public events. The fee schedule below reflects the base rate per room for bookings up to four hours. For bookings over four hours, a pro-rated rate for each additional hour will be added to your invoice.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Reservations for meeting rooms may be made up to 120 days in advance. To allow equitable access throughout the community, organizations and individuals are limited to no more than twelve reservations on the calendar at any one time.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Small Meeting Room – $42 for first four hours, $12 each additional hour",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Nonprofit Rate: The library offers a reduced booking rate to non-profit groups who have current 501(c)(3) or 501(c)(4) status.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Meeting room payment is due two weeks prior to your booking.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Medium meeting room",
+      "limits": "First four hours $88 standard or $42 for current 501(c)(3) or 501(c)(4) groups. Additional hours $24 each.",
+      "restrictions": "Reserve up to 120 days ahead with up to 12 active reservations. Payment due two weeks before the meeting.",
+      "quote": "A MEDIUM room with seating for up to 40 in rows, with no tables. The fee is $88 for first four hours, $24 each additional hour. Eight tables are available.",
+      "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+      "date_read": "2027-01-01",
+      "details": "Seats up to 40 in rows.",
+      "additional_sources": [
+        {
+          "quote": "The library has several meeting spaces available for public events. The fee schedule below reflects the base rate per room for bookings up to four hours. For bookings over four hours, a pro-rated rate for each additional hour will be added to your invoice.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Reservations for meeting rooms may be made up to 120 days in advance. To allow equitable access throughout the community, organizations and individuals are limited to no more than twelve reservations on the calendar at any one time.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Medium Meeting Room – $88 for first four hours, $24 each additional hour",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Nonprofit Rate: The library offers a reduced booking rate to non-profit groups who have current 501(c)(3) or 501(c)(4) status.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Medium Meeting Room – $42 for first four hours, $24 each additional hour",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Meeting room payment is due two weeks prior to your booking.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Large meeting room",
+      "limits": "First four hours $205 standard or $70 for current 501(c)(3) or 501(c)(4) groups. Additional hours $55 each.",
+      "restrictions": "Reserve up to 120 days ahead with up to 12 active reservations. Payment due two weeks before the meeting.",
+      "quote": "A LARGE room with seating for 120 in rows, with no tables. A catering kitchen adjoins the large room on the east side. The fee is $205 for first four hours, $55 each additional hour. Fifteen tables are available.",
+      "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+      "date_read": "2027-01-01",
+      "details": "Seats 120 in rows and adjoins a catering kitchen.",
+      "additional_sources": [
+        {
+          "quote": "The library has several meeting spaces available for public events. The fee schedule below reflects the base rate per room for bookings up to four hours. For bookings over four hours, a pro-rated rate for each additional hour will be added to your invoice.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Reservations for meeting rooms may be made up to 120 days in advance. To allow equitable access throughout the community, organizations and individuals are limited to no more than twelve reservations on the calendar at any one time.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Large Meeting Room – $205 for first four hours, $55 each additional hour",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Nonprofit Rate: The library offers a reduced booking rate to non-profit groups who have current 501(c)(3) or 501(c)(4) status.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Large Meeting Room – $70 for first four hours, $55 each additional hour",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Meeting room payment is due two weeks prior to your booking.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Large meeting room, east side",
+      "limits": "First four hours $105 standard or $42 for current 501(c)(3) or 501(c)(4) groups. Additional hours $30 each.",
+      "restrictions": "Reserve up to 120 days ahead with up to 12 active reservations. Payment due two weeks before the meeting.",
+      "quote": "The EAST SIDE has seating for 70 in rows, with no tables. The catering kitchen is available when booking the east side of the room. The fee is $105 for up to four hours, $30 each additional hour. Eight tables are available.",
+      "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+      "date_read": "2027-01-01",
+      "details": "Includes kitchen access. The page lists both 70 and 80 seats.",
+      "additional_sources": [
+        {
+          "quote": "The library has several meeting spaces available for public events. The fee schedule below reflects the base rate per room for bookings up to four hours. For bookings over four hours, a pro-rated rate for each additional hour will be added to your invoice.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Reservations for meeting rooms may be made up to 120 days in advance. To allow equitable access throughout the community, organizations and individuals are limited to no more than twelve reservations on the calendar at any one time.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Large Meeting Room (East or West) – $105 for first four hours, $30 each additional hour",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Nonprofit Rate: The library offers a reduced booking rate to non-profit groups who have current 501(c)(3) or 501(c)(4) status.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Large Meeting Room (East or West) – $42 for first four hours, $30 each additional hour",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Meeting room payment is due two weeks prior to your booking.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The east side of the large room seats 80 people in rows and has kitchen access.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Large meeting room, west side",
+      "limits": "First four hours $105 standard or $42 for current 501(c)(3) or 501(c)(4) groups. Additional hours $30 each.",
+      "restrictions": "Reserve up to 120 days ahead with up to 12 active reservations. Payment due two weeks before the meeting.",
+      "quote": "The WEST SIDE has seating for 50 in rows, with no tables. The catering kitchen is NOT available when booking the west side of the room. The fee is $105 for up to four hours, $30 each additional hour. Seven tables are available.",
+      "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+      "date_read": "2027-01-01",
+      "details": "Seats 50 in rows without kitchen access.",
+      "additional_sources": [
+        {
+          "quote": "The library has several meeting spaces available for public events. The fee schedule below reflects the base rate per room for bookings up to four hours. For bookings over four hours, a pro-rated rate for each additional hour will be added to your invoice.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Reservations for meeting rooms may be made up to 120 days in advance. To allow equitable access throughout the community, organizations and individuals are limited to no more than twelve reservations on the calendar at any one time.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Large Meeting Room (East or West) – $105 for first four hours, $30 each additional hour",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Nonprofit Rate: The library offers a reduced booking rate to non-profit groups who have current 501(c)(3) or 501(c)(4) status.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Large Meeting Room (East or West) – $42 for first four hours, $30 each additional hour",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Meeting room payment is due two weeks prior to your booking.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Delaware Room",
+      "limits": "First four hours $55 standard or $42 for current 501(c)(3) or 501(c)(4) groups. Additional hours $18 each.",
+      "restrictions": "Reserve up to 120 days ahead with up to 12 active reservations. Payment due two weeks before the meeting.",
+      "quote": "The Delaware Room and Computer Training Room are available upon request. Each one is $55 for first four hours, $18 each additional hour.",
+      "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+      "date_read": "2027-01-01",
+      "details": "Seats up to 12. Request by email during library operating hours.",
+      "additional_sources": [
+        {
+          "quote": "The library has several meeting spaces available for public events. The fee schedule below reflects the base rate per room for bookings up to four hours. For bookings over four hours, a pro-rated rate for each additional hour will be added to your invoice.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Reservations for meeting rooms may be made up to 120 days in advance. To allow equitable access throughout the community, organizations and individuals are limited to no more than twelve reservations on the calendar at any one time.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Delaware Room – $55 for first four hours, $18 each additional hour",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Nonprofit Rate: The library offers a reduced booking rate to non-profit groups who have current 501(c)(3) or 501(c)(4) status.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Delaware Room – $42 for first four hours, $18 each additional hour",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Meeting room payment is due two weeks prior to your booking.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The Delaware Room seats up to 12 people. Requests must be made via email.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The exception to these hours are the Computer Training Room and Delaware Room, which are only available during Library hours.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Computer Training Room",
+      "limits": "First four hours $55 standard or $42 for current 501(c)(3) or 501(c)(4) groups. Additional hours $18 each.",
+      "restrictions": "Reserve up to 120 days ahead with up to 12 active reservations. Payment due two weeks before the meeting.",
+      "quote": "The Delaware Room and Computer Training Room are available upon request. Each one is $55 for first four hours, $18 each additional hour.",
+      "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+      "date_read": "2027-01-01",
+      "details": "Seats up to 15. Request by email during library operating hours.",
+      "additional_sources": [
+        {
+          "quote": "The library has several meeting spaces available for public events. The fee schedule below reflects the base rate per room for bookings up to four hours. For bookings over four hours, a pro-rated rate for each additional hour will be added to your invoice.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Reservations for meeting rooms may be made up to 120 days in advance. To allow equitable access throughout the community, organizations and individuals are limited to no more than twelve reservations on the calendar at any one time.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Computer Training Room – $55 for first four hours, $18 each additional hour",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Nonprofit Rate: The library offers a reduced booking rate to non-profit groups who have current 501(c)(3) or 501(c)(4) status.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Computer Training Room – $42 for first four hours, $18 each additional hour",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Meeting room payment is due two weeks prior to your booking.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The computer room seats up to 15 people. Requests must be made via email.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The exception to these hours are the Computer Training Room and Delaware Room, which are only available during Library hours.",
+          "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Reference card",
+      "limits": "Three logins within one year.",
+      "restrictions": "Age 18 or older.",
+      "quote": "A reference card is freely available for use of the internet for 3 log-ins within a year for patrons 18 yrs. and older.",
+      "url": "https://lewes.lib.de.us/services/faqs/",
+      "date_read": "2027-01-01",
+      "details": "Free internet reference card."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Member library returns",
+      "limits": "unknown",
+      "restrictions": "Return special orders from outside Delaware to the requesting library.",
+      "quote": "Yes. You can return items from any member library in the Delaware Library Catalog to any other member library within the State. If the item you wish to return was special ordered from a library outside of Delaware, it must be returned to the library that requested it for you.",
+      "url": "https://lewes.lib.de.us/services/faqs/",
+      "date_read": "2027-01-01",
+      "details": "Return member-library loans to other Delaware members."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Loans and automatic renewals",
+      "limits": "50 items per adult card including up to 25 DVDs or Blu-rays. FirstCard and KidsCard allow 12 children’s items.",
+      "restrictions": "Overdue fines are $0.25 daily. Borrowing stops at $20 until the balance drops below $20.",
+      "quote": "Most items, including DVDs, can be borrowed for 3 weeks and renewed 3 times. Items on hold for other patrons cannot be renewed.",
+      "url": "https://lewes.lib.de.us/services/faqs/",
+      "date_read": "2027-01-01",
+      "details": "Most loans including DVDs last three weeks, with three automatic renewals if no holds.",
+      "additional_sources": [
+        {
+          "quote": "Renewals are automatically processed by the library system if the item has no holds. Fines accrue daily for overdue items. Overdue fines are $0.25 per day. Additional fines will be due for lost and damaged items. When fines on a library card reach $20, the patron may not borrow items until the fines are paid to an amount under $20. Checkout Limits 50 total items per Adult Card 12 total items per FirstCard or KidsCard, only Children’s items 25 DVDs/BluRays per Adult Card",
+          "url": "https://lewes.lib.de.us/services/faqs/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Tonie Boxes",
+      "limits": "Three renewals if no holds.",
+      "restrictions": "unknown",
+      "quote": "Technology items such as WiFi Hotspots, Chromebooks, and Tonie Boxes can be borrowed for 1 week, with 3 renewals if there are no holds.",
+      "url": "https://lewes.lib.de.us/services/faqs/",
+      "date_read": "2027-01-01",
+      "details": "Borrow a Tonie Box for a week."
+    },
+    {
+      "type": "other",
+      "name": "Purchase suggestions",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "We welcome suggestions from Library patrons and will consider them for purchase or Interlibrary Loan.",
+      "url": "https://lewes.lib.de.us/services/request-an-item/",
+      "date_read": "2027-01-01",
+      "details": "Suggest titles published in the past year for purchase.",
+      "additional_sources": [
+        {
+          "quote": "Purchase Suggestion Form – For items published in the last year.",
+          "url": "https://lewes.lib.de.us/services/request-an-item/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary Loan",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "We welcome suggestions from Library patrons and will consider them for purchase or Interlibrary Loan.",
+      "url": "https://lewes.lib.de.us/services/request-an-item/",
+      "date_read": "2027-01-01",
+      "details": "Request items older than a year at the circulation desk or by email.",
+      "additional_sources": [
+        {
+          "quote": "Interlibrary Loan – For items older than one year. Pick up a form at the Circulation Desk or email our Interlibrary Loan Librarian the title, author and any other information related to your request.",
+          "url": "https://lewes.lib.de.us/services/request-an-item/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://lewes.lib.de.us/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://lewes.lib.de.us/library-services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://lewes.lib.de.us/resources/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://lewes.lib.de.us/services/technology/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://lewes.lib.de.us/about/policies/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://lewes.lib.de.us/services/meeting-rooms/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://lewes.lib.de.us/services/faqs/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://lewes.lib.de.us/services/request-an-item/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
