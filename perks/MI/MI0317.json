@@ -1,13 +1,180 @@
 {
-  "status": "blocked_by_robots",
+  "status": "done",
   "card": {
     "residents": "unknown",
     "non_residents": "unknown",
     "non_resident_fee": "unknown",
     "statewide": "unknown",
-    "reciprocal": "unknown",
+    "reciprocal": {
+      "details": "Borrow in person at other Lakeland members, including Grand Rapids and Kent District Library. Home library card in good standing. Nonresident cards are limited to resources owned by the issuing library.",
+      "quote": "All Lakeland Library Cooperative members offer reciprocal borrowing privileges (in person service) to borrowers from other member libraries (this includes Grand Rapids Public Library and Kent District Library). Borrowers must have a library card in good standing from their home library to receive in-person service from another Lakeland member library. Nonresident borrowers are restricted to the resources owned by the library from which they have received their nonresident cards.",
+      "url": "https://llcoop.org/interlibrary-loan-information/",
+      "date_read": "2027-01-01"
+    },
     "online_signup": "unknown"
   },
-  "perks": [],
-  "pages_read": []
+  "perks": [
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive",
+      "details": "Borrow e-books and audiobooks and place holds through Lakeland Digital Library.",
+      "limits": "unknown",
+      "restrictions": "Participating library card required.",
+      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+      "url": "https://lakeland.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Support - Lakeland Digital Library - OverDrive",
+          "url": "https://lakeland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "EBOOKS",
+          "url": "https://lakeland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "AUDIOBOOKS",
+          "url": "https://lakeland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
+          "url": "https://lakeland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Sparta Township Library",
+          "url": "https://lakeland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Sparta Carnegie Township Library\nSparta Carnegie Township Library Stats & Information\nSparta",
+          "url": "https://llcoop.org/member-directory/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "OverDrive",
+      "details": "Read digital magazines through Lakeland Digital Library.",
+      "limits": "unknown",
+      "restrictions": "Participating library card required.",
+      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+      "url": "https://lakeland.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Support - Lakeland Digital Library - OverDrive",
+          "url": "https://lakeland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "MAGAZINES",
+          "url": "https://lakeland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
+          "url": "https://lakeland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Sparta Township Library",
+          "url": "https://lakeland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Sparta Carnegie Township Library\nSparta Carnegie Township Library Stats & Information\nSparta",
+          "url": "https://llcoop.org/member-directory/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive partner borrowing",
+      "details": "Borrow titles from the 16 listed partner collections.",
+      "limits": "unknown",
+      "restrictions": "Lakeland Digital Library card.",
+      "quote": "You can use your Lakeland Digital Library card to borrow titles from these partner libraries:\nBay County Library System\nClinton-Macomb Public Library\nDownload Destination\nGenesee District Library\nGreat Lakes Digital Libraries\nJackson District Library\nMetro Net Library Consortium\nMideastern Michigan Library Cooperative\nMidwest Collaborative for Library Services\nSouthwest Michigan Digital Library\nSt. Clair County Library System\nSuburban Library Cooperative\nTraverse Area District Library\nUp North Digital Collection\nWhite Pine Library Cooperative\nWoodlands Downloadable Library",
+      "url": "https://lakeland.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+          "url": "https://lakeland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
+          "url": "https://lakeland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Sparta Township Library",
+          "url": "https://lakeland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Sparta Carnegie Township Library\nSparta Carnegie Township Library Stats & Information\nSparta",
+          "url": "https://llcoop.org/member-directory/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Lakeland Library Cooperative reciprocal borrowing",
+      "details": "Borrow in person at other Lakeland members, including Grand Rapids and Kent District Library.",
+      "limits": "Nonresident cards are limited to resources owned by the issuing library.",
+      "restrictions": "Home library card in good standing.",
+      "quote": "All Lakeland Library Cooperative members offer reciprocal borrowing privileges (in person service) to borrowers from other member libraries (this includes Grand Rapids Public Library and Kent District Library). Borrowers must have a library card in good standing from their home library to receive in-person service from another Lakeland member library. Nonresident borrowers are restricted to the resources owned by the library from which they have received their nonresident cards.",
+      "url": "https://llcoop.org/interlibrary-loan-information/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Sparta Carnegie Township Library\nSparta Carnegie Township Library Stats & Information\nSparta",
+          "url": "https://llcoop.org/member-directory/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Lakeland Library Cooperative requests",
+      "details": "Request books, audiobooks, CDs and DVDs for delivery to the home library.",
+      "limits": "Delivery can take one to six weeks. New and Express items excluded. Most new items become eligible after about six months. Lending library due dates, fees and fines apply.",
+      "restrictions": "Lakeland shared system. Grand Rapids Public Library and Kent District Library are outside this shared system.",
+      "quote": "Borrowing is available from the Lakeland Library Cooperative members on the shared system and the MelCat statewide resource sharing system. Grand Rapids Public Library and Kent District Library do not participate in the Lakeland shared system. Their resources are available through the MelCat system.\nBooks, Audiobooks, CDs and DVDs are available through the Lakeland Library Cooperative, while only print materials are available through the MelCat system. New and Express Books, Audiobooks, CDs and DVDs are not available. Most new materials are shared with patrons of other libraries after approximately 6 months, depending on that library’s policies.\nThe lending library’s due dates, fees and fines apply.\nMelCat and Lakeland Library Cooperative materials can take 1 to 6 weeks for delivery to your home library.",
+      "url": "https://llcoop.org/interlibrary-loan-information/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Sparta Carnegie Township Library\nSparta Carnegie Township Library Stats & Information\nSparta",
+          "url": "https://llcoop.org/member-directory/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://lakeland.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mi-lake.txt.gz"
+    },
+    {
+      "url": "https://llcoop.org/member-directory/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mi-llmem.txt.gz"
+    },
+    {
+      "url": "https://llcoop.org/interlibrary-loan-information/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mi-llill.txt.gz"
+    }
+  ]
 }
