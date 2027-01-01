@@ -1,0 +1,952 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free for residents and property owners. Children may register from age five with a parent or guardian.",
+      "quote": "If you live or own property in Windham, NH, you're eligible for a free library card! That includes people who own business property in Windham!\nKids can get their own card starting at age five with a parent or guardian. Just visit Nesmith Library with your ID or proof of address to sign up.",
+      "url": "https://nesmithlibrary.org/library-cards",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "$75 per year for people ineligible for free cards.",
+      "quote": "If you are not eligible for a free card under our policy, you may register for a non-resident library card at a cost of $75 for a full year.",
+      "url": "https://nesmithlibrary.org/faqs",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": {
+      "details": "$75 per year for people ineligible for free cards.",
+      "quote": "If you are not eligible for a free card under our policy, you may register for a non-resident library card at a cost of $75 for a full year.",
+      "url": "https://nesmithlibrary.org/faqs",
+      "date_read": "2027-01-01"
+    },
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Borrow and return materials at GMILCS libraries.",
+      "quote": "GMILCS materials: Borrow and return items at any GMILCS library.",
+      "url": "https://nesmithlibrary.org/library-cards",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": {
+      "details": "Limited temporary card for residents. Complete registration in person within 30 days.",
+      "quote": "Windham residents can also sign up for a temporary library card online. Temporary library cards have limited borrowing ability, and cannot access many online offerings, such as ebooks and databases. You must visit the library within 30 days of signing up for a digital card to complete registration and receive your permanent card.",
+      "url": "https://nesmithlibrary.org/library-cards",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "GMILCS borrowing and returns",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "GMILCS materials: Borrow and return items at any GMILCS library.",
+      "quote": "GMILCS materials: Borrow and return items at any GMILCS library.",
+      "url": "https://nesmithlibrary.org/library-cards",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "- As a Nesmith Library cardholder, there are some items you will not be permitted to check out at other GMILCS libraries.",
+          "url": "https://nesmithlibrary.org/faqs",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You will not be able to use another library's museum passes, Library of Things, and other special items prohibited by the lending library.",
+          "url": "https://nesmithlibrary.org/faqs",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "- Policies of the lending library prevail -- meaning any fines, fees, check out limits, or other policies are set by the lending library.",
+          "url": "https://nesmithlibrary.org/faqs",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "- Materials may be returned to any participating library, unless specified they must be returned to the lending library (like our puzzles!).",
+          "url": "https://nesmithlibrary.org/faqs",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "GMILCS holds",
+      "limits": "Held items will be available at the library for 5 days.",
+      "restrictions": "unknown",
+      "details": "Place holds on items from any GMILCS library and pick them up when available.",
+      "quote": "Place holds on items from any GMILCS library and pick them up when available.",
+      "url": "https://nesmithlibrary.org/library-cards",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Held items will be available at the library for 5 days.",
+          "url": "https://nesmithlibrary.org/library-cards",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "No overdue fines for most materials",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "No overdue fines for most materials.",
+      "quote": "No overdue fines for most materials.",
+      "url": "https://nesmithlibrary.org/library-cards",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "While we may not charge overdue fines for most materials, we do have fees for lost or damaged items.",
+          "url": "https://nesmithlibrary.org/library-cards",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan renewal inquiries",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Interlibrary loans: Contact us for renewal options.",
+      "quote": "Interlibrary loans: Contact us for renewal options.",
+      "url": "https://nesmithlibrary.org/library-cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "We have free wi-fi for use within and outside the library!",
+      "quote": "We have free wi-fi for use within and outside the library!",
+      "url": "https://nesmithlibrary.org/faqs",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Our wi-fi signal reaches our benches and tables outside, as well as into the upper parking lot.",
+          "url": "https://nesmithlibrary.org/faqs",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study rooms",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Our two small study rooms are available on a first-come, first-served basis, for two-hours at a time, and cannot be reserved in advance.",
+      "quote": "Our two small study rooms are available on a first-come, first-served basis, for two-hours at a time, and cannot be reserved in advance.",
+      "url": "https://nesmithlibrary.org/faqs",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study pods",
+      "limits": "These can also be used for up to two hours at a time.",
+      "restrictions": "unknown",
+      "details": "Four study pods are located throughout the library, providing a quiet space for an individual or two to study.",
+      "quote": "Four study pods are located throughout the library, providing a quiet space for an individual or two to study.",
+      "url": "https://nesmithlibrary.org/faqs",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "These can also be used for up to two hours at a time.",
+          "url": "https://nesmithlibrary.org/faqs",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "CloudLibrary",
+      "limits": "CloudLibrary: Up to 6 checkouts at a time.",
+      "restrictions": "unknown",
+      "details": "Ebooks and audiobooks.",
+      "quote": "CloudLibrary offers ebooks and audiobooks to Nesmith Library patrons through the GMILCS library consortium.",
+      "url": "https://nesmithlibrary.org/digital-reading",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "CloudLibrary: Up to 6 checkouts at a time.",
+          "url": "https://nesmithlibrary.org/digital-reading",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Temporary library cards have limited borrowing ability, and cannot access many online offerings, such as ebooks and databases.",
+          "url": "https://nesmithlibrary.org/library-cards",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "limits": "Libby: Up to 3 checkouts at a time, with 5 holds allowed.",
+      "restrictions": "unknown",
+      "details": "Ebooks and audiobooks.",
+      "quote": "Libby provides access to ebooks, audiobooks, and magazines through New Hampshire Downloadable Books, a consortium of 200+ NH libraries.",
+      "url": "https://nesmithlibrary.org/digital-reading",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Libby: Up to 3 checkouts at a time, with 5 holds allowed.",
+          "url": "https://nesmithlibrary.org/digital-reading",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Temporary library cards have limited borrowing ability, and cannot access many online offerings, such as ebooks and databases.",
+          "url": "https://nesmithlibrary.org/library-cards",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "limits": "Libby: Up to 3 checkouts at a time, with 5 holds allowed.",
+      "restrictions": "unknown",
+      "details": "Magazines.",
+      "quote": "Libby provides access to ebooks, audiobooks, and magazines through New Hampshire Downloadable Books, a consortium of 200+ NH libraries.",
+      "url": "https://nesmithlibrary.org/digital-reading",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Libby: Up to 3 checkouts at a time, with 5 holds allowed.",
+          "url": "https://nesmithlibrary.org/digital-reading",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Temporary library cards have limited borrowing ability, and cannot access many online offerings, such as ebooks and databases.",
+          "url": "https://nesmithlibrary.org/library-cards",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Hoopla",
+      "limits": "Each library card can borrow up to four (4) items each month.",
+      "restrictions": "Current library card required.",
+      "details": "Ebooks, digital audiobooks and comics.",
+      "quote": "Borrow ebooks, digital audiobooks, music, movies, TV episodes, and comics.",
+      "url": "https://nesmithlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Hoopla",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "With your up to date Nesmith Library card, you will be able to download or stream books, audios, music, and movies to your smartphone or other device, or, to your computer.",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Each library card can borrow up to four (4) items each month.",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "All content is immediately available, so there are no waiting lists!",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla",
+      "limits": "Each library card can borrow up to four (4) items each month.",
+      "restrictions": "Current library card required.",
+      "details": "Music, movies and TV episodes.",
+      "quote": "Borrow ebooks, digital audiobooks, music, movies, TV episodes, and comics.",
+      "url": "https://nesmithlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Hoopla",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "With your up to date Nesmith Library card, you will be able to download or stream books, audios, music, and movies to your smartphone or other device, or, to your computer.",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Each library card can borrow up to four (4) items each month.",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "All content is immediately available, so there are no waiting lists!",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "limits": "unknown",
+      "restrictions": "In-library only.",
+      "details": "Ancestry Library Edition brings the world’s most popular consumer online genealogy resource to your library.",
+      "quote": "Ancestry Library Edition brings the world’s most popular consumer online genealogy resource to your library.",
+      "url": "https://nesmithlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Below is a full list of our databases -- accessible with your Nesmith Library card!",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Ancestry Library Edition",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Temporary library cards have limited borrowing ability, and cannot access many online offerings, such as ebooks and databases.",
+          "url": "https://nesmithlibrary.org/library-cards",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Ancestry Library Edition cannot be accessed from home.",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "It is in-library use only.",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Heritage Quest",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Please use Heritage Quest for genealogy access from home.",
+      "quote": "Please use Heritage Quest for genealogy access from home.",
+      "url": "https://nesmithlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Below is a full list of our databases -- accessible with your Nesmith Library card!",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Heritage Quest",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Temporary library cards have limited borrowing ability, and cannot access many online offerings, such as ebooks and databases.",
+          "url": "https://nesmithlibrary.org/library-cards",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "AtoZdatabases",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find contact information and more for almost 30 million businesses and 220 million residents.",
+      "quote": "Find contact information and more for almost 30 million businesses and 220 million residents.",
+      "url": "https://nesmithlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Below is a full list of our databases -- accessible with your Nesmith Library card!",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "AtoZdatabases",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Temporary library cards have limited borrowing ability, and cannot access many online offerings, such as ebooks and databases.",
+          "url": "https://nesmithlibrary.org/library-cards",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Whether you’re looking to find the best deal on a new appliance or researching top-recommended cars, ConsumerReports.org can help you make the best choice for your time and money.",
+      "quote": "Whether you’re looking to find the best deal on a new appliance or researching top-recommended cars, ConsumerReports.org can help you make the best choice for your time and money.",
+      "url": "https://nesmithlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Below is a full list of our databases -- accessible with your Nesmith Library card!",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Consumer Reports",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Temporary library cards have limited borrowing ability, and cannot access many online offerings, such as ebooks and databases.",
+          "url": "https://nesmithlibrary.org/library-cards",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Cypress Resume",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Cypress Resume is the online resume builder that lets you create professional-quality resumes in three quick and simple steps.",
+      "quote": "Cypress Resume is the online resume builder that lets you create professional-quality resumes in three quick and simple steps.",
+      "url": "https://nesmithlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Below is a full list of our databases -- accessible with your Nesmith Library card!",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Cypress Resume",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Temporary library cards have limited borrowing ability, and cannot access many online offerings, such as ebooks and databases.",
+          "url": "https://nesmithlibrary.org/library-cards",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Driving-Tests.org",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "This resource provides free and interactive practice tests based on the New Hampshire driver's license manual.",
+      "quote": "This resource provides free and interactive practice tests based on the New Hampshire driver's license manual.",
+      "url": "https://nesmithlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Below is a full list of our databases -- accessible with your Nesmith Library card!",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Driving-Tests.org",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Temporary library cards have limited borrowing ability, and cannot access many online offerings, such as ebooks and databases.",
+          "url": "https://nesmithlibrary.org/library-cards",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "LearningExpress Library is an easy-to-use online resource featuring online tutorials, practice tests, quizzes and e-books to help you achieve your educational and professional goals.",
+      "quote": "LearningExpress Library is an easy-to-use online resource featuring online tutorials, practice tests, quizzes and e-books to help you achieve your educational and professional goals.",
+      "url": "https://nesmithlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Below is a full list of our databases -- accessible with your Nesmith Library card!",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "LearningExpress",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Temporary library cards have limited borrowing ability, and cannot access many online offerings, such as ebooks and databases.",
+          "url": "https://nesmithlibrary.org/library-cards",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "With LearningExpress, you can get help with writing college admissions essays and prepare for important tests such as the AP®, ACT®, SAT® and more.",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Prepare for ACCUPLACER® and ASSET® college placement tests, CLEP® and DSST® exams, and graduate school admissions exams including the DAT®, GMAT®, GRE®, LSAT®, MAT®, MCAT® and PCAT®.",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "New York Times Book Review",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read, search, and browse articles and issues of the New York Times Book Review!",
+      "quote": "Read, search, and browse articles and issues of the New York Times Book Review!",
+      "url": "https://nesmithlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Below is a full list of our databases -- accessible with your Nesmith Library card!",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "New York Times Book Review",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Temporary library cards have limited borrowing ability, and cannot access many online offerings, such as ebooks and databases.",
+          "url": "https://nesmithlibrary.org/library-cards",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "New York Times Magazine",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read, search, and browse articles and issues of the New York Times Magazine!",
+      "quote": "Read, search, and browse articles and issues of the New York Times Magazine!",
+      "url": "https://nesmithlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Below is a full list of our databases -- accessible with your Nesmith Library card!",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "New York Times Magazine",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Temporary library cards have limited borrowing ability, and cannot access many online offerings, such as ebooks and databases.",
+          "url": "https://nesmithlibrary.org/library-cards",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Niche Academy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use our Niche Academy Tutorials to learn to use our digital resources, as well as tech tools you can use across the web!",
+      "quote": "Use our Niche Academy Tutorials to learn to use our digital resources, as well as tech tools you can use across the web!",
+      "url": "https://nesmithlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Below is a full list of our databases -- accessible with your Nesmith Library card!",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Niche Academy",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Temporary library cards have limited borrowing ability, and cannot access many online offerings, such as ebooks and databases.",
+          "url": "https://nesmithlibrary.org/library-cards",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList K-8 Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Whether you’re hungry for a story about starting school, superheroes, or not-so-scary monsters, our Recommended Reads lists will keep your to-be-read pile filled.",
+      "quote": "Whether you’re hungry for a story about starting school, superheroes, or not-so-scary monsters, our Recommended Reads lists will keep your to-be-read pile filled.",
+      "url": "https://nesmithlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Below is a full list of our databases -- accessible with your Nesmith Library card!",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "NoveList K-8 Plus",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Temporary library cards have limited borrowing ability, and cannot access many online offerings, such as ebooks and databases.",
+          "url": "https://nesmithlibrary.org/library-cards",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find fiction and nonfiction books to read or listen to.",
+      "quote": "Find fiction and nonfiction books to read or listen to.",
+      "url": "https://nesmithlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Below is a full list of our databases -- accessible with your Nesmith Library card!",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "NoveList Plus",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Temporary library cards have limited borrowing ability, and cannot access many online offerings, such as ebooks and databases.",
+          "url": "https://nesmithlibrary.org/library-cards",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Transparent Language Online",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Language learners can build vocabulary, practice skills, and maintain what they have learned with Transparent Language Online, available anytime, anywhere in 110+ languages.",
+      "quote": "Language learners can build vocabulary, practice skills, and maintain what they have learned with Transparent Language Online, available anytime, anywhere in 110+ languages.",
+      "url": "https://nesmithlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Below is a full list of our databases -- accessible with your Nesmith Library card!",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Transparent Language Online",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Temporary library cards have limited borrowing ability, and cannot access many online offerings, such as ebooks and databases.",
+          "url": "https://nesmithlibrary.org/library-cards",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "U.S. Major Dailies",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "U.S. Major Dailies includes Chicago Tribune, Los Angeles Times, New York Times, The Wall Street Journal, and Washington Post.",
+      "quote": "U.S. Major Dailies includes Chicago Tribune, Los Angeles Times, New York Times, The Wall Street Journal, and Washington Post.",
+      "url": "https://nesmithlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Below is a full list of our databases -- accessible with your Nesmith Library card!",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "U.S. Major Dailies",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Temporary library cards have limited borrowing ability, and cannot access many online offerings, such as ebooks and databases.",
+          "url": "https://nesmithlibrary.org/library-cards",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "This is a portal to search all of the newspapers included in the U.S. Major Dailies database.",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Each of these can also be accessed separately.",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Value Line",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Library Elite is the most extensive research tier of Value Line, granting access to a vault of investment research, data, expert analysis, and unbiased commentary with a time-tested and performance-proven Ranking System.",
+      "quote": "Library Elite is the most extensive research tier of Value Line, granting access to a vault of investment research, data, expert analysis, and unbiased commentary with a time-tested and performance-proven Ranking System.",
+      "url": "https://nesmithlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Below is a full list of our databases -- accessible with your Nesmith Library card!",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Value Line",
+          "url": "https://nesmithlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Temporary library cards have limited borrowing ability, and cannot access many online offerings, such as ebooks and databases.",
+          "url": "https://nesmithlibrary.org/library-cards",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Our public computers are available on a first-come, first-served basis for up to two hours.",
+      "quote": "Our public computers are available on a first-come, first-served basis for up to two hours.",
+      "url": "https://nesmithlibrary.org/technology",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "If no one is waiting, just ask at the Circulation Desk to extend your time.",
+          "url": "https://nesmithlibrary.org/technology",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Log in with your Nesmith Library card or grab a guest pass from the desk.",
+          "url": "https://nesmithlibrary.org/technology",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "In addition to standard web browsers, our public computers have Microsoft Office products like Word, Excel, and PowerPoint.",
+          "url": "https://nesmithlibrary.org/technology",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Printing and Princh mobile printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Print from our library computers, your laptop, or even your phone!",
+      "quote": "Print from our library computers, your laptop, or even your phone!",
+      "url": "https://nesmithlibrary.org/technology",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Laptops & Mobile Devices: Use Princh to print from anywhere while we’re open!",
+          "url": "https://nesmithlibrary.org/technology",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use our printer to scan documents to a USB drive for free, or scan single pages on our public computer scanner.",
+      "quote": "Use our printer to scan documents to a USB drive for free, or scan single pages on our public computer scanner.",
+      "url": "https://nesmithlibrary.org/technology",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "There is no cost for scanning to a USB drive, but you will need to bring your own flash drive!",
+          "url": "https://nesmithlibrary.org/technology",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Copying",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Black and white $0.15/page, color $0.50/page.",
+      "quote": "Our public printer is also a copier!",
+      "url": "https://nesmithlibrary.org/technology",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Black & white copies: $0.15/page.",
+          "url": "https://nesmithlibrary.org/technology",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Color copies: $0.50/page, on letter or legal size paper.",
+          "url": "https://nesmithlibrary.org/technology",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Telescope",
+      "limits": "unknown",
+      "restrictions": "Age 18 or older. Signed equipment agreement required.",
+      "details": "Telescope for checkout.",
+      "quote": "Check out some cool gear! Patrons 18+ can borrow:\nTelescope\nKeyboard\nGoPro\nHero 5\nMetal Detector\nYou'll need to sign an Equipment Borrowing Agreement at pickup, agreeing to replace any lost or damaged items.",
+      "url": "https://nesmithlibrary.org/technology",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Keyboard",
+      "limits": "unknown",
+      "restrictions": "Age 18 or older. Signed equipment agreement required.",
+      "details": "Keyboard for checkout.",
+      "quote": "Check out some cool gear! Patrons 18+ can borrow:\nTelescope\nKeyboard\nGoPro\nHero 5\nMetal Detector\nYou'll need to sign an Equipment Borrowing Agreement at pickup, agreeing to replace any lost or damaged items.",
+      "url": "https://nesmithlibrary.org/technology",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "GoPro Hero 5",
+      "limits": "unknown",
+      "restrictions": "Age 18 or older. Signed equipment agreement required.",
+      "details": "GoPro Hero 5 for checkout.",
+      "quote": "Check out some cool gear! Patrons 18+ can borrow:\nTelescope\nKeyboard\nGoPro\nHero 5\nMetal Detector\nYou'll need to sign an Equipment Borrowing Agreement at pickup, agreeing to replace any lost or damaged items.",
+      "url": "https://nesmithlibrary.org/technology",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Metal Detector",
+      "limits": "unknown",
+      "restrictions": "Age 18 or older. Signed equipment agreement required.",
+      "details": "Metal Detector for checkout.",
+      "quote": "Check out some cool gear! Patrons 18+ can borrow:\nTelescope\nKeyboard\nGoPro\nHero 5\nMetal Detector\nYou'll need to sign an Equipment Borrowing Agreement at pickup, agreeing to replace any lost or damaged items.",
+      "url": "https://nesmithlibrary.org/technology",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Homebound delivery",
+      "limits": "unknown",
+      "restrictions": "Nesmith Library offers a free delivery program for Windham residents who are homebound due to age, illness, or physical disability.",
+      "details": "Nesmith Library offers a free delivery program for Windham residents who are homebound due to age, illness, or physical disability.",
+      "quote": "Nesmith Library offers a free delivery program for Windham residents who are homebound due to age, illness, or physical disability.",
+      "url": "https://nesmithlibrary.org/homebound-delivery-service",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Whether you need this service temporarily or on a long-term basis, we’re here to help by bringing books and audiobooks right to your door.",
+          "url": "https://nesmithlibrary.org/homebound-delivery-service",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You can choose specific titles or let our librarians select materials based on your interests and preferences.",
+          "url": "https://nesmithlibrary.org/homebound-delivery-service",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum and attraction discounts",
+      "limits": "Please only reserve one pass per family per week.",
+      "restrictions": "The library card used to reserve the pass is required to be presented at pick up.",
+      "details": "Nesmith Library is pleased to offer discount passes to the following museums and attractions, thanks to the generosity of the Friends of the Library of Windham.",
+      "quote": "Nesmith Library is pleased to offer discount passes to the following museums and attractions, thanks to the generosity of the Friends of the Library of Windham.",
+      "url": "https://nesmithlibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Passes can be reserved online (see below), by phone (603-432-7154), or in person at the library.",
+          "url": "https://nesmithlibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please only reserve one pass per family per week.",
+          "url": "https://nesmithlibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Passes should be picked up within one week of the date of use.",
+          "url": "https://nesmithlibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The library card used to reserve the pass is required to be presented at pick up.",
+          "url": "https://nesmithlibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Most passes are date specific.",
+          "url": "https://nesmithlibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Reserved passes which are not cancelled and not picked up will result in patrons being temporarily blocked from using museum passes.",
+          "url": "https://nesmithlibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://nesmithlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://nesmithlibrary.org/library-cards",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://nesmithlibrary.org/faqs",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://nesmithlibrary.org/digital-reading",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://nesmithlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://nesmithlibrary.org/technology",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://nesmithlibrary.org/homebound-delivery-service",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://nesmithlibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
