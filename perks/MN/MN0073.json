@@ -1,0 +1,319 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Complete registration with photo ID and local address verification. The library lists mailed documents, lease or rental evidence and property tax statements as alternatives for address proof.",
+      "quote": "To register for a library card, please fill out the library's Borrower Registration form in full and present a valid photo ID (driver’s license, passport, state, military, or student ID) verifying who you are and your current local address. If you do not have such an ID, please provide one of the following as proof of current address: Postmarked bill or letter, Rental or lease agreement or receipt, or Property tax statement.",
+      "url": "https://www.chatfieldpubliclibrary.org/faqs",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "An existing current SELCO card works without a new card. The library excepts Rochester from this guidance.",
+      "quote": "Do you have a current library card from another SELCO library (other than Rochester Public Library) already? If so, you won't need another card as the one you have will work at all SELCO libraries. We can renew it and make any needed changes if it is not up to date.",
+      "url": "https://www.chatfieldpubliclibrary.org/faqs",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Borrow ebooks and audiobooks through Libby on a phone or tablet. US users can also send ebooks to Kindle.",
+      "limits": "unknown",
+      "restrictions": "Southeastern Libraries Cooperating card.",
+      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+      "url": "https://selco.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "eBooks",
+          "url": "https://selco.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Audiobooks",
+          "url": "https://selco.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
+          "url": "https://selco.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Chatfield Public Library",
+          "url": "https://selco.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Borrow ebooks and audiobooks to read on your phone or tablet using the Libby app by OverDrive. You can even send and read your borrowed ebooks to your Kindle ereader (U.S. only)! It’s free and easy to get started. Learn more at overdrive.com/apps/libby/.",
+          "url": "https://www.chatfieldpubliclibrary.org/digital-audiobooks-ebooks",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "OverDrive",
+      "details": "Read digital magazines in the SELCO collection.",
+      "limits": "unknown",
+      "restrictions": "Southeastern Libraries Cooperating card.",
+      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+      "url": "https://selco.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Magazines",
+          "url": "https://selco.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
+          "url": "https://selco.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Chatfield Public Library",
+          "url": "https://selco.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive partner borrowing",
+      "details": "Borrow digital titles from Rochester Public Library and Traverse des Sioux Library Cooperative.",
+      "limits": "Rochester describes visiting access as available titles only, without holds.",
+      "restrictions": "Southeastern Libraries Cooperating card.",
+      "quote": "You can use your Southeastern Libraries Cooperating card to borrow titles from these partner libraries:\nRochester Public Library\nTraverse des Sioux Library Cooperative",
+      "url": "https://selco.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
+          "url": "https://selco.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Chatfield Public Library",
+          "url": "https://selco.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The Rochester Public Library has a sharing relationship with the digital collections of SELCO and Traverse Des Sioux Libraries. Visiting users are only able to see and check-out available titles. Holds are not able to be placed on shared collections.",
+          "url": "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Patrons are no longer able to place holds on OverDrive/Libby items from our partner collections (Rochester and Taverse des Sioux (TdS)) due to new licensing requirements. You are still able to borrow items that are available (not checked out) from those collections, however.",
+          "url": "https://www.chatfieldpubliclibrary.org/digital-audiobooks-ebooks",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Cross-library returns",
+      "details": "Return materials to their owning libraries via daily delivery.",
+      "limits": "Rochester items cannot be checked in locally. Rochester backdates their receipt by one week.",
+      "restrictions": "unknown",
+      "quote": "Can I return materials from other libraries to the Chatfield Public Library?\nYes, you can. They will be checked in and returned to the owning library through our daily delivery service. The only exception is Rochester Public Library. They have a different automation system from the rest of the SELCO public libraries, so we are not able to actually “check their items in” at our library. Their procedure, however, is to backdate items they receive from other libraries through delivery by one week which should allow for delivery time and prevent your item from being considered overdue.",
+      "url": "https://www.chatfieldpubliclibrary.org/faqs",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Print magazine loans",
+      "details": "Borrow magazines.",
+      "limits": "Three weeks.",
+      "restrictions": "unknown",
+      "quote": "Can I check out magazines from the library?\nYes, you can. Magazines go out for 3 weeks.",
+      "url": "https://www.chatfieldpubliclibrary.org/faqs",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "details": "Staff send and receive faxes.",
+      "limits": "Long distance $1 for the first page, $0.50 thereafter. Cover sheet free. Incoming $0.25 per page.",
+      "restrictions": "unknown",
+      "quote": "Can I send a fax or receive a fax at the library?\nYes, you can. You may use one of the library's cover sheets if you wish and then we will fax your documents for you. If it is a long distance call we will charge you $1 for the first page and 50 cents each page thereafter. We will not charge you for the cover page.\nYou will be charged 25 cents per page for faxes received. The library’s fax number is the same as the main phone number: 507-867-3480.",
+      "url": "https://www.chatfieldpubliclibrary.org/faqs",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free borrowing",
+      "details": "No local overdue fines.",
+      "limits": "Replacement fee for damaged or unreturned items. Other libraries may charge fines.",
+      "restrictions": "unknown",
+      "quote": "Does the library charge overdue fines?\nNot anymore!\nIf an item is not returned or is damaged, the borrower will be charged a replacement fee.\nSome other libraries still charge overdue fines, however. So, if you borrow an item through interlibrary loan or directly from another library, and the library that owns that item charges overdue fines, you would end up with an overdue fine if you return that item late.",
+      "url": "https://www.chatfieldpubliclibrary.org/faqs",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "park_passes",
+      "name": "Minnesota State Park Library Program",
+      "details": "Two free passes for vehicle entry to Minnesota state parks and recreation areas.",
+      "limits": "Seven days. Display on dashboard. Camping costs extra.",
+      "restrictions": "Library card required. Ask in person while available.",
+      "quote": "We’ve collaborated with the Minnesota Department of Natural Resources to provide free, seven-day state park passes for you to check out through the Minnesota State Park Library Program. This pass covers the vehicle entry fee to any state park or recreation area, making it easier to visit a new destination or an old favorite. To check out a pass, visit the library and ask to check out one of our 2 state park passes. Check out an available pass for one week with your library card, place it on the dashboard of your vehicle, and access all our state parks have to offer!\nWhen you get to the state park, make sure the pass is clearly displayed on your vehicle dashboard so park staff can check for the expiration date. Passes only cover the vehicle entrance fee, so if you’d like to camp, reservations will need to be made and paid for separately. Finally, when you are finished, just recycle the pass!",
+      "url": "https://www.chatfieldpubliclibrary.org/check-out-a-7-day-free-state-park-pass",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "seed_library",
+      "name": "Seed library",
+      "details": "Browse and pick up garden seeds.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Now, the Seed Library is open and ready for you to browse—stop by and pick up seeds to start your garden!",
+      "url": "https://www.chatfieldpubliclibrary.org/the-seed-library-is-now-open",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing and copies",
+      "details": "Print through the library copier and pay at the circulation desk.",
+      "limits": "Black and white $0.25, color $0.50.",
+      "restrictions": "unknown",
+      "quote": "Users will make prompt payment at the circulation desk when printing materials on the Library’s copier/printer. Black and white copies cost 25 cents, color copies cost 50 cents.",
+      "url": "https://www.chatfieldpubliclibrary.org/library-policies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Use a workstation or reserve computer time ahead.",
+      "limits": "60 minutes with another 60 only if nobody is waiting.",
+      "restrictions": "Valid library card and PIN.",
+      "quote": "Users will “check-out” time on computer workstations with a valid library card and PIN.\nWorkstations are available on a first-come first-serve basis.\nAccess sessions will be limited to 60 minutes. Users may log in for another 60 minutes only if no one else is waiting to use a computer.",
+      "url": "https://www.chatfieldpubliclibrary.org/library-policies",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You may reserve time on a computer in advance. If you do not arrive on time, the computer you reserved may be checked out to someone else. Otherwise, workstations are available on a first-come first-serve basis. We expect customers to be considerate of others. Time on the Internet is limited to 60 minutes when others are waiting.",
+          "url": "https://www.chatfieldpubliclibrary.org/library-policies",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Catalog workstation",
+      "details": "Search the catalog and electronic databases on a dedicated workstation without checking it out.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "One workstation is configured only for access to the library’s online catalog and electronic databases and you are not required to “check it out.” It is clearly marked as “Online Computer Catalog.”",
+      "url": "https://www.chatfieldpubliclibrary.org/library-policies",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting room",
+      "details": "Reserve a free room through staff after library needs are met.",
+      "limits": "Two reservations at a time. Signed agreement required.",
+      "restrictions": "Nonprofits or individuals for educational purposes. Exclusions include private parties, commercial solicitation and most fundraising.",
+      "quote": "The primary use of the meeting room will be reserved for Library use.\nOther time in the meeting room will be available on a first come, first served basis to any non-profit organization. An individual may reserve meeting time provided the purpose is educational.\nThe following uses are excluded:\nPrivate social functions such as showers, birthday parties, etc.\nPrograms which are not suitable for the library’s physical facilities\nPrograms or gatherings which present a clear and present danger to the welfare of participants, library staff and patrons, and/or the community\nFor-profit groups soliciting or selling products or services\nReligious worship or to promote any single set of religious beliefs to the public\nFundraising purposes, other than those that benefit the library, such as craft or bake sales. Any items offered for sale during a meeting must pertain to the topic of the meeting and be for sale only to the attendees of the meeting on that day.\nAny question of interpretation of eligibility for meeting room use will be referred to the Library Director.\nAll reservations for the meeting room will be made through library staff. Only 2 reservations may be made at a time.\nIt is necessary for an organization or individual to complete and sign the Damage, Indemnification, and Applicant-Hold-Harmless Agreement form before using the meeting room. Recurrent users may sign the form once yearly.",
+      "url": "https://www.chatfieldpubliclibrary.org/library-policies",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "While there is no fee associated with the use of the library meeting room, donations to the library are suggested in order to maintain this service.",
+          "url": "https://www.chatfieldpubliclibrary.org/library-policies",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Bulletin board and information displays",
+      "details": "Display information free of charge subject to review.",
+      "limits": "Staff post approved posters. Posters are not returned.",
+      "restrictions": "unknown",
+      "quote": "Use of Library bulletin board and information display space is free of charge.",
+      "url": "https://www.chatfieldpubliclibrary.org/library-policies",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The use, by individuals and organizations, of the library’s posting and informational spaces is not a right, but a privilege which is subject to review by the Board of Trustees. The Chatfield Public Library bulletin boards and information spaces are available for the display of information related to educational, cultural, intellectual, recreational or charitable activities, services, and events.\nProcedures for Posting\nPosters should be left with Library staff at the public service desk. Immediate posting is not always possible. Items usually are not posted more than two weeks before an event. Items may be posted only by a Library staff member, who checks to make sure that the material meets the library’s standards, and when in doubt consults with the Library Director. The Library Director shall make the final determination of compliance. Decisions may be appealed in writing to the Library Board of Trustees.\nPosters will not be returned.",
+          "url": "https://www.chatfieldpubliclibrary.org/library-policies",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Exam proctoring",
+      "details": "Proctoring subject to director discretion and staff availability.",
+      "limits": "Arrange at least 24 hours ahead. Free to test takers and nonprofits. For-profit institutions pay $25 per test.",
+      "restrictions": "Photo ID required. Institutions charging test takers a proctoring fee are excluded.",
+      "quote": "The Chatfield Public Library supports the goal of lifelong learning. To that end, the library will generally proctor exams for individuals at the discretion of the Library Director, subject to the availability of authorized staff and resources under the following conditions.\nIt is the responsibility of the student and the institution requesting the proctoring of a test, to verify that the guidelines and conditions presented here are acceptable to the institution giving the test, before having the exam sent to the Chatfield Public Library.\nTest takers and nonprofit institutions will not be charged a fee for this service. For-profit institutions will be charged $25 per proctored test, payable to the Chatfield Public Library within 30 days of the test date. Requests from institutions charging test takers a proctoring fee will not be accepted.\nTest takers are required to make arrangements with the Chatfield Public Library for a proctored test no less than 24 hours in advance of a possible test date. Exams will be administered during the library’s operating hours on Tuesday through Saturday. Tests must be completed one half hour before the library closes.",
+      "url": "https://www.chatfieldpubliclibrary.org/library-policies",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Before taking the exam, the test taker will be required to present a valid picture I.D. Library staff cannot interpret test instructions for the test taker nor assist in any technical manner with an online test. Test takers are responsible for supplying all materials, including paper, pencils, and calculators. Test takers are not to bring young children in need of supervision with them. Library staff cannot sign a proctoring verification that attests to more than they are able to do.",
+          "url": "https://www.chatfieldpubliclibrary.org/library-policies",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Free unfiltered wireless internet.",
+      "limits": "unknown",
+      "restrictions": "Use subject to wireless agreement. Parents or guardians oversee minors.",
+      "quote": "Wireless access at the library is not filtered. Any restriction or monitoring of a minor’s access to the library’s wireless network is the sole responsibility of the parent or guardian.\nUsers may not plug equipment into the Library’s computer network.\nBy choosing to use this free service, you agree to abide by the Chatfield Public Library’s Wireless Access User Agreement.",
+      "url": "https://www.chatfieldpubliclibrary.org/library-policies",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://selco.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mn-selco.txt.gz"
+    },
+    {
+      "url": "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mn-roch.txt.gz"
+    },
+    {
+      "url": "https://www.chatfieldpubliclibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.chatfieldpubliclibrary.org/faqs",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mn073f.txt.gz"
+    },
+    {
+      "url": "https://www.chatfieldpubliclibrary.org/digital-audiobooks-ebooks",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mn073d.txt.gz"
+    },
+    {
+      "url": "https://www.chatfieldpubliclibrary.org/check-out-a-7-day-free-state-park-pass",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mn073p.txt.gz"
+    },
+    {
+      "url": "https://www.chatfieldpubliclibrary.org/the-seed-library-is-now-open",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mn073s.txt.gz"
+    },
+    {
+      "url": "https://www.chatfieldpubliclibrary.org/library-policies",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mn073l.txt.gz"
+    }
+  ]
+}
