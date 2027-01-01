@@ -1,5 +1,21 @@
 # Decisions
 
+## 2027-01-01 · Delaware statewide and regional benefits
+
+- [Delaware DNREC](https://dnrec.delaware.gov/environmental-justice/resources/)
+  confirms the resident day pass through the [Museum Pass program](https://lib.de.us/museum/).
+  Kept adult card eligibility and reservation limits separate from admission terms.
+  Stopped at the robots endpoints for answers.delawarelibraries.org and
+  delawarelibraries.libcal.com.
+- Frankford and Rehoboth both describe a $25 annual nonresident fee. Kept
+  local exceptions and limits with the issuing library. Kent County's
+  restricted services apply only to cards from that system or its mobile library.
+- [Kanopy](https://lib.de.us/kanopy/) uses tickets and [hoopla](https://lib.de.us/hoopla/)
+  counts borrows. Preserved the children's content and end-of-month exemptions.
+  The [January 20 PIN change](https://lib.de.us/eMedia/) is a future requirement.
+  Checked all 122 source excerpts against 24 saved pages and reviewed their
+  cached robots rules.
+
 ## 2027-01-01 · New York statewide and regional sources
 
 - Used [OWWL's NOVELny directory](https://novelny.owwl.org/) for 50
