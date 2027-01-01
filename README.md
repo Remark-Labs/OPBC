@@ -5,12 +5,16 @@ United States. The census covers benefits such as museum passes, borrowed tools,
 streaming, classes and research databases. Each published benefit needs a
 verbatim sentence and a link to its source.
 
-**Starting coverage on 2027-01-01 — 9,249 library systems listed, 0 libraries
-read, 0 perks documented.** No library websites have been surveyed for this
-initial release. An absent record means the library has yet to be reviewed.
-For subsequent progress, see the [worker logs](docs/workers/). Count libraries
-with nonempty `pages_read` as read, separately from attempts that found no site
-or could not access one.
+<!-- coverage:start -->
+**Data as of 2027-01-01 UTC** · 9,249 systems listed · 0 records · 0 libraries read · 0 local perks documented.
+
+State and DC research covers 0 of 204 topics with 0 documented benefits.
+
+Precision and recall are **not yet measured**. See the [audit plan](docs/ACCURACY.md)
+and [checkpoint counts](docs/PROGRESS.md). Missing records are pending. A record
+counts as read when it lists at least one content page. Access failures are
+tracked separately from successful reviews.
+<!-- coverage:end -->
 
 The [roster](data/libraries.json) is a JSON array sorted by IMLS identifier,
 with one library per line. It includes every FY 2024 administrative entity in

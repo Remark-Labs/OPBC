@@ -22,3 +22,21 @@
   needed as evidence to limit retention.
 
 Append dated entries with worker number, affected IDs, ambiguity and resolution.
+
+## 2027-01-01 · Checkpoint counting and audit design
+
+- Count validated repository files, excluding unmerged worker drafts. Refresh
+  the report from main after each batch. Count all 9,249 roster IDs for local
+  coverage and the 50 states plus DC for the separate statewide layer.
+- Separate file counts from verified access. An unreachable file stays
+  provisional until two retries on different days after the initial failure.
+  Hold inaccessible and no-site cases for individual review. Never override
+  robots rules to close a coverage gap.
+- Freeze the sampling frame after collection to avoid favoring early shards.
+  Use disjoint random samples and report inaccessible cases explicitly.
+  A text match in a saved page is evidence of transcription only.
+- Track the four state topics separately. Save useful partial research without
+  counting a state complete. Use the existing benefit taxonomy for the kind of
+  perk and a separate topic for reciprocal cards and regional arrangements.
+- Record dated access reviews outside worker files to avoid concurrent edits.
+  Reconcile a recovered site's review and record in the same pull request.
