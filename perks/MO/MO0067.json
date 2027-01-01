@@ -1,94 +1,13 @@
 {
-  "status": "done",
+  "status": "blocked_by_robots",
   "card": {
-    "residents": {
-      "details": "Free for residents and county property taxpayers.",
-      "quote": "Library cards are free to those who live in or pay property taxes in the county.",
-      "url": "https://www.sullivanco.lib.mo.us/services/library-cards-1",
-      "date_read": "2027-01-01"
-    },
-    "non_residents": {
-      "details": "Out-of-county families can obtain nonresident cards.",
-      "quote": "Residents who live outside of the county obtain a non-resident card at the cost of $20 per family for 12 months.",
-      "url": "https://www.sullivanco.lib.mo.us/services/library-cards-1",
-      "date_read": "2027-01-01"
-    },
-    "non_resident_fee": {
-      "details": "$20 per family for 12 months.",
-      "quote": "Residents who live outside of the county obtain a non-resident card at the cost of $20 per family for 12 months.",
-      "url": "https://www.sullivanco.lib.mo.us/services/library-cards-1",
-      "date_read": "2027-01-01"
-    },
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
     "statewide": "unknown",
     "reciprocal": "unknown",
     "online_signup": "unknown"
   },
-  "perks": [
-    {
-      "type": "borrowing_holds_and_fines",
-      "name": "Material checkout",
-      "limits": "unknown",
-      "restrictions": "unknown",
-      "details": "Borrow books, magazines and DVDs with a library card.",
-      "quote": "Use your library card to check out a wide variety of materials such as books, magazines, DVDs, eBooks, audiobooks and more.",
-      "url": "https://www.sullivanco.lib.mo.us/services/library-cards-1",
-      "date_read": "2027-01-01"
-    },
-    {
-      "type": "public_computers_and_wifi",
-      "name": "Internet access",
-      "limits": "unknown",
-      "restrictions": "unknown",
-      "details": "A library card includes internet access.",
-      "quote": "A library card also grants you access to databases and internet.",
-      "url": "https://www.sullivanco.lib.mo.us/services/library-cards-1",
-      "date_read": "2027-01-01"
-    },
-    {
-      "type": "ebooks_and_audiobooks",
-      "name": "Ebooks and audiobooks",
-      "limits": "unknown",
-      "restrictions": "Nonresident cardholders may have restrictions.",
-      "details": "Borrow ebooks and audiobooks with a library card.",
-      "quote": "Use your library card to check out a wide variety of materials such as books, magazines, DVDs, eBooks, audiobooks and more.",
-      "url": "https://www.sullivanco.lib.mo.us/services/library-cards-1",
-      "date_read": "2027-01-01",
-      "additional_sources": [
-        {
-          "quote": "Some restrictions to databases and digital materials may apply to non-resident cardholders.",
-          "url": "https://www.sullivanco.lib.mo.us/services/library-cards-1",
-          "date_read": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "type": "research_and_reference_databases",
-      "name": "Research databases",
-      "limits": "unknown",
-      "restrictions": "Nonresident cardholders may have restrictions.",
-      "details": "Use databases with a library card.",
-      "quote": "A library card also grants you access to databases and internet.",
-      "url": "https://www.sullivanco.lib.mo.us/services/library-cards-1",
-      "date_read": "2027-01-01",
-      "additional_sources": [
-        {
-          "quote": "Some restrictions to databases and digital materials may apply to non-resident cardholders.",
-          "url": "https://www.sullivanco.lib.mo.us/services/library-cards-1",
-          "date_read": "2027-01-01"
-        }
-      ]
-    }
-  ],
-  "pages_read": [
-    {
-      "url": "https://www.sullivanco.lib.mo.us/",
-      "date_read": "2027-01-01",
-      "snapshot": null
-    },
-    {
-      "url": "https://www.sullivanco.lib.mo.us/services/library-cards-1",
-      "date_read": "2027-01-01",
-      "snapshot": "2027-01-01-02.txt.gz"
-    }
-  ]
+  "perks": [],
+  "pages_read": []
 }
