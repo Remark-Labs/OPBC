@@ -4166,6 +4166,20 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - IL0350. Confirmed the [Morrison location](https://librarylearning.org/odell-public-library) to distinguish it from Odell village. The services list did not independently state individual benefits in sentences.
 - IL0351. The Kitchell fee list does not contain a service sentence for document services. Recorded only confirmed collection loans and interlibrary borrowing.
 
+## Worker 2, 2027-01-01, twenty-sixth batch
+
+- IL0352. Online registration was specific to students. Morton's December Libby notice says hoopla ended in October.
+- IL0355. [Illinois L2](https://librarylearning.org/mounds-public-library) confirms Mounds at 418 First Street and [211](https://search.ne211.org/search/46a0e13a-bd9e-50dd-9cac-ecea78514c7b) lists its social page. Cached robots rules prohibit reading it.
+- IL0359. The FAQ exempts magazines from fines but the fee list shows ten cents per day. Preserved both passages and left the magazine rate unknown.
+- IL0363 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [C.E. Brehm Memorial Public Library District](https://mtvbrehm.org/). HTTP 429. Retry no earlier than 14:37:50 UTC on January 1.
+- IL0370 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Nauvoo Public Library](https://www.nauvoopubliclibrary.com/). HTTP 200 with HTML at the robots endpoint. No verified policy.
+- IL0356. Used the online services statement on the children’s page. The Cards for Kids eligibility sentence does not specify a fee.
+- IL0360. Omitted the Library of Things inventory because it contained no sentence confirming loans. Preserved separate pass and digital checkout limits.
+- IL0362. The contact page matches the directory phone number. Omitted truncated disc golf, puzzle and attraction ticket descriptions.
+- IL0368. Kept Naperville’s nonresident fee formulas distinct from the free taxpayer card. Applied the reciprocal restrictions to digital borrowing.
+- IL0374. The policy and home page agree on the $65 fee effective July 1, 2026.
+- IL0380. The food pantry page has a heading only, so the record makes no pantry claim.
+
 ## 2027-01-01 · Worker 1 · Thirteenth batch
 
 - NY0112. The homebound announcement has a title only. The FAQ mentions ECHO in a question but only the services page identifies current passes. Kept the four-day term for the two passes named in both places. Used the current system guide for digital services and omitted the older RBDigital reference.
