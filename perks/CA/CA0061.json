@@ -326,14 +326,21 @@
       ]
     },
     {
-      "type": "other",
+      "type": "delivery_and_pickup",
       "name": "Homebound Readers",
       "details": "Librarian-selected materials mailed free with prepaid returns.",
       "limits": "Every other week.",
       "restrictions": "Long Beach residents confined to their homes by chronic or temporary illness or injury.",
       "url": "https://www.longbeach.gov/library/borrow/homebound-readers-services/",
       "date_read": "2027-01-01",
-      "quote": "Materials are personally selected by a librarian for each reader and mailed every other week at no charge. We provide prepaid postage so you can return the materials when you're finished."
+      "quote": "Materials are personally selected by a librarian for each reader and mailed every other week at no charge. We provide prepaid postage so you can return the materials when you're finished.",
+      "additional_sources": [
+        {
+          "quote": "The Homebound Readers service provides library materials to Long Beach residents who are confined to their homes by an illness or injury, either chronic or temporary.",
+          "url": "https://www.longbeach.gov/library/borrow/homebound-readers-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
     },
     {
       "type": "document_services",

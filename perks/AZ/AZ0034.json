@@ -150,14 +150,53 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "delivery_and_pickup",
       "name": "Homebound delivery",
       "details": "Free monthly delivery of selected materials.",
       "quote": "Mesa Public Library provides once-a-month book selection and home delivery to homebound patrons, regardless of age. The homebound patron can request books and videos from their personal volunteer, classified by favorite authors, book title, or subject areas of interest.",
       "limits": "Books for six weeks with automatic renewal unless requested. DVDs for four weeks without renewal.",
       "restrictions": "Mesa residents unable to visit due to mobility, health or disability barriers with no other means of obtaining materials.",
       "url": "https://www.mesalibrary.org/about/community-outreach/homebound-services",
-      "date_read": "2027-01-01"
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You must be a resident of Mesa and unable to come to the library due to mobility, health, or disability barriers and have no other means to obtain library materials. Individuals in assisted living residences may use this service.\nYour residence must be a clean and safe environment.",
+          "url": "https://www.mesalibrary.org/about/community-outreach/homebound-services",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "This service is free. We do not charge overdue fines. You are responsible for any loss or damages to library materials you borrow.",
+          "url": "https://www.mesalibrary.org/about/community-outreach/homebound-services",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The lending period for books through the homebound program is 6 weeks, DVDs are 4 weeks. Your books will automatically renew unless another patron is waiting for that item. There are no renewals on DVDs.",
+          "url": "https://www.mesalibrary.org/about/community-outreach/homebound-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Large-print collection",
+      "details": "Homebound readers can request large-print fiction and nonfiction.",
+      "limits": "unknown",
+      "restrictions": "Mesa residents unable to visit due to mobility, health or disability barriers with no other means of obtaining materials.",
+      "quote": "We have an extensive collection of fiction and non-fiction books in both regular and large print. Including; classics, best sellers, mysteries, westerns, romance, biographies, health, religion, cooking and travel. We also have many titles on Audio CDs.",
+      "url": "https://www.mesalibrary.org/about/community-outreach/homebound-services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Mesa Public Library provides once-a-month book selection and home delivery to homebound patrons, regardless of age. The homebound patron can request books and videos from their personal volunteer, classified by favorite authors, book title, or subject areas of interest.",
+          "url": "https://www.mesalibrary.org/about/community-outreach/homebound-services",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You must be a resident of Mesa and unable to come to the library due to mobility, health, or disability barriers and have no other means to obtain library materials. Individuals in assisted living residences may use this service.",
+          "url": "https://www.mesalibrary.org/about/community-outreach/homebound-services",
+          "date_read": "2027-01-01"
+        }
+      ]
     }
   ],
   "pages_read": [

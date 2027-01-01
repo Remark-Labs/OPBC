@@ -320,14 +320,21 @@
       "quote": "Consumer Reports offers reviews for products and services. This is a version of Consumer Reports that is presented article by article."
     },
     {
-      "type": "borrowing_holds_and_fines",
+      "type": "delivery_and_pickup",
       "name": "Library Lockers",
-      "details": "Select a locker for hold pickup.",
+      "details": "Choose a pickup locker when placing a hold. An ADA-accessible locker option is available.",
       "limits": "unknown",
       "restrictions": "Requires a physical Library Card. eCards excluded.",
       "url": "https://aclibrary.org/library-lockers/",
       "date_read": "2027-01-01",
-      "quote": "Place Your Hold Online: After browsing the catalog, use your Library Card to place a hold and choose your locker location."
+      "quote": "Place Your Hold Online: After browsing the catalog, use your Library Card to place a hold and choose your locker location.",
+      "additional_sources": [
+        {
+          "quote": "Need an ADA-accessible locker? Select this option when placing your hold.\nNote: eCards can't be used to pick up items from Library Lockers. You need a Library Card to use the lockers.",
+          "url": "https://aclibrary.org/library-lockers/",
+          "date_read": "2027-01-01"
+        }
+      ]
     }
   ],
   "pages_read": [

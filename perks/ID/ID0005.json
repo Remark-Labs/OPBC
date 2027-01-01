@@ -604,7 +604,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "delivery_and_pickup",
       "name": "Home-Based Services",
       "limits": "unknown",
       "restrictions": "unknown",
@@ -614,7 +614,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "delivery_and_pickup",
       "name": "Home-based selection and holds",
       "limits": "unknown",
       "restrictions": "unknown",
@@ -634,7 +634,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "delivery_and_pickup",
       "name": "Pop-up libraries",
       "limits": "unknown",
       "restrictions": "unknown",
@@ -664,7 +664,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "public_computers_and_wifi",
+      "type": "accessible_reading_and_technology",
       "name": "NVDA",
       "limits": "unknown",
       "restrictions": "unknown",
@@ -709,6 +709,40 @@
       "quote": "Library cardholders can upload files from anywhere on their own device anywhere for same-day printing at the Library.",
       "url": "https://www.boisepubliclibrary.org/using-the-library/computer-access-and-printing/",
       "date_read": "2027-01-01"
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Microsoft Narrator",
+      "details": "Read computer screen text aloud.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Microsoft Narrator reads aloud the text on your PC screen.",
+      "url": "https://www.boisepubliclibrary.org/using-the-library/computer-access-and-printing/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "All computers at the Library are set up with the following accessibility tools:",
+          "url": "https://www.boisepubliclibrary.org/using-the-library/computer-access-and-printing/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Microsoft Magnifier",
+      "details": "Enlarge part or all of the screen.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Microsoft Magnifier makes part or all of your screen bigger so you can see words and images better.",
+      "url": "https://www.boisepubliclibrary.org/using-the-library/computer-access-and-printing/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "All computers at the Library are set up with the following accessibility tools:",
+          "url": "https://www.boisepubliclibrary.org/using-the-library/computer-access-and-printing/",
+          "date_read": "2027-01-01"
+        }
+      ]
     }
   ],
   "pages_read": [

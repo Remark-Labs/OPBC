@@ -1,5 +1,29 @@
 # Decisions
 
+## 2027-01-01 · Material delivery and accessible reading
+
+- Across the first 660 library files, homebound delivery, lockers, mobile
+  libraries and adapted reading services appeared under unrelated types.
+  Added `delivery_and_pickup` and `accessible_reading_and_technology`.
+  See [service boundaries](SCHEMA.md#common-service-boundaries). Keep
+  free books for children to own, ordinary hold placement, public computers
+  and interlibrary requests separate from these types.
+- Searched the archived main text for services and spelling variants, then
+  checked passages in context. An item that can be delivered to a Kindle
+  is a digital loan. An explicitly unavailable delivery program, a list
+  heading by itself or a link to a directory does not establish a benefit.
+  No sites were revisited and no original source dates changed.
+- Reclassified 118 delivery claims and 48 accessibility claims. Combined
+  Danbury’s two CT LAB entries into one service with both formats. Recovered
+  or separated 46 claims, for a net gain of 45. The two types now cover
+  134 benefits at 108 systems and 77 benefits at 60 systems plus Georgia’s
+  statewide service, respectively.
+- Several records quoted an offer while leaving limits supported only by
+  neighboring text. Added 52 citations for details such as homebound
+  eligibility, locker access, loan limits and renewal terms. Compared all
+  146 changed files to the prior revision and retained every original
+  primary quote, page, date, status and card answer.
+
 ## 2027-01-01 · Georgia statewide and regional programs
 
 - The [state park agency](https://gastateparks.org/LibraryLoan) confirms

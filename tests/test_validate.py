@@ -62,6 +62,19 @@ class RecordTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "snapshot"):
             check_record(self.record, self.folder)
 
+    def test_delivery_and_accessibility_require_saved_evidence(self):
+        for kind, quote in [
+            ("delivery_and_pickup", "Patrons may pick up holds at the curb."),
+            ("accessible_reading_and_technology", "We lend braille books."),
+        ]:
+            with self.subTest(kind=kind):
+                perk = dict(self.perk, type=kind, name=kind, details=quote, quote=quote)
+                record = dict(self.record, perks=[perk])
+                with self.assertRaisesRegex(ValueError, "quote missing"):
+                    check_record(record, self.folder)
+                (self.folder / "things.txt.gz").write_bytes(gzip.compress(quote.encode()))
+                check_record(record, self.folder)
+
     def test_bad_perk(self):
         for field, value in [("type", "tools"), ("url", ""), ("url", "not a link"),
                              ("quote", " "), ("quote", "Invented."), ("limits", None),

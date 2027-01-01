@@ -20,14 +20,21 @@
   },
   "perks": [
     {
-      "type": "borrowing_holds_and_fines",
+      "type": "delivery_and_pickup",
       "name": "Curbside pickup",
       "limits": "Monday through Saturday during business hours.",
       "restrictions": "unknown",
       "details": "Pick up items at the curb.",
       "quote": "Curbside service is now available Monday through Saturday during our business hours.",
       "url": "https://www.siloamsprings.gov/155/Library",
-      "date_read": "2027-01-01"
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Call ahead of time to place a Curbside Pickup order. Just park in front of the Library and call us to let us know that you are here, and we will be bring your items to you!",
+          "url": "https://www.siloamsprings.gov/155/Library",
+          "date_read": "2027-01-01"
+        }
+      ]
     },
     {
       "type": "borrowing_holds_and_fines",

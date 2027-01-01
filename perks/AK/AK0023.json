@@ -20,14 +20,21 @@
   },
   "perks": [
     {
-      "type": "other",
+      "type": "delivery_and_pickup",
       "name": "Bookmobile",
       "details": "Bookmobile service for homebound residents.",
       "limits": "unknown",
       "restrictions": "Contact the Bookmobile office to confirm eligibility.",
       "url": "https://www.fnsb.gov/610/Library-Card",
       "date_read": "2027-01-01",
-      "quote": "For our homebound residents, we have Bookmobile services!"
+      "quote": "For our homebound residents, we have Bookmobile services!",
+      "additional_sources": [
+        {
+          "quote": "For our homebound residents, we have Bookmobile services! Please contact our Bookmobile office at 907-459-1031 to learn if you are eligible for this service. Visit the Bookmobile page for additional details.",
+          "url": "https://www.fnsb.gov/610/Library-Card",
+          "date_read": "2027-01-01"
+        }
+      ]
     },
     {
       "type": "other",

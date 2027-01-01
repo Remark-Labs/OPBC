@@ -334,14 +334,21 @@
       ]
     },
     {
-      "type": "borrowing_holds_and_fines",
+      "type": "delivery_and_pickup",
       "name": "Holds Hopper",
-      "limits": "Seven days. Items must fit in the locker.",
-      "restrictions": "Current eligible card without excessive fees. Interlibrary loans excluded.",
+      "limits": "Seven days. Items must fit. Access to some lockers is limited to regular library hours.",
+      "restrictions": "Current card without excessive fees. Student IDs, associated cards, temporary online cards and certain card numbers are excluded. Interlibrary loans require indoor or curbside pickup.",
       "details": "Collect holds from a secure locker.",
       "quote": "Place holds online or by calling a branch and pick them up from a secure locker.",
       "url": "https://www.stchlibrary.org/library-self-services",
-      "date_read": "2027-01-01"
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Due to safety concerns involving access to our branch vestibules after hours, some Holds Hopper lockers will only be available during regular branch hours.\nYour library card must be current with no excessive fees to use a Holds Hopper.* Items will be held for 7 days and can be picked up from a locker only if they fit inside.\n*Student IDs, associated cards, online temporary cards, and some library card numbers (containing a “plus” sign) will not open lockers.\nInterlibrary loans must be picked up inside the Library or at curbside.",
+          "url": "https://www.stchlibrary.org/library-self-services",
+          "date_read": "2027-01-01"
+        }
+      ]
     },
     {
       "type": "in_person_services",
@@ -448,6 +455,16 @@
           "date_read": "2027-01-01"
         }
       ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Interlibrary loan curbside pickup",
+      "details": "Collect interlibrary loans at curbside or inside the library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Interlibrary loans must be picked up inside the Library or at curbside.",
+      "url": "https://www.stchlibrary.org/library-self-services",
+      "date_read": "2027-01-01"
     }
   ],
   "pages_read": [

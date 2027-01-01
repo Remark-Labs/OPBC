@@ -20,14 +20,26 @@
   },
   "perks": [
     {
-      "type": "other",
+      "type": "delivery_and_pickup",
       "name": "Lending Hands",
       "limits": "One month with up to two renewals unless another patron has a hold.",
       "restrictions": "Fayetteville residents unable to visit for age, health or mobility reasons and residents of specified care or retirement facilities.",
       "details": "Free personalized home delivery of library items.",
       "quote": "If you're unable to visit Fayetteville Public Library due to age, health, or mobility challenges, let us bring the library experience to you! Lending Hands provides FREE personal delivery of a variety of materials tailored to your interests. From books and audiobooks to DVDs, tablets, and more, we've got your reading and entertainment needs covered. This FREE service is available for patrons of all ages who reside within the city limits, as well as patrons residing in assisted living facilities, rehabilitation centers, retirement communities and nursing homes.",
       "url": "https://www.faylib.org/lendinghands-14319",
-      "date_read": "2027-01-01"
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Who is eligible for the program?\nResidents of Fayetteville who are physically unable to come to the library due to age, health reasons or mobility challenges, as well as patrons residing in assisted living facilities, rehabilitation centers, retirement communities and nursing homes.",
+          "url": "https://www.faylib.org/lendinghands-14319",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Materials checkout for one month and may be renewed up to two times, unless an item is on hold for another patron.",
+          "url": "https://www.faylib.org/lendinghands-14319",
+          "date_read": "2027-01-01"
+        }
+      ]
     },
     {
       "type": "research_and_reference_databases",

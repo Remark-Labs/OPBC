@@ -107,14 +107,21 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "delivery_and_pickup",
       "name": "Home delivery",
       "limits": "unknown",
       "restrictions": "Burlington residents unable to visit.",
       "quote": "Volunteers are available to deliver the books to your home and pick them up again when you are done with them.",
       "details": "Volunteer book delivery and pickup.",
       "url": "https://burlingtonctlibrary.org/about-the-library/library-services/",
-      "date_read": "2027-01-01"
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "If you are a Burlington resident and are unable to visit the library, you may call us and request books or other materials. Volunteers are available to deliver the books to your home and pick them up again when you are done with them.",
+          "url": "https://burlingtonctlibrary.org/about-the-library/library-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
     },
     {
       "type": "document_services",

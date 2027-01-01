@@ -202,10 +202,10 @@
       ]
     },
     {
-      "type": "other",
+      "type": "delivery_and_pickup",
       "name": "Bookmobile",
       "limits": "unknown",
-      "restrictions": "Borrowers must live in the stop area and have a PINES card on file with the Bookmobile.",
+      "restrictions": "Live in the stop area and have a PINES card on file for bookmobile use only. Applicants under 18 need a parent or guardian signature.",
       "details": "Monthly traveling library serving Wilkes, Taliaferro and McDuffie counties.",
       "quote": "The Bookmobile is the traveling branch of the Bartram Trail Regional Library. It serves Wilkes, Taliaferro and McDuffie Counties. The \"rolling library\" contains books for people of all ages.",
       "url": "https://www.btrl.net/bookmobile",
@@ -218,6 +218,11 @@
         },
         {
           "quote": "Anyone who checks out books from the Bookmobile must have a Pines card on file with the Bookmobile. This card may be used on the Bookmobile only. Not in the other Libraries.\nChildren under 18 must have their parent's or guardian's signature on their application.\nYou must live in the area of the Bookmobile stop to check out books.",
+          "url": "https://www.btrl.net/bookmobile",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Bookmobile stops are made in rural and residential communities; and at Pre-Ks, day care centers, nursing homes and other institutions. The Bookmobile is on a monthly schedule.\nAnyone who checks out books from the Bookmobile must have a Pines card on file with the Bookmobile. This card may be used on the Bookmobile only. Not in the other Libraries.\nChildren under 18 must have their parent's or guardian's signature on their application.\nYou must live in the area of the Bookmobile stop to check out books.",
           "url": "https://www.btrl.net/bookmobile",
           "date_read": "2027-01-01"
         }
@@ -234,7 +239,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "delivery_and_pickup",
       "name": "Bookmobile delivery",
       "limits": "unknown",
       "restrictions": "unknown",
