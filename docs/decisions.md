@@ -3031,6 +3031,23 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - IL0129. The loan policy mentions tablets for high school students without identifying the model. Did not apply those terms to the separately advertised Kindle Fire books collection.
 - IL0135. Used the first database results page within the eight-page limit. Omitted listings marked coming soon.
 
+## Worker 2, 2027-01-01, eighteenth batch
+
+- IL0139. Used descriptions on the database page for unnamed collections without inferring vendors. Omitted standalone fragments. Museum Adventure Pass and Explore More Illinois have separate household and card limits.
+- IL0140. Omitted scheduled tech and children’s sessions, general external activity links and service labels without sentences.
+- IL0141. Dixon’s resource links alone do not establish service terms. The borrowing paragraph explicitly names Library of Things items, STEAM kits and Busy Bags.
+- IL0142. The [Illinois L2 entry](https://librarylearning.org/dodge-memorial-public-library-district) matches the Olive Branch address and gives no website. Neither phone number, the library’s name nor the email domain led to a public site.
+- IL0143. Two separate connection timeouts on the Dolton robots request. Provisional outage for later review.
+- IL0144. The village library page matches the [University of Illinois listing](https://www.library.illinois.edu/inp/participant_results_wp.php?location=Dongola+Public+Library+District) by street and phone. It confirms books can be prepared for pickup. The separate SHARE catalog disallows reading.
+- IL0149. Prairie Creek’s FAQ and circulation policy disagree on DVD loan length and fines. Omitted disputed terms and treated the 2024–25 nonresident rate as historical.
+- IL0150. Earlville explicitly advertises Axis360. Preserved that service name and omitted account instructions.
+- IL0152. East Dubuque prints ambiguous units for color copies and prints. Left those prices unknown.
+- IL0156. Effingham returned HTTP 429 with Retry-After 3600 at 11:22:17 UTC on 2027-01-01 for [the FAQ](https://effinghamlibrary.org/about-the-library/faqs/). Stopped collection without assigning an outage. Retain the six successful page reads for resumption.
+- IL0156. On restart used the six already collected pages and made no additional requests to Effingham. Recorded items with descriptions in its Library of Things and left unconfirmed checkout limits unknown.
+- IL0157. The Workshop is a permanent space for independent projects. Excluded scheduled classes. The special collections page explicitly offers loans of the listed items.
+- IL0160. The robots response contains an explicit GPTBot exclusion for all paths. No content was read.
+- IL0161. The homepage technology sentence confirms computers, Wi-Fi, scanning and printing. Omitted unsupported platform labels and the unrelated class reference.
+
 ## 2027-01-01 · Worker 1 · Eleventh batch
 
 - NY0057. The subject and verb introducing the Mayville services list apply to the seven items that follow. I kept the whole passage, used the separate meeting room policy for room access and omitted digital menu labels.
