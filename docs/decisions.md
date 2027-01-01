@@ -1,5 +1,38 @@
 # Decisions
 
+## 2027-01-01 · Nevada systems NV0019 through NV0013 and access follow-up
+
+- [Carson City](https://carsoncitylibrary.org/cards-accounts/) requires
+  identification for standard cards. The [makerspace](https://carsoncitylibrary.org/capital-makers/)
+  explicitly dropped its Premier card requirement. Retain certification,
+  waiver and age rules there. Keep the special card requirement for the
+  equipment loans that specify it. Do not extend eligibility based on
+  volunteering to Libby. Keep the different room reservation windows
+  in the source text without choosing a single advance booking deadline.
+- [Humboldt](https://www.humboldtcountynv.gov/507/Library-of-Things)
+  limits Chromebooks to on-site use. Classify them as public computers.
+  [Mineral County](https://mineralcountylibrary.com/use-the-library/borrow-return-renew/)
+  quotes $5 for a replacement. Leave the initial price unknown. Record
+  LinkedIn Learning from its own directory without inferring participation
+  in the statewide subscription.
+- [Lyon County](https://www.lyon-county.org/m/faq?cat=23) allows anyone
+  with ID and address verification to apply. The [cooperative directory](https://nsla.nv.gov/c.php?g=1483467&p=11164212)
+  includes Lyon and Pershing. The [state library borrowing list](https://nsla.nv.gov/c.php?g=1324954&p=11302847)
+  omits both. Record Silver Star membership and leave physical state
+  library privileges unresolved for those two systems.
+- The cooperative directory identified Esmeralda County's official page.
+  Its redirected robots rules exclude all wildcard requests. The Silver
+  Peak page linked by OverDrive returned 404. The Pershing and Tonopah
+  catalogs exclude a covered crawler. Keep all three reviews open.
+  North Las Vegas returned 403 for robots, which does not establish a
+  specific rule or outage. Use [the adjacent district's rules](https://thelibrarydistrict.org/getcarded/)
+  and the state license list only. Searches for Lincoln County in Pioche
+  and the [county directory](https://lincolncountynv.org/departments/)
+  did not establish a local site. Retain only Silver Star evidence.
+- Reviewed incoming batches 102 and 103. MS0008 had eight visits, but
+  [the collection log](workers/3.md) reports only listings, headings
+  and navigation. Keep the existing record and flag the local review.
+
 ## 2027-01-01 · Initial outage evidence and shared lending access
 
 - Matched the nine missing initial failures to the logs for

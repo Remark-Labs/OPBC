@@ -1,0 +1,149 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Anyone with proper identification and address verification may apply. Fees are not specified.",
+      "quote": "Any person with proper identification and verification of their address may fill out an application for a library card. A valid card is necessary to borrow library materials.",
+      "url": "https://www.lyon-county.org/m/faq?cat=23",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Anyone with proper identification and address verification may apply. Fees are not specified.",
+      "quote": "Any person with proper identification and verification of their address may fill out an application for a library card. A valid card is necessary to borrow library materials.",
+      "url": "https://www.lyon-county.org/m/faq?cat=23",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Material borrowing",
+      "details": "Check out library materials.",
+      "limits": "unknown",
+      "restrictions": "Valid card required.",
+      "quote": "Any person with proper identification and verification of their address may fill out an application for a library card. A valid card is necessary to borrow library materials.",
+      "url": "https://www.lyon-county.org/m/faq?cat=23",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Use computers at every location.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Yes. We have computers for patron use and wi-fi available at all branches.",
+      "url": "https://www.lyon-county.org/m/faq?cat=23",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Wi-Fi at every location.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Yes. We have computers for patron use and wi-fi available at all branches.",
+      "url": "https://www.lyon-county.org/m/faq?cat=23",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Resume assistance",
+      "details": "Staff can help choose a resume template.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "How can I write a resume?\nTemplates are available online and through Microsoft Word. Library staff will be glad to help you choose one.",
+      "url": "https://www.lyon-county.org/m/faq?cat=23",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Online catalog",
+      "details": "Search the library catalog online.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Central Branch Library provides many services that are available at all library branches including an online catalog and children's story time.",
+      "url": "https://www.lyon-county.org/248/Yerington",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "See our catalog for online resources.",
+          "url": "https://www.lyon-county.org/620/Online-Resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting room",
+      "details": "Central library meeting space with tables, chairs, screen, TV/DVD and wireless internet.",
+      "limits": "Up to 75 people. Contact the library about availability.",
+      "restrictions": "unknown",
+      "quote": "The Central Branch has a meeting room with room for up to 75 people including tables, chairs, a drop down screen, TV/DVD, Wi-Fi and refreshment area. Please contact the Library for information on availability.",
+      "url": "https://www.lyon-county.org/248/Yerington",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Silver Star eLibrary (OverDrive)",
+      "details": "Borrow digital books and audiobooks, place holds and keep a wish list.",
+      "limits": "unknown",
+      "restrictions": "Participating library card.",
+      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+      "url": "https://silverstarcoop.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Support - Nevada Library Cooperative - OverDrive",
+          "url": "https://silverstarcoop.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "EBOOKS",
+          "url": "https://silverstarcoop.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "AUDIOBOOKS",
+          "url": "https://silverstarcoop.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Lyon County Library System",
+          "url": "https://silverstarcoop.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.lyon-county.org/m/faq?cat=23",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-nvl-lyonfaq.txt.gz"
+    },
+    {
+      "url": "https://www.lyon-county.org/238/Library",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.lyon-county.org/620/Online-Resources",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-nvl-lyonres.txt.gz"
+    },
+    {
+      "url": "https://www.lyon-county.org/248/Yerington",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-nvl-lyon.txt.gz"
+    },
+    {
+      "url": "https://silverstarcoop.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-nvs-star.txt.gz"
+    }
+  ]
+}
