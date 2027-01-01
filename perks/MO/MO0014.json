@@ -1,0 +1,460 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Full access for residents of metropolitan Kansas City in Missouri and Kansas.",
+      "quote": "If you live in metropolitan Kansas City (Missouri or Kansas), you enjoy full access to KC Library services.",
+      "url": "https://kclibrary.org/services/library-cards",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Out-of-area users have limited borrowing privileges for physical materials.",
+      "quote": "Borrow a limited number of materials from our physical collections.",
+      "url": "https://kclibrary.org/services/library-cards",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Online signup provides an immediate card.",
+      "quote": "Sign up online and we’ll set you up with a card instantly.",
+      "url": "https://kclibrary.org/services/library-cards",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Unverified account borrowing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "As of April 6th, 2026 unverified accounts can check out three items and place five items on hold.",
+      "quote": "As of April 6th, 2026 unverified accounts can check out three items and place five items on hold.",
+      "url": "https://kclibrary.org/services/library-cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Verified account borrowing",
+      "limits": "75 checkouts and 100 holds.",
+      "restrictions": "Verify in person with identification and proof of address.",
+      "details": "Verified accounts can check out 75 items and place 100 items on hold.",
+      "quote": "Verified accounts can check out 75 items and place 100 items on hold.",
+      "url": "https://kclibrary.org/services/library-cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Online account tracking",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Once you have a Library Card, you can use the online catalog to track your borrowing, holds and shelves.",
+      "quote": "Once you have a Library Card, you can use the online catalog to track your borrowing, holds and shelves.",
+      "url": "https://kclibrary.org/services/library-cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Purchase recommendations",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Recommend items for purchase through the catalog.",
+      "quote": "You can also leave ratings and comments for titles in our collection, make purchase recommendations and curate reading lists.",
+      "url": "https://kclibrary.org/services/library-cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Reading lists and ratings",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Rate and comment on titles and curate reading lists.",
+      "quote": "You can also leave ratings and comments for titles in our collection, make purchase recommendations and curate reading lists.",
+      "url": "https://kclibrary.org/services/library-cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "One hour at a time until 15 minutes before closing.",
+      "restrictions": "First come, first served. Card number and PIN required.",
+      "details": "Internet computers at every location.",
+      "quote": "The Kansas City Public Library is dedicated to making digital equity available to our patrons by providing internet access computers at each of our locations, and by offering a variety of trainings for those who wish to learn more about using technology in their everyday lives.",
+      "url": "https://kclibrary.org/services/technology",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study space reservations",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Reserve a study space.",
+      "quote": "Reserve a study space.",
+      "url": "https://kclibrary.org/services/library-cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Educator Cards",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Teachers and homeschool educators can apply for Educator Cards to obtain longer checkout periods and keep borrowing separate from personal accounts.",
+      "quote": "Teachers and homeschool educators can apply for Educator Cards to obtain longer checkout periods and keep borrowing separate from personal accounts.",
+      "url": "https://kclibrary.org/services/library-cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Student borrowing privileges",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Students enrolled in Kansas City Public Schools will automatically receive borrowing privileges at all Kansas City Public Library locations in addition to school libraries.",
+      "quote": "Students enrolled in Kansas City Public Schools will automatically receive borrowing privileges at all Kansas City Public Library locations in addition to school libraries.",
+      "url": "https://kclibrary.org/services/library-cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Ebooks",
+      "limits": "unknown",
+      "restrictions": "Full access in the Kansas City metro area. Most digital resources unavailable outside it.",
+      "details": "Ebooks available online.",
+      "quote": "Access our collection of digital services – eBooks, streaming music and movies, research databases, digital magazines and newspapers, and more.",
+      "url": "https://kclibrary.org/services/library-cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Streaming music and movies",
+      "limits": "unknown",
+      "restrictions": "Full access in the Kansas City metro area. Most digital resources unavailable outside it.",
+      "details": "Streaming music and movies available online.",
+      "quote": "Access our collection of digital services – eBooks, streaming music and movies, research databases, digital magazines and newspapers, and more.",
+      "url": "https://kclibrary.org/services/library-cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Research databases",
+      "limits": "unknown",
+      "restrictions": "Full access in the Kansas City metro area. Most digital resources unavailable outside it.",
+      "details": "Research databases available online.",
+      "quote": "Access our collection of digital services – eBooks, streaming music and movies, research databases, digital magazines and newspapers, and more.",
+      "url": "https://kclibrary.org/services/library-cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Digital magazines and newspapers",
+      "limits": "unknown",
+      "restrictions": "Full access in the Kansas City metro area. Most digital resources unavailable outside it.",
+      "details": "Digital magazines and newspapers available online.",
+      "quote": "Access our collection of digital services – eBooks, streaming music and movies, research databases, digital magazines and newspapers, and more.",
+      "url": "https://kclibrary.org/services/library-cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "limits": "Most items twice.",
+      "restrictions": "Excludes requested items and items owned by another system.",
+      "details": "Renew online, by phone or in person.",
+      "quote": "Most Kansas City Public Library materials may be renewed up to two (2) times except when there are other customer requests for the material or when the material is owned by another library system.",
+      "url": "https://kclibrary.org/services/borrowing",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Drop boxes",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Please return all materials in the drop boxes conveniently located outside and inside of each branch.",
+      "quote": "Please return all materials in the drop boxes conveniently located outside and inside of each branch.",
+      "url": "https://kclibrary.org/services/borrowing",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Pop In / Pick Up",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Our Pop In / Pick Up service is available at most locations.",
+      "quote": "Our Pop In / Pick Up service is available at most locations.",
+      "url": "https://kclibrary.org/services/borrowing",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds",
+      "limits": "Ten days to pick up.",
+      "restrictions": "New & Notable items excluded.",
+      "details": "Place holds in the catalog or through staff. Email notification when ready.",
+      "quote": "Cardholders can place holds in the Library Catalog or by contacting library staff.",
+      "url": "https://kclibrary.org/services/borrowing",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free borrowing",
+      "limits": "unknown",
+      "restrictions": "$75 in lost or damaged material charges blocks physical and digital borrowing.",
+      "details": "No late fines. Lost and damaged materials can still incur replacement costs.",
+      "quote": "As of July 1, 2019, the Kansas City Public Library no longer charges late fines on overdue materials.",
+      "url": "https://kclibrary.org/services/borrowing",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ChiltonLibrary",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Online automobile repair manuals provide instructions, diagrams, and pictures about fixing cars of any make and model.",
+      "quote": "Online automobile repair manuals provide instructions, diagrams, and pictures about fixing cars of any make and model.",
+      "url": "https://kclibrary.org/digital",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Academic Search Elite",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find high-quality, scholarly articles about academic subjects.",
+      "quote": "Find high-quality, scholarly articles about academic subjects.",
+      "url": "https://kclibrary.org/digital",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Archives of Sexuality & Gender: LGBTQ History and Culture Since 1940",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "This archive illuminates the experiences the LGBTQ community.",
+      "quote": "This archive illuminates the experiences the LGBTQ community.",
+      "url": "https://kclibrary.org/digital",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ArticleFirst",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search the contents of more than 16,000 scholarly, academic journals.",
+      "quote": "Search the contents of more than 16,000 scholarly, academic journals.",
+      "url": "https://kclibrary.org/digital",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Browse tens of thousands of eBooks and digital audiobooks, curated by the Library.",
+      "quote": "Browse tens of thousands of eBooks and digital audiobooks, curated by the Library.",
+      "url": "https://kclibrary.org/digital",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Adult Learning Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Achieve your learning and career goals with live one-on-one coaching, practice test center, and online resources.",
+      "quote": "Achieve your learning and career goals with live one-on-one coaching, practice test center, and online resources.",
+      "url": "https://kclibrary.org/digital",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "ArtistWorks.com",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Players of all levels will improve skills, get feedback, and practice with purpose.",
+      "quote": "Players of all levels will improve skills, get feedback, and practice with purpose.",
+      "url": "https://kclibrary.org/digital",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Bluebird",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Learn 163 languages with 12 million interactive audio lessons from Bluebird.",
+      "quote": "Learn 163 languages with 12 million interactive audio lessons from Bluebird.",
+      "url": "https://kclibrary.org/digital",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Bibliotele",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Bibliotele is the Latino streaming service that connects you to culture, knowledge, and the stories that matter most.",
+      "quote": "Bibliotele is the Latino streaming service that connects you to culture, knowledge, and the stories that matter most.",
+      "url": "https://kclibrary.org/digital",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "limits": "unknown",
+      "restrictions": "Use at library locations only.",
+      "details": "Research the history of your family with online access to historical records provided by Ancestry.com.",
+      "quote": "Research the history of your family with online access to historical records provided by Ancestry.com.",
+      "url": "https://kclibrary.org/digital",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "All Library locations have FREE, high-speed Wi-Fi.",
+      "quote": "All Library locations have FREE, high-speed Wi-Fi.",
+      "url": "https://kclibrary.org/services/technology",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Printers are available at all Library locations.",
+      "quote": "Printers are available at all Library locations.",
+      "url": "https://kclibrary.org/services/technology",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Remote printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "You can also try our remote printing service to send items to the Library from anywhere!",
+      "quote": "You can also try our remote printing service to send items to the Library from anywhere!",
+      "url": "https://kclibrary.org/services/technology",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Tech to Go hotspots",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow a hotspot.",
+      "quote": "Tech to Go services let you borrow hotspots, computers, and other devices.",
+      "url": "https://kclibrary.org/services/technology",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Tech to Go computers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow a computer.",
+      "quote": "Tech to Go services let you borrow hotspots, computers, and other devices.",
+      "url": "https://kclibrary.org/services/technology",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Photocopying",
+      "limits": "unknown",
+      "restrictions": "All locations except Sugar Creek.",
+      "details": "On-site copying.",
+      "quote": "All locations (except Sugar Creek) have equipment to make copies, send faxes, or scan.",
+      "url": "https://kclibrary.org/services/technology",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Faxing",
+      "limits": "unknown",
+      "restrictions": "All locations except Sugar Creek.",
+      "details": "Send faxes.",
+      "quote": "All locations (except Sugar Creek) have equipment to make copies, send faxes, or scan.",
+      "url": "https://kclibrary.org/services/technology",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "limits": "unknown",
+      "restrictions": "All locations except Sugar Creek.",
+      "details": "Scan documents.",
+      "quote": "All locations (except Sugar Creek) have equipment to make copies, send faxes, or scan.",
+      "url": "https://kclibrary.org/services/technology",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Technology assistance",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Our talented team can help you get connected and comfortable using technology.",
+      "quote": "Our talented team can help you get connected and comfortable using technology.",
+      "url": "https://kclibrary.org/services/technology",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Power Check Meter",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow a power check meter from the Library, monitor your usage, and find out how much your home appliances or electronic devices may be costing you in electricity bills.",
+      "quote": "Borrow a power check meter from the Library, monitor your usage, and find out how much your home appliances or electronic devices may be costing you in electricity bills.",
+      "url": "https://kclibrary.org/techtogo",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "seed_library",
+      "name": "Seed Library",
+      "limits": "unknown",
+      "restrictions": "Valid Kansas City Public Library card.",
+      "details": "Free flower and vegetable seeds at Ruiz Branch.",
+      "quote": "The Seed Library offers patrons FREE flower and vegetable seeds, as well as other resources to guide gardeners of all skill levels.",
+      "url": "https://kclibrary.org/locations/ruiz/seed-library",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://kclibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://kclibrary.org/services/library-cards",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://kclibrary.org/services/borrowing",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://kclibrary.org/services",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://kclibrary.org/digital",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://kclibrary.org/services/technology",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://kclibrary.org/techtogo",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://kclibrary.org/locations/ruiz/seed-library",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}

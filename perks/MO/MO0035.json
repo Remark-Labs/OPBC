@@ -1,0 +1,495 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Create (or login to) your NY Times account to claim your 24-hour pass.",
+      "quote": "Create (or login to) your NY Times account to claim your 24-hour pass.",
+      "url": "https://www.stchlibrary.org/elibrary",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Wall Street Journal",
+      "limits": "Three days.",
+      "restrictions": "unknown",
+      "details": "Remote access for three days.",
+      "quote": "Access The Wall Street Journal from anywhere!",
+      "url": "https://www.stchlibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Ask Us",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Submit online questions or use live chat during library hours.",
+      "quote": "Chat with us during library hours using the on-screen chat box or submit your question here anytime and we'll get back to you with the answer.",
+      "url": "https://www.stchlibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Craftsy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "A 7-day pass gives you full access to content from Craftsy.",
+      "quote": "A 7-day pass gives you full access to content from Craftsy.",
+      "url": "https://www.stchlibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Chilton Library",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find step-by-step auto repair instructions, maintenance schedules, recalls, diagrams, and more.",
+      "quote": "Find step-by-step auto repair instructions, maintenance schedules, recalls, diagrams, and more.",
+      "url": "https://www.stchlibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList K-8 Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Browse hundreds of theme-oriented book lists for readers at all grade levels and look for award-winning titles.",
+      "quote": "Browse hundreds of theme-oriented book lists for readers at all grade levels and look for award-winning titles.",
+      "url": "https://www.stchlibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find recommendations of fiction and nonfiction titles for adults and teens.",
+      "quote": "Find recommendations of fiction and nonfiction titles for adults and teens.",
+      "url": "https://www.stchlibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "limits": "Ten checkouts and 20 holds.",
+      "restrictions": "unknown",
+      "details": "Download eBooks and audiobooks to your computer or device with OverDrive's Libby App.",
+      "quote": "Download eBooks and audiobooks to your computer or device with OverDrive's Libby App.",
+      "url": "https://www.stchlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Hold Limit: 20 items",
+          "url": "https://www.stchlibrary.org/elibrary",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Checkout Limit: 10 items",
+          "url": "https://www.stchlibrary.org/elibrary",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business Source Premier",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search by NAICS/Industry Code, Duns Number, and more.",
+      "quote": "Search by NAICS/Industry Code, Duns Number, and more.",
+      "url": "https://www.stchlibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Financial Literacy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Learn to manage credit and debt, save and invest, plan for college and retirement, and avoid fraud and schemes.",
+      "quote": "Learn to manage credit and debt, save and invest, plan for college and retirement, and avoid fraud and schemes.",
+      "url": "https://www.stchlibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Gale Presents: Udemy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Learn and improve skills across business, tech, design, and more.",
+      "quote": "Learn and improve skills across business, tech, design, and more.",
+      "url": "https://www.stchlibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora Elementary",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "You'll find easy-to-read encyclopedia entries written specifically for kids and more than one million images.",
+      "quote": "You'll find easy-to-read encyclopedia entries written specifically for kids and more than one million images.",
+      "url": "https://www.stchlibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora Teens",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Discover reliable information on thousands of topics covering a wide range of subjects including art and music, literature, language arts, geography, history, social studies, world cultures and languages, science, technology, engineering, mathematics, health and sports.",
+      "quote": "Discover reliable information on thousands of topics covering a wide range of subjects including art and music, literature, language arts, geography, history, social studies, world cultures and languages, science, technology, engineering, mathematics, health and sports.",
+      "url": "https://www.stchlibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Publication Finder Interface",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Browse databases and discover publications available online through the library.",
+      "quote": "Browse databases and discover publications available online through the library.",
+      "url": "https://www.stchlibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Science Reference Source",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search magazine & reference articles, experiments, biographies, images & videos on various science topics, including more than 275,000 high-quality science images from National Geographic, UPI, Getty, NASA and Nature Picture Library.",
+      "quote": "Search magazine & reference articles, experiments, biographies, images & videos on various science topics, including more than 275,000 high-quality science images from National Geographic, UPI, Getty, NASA and Nature Picture Library.",
+      "url": "https://www.stchlibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Columbia Daily Tribune Collection (1998 to Current)",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore Columbia history through local news, events and people with the Columbia Daily Tribune Collection.",
+      "quote": "Explore Columbia history through local news, events and people with the Columbia Daily Tribune Collection.",
+      "url": "https://www.stchlibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Jefferson City News-Tribune Collection (1999 to Current)",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore Jefferson City history through local news, events and people with the Jefferson City News-Tribune Collection.",
+      "quote": "Explore Jefferson City history through local news, events and people with the Jefferson City News-Tribune Collection.",
+      "url": "https://www.stchlibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Kansas City Star Collection (1991 to Current)",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore Kansas City history through local news, events and people with the Kansas City Star Collection.",
+      "quote": "Explore Kansas City history through local news, events and people with the Kansas City Star Collection.",
+      "url": "https://www.stchlibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "USA Today Collection (1987 to Current)",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search current and archived issues with full-color pages, full-text articles and content only published online.",
+      "quote": "Search current and archived issues with full-color pages, full-text articles and content only published online.",
+      "url": "https://www.stchlibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Internet Help from Niche Academy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Learn to use popular social media platforms and all things Google with these video lessons.",
+      "quote": "Learn to use popular social media platforms and all things Google with these video lessons.",
+      "url": "https://www.stchlibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Cliff View Self Service Hours",
+      "limits": "unknown",
+      "restrictions": "Approved cardholders age 18 or older.",
+      "details": "Use the branch during unstaffed hours.",
+      "quote": "Self-Service Hours are available to valid library cardholders, ages 18 and up.",
+      "url": "https://www.stchlibrary.org/library-self-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Self-service checkout and hold pickup",
+      "limits": "unknown",
+      "restrictions": "Approved cardholders age 18 or older.",
+      "details": "Self-service checkout and hold pickup during Cliff View self-service hours.",
+      "quote": "You can browse the collection, pick up holds, check out items, access WiFi and study areas, and use equipment like public computers, printers, and fax/scan machines.",
+      "url": "https://www.stchlibrary.org/library-self-services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Self-Service Hours are available to valid library cardholders, ages 18 and up.",
+          "url": "https://www.stchlibrary.org/library-self-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "limits": "unknown",
+      "restrictions": "Approved cardholders age 18 or older.",
+      "details": "Wi-Fi during Cliff View self-service hours.",
+      "quote": "You can browse the collection, pick up holds, check out items, access WiFi and study areas, and use equipment like public computers, printers, and fax/scan machines.",
+      "url": "https://www.stchlibrary.org/library-self-services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Self-Service Hours are available to valid library cardholders, ages 18 and up.",
+          "url": "https://www.stchlibrary.org/library-self-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "unknown",
+      "restrictions": "Approved cardholders age 18 or older.",
+      "details": "Public computers during Cliff View self-service hours.",
+      "quote": "You can browse the collection, pick up holds, check out items, access WiFi and study areas, and use equipment like public computers, printers, and fax/scan machines.",
+      "url": "https://www.stchlibrary.org/library-self-services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Self-Service Hours are available to valid library cardholders, ages 18 and up.",
+          "url": "https://www.stchlibrary.org/library-self-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "unknown",
+      "restrictions": "Approved cardholders age 18 or older.",
+      "details": "Printing during Cliff View self-service hours.",
+      "quote": "You can browse the collection, pick up holds, check out items, access WiFi and study areas, and use equipment like public computers, printers, and fax/scan machines.",
+      "url": "https://www.stchlibrary.org/library-self-services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Self-Service Hours are available to valid library cardholders, ages 18 and up.",
+          "url": "https://www.stchlibrary.org/library-self-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Faxing",
+      "limits": "unknown",
+      "restrictions": "Approved cardholders age 18 or older.",
+      "details": "Faxing during Cliff View self-service hours.",
+      "quote": "You can browse the collection, pick up holds, check out items, access WiFi and study areas, and use equipment like public computers, printers, and fax/scan machines.",
+      "url": "https://www.stchlibrary.org/library-self-services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Self-Service Hours are available to valid library cardholders, ages 18 and up.",
+          "url": "https://www.stchlibrary.org/library-self-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "limits": "unknown",
+      "restrictions": "Approved cardholders age 18 or older.",
+      "details": "Scanning during Cliff View self-service hours.",
+      "quote": "You can browse the collection, pick up holds, check out items, access WiFi and study areas, and use equipment like public computers, printers, and fax/scan machines.",
+      "url": "https://www.stchlibrary.org/library-self-services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Self-Service Hours are available to valid library cardholders, ages 18 and up.",
+          "url": "https://www.stchlibrary.org/library-self-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds Hopper",
+      "limits": "Seven days. Items must fit in the locker.",
+      "restrictions": "Current eligible card without excessive fees. Interlibrary loans excluded.",
+      "details": "Collect holds from a secure locker.",
+      "quote": "Place holds online or by calling a branch and pick them up from a secure locker.",
+      "url": "https://www.stchlibrary.org/library-self-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Passport acceptance",
+      "limits": "unknown",
+      "restrictions": "Appointment required.",
+      "details": "Apply at designated locations.",
+      "quote": "The following branches are designated U.S. Department of State Passport Acceptance Facilities.",
+      "url": "https://www.stchlibrary.org/passport-notary-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Passport photos",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Passport photo services are available at Library passport acceptance locations for a $15 fee.",
+      "quote": "Passport photo services are available at Library passport acceptance locations for a $15 fee.",
+      "url": "https://www.stchlibrary.org/passport-notary-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Passport renewal review",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Staff check renewal applications for errors but cannot send them.",
+      "quote": "For those looking to renew their passports, the Library can check the application for any errors.",
+      "url": "https://www.stchlibrary.org/passport-notary-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Notary services",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Notary services are also available at Augusta Branch and Boone's Trail Branch, but require patrons to call in advance to ensure same-day service.",
+      "quote": "Notary services are also available at Augusta Branch and Boone's Trail Branch, but require patrons to call in advance to ensure same-day service.",
+      "url": "https://www.stchlibrary.org/passport-notary-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Community and conference rooms",
+      "limits": "Up to three months ahead.",
+      "restrictions": "County taxpayers with a valid card in good standing. The person booking must attend.",
+      "details": "Community and conference rooms available by reservation.",
+      "quote": "These rooms may be reserved up to 3 months in advance.",
+      "url": "https://www.stchlibrary.org/room-reservations",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Taxpayers of St. Charles County can reserve rooms with a valid Library card in good standing.",
+          "url": "https://www.stchlibrary.org/room-reservations",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Community and Conference rooms have tables and chairs that may be moved by groups using the rooms.",
+          "url": "https://www.stchlibrary.org/room-reservations",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study rooms",
+      "limits": "Two weeks ahead. Two hours maximum.",
+      "restrictions": "County taxpayers with a valid card in good standing. The person booking must attend.",
+      "details": "Study rooms available by reservation.",
+      "quote": "These rooms may be reserved 2 weeks in advance.",
+      "url": "https://www.stchlibrary.org/room-reservations",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Taxpayers of St. Charles County can reserve rooms with a valid Library card in good standing.",
+          "url": "https://www.stchlibrary.org/room-reservations",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Maximum reservation time: 2 hours",
+          "url": "https://www.stchlibrary.org/room-reservations",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Event spaces",
+      "limits": "Book up to 12 months ahead for a fee.",
+      "restrictions": "County taxpayers with a valid card in good standing. The person booking must attend.",
+      "details": "Event spaces available by reservation.",
+      "quote": "Event Spaces are only available at The Commons at Spencer Road Branch and can be reserved up to 12 months in advance.",
+      "url": "https://www.stchlibrary.org/room-reservations",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Taxpayers of St. Charles County can reserve rooms with a valid Library card in good standing.",
+          "url": "https://www.stchlibrary.org/room-reservations",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "A fee will be charged for using these spaces.",
+          "url": "https://www.stchlibrary.org/room-reservations",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.stchlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.stchlibrary.org/get-library-card",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.stchlibrary.org/library-things",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.stchlibrary.org/elibrary",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.stchlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.stchlibrary.org/library-self-services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.stchlibrary.org/passport-notary-services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.stchlibrary.org/room-reservations",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
