@@ -659,3 +659,18 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - DC0001 · The annual fee applies to applicants outside the service area. The geographic exceptions are listed separately. Did not generalize that fee to all nonresidents.
 - MO0001 · The local site describes statewide Wolfner service without a local participation statement. Excluded it and the copier title, which has no supporting sentence.
 - CO0145 · The temporary virtual card invitation does not explicitly identify an online registration method. Left online signup unknown.
+
+## 2027-01-01 · Worker 1 · Fourth Connecticut batch
+
+- CT0061’s same-host redirect led to the accessible Goshen library website. I used the final URL in the page list.
+- CT0082 had two connection timeouts with backoff before any HTTP response from the Gilbert Library host. I recorded the outage as site_unreachable. No page was read.
+- CT0061 lists the Beardsley Zoo pass as unavailable with no clear return date. I excluded it.
+- CT0092 lists a seasonal closure for the Mashantucket Pequot Museum until March 12, 2027. I excluded this offer and distinguished the card requirements for printable and non-printable passes.
+- CT0099 describes free cards for people working or studying in town and separately offers paid cards to nonresidents. I preserved both conditions and did not infer digital privileges for workers or students.
+- CT0100 denied access to robots.txt with HTTP 403. I did not open the homepage or assign a robots exclusion without a rule.
+- CT0103 placed a ten-second crawl delay before its first user-agent group. The standard parser ignored this placement. The first four content requests were spaced about five seconds apart. I stopped the collector and changed it to honor the longest explicit delay anywhere in the file, including before the first group.
+- CT0101’s catalog contained both an electronic access suspension message and generic resource descriptions. I omitted the unconfirmed digital resources. The Science Center offer also had an old “Returning in 2023” note and was omitted.
+- CT0105’s directory hostname www.plnl.org failed hostname verification before loading robots.txt. The library lists its contact information at https://plnl.org/contact-info/. I kept TLS verification enabled.
+- CT0107 timed out twice while connecting to https://www.chboothlibrary.org/robots.txt. No HTTP response was received. I recorded site_unreachable after the second attempt.
+- CT0105 allowed reading at https://plnl.org/ after its robots check. The signup notice says registration must be finished at the library. I retained the surrounding sentences for context.
+- CT0111 describes the nonresident notary rate as “$5 free”. I left the fee unconfirmed. The statewide lending and return rules are complete sentences without terminal punctuation, which I preserved as published.

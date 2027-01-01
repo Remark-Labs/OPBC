@@ -1,0 +1,665 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "quote": "New Haven residents can now apply for a Digital Library card with the option to convert it in person for full borrowing access to e-Resources and physical library materials!",
+      "url": "https://nhfpl.org/how-do-i/borrow/library-cards/",
+      "date_read": "2027-01-01",
+      "details": "New Haven residents can apply for a digital card and convert it in person."
+    },
+    "non_residents": {
+      "quote": "College and graduate students temporarily residing on or off campus in New Haven can obtain a NHFPL card.",
+      "url": "https://nhfpl.org/how-do-i/borrow/library-cards/",
+      "date_read": "2027-01-01",
+      "details": "College and graduate students living temporarily in New Haven qualify."
+    },
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "quote": "Connecticut residents from other towns must present a photo ID and valid hometown library card that shows the expiration date to be added to NHFPL’s system and be eligible to borrow.",
+      "url": "https://nhfpl.org/how-do-i/borrow/library-cards/",
+      "date_read": "2027-01-01",
+      "details": "Other Connecticut residents must show photo ID and a valid hometown card with expiration date."
+    },
+    "online_signup": {
+      "quote": "Simply complete an online form to verify your New Haven address.",
+      "url": "https://nhfpl.org/how-do-i/borrow/library-cards/",
+      "date_read": "2027-01-01",
+      "details": "Use the online form to verify a New Haven address for digital registration."
+    }
+  },
+  "perks": [
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Connecticut Science Center",
+      "limits": "One pass at a time for two days without renewal.",
+      "restrictions": "Adult New Haven card in good standing. Return in person to the lending location.",
+      "quote": "20% discount on General Admission for up to 4 guests.",
+      "url": "https://nhfpl.org/how-do-i/borrow/culturalpasses/",
+      "date_read": "2027-01-01",
+      "details": "20% discount on General Admission for up to 4 guests."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Beardsley Zoo",
+      "limits": "One pass at a time for two days without renewal.",
+      "restrictions": "Adult New Haven card in good standing. Return in person to the lending location.",
+      "quote": "Each pass allows up to 6 people (any age) at $10 per person.",
+      "url": "https://nhfpl.org/how-do-i/borrow/culturalpasses/",
+      "date_read": "2027-01-01",
+      "details": "Each pass allows up to 6 people (any age) at $10 per person."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Connecticut Museum of Culture and History",
+      "limits": "One pass at a time for two days without renewal.",
+      "restrictions": "Adult New Haven card in good standing. Return in person to the lending location. Research center by appointment.",
+      "quote": "Access to the research center by appointment!",
+      "url": "https://nhfpl.org/how-do-i/borrow/culturalpasses/",
+      "date_read": "2027-01-01",
+      "details": "Access to the research center by appointment!"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Roaring Brook Nature Center",
+      "limits": "One pass at a time for two days without renewal.",
+      "restrictions": "Adult New Haven card in good standing. Return in person to the lending location.",
+      "quote": "Enjoy one free admission with each paid admission (max. of 4 free admissions per pass, per day).",
+      "url": "https://nhfpl.org/how-do-i/borrow/culturalpasses/",
+      "date_read": "2027-01-01",
+      "details": "Enjoy one free admission with each paid admission (max. of 4 free admissions per pass, per day)."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Shore Line Trolley Museum",
+      "limits": "One pass at a time for two days without renewal.",
+      "restrictions": "Adult New Haven card in good standing. Return in person to the lending location.",
+      "quote": "The Shoreline Trolley Museum 50% Discount Pass is valid for up to four (4) individuals.",
+      "url": "https://nhfpl.org/how-do-i/borrow/culturalpasses/",
+      "date_read": "2027-01-01",
+      "details": "The Shoreline Trolley Museum 50% Discount Pass is valid for up to four (4) individuals."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Wadsworth Atheneum",
+      "limits": "One pass at a time for two days without renewal.",
+      "restrictions": "Adult New Haven card in good standing. Return in person to the lending location.",
+      "quote": "Each ARTpass provides up to one FREE general admission, a $22 value, or up to two FREE Youth (12-17) general admission, a $20 value, with the purchase of one Adult or Senior admission.",
+      "url": "https://nhfpl.org/how-do-i/borrow/culturalpasses/",
+      "date_read": "2027-01-01",
+      "details": "Each ARTpass provides up to one FREE general admission, a $22 value, or up to two FREE Youth (12-17) general admission, a $20 value, with the purchase of one Adult or Senior admission."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "New Haven Museum",
+      "limits": "One pass at a time for two days without renewal.",
+      "restrictions": "Adult New Haven card in good standing. Return in person to the lending location. Library admission by reservation.",
+      "quote": "Free admission for up to four people to the museum and library.",
+      "url": "https://nhfpl.org/how-do-i/borrow/culturalpasses/",
+      "date_read": "2027-01-01",
+      "details": "Free admission for up to four people to the museum and library."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Discovery Science Center and Planetarium",
+      "limits": "One pass at a time for two days without renewal.",
+      "restrictions": "Adult New Haven card in good standing. Return in person to the lending location. Show library card.",
+      "quote": "Up to four FREE Children’s (under the age of 18) admissions with one or more paid Adult (18+) admission.",
+      "url": "https://nhfpl.org/how-do-i/borrow/culturalpasses/",
+      "date_read": "2027-01-01",
+      "details": "Up to four FREE Children’s (under the age of 18) admissions with one or more paid Adult (18+) admission."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Long Wharf Theater",
+      "limits": "Subject to availability.",
+      "restrictions": "New Haven cardholders only.",
+      "quote": "Together with NHFPL, they’re offering Library cardmembers the opportunity to attend LWT performances for free.",
+      "url": "https://nhfpl.org/how-do-i/borrow/culturalpasses/",
+      "date_read": "2027-01-01",
+      "details": "Free theater admission."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Yale Repertory Theatre",
+      "limits": "Two adult tickets, subject to availability and date restrictions.",
+      "restrictions": "New Haven cardholders only.",
+      "quote": "Yale Repertory Theatre is working with NHFPL to offer Library cardmembers the opportunity to attend Yale Rep performances for free.",
+      "url": "https://nhfpl.org/how-do-i/borrow/culturalpasses/",
+      "date_read": "2027-01-01",
+      "details": "Free admission to Yale Rep performances."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Library of Things",
+      "limits": "unknown",
+      "restrictions": "Sign a borrowing agreement. Pickup and return at Ives Main Library.",
+      "quote": "Discover the NHFPL’s Library of Things—a hub for borrowing unique, nontraditional items that go beyond books, media, and eResources!",
+      "url": "https://nhfpl.org/lot/",
+      "date_read": "2027-01-01",
+      "details": "Borrow nontraditional items."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "120 minutes per day.",
+      "restrictions": "unknown",
+      "quote": "Our Adult cards allow individuals ages 18+ full borrowing privileges at any of our locations (including Cultural Passes), access to our public computers for up to 120 minutes per day, and access to our digital Resources.",
+      "url": "https://nhfpl.org/how-do-i/borrow/library-cards/",
+      "date_read": "2027-01-01",
+      "details": "Adult cardholders may use library computers."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "e-Card",
+      "limits": "120 minutes daily on computers.",
+      "restrictions": "No physical borrowing.",
+      "quote": "Our e-Cards allow use of our public computers for a maximum of 120 minutes per day as well as access to our digital Resources. e-Cards do not have borrowing privileges.",
+      "url": "https://nhfpl.org/how-do-i/borrow/library-cards/",
+      "date_read": "2027-01-01",
+      "details": "Use computers and digital resources."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Print loans",
+      "limits": "Three one-week renewals unless on hold.",
+      "restrictions": "unknown",
+      "quote": "All print items may be borrowed for three weeks with three renewals of one week (unless there is a hold on an item) up to a maximum of 30 items.",
+      "url": "https://nhfpl.org/how-do-i/borrow/library-cards/",
+      "date_read": "2027-01-01",
+      "details": "Borrow up to 30 print items for three weeks."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "DVD loans",
+      "limits": "One one-week renewal unless on hold.",
+      "restrictions": "unknown",
+      "quote": "All DVDs may be borrowed for one week with one renewal of one week (unless there is a hold on the item) up to a maximum of ten items.",
+      "url": "https://nhfpl.org/how-do-i/borrow/library-cards/",
+      "date_read": "2027-01-01",
+      "details": "Borrow up to ten DVDs for one week."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Other audiovisual loans",
+      "limits": "Three one-week renewals unless on hold.",
+      "restrictions": "unknown",
+      "quote": "All other audio visual items may be borrowed for three weeks with three renewals of one week (unless there is a hold on an item) up to a maximum of 10 items.",
+      "url": "https://nhfpl.org/how-do-i/borrow/library-cards/",
+      "date_read": "2027-01-01",
+      "details": "Borrow up to ten other audiovisual items for three weeks."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds",
+      "limits": "Seven days to pick up.",
+      "restrictions": "unknown",
+      "quote": "Items can be requested to be put on hold by using our website, in person at any of our branches, or over the phone.",
+      "url": "https://nhfpl.org/how-do-i/borrow/library-cards/",
+      "date_read": "2027-01-01",
+      "details": "Request holds online, by phone or in person."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "limits": "Five checkouts and three holds. Loans last 21 days.",
+      "restrictions": "unknown",
+      "quote": "Libby by Overdrive (audiobooks & ebooks): Choose from our ever-growing collection of downloadable audiobooks and ebooks!",
+      "url": "https://nhfpl.org/how-do-i/borrow/ebooks-movies-more/",
+      "date_read": "2027-01-01",
+      "details": "Download e-books and audiobooks."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "limits": "21 play credits per month. Three-day loans.",
+      "restrictions": "unknown",
+      "quote": "Stream a variety of feature films, documentaries, and educational videos from Criterion Collection, First Run Features, PBS, Great Courses, and more!",
+      "url": "https://nhfpl.org/how-do-i/borrow/ebooks-movies-more/",
+      "date_read": "2027-01-01",
+      "details": "Stream films, documentaries and educational videos."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "limits": "Five items monthly. 21-day loan period.",
+      "restrictions": "unknown",
+      "quote": "Hoopla allows you to borrow movies, videos, music, and audiobooks straight from your browser, tablet, or smartphone!",
+      "url": "https://nhfpl.org/how-do-i/borrow/ebooks-movies-more/",
+      "date_read": "2027-01-01",
+      "details": "Borrow movies, videos and music."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "limits": "Five items monthly. 21-day loan period.",
+      "restrictions": "unknown",
+      "quote": "Hoopla allows you to borrow movies, videos, music, and audiobooks straight from your browser, tablet, or smartphone!",
+      "url": "https://nhfpl.org/how-do-i/borrow/ebooks-movies-more/",
+      "date_read": "2027-01-01",
+      "details": "Borrow audiobooks."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Freading",
+      "limits": "Six tokens weekly with rollover within a four-week cycle. Loans last 21 days.",
+      "restrictions": "unknown",
+      "quote": "FREADING is a brand new way to enjoy e-books from the New Haven Free Public Library.",
+      "url": "https://nhfpl.org/how-do-i/borrow/ebooks-movies-more/",
+      "date_read": "2027-01-01",
+      "details": "Read e-books."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "The Palace Project",
+      "limits": "Borrowing rules depend on the collection.",
+      "restrictions": "unknown",
+      "quote": "eGO via the Palace Project app: eGO is the Connecticut State Library’s statewide library eBook platform, currently being rolled out to libraries.",
+      "url": "https://nhfpl.org/how-do-i/borrow/ebooks-movies-more/",
+      "date_read": "2027-01-01",
+      "details": "Access the state e-book platform."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Academic Search Premier",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "This resource provides comprehensive content, including PDF backfiles to 1975 for over one hundred journals, and searchable cited references for more than 1,050 titles.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Search academic journal archives and cited references."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "African American Experience",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "With WPA slave narratives, music clips, texts, articles, photographs, maps, and other documents, the black experience from African origins to the present is brought to life!",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Explore historical documents, maps and photographs."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "American Indian Experience",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Offers hundreds of primary documents and thousands of images, including treaties, speeches, traditional tales, and photographs.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Access primary documents and images."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Biography Reference Bank",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Biography Reference Bank is a biographical resource for all disciplines.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Research biographies across disciplines."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Biography Reference Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Biography Reference Center is a comprehensive collection of full-text biographies on notable personalities, as well as thousands of unique narrative biographies.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Read full-text biographies."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "BookFlix",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "BookFlix is an online literacy resource that pairs classic video storybooks from Weston Woods with related nonfiction e-books from Scholastic to build a love of reading and learning.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Explore paired literacy resources."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Connecticut Digital Collections",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Connecticut Digital Collections presents historical photographs, maps, manuscripts, oral histories, and more from Connecticut libraries, museums, and historical societies.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Explore historical documents and photographs."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ConnecticutHistory.org",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Stories about the people, traditions, innovations, and events that make up the rich history of the Nutmeg State, with weekly updates.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Read about Connecticut history."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Daily Life Through History",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Spotlights the day-to-day lives of average people and places, past and present.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Study everyday life in different time periods."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Driving-Tests.org",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Driving-Tests.org offers free CT DMV permit practice tests, as well as tips for getting or renewing your driver’s license!",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Practice for Connecticut DMV permit tests."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "FamilySearch",
+      "limits": "unknown",
+      "restrictions": "In-library only. Free personal account required.",
+      "quote": "Please come to one of our library locations to use FamilySearch Affiliate resources.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Use affiliate genealogy resources."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Foundation Center’s Ebook Collection",
+      "limits": "unknown",
+      "restrictions": "Free account required.",
+      "quote": "Create a free account to access the Foundation Center’s Overdrive ebook collection of nonprofit literature.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Read nonprofit e-books through OverDrive."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Foundation Directory Online",
+      "limits": "One-day pass for temporary remote access.",
+      "restrictions": "unknown",
+      "quote": "Professional version of the web-based portal to the Foundation Center ‘s database of private philanthropies and corporate giving programs.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Research philanthropic and corporate giving."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "GrantWatch",
+      "limits": "unknown",
+      "restrictions": "Ask a librarian for access.",
+      "quote": "Find nonprofit grants and small business grants for your community or religious organization, 501c3, NGO, school, university or municipality on GrantWatch.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Find grants for nonprofits and small businesses."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "GreenFILE",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Scholarly, government and general-interest titles include content on the environmental effects of individuals, corporations and local/national governments, and what can be done at each level to minimize these effects.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Research environmental issues."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "GuideStar",
+      "limits": "unknown",
+      "restrictions": "Free account required.",
+      "quote": "Create a free account and use GuideStar to identify and sort nonprofit organizations by category and geographic location.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Search nonprofit organizations by category."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "History Reference Source",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "History Reference Source is a comprehensive full text history reference database with more than 1,990 reference books, encyclopedias and non-fiction books from leading history publishers.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Search full-text history resources."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse JobNow",
+      "limits": "Daily from 3 to 11 p.m. EST.",
+      "restrictions": "unknown",
+      "quote": "Live job assistance.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Live job assistance."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Latino American Experience",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "This is a full-text, multimedia database with both English and Spanish content focusing on individuals of Hispanic origins living in the Americas.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Explore bilingual multimedia materials."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Library",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Your source for test preparation, skill building, and career resources for students, educators, and adult learners in English and Spanish.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Test preparation and skills practice."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Legal Information Reference Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Providing exclusive online full text for many of the top consumer legal reference books, with more content being added on a regular basis.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Access full-text legal information."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Borrow ebooks, audiobooks, and magazines to read on your phone or tablet using the Libby app by OverDrive.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Borrow digital magazines."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Mango is only language program that changes to fit you, giving you the help and tools you need to grow your skills, no matter where or how you like to learn.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Study languages with personalized lessons."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MasterFILE Premier",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Designed specifically for public libraries, MasterFILE Premier provides full text for magazines, reference books, and primary source documents.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Search full-text periodicals and reference materials."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MedlinePlus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Developed by National Library of Medicine and National Institutes of Health for consumers needing health information.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Research health information."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Middle Search Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "provides full text for more than 140 popular middle school magazines.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Read full-text middle school publications."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Multi-topic research database designed for older readers.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Research multiple subjects."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "limits": "Three days remotely.",
+      "restrictions": "Remote offer for new subscriptions only.",
+      "quote": "Enjoy unlimited free access when connected to our WiFi in any NHFPL location, and 3 days of free digital access outside of the Library (new subscriptions only).",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Unlimited free access on library Wi-Fi and three days remotely."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "NoveList Plus is the premiere database of reading recommendations, available through libraries around the world.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Find reading recommendations."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Popular Culture Universe",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Provides information on American and world popular culture through the decades.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Explore American and international popular culture."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "PubMed",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "PubMed® comprises more than 36 million citations for biomedical literature from MEDLINE, life science journals, and online books.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Search biomedical citations."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Referencia Latina",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Referencia Latina, a comprehensive Spanish-language database, offers content from a variety of sources.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Research in Spanish."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Science Reference Source",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Science Reference Source provides easy access to a multitude of full-text, science-oriented content.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Search science reference material."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "TOPICsearch",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "A current events database that allows researchers to explore social, political & economic issues, scientific discoveries, and other popular topics discussed in today’s classrooms including controversial opinions and viewpoints.",
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "details": "Explore current events."
+    },
+    {
+      "type": "in_person_services",
+      "name": "One-on-one technology help",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "We can help with: technology support, resumes, job applications, online applications, and other topics by request.",
+      "url": "https://nhfpl.org/adults/technology-center/",
+      "date_read": "2027-01-01",
+      "details": "Request individual help with technology, resumes and applications."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Duolingo",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "A widely used free app/website for English learning that makes daily practice fun.",
+      "url": "https://nhfpl.org/adults/literacy/",
+      "date_read": "2027-01-01",
+      "details": "Free daily English practice."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://nhfpl.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://nhfpl.org/how-do-i/borrow/culturalpasses/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://nhfpl.org/lot/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://nhfpl.org/how-do-i/borrow/library-cards/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://nhfpl.org/how-do-i/borrow/ebooks-movies-more/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://nhfpl.org/how-do-i/research/e-resources/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://nhfpl.org/adults/technology-center/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://nhfpl.org/adults/literacy/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
