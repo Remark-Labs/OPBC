@@ -172,6 +172,28 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-01 · Worker 5 · Batch 2
+
+- AR0028 serves Miller County in Arkansas from a Texas address. The official hosted catalog permitted the path but returned HTTP 403 on its homepage. Stopped and left the record pending without treating the denial as an outage.
+
+- AR0030 lists Libby and Kanopy as navigation links only on the pages reviewed. Recorded the play areas and Wi-Fi described in the homepage text.
+
+- AR0042 lists eligibility in fragments under a question. Left the card fields unknown. The complete sentences on virtual reality and digital borrowing support those perks.
+
+- AR0043: Two TLS certificate verification failures at the municipal robots endpoint prevented any connection. No certificate bypass attempted. Flagged for coordinator review.
+
+- AR0047 returned HTTP 403 for robots.txt. Deferred without inferring a disallow rule.
+
+- AR0049: The state directory and site identify the Carroll and Madison Library System at Eureka Springs. The circulation policy lists Berryville, the roster city, as a member. Scoped the meeting room claim to Eureka Springs.
+
+- AR0061 and AR0063: The state directory listed no public website for either library. Lafayette had a social profile only. Searches using the names, street addresses and phone numbers found directory listings but no dedicated library or municipal service page.
+
+- AR0060: Used the current Arkansas government library website after the legacy directory host failed. AR0064: The redirected site denied access to the homepage, so the record remains pending.
+
+- AR0071: The state listing has the street address in the city field. Cross-checked the phone and library name against the Fairfield Bay Chamber of Commerce.
+
+- AR0044 and AR0078: The directory hosts redirect robots requests to different domains. Kept both pending for separate host verification.
+
 ## 2027-01-01 · Worker 5
 
 - AR0002: The state directory's county host did not resolve. The current county host returned HTTP 403 for robots.txt. Stopped there and deferred the record because no robots directive or site outage was established.
@@ -234,6 +256,17 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AZ0048. The Navajo County directory lists Whiteriver as a member. Included shared digital services explicitly offered to cardholders. The participating Culture Pass branch list omits Whiteriver, so no pass was recorded.
 - AZ0064. The card page and the digital collection page disagree about Kanopy and Kanopy Kids allowances. Both services are confirmed. Left the limits unknown.
 - AZ0086 and AZ0088. Each directory-listed host timed out twice while connecting for robots.txt. These were connection timeouts before an HTTP response, so the two-timeout rule applies. No content pages were read.
+
+## 2027-01-01 · Worker 3, second batch
+
+- CO0048 · Library homepage returned HTTP 403 after robots allowed the path. Stopped on this host and deferred the record.
+- CO0049 · The gcpld.org homepage returned HTTP 403 after robots allowed the path. Stopped on this host and deferred the record.
+- CO0058 · Hugo’s town page links to Lincoln County’s site. The latter disallows ChatGPT-User. The town credits its local bookmobile stop to a different library, so it was not attributed to Hugo.
+- CO0061 · The town’s library page displayed an image with no service descriptions in its text. No supported perk was recorded.
+- CO0059 · The older county library link returned 404 and jacksoncounty.colorado.gov denied the robots request with HTTP 403. Stopped on this host and deferred the record.
+- CO0067 · The temporary visitor deposit is refundable. I left the nonresident fee unknown and did not treat a deposit as a fee.
+- CO0070 · The town’s page lists opening hours and contact information only. The directory links to the same Lincoln County site as CO0058, so I reused the robots decision.
+- CO0041–CO0070 · Rechecked batch 2 against the four new service categories before submitting. The coordinator’s earlier corrections on main added three perks to the first batch’s count.
 
 ## 2027-01-01 · Worker 1 · Second Connecticut batch
 
