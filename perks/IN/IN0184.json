@@ -213,11 +213,18 @@
       "type": "ebooks_and_audiobooks",
       "name": "Libby",
       "limits": "unknown",
-      "restrictions": "unknown",
-      "details": "Enjoy ebooks and audiobooks with a library card.",
+      "restrictions": "Library card required.",
+      "details": "Read or listen to digital books through Libby from OverDrive.",
       "quote": "Meet Libby, a new app built with love for readers to discover and enjoy eBooks and audiobooks from your library. Inspired by user and library feedback, Libby was designed to get people reading as quickly and seamlessly as possible. Libby is a product from OverDrive.\nYou need a library card to access this resource.",
       "url": "https://pcpl21.org/services/digital/",
-      "date_read": "2027-01-01"
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Thousands of eBooks, audiobooks, and videos available with your Library card. Enjoy them immediately—or transfer to your eReader or mobile device with the OverDrive app. To get started, sign in at the Indiana Digital Download Center login page using your library card number.",
+          "url": "https://pcpl21.org/services/digital/",
+          "date_read": "2027-01-01"
+        }
+      ]
     },
     {
       "type": "interlibrary_loan",
@@ -267,16 +274,6 @@
       "details": "Use free wireless internet indoors or in the parking lot without a card.",
       "quote": "PCPL offers free Wi-Fi inside the library and extended outside to the library parking lot. A library card is not required to use free public Wi-Fi at the library.",
       "url": "https://pcpl21.org/services-2/",
-      "date_read": "2027-01-01"
-    },
-    {
-      "type": "in_person_services",
-      "name": "Technology classes",
-      "limits": "unknown",
-      "restrictions": "unknown",
-      "details": "Attend periodic classes on devices and technology skills.",
-      "quote": "Periodically, PCPL offers technology classes on particular skills, devices and products. Check the Events Calendar for upcoming events.",
-      "url": "https://pcpl21.org/technology/",
       "date_read": "2027-01-01"
     },
     {
@@ -350,11 +347,11 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "ebooks_and_audiobooks",
+      "type": "streaming_video_and_music",
       "name": "OverDrive",
       "limits": "unknown",
-      "restrictions": "unknown",
-      "details": "Use a library card to access ebooks and audiobooks.",
+      "restrictions": "Library card required.",
+      "details": "Watch videos immediately or transfer them to a mobile device.",
       "quote": "Thousands of eBooks, audiobooks, and videos available with your Library card. Enjoy them immediately—or transfer to your eReader or mobile device with the OverDrive app. To get started, sign in at the Indiana Digital Download Center login page using your library card number.",
       "url": "https://pcpl21.org/services/digital/",
       "date_read": "2027-01-01"

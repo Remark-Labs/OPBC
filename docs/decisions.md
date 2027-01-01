@@ -1,5 +1,64 @@
 # Decisions
 
+## 2027-01-01 · Michigan access reviews after batch 143
+
+- Matched eleven named Michigan systems to eight archived OverDrive
+  member lists. Each also names sixteen partner collections. Counted
+  partner borrowing once per system. The Genesee District Library
+  listing in Flint Township does not establish access for Gloria Coles
+  Flint Public Library.
+- Preserved nine cached exclusions and the original Birch Run Township
+  page. Fleschner's local links alone do not establish its benefits.
+  Fairgrove's two DNS failures count as one failure day. Keep all eleven
+  local reviews open. No additional requests to these hosts.
+- The directories and searches logged for Elk Township and Falmouth
+  support the two missing-website results. Neither library appears under
+  its own name on the reviewed digital rosters.
+
+## 2027-01-01 · Illinois access reviews after batch 141
+
+- [Greene County](https://greenecountyil.org/public-libraries/) matches
+  Carrollton's street address and phone and explicitly describes local
+  collections and regional access. Counted the county page as a local
+  read. [Bushnell's city directory](https://bushnell.illinois.gov/living-in-bushnell.html)
+  gives contact details alone. Its [Alliance membership](https://alliance.overdrive.com/support/card)
+  supports digital benefits despite the lack of a dedicated site.
+  The Mason City listing does not refer to Mason Memorial in Buda.
+- Matched Broadview, Parlin-Ingersoll, Carbondale, Carol Stream and
+  Anne West Lindsey to their respective OverDrive rosters. Retained three
+  robots exclusions and the unresolved HTML response at Carbondale.
+  No restricted sites were revisited.
+- Logged Broadview and Calumet City timeouts and both failed Leepertown
+  certificate checks. These count as one failure day per system. Each
+  needs two later retry days with TLS verification enabled.
+
+## 2027-01-01 · Indiana and New Hampshire reviews after batches 138 and 140
+
+- Removed nine event-only entries in Putnam County, Thorntown, Lebanon,
+  Westfield and Clayton. Group classes, meetings and storytimes do not
+  establish an on-demand service. [Westfield](https://wwpl.lib.in.us/services/makerspace/)
+  explicitly describes coding and robotics tools for children. Recorded
+  those uses in place of the workshop without assuming take-home loans.
+  Retained the teen board's service credit, Putnam County's technology
+  help and Vermillion County's take-home kits as separate benefits.
+  Counted Putnam's Libby and OverDrive digital books once and kept
+  the separate video benefit.
+- Verified six memberships from the archived [Indiana Digital Library](https://idl.overdrive.com/support/card)
+  roster. For Linton and Coatesville the roster supports audio and
+  magazines. The [state directory](https://www.in.gov/library/files/PL-Directory-2026.pdf#page=119)
+  identifies Fortville's system as Vernon Township Public Library.
+  Retained the local robots exclusion. No match for Hancock County.
+- [New Hampshire State Library](https://nh.overdrive.com/support/card)
+  names Tracy Memorial, Northumberland and Piermont. Added only shared
+  benefits. Two timeouts at Tracy Memorial on January 1 establish the
+  initial failure day. Its first eligible retry days are January 2 and 3.
+  Northumberland returned a homepage instead of robots rules and
+  Piermont returned 403. Keep both unresolved. Orford Free Library is
+  distinct from Orford Social Library. Flagged the list-only Orford page
+  and Pittsburg's location-only listing for further review.
+- These corrections used archived text and cached rules. No new local
+  page requests were made for these records.
+
 ## 2027-01-01 · Montana MT0038 through MT0031
 
 - Continued from the end of shard 4. Matched each system to its own
