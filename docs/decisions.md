@@ -1,5 +1,31 @@
 # Decisions
 
+## 2027-01-01 · Minnesota statewide and regional benefits
+
+- [eLibrary Minnesota](https://elibrarymn.org/about) establishes resident
+  access at any age. Paired that grant with named titles and the purchasing
+  agency in [Ramsey County's directory](https://www.rclreads.org/resources-types/research-databases/).
+  Kept metro and joint subscriptions regional. Excluded county-only titles.
+  Consumer Reports means searchable magazine articles via MasterFILE.
+- The [DNR](https://www.dnr.state.mn.us/state-parks/minnesota-state-parks-library-program.html)
+  describes seven-day vehicle admission without income verification.
+  Camping costs extra. Kept [Saint Paul's receipt requirement](https://sppl.org/faq/minnesota-state-parks-passes/)
+  local to that program. Statewide availability does not establish a
+  particular library's participation.
+- [MELSA](https://www.melsa.org/libby-and-overdrive-updates-february-2027/)
+  announces a February 1 change to eight holds and home-system access.
+  Kept 15 holds for January and identified the future date. Physical
+  reciprocity continues. [Rochester](https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/)
+  limits visiting digital users to available titles without holds.
+- [Saint Paul](https://sppl.org/library-cards/) names compact exceptions.
+  Its $60 annual rule explicitly names four neighboring states. Did not
+  assign that fee to Minnesota residents outside the compact.
+  [Great River](https://griver.org/faq/can-i-use-a-card-from-another-minnesota-library-to-check-out-library-materials)
+  excludes reciprocal borrowers from some digital collections.
+- Stopped after 403 robots responses from minitex.umn.edu, www.hclib.org
+  and www.scottcountymn.gov. Verified all 240 primary and supplemental
+  excerpts from 17 permitted pages for 94 regional and statewide entries.
+
 ## 2027-01-01 · Michigan and Illinois partner evidence through #154
 
 - Matched 35 libraries to partner listings and verified 202 new excerpts
