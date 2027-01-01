@@ -1,0 +1,380 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Apply in person or online.",
+      "url": "https://www.arcadiaca.gov/government/library/services/my_library_account/index.php",
+      "date_read": "2027-01-01",
+      "quote": "You can apply in person at the Library’s front desk or online here."
+    }
+  },
+  "perks": [
+    {
+      "type": "park_passes",
+      "name": "California State Library Parks Pass",
+      "details": "Day-use parking at over 200 participating state parks.",
+      "limits": "One per family for ten days, no renewals.",
+      "restrictions": "One vehicle seating up to nine or one highway-licensed motorcycle. Excludes camping, tours and other supplemental fees.",
+      "url": "https://www.arcadiaca.gov/government/library/services/california_state_library_parks_passes.php",
+      "date_read": "2027-01-01",
+      "quote": "Passes are valid for day-use parking of one passenger vehicle with a capacity of up to nine people or one highway licensed motorcycle at participating state park units."
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Community Memory Lab",
+      "details": "Free digitization workspace for photos, documents, recordings and film.",
+      "limits": "One station per day for up to four hours.",
+      "restrictions": "Card in good standing, orientation and signed agreement. No copyrighted materials.",
+      "url": "https://www.arcadiaca.gov/government/library/services/community_memory_lab.php",
+      "date_read": "2027-01-01",
+      "quote": "The Community Memory Lab is a free, do-it-yourself workspace for digitizing photos, documents, video & audio cassette recordings, film slides, negatives, and 8MM film reels."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study rooms",
+      "details": "For one to six people.",
+      "limits": "One reservation per day, 30–120 minutes, up to one day ahead.",
+      "restrictions": "Valid Arcadia card.",
+      "url": "https://www.arcadiaca.gov/government/library/services/study_rooms.php",
+      "date_read": "2027-01-01",
+      "quote": "Reservations can be made up to one day in-advance."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Chat Pod",
+      "details": "Single-person space.",
+      "limits": "One reservation per day, 30–120 minutes, up to one day ahead.",
+      "restrictions": "Valid Arcadia card.",
+      "url": "https://www.arcadiaca.gov/government/library/services/study_rooms.php",
+      "date_read": "2027-01-01",
+      "quote": "Reservations can be made up to one day in-advance."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Braille Institute collection assistance",
+      "details": "Staff help access and return materials.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/services/assistive_services.php",
+      "date_read": "2027-01-01",
+      "quote": "Braille Institute Collection: We assist patrons with accessing and returning materials from the Braile Institute Library."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Audiobooks and ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/services/assistive_services.php",
+      "date_read": "2027-01-01",
+      "quote": "Through our Digital Library, we have even more audiobooks available on Libby, which allows you to listen to audiobooks on your computer, tablet or mobile device."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "65 public computers.",
+      "limits": "240 minutes free per day with a library card.",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/services/computer_wi-fi_service.php",
+      "date_read": "2027-01-01",
+      "quote": "Inside the Library are 65 public computers, mostly located in the Community Learning and Technology Center, which includes two multi-purpose training, public computing, and technology discovery rooms."
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Print on site or remotely.",
+      "limits": "$0.15 per black-and-white page or $0.50 per color page.",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/services/computer_wi-fi_service.php",
+      "date_read": "2027-01-01",
+      "quote": "Printing (both black & white and color) is available both from the Library's computers and over the internet from computers or mobile devices anywhere."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public Wi-Fi",
+      "details": "Free inside and in the north parking lot.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/services/computer_wi-fi_service.php",
+      "date_read": "2027-01-01",
+      "quote": "The Library has free public Wi-Fi available both inside the building and in our north parking lot (along Duarte Road)."
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Chromebook",
+      "details": "Available for checkout.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/services/computer_wi-fi_service.php",
+      "date_read": "2027-01-01",
+      "quote": "Chromebooks are available for checkout as well."
+    },
+    {
+      "type": "document_services",
+      "name": "Document scanner",
+      "details": "Self-service document scanning.",
+      "limits": "$0.05 per scan.",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/services/computer_wi-fi_service.php",
+      "date_read": "2027-01-01",
+      "quote": "Yes, the print release station in the Community Learning and Technology Center includes a self-service document scanner."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "AtoZdatabases",
+      "details": "Business, people and job searches.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/resources/digital_library/a_z_eresources.php",
+      "date_read": "2027-01-01",
+      "quote": "Search Businesses, People, Mailing Lists, Sales Leads, Jobs, and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Arcadia Local LibGuide",
+      "details": "Local history and preservation.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/resources/digital_library/a_z_eresources.php",
+      "date_read": "2027-01-01",
+      "quote": "This guide contains local Arcadia history, historical places and preservation, things to do in Arcadia, and Arcadia population and statistics."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "enki California Digital Library",
+      "details": "Ebook collection for people in California.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/resources/digital_library/a_z_eresources.php",
+      "date_read": "2027-01-01",
+      "quote": "This special collection of ebooks is available to every person in California, and includes over 5,300 ebooks from leading publishers as well as the Indie Author Project Select collection, which features over 400 award-winning indie-published ebooks! Click here to see our video series on indulging your curiosity with enki."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Gale eBooks",
+      "details": "Search nonfiction ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/resources/digital_library/a_z_eresources.php",
+      "date_read": "2027-01-01",
+      "quote": "Optimized for search and discovery, the Gale platform enables you to search through hundreds of nonfiction eBooks on health, business, and more within a single search."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Genealogy guide",
+      "details": "Introduction to genealogy research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/resources/digital_library/a_z_eresources.php",
+      "date_read": "2027-01-01",
+      "quote": "This guide provides you with an introduction to genealogy research."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "HomeworkCA",
+      "details": "Tutoring sessions without an appointment.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/resources/digital_library/a_z_eresources.php",
+      "date_read": "2027-01-01",
+      "quote": "Sessions are available without prior appointments."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "details": "Ebooks, comics and audiobooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/resources/digital_library/a_z_eresources.php",
+      "date_read": "2027-01-01",
+      "quote": "Borrow and enjoy audiobooks, eBooks, comics, movies, TV, magazines, or music everywhere you have a screen-your computer, your phone, your car, even your TV."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "details": "Music, films and TV.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/resources/digital_library/a_z_eresources.php",
+      "date_read": "2027-01-01",
+      "quote": "Borrow and enjoy audiobooks, eBooks, comics, movies, TV, magazines, or music everywhere you have a screen-your computer, your phone, your car, even your TV."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "hoopla",
+      "details": "Magazines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/resources/digital_library/a_z_eresources.php",
+      "date_read": "2027-01-01",
+      "quote": "Borrow and enjoy audiobooks, eBooks, comics, movies, TV, magazines, or music everywhere you have a screen-your computer, your phone, your car, even your TV."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "MAS Ultra High School",
+      "details": "Full-text high school magazines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/resources/digital_library/a_z_eresources.php",
+      "date_read": "2027-01-01",
+      "quote": "Designed specifically for high school libraries, this database contains full-text for popular high school magazines covering a wide-range of subject areas including history, science, careers, and more."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "MasterFILE Complete",
+      "details": "Full-text magazines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/resources/digital_library/a_z_eresources.php",
+      "date_read": "2027-01-01",
+      "quote": "This database offers the largest collection of popular full-text magazines, reference books and other highly-regarded sources from the world's leading publishers, covering virtually every subject area of general interest."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MasterFILE Complete",
+      "details": "Reference books and images.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/resources/digital_library/a_z_eresources.php",
+      "date_read": "2027-01-01",
+      "quote": "This database offers the largest collection of popular full-text magazines, reference books and other highly-regarded sources from the world's leading publishers, covering virtually every subject area of general interest."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "NewsBank",
+      "details": "Local and national news.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/resources/digital_library/a_z_eresources.php",
+      "date_read": "2027-01-01",
+      "quote": "Explore and stay informed on local and national topics, people and events in areas such as business, health, education, jobs and careers, political and social issues and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList K-8 Plus",
+      "details": "Reading recommendations for younger readers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/resources/digital_library/a_z_eresources.php",
+      "date_read": "2027-01-01",
+      "quote": "Find read-alike recommendations specifically for younger readers."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "details": "Read-alikes and discussion guides.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/resources/digital_library/a_z_eresources.php",
+      "date_read": "2027-01-01",
+      "quote": "Find author read-alikes, listing of books by a favorite author, book discussion guides, book reviews, and annotations."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive",
+      "details": "Ebooks and audiobooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/resources/digital_library/a_z_eresources.php",
+      "date_read": "2027-01-01",
+      "quote": "Download eBooks, eAudiobooks, and eMagazines, fiction and nonfiction, through the Southern California Digital Library."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "OverDrive",
+      "details": "Digital magazines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/resources/digital_library/a_z_eresources.php",
+      "date_read": "2027-01-01",
+      "quote": "Download eBooks, eAudiobooks, and eMagazines, fiction and nonfiction, through the Southern California Digital Library."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Pasadena Star-News Collection",
+      "details": "Historical news.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/resources/digital_library/a_z_eresources.php",
+      "date_read": "2027-01-01",
+      "quote": "Explore Pasadena history through local news, events and people with Pasadena Star-News Collection."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "PressReader",
+      "details": "Over 7,000 publications.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/resources/digital_library/a_z_eresources.php",
+      "date_read": "2027-01-01",
+      "quote": "Your Arcadia Library card get access to more than 7,000 of the world's top publications as soon as they're available on shelves."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Scholastic GO!",
+      "details": "Encyclopedia for elementary and middle school students.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/resources/digital_library/a_z_eresources.php",
+      "date_read": "2027-01-01",
+      "quote": "Elementary and middle school students can access the full text encyclopedia,The Book of Knowledge,the series Lands and People, an excellent source of information for country reports, and the series America the Beautiful, an excellent source for state reports."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "World Book Online",
+      "details": "Articles, maps and videos.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.arcadiaca.gov/government/library/resources/digital_library/a_z_eresources.php",
+      "date_read": "2027-01-01",
+      "quote": "Find thousands of articles, as well as hundreds of maps, videos, and other media for an immersive learning experience."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.arcadiaca.gov/government/library/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.arcadiaca.gov/government/library/services/my_library_account/index.php",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.arcadiaca.gov/government/library/services/california_state_library_parks_passes.php",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.arcadiaca.gov/government/library/services/community_memory_lab.php",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.arcadiaca.gov/government/library/services/study_rooms.php",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.arcadiaca.gov/government/library/services/assistive_services.php",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.arcadiaca.gov/government/library/services/computer_wi-fi_service.php",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.arcadiaca.gov/government/library/resources/digital_library/a_z_eresources.php",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
