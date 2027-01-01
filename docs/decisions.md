@@ -1,5 +1,29 @@
 # Decisions
 
+## 2027-01-01 · Michigan and Indiana access review
+
+- Matched 13 Michigan systems against named OverDrive membership rows.
+  Keep digital loans, magazines and borrowing from each collection's
+  explicit partner list separate. Do not infer physical card reciprocity.
+  The [Superiorland directory](https://superiorlandlibrary.org/libraries/name/bayliss-public-library/)
+  confirms the [Great Lakes Digital Libraries](https://gldl.overdrive.com/support/card)
+  affiliation in Sault Ste Marie. Limit the district claim to that named
+  participation. Preserve Bessemer's link-only city page as incomplete.
+- Rechecked nine Michigan local exclusions from cached robots files.
+  Preserve the local restrictions. Keep Birmingham's two timeouts and
+  Superior's two failed certificate checks on the later-day retry list.
+  Barryton's connection resets and the village robots response of 403
+  leave access unresolved. No local benefits inferred.
+- Removed the Big Rapids general program entry and Bloomfield Township's
+  calendar-based classes. Keep access to online course platforms,
+  equipment and separately requestable accessibility services.
+- Matched six systems to the archived [Indiana Digital Library directory](https://idl.overdrive.com/support/card).
+  Keep Dunkirk's outage on the retry schedule, the three exclusions in
+  place and Knightstown's malformed robots response unresolved. Honor
+  Jay County's Retry-After. No new local requests. For Matthews and
+  Pennville, the [worker's directory matches](workers/5.md) and independent
+  searches found no official site. Record those checks in the review files.
+
 ## 2027-01-01 · Montana systems MT0083 through MT0075
 
 - [Belt](https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=919)
