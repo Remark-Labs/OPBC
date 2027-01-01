@@ -1,0 +1,556 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Proof of residency and valid photo ID.",
+      "quote": "Come in during our regular hours with proof of residency (current license, mail, tax bill, etc.) and a valid photo ID.",
+      "url": "https://bedfordnhlibrary.org/apply-library-card",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Paid membership available.",
+      "quote": "Non-residents may purchase a membership for $100.00 per year.",
+      "url": "https://bedfordnhlibrary.org/apply-library-card",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": {
+      "details": "$100 per year.",
+      "quote": "Non-residents may purchase a membership for $100.00 per year.",
+      "url": "https://bedfordnhlibrary.org/apply-library-card",
+      "date_read": "2027-01-01"
+    },
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Limited online resources and item requests. Verify residency or employment in person within 30 days for full access.",
+      "quote": "You can also register for a card online to receive limited access to online resources and request items. Please visit the library within 30 days of registering online with your proof of residency or employment to receive your card and full access to all library resources.",
+      "url": "https://bedfordnhlibrary.org/apply-library-card",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Loans and renewals",
+      "limits": "One renewal unless requested by others. Two-week Library of Things, Quick Picks and Express Books loans cannot be renewed.",
+      "restrictions": "unknown",
+      "details": "Most items circulate for three weeks. DVDs, video games and magazines circulate for one week.",
+      "quote": "Items may be renewed once by phone, in person, or by signing in to your account on our catalog page, unless they have been requested by other patrons.",
+      "url": "https://bedfordnhlibrary.org/circulation-information",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Three weeks for most items.",
+          "url": "https://bedfordnhlibrary.org/circulation-information",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "One week for DVDs, video games, and magazines.",
+          "url": "https://bedfordnhlibrary.org/circulation-information",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Two weeks for Library of Things, Quick Picks, and Express Books (these items may not be renewed).",
+          "url": "https://bedfordnhlibrary.org/circulation-information",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Overdue fees",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Overdue fees are not currently being charged.",
+      "quote": "Overdue fees are not currently being charged.",
+      "url": "https://bedfordnhlibrary.org/circulation-information",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Binoculars",
+      "limits": "Two weeks without renewal.",
+      "restrictions": "Library of Things items may be checked out by Bedford Public Library cardholders age 18 and older with library cards in good standing (not expired and no fees over $10.00).",
+      "details": "Binoculars available to borrow.",
+      "quote": "The Library of Things contains unusual items that you might not otherwise expect to check out from a library - for example binoculars, a yarn swift and a ukulele.",
+      "url": "https://bedfordnhlibrary.org/library-things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Library of Things items may be checked out by Bedford Public Library cardholders age 18 and older with library cards in good standing (not expired and no fees over $10.00).",
+          "url": "https://bedfordnhlibrary.org/library-things",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Most items circulate for two weeks (just like a book) and may be picked up at the circulation desk.",
+          "url": "https://bedfordnhlibrary.org/library-things",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Two weeks for Library of Things, Quick Picks, and Express Books (these items may not be renewed).",
+          "url": "https://bedfordnhlibrary.org/circulation-information",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Yarn swift",
+      "limits": "Two weeks without renewal.",
+      "restrictions": "Library of Things items may be checked out by Bedford Public Library cardholders age 18 and older with library cards in good standing (not expired and no fees over $10.00).",
+      "details": "Yarn swift available to borrow.",
+      "quote": "The Library of Things contains unusual items that you might not otherwise expect to check out from a library - for example binoculars, a yarn swift and a ukulele.",
+      "url": "https://bedfordnhlibrary.org/library-things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Library of Things items may be checked out by Bedford Public Library cardholders age 18 and older with library cards in good standing (not expired and no fees over $10.00).",
+          "url": "https://bedfordnhlibrary.org/library-things",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Most items circulate for two weeks (just like a book) and may be picked up at the circulation desk.",
+          "url": "https://bedfordnhlibrary.org/library-things",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Two weeks for Library of Things, Quick Picks, and Express Books (these items may not be renewed).",
+          "url": "https://bedfordnhlibrary.org/circulation-information",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Ukulele",
+      "limits": "Two weeks without renewal.",
+      "restrictions": "Library of Things items may be checked out by Bedford Public Library cardholders age 18 and older with library cards in good standing (not expired and no fees over $10.00).",
+      "details": "Ukulele available to borrow.",
+      "quote": "The Library of Things contains unusual items that you might not otherwise expect to check out from a library - for example binoculars, a yarn swift and a ukulele.",
+      "url": "https://bedfordnhlibrary.org/library-things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Library of Things items may be checked out by Bedford Public Library cardholders age 18 and older with library cards in good standing (not expired and no fees over $10.00).",
+          "url": "https://bedfordnhlibrary.org/library-things",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Most items circulate for two weeks (just like a book) and may be picked up at the circulation desk.",
+          "url": "https://bedfordnhlibrary.org/library-things",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Two weeks for Library of Things, Quick Picks, and Express Books (these items may not be renewed).",
+          "url": "https://bedfordnhlibrary.org/circulation-information",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum passes",
+      "limits": "Households may borrow only one pass per 7-day period and may borrow a pass to a given museum once per month.",
+      "restrictions": "Bedford Public Library cardholders over 14.",
+      "details": "Museum pass borrowing.",
+      "quote": "Only Bedford Public Library cardholders over the age of 14 may borrow a pass.",
+      "url": "https://bedfordnhlibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "We only offer one pass per museum per day--so make sure to reserve in advance.",
+          "url": "https://bedfordnhlibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Reservations may be requested up to two months in advance.",
+          "url": "https://bedfordnhlibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You must have your library card with you to obtain a pass.",
+          "url": "https://bedfordnhlibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Households may borrow only one pass per 7-day period and may borrow a pass to a given museum once per month.",
+          "url": "https://bedfordnhlibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "local_discounts_and_partnerships",
+      "name": "NH Philharmonic Orchestra",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Bedford Public Library Patrons can received discounted passes to the NH Philharmonic Orchestra.",
+      "quote": "Bedford Public Library Patrons can received discounted passes to the NH Philharmonic Orchestra.",
+      "url": "https://bedfordnhlibrary.org/museum-passes",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Access World News",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search full-text articles from popular magazines such as Newsweek, Popular Science, Smithsonian, Mother Earth News, The Atlantic, Harvard Health and more!",
+      "quote": "Search full-text articles from popular magazines such as Newsweek, Popular Science, Smithsonian, Mother Earth News, The Atlantic, Harvard Health and more!",
+      "url": "https://bedfordnhlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Access World News",
+          "url": "https://bedfordnhlibrary.org/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library",
+      "limits": "unknown",
+      "restrictions": "This resource may be accessed in the Library only.",
+      "details": "Access Census records, immigration lists, vital statistics and military records.",
+      "quote": "Access Census records, immigration lists, vital statistics and military records.",
+      "url": "https://bedfordnhlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Ancestry Library",
+          "url": "https://bedfordnhlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "This resource may be accessed in the Library only.",
+          "url": "https://bedfordnhlibrary.org/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Bedford Bulletin 2009-present",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read the full text of the Bedford Bulletin from 2009 to the present in the Newsbank database.",
+      "quote": "Read the full text of the Bedford Bulletin from 2009 to the present in the Newsbank database.",
+      "url": "https://bedfordnhlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Bedford Bulletin 2009-present",
+          "url": "https://bedfordnhlibrary.org/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Bedford Journal",
+      "limits": "unknown",
+      "restrictions": "Remote access is limited to Bedford Public Library cardholders.",
+      "details": "Full text of the Bedford Journal from September 1999 to March 2020.",
+      "quote": "Full text of the Bedford Journal from September 1999 to March 2020.",
+      "url": "https://bedfordnhlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Bedford Journal",
+          "url": "https://bedfordnhlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Remote access is limited to Bedford Public Library cardholders.",
+          "url": "https://bedfordnhlibrary.org/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Bedford-Merrimack Bulletin 1970-2008",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Full text of the Bedford-Merrimack Bulletin.",
+      "quote": "Full text of the Bedford-Merrimack Bulletin.",
+      "url": "https://bedfordnhlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Bedford-Merrimack Bulletin 1970-2008",
+          "url": "https://bedfordnhlibrary.org/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Thousands of trusted reviews of appliances, cars, tech, and much more.",
+      "quote": "Thousands of trusted reviews of appliances, cars, tech, and much more.",
+      "url": "https://bedfordnhlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Consumer Reports",
+          "url": "https://bedfordnhlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The new consumerreports.org interface is easier to search than ever before.",
+          "url": "https://bedfordnhlibrary.org/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Creativebug",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Nurture your creative side with 1000+ video classes in painting, knitting, crafting, sewing, and more!",
+      "quote": "Nurture your creative side with 1000+ video classes in painting, knitting, crafting, sewing, and more!",
+      "url": "https://bedfordnhlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Creativebug",
+          "url": "https://bedfordnhlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Creativebug also has projects for kids ages 5 and older!",
+          "url": "https://bedfordnhlibrary.org/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "HeritageQuest Online",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "A comprehensive treasury of American genealogical sources, including census records and historical and genealogical publications, such as The History of Bedford, New Hampshire.",
+      "quote": "A comprehensive treasury of American genealogical sources, including census records and historical and genealogical publications, such as The History of Bedford, New Hampshire.",
+      "url": "https://bedfordnhlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "HeritageQuest Online",
+          "url": "https://bedfordnhlibrary.org/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Magill's Medical Guide",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Comprehensive health information is available from this online edition of the health encyclopedia.",
+      "quote": "Comprehensive health information is available from this online edition of the health encyclopedia.",
+      "url": "https://bedfordnhlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Magill's Medical Guide",
+          "url": "https://bedfordnhlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Available from the Salem Press reference portal.",
+          "url": "https://bedfordnhlibrary.org/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "A comprehensive source of information about books and audiobooks that includes expert recommendations, reviews, articles, lists, book discussion guides, and more.",
+      "quote": "A comprehensive source of information about books and audiobooks that includes expert recommendations, reviews, articles, lists, book discussion guides, and more.",
+      "url": "https://bedfordnhlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "NoveList Plus",
+          "url": "https://bedfordnhlibrary.org/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus K-8",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "A database about books specifically for younger readers.",
+      "quote": "A database about books specifically for younger readers.",
+      "url": "https://bedfordnhlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "NoveList Plus K-8",
+          "url": "https://bedfordnhlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "It helps kids find books that are just right for their reading level and interests.",
+          "url": "https://bedfordnhlibrary.org/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Transparent Language Online",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Unlimited access to more than 100 online language courses, packed with pronunciation, speech, grammar, writing and vocabulary-building lessons.",
+      "quote": "Unlimited access to more than 100 online language courses, packed with pronunciation, speech, grammar, writing and vocabulary-building lessons.",
+      "url": "https://bedfordnhlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Transparent Language Online",
+          "url": "https://bedfordnhlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Includes multiple ESL options.",
+          "url": "https://bedfordnhlibrary.org/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Value Line",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "An excellent source of investment information.",
+      "quote": "An excellent source of investment information.",
+      "url": "https://bedfordnhlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Value Line",
+          "url": "https://bedfordnhlibrary.org/databases",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Now with home and in-library access!",
+          "url": "https://bedfordnhlibrary.org/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "The Great Courses",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The Great Courses are now available via Kanopy.",
+      "quote": "The Great Courses are now available via Kanopy.",
+      "url": "https://bedfordnhlibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "limits": "unknown",
+      "restrictions": "Library card and Kanopy account.",
+      "details": "Kanopy is a streaming service that provides access to quality, thoughtful entertainment through their diverse collection of over 30,000 films.",
+      "quote": "Kanopy is a streaming service that provides access to quality, thoughtful entertainment through their diverse collection of over 30,000 films.",
+      "url": "https://bedfordnhlibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MedlinePlus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "MedlinePlus offers reliable, up-to-date health information, anytime, anywhere, for free.",
+      "quote": "MedlinePlus offers reliable, up-to-date health information, anytime, anywhere, for free.",
+      "url": "https://bedfordnhlibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Data Axle Reference Solutions",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Formerly known as Reference USA, Data Axle Reference Solutions is the go-to resource for comprehensive data on both businesses and individuals, tailored to the needs of small business owners, marketing professionals, entrepreneurs, researchers, and job seekers.",
+      "quote": "Formerly known as Reference USA, Data Axle Reference Solutions is the go-to resource for comprehensive data on both businesses and individuals, tailored to the needs of small business owners, marketing professionals, entrepreneurs, researchers, and job seekers.",
+      "url": "https://bedfordnhlibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Udemy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Learn something new with Udemy's engaging online learning classes led by expert instructors.",
+      "quote": "Learn something new with Udemy's engaging online learning classes led by expert instructors.",
+      "url": "https://bedfordnhlibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Union Leader",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read daily issues of the Union Leader.",
+      "quote": "Read daily issues of the Union Leader.",
+      "url": "https://bedfordnhlibrary.org/databases",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://bedfordnhlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://bedfordnhlibrary.org/apply-library-card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://bedfordnhlibrary.org/circulation-information",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://bedfordnhlibrary.org/library-things",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://bedfordnhlibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://bedfordnhlibrary.org/databases",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://bedfordnhlibrary.org/elibrary",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://bedfordnhlibrary.org/library-services",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}
