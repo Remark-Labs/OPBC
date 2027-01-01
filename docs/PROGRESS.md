@@ -6,11 +6,11 @@ The coordinator uses `--write` to refresh this report and the README together.
 
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
-| 1. Final library statuses | 1,060 | 8,189 | Missing files: 8,143. Provisional outages: 46. |
-| 2. Site coverage | 841 | 8,408 | 8,143 missing and 265 access reviews open. Outstanding retry days: 92. |
-| 3. Perk evidence | 15,552 perks checked | 8,143 systems and 132 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
-| 4. Card fields | 1,106 systems | 8,143 systems | 1,515 quoted answers, 1,515 checked against archived text. 510 records have all six answers unknown. |
-| 5. State and DC records | 18 | 33 | Files: 18. Topics reviewed: 72/204. Supported benefits: 327. |
+| 1. Final library statuses | 1,086 | 8,163 | Missing files: 8,116. Provisional outages: 47. |
+| 2. Site coverage | 864 | 8,385 | 8,116 missing and 269 access reviews open. Outstanding retry days: 94. |
+| 3. Perk evidence | 16,202 perks checked | 8,116 systems and 132 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
+| 4. Card fields | 1,133 systems | 8,116 systems | 1,583 quoted answers, 1,583 checked against archived text. 521 records have all six answers unknown. |
+| 5. State and DC records | 18 | 33 | Files: 18. Topics reviewed: 72/204. Supported benefits: 329. |
 | 6. Accuracy audits | 0 precision, 0 recall | 100 precision, 30 recall | Awaiting a complete sampling frame and independent reviews. |
 | 7. README | 2 fields | 2 fields | Counts and as-of date computed. Both measured figures pending. |
 
@@ -21,12 +21,12 @@ The coordinator uses `--write` to refresh this report and the README together.
 | 1 | 1,548 | 150 | 142 | 1,398 |
 | 2 | 1,536 | 200 | 155 | 1,336 |
 | 3 | 1,536 | 226 | 121 | 1,310 |
-| 4 | 1,549 | 151 | 126 | 1,398 |
-| 5 | 1,537 | 200 | 143 | 1,337 |
+| 4 | 1,549 | 153 | 128 | 1,396 |
+| 5 | 1,537 | 225 | 164 | 1,312 |
 | 6 | 1,543 | 179 | 133 | 1,364 |
-| **All** | 9,249 | 1,106 | 820 | 8,143 |
+| **All** | 9,249 | 1,133 | 843 | 8,116 |
 
-`blocked_by_robots` 96 · `done` 945 · `no_website` 17 · `nothing_found` 32 · `site_unreachable` 16
+`blocked_by_robots` 99 · `done` 968 · `no_website` 17 · `nothing_found` 32 · `site_unreachable` 17
 
 ## Evidence checks
 
@@ -38,7 +38,7 @@ Partner evidence supports benefits for 143 systems without a substantive local r
 Of these, 7 have no identifiable local website,
 0 remained unreachable after retries and
 136 still need local review. These systems stay outside the read count.
-Of the 46 provisional outages, 30 have partner evidence.
+Of the 47 provisional outages, 30 have partner evidence.
 A missing website, blocked visit or outage
 requires individual site review. Outages also remain provisional for condition 1 until
 two later, distinct UTC retry days are documented.
@@ -179,7 +179,11 @@ two later, distinct UTC retry days are documented.
 - IN0005 — `blocked_by_robots`
 - IN0015 — `blocked_by_robots`
 - IN0033 — `blocked_by_robots`
+- IN0037 — `blocked_by_robots`
+- IN0039 — `site_unreachable` — initial failure details needed
 - IN0046 — `blocked_by_robots`
+- IN0054 — `blocked_by_robots`
+- IN0068 — `blocked_by_robots`
 - KY0003 — `done` — local site blocked by robots ([review](../data/reviews/KY0003.json))
 - KY0008 — `done` — local site blocked by robots ([review](../data/reviews/KY0008.json))
 - KY0010 — `done` — local site blocked by robots ([review](../data/reviews/KY0010.json))

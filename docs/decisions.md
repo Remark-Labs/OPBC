@@ -1,5 +1,22 @@
 # Decisions
 
+## 2027-01-01 · Charleston County and Chapin Memorial Library
+
+- Treat the live statewide and local directory entries as offers only
+  where the library describes the service. Deduplicate repeated database
+  listings and keep separate formats where checkout rules differ. No
+  service inferred from a heading or navigation link. The Charleston
+  creative studios and digital collections landing pages had no service
+  text in the public response.
+- The [Charleston loan table](https://www.ccpl.org/how-do-i/borrow-items)
+  lists 45 Kanopy tickets per month. Its [streaming page](https://www.ccpl.org/movies-tv)
+  lists 15 checkouts. Retain both units without inferring an exchange rate.
+  The county states an annual fee for some neighboring residents without
+  quoting an amount. Do not substitute Chapin's separate rates.
+- Keep the Chapin computer-only guest card distinct from its paid
+  90-day and annual cards. Its homepage advertises a temporary digital
+  card but does not describe the signup process. No application submitted.
+
 ## 2027-01-01 · Clarendon through Cherokee
 
 - The state library directory identifies Cherokee County Library in
