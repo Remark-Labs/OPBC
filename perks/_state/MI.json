@@ -580,6 +580,37 @@
           "date_read": "2027-01-01"
         }
       ]
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "borrowing_holds_and_fines",
+      "name": "Lakeland Library Cooperative reciprocal borrowing",
+      "scope": "Lakeland Library Cooperative member libraries in west Michigan.",
+      "details": "Borrow in person at other Lakeland members, including Grand Rapids and Kent District Library.",
+      "limits": "Nonresident cards are limited to resources owned by the issuing library.",
+      "restrictions": "Home library card in good standing.",
+      "quote": "All Lakeland Library Cooperative members offer reciprocal borrowing privileges (in person service) to borrowers from other member libraries (this includes Grand Rapids Public Library and Kent District Library). Borrowers must have a library card in good standing from their home library to receive in-person service from another Lakeland member library. Nonresident borrowers are restricted to the resources owned by the library from which they have received their nonresident cards.",
+      "url": "https://llcoop.org/interlibrary-loan-information/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The mission of Lakeland Library Cooperative is to strengthen member libraries in eight west Michigan counties by providing the means to share resources, services, and expertise for the benefit of individuals and communities. The Cooperative provides consulting services, delivery, continuing education, advocacy, group purchases, and a shared public access catalog to member libraries.",
+          "url": "https://llcoop.org/about/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "interlibrary_loan",
+      "name": "Lakeland Library Cooperative requests",
+      "scope": "Lakeland shared system.",
+      "details": "Request books, audiobooks, CDs and DVDs for delivery to the home library.",
+      "limits": "Delivery can take one to six weeks. New and Express items excluded. Most new items become eligible after about six months. Lending library due dates, fees and fines apply.",
+      "restrictions": "Lakeland shared system. Grand Rapids Public Library and Kent District Library are outside this shared system.",
+      "quote": "Borrowing is available from the Lakeland Library Cooperative members on the shared system and the MelCat statewide resource sharing system. Grand Rapids Public Library and Kent District Library do not participate in the Lakeland shared system. Their resources are available through the MelCat system.\nBooks, Audiobooks, CDs and DVDs are available through the Lakeland Library Cooperative, while only print materials are available through the MelCat system. New and Express Books, Audiobooks, CDs and DVDs are not available. Most new materials are shared with patrons of other libraries after approximately 6 months, depending on that library’s policies.\nThe lending library’s due dates, fees and fines apply.\nMelCat and Lakeland Library Cooperative materials can take 1 to 6 weeks for delivery to your home library.",
+      "url": "https://llcoop.org/interlibrary-loan-information/",
+      "date_read": "2027-01-01"
     }
   ],
   "pages_read": [
@@ -732,6 +763,16 @@
       "url": "https://woodlands.overdrive.com/support/card",
       "date_read": "2027-01-01",
       "snapshot": "mi-woodlands.txt.gz"
+    },
+    {
+      "url": "https://llcoop.org/about/",
+      "date_read": "2027-01-01",
+      "snapshot": "mi-ll.txt.gz"
+    },
+    {
+      "url": "https://llcoop.org/interlibrary-loan-information/",
+      "date_read": "2027-01-01",
+      "snapshot": "mi-llill.txt.gz"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "status": "no_website",
+  "status": "done",
   "card": {
     "residents": "unknown",
     "non_residents": "unknown",
@@ -8,6 +8,45 @@
     "reciprocal": "unknown",
     "online_signup": "unknown"
   },
-  "perks": [],
-  "pages_read": []
+  "perks": [
+    {
+      "type": "interlibrary_loan",
+      "name": "PrairieCat systemwide holds",
+      "details": "Place holds across PrairieCat directly as a patron of a Basic member.",
+      "limits": "unknown",
+      "restrictions": "Patrons of Lostant Community Library.",
+      "quote": "Basic Online members are fully circulating members but have limited use of the suite of products that PrairieCat offers. Their patrons are eligible to use patrion-initiated systemwide holds.",
+      "url": "https://support.prairiecat.info/about",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Lostant Community Library\nAddress\n102 West Third Street\nPost Office Box 189\nLostant, IL 61334-0189",
+          "url": "https://support.prairiecat.info/library/lostant-community-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "PrairieCat Status\nBasic",
+          "url": "https://support.prairiecat.info/library/lostant-community-library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "There are three levels of membership in PrairieCat:",
+          "url": "https://support.prairiecat.info/about",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://support.prairiecat.info/library/lostant-community-library",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-lostant.txt.gz"
+    },
+    {
+      "url": "https://support.prairiecat.info/about",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-pcabout.txt.gz"
+    }
+  ]
 }

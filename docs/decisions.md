@@ -1,5 +1,30 @@
 # Decisions
 
+## 2027-01-01 · Illinois and Michigan reviews after #198 and #199
+
+- Preserved Eau Claire's reciprocal terms for Sodus (MI0312) and added
+  the Southwest Michigan Digital Library listing. The township page
+  directs readers to Eau Claire without describing local services. Kept
+  Sodus open and removed it from the local read count. Lena (IL0287)
+  remains open after a 403. No request to the refused host.
+- Added 46 partner benefits across 15 records and five regional benefits.
+  Verified 229 literal excerpts and the cached access rules for all 34
+  page entries. Kept the 11 underlying robots exclusions on the records
+  supplemented here. Left Royal Oak Township (MI0297) blocked and separate
+  from the Royal Oak Public Library listing for MI0296.
+- Checked Ladd and Lostant against the Illinois directory and independent
+  name and address searches. The Ladd venue and social listing and
+  Lostant's catalog links do not establish separate library websites.
+  [PrairieCat](https://support.prairiecat.info/about) distinguishes
+  patron-initiated systemwide holds for Basic members like Lostant from
+  the staff requests available at Union List libraries. Matched Helen
+  Plum by the Lombard name, street address and phone number.
+- The [Lakeland directory](https://llcoop.org/member-directory/) names
+  Sparta Carnegie Township Library in Sparta. The digital collection
+  shortens it to Sparta Township Library. Kept in-person reciprocity
+  separate from shared-system requests because Grand Rapids and Kent
+  District have different terms for the two services.
+
 ## 2027-01-01 · New Jersey statewide and regional benefits
 
 - Recorded 45 benefits across the four state topics. The state library
