@@ -1,5 +1,35 @@
 # Decisions
 
+## 2027-01-01 · Kansas statewide and regional access
+
+- Documented 71 database and learning benefits, 16 shared digital and
+  accessible reading benefits and nine card or lending arrangements.
+  Verified 151 excerpts against 21 saved pages and checked the permission
+  rules for all 29 pages. No local record or read credit from this work.
+- The State Library describes location checks and a separate eCard for
+  Kansas residents. Its unfiltered A–Z page stopped at a loading message.
+  Filters redirected to excluded query paths, which were skipped. Used
+  explicit State Library credits in Johnson County’s directory. Deduplicated
+  Issues & Controversies and bilingual listings. Kept three services credited
+  as receiving support scoped to Johnson County. No general access claim
+  based on a provider name, menu, or database administration instructions.
+- Kansas Talking Books requires separate eligibility and certification.
+  Kept those terms with the collections. Preserved Chanute’s own loan limits
+  within Sunflower eLibrary and distinguished KanShare physical sharing from
+  home-library digital access. The Frank Carlson roster supports Pathfinder
+  borrowing and returns. It does not establish statewide reciprocity.
+- Marked park passes `not_found` for the current review. Searched for
+  statewide library vehicle permits and renewals of the free entry program.
+  [KSAL’s program report](https://www.ksal.com/check-out-a-free-state-park-pass/)
+  specifies December 2022 as the end of the checkout period. The legacy
+  park site failed certificate verification, the current agency refused
+  robots access and the association page returned a heading only. The State
+  Library’s park information, [Wichita](https://wichitalibrary.org/things)
+  and [Valley Center](https://valleycenter.scklslibrary.info/experience-passes/)
+  did not establish a current public park permit. Museum and wildlife
+  attraction passes do not establish one. This finding can change with new
+  evidence.
+
 ## 2027-01-01 · Twin Cities lending rules and library services
 
 - Continued stalled shard 4 in reverse roster order from MN0044 through
