@@ -1924,6 +1924,27 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-01 · Worker 5 · Batch 18
+
+- MA0040 online registration is paused. Excluded the expired 2026 seasonal offer and kept only the ferry discount sentence without redemption instructions.
+- MA0043 excludes databases requiring a separate Boston Public Library eCard. The Kennedy museum discount only needs a Massachusetts library card, so it is recorded as a direct discount.
+- MA0042 museum page showed only the heading and navigation. The eCard reservation warning does not confirm the admission benefit. The local history room is currently unavailable.
+- MA0047 explicitly describes Library of Things as planned and take-home computers and hotspots as unavailable. Excluded services requiring a separate Boston card.
+- MA0045 followed the published move notice to the current site after checking its robots rules. No disallowed blog search paths were read. Omitted external archives and separate Boston eCard benefits.
+- MA0044 lists tools, instruments and hotspots among in-house resources. Did not infer take-home loans. Omitted PDF policy links and an inconsistent description of Hispanic Life in America.
+- MA0046 current site notice says printing is out of order at all locations. Excluded printing despite FAQ prices. The out-of-state policy link redirected. Left nonresident terms unknown.
+- MA0059 lists the municipal page read before the linked library site excluded access. The town page describes the Library of Things as in development, with no confirmed loans.
+- MA0061 homepage access denied with HTTP 403. No outage or robots exclusion established. Deferred.
+- MA0062 homepage access denied with HTTP 403. No outage or robots exclusion established. Deferred.
+- MA0069 municipal Bryant Free Library page returned HTTP 500 on both attempts. Recorded a provisional outage. No retry on the same UTC day.
+- MA0064 kept reciprocal certification requirements separate from local card rules. Used the specific hotspot late fee and omitted a precise pass fine threshold because the general and pass policies differ at exactly $10.
+- MA0049 used the stated minimum age in the requirements section. Omitted social work because the program page says service is unavailable.
+- MA0066 describes Boston Public Library eCards separately. Left Colrain eligibility unknown. Streaming services are available through the library Roku.
+- MA0053 used the municipal page only. The linked library domain disallows ChatGPT-User. Omitted benefits listed without a supporting sentence.
+- MA0067 excluded the linked OLD eLibrary test page as evidence of current subscriptions. Workshop checkout rules are specific to the Workshop To-Go collection.
+- MA0054 prints the same ambiguous “.10 (cents)” rate for printing and copying. Preserved the wording without inferring a dollar amount. The agreement sets age 18 for signing and also mentions responsibility for a child.
+- MA0068 limits pass loans to Conway residents. The separate Boston eCard and scholarship announcement do not establish Field Memorial card benefits.
+
 ## 2027-01-01 · Worker 5 · Batch 17
 
 - MA0019 describes several databases and streaming services without stating the vendor in the sentence. Used descriptive names and omitted inferred brands. The card page confirms immediate electronic access without quoting a fee.
