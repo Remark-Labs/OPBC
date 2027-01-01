@@ -3406,3 +3406,27 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - MI0207. The FAQ excludes visitors from book checkout but does not give a broader rule for all nonresidents. The card entry reflects only that answer.
 - MI0208. Mackinaw lists Otsego and St Ignace separately as places to show a card to obtain another card. The other listed partners accept the Mackinaw card directly.
 - MI0210. The Detroit Zoo partnership sells discounted tickets online without specifying a pass. Recorded a partner discount. The Library of Things gives examples of typical collections, so individual items remain unconfirmed.
+
+## Shard 6 · Michigan starting at MI0211
+
+- MI0211. The township page reproduces the library policy. The printable policy and application were not requested.
+- MI0212. Manchester lists standard printing and copying at “.10 cents” per page. Omitted that amount. The hotspot rules expressly confirm lending, while the other inventory labels lack a checkout sentence. The application must be brought in. No current nonresident price was specified.
+- MI0218 · Deferred Marshall after HTTP 403 on robots.txt. No library content requested.
+- MI0216, MI0217 and MI0220. The shared review found GPTBot excluded across Marcellus and Marlette and OPBCResearch excluded across the Maud Preston Palenske site. No content requested.
+- MI0213. The hoopla question mentions eight borrows, but the answer says the budget can change that number. Recorded a variable monthly cap. Kanopy explicitly confirms 15 monthly tickets.
+- MI0214. The library accepts cake pan donations but does not say the pans circulate. Omitted lending and standalone service prices lacking supporting sentences. Homework resources without visible product names use descriptions.
+- MI0215. White Pine Library Cooperative’s Maple Rapids listing redirected to a missing page (HTTP 404). Searches by name, village, 130 South Maple Avenue and 989-682-4464 found the same obsolete address or directory entries. Recorded no_website for coordinator review.
+- MI0225 and MI0226. The shared robots review found full GPTBot exclusions at Mendon Township and Menominee County. No content requested.
+- MI0221. The yearbook page lists years with no service sentence. The partner collections sentence does not identify a platform. The room deposit is refundable after inspection.
+- MI0223. Two attempts to connect to Chelsea District Library for robots.txt timed out several minutes apart. Recorded site_unreachable without reading content.
+- MI0238 · Deferred Mulliken after a TLS hostname mismatch on robots.txt. No content requested.
+- MI0231, MI0235 and MI0236. Missaukee, Moore and Morton Township exclude GPTBot across the site. No content requested.
+- MI0224. The regional directory lists the Ewen site and the Superiorland Library Cooperative confirms the library at 200 Cedar Street. The host failed DNS resolution twice several minutes apart. No page read.
+- MI0228. Milan ended hoopla access in November 2024. Its dedicated hotspot page specifies over 18 and gives rental and reservation fees. The Wi-Fi page explicitly states that no password is required and contains no credentials.
+- MI0229. Milford’s Beyond Books page includes product descriptions that do not explicitly establish lending. Recorded only supported loans. A seed return is optional.
+- MI0230. The printing policy truncates the unit after the black-and-white price. Kept only the explicit color rate. The newspaper project page only credits funding.
+- MI0232. The Library of Things policy states “.50c/day” for late returns. Recorded that fines apply without assigning a dollar amount. The Mitchell Research Center expressly disclaims affiliation.
+- MI0233. The Library of Things sentence explicitly introduces its inventory. Each item retains the source sentence, item label and the shared loan rules. The digital library truncates several descriptions. Only complete service sentences were used. The online resources list repeats products under different subjects, counted once.
+- MI0234. The borrowing page had labels only. The adult and student pages support remote resources and interlibrary borrowing. Kept descriptive names where product names were absent.
+- MI0237. The home delivery announcement is broader than the outreach page. Applied the latter’s eligibility conditions, monthly frequency and 20-item limit. The digital library index confirms online databases but does not name providers.
+- MI0239. The card policy includes Munising Public School District residents in Schoolcraft County. Used that broader eligibility. The current homepage lists Libby for magazines, so omitted the 2017 circulation policy’s Zinio reference. The MeLCat page is a placeholder and the circulation policy documents the service. Omitted ambiguous fractional-cent fees.
