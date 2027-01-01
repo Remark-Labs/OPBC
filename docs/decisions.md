@@ -2664,3 +2664,24 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - IL0075. The nonresident fee is explicitly dated July 1, 2017. Preserved the historical date and marked the current amount unknown.
 - IL0076 and IL0077. [Illinois 211](https://search.211illinois.org/search/2f00d4ce-6e66-5dfb-b94f-73731396ac4a) lists casehalstead.org and [211 for Carmi](https://search.ne211.org/search/2e41b397-aa4a-5b91-9981-8f6c259b0962?entry=topic_card) lists the municipal library page. Both hosts disallowed access.
 - IL0080. The [Illinois directory](https://publiclibraries.com/state/illinois/) and [Find a Library](https://findalibrary.net/illinois/carrollton/carrollton-public-library/) agree on the Carrollton location and phone. The latter reports no website found. Independent name and phone searches returned no library site.
+
+### Shard 6 · Michigan starting at MI0099
+
+- MI0099. The [White Pine Library Cooperative directory](https://archives.wplc.org/membership/lib_SearchAction_library_public.cfm?Lib_libraryName=Elk+Township+Library) lists Elk Township Library, 29 E. Lapeer, Peck, with blank website and catalog fields. [Sanilac Great Start](https://www.sanilacgreatstart.org/resources) matches its phone and town. Searches by name, street, number, township, services and catalog found no current public library site, municipal service page or catalog. An older village planning document is not a library site.
+- MI0100. Elsie describes puzzles and games at libraries generally. Omitted them. Its own blood pressure cuff, digital services, zoo pass and circulation policies are explicit.
+- MI0101. Escanaba excludes OAI-SearchBot from all paths. No content read.
+- MI0102. Evart offers a local history museum and genealogy reader. No admission pass was stated. Kept museum access separate from attraction passes.
+- MI0103. Two separated attempts to resolve www.fairgrove.michlibrary.org for robots.txt failed with DNS name resolution errors. No response from the host, no library content read. Provisional outage for later review.
+- MI0104. Mid-Michigan Library League gives Falmouth Area Library at 219 E. Prosper Road and 231-826-3738 with no website. Michigan public library directory matches the address and phone. Name, township, address, phone, library and catalog searches found directory listings only, no public site or online catalog.
+- MI0105 and MI0108. Retained the complete discount sentences only, without redemption codes. Farmington’s general borrowing limits are supplemented by the individual checkout rows. Ferndale’s named resource rows are attached to its digital access statement.
+- MI0109. The district listing for Fife Lake is excluded by the shared robots checks. No content request.
+- MI0112. Forsyth describes the Gwinn seed collection as seasonal. No current opening date inferred. Its Libby page limits the card-free benefit to the MeL nonfiction collection.
+- MI0113. Fowlerville names Ancestry.com without specifying an edition. The MeL Collection on Libby page did not supply a service sentence. Kindles are reading devices and Litwits are physical kits.
+- MI0115 and MI0117–MI0120. The shared robots review excludes GPTBot from all paths. No content requested. For MI0119 the shorter directory listing Galesburg Memorial Library matches the district library at 188 E. Michigan Avenue in Galesburg.
+- MI0110. Birch Run Township’s Fleschner page lists MeL and Michigan Activity Pass as links only. The library catalog timed out twice at robots.txt. The township page was available, so nothing_found describes that limited review.
+- MI0114. Benzie Shores distinguishes physical borrowing for visitors from digital access for district residents and property owners. Kept the Talking Book Library’s stated regional and disability limits.
+- MI0116. Fraser’s Resources link redirects to the identical Library Services page. Counted it once. The card form starts an application with later verification by email.
+- MI0121. Garden City documents separate discounts for parks and cultural attractions. The seed page had only a heading, so no seed perk was recorded.
+- MI0122. The library links to the general Michigan Activity Pass and hoopla sites and a regional OverDrive catalog. None of those pages names Pere Marquette, so they were logged as read without inferring local participation. The One Library Card page explicitly documents reciprocal use.
+- MI0116. The linked Suburban Library Cooperative directory explicitly names Fraser. Used complete service statements, including imperatives without terminal punctuation. Omitted label-only entries and incomplete descriptions.
+- MI0123. Genesee distinguishes online registration from nonresident card purchases. The free out-of-area option is conditional. Kept the MeLCat exclusion on paid nonresident cards and the in-branch restrictions on Ancestry and Candid. Classroom sets are borrowing privileges, distinct from themed kits.
