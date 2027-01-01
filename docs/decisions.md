@@ -1,5 +1,22 @@
 # Decisions
 
+## 2027-01-01 · First access review
+
+- Same-day DNS checks of Anchor Point confirm the worker's initial observation.
+  Neither counts as a later retry. Use UTC calendar dates and show the earliest
+  next eligible date for each outage in the progress report.
+- The Big Lake page exposed a title only. Keep the visit history and flag the
+  record for a substantive read. Apply the same rule to navigation-only pages.
+  Do not count flagged records as read even when a URL was recorded.
+- Chiniak's community directory explicitly says a website is forthcoming and
+  the Hope Chamber lists only a social profile. After independent searches,
+  retain both no-site records. Credentialed catalogs and social profiles do
+  not establish a publicly readable library website.
+- The state directory explicitly marks the two Berlin associations as having
+  no website. Neither should inherit Berlin-Peck's website. Flag Bethel for
+  a substantive read because both virtual and adult services pages exposed
+  only navigation.
+
 ## 2027-01-01 · Setup
 
 - Keep all 9,249 administrative entities, including the five temporarily closed

@@ -38,3 +38,27 @@ class CoordinatorTests(unittest.TestCase):
             perk["quote"] = "Made up."
             with self.assertRaises(ValueError):
                 check_state(record, folder)
+
+    def test_flagged_read_and_retry_schedule(self):
+        import json
+        from scripts.progress import counts, follow_up
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for name in ("shards", "data/reviews", "perks/AK"):
+                (root / name).mkdir(parents=True)
+            for i in range(1, 7):
+                (root / f"shards/shard-{i}.txt").write_text("AK" if i == 2 else "")
+            (root / "data/libraries.json").write_text('[{"id":"AK0001","state":"AK"}]')
+            source = dict(url="https://library.example/", date_read="2025-02-28")
+            record = dict(status="nothing_found", card={}, pages_read=[source], perks=[])
+            (root / "perks/AK/AK0001.json").write_text(json.dumps(record))
+            self.assertEqual(counts(root)[2][2], 1)
+            review = dict(**source, status="nothing_found", details="Title only", retries=[])
+            path = root / "data/reviews/AK0001.json"
+            path.write_text(json.dumps(review))
+            self.assertEqual(counts(root)[2][2], 0)
+            self.assertEqual(counts(root)[-1], [("AK0001", "nothing_found")])
+            review.update(status="site_unreachable", details="Connection failed")
+            path.write_text(json.dumps(review))
+            self.assertIn("2025-03-01", follow_up(root, "AK0001", "site_unreachable"))

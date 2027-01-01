@@ -6,10 +6,10 @@ The coordinator uses `--write` to refresh this report and the README together.
 
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
-| 1. Final library statuses | 0 | 9,249 | 9,249 missing files and 0 provisional outages. |
-| 2. Site coverage | 0 | 9,249 | 9,249 missing and 0 access or site-discovery reviews open. |
-| 3. Perk evidence | 17 perks checked | 9,249 systems and 188 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
-| 4. Card fields | 0 systems | 9,249 systems | 0 quoted answers. 0 records have all six answers unknown. |
+| 1. Final library statuses | 49 | 9,200 | Missing files: 9,199. Provisional outages: 1. |
+| 2. Site coverage | 41 | 9,208 | 9,199 missing and 9 access reviews open. Outstanding retry days: 2. |
+| 3. Perk evidence | 317 perks checked | 9,199 systems and 188 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
+| 4. Card fields | 50 systems | 9,199 systems | 39 quoted answers. 29 records have all six answers unknown. |
 | 5. State and DC records | 4 | 47 | Files: 4. Topics reviewed: 16/204. Supported benefits: 17. |
 | 6. Accuracy audits | 0 precision, 0 recall | 100 precision, 30 recall | Awaiting a complete sampling frame and independent reviews. |
 | 7. README | 2 fields | 2 fields | Counts and as-of date computed. Both measured figures pending. |
@@ -18,25 +18,34 @@ The coordinator uses `--write` to refresh this report and the README together.
 
 | Shard | Assigned | Files | Read | Missing files |
 | --- | ---: | ---: | ---: | ---: |
-| 1 | 1,548 | 0 | 0 | 1,548 |
-| 2 | 1,536 | 0 | 0 | 1,536 |
+| 1 | 1,548 | 25 | 21 | 1,523 |
+| 2 | 1,536 | 25 | 16 | 1,511 |
 | 3 | 1,536 | 0 | 0 | 1,536 |
 | 4 | 1,549 | 0 | 0 | 1,549 |
 | 5 | 1,537 | 0 | 0 | 1,537 |
 | 6 | 1,543 | 0 | 0 | 1,543 |
-| **All** | 9,249 | 0 | 0 | 9,249 |
+| **All** | 9,249 | 50 | 37 | 9,199 |
 
-`blocked_by_robots` 0 · `done` 0 · `no_website` 0 · `nothing_found` 0 · `site_unreachable` 0
+`blocked_by_robots` 1 · `done` 34 · `no_website` 9 · `nothing_found` 5 · `site_unreachable` 1
 
 ## Evidence checks
 
 The offline validator runs before counting. It checks source URLs, dates and perk quotes
 against saved text with whitespace normalized. A text match cannot establish that a claim
 is true. [Independent audits](ACCURACY.md) test meaning and missed benefits separately.
-A read requires a recorded content page. A missing website, blocked visit or outage
+A read requires a content page. Flagged title-only or navigation-only visits stay unread.
+A missing website, blocked visit or outage
 requires individual site review. Outages also remain provisional for condition 1 until
 two later, distinct UTC retry days are documented.
 
 ## Coordinator follow-up
 
-No access exceptions recorded yet.
+- AK0001 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/AK0001.json))
+- AK0007 — `nothing_found` — substantive read pending ([review](../data/reviews/AK0007.json))
+- AK0008 — `no_website`
+- AK0014 — `no_website`
+- AK0021 — `no_website`
+- AK0025 — `no_website`
+- AK0046 — `no_website`
+- CT0010 — `nothing_found` — substantive read pending ([review](../data/reviews/CT0010.json))
+- CT0022 — `blocked_by_robots`

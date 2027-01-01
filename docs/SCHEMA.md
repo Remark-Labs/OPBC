@@ -113,3 +113,9 @@ Never count a rate limit, challenge or robots denial as an outage. If recovered,
 replace the provisional record with the actual review and remove the exception
 file in the same PR. Git history preserves prior attempts. Blocked sites remain
 open for review without circumventing restrictions.
+
+A coordinator review with status `nothing_found` and an empty `retries` list
+flags a title-only, navigation-only or otherwise incomplete read. Reference the
+page in `url` and describe the gap in `details`. It remains outside read counts
+and condition 2 until a substantive review replaces the flag. Keep the original
+worker file so another worker does not accidentally duplicate the investigation.
