@@ -1,5 +1,26 @@
 # Decisions
 
+## 2027-01-01 · Idaho statewide and regional programs
+
+- [Youth Explorer Passes](https://libraries.idaho.gov/summer-learning/youth-explorer-passes/)
+  are a youth reading incentive. The program specifies a single vehicle
+  for one day with a child present. Library ordering was closed at review.
+  No current stock or general circulation claim. Exclude the separate
+  visitor-center backpacks and paid park passport.
+- [IDEA](https://libraries.idaho.gov/idea/) also serves Idahoans outside
+  a public library service area. Read the [participation rules](https://libraries.idaho.gov/idea/public-library-participation/)
+  separately for visitor holds, loan terms and title exclusions. No
+  assumption that every library participates or that every title travels.
+- The LiLI portal returned HTTP 403 for robots. Stopped there. The
+  [commission's database page](https://libraries.idaho.gov/lili/lili-databases/)
+  documents statewide eligibility. Local policy excerpts establish
+  specific borrowing agreements, including a cross-border Teton card.
+  Keep the free Idaho-side offer and home-library exclusions explicit.
+  No inference of identical fees in the other direction.
+- Used the saved directories and policy text for regional services.
+  ShareIdaho describes library infrastructure. It does not establish a
+  statewide reciprocal patron card.
+
 ## 2027-01-01 · South Carolina, McCormick through Georgetown
 
 - Reviewed SC0028 through SC0020 in descending order. The previous

@@ -6,11 +6,11 @@ The coordinator uses `--write` to refresh this report and the README together.
 
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
-| 1. Final library statuses | 936 | 8,313 | Missing files: 8,278. Provisional outages: 35. |
-| 2. Site coverage | 810 | 8,439 | 8,278 missing and 161 access reviews open. Outstanding retry days: 70. |
-| 3. Perk evidence | 14,516 perks checked | 8,278 systems and 140 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
-| 4. Card fields | 971 systems | 8,278 systems | 1,484 quoted answers, 1,484 checked against archived text. 386 records have all six answers unknown. |
-| 5. State and DC records | 16 | 35 | Files: 16. Topics reviewed: 64/204. Supported benefits: 238. |
+| 1. Final library statuses | 961 | 8,288 | Missing files: 8,253. Provisional outages: 35. |
+| 2. Site coverage | 824 | 8,425 | 8,253 missing and 172 access reviews open. Outstanding retry days: 70. |
+| 3. Perk evidence | 14,801 perks checked | 8,253 systems and 136 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
+| 4. Card fields | 996 systems | 8,253 systems | 1,508 quoted answers, 1,508 checked against archived text. 400 records have all six answers unknown. |
+| 5. State and DC records | 17 | 34 | Files: 17. Topics reviewed: 68/204. Supported benefits: 254. |
 | 6. Accuracy audits | 0 precision, 0 recall | 100 precision, 30 recall | Awaiting a complete sampling frame and independent reviews. |
 | 7. README | 2 fields | 2 fields | Counts and as-of date computed. Both measured figures pending. |
 
@@ -22,11 +22,11 @@ The coordinator uses `--write` to refresh this report and the README together.
 | 2 | 1,536 | 175 | 148 | 1,361 |
 | 3 | 1,536 | 176 | 130 | 1,360 |
 | 4 | 1,549 | 142 | 118 | 1,407 |
-| 5 | 1,537 | 175 | 129 | 1,362 |
+| 5 | 1,537 | 200 | 143 | 1,337 |
 | 6 | 1,543 | 153 | 123 | 1,390 |
-| **All** | 9,249 | 971 | 790 | 8,278 |
+| **All** | 9,249 | 996 | 804 | 8,253 |
 
-`blocked_by_robots` 42 · `done` 870 · `no_website` 15 · `nothing_found` 32 · `site_unreachable` 12
+`blocked_by_robots` 53 · `done` 884 · `no_website` 15 · `nothing_found` 32 · `site_unreachable` 12
 
 ## Evidence checks
 
@@ -63,6 +63,7 @@ two later, distinct UTC retry days are documented.
 - AR0039 — `blocked_by_robots`
 - AR0043 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/AR0043.json))
 - AR0044 — `blocked_by_robots`
+- AR0049 — `blocked_by_robots`
 - AR0081 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/AR0081.json))
 - AZ0027 — `nothing_found` — substantive read pending ([review](../data/reviews/AZ0027.json))
 - AZ0086 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/AZ0086.json))
@@ -114,13 +115,16 @@ two later, distinct UTC retry days are documented.
 - GA0005 — `blocked_by_robots`
 - GA0006 — `blocked_by_robots`
 - GA0012 — `blocked_by_robots`
+- GA0013 — `blocked_by_robots`
 - GA0014 — `blocked_by_robots`
 - GA0015 — `blocked_by_robots`
 - GA0016 — `blocked_by_robots`
+- GA0018 — `blocked_by_robots`
 - GA0019 — `blocked_by_robots`
 - GA0020 — `blocked_by_robots`
 - GA0021 — `blocked_by_robots`
 - GA0023 — `blocked_by_robots`
+- GA0024 — `blocked_by_robots`
 - GA0027 — `blocked_by_robots`
 - GA0029 — `blocked_by_robots`
 - GA0030 — `blocked_by_robots`
@@ -133,6 +137,7 @@ two later, distinct UTC retry days are documented.
 - GA0046 — `blocked_by_robots`
 - GA0048 — `blocked_by_robots`
 - GA0049 — `blocked_by_robots`
+- GA0050 — `blocked_by_robots`
 - GA0052 — `blocked_by_robots`
 - GA0053 — `blocked_by_robots`
 - GA0054 — `blocked_by_robots`
@@ -145,6 +150,12 @@ two later, distinct UTC retry days are documented.
 - ID0061 — `blocked_by_robots`
 - ID0064 — `no_website`
 - ID0073 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/ID0073.json))
+- ID0098 — `blocked_by_robots`
+- IN0001 — `blocked_by_robots`
+- IN0005 — `blocked_by_robots`
+- IN0015 — `blocked_by_robots`
+- IN0033 — `blocked_by_robots`
+- IN0046 — `blocked_by_robots`
 - KY0008 — `done` — local site blocked by robots ([review](../data/reviews/KY0008.json))
 - KY0010 — `done` — local site blocked by robots ([review](../data/reviews/KY0010.json))
 - KY0015 — `done` — substantive read pending ([review](../data/reviews/KY0015.json))
