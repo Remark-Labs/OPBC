@@ -2041,6 +2041,34 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-01 · Worker 5 · Batch 19
+
+- MA0056 uses the pass page for same-day access and advance booking. Counted repeated equipment only once, including the two descriptions of an external optical drive.
+- MA0070 applied the specific 48-hour no-renewal rule to admission passes. The general Dalton renewal policy covers ordinary loans.
+- MA0058 omitted the expired August 2026 Mount offer. The useful links list alone did not establish Libby or Audible access.
+- MA0071 used the database directory access key and each resource description together. Consolidated duplicate search interfaces and excluded virtual tours and Boston eCard links.
+- MA0073 excludes in-house fax and notary services because the FAQ says they are unavailable. Scanning is available. Reviewed the linked museum pass hostname separately.
+- MA0076 distinguishes the free Dighton-only card from the $55 SAILS option. The source does not give a billing period. Omitted unavailable outgoing fax service.
+- MA0074 followed the card and loan pages for the parent signature rule at age 12. The children’s policy separately lists proof requirements below 12. Excluded discontinued Freegal and the unavailable Magic Wings pass. Printing amounts are suggested donations in the Internet policy.
+- MA0072 card details are in a linked policy document. Left eligibility unknown. Applied the Library of Things branch markers individually and kept only the web page text.
+- MA0075 retained only the archive access sentences, excluding the premium redemption instructions. No registration or card fee could be established.
+- MA0077 identifies Whitinsville as the museum pass provider for Douglas residents. The local history archive page says processing is underway, so omitted unconfirmed holdings.
+- MA0078 excluded incomplete catalog previews. Used full sentences from the equipment and research pages, with service names from adjacent labels.
+- MA0098 did not infer no_website from a missing directory link. The Florida Free Library domain returned HTML for robots.txt and the town listings did not identify another library services site. Deferred.
+- MA0091 omitted the Pioneer Valley Symphony benefit explicitly limited to October 2025 through May 2026. Retained the zoo’s stated seasonal closure and parking charges.
+- MA0079 retained the directory service sentence and individual database labels. The location icons were absent in text, so item-specific remote access remains unknown unless spelled out. The replacement fee amount is unstated.
+- MA0092 uses the specific three-week Kindle and mobile hotspot loan rule over the general one-week device rule. Kept the introductory directory access sentence alongside named resources. Omitted the legacy RB Digital listing.
+- MA0080 uses the dedicated hotspot agreement for age 18 and no advance reservations. The general equipment age is 17. Museum page had no service description. Printing rate wording is ambiguous.
+- MA0106 municipal library page has no benefit statements or linked service pages. Recorded nothing_found for this review only.
+- MA0082 deferred after certificate failures and HTTP 403 at the municipal library page. No content requested after denial.
+- MA0093 used the circulation policy for format-specific limits and the hotspot policy for household restrictions. Did not infer specific deals from the museum discount navigation link.
+- MA0103 uses the dedicated pass page for Friends membership requirements. It distinguishes Friends passes from those available with a library card in good standing, while the general loan table lists Friends only.
+- MA0081 cites the current municipal library pages after the directory path returned 404. The JFK discount requires showing a card. The other named passes are listed at circulation.
+- MA0104 omits the arts offer with a promotional code and retains only the service sentences for legal forms and test preparation. Card pickup requires ID. An application link alone does not establish online issuance.
+- MA0094 distinguishes the under-16 application signature rule from possible co-signing at pickup for online applicants under 18. No admission rates assumed for named passes.
+- MA0085 excludes links explicitly identified as external government resources and unconfirmed museum venues. The borrowing table documents device loans and renewal exceptions.
+- MA0105 pairs the online subscription statement with subject headings and individual listings. Text extraction does not preserve the access icons, so individual restrictions remain unknown. Roku channels are documented only through the loaned device.
+
 ## 2027-01-01 · Worker 5 · Batch 18
 
 - MA0040 online registration is paused. Excluded the expired 2026 seasonal offer and kept only the ferry discount sentence without redemption instructions.

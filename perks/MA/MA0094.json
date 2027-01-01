@@ -1,0 +1,537 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Photo ID and proof of address required. A parent or legal guardian signs for applicants under 16.",
+      "quote": "Anyone can apply for a library card. People under 16 must have the application signed by a parent or legal guardian. You must bring with you a valid form of identification, a photo I.D. and proof of address.",
+      "url": "https://millicentlibrary.org/library-card-policy",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Anyone can apply with photo ID and proof of address.",
+      "quote": "Anyone can apply for a library card. People under 16 must have the application signed by a parent or legal guardian. You must bring with you a valid form of identification, a photo I.D. and proof of address.",
+      "url": "https://millicentlibrary.org/library-card-policy",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Temporary online registration takes effect immediately. Pick up within three weeks with ID. Under 18 may need a guardian co-signature.",
+      "quote": "Register now for a temporary library card.\nOnline registrations become active immediately.\nYou can place up to 5 holds\nGet into the online magazines & newspapers\nCheckout and download Overdrive books & music\n*You have 3 weeks to come to the library with identification to pick up your card. *If you are under 18, you may need to have a parent or legal guardian co- sign your registration when you pick up your physical card. *If you live outside of MA, you may be assessed a fee for a library card. Please contact your hometown library for further information on specific registration policies.",
+      "url": "https://millicentlibrary.org/library-card-policy",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Temporary card holds",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Place up to five holds.",
+      "quote": "Register now for a temporary library card.\nOnline registrations become active immediately.\nYou can place up to 5 holds",
+      "url": "https://millicentlibrary.org/library-card-policy",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Temporary card periodicals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access online newspapers and magazines.",
+      "quote": "Register now for a temporary library card.\nOnline registrations become active immediately.\nYou can place up to 5 holds\nGet into the online magazines & newspapers",
+      "url": "https://millicentlibrary.org/library-card-policy",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "OverDrive music",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Download music.",
+      "quote": "Register now for a temporary library card.\nOnline registrations become active immediately.\nYou can place up to 5 holds\nGet into the online magazines & newspapers\nCheckout and download Overdrive books & music",
+      "url": "https://millicentlibrary.org/library-card-policy",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Hotspots",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "One-week loan.",
+      "quote": "Hotspots: circulate for 1 week.",
+      "url": "https://millicentlibrary.org/library-card-policy",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Nintendo Switch games",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Two weeks with two automatic renewals unless on hold.",
+      "quote": "and more! Check the library for more information. We also offer:\nNintendo Switch Games",
+      "url": "https://millicentlibrary.org/library-things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Switch Games: circulate for 2 weeks. Automatically renews twice if no hold on item.",
+          "url": "https://millicentlibrary.org/library-card-policy",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Books",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Two weeks with two automatic renewals unless on hold.",
+      "quote": "Books: circulate for 2 weeks. Automatically renews twice if no hold on item.",
+      "url": "https://millicentlibrary.org/library-card-policy",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Audiobooks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Two weeks with one automatic renewal unless on hold.",
+      "quote": "Audiobooks: circulate for 2 weeks. Automatically renews once if no hold on item.",
+      "url": "https://millicentlibrary.org/library-card-policy",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "CDs",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Two weeks with two automatic renewals unless on hold.",
+      "quote": "CDs: circulate for 2 weeks. Automatically renews twice if no hold on item.",
+      "url": "https://millicentlibrary.org/library-card-policy",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "DVDs",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "One week for DVDs and two for TV series. Three automatic renewals unless on hold.",
+      "quote": "DVDs: circulate for 1 week with the exception of TV series, which circulate for 2 weeks. Automatically renews three times if no hold on item.",
+      "url": "https://millicentlibrary.org/library-card-policy",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Magazines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Two weeks with two automatic renewals unless on hold.",
+      "quote": "Magazines: circulate for 2 weeks. Automatically renews twice if no hold on item.",
+      "url": "https://millicentlibrary.org/library-card-policy",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Puzzles",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Two weeks with two automatic renewals unless on hold.",
+      "quote": "Board Games/Puzzles: circulate for 2 weeks. Automatically renews twice if no hold on item.",
+      "url": "https://millicentlibrary.org/library-card-policy",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Apples to Apples",
+      "limits": "Two weeks with two automatic renewals unless on hold.",
+      "restrictions": "unknown",
+      "details": "Board game or deck available for checkout.",
+      "quote": "In addition to the listings above, we offer a variety of board games to check out, including:\nApples to Apples",
+      "url": "https://millicentlibrary.org/library-things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Board Games/Puzzles: circulate for 2 weeks. Automatically renews twice if no hold on item.",
+          "url": "https://millicentlibrary.org/library-card-policy",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Classic Chess (6)",
+      "limits": "Two weeks with two automatic renewals unless on hold.",
+      "restrictions": "unknown",
+      "details": "Board game or deck available for checkout.",
+      "quote": "In addition to the listings above, we offer a variety of board games to check out, including:\nApples to Apples\nClassic Chess (6)",
+      "url": "https://millicentlibrary.org/library-things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Board Games/Puzzles: circulate for 2 weeks. Automatically renews twice if no hold on item.",
+          "url": "https://millicentlibrary.org/library-card-policy",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Checkers",
+      "limits": "Two weeks with two automatic renewals unless on hold.",
+      "restrictions": "unknown",
+      "details": "Board game or deck available for checkout.",
+      "quote": "In addition to the listings above, we offer a variety of board games to check out, including:\nApples to Apples\nClassic Chess (6)\nCheckers",
+      "url": "https://millicentlibrary.org/library-things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Board Games/Puzzles: circulate for 2 weeks. Automatically renews twice if no hold on item.",
+          "url": "https://millicentlibrary.org/library-card-policy",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Dixit",
+      "limits": "Two weeks with two automatic renewals unless on hold.",
+      "restrictions": "unknown",
+      "details": "Board game or deck available for checkout.",
+      "quote": "In addition to the listings above, we offer a variety of board games to check out, including:\nApples to Apples\nClassic Chess (6)\nCheckers\nDixit",
+      "url": "https://millicentlibrary.org/library-things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Board Games/Puzzles: circulate for 2 weeks. Automatically renews twice if no hold on item.",
+          "url": "https://millicentlibrary.org/library-card-policy",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Mysterium",
+      "limits": "Two weeks with two automatic renewals unless on hold.",
+      "restrictions": "unknown",
+      "details": "Board game or deck available for checkout.",
+      "quote": "In addition to the listings above, we offer a variety of board games to check out, including:\nApples to Apples\nClassic Chess (6)\nCheckers\nDixit\nMysterium",
+      "url": "https://millicentlibrary.org/library-things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Board Games/Puzzles: circulate for 2 weeks. Automatically renews twice if no hold on item.",
+          "url": "https://millicentlibrary.org/library-card-policy",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Settlers of Catan",
+      "limits": "Two weeks with two automatic renewals unless on hold.",
+      "restrictions": "unknown",
+      "details": "Board game or deck available for checkout.",
+      "quote": "In addition to the listings above, we offer a variety of board games to check out, including:\nApples to Apples\nClassic Chess (6)\nCheckers\nDixit\nMysterium\nSettlers of Catan",
+      "url": "https://millicentlibrary.org/library-things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Board Games/Puzzles: circulate for 2 weeks. Automatically renews twice if no hold on item.",
+          "url": "https://millicentlibrary.org/library-card-policy",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Trekking the National Parks",
+      "limits": "Two weeks with two automatic renewals unless on hold.",
+      "restrictions": "unknown",
+      "details": "Board game or deck available for checkout.",
+      "quote": "In addition to the listings above, we offer a variety of board games to check out, including:\nApples to Apples\nClassic Chess (6)\nCheckers\nDixit\nMysterium\nSettlers of Catan\nTrekking the National Parks",
+      "url": "https://millicentlibrary.org/library-things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Board Games/Puzzles: circulate for 2 weeks. Automatically renews twice if no hold on item.",
+          "url": "https://millicentlibrary.org/library-card-policy",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Unstable Unicorns",
+      "limits": "Two weeks with two automatic renewals unless on hold.",
+      "restrictions": "unknown",
+      "details": "Board game or deck available for checkout.",
+      "quote": "In addition to the listings above, we offer a variety of board games to check out, including:\nApples to Apples\nClassic Chess (6)\nCheckers\nDixit\nMysterium\nSettlers of Catan\nTrekking the National Parks\nUnstable Unicorns",
+      "url": "https://millicentlibrary.org/library-things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Board Games/Puzzles: circulate for 2 weeks. Automatically renews twice if no hold on item.",
+          "url": "https://millicentlibrary.org/library-card-policy",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Holographic Tarot Deck",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Board game or deck available for checkout.",
+      "quote": "In addition to the listings above, we offer a variety of board games to check out, including:\nApples to Apples\nClassic Chess (6)\nCheckers\nDixit\nMysterium\nSettlers of Catan\nTrekking the National Parks\nUnstable Unicorns\nCard Decks:\nHolographic Tarot Deck",
+      "url": "https://millicentlibrary.org/library-things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Board Games/Puzzles: circulate for 2 weeks. Automatically renews twice if no hold on item.",
+          "url": "https://millicentlibrary.org/library-card-policy",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Literary Witches Oracle Deck",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Board game or deck available for checkout.",
+      "quote": "In addition to the listings above, we offer a variety of board games to check out, including:\nApples to Apples\nClassic Chess (6)\nCheckers\nDixit\nMysterium\nSettlers of Catan\nTrekking the National Parks\nUnstable Unicorns\nCard Decks:\nHolographic Tarot Deck\nLiterary Witches Oracle Deck",
+      "url": "https://millicentlibrary.org/library-things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Board Games/Puzzles: circulate for 2 weeks. Automatically renews twice if no hold on item.",
+          "url": "https://millicentlibrary.org/library-card-policy",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Exploring Biodiversity",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Science kit in the Library of Things.",
+      "quote": "and more! Check the library for more information. We also offer:\nNintendo Switch Games\nScience Kits:\nExploring Biodiversity",
+      "url": "https://millicentlibrary.org/library-things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Measuring Light in the Night",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Science kit in the Library of Things.",
+      "quote": "and more! Check the library for more information. We also offer:\nNintendo Switch Games\nScience Kits:\nExploring Biodiversity\nMeasuring Light in the Night",
+      "url": "https://millicentlibrary.org/library-things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Observing Pollination",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Science kit in the Library of Things.",
+      "quote": "and more! Check the library for more information. We also offer:\nNintendo Switch Games\nScience Kits:\nExploring Biodiversity\nMeasuring Light in the Night\nObserving Pollination",
+      "url": "https://millicentlibrary.org/library-things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "America’s Historical Newspapers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search newspapers from all 50 states for genealogy and research.",
+      "quote": "America’s Historical Newspapers (1690–1922)\nExplore historical newspapers across all 50 states for genealogy and research.",
+      "url": "https://millicentlibrary.org/library-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Stream films and documentaries with a library card.",
+      "quote": "Kanopy\nStream films, documentaries, and international cinema with your library card.",
+      "url": "https://millicentlibrary.org/library-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow ebooks and audiobooks.",
+      "quote": "Libby, by OverDrive\nBorrow ebooks, audiobooks and magazines for mobile devices and Kindle (U.S.).",
+      "url": "https://millicentlibrary.org/library-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow magazines.",
+      "quote": "Libby, by OverDrive\nBorrow ebooks, audiobooks and magazines for mobile devices and Kindle (U.S.).",
+      "url": "https://millicentlibrary.org/library-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Fairhaven annual reports",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find digitized town reports and recent Select Board copies.",
+      "quote": "Fairhaven Annual Reports\nTown annual reports (1847–2010 bulk) digitized on the Internet Archive. Annual reports 2011–present are on the Fairhaven Select Board site.",
+      "url": "https://millicentlibrary.org/library-databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Hoopla",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access ebooks, audiobooks, comics and manga without holds.",
+      "quote": "Hoopla offers audiobooks, eBooks, comics and manga, music, movies, TV, and more with BingePass, all available 24/7 with no holds and no waiting.",
+      "url": "https://millicentlibrary.org/downloadables",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Stream music, movies and TV without holds.",
+      "quote": "Hoopla offers audiobooks, eBooks, comics and manga, music, movies, TV, and more with BingePass, all available 24/7 with no holds and no waiting.",
+      "url": "https://millicentlibrary.org/downloadables",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "TumbleBooks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Unlimited free access to talking picture books from home.",
+      "quote": "TumbleBooks - TumbleBooks is unlimited and FREE for you to use from home! There are over 1200 animated, talking picture books. The site also features multiple languages including Spanish and French books, read-along chapter books, non-fiction books, quizzes, and exciting games and puzzles!",
+      "url": "https://millicentlibrary.org/downloadables",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Old-Time Fairhaven",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find the indexed three-volume town history.",
+      "quote": "\"Old-Time Fairhaven: Erstwhile Eastern New Bedford,\" [Old-Time Fairhaven Volume I], 1947\nThe first of Charles A. Harris's three volume series on the history of Fairhaven. A full-text indexed PDF of the three volume set can be found at the Dartmouth Historical and Arts Society, here. Thanks to Max Isaksen for his work to transcribe and index these books.",
+      "url": "https://millicentlibrary.org/archives-digital-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Mark Twain and Fairhaven",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore historical booklets on Twain’s local connections.",
+      "quote": "Mark Twain and Fairhaven [Revised edition, 1976]\nRead about Mark Twain's connection to Fairhaven in these historical booklets by historian and former library Trustee Earl J. Dias.",
+      "url": "https://millicentlibrary.org/archives-digital-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Battleship Cove",
+      "limits": "Three days. One pass at a time.",
+      "restrictions": "Cardholder must attend checkout with card.",
+      "details": "Return to Millicent Library.",
+      "quote": "The Millicent Library, subscribes to a number of museum and park passes. See individual passes for more information. Please call the individual Museum/Venue for hours, directions and current copays.\nMuseum Pass Rules:\n• One pass per person at a time.\n• Each cardholder must be present and have their card with them.\n• Battleship Cove, Buttonwood Park Zoo, Massachusetts State Parks, USS Constitution Museum and Whaling Museum passes circulate for 3 days and must be returned to the Millicent Library.",
+      "url": "https://millicentlibrary.org/museum-passes",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Buttonwood Park Zoo",
+      "limits": "Three days. One pass at a time.",
+      "restrictions": "Cardholder must attend checkout with card.",
+      "details": "Return to Millicent Library.",
+      "quote": "The Millicent Library, subscribes to a number of museum and park passes. See individual passes for more information. Please call the individual Museum/Venue for hours, directions and current copays.\nMuseum Pass Rules:\n• One pass per person at a time.\n• Each cardholder must be present and have their card with them.\n• Battleship Cove, Buttonwood Park Zoo, Massachusetts State Parks, USS Constitution Museum and Whaling Museum passes circulate for 3 days and must be returned to the Millicent Library.",
+      "url": "https://millicentlibrary.org/museum-passes",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "park_passes",
+      "name": "Massachusetts State Parks",
+      "limits": "Three days. One pass at a time.",
+      "restrictions": "Cardholder must attend checkout with card.",
+      "details": "Return to Millicent Library.",
+      "quote": "The Millicent Library, subscribes to a number of museum and park passes. See individual passes for more information. Please call the individual Museum/Venue for hours, directions and current copays.\nMuseum Pass Rules:\n• One pass per person at a time.\n• Each cardholder must be present and have their card with them.\n• Battleship Cove, Buttonwood Park Zoo, Massachusetts State Parks, USS Constitution Museum and Whaling Museum passes circulate for 3 days and must be returned to the Millicent Library.",
+      "url": "https://millicentlibrary.org/museum-passes",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "USS Constitution Museum",
+      "limits": "Three days. One pass at a time.",
+      "restrictions": "Cardholder must attend checkout with card.",
+      "details": "Return to Millicent Library.",
+      "quote": "The Millicent Library, subscribes to a number of museum and park passes. See individual passes for more information. Please call the individual Museum/Venue for hours, directions and current copays.\nMuseum Pass Rules:\n• One pass per person at a time.\n• Each cardholder must be present and have their card with them.\n• Battleship Cove, Buttonwood Park Zoo, Massachusetts State Parks, USS Constitution Museum and Whaling Museum passes circulate for 3 days and must be returned to the Millicent Library.",
+      "url": "https://millicentlibrary.org/museum-passes",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Whaling Museum",
+      "limits": "Three days. One pass at a time.",
+      "restrictions": "Cardholder must attend checkout with card.",
+      "details": "Return to Millicent Library.",
+      "quote": "The Millicent Library, subscribes to a number of museum and park passes. See individual passes for more information. Please call the individual Museum/Venue for hours, directions and current copays.\nMuseum Pass Rules:\n• One pass per person at a time.\n• Each cardholder must be present and have their card with them.\n• Battleship Cove, Buttonwood Park Zoo, Massachusetts State Parks, USS Constitution Museum and Whaling Museum passes circulate for 3 days and must be returned to the Millicent Library.",
+      "url": "https://millicentlibrary.org/museum-passes",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://millicentlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://millicentlibrary.org/library-card-policy",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://millicentlibrary.org/library-things",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://millicentlibrary.org/library-databases",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://millicentlibrary.org/downloadables",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://millicentlibrary.org/about-library",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://millicentlibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://millicentlibrary.org/archives-digital-resources",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
