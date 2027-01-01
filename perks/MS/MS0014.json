@@ -1,0 +1,769 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free for those living or working in Hancock County and adjacent communities.",
+      "quote": "Library accounts are free for anyone who lives or works in Hancock County and adjacent communities.",
+      "url": "https://hcls.info/borrowing-basics",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Out-of-area applicants can pay for digital-only or full collection access.",
+      "quote": "Out-of-area applicants may pay $15 per year for digital-only accounts or $25 per year for access to all library collections.",
+      "url": "https://hcls.info/borrowing-basics",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": {
+      "details": "$15 annually for digital-only or $25 for all collections.",
+      "quote": "Out-of-area applicants may pay $15 per year for digital-only accounts or $25 per year for access to all library collections.",
+      "url": "https://hcls.info/borrowing-basics",
+      "date_read": "2027-01-01"
+    },
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Pearl River, Stone and Harrison residents with active home accounts qualify. Show the home card for a fee waiver.",
+      "quote": "Residents of Pearl River, Stone, and Harrison counties are eligible for an account with regular borrowing privileges if they have an active library card account with their home library system. Non-residents must show their home system library card to waive the non-resident access fee.",
+      "url": "https://hcls.info/borrowing-basics",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": {
+      "details": "Temporary 30-day digital card. Email photo ID showing mailing address to retain access.",
+      "quote": "** When completing an application online, you will be emailed a temporary 30-day digital card. To retain this digital-only account you must email your photo ID displaying your mailing address to digital@hancockcls.org.",
+      "url": "https://hcls.info/borrowing-basics",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Automatic renewals",
+      "limits": "Up to two additional 14-day periods.",
+      "restrictions": "Specialty items have separate rules.",
+      "details": "Automatic renewal on most materials unless reserved.",
+      "quote": "Most materials will be automatically renewed for an additional 14-day period, up to two times, unless another customer has the item reserved.",
+      "url": "https://hcls.info/borrowing-basics",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Specialty items like interlibrary loans, Library of Things, and equipment may not be renewed.",
+          "url": "https://hcls.info/borrowing-basics",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Photo ID checkout",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "A: If you forget your card, you may use your photo ID to check out materials with your account.",
+      "quote": "A: If you forget your card, you may use your photo ID to check out materials with your account.",
+      "url": "https://hcls.info/borrowing-basics",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Replacement cards",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "If you have lost your card, you will be issued a new library card free of charge.",
+      "quote": "If you have lost your card, you will be issued a new library card free of charge.",
+      "url": "https://hcls.info/borrowing-basics",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Cross-branch borrowing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "A: You may use your library card at any of the five branches of the Hancock County Library System.",
+      "quote": "A: You may use your library card at any of the five branches of the Hancock County Library System.",
+      "url": "https://hcls.info/borrowing-basics",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Card renewal",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "You can renew your expired library card in person, on the phone, or by logging in to your account.",
+      "quote": "You can renew your expired library card in person, on the phone, or by logging in to your account.",
+      "url": "https://hcls.info/borrowing-basics",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Regular library cards expire after three years, and you will be asked to update your address and other contact information to renew your borrowing privileges.",
+          "url": "https://hcls.info/borrowing-basics",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Digital-only and guest cards expire after one year.",
+          "url": "https://hcls.info/borrowing-basics",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Borrowing limits",
+      "limits": "Regular loan period of 14 days.",
+      "restrictions": "unknown",
+      "details": "25 books, five DVDs and five audiobooks.",
+      "quote": "All patrons may check out twenty-five (25) books plus five (5) DVDs and five (5) audiobooks (CDs or Tonies).",
+      "url": "https://hcls.info/borrowing-basics",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "A: Our regular checkout period is fourteen (14) days.",
+          "url": "https://hcls.info/borrowing-basics",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Online catalog",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "You can search for items, place items on reserve, renew items, pay fines, and review your library account.",
+      "quote": "You can search for items, place items on reserve, renew items, pay fines, and review your library account.",
+      "url": "https://hcls.info/borrowing-basics",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Due date notices",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "You can choose to receive notices of your item’s due date via email or text message by providing us with your contact information upon registration or updating your account preferences online.",
+      "quote": "You can choose to receive notices of your item’s due date via email or text message by providing us with your contact information upon registration or updating your account preferences online.",
+      "url": "https://hcls.info/borrowing-basics",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free borrowing",
+      "limits": "unknown",
+      "restrictions": "Specialty items such as interlibrary loans and Library of Things can incur late fines, excluding children’s items.",
+      "details": "No late fines on most materials.",
+      "quote": "A: Hancock County Library System does not charge late fines for most materials.",
+      "url": "https://hcls.info/borrowing-basics",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Specialty items, including interlibrary loans and Library of Things items are charged a late fine (excluding items for children).",
+          "url": "https://hcls.info/borrowing-basics",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds",
+      "limits": "Collect within three working days.",
+      "restrictions": "unknown",
+      "details": "Reserve checked-out items.",
+      "quote": "A: You may reserve items that are currently checked out by requesting them in the library’s online catalog or by calling.",
+      "url": "https://hcls.info/borrowing-basics",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "We will notify you by phone when the item is available.",
+          "url": "https://hcls.info/borrowing-basics",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "You will have three (3) working days to pick up the item.",
+          "url": "https://hcls.info/borrowing-basics",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Cross-branch returns",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "A: You can return items to any branch of the Hancock County Library System.",
+      "quote": "A: You can return items to any branch of the Hancock County Library System.",
+      "url": "https://hcls.info/borrowing-basics",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Book drops",
+      "limits": "unknown",
+      "restrictions": "No Library of Things returns.",
+      "details": "After-hours returns.",
+      "quote": "After hours, you can use the outside book return receptacles.",
+      "url": "https://hcls.info/borrowing-basics",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Do not return Library of Things items to the book drops, as this could damage items and will result in a fine.",
+          "url": "https://hcls.info/borrowing-basics",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary Loan",
+      "limits": "Four days for pickup. No renewals.",
+      "restrictions": "A lost item incurs a $50 charge. Children’s items are excluded from specialty late fines.",
+      "details": "Request materials unavailable locally. Applicable late fines are $1 per day up to $5 per item.",
+      "quote": "Patrons may request an interlibrary loan for items not in the HCLS catalog by visiting the service desk.",
+      "url": "https://hcls.info/borrowing-basics",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "When your item is ready for pick-up, you will be notified and have no more than four (4) days to pick the item up—after this window the item will be returned to the lending library.",
+          "url": "https://hcls.info/borrowing-basics",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Because of the nature of interlibrary lending, the due date is absolute, and HCLS staff cannot renew or extend the loan.",
+          "url": "https://hcls.info/borrowing-basics",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Failure to return an ILL item will result in a $50.00 lost item fine.",
+          "url": "https://hcls.info/borrowing-basics",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "For interlibrary loan materials, a late fine of one dollar ($1) per day will be assessed up to a maximum of five dollars ($5) per item.",
+          "url": "https://hcls.info/borrowing-basics",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Patrons who return specialty items within three (3) days of being overdue may have these fines waived.",
+          "url": "https://hcls.info/borrowing-basics",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Specialty items, including interlibrary loans and Library of Things items are charged a late fine (excluding items for children).",
+          "url": "https://hcls.info/borrowing-basics",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Library of Things",
+      "limits": "Seven days. Applicable late fees of $5 per day up to $20.",
+      "restrictions": "Active card in good standing. Some items require six months of membership, photo ID and a signed agreement. Children’s items are excluded from specialty late fines.",
+      "details": "Games, electronics, home repair, learning, craft and kitchen equipment.",
+      "quote": "Collection items include such resources as games, electronic equipment, home repair tools, learning tools and equipment, arts and crafts equipment, kitchen tools, and more.",
+      "url": "https://hcls.info/libraryofthings",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To check out a Thing, you need to have an active Hancock County Library System card in good standing.",
+          "url": "https://hcls.info/libraryofthings",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Some Things require a library card account for at least 6 months and for cardholders to present photo ID and sign a Library of Things Agreement.",
+          "url": "https://hcls.info/libraryofthings",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Library of Things items are available for seven days and may be automatically renewed once if not reserved by another patron, unless otherwise specified.",
+          "url": "https://hcls.info/libraryofthings",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "A late fine of $5.00 per day up to a maximum of $20.00 will be charged to the borrower’s account if not returned when due.",
+          "url": "https://hcls.info/libraryofthings",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Specialty items like interlibrary loans, Library of Things, and equipment may not be renewed.",
+          "url": "https://hcls.info/borrowing-basics",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Patrons who return specialty items within three (3) days of being overdue may have these fines waived.",
+          "url": "https://hcls.info/borrowing-basics",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Do not return Library of Things items to the book drops, as this could damage items and will result in a fine.",
+          "url": "https://hcls.info/borrowing-basics",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Specialty items, including interlibrary loans and Library of Things items are charged a late fine (excluding items for children).",
+          "url": "https://hcls.info/borrowing-basics",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "details": "Ebooks and audiobooks.",
+      "quote": "Discover ebooks, audiobooks comics, magazines, movies, and television series to download or stream with your library card.",
+      "url": "https://hcls.info/download-stream",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Checkout limits: Borrow five titles at a time.",
+          "url": "https://hcls.info/download-stream",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Place up to five holds.",
+          "url": "https://hcls.info/download-stream",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Loan period: For ebooks, audiobooks, and magazines, you may select 7 or 14 days.",
+          "url": "https://hcls.info/download-stream",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Titles may be renewed if not placed on hold by another user.",
+          "url": "https://hcls.info/download-stream",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Digital services include five (5) ebook, audiobook, and magazine check-outs from Libby, five (5) play credits on Kanopy, four (4) instant borrow titles on hoopla, and unlimited access to various online databases and learning resources.",
+          "url": "https://hcls.info/borrowing-basics",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "details": "Digital magazines.",
+      "quote": "Discover ebooks, audiobooks comics, magazines, movies, and television series to download or stream with your library card.",
+      "url": "https://hcls.info/download-stream",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Loan period: For ebooks, audiobooks, and magazines, you may select 7 or 14 days.",
+          "url": "https://hcls.info/download-stream",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Digital services include five (5) ebook, audiobook, and magazine check-outs from Libby, five (5) play credits on Kanopy, four (4) instant borrow titles on hoopla, and unlimited access to various online databases and learning resources.",
+          "url": "https://hcls.info/borrowing-basics",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "details": "Movies and television.",
+      "quote": "Discover ebooks, audiobooks comics, magazines, movies, and television series to download or stream with your library card.",
+      "url": "https://hcls.info/download-stream",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Titles will show the number of tickets required to watch.",
+          "url": "https://hcls.info/download-stream",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Loan period: Titles will display how long you have to watch, and in-progress films appear in your Continue Watching list until that time has expired.",
+          "url": "https://hcls.info/download-stream",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Digital services include five (5) ebook, audiobook, and magazine check-outs from Libby, five (5) play credits on Kanopy, four (4) instant borrow titles on hoopla, and unlimited access to various online databases and learning resources.",
+          "url": "https://hcls.info/borrowing-basics",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "details": "Ebooks, audiobooks and comics.",
+      "quote": "Discover ebooks, audiobooks comics, magazines, movies, and television series to download or stream with your library card.",
+      "url": "https://hcls.info/download-stream",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "eBooks, audiobooks, and comics: 21 days",
+          "url": "https://hcls.info/download-stream",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Digital services include five (5) ebook, audiobook, and magazine check-outs from Libby, five (5) play credits on Kanopy, four (4) instant borrow titles on hoopla, and unlimited access to various online databases and learning resources.",
+          "url": "https://hcls.info/borrowing-basics",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "details": "Films, television and music.",
+      "quote": "Discover ebooks, audiobooks comics, magazines, movies, and television series to download or stream with your library card.",
+      "url": "https://hcls.info/download-stream",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Movies and TV series: 3 days",
+          "url": "https://hcls.info/download-stream",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Music: 7 days",
+          "url": "https://hcls.info/download-stream",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Digital services include five (5) ebook, audiobook, and magazine check-outs from Libby, five (5) play credits on Kanopy, four (4) instant borrow titles on hoopla, and unlimited access to various online databases and learning resources.",
+          "url": "https://hcls.info/borrowing-basics",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "hoopla",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "details": "Magazines through BingePass.",
+      "quote": "Discover ebooks, audiobooks comics, magazines, movies, and television series to download or stream with your library card.",
+      "url": "https://hcls.info/download-stream",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "BingePass: 7 days (for magazines or Great Courses)",
+          "url": "https://hcls.info/download-stream",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Digital services include five (5) ebook, audiobook, and magazine check-outs from Libby, five (5) play credits on Kanopy, four (4) instant borrow titles on hoopla, and unlimited access to various online databases and learning resources.",
+          "url": "https://hcls.info/borrowing-basics",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "hoopla",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "details": "Great Courses through BingePass.",
+      "quote": "Discover ebooks, audiobooks comics, magazines, movies, and television series to download or stream with your library card.",
+      "url": "https://hcls.info/download-stream",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "BingePass: 7 days (for magazines or Great Courses)",
+          "url": "https://hcls.info/download-stream",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Digital services include five (5) ebook, audiobook, and magazine check-outs from Libby, five (5) play credits on Kanopy, four (4) instant borrow titles on hoopla, and unlimited access to various online databases and learning resources.",
+          "url": "https://hcls.info/borrowing-basics",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy Kids",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Unlimited viewing without using tickets.",
+      "quote": "Kanopy Kids access is unlimited and will not use tickets.",
+      "url": "https://hcls.info/download-stream",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Use of these services requires a library card.",
+          "url": "https://hcls.info/download-stream",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ChiltonLibrary",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "ChiltonLibrary provides access to repair, maintenance and service information on the most popular cars, trucks, vans and SUVs on the road today, as well as, many new vehicles.",
+      "quote": "ChiltonLibrary provides access to repair, maintenance and service information on the most popular cars, trucks, vans and SUVs on the road today, as well as, many new vehicles.",
+      "url": "https://hcls.info/all-databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "With your Hancock County Library System (HCLS) library card, you can access the following subscription online research resources for free!",
+          "url": "https://hcls.info/all-databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Legal Forms",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "It offers Mississippi specific “attorney forms” – officially approved forms actually used by law firms.",
+      "quote": "It offers Mississippi specific “attorney forms” – officially approved forms actually used by law firms.",
+      "url": "https://hcls.info/all-databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "With your Hancock County Library System (HCLS) library card, you can access the following subscription online research resources for free!",
+          "url": "https://hcls.info/all-databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MAGNOLIA",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "MAGNOLIA provides Mississippi residents with access to electronic databases through their local public, school, community college, or university libraries.",
+      "quote": "MAGNOLIA provides Mississippi residents with access to electronic databases through their local public, school, community college, or university libraries.",
+      "url": "https://hcls.info/all-databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "With your Hancock County Library System (HCLS) library card, you can access the following subscription online research resources for free!",
+          "url": "https://hcls.info/all-databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Brainfuse is a unique suite of online homework help, test prep, and skills building services.",
+      "quote": "Brainfuse is a unique suite of online homework help, test prep, and skills building services.",
+      "url": "https://hcls.info/all-databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "With your Hancock County Library System (HCLS) library card, you can access the following subscription online research resources for free!",
+          "url": "https://hcls.info/all-databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LinkedIn Learning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access the LinkedIn Learning for Library video library of engaging, top-quality courses taught by recognized industry experts.",
+      "quote": "Access the LinkedIn Learning for Library video library of engaging, top-quality courses taught by recognized industry experts.",
+      "url": "https://hcls.info/all-databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "With your Hancock County Library System (HCLS) library card, you can access the following subscription online research resources for free!",
+          "url": "https://hcls.info/all-databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Powered by intelligent technology and an adaptive algorithm, Mango empowers you to communicate with confidence, preparing you for uncharted experiences with language and culture.",
+      "quote": "Powered by intelligent technology and an adaptive algorithm, Mango empowers you to communicate with confidence, preparing you for uncharted experiences with language and culture.",
+      "url": "https://hcls.info/all-databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "With your Hancock County Library System (HCLS) library card, you can access the following subscription online research resources for free!",
+          "url": "https://hcls.info/all-databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Mississippi Encyclopedia Online",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The Mississippi Encyclopedia Online allows the editors and authors to keep up with Mississippians as they write new books, make new music, pass new laws, move into and out of the state, and modify their views.",
+      "quote": "The Mississippi Encyclopedia Online allows the editors and authors to keep up with Mississippians as they write new books, make new music, pass new laws, move into and out of the state, and modify their views.",
+      "url": "https://hcls.info/all-databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "With your Hancock County Library System (HCLS) library card, you can access the following subscription online research resources for free!",
+          "url": "https://hcls.info/all-databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Universal Class",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore UniversalClass: Dive into a diverse catalog of over 600 online courses, each offering CEUs.",
+      "quote": "Explore UniversalClass: Dive into a diverse catalog of over 600 online courses, each offering CEUs.",
+      "url": "https://hcls.info/all-databases",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "With your Hancock County Library System (HCLS) library card, you can access the following subscription online research resources for free!",
+          "url": "https://hcls.info/all-databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Digital Station",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The digital station at the Bay St. Louis Library features multiple applications ranging from audio/video production to microfilm reading.",
+      "quote": "The digital station at the Bay St. Louis Library features multiple applications ranging from audio/video production to microfilm reading.",
+      "url": "https://hcls.info/maker-space",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Glowforge",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Laser engravers at all branches.",
+      "quote": "Our laser engravers are available Monday - Saturday at all library branches.",
+      "url": "https://hcls.info/maker-space",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "3D printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Our 3D printers are available at the Bay St. Louis and East Hancock Libraries Monday- Saturday.",
+      "quote": "Our 3D printers are available at the Bay St. Louis and East Hancock Libraries Monday- Saturday.",
+      "url": "https://hcls.info/maker-space",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Patrons with a library card can access our public computers or request a guest pass to create and print.",
+      "quote": "Patrons with a library card can access our public computers or request a guest pass to create and print.",
+      "url": "https://hcls.info/document-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Print from library computers at $0.25 per black-and-white page or $0.50 per color page.",
+      "quote": "Patrons with a library card can access our public computers or request a guest pass to create and print.",
+      "url": "https://hcls.info/document-services",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Print from our public computers\nBitonal (black-and-white) - $0.25 per page\nColor - $0.50 per page",
+          "url": "https://hcls.info/document-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Faxing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Free sending. Receiving costs $0.25 per page.",
+      "quote": "Let us help you take care of those important documents with in-house notary services, faxing, printing, and more.",
+      "url": "https://hcls.info/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Send & Receive Faxes\nNo charge for self-service or staff-assisted sending\nReceive faxes at $0.25 per page",
+          "url": "https://hcls.info/document-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Notary",
+      "limits": "Unavailable within 30 minutes of closing.",
+      "restrictions": "Simple documents only. Bring unsigned documents, government photo ID and required witnesses.",
+      "details": "Free subject to availability at Bay St. Louis, Kiln and Pearlington.",
+      "quote": "Let us help you take care of those important documents with in-house notary services, faxing, printing, and more.",
+      "url": "https://hcls.info/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Free, subject to availability—call ahead\nCurrently located at Bay St. Louis, Kiln and Pearlington\nNot available within 30 minutes of closing; may require appointment\nBring unsigned documents, valid government-issued photo ID, and required witnesses\nAvailable for simple documents\nHCLS will not notarize the following:\nReal estate transactions (including deeds, mortgages, or closing documents).\nWills, living wills, trusts, or codicils.\nBirth, death, marriage, divorce, or naturalization certificates.\nI-9 forms or employment eligibility verification.\nDocuments in a language other than English.\nDocuments that are already signed.\nBlank or incomplete documents.\nPhotocopies of official or public record documents",
+          "url": "https://hcls.info/document-services",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://hcls.info/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://hcls.info/borrowing-basics",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://hcls.info/libraryofthings",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://hcls.info/download-stream",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://hcls.info/all-databases",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://hcls.info/maker-space",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://hcls.info/document-services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://hcls.info/tape-conversions",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}

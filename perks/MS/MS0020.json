@@ -1,0 +1,355 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Original library card is free and valid at all branches.",
+      "quote": "Your original library card is issued at no cost to you and is valid at all locations.",
+      "url": "https://jgrls.org/get-a-card/",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "limits": "Twice.",
+      "restrictions": "Unavailable for overdue or reserved materials.",
+      "details": "Renew by phone or in person.",
+      "quote": "Library materials may be renewed in person or by phone, twice.",
+      "url": "https://jgrls.org/get-a-card/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "However, items cannot be renewed if they are overdue or on reserve for someone else.",
+          "url": "https://jgrls.org/get-a-card/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Book drops",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "As well, items returned after business hours using the book return slots will be checked in on the next business day and overdue fines could apply.",
+      "quote": "As well, items returned after business hours using the book return slots will be checked in on the next business day and overdue fines could apply.",
+      "url": "https://jgrls.org/get-a-card/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Immediate borrowing",
+      "limits": "unknown",
+      "restrictions": "Overdue items can block borrowing.",
+      "details": "Use a new card immediately. Regular late fees are $0.25 per item per day.",
+      "quote": "You can use your library card immediately.",
+      "url": "https://jgrls.org/get-a-card/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "There is no waiting period or minimum residency requirement.",
+          "url": "https://jgrls.org/get-a-card/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Limitations do apply to video items.",
+          "url": "https://jgrls.org/get-a-card/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The fine for regular overdue materials is 25¢ per day per item.",
+          "url": "https://jgrls.org/get-a-card/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "If you are overdue to return an item to the library, keep in mind that you will not be able to check out any more items or use the public computers until all items are returned and all fines are paid (fines cannot exceed $10).",
+          "url": "https://jgrls.org/get-a-card/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Free Wi-Fi.",
+      "quote": "Stay connected with our free WiFi and make use of our computer facilities for all your digital needs.",
+      "url": "https://jgrls.org/services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "unknown",
+      "restrictions": "Overdue items can prevent access.",
+      "details": "Public computers for internet and document creation.",
+      "quote": "In addition to our diverse range of computer classes, we offer free WiFi access and reliable computer facilities for all your digital needs.",
+      "url": "https://jgrls.org/services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Whether you’re browsing the internet or creating documents, our comfortable environment ensures a seamless online experience.",
+          "url": "https://jgrls.org/services/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "If you are overdue to return an item to the library, keep in mind that you will not be able to check out any more items or use the public computers until all items are returned and all fines are paid (fines cannot exceed $10).",
+          "url": "https://jgrls.org/get-a-card/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Princh",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Print from a phone, tablet or laptop.",
+      "quote": "You can easily and securely print using your phone, tablet, or laptop!",
+      "url": "https://jgrls.org/services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Come to our library and #printwithPrinch.",
+          "url": "https://jgrls.org/services/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Simply scan the QR code on the print guide poster near the printer and get your document(s) printed!",
+          "url": "https://jgrls.org/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Audio players",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Audio players available for checkout.",
+      "quote": "We offer a wide variety of materials for checkout, including books, audiobooks, audio players, eBooks, magazines, Blu-rays, music, DVDs, and more!",
+      "url": "https://jgrls.org/services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Magazines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Magazines available for checkout.",
+      "quote": "We offer a wide variety of materials for checkout, including books, audiobooks, audio players, eBooks, magazines, Blu-rays, music, DVDs, and more!",
+      "url": "https://jgrls.org/services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Video loans",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow DVDs and Blu-rays.",
+      "quote": "We offer a wide variety of materials for checkout, including books, audiobooks, audio players, eBooks, magazines, Blu-rays, music, DVDs, and more!",
+      "url": "https://jgrls.org/services/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Ebooks and audiobooks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Ebooks and audiobooks accessible remotely.",
+      "quote": "From e-books and audiobooks to scholarly journals and interactive learning platforms, our online resources offer endless opportunities to expand your knowledge and enrich your life.",
+      "url": "https://jgrls.org/e-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Access these valuable resources from the comfort of your own home or on the go, anytime and anywhere.",
+          "url": "https://jgrls.org/e-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Interactive learning platforms",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Interactive learning platforms accessible remotely.",
+      "quote": "From e-books and audiobooks to scholarly journals and interactive learning platforms, our online resources offer endless opportunities to expand your knowledge and enrich your life.",
+      "url": "https://jgrls.org/e-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Access these valuable resources from the comfort of your own home or on the go, anytime and anywhere.",
+          "url": "https://jgrls.org/e-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Scholarly journals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Scholarly journals accessible remotely.",
+      "quote": "From e-books and audiobooks to scholarly journals and interactive learning platforms, our online resources offer endless opportunities to expand your knowledge and enrich your life.",
+      "url": "https://jgrls.org/e-resources/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Access these valuable resources from the comfort of your own home or on the go, anytime and anywhere.",
+          "url": "https://jgrls.org/e-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Emergency phone use",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Customers may ask to use the phone in emergency situations.",
+      "quote": "Customers may ask to use the phone in emergency situations.",
+      "url": "https://jgrls.org/policies/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting rooms",
+      "limits": "Once a week unless approved. Vacate 15 minutes before closing.",
+      "restrictions": "Adult card required. No commercial use, sales, admissions or collections. Students 17 and under must be accompanied by the adult applicant.",
+      "details": "Space for civic, cultural, educational and similar public meetings.",
+      "quote": "The rooms may be used for gatherings of a non-profit, civic, cultural, informational or educational nature, or by an entity of the local, state, or federal government.",
+      "url": "https://jgrls.org/meeting-rooms/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "All meetings must be open to the public.",
+          "url": "https://jgrls.org/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Use by a commercial or for-profit entity is prohibited by State Law.",
+          "url": "https://jgrls.org/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Groups may not charge a fee for attendance, take up a collection or donation, or market or sell goods or services.",
+          "url": "https://jgrls.org/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Meeting rooms are available during the library’s regular operating hours and must be vacated fifteen (15) minutes before closing.",
+          "url": "https://jgrls.org/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The person asking for the room must have a valid adult JGRLS library card.",
+          "url": "https://jgrls.org/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Groups of students 17 years old or younger must be accompanied by an adult who applies for them.",
+          "url": "https://jgrls.org/meeting-rooms/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "No group can reserve the meeting room more than once per week without special permission from the Branch Manager.",
+          "url": "https://jgrls.org/meeting-rooms/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Conference and study rooms",
+      "limits": "Two-hour blocks, extensions at manager discretion.",
+      "restrictions": "Two or more people.",
+      "details": "First come, first served for groups.",
+      "quote": "Conference and study rooms may be reserved for groups of 2 or more, first come, first served, for a 2 hour block of time.",
+      "url": "https://jgrls.org/meeting-rooms/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Branch Manager may allow longer.",
+          "url": "https://jgrls.org/meeting-rooms/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Singing River Digital Archive",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The Singing River Digital Archive puts the Singing River Genealogy-Local History Library’s collections at your fingertips, with access to collections long hidden from the public.",
+      "quote": "The Singing River Digital Archive puts the Singing River Genealogy-Local History Library’s collections at your fingertips, with access to collections long hidden from the public.",
+      "url": "https://jgrls.org/genealogy-and-local-history/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Through item records and creative exhibits, patrons can experience these materials from their school or home through the worldwide access public website.",
+          "url": "https://jgrls.org/genealogy-and-local-history/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Local history research assistance",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Staff can help researchers locate information on small communities that no longer exist, information on old houses, cemeteries, businesses, and industries, and where and how to write vital records.",
+      "quote": "Staff can help researchers locate information on small communities that no longer exist, information on old houses, cemeteries, businesses, and industries, and where and how to write vital records.",
+      "url": "https://jgrls.org/",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://jgrls.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://jgrls.org/get-a-card/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://jgrls.org/services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://jgrls.org/e-resources/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://jgrls.org/outreach/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://jgrls.org/policies/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://jgrls.org/meeting-rooms/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://jgrls.org/genealogy-and-local-history/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "research_and_reference_databases",
+      "name": "MAGNOLIA",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "MAGNOLIA provides Mississippi residents with access to electronic databases.",
+      "quote": "MAGNOLIA provides Mississippi residents with access to electronic databases.",
+      "url": "https://www.hpml.lib.ms.us/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary Loan",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "If you need a book, article, or information on a particular subject and we don’t have it, we can request it for you through our InterLibrary Loan (ILL) service.",
+      "quote": "If you need a book, article, or information on a particular subject and we don’t have it, we can request it for you through our InterLibrary Loan (ILL) service.",
+      "url": "https://www.hpml.lib.ms.us/library-services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "ABCmouse",
+      "limits": "unknown",
+      "restrictions": "For ages two through kindergarten.",
+      "details": "Early reading and other lessons free at the library.",
+      "quote": "ABCmouse.com helps kids learn to read through phonics, and teaches lessons in math, social studies, art, music, and much more.",
+      "url": "https://www.hpml.lib.ms.us/helpful-links",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "For kids age 2 to Kindergarten and it is free when accessed at your local library.",
+          "url": "https://www.hpml.lib.ms.us/helpful-links",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.hpml.lib.ms.us/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://www.hpml.lib.ms.us/library-services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.hpml.lib.ms.us/helpful-links",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.hpml.lib.ms.us/history",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Browse using a computer in the adult section.",
+      "quote": "Come in and grab your favorite book, browse on one of our computers or lounge around in a little nook.",
+      "url": "https://armstronglibrary.com/adults",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "There are endless possibilities in our adult section on the first floor.",
+          "url": "https://armstronglibrary.com/adults",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Teen Zone",
+      "limits": "unknown",
+      "restrictions": "Designed for grades 7–12.",
+      "details": "Space for study and homework.",
+      "quote": "The Teen Zone is a special area designed for students in grades 7-12.",
+      "url": "https://armstronglibrary.com/teen-zone",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Come in to study, do homework, socialize with friends, read, attend programs, learn new things, and more.",
+          "url": "https://armstronglibrary.com/teen-zone",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Children’s Library Cards",
+      "limits": "unknown",
+      "restrictions": "Ages 5–17.",
+      "details": "Children’s cards available.",
+      "quote": "We also now have Children's Library Cards available for children 5-17.",
+      "url": "https://armstronglibrary.com/children",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://armstronglibrary.com/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://armstronglibrary.com/adults",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://armstronglibrary.com/teen-zone",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://armstronglibrary.com/children",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://armstronglibrary.com/history",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}
