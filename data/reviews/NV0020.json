@@ -1,7 +1,8 @@
 {
   "status": "done",
-  "url": "https://www.pershingcountynv.gov/robots.txt",
+  "url": "https://pershing.aspendiscovery.org/robots.txt",
   "date_read": "2027-01-01",
-  "details": "Silver Star lists the library. County robots redirected to a host that disallows crawling. No local page was read. Library URL and local access unresolved.",
-  "retries": []
+  "details": "The cooperative points to pershingcounty.net, whose robots redirect is hosted on an excluded domain. The catalog identified by Silver Star also excludes a crawler covered by our policy. No local pages were read.",
+  "retries": [],
+  "local_status": "blocked_by_robots"
 }

@@ -1,7 +1,8 @@
 {
   "status": "done",
-  "url": "https://nsla.nv.gov/c.php?g=1324954&p=11302847",
+  "url": "https://www.accessesmeralda.com/robots.txt",
   "date_read": "2027-01-01",
-  "details": "State library and OverDrive confirm participation. Local site unresolved after searches for the county system, Silver Peak and Goldfield. No local read credited.",
-  "retries": []
+  "details": "The Nevada Library Cooperative identifies the county library website. Its robots endpoint redirects to https://cms2.revize.com/revize/esmeraldanew/robots.txt which disallows all wildcard requests. The separate Silver Peak page linked from OverDrive returned 404. No local claims.",
+  "retries": [],
+  "local_status": "blocked_by_robots"
 }

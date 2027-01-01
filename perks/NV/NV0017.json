@@ -1,0 +1,456 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Present a current-address Nevada ID or driver’s license in person, or bring picture ID and proof of address. Initial cost and residency boundaries unknown.",
+      "quote": "Get a Card\nPick up a library card application in the library\n– OR –\nFill out the application online\nPlease come in to the library to present:\n– A Nevada state-issued ID or driver’s license with current address\nIf you do not have that, please bring a picture ID and proof of address such as a piece of mail, utility bill, or copy of your lease.",
+      "url": "https://mineralcountylibrary.com/use-the-library/borrow-return-renew/",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Apply online or at the library. Present identification when the card is issued.",
+      "quote": "How do I get a library card?\nFill out the application online here.\nOr, come in to the library to fill out an application.\nIf you have a Nevada state-issued ID or driver’s license, you will need to show that to us when we issue your card.\nIf you do not, please bring a state-issued picture ID or driver’s license, and proof of residence such as a piece of mail, utility bill, or copy of your lease.",
+      "url": "https://mineralcountylibrary.com/",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Local borrowing",
+      "details": "Most items circulate for three weeks.",
+      "limits": "Up to four DVDs or Blu-rays per patron for ten days.",
+      "restrictions": "Card required. At $10 or more in charges, borrowing stops until payment or agreement with a librarian.",
+      "quote": "You must have your library card to borrow library items. Regularly circulating materials have a checkout period of 3 weeks. DVDs and Blu-rays are limited to 4 checkouts per patron for a checkout period of 10 days.",
+      "url": "https://mineralcountylibrary.com/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Any patron who has $10.00 or more in fines or fees cannot checkout any library materials until the fine is paid or some sort of agreement is reached with a librarian.",
+          "url": "https://mineralcountylibrary.com/use-the-library/borrow-return-renew/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Use wireless internet at the library or on its grounds. Login information is available at the desk or by the door.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "How do I access Wi-Fi at the library?\nBring your device (phone, tablet, laptop) to the library. Ask at the front desk for login information, or see the sign posted near the door. The Wi-Fi is accessible outside on the library grounds as well.",
+      "url": "https://mineralcountylibrary.com/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Overdue charges",
+      "details": "Overdue books incur $0.10 per day and videos $0.25 per day.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "There is a 10¢ charge per day for overdue books; 25¢ per day for videos.",
+      "url": "https://mineralcountylibrary.com/use-the-library/borrow-return-renew/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "details": "Renew by phone or online.",
+      "limits": "Only items without holds.",
+      "restrictions": "unknown",
+      "quote": "Material may be renewed if the item does not have holds. Call the library or login to your account and do it online.",
+      "url": "https://mineralcountylibrary.com/use-the-library/borrow-return-renew/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Book drop",
+      "details": "Return books in the outside drop at any time.",
+      "limits": "Return videos inside.",
+      "restrictions": "unknown",
+      "quote": "Materials may be returned directly to the Library during business hours. Books may be placed in the outside book drop at any time, but please bring videos into the Library for return.",
+      "url": "https://mineralcountylibrary.com/use-the-library/borrow-return-renew/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Photocopies and printing",
+      "details": "Make copies and print from a computer.",
+      "limits": "$0.15 per page.",
+      "restrictions": "unknown",
+      "quote": "Photocopies and computer printouts are 15¢ per page. Faxes are $1.00 per page to send, 50¢ per page to receive. Lost library cards may be replaced for $5.00.",
+      "url": "https://mineralcountylibrary.com/use-the-library/borrow-return-renew/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "details": "Send or receive faxes.",
+      "limits": "$1 per page to send and $0.50 per page to receive.",
+      "restrictions": "unknown",
+      "quote": "Photocopies and computer printouts are 15¢ per page. Faxes are $1.00 per page to send, 50¢ per page to receive. Lost library cards may be replaced for $5.00.",
+      "url": "https://mineralcountylibrary.com/use-the-library/borrow-return-renew/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Replacement card",
+      "details": "Replace a lost library card.",
+      "limits": "$5.",
+      "restrictions": "unknown",
+      "quote": "Photocopies and computer printouts are 15¢ per page. Faxes are $1.00 per page to send, 50¢ per page to receive. Lost library cards may be replaced for $5.00.",
+      "url": "https://mineralcountylibrary.com/use-the-library/borrow-return-renew/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting rooms",
+      "details": "Reserve one of two rooms by telephone. A large screen is available and a projector can be requested.",
+      "limits": "Regular meetings require an agreement.",
+      "restrictions": "Established community nonprofits and government entities.",
+      "quote": "The 2 meeting rooms of Mineral County Library are available for use by established community non-profit groups or organizations, and local, state and federal government entities. A large screen is available and a projector may be requested for a meeting. Call (775) 945-2778 to reserve a time. Groups requesting to hold regularly scheduled meetings will need to fill out a Meeting Room Agreement form.",
+      "url": "https://mineralcountylibrary.com/use-the-library/meeting-room/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Legal kiosk",
+      "details": "Free kiosk for legal research, forms, document printing and scanning, and video meetings with counsel or court.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "A free Legal Kiosk is available at the library\nAt a Legal Kiosk, you can:\nFind information about your legal problem\nFind legal help and forms\nLearn about your rights\nPrint and scan documents\nHave a video meeting with your lawyer or court",
+      "url": "https://mineralcountylibrary.com/use-the-library/legal-kiosk/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ABC-CLIO",
+      "details": "Explore American and world history and geography.",
+      "limits": "unknown",
+      "restrictions": "Library card.",
+      "quote": "ABC-CLIO History Databases\n​History database includes American, world, ancient, war and geography. Log in with your library card.",
+      "url": "https://mineralcountylibrary.com/use-the-library/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Accelerated Reader Bookfinder",
+      "details": "Search titles in English or Spanish by reading level.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Accelerated Reader Bookfinder\nStudents, teachers, parents, and librarians can search in English or Spanish using criteria such as ATOS book level or a Lexile™ measure, interest level, title, author, fiction/nonfiction, subject, award-winners, state lists, CCSS Exemplars, and more.",
+      "url": "https://mineralcountylibrary.com/use-the-library/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "AtoZ Food America",
+      "details": "Recipes and articles on cooking and ingredients.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "AtoZ Food America\nWith thousands of recipes, hundreds of fascinating culture and ingredient articles, and essential culinary resources, Food America brings United States cuisines to you!",
+      "url": "https://mineralcountylibrary.com/use-the-library/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "AtoZ World Food",
+      "details": "Explore international recipes and food cultures.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "AtoZ World Food\nWorld’s largest collection of international recipes and global food culture. AtoZ World Food brings international cuisines to you, from Albanian byrek to Zimbabwean matemba!",
+      "url": "https://mineralcountylibrary.com/use-the-library/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Beanstack",
+      "details": "Earn reading badges and review books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Beanstack\nParticipate in reading challenges, earn badges, and review books online or through the app.",
+      "url": "https://mineralcountylibrary.com/use-the-library/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Book Connections",
+      "details": "Find multimedia resources for children’s and young adult books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Book Connections\nMultimedia content to complement children’s and young adult books. Resources include audiobooks, author videos, book discussion guides and lesson plans for over 40,000 books in English and Spanish.",
+      "url": "https://mineralcountylibrary.com/use-the-library/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business Source Elite",
+      "details": "Search business publications dating to 1985.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Business Source Elite\nContains over 1,000 business publications dating back to 1985.",
+      "url": "https://mineralcountylibrary.com/use-the-library/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Candid",
+      "details": "Look up nonprofits, grants and potential funders.",
+      "limits": "unknown",
+      "restrictions": "In-library use only.",
+      "quote": "Candid\n*This database is for use only within the library*\nAccess data on 1.9+ million nonprofits\nResearch local nonprofits where you can donate, work, or volunteer\nSeek out resources and services, like food banks or shelters\nEasily find grants and potential funders\nSearch more than 304,000 grantmakers, from local foundations to corporate sponsors\nDiscover funding opportunities for your nonprofit or project",
+      "url": "https://mineralcountylibrary.com/use-the-library/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "EBSCO",
+      "details": "Search newspapers, magazine articles and encyclopedias.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "EBSCO\n​All in one search combining newspapers, magazine articles, and encyclopedias across a wide range of subjects including science, health, business, educations and much more.",
+      "url": "https://mineralcountylibrary.com/use-the-library/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "EBSCO Español",
+      "details": "Search across news, magazines and encyclopedia resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "EBSCO Español\nBúsqueda que combina periódicos, artículos de revistas y enciclopedias. Incluye ciencia, salud, negocios,\neducación y mucho más.",
+      "url": "https://mineralcountylibrary.com/use-the-library/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ERIC",
+      "details": "Search education records and links to full-text sources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "ERIC\n​Education Resource Information Center contains 1.3 million records and links to full text documents dating back to 1966.",
+      "url": "https://mineralcountylibrary.com/use-the-library/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Freegal Music",
+      "details": "Access music and curated playlists.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Freegal Music\nAccess millions of songs from over 200 genres on any compatible device and enjoy curated playlists that were designed to suit any mood, activity or special occasion.",
+      "url": "https://mineralcountylibrary.com/use-the-library/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Source: Nursing Academic Edition",
+      "details": "Full-text journals in medical disciplines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Health Source: Nursing Academic Edition\n​Contains 550 scholarly full text journals focusing on many medical disciplines.",
+      "url": "https://mineralcountylibrary.com/use-the-library/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "History Reference Center",
+      "details": "Search US and world history material.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "History Reference Center\nCovers US and world history topics, with 650.000+ full text records from peer-reviewed journals, reference books, periodicals, and primary source documents.",
+      "url": "https://mineralcountylibrary.com/use-the-library/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "details": "Stream classic and independent films and documentaries.",
+      "limits": "unknown",
+      "restrictions": "Library card.",
+      "quote": "kanopy\nStream classic film, indie movies, and top documentaries with your library card",
+      "url": "https://mineralcountylibrary.com/use-the-library/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Library",
+      "details": "Test preparation, tutorials and career resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Learning Express\nHighly-acclaimed eLearning solutions providing interactive tutorials, practice tests, e-books, flashcards and articles for academic skill-building, standardized test preparation, career development and more.",
+      "url": "https://mineralcountylibrary.com/use-the-library/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Legal Information Reference Center",
+      "details": "Legal research resources for the public.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Legal Information Reference Center\nAn online database designed to assist the general public in legal matters of all kinds. Includes exclusive full text for many top consumer legal reference books, as well as thousands of legal forms.",
+      "url": "https://mineralcountylibrary.com/use-the-library/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LinkedIn Learning",
+      "details": "Online skills courses listed by the library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "LinkedIn Learning\nFormerly Lynda. Thousands of online courses to learn in-demand skills from real-world industry experts.",
+      "url": "https://mineralcountylibrary.com/use-the-library/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "details": "Choose among more than 70 language courses.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Mango Languages\nOffers over 70 world language courses expertly designed to adapt to a diverse range of learning needs, styles, and backgrounds.",
+      "url": "https://mineralcountylibrary.com/use-the-library/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MasterFILE Premier",
+      "details": "Search periodicals, e-books, images and reference works.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "MasterFILE Premier\nFull text of 1,700 periodicals dating back to 1975 covering all subjects; including images and reference books.\nMasterFILE Premier Magazines & Newspapers\nA robust collection of full-text magazines, e-books and primary source documents. It also includes an extensive image collection.",
+      "url": "https://mineralcountylibrary.com/use-the-library/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "myON",
+      "details": "Digital books and age-appropriate news for students.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "myOn\nDigital reading resource for students. Access to thousands of enhanced digital books and age-appropriate news articles sorted by reading level and interest.",
+      "url": "https://mineralcountylibrary.com/use-the-library/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Nevada Career Explorer",
+      "details": "Career exploration, educational opportunities and self-assessments.",
+      "limits": "unknown",
+      "restrictions": "Library card.",
+      "quote": "Nevada Career Explorer\nPowered by Headed2, Nevada Career Explorer is a place to find not just a job, but a career you’ll love. Explore over 900 careers, countless educational and certification opportunities, or learn more about yourself and the careers made for you by taking a self-assessment. Log in with your library card.",
+      "url": "https://mineralcountylibrary.com/use-the-library/databases/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Silver Star eLibrary (OverDrive)",
+      "details": "Borrow digital books and audiobooks, place holds and keep a wish list.",
+      "limits": "Overdue books or an account needing an update can block borrowing.",
+      "restrictions": "Participating library card.",
+      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+      "url": "https://silverstarcoop.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Support - Nevada Library Cooperative - OverDrive",
+          "url": "https://silverstarcoop.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "EBOOKS",
+          "url": "https://silverstarcoop.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "AUDIOBOOKS",
+          "url": "https://silverstarcoop.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Mineral County Library",
+          "url": "https://silverstarcoop.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "*Nevada State Library cards do not work with the Silver Star eLibrary (Nevada Library Cooperative).",
+          "url": "https://nsla.nv.gov/library-cards-and-policies/library-card-application",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Why won’t OverDrive allow me to check out e-Books or e-Audiobooks?\nYou may need to call the library at (775) 945-2778 to renew any overdue books. Overdue books will block OverDrive checkouts. Also, from time to time your record needs updating and a block automatically occurs. Speak with a library staff member to update your record or verify that all information is correct.",
+          "url": "https://mineralcountylibrary.com/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Nevada State Library borrowing",
+      "details": "Check out materials from the state library with a Nevada Library Cooperative card.",
+      "limits": "unknown",
+      "restrictions": "Active card from a participating library.",
+      "quote": "In order to check out material from the NSL, a person must have an active library card issued by either the NSL or a card issued by a library participating in the Nevada Library Cooperative (the CoOp). Please note: if you are already a patron of a CoOp library, do not register for a NSL account. To change your home library system from another CoOp library to the NSL, please contact us.",
+      "url": "https://nsla.nv.gov/library-cards-and-policies/library-card-application",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Nevada Library Cooperative",
+          "url": "https://nsla.nv.gov/c.php?g=1324954&p=11302847",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Mineral County Library",
+          "url": "https://nsla.nv.gov/c.php?g=1324954&p=11302847",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://mineralcountylibrary.com/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-nvl-min.txt.gz"
+    },
+    {
+      "url": "https://mineralcountylibrary.com/use-the-library/borrow-return-renew/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-nvl-minborrow.txt.gz"
+    },
+    {
+      "url": "https://mineralcountylibrary.com/use-the-library/meeting-room/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-nvl-minroom.txt.gz"
+    },
+    {
+      "url": "https://mineralcountylibrary.com/use-the-library/legal-kiosk/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-nvl-minkiosk.txt.gz"
+    },
+    {
+      "url": "https://mineralcountylibrary.com/use-the-library/databases/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-nvl-mindb.txt.gz"
+    },
+    {
+      "url": "https://silverstarcoop.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-nvs-star.txt.gz"
+    },
+    {
+      "url": "https://nsla.nv.gov/c.php?g=1324954&p=11302847",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-nvs-cooplist.txt.gz"
+    },
+    {
+      "url": "https://nsla.nv.gov/library-cards-and-policies/library-card-application",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-nvs-card.txt.gz"
+    }
+  ]
+}
