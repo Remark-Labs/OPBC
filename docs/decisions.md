@@ -1,5 +1,23 @@
 # Decisions
 
+## 2027-01-01 · Alaska site searches and Arizona follow-up
+
+- Independently searched for 11 Alaska systems previously marked `no_website`.
+  Matched identities using the roster, Alaska Library Network, municipal,
+  IMLS and library directory entries. Checked alternate names and, where
+  available for small communities, telephone numbers. Recorded ten searches
+  that found no dedicated or municipal service website. Reopen any case
+  if a working URL emerges. These searches add no library reads.
+- [December 2026 reporting](https://www.kbbi.org/alaska-state-news/2026-12-14/after-over-a-year-of-closure-the-aniak-library-starts-a-new-chapter)
+  confirms Aniak reopened in October. Do not infer a closure or lack of
+  services from a missing site. Keep Cold Bay open because its municipal
+  directory was unavailable under the site's robots rules. The state-hosted
+  directory provider returned a challenge for Port Lions. Stopped there and
+  used the independent name, phone and directory checks for that system.
+- The second Arizona batch identifies incomplete local reads for Cocopah
+  and Globe. Flagged both. Globe's county services remain supported even
+  while its municipal site still needs review.
+
 ## 2027-01-01 · Independent Arkansas site checks
 
 - Replaced two `no_website` entries after checking the system IDs against the

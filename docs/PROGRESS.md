@@ -6,10 +6,10 @@ The coordinator uses `--write` to refresh this report and the README together.
 
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
-| 1. Final library statuses | 256 | 8,993 | Missing files: 8,987. Provisional outages: 6. |
-| 2. Site coverage | 220 | 9,029 | 8,987 missing and 42 access reviews open. Outstanding retry days: 12. |
-| 3. Perk evidence | 2,032 perks checked | 8,987 systems and 168 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
-| 4. Card fields | 262 systems | 8,987 systems | 299 quoted answers. 136 records have all six answers unknown. |
+| 1. Final library statuses | 281 | 8,968 | Missing files: 8,962. Provisional outages: 6. |
+| 2. Site coverage | 252 | 8,997 | 8,962 missing and 35 access reviews open. Outstanding retry days: 12. |
+| 3. Perk evidence | 2,406 perks checked | 8,962 systems and 168 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
+| 4. Card fields | 287 systems | 8,962 systems | 308 quoted answers. 154 records have all six answers unknown. |
 | 5. State and DC records | 9 | 42 | Files: 9. Topics reviewed: 36/204. Supported benefits: 42. |
 | 6. Accuracy audits | 0 precision, 0 recall | 100 precision, 30 recall | Awaiting a complete sampling frame and independent reviews. |
 | 7. README | 2 fields | 2 fields | Counts and as-of date computed. Both measured figures pending. |
@@ -23,10 +23,10 @@ The coordinator uses `--write` to refresh this report and the README together.
 | 3 | 1,536 | 50 | 43 | 1,486 |
 | 4 | 1,549 | 37 | 34 | 1,512 |
 | 5 | 1,537 | 50 | 42 | 1,487 |
-| 6 | 1,543 | 25 | 22 | 1,518 |
-| **All** | 9,249 | 262 | 216 | 8,987 |
+| 6 | 1,543 | 50 | 44 | 1,493 |
+| **All** | 9,249 | 287 | 238 | 8,962 |
 
-`blocked_by_robots` 15 · `done` 205 · `no_website` 17 · `nothing_found` 19 · `site_unreachable` 6
+`blocked_by_robots` 16 · `done` 227 · `no_website` 17 · `nothing_found` 21 · `site_unreachable` 6
 
 ## Evidence checks
 
@@ -42,23 +42,13 @@ two later, distinct UTC retry days are documented.
 
 - AK0001 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/AK0001.json))
 - AK0007 — `nothing_found` — substantive read pending ([review](../data/reviews/AK0007.json))
-- AK0008 — `no_website`
 - AK0014 — `no_website`
-- AK0021 — `no_website`
-- AK0025 — `no_website`
-- AK0046 — `no_website`
-- AK0048 — `no_website`
-- AK0058 — `no_website`
 - AK0064 — `blocked_by_robots`
 - AK0068 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/AK0068.json))
 - AK0070 — `nothing_found` — substantive read pending ([review](../data/reviews/AK0070.json))
 - AK0072 — `nothing_found` — substantive read pending ([review](../data/reviews/AK0072.json))
-- AK0073 — `no_website`
 - AK0080 — `nothing_found` — substantive read pending ([review](../data/reviews/AK0080.json))
 - AK0103 — `nothing_found` — substantive read pending ([review](../data/reviews/AK0103.json))
-- AK0116 — `no_website`
-- AK0117 — `no_website`
-- AK0124 — `no_website`
 - AR0002 — `blocked_by_robots`
 - AR0010 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/AR0010.json))
 - AR0011 — `blocked_by_robots`
@@ -68,6 +58,9 @@ two later, distinct UTC retry days are documented.
 - AZ0027 — `nothing_found` — substantive read pending ([review](../data/reviews/AZ0027.json))
 - AZ0086 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/AZ0086.json))
 - AZ0088 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/AZ0088.json))
+- AZ0106 — `blocked_by_robots`
+- AZ0122 — `nothing_found` — substantive read pending ([review](../data/reviews/AZ0122.json))
+- AZ0124 — `done` — substantive read pending ([review](../data/reviews/AZ0124.json))
 - CO0012 — `blocked_by_robots`
 - CO0015 — `blocked_by_robots`
 - CO0020 — `blocked_by_robots`
