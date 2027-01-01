@@ -1,0 +1,139 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Book requests",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Suggest a book for the collection.",
+      "quote": "Can't find a title and feel like it's a book EVERY library should have? Submit a Book Request and we'll get it on our shelves. Please include as much information as possible to ensure we receive the correct book.",
+      "url": "https://www.wabash.lib.in.us/your-library",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "OverDrive",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Request purchases for OverDrive and Libby.",
+      "quote": "Can't find a title and feel like it's a book EVERY library should have? Submit an Overdrive Request and we'll order it for Overdrive and Libby. Please include as much information as possible to ensure we receive the correct book.",
+      "url": "https://www.wabash.lib.in.us/your-library",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Indiana Share",
+      "limits": "No out-of-state requests.",
+      "restrictions": "unknown",
+      "details": "Request materials from other Indiana libraries.",
+      "quote": "If we don't have it, submit an ILL Request form. WCPL participates in the Statewide Remote Circulation Service as well as the Indiana Share program, which allow our patrons to request and borrow materials from other Indiana libraries.",
+      "url": "https://www.wabash.lib.in.us/your-library",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "No out-of-state requests please. Specify format: Music CD, Audio Books, DVDs, Books, Large Print, etc.",
+          "url": "https://www.wabash.lib.in.us/your-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Genealogy requests",
+      "limits": "No charge except printing and postage.",
+      "restrictions": "unknown",
+      "details": "Request genealogy help on a first-come basis.",
+      "quote": "Thanks! Genealogy requests are answered in the order that they are received. There is no charge unless printouts are requested or for postage if necessary.",
+      "url": "https://www.wabash.lib.in.us/genealogy",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Teen Book Drop",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Get a book selected from survey answers each month or every other month for free.",
+      "quote": "Get a curated book each month, totally free, straight from your library\nAll you have to do is fill out this survey.\nTeen Book Drop is like a monthly subscription service, but through WCPL. At the beginning of each month (or every other month), you can receive a book based on your answers!",
+      "url": "https://www.wabash.lib.in.us/teenbookbags",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "StoryWalk",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read a changing monthly story along the walking route near Paradise Springs Riverwalk Trail.",
+      "quote": "Wabash Carnegie Public Library's StoryWalk® is a fun, educational activity that places a children’s storybook along a walking route in the community. Located on Huntington Street, near the entrance to the Paradise Springs Riverwalk Trail, it provides an opportunity for people of all ages to combine physical activity with books and to help children’s interest in reading while encouraging healthy activity for everyone! The book will change monthly so there will always be something new to read.",
+      "url": "https://www.wabash.lib.in.us/storywalk",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Text alerts",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Choose text notifications by program or library closings.",
+      "quote": "Never miss another event! Sign up now for text alerts. We'll keep you in the loop, just check which programs you're interested in.",
+      "url": "https://www.wabash.lib.in.us/text-alerts",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "I would like reminders for the following (check all that apply):\nChildren's Programs\nTeen Programs\nAdult Programs\nStorytimes\nFamily Programs\nLibrary Closings",
+          "url": "https://www.wabash.lib.in.us/text-alerts",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.wabash.lib.in.us/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.wabash.lib.in.us/your-library",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.wabash.lib.in.us/learn-and-connect",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.wabash.lib.in.us/genealogy",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.wabash.lib.in.us/adults",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.wabash.lib.in.us/teenbookbags",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.wabash.lib.in.us/storywalk",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.wabash.lib.in.us/text-alerts",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
