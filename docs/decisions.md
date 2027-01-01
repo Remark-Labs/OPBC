@@ -1,5 +1,30 @@
 # Decisions
 
+## 2027-01-01 · Montana MT0030 through MT0023
+
+- Continued down shard 4 from Fort Benton through Dillon. [Chouteau
+  County](https://www.chouteaucountylibrary.net/library-card) calls the
+  $15 visitor charge a refundable deposit. [Madison Valley](https://www.ennislib.org/how-do-i.html)
+  states a small temporary card fee without an amount. Its separate
+  [service list](https://www.ennislib.org/services.html) labels resident
+  cards free but gives no full sentence for the price. Kept the application
+  requirements from the instructions. Omitted price-only rows at Ekalaka.
+- [Dillon](https://www.dillonpubliclibrary.org/collections) offers a
+  temporary online card. Its $5 mailing fee applies to interlibrary loans
+  beyond Shared Catalog holdings. Archived the terms without access
+  credentials. [Seed access](https://www.dillonpubliclibrary.org/seed-library)
+  requires an active card and Beaverhead County residence.
+- The Montana State Library identifies [Dutton](https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=946)
+  and [Drummond](https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1214)
+  as public systems. Dutton failed certificate validation twice on January 1.
+  Two later retry days remain. Drummond's linked robots endpoint returned
+  Retry-After. Stopped before requesting content. Its town listing provides
+  contact details without service terms. Retained only documented public
+  consortium benefits for these two systems. Both local reviews remain open.
+- The shared catalog alone does not establish reciprocal privileges.
+  The [Plains roster](https://plainslibrary.org/partner-libraries/) separately names
+  Drummond and Rosebud County in its resource-sharing group.
+
 ## 2027-01-01 · Michigan access reviews after batch 143
 
 - Matched eleven named Michigan systems to eight archived OverDrive
