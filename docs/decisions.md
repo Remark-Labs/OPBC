@@ -3458,6 +3458,26 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - MI0208. Mackinaw lists Otsego and St Ignace separately as places to show a card to obtain another card. The other listed partners accept the Mackinaw card directly.
 - MI0210. The Detroit Zoo partnership sells discounted tickets online without specifying a pass. Recorded a partner discount. The Library of Things gives examples of typical collections, so individual items remain unconfirmed.
 
+## Worker 2, 2027-01-01, twentieth batch
+
+- IL0189. Attached equipment loan terms from the borrowing page to the individual Tech to Go and children’s listings. The ABCmouse home and library links describe one service.
+- IL0191. The Services page lists items by name. Recorded benefits with sentences on the digital resources, pass and history pages. Omitted the login hint from the pass snapshot.
+- IL0192. The loan chart and the renewal text disagree about Playaway devices. Left those renewal rules out. The Lab lists a temporary appointment closure, which is included with the equipment.
+- IL0195. The Library of Things expressly makes the listed items available for checkout. Each item cites the sentence, its listing and the fee and loan rules. Omitted discontinued Boundless and unidentified app descriptions.
+- IL0200. Galva’s equipment article confirms a hotspot, CD player and DVD player. Other Library of Things items appear only beneath a heading. Omitted those and the Senior Center calendar.
+- IL0201. Geneseo states a $128 charge for an out-of-district card without specifying the term.
+- IL0202. Geneva repeats database descriptions by subject. Used the alphabetical list once. Omitted the conflicting Academic Search Complete and Elite listing.
+- IL0203. The card page allows borrowing with balances below $10. The borrowing page blocks at $9.99. Omitted this threshold and the scheduled Inventor’s Lab club.
+- IL0205. Moyer’s Services page consists of labels and a price list. Recorded benefits confirmed by the card and online resources pages.
+- IL0206. Kept Gillespie’s general offer to obtain missing materials under other. No sentence specified interlibrary loan. Omitted the login information from the homepage.
+- IL0207. Gilman-Danforth’s self-guided Story Walk is at the library. Skipped scheduled story times and the book club.
+- IL0208. Girard gives a $35 fee without a period. Its Services link points to a section on the homepage.
+- IL0209. The digital directory lists names with information links. Used the card page’s sentences for digital formats without attributing unsupported details to individual vendors.
+- IL0210. The Glencoe robots file timed out on both connection attempts. Recorded site_unreachable without reading content.
+- IL0209. The October 2026 social services article describes funding ending the previous April. Left current availability unconfirmed.
+- IL0211. The print and copy fee schedule provides explicit tiers beneath a generic zero-price display. Used the detailed schedule.
+- IL0212. The resource index gives names only. Used descriptions from the digital library and omitted the interlibrary loan login directions.
+
 ## Shard 6 · Michigan starting at MI0211
 
 - MI0211. The township page reproduces the library policy. The printable policy and application were not requested.
