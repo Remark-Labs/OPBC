@@ -20,7 +20,7 @@
   },
   "perks": [
     {
-      "type": "in_person_services",
+      "type": "document_services",
       "name": "Copying and printing",
       "details": "Copies and printing cost USD 0.15 per side.",
       "quote": "The Youngtown Library provides the following services to the community:\nCopying $0.15 a side\nPrinting $0.15 a side\nFaxing Free with a Youngtown Public Library card",
@@ -30,7 +30,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "in_person_services",
+      "type": "document_services",
       "name": "Faxing",
       "details": "Free faxing with a Youngtown library card.",
       "quote": "The Youngtown Library provides the following services to the community:\nCopying $0.15 a side\nPrinting $0.15 a side\nFaxing Free with a Youngtown Public Library card",
@@ -40,7 +40,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "public_computers_and_wifi",
       "name": "Wi-Fi",
       "details": "Free wireless internet.",
       "quote": "The Youngtown Library provides the following services to the community:\nCopying $0.15 a side\nPrinting $0.15 a side\nFaxing Free with a Youngtown Public Library card\nPublic Access Computers\nFree WIFI (Monday thru Friday)",
@@ -50,7 +50,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "in_person_services",
+      "type": "public_computers_and_wifi",
       "name": "Computer use card",
       "details": "Public computer access without proof of residence.",
       "quote": "A “computer use only” card can be obtained with a valid photo ID and without proof of residence.",
@@ -70,7 +70,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "Automatic renewal",
       "details": "Items automatically renew when there are no holds.",
       "quote": "Items will automatically renew up to the renewal limit of 4 renewals as long as there are no holds placed on the item. In addition, Patrons may call, go online, or renew items in person. There is no limit on the number of items that may be renewed. Items may not be renewed if an item is on hold for another patron.",
@@ -87,16 +87,6 @@
       "limits": "unknown",
       "restrictions": "Appointment required.",
       "url": "https://youngtownaz.org/departments/youngtown_public_library/historical_museum.php",
-      "date_read": "2027-01-01"
-    },
-    {
-      "type": "in_person_services",
-      "name": "Rather Be Reading Book Club",
-      "details": "Monthly book club on the first Tuesday.",
-      "quote": "Rather Be Reading Book Club meets the 1st Tuesday of each month at 10 a.m.",
-      "limits": "unknown",
-      "restrictions": "unknown",
-      "url": "https://youngtownaz.org/departments/youngtown_public_library/special_events.php",
       "date_read": "2027-01-01"
     }
   ],

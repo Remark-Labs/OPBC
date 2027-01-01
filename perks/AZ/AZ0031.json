@@ -40,7 +40,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "Automatic renewals",
       "details": "Eligible items renew automatically.",
       "quote": "Eligible items will be automatically renewed up to four times. Books, audiobooks and magazines will be renewed for three weeks. DVDs will be renewed for one week.",
@@ -50,7 +50,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "borrowing_holds_and_fines",
       "name": "Fine-free borrowing",
       "details": "No overdue fines. Lost or damaged materials incur replacement charges.",
       "quote": "Chandler Public Library does not charge fines for overdue material. As a courtesy to other users, we do ask that you return material promptly.\nLost or damaged items will be assessed replacement fees. Items go into lost status automatically when they are 15 days overdue, after the last available renewal (four renewals or less if there is a waiting list).",
@@ -80,7 +80,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "other",
+      "type": "public_computers_and_wifi",
       "name": "Wi-Fi",
       "details": "Use the library wireless network.",
       "quote": "Enjoy unlimited use during library hours. Just join the Chandler Public Library wireless network.",
@@ -90,7 +90,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "in_person_services",
+      "type": "document_services",
       "name": "Scanning stations",
       "details": "Scan to email, USB or online storage.",
       "quote": "Every library has a scan station capable of scanning and sending to an email address, saving to a USB drive, or saving online.",
@@ -100,7 +100,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "in_person_services",
+      "type": "document_services",
       "name": "Faxing",
       "details": "Send faxes free within the United States.",
       "quote": "Faxes can be sent anywhere in the United States for free.",
@@ -110,7 +110,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "in_person_services",
+      "type": "public_computers_and_wifi",
       "name": "Public computers",
       "details": "Computer access at all library locations.",
       "quote": "Computers are available for library cardholders at all Chandler Public Library locations. Each computer session starts at 60 minutes and may be extended if there are no users waiting for a computer.",
@@ -120,7 +120,7 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "in_person_services",
+      "type": "document_services",
       "name": "Printing",
       "details": "Print from library computers for USD 0.15 per black and white page or USD 0.50 per color page.",
       "quote": "Printing is available from library computers at a cost of 15¢ per black & white page and 50¢ per color page.",
@@ -130,12 +130,22 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "in_person_services",
+      "type": "document_services",
       "name": "Mobile printing",
       "details": "Submit prints from email-capable devices inside or outside the library.",
       "quote": "Prints can be sent from any email capable device, inside or outside the library.",
       "limits": "unknown",
       "restrictions": "unknown",
+      "url": "https://chandlerlibrary.org/technology-resources/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Guest computer pass",
+      "details": "Request a guest pass at the customer service desk.",
+      "quote": "Users who are not eligible for a free library card can request a guest computer pass at the customer service desk. Guest passes are limited to one per day, 60 minutes.",
+      "limits": "One 60-minute pass per day.",
+      "restrictions": "Users ineligible for a free card.",
       "url": "https://chandlerlibrary.org/technology-resources/",
       "date_read": "2027-01-01"
     }
