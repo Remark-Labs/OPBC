@@ -6,11 +6,11 @@ The coordinator uses `--write` to refresh this report and the README together.
 
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
-| 1. Final library statuses | 2,687 | 6,562 | Missing files: 6,476. Provisional outages: 86. |
-| 2. Site coverage | 2,147 | 7,102 | 6,476 missing and 626 access reviews open. Outstanding retry days: 172. |
-| 3. Perk evidence | 46,160 perks checked | 6,476 systems and 84 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
-| 4. Card fields | 2,773 systems | 6,476 systems | 4,209 quoted answers, 4,209 checked against archived text. 1,280 records have all six answers unknown. |
-| 5. State and DC records | 30 | 21 | Files: 30. Topics reviewed: 120/204. Supported benefits: 908. |
+| 1. Final library statuses | 2,737 | 6,512 | Missing files: 6,426. Provisional outages: 86. |
+| 2. Site coverage | 2,183 | 7,066 | 6,426 missing and 640 access reviews open. Outstanding retry days: 172. |
+| 3. Perk evidence | 47,209 perks checked | 6,426 systems and 80 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
+| 4. Card fields | 2,823 systems | 6,426 systems | 4,305 quoted answers, 4,305 checked against archived text. 1,301 records have all six answers unknown. |
+| 5. State and DC records | 31 | 20 | Files: 31. Topics reviewed: 124/204. Supported benefits: 953. |
 | 6. Accuracy audits | 0 precision, 0 recall | 100 precision, 30 recall | Awaiting a complete sampling frame and independent reviews. |
 | 7. README | 2 fields | 2 fields | Counts and as-of date computed. Both measured figures pending. |
 
@@ -19,14 +19,14 @@ The coordinator uses `--write` to refresh this report and the README together.
 | Shard | Assigned | Files | Read | Missing files |
 | --- | ---: | ---: | ---: | ---: |
 | 1 | 1,548 | 325 | 297 | 1,223 |
-| 2 | 1,536 | 566 | 401 | 970 |
+| 2 | 1,536 | 591 | 422 | 945 |
 | 3 | 1,536 | 533 | 380 | 1,003 |
 | 4 | 1,549 | 344 | 270 | 1,205 |
 | 5 | 1,537 | 514 | 413 | 1,023 |
-| 6 | 1,543 | 491 | 342 | 1,052 |
-| **All** | 9,249 | 2,773 | 2,103 | 6,476 |
+| 6 | 1,543 | 516 | 357 | 1,027 |
+| **All** | 9,249 | 2,823 | 2,139 | 6,426 |
 
-`blocked_by_robots` 106 · `done` 2,562 · `no_website` 33 · `nothing_found` 50 · `site_unreachable` 22
+`blocked_by_robots` 118 · `done` 2,598 · `no_website` 35 · `nothing_found` 50 · `site_unreachable` 22
 
 ## Evidence checks
 
@@ -286,6 +286,10 @@ two later, distinct UTC retry days are documented.
 - IL0256 — `done` — local site `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/IL0256.json))
 - IL0258 — `done` — local site blocked by robots ([review](../data/reviews/IL0258.json))
 - IL0266 — `done` — substantive read pending ([review](../data/reviews/IL0266.json))
+- IL0271 — `no_website`
+- IL0284 — `blocked_by_robots`
+- IL0295 — `blocked_by_robots`
+- IL0296 — `no_website`
 - IN0001 — `done` — local site blocked by robots ([review](../data/reviews/IN0001.json))
 - IN0005 — `done` — local site blocked by robots ([review](../data/reviews/IN0005.json))
 - IN0015 — `done` — local site blocked by robots ([review](../data/reviews/IN0015.json))
@@ -458,6 +462,16 @@ two later, distinct UTC retry days are documented.
 - MI0288 — `done` — local site blocked by robots ([review](../data/reviews/MI0288.json))
 - MI0289 — `done` — substantive read pending ([review](../data/reviews/MI0289.json))
 - MI0291 — `done` — local site blocked by robots ([review](../data/reviews/MI0291.json))
+- MI0297 — `blocked_by_robots`
+- MI0299 — `blocked_by_robots`
+- MI0303 — `blocked_by_robots`
+- MI0304 — `blocked_by_robots`
+- MI0307 — `blocked_by_robots`
+- MI0309 — `blocked_by_robots`
+- MI0310 — `blocked_by_robots`
+- MI0311 — `blocked_by_robots`
+- MI0317 — `blocked_by_robots`
+- MI0319 — `blocked_by_robots`
 - MN0097 — `done` — local site blocked by robots ([review](../data/reviews/MN0097.json))
 - MN0099 — `done` — substantive read pending ([review](../data/reviews/MN0099.json))
 - MN0111 — `done` — substantive read pending ([review](../data/reviews/MN0111.json))
