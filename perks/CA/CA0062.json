@@ -1,0 +1,461 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free for permanent and temporary California residents.",
+      "url": "https://lacountylibrary.org/library-cards-2/",
+      "date_read": "2027-01-01",
+      "quote": "Library cards are available for free to permanent and temporary residents of California."
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": {
+      "details": "Free for permanent and temporary California residents.",
+      "url": "https://lacountylibrary.org/library-cards-2/",
+      "date_read": "2027-01-01",
+      "quote": "Library cards are available for free to permanent and temporary residents of California."
+    },
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Online pre-registration before visiting the library.",
+      "url": "https://lacountylibrary.org/library-cards-2/",
+      "date_read": "2027-01-01",
+      "quote": "Are you planning to get a new LA County Library card? Complete our online pre-registration form before visiting your local library to help make the sign-up process faster and easier."
+    }
+  },
+  "perks": [
+    {
+      "type": "hotspots_and_devices",
+      "name": "Kindle Paperwhite",
+      "details": "Borrow a preloaded ereader at a participating library.",
+      "limits": "Three weeks with up to three renewals if no one is waiting.",
+      "restrictions": "Age 18+ or parental permission. Pickup at owning library.",
+      "url": "https://lacountylibrary.org/",
+      "date_read": "2027-01-01",
+      "quote": "Visit a participating library to check out or place a hold on a Kindle Paperwhite."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Laptop kiosks",
+      "details": "Check out laptops for in-library use.",
+      "limits": "Return before closing on the same day.",
+      "restrictions": "Card in good standing.",
+      "url": "https://lacountylibrary.org/",
+      "date_read": "2027-01-01",
+      "quote": "Laptops in this kiosk can be checked out by customers with a LA County Library card in good standing. The laptop is due back in the kiosk before the library closes on the same day it is checked out."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Books Unbanned",
+      "details": "Free access to the entire Libby ebook and audiobook collection.",
+      "limits": "Five concurrent loans on a one-year card.",
+      "restrictions": "California residents aged 13–18.",
+      "url": "https://lacountylibrary.org/library-cards-2/",
+      "date_read": "2027-01-01",
+      "quote": "To help support teenagers ages 13-18 years old in California, LA County Library’s Books Unbanned initiative offers free and unrestricted access to the Library’s entire digital eBook and audiobook collection on Libby, by OverDrive, which includes many frequently-banned titles."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Digital Library Card streaming",
+      "details": "Stream movies and television and download music for free.",
+      "limits": "unknown",
+      "restrictions": "Digital Library Card available to Los Angeles County residents aged 18 or older.",
+      "url": "https://lacountylibrary.org/library-cards-2/",
+      "date_read": "2027-01-01",
+      "quote": "Get a Digital Library Card to receive immediate, unlimited, and free access to LA County Library’s online resources, including eBooks and audiobooks, movie and TV streaming, and music downloads."
+    },
+    {
+      "type": "park_passes",
+      "name": "California State Library Parks Pass",
+      "details": "Free vehicle day use for one passenger vehicle seating up to nine or one highway-licensed motorcycle.",
+      "limits": "Two weeks, no renewal.",
+      "restrictions": "Adults with standard cards in good standing. Return in person to the lending location.",
+      "url": "https://lacountylibrary.org/parks-passes/",
+      "date_read": "2027-01-01",
+      "quote": "In partnership with the First Partner’s Office and the California State Library, State Parks are providing free vehicle day-use entry to over 200 participating state park units operated by State Parks to library-card holders. The California State Library Parks Pass is valid for entry of one passenger vehicle with capacity of nine people or less or one highway licensed motorcycle."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Borrowing limits",
+      "details": "Borrow physical materials.",
+      "limits": "50 items, or three on online digital and student cards.",
+      "restrictions": "Blocked above $10 owed or more than ten overdue items.",
+      "url": "https://lacountylibrary.org/borrowing-materials/",
+      "date_read": "2027-01-01",
+      "quote": "You can check out up to 50 items on your library card.",
+      "additional_sources": [
+        {
+          "quote": "Online digital cards and student cards can check out 3 items. Library accounts are blocked from checking out items if more than $10 is owed or if more than 10 items are overdue.",
+          "url": "https://lacountylibrary.org/borrowing-materials/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Automatic renewals",
+      "details": "Eligible loans renew on their due date without a waiting list.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lacountylibrary.org/borrowing-materials/",
+      "date_read": "2027-01-01",
+      "quote": "Materials will automatically renew on the due date, as long as they are eligible and there is not a waiting list."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Countywide returns",
+      "details": "Return items to any branch or bookdrop.",
+      "limits": "unknown",
+      "restrictions": "Learning & Workforce Chromebooks and tools must go to the original library.",
+      "url": "https://lacountylibrary.org/borrowing-materials/",
+      "date_read": "2027-01-01",
+      "quote": "You can return items at any LA County Library location or bookdrop, except Learning & Workforce Chromebooks and tools which must be returned to the library from which they were borrowed."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds and pickup",
+      "details": "Request items for delivery to a branch and receive pickup notices.",
+      "limits": "Up to 50 holds. Pickup within seven days.",
+      "restrictions": "unknown",
+      "url": "https://lacountylibrary.org/borrowing-materials/",
+      "date_read": "2027-01-01",
+      "quote": "If an item is not available or is located at another library, you can place a hold on it."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free borrowing",
+      "details": "No past, present or future late fees. Lost and damaged items still incur charges.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lacountylibrary.org/borrowing-materials/",
+      "date_read": "2027-01-01",
+      "quote": "All past, present, and future late fees have been eliminated."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Request materials outside the county collection.",
+      "limits": "$3 per item received plus any lender fees.",
+      "restrictions": "Subject to lender approval.",
+      "url": "https://lacountylibrary.org/borrowing-materials/",
+      "date_read": "2027-01-01",
+      "quote": "If an item is not in our LA County Library collection, we can request it for you from another library system through Interlibrary Loan.",
+      "additional_sources": [
+        {
+          "quote": "It is at the discretion of the owning library whether to loan the item. Be aware that many libraries do not loan audiovisual or recently published materials. A $3 fee per item is charged to your account when you receive the item, which can take several weeks to arrive. Loaning libraries may charge additional fees; you can indicate a maximum fee you are willing to pay. To use Interlibrary Loan, contact one of our LA County Library locations.",
+          "url": "https://lacountylibrary.org/borrowing-materials/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Digital magazines",
+      "details": "Download or stream magazines with a library card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lacountylibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "quote": "With your LA County Library card, you can download or stream eBooks, eAudiobooks, magazines, music, and movies on your computer, tablet, or phone. It's free and you'll never have to worry about overdue fines!"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Free ebooks and audiobooks.",
+      "limits": "Up to 15 items for 7, 14 or 21 days.",
+      "restrictions": "unknown",
+      "url": "https://lacountylibrary.org/ebooks-audiobooks/",
+      "date_read": "2027-01-01",
+      "quote": "Our most popular service is Libby with thousands of free eBooks and audiobooks available."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "details": "Free comics, ebooks and audiobooks.",
+      "limits": "Five checkouts per month for 21 days.",
+      "restrictions": "Account, card number, PIN and email required.",
+      "url": "https://lacountylibrary.org/ebooks-audiobooks/",
+      "date_read": "2027-01-01",
+      "quote": "Easily borrow free comics, eBooks, and audiobooks on Hoopla Digital!"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "BiblioBoard",
+      "details": "Independent and self-published ebooks.",
+      "limits": "No checkout or lending limit.",
+      "restrictions": "unknown",
+      "url": "https://lacountylibrary.org/ebooks-audiobooks/",
+      "date_read": "2027-01-01",
+      "quote": "We have three services that offer eBooks: Libby by OverDrive, Hoopla, and BiblioBoard."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Alexander Street Collections",
+      "details": "Access theatre, dance and music videos.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lacountylibrary.org/databases/",
+      "date_read": "2027-01-01",
+      "quote": "This exclusive collection of theatre, dance and music includes videos from The Royal Shakespeare company, Broadway and The National Theatre as well as audio from L.A. Theater Works, Smithsonian Global Sound for Libraries. This database is supported in whole or in part by funding provided by the State of California, administered by the California State Library."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "American Indian Movement and Native American Radicalism",
+      "details": "Research the movement using FBI documents.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lacountylibrary.org/databases/",
+      "date_read": "2027-01-01",
+      "quote": "Through extensive FBI documentation, this collection provides unparalleled insight into the motives, actions, and leadership of the American Indian Movement and the development of Native American radicalism."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse HelpNow",
+      "details": "Free K–12 tutoring in English, Spanish and Chinese.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lacountylibrary.org/databases/",
+      "date_read": "2027-01-01",
+      "quote": "Learning tools for all ages and levels! Homework Help provides free online K-12 tutors in math, science, English, social studies, essay review, and standardized test prep, available in English, Spanish, and Chinese. Adults can receive live job coaching, real-time interview practice, full-service resume review, and interview Preparation—choose JobNow from the main menu to get started."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse JobNow",
+      "details": "Live job coaching, interview practice and resume review for adults.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lacountylibrary.org/databases/",
+      "date_read": "2027-01-01",
+      "quote": "Adults can receive live job coaching, real-time interview practice, full-service resume review, and interview Preparation—choose JobNow from the main menu to get started."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "California Courts Self-Help Center",
+      "details": "Find legal self-help information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lacountylibrary.org/databases/",
+      "date_read": "2027-01-01",
+      "quote": "The Self-Help Center will help you find assistance and information, work better with an attorney, and represent yourself in some legal matters."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Gale eBooks",
+      "details": "Browse ebooks by subject.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lacountylibrary.org/databases/",
+      "date_read": "2027-01-01",
+      "quote": "Browse eBooks on art, business, education, the environment, health, history, law, literature, social sciences, science, and technology."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "HeritageQuest Online",
+      "details": "Search census records and city directories.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lacountylibrary.org/databases/",
+      "date_read": "2027-01-01",
+      "quote": "Search US Federal Census records, City Directories, Freedman's Bank Records for African American genealogy research, and US Indian Census rolls. Your library card number is your barcode ID."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Japanese relocation camp newspapers",
+      "details": "Research historical camp newspapers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lacountylibrary.org/databases/",
+      "date_read": "2027-01-01",
+      "quote": "This digital collection of Japanese relocation camp newspapers records the concerns and day-to-day life of interned Japanese-Americans."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "details": "Stream films for free.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lacountylibrary.org/databases/",
+      "date_read": "2027-01-01",
+      "quote": "Stream films for free from a large collection of independent, documentary, foreign language, and art films."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Khan Academy",
+      "details": "Free online education.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lacountylibrary.org/databases/",
+      "date_read": "2027-01-01",
+      "quote": "Khan Academy provides free, world-class education for anyone, anywhere."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Legal Information Reference Center",
+      "details": "Search legal reference works and find forms.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lacountylibrary.org/databases/",
+      "date_read": "2027-01-01",
+      "quote": "Search full-text legal self-help reference works and get free legal forms. Topics covered include business law, financial planning, family law, property and real estate law, and rights and disputes."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Literature Resource Center",
+      "details": "Find literary criticism and biographies.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lacountylibrary.org/databases/",
+      "date_read": "2027-01-01",
+      "quote": "Find literary criticism, biographies, overviews of literary topics, and works from all genres, disciplines, time periods, and regions of the world."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Mergent Archives",
+      "details": "Research archival material.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lacountylibrary.org/databases/",
+      "date_read": "2027-01-01",
+      "quote": "Mergent Archives is an online database providing you with access to a vast, indexed collection of corporate and industry related documents."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "PressReader",
+      "details": "Read newspapers and magazines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lacountylibrary.org/databases/",
+      "date_read": "2027-01-01",
+      "quote": "Access popular newspapers and magazines, including La Opinion, Variety, and Newsweek, via your browser or mobile app. Log in with your library card and PIN to enjoy unlimited access. Enjoy PressReader on the go with their app from Apple and Google. Learn more about PressReader with this video."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ProQuest eLibrary",
+      "details": "Search reference and periodical content.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lacountylibrary.org/databases/",
+      "date_read": "2027-01-01",
+      "quote": "This general reference tool delivers a large reference collection of periodical and digital media content for elementary students, college-prep and college-level researchers, and professional educators."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "SIRS Issues Researcher",
+      "details": "Research issues across multiple sources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lacountylibrary.org/databases/",
+      "date_read": "2027-01-01",
+      "quote": "This resource offers balanced content selections from more than 2,000 global sources."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "TeachingBooks",
+      "details": "Explore resources for children’s and young adult literature.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lacountylibrary.org/databases/",
+      "date_read": "2027-01-01",
+      "quote": "TeachingBooks provides enhanced content to children's and young adult books including author videos, teaching content, and reader's advisory."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "ProQuest U.S. Newsstream",
+      "details": "Read national and regional newspapers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://lacountylibrary.org/databases/",
+      "date_read": "2027-01-01",
+      "quote": "Access the 10 most respected major national and regional newspapers including the Los Angeles Times, New York Times, Wall Street Journal, Christian Science Monitor, and USA Today."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Gale Courses",
+      "details": "Online instructor-led courses.",
+      "limits": "Six free courses per calendar year.",
+      "restrictions": "Card in good standing.",
+      "url": "https://lacountylibrary.org/databases/",
+      "date_read": "2027-01-01",
+      "quote": "A wide range of interactive courses, led by expert instructors, can be taken entirely online. As a library cardholder in good standing, you can take 6 courses per calendar year at no cost."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LinkedIn Learning",
+      "details": "Study software, creative and business skills online.",
+      "limits": "Unlimited courses.",
+      "restrictions": "Account with library card and PIN.",
+      "url": "https://lacountylibrary.org/databases/",
+      "date_read": "2027-01-01",
+      "quote": "LinkedIn Learning provides a vast library of streamable online instructional videos covering the latest software, creative, and business skills."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "details": "Free news access.",
+      "limits": "Renew code every 72 hours.",
+      "restrictions": "New York Times account.",
+      "url": "https://lacountylibrary.org/databases/",
+      "date_read": "2027-01-01",
+      "quote": "Get free, unlimited access to the New York Times."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Metro TAP cards",
+      "details": "Buy transit cards or reload fare.",
+      "limits": "New cards cost $2.",
+      "restrictions": "No sales at Avalon. Cash or applicable Metro coupons. New reduced-fare cards through Metro only.",
+      "url": "https://lacountylibrary.org/metro-tap-cards/",
+      "date_read": "2027-01-01",
+      "quote": "LA County Library has partnered with Metro to sell and re-load TAP cards at all library locations.*",
+      "additional_sources": [
+        {
+          "quote": "You can get new TAP cards ($2.00) and adding fare to existing cards.",
+          "url": "https://lacountylibrary.org/metro-tap-cards/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://lacountylibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://lacountylibrary.org/library-cards-2/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://lacountylibrary.org/parks-passes/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://lacountylibrary.org/borrowing-materials/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://lacountylibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://lacountylibrary.org/ebooks-audiobooks/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://lacountylibrary.org/databases/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://lacountylibrary.org/metro-tap-cards/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
