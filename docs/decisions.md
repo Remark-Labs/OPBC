@@ -1,5 +1,28 @@
 # Decisions
 
+## 2027-01-01 · Local and partner reviews after #194 and #195
+
+- Hadley’s [library FAQ](https://www.hadleypubliclibrary.org/faq)
+  confirms CW MARS membership and its
+  [local history page](https://www.hadleypubliclibrary.org/margaret-noble-freeman-local-history-room)
+  identifies Hadley, Massachusetts. The municipality's earlier refusal
+  stands. Read the library's own site and recorded 38 benefits. Applied
+  the resident restriction to the Library of Things, including hotspots,
+  and used the shorter two-week hotspot term. The local pass list confirms
+  DCR parking without relying on a former name in the state directory.
+- Recorded 15 digital benefits for MA0087, MA0113, MA0122, NH0244, NH0247
+  and NJ0006. Kept local coverage open. Easthampton's municipal overview,
+  the Cuttyhunk listing (MA0109) and Gilsum's activity notices do not
+  document substantive local borrowing terms. Kept the two Massachusetts
+  robots exclusions and the Hanover and Randolph refusals. Northfield's
+  former domain remains unresolved. South Jersey Regional Library
+  Cooperative lists Otto Bruyns Public Library by name.
+- Retained NH0246 as a local review with nothing found. The town's
+  [closure notice](https://www.townofshelburnenh.gov/community-room)
+  establishes the outcome. No replacement room benefit or outage inferred.
+  Checked 159 excerpts against 12 snapshots and all 17 page entries
+  against cached robots policies.
+
 ## 2027-01-01 · Minnesota from Faribault through Albert Lea
 
 - Matched MN0075 through MN0069 in descending order against the

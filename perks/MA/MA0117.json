@@ -1,0 +1,706 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Borrow with a card from another CW MARS member library.",
+      "quote": "Yes! HPL is a CWMARS member library, which means that you can borrow our materials with a library card from another member library, return most materials borrowed from other member libraries in Hadley (and vice versa), and make requests for materials from other libraries for pick-up in Hadley. There are many other benefits of being a CWMARS member library!",
+      "url": "https://www.hadleypubliclibrary.org/faq",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "interlibrary_loan",
+      "name": "CW MARS requests",
+      "details": "Request items from other libraries for pickup in Hadley.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Yes! HPL is a CWMARS member library, which means that you can borrow our materials with a library card from another member library, return most materials borrowed from other member libraries in Hadley (and vice versa), and make requests for materials from other libraries for pick-up in Hadley. There are many other benefits of being a CWMARS member library!",
+      "url": "https://www.hadleypubliclibrary.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "CW MARS returns",
+      "details": "Return most materials across member libraries.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Yes! HPL is a CWMARS member library, which means that you can borrow our materials with a library card from another member library, return most materials borrowed from other member libraries in Hadley (and vice versa), and make requests for materials from other libraries for pick-up in Hadley. There are many other benefits of being a CWMARS member library!",
+      "url": "https://www.hadleypubliclibrary.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Loans and renewals",
+      "details": "Books, audiobooks and music CDs circulate for three weeks. DVDs and magazines for one week.",
+      "limits": "One automatic renewal except hotspots, subject to account validity. Additional extensions by request for Hadley items without a waiting patron.",
+      "restrictions": "unknown",
+      "quote": "How long can I borrow library items?\nThat depends on the type of item!\nBooks, audio books, music CDs, and Library of Things items circulate for three weeks\nWi-fi Hot Spots circulate for two weeks\nDVDs and magazines circulate for one week\nWith the exception of Hot Spots, all items have one renewal that will take place automatically assuming your library account is not blocked, expired, or otherwise invalidated.",
+      "url": "https://www.hadleypubliclibrary.org/faq",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "We are almost always able to extend the loan of an item from the Hadley collection for you...just ask! The only time that we cannot is when there is another patron waiting for your item. In that case we will be glad to place a hold for another copy of your item! We cannot extend the loan duration of items that belong to other libraries. If you need more time, please contact the owning library directly. They are usually happy to help.",
+          "url": "https://www.hadleypubliclibrary.org/faq",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free borrowing",
+      "details": "No overdue fines at Hadley.",
+      "limits": "Replacement charges apply to lost or damaged materials.",
+      "restrictions": "unknown",
+      "quote": "Does HPL charge overdue fines?\nNo! In September 2022, CWMARS' Users Council voted to go fine-free as a network. As of May, 2024 95% of network libraries no longer charged fees for late materials. Lost or damaged materials, however, will still be assessed for the cost of their replacement.",
+      "url": "https://www.hadleypubliclibrary.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Access CW MARS ebooks and audiobooks.",
+      "limits": "unknown",
+      "restrictions": "Library card and PIN.",
+      "quote": "The best way to access eBooks and eAudio is by downloading the Libby app by Overdrive. Libby has many great features and is very easy to use! Learn more about Libby (and where to get it!) here. Don’t forget, you’ll need your library card and PIN to access Libby!",
+      "url": "https://www.hadleypubliclibrary.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Ten public computers for printing and scanning.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Yes, the library has ten public computers from which you can print or scan a document to. The public printer/copier also has the ability to receive an emailed attachment by email and print it. You can use the QR code next to the printer to address the email. Supported formats for emailed print jobs are:",
+      "url": "https://www.hadleypubliclibrary.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Print from a public computer, an emailed attachment or a laptop via USB.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Yes, the library has ten public computers from which you can print or scan a document to. The public printer/copier also has the ability to receive an emailed attachment by email and print it. You can use the QR code next to the printer to address the email. Supported formats for emailed print jobs are:\nDocument files: PDF, TXT, and Microsoft Office files\nImage files: JPEG, BMP, GIF, PNG, and TIFF\nThe library maintains a second printer (not on the network) that a user may connect to via our USB printer cable to print from a laptop.",
+      "url": "https://www.hadleypubliclibrary.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Scan a document to a library computer.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Yes, the library has ten public computers from which you can print or scan a document to. The public printer/copier also has the ability to receive an emailed attachment by email and print it. You can use the QR code next to the printer to address the email. Supported formats for emailed print jobs are:",
+      "url": "https://www.hadleypubliclibrary.org/faq",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "OverDrive",
+      "details": "Read CW MARS digital magazines.",
+      "limits": "unknown",
+      "restrictions": "CW MARS library card.",
+      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+      "url": "https://cwmars.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Support - CW MARS - OverDrive",
+          "url": "https://cwmars.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Magazines",
+          "url": "https://cwmars.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Yes! HPL is a CWMARS member library, which means that you can borrow our materials with a library card from another member library, return most materials borrowed from other member libraries in Hadley (and vice versa), and make requests for materials from other libraries for pick-up in Hadley. There are many other benefits of being a CWMARS member library!",
+          "url": "https://www.hadleypubliclibrary.org/faq",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive partner borrowing",
+      "details": "Borrow titles from seven partner collections.",
+      "limits": "unknown",
+      "restrictions": "CW MARS card.",
+      "quote": "You can use your CW MARS card to borrow titles from these partner libraries:\nBoston Public Library\nCLAMS\nMerrimack Valley Library Consortium\nMinuteman Library Network\nNOBLE: North of Boston Library Exchange\nOld Colony Library Network\nSAILS Library Network",
+      "url": "https://cwmars.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Yes! HPL is a CWMARS member library, which means that you can borrow our materials with a library card from another member library, return most materials borrowed from other member libraries in Hadley (and vice versa), and make requests for materials from other libraries for pick-up in Hadley. There are many other benefits of being a CWMARS member library!",
+          "url": "https://www.hadleypubliclibrary.org/faq",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Eric Carle Picture Book Museum",
+      "details": "An admission pass is available for Eric Carle Picture Book Museum.",
+      "limits": "Two days, first come. No CW MARS holds. Admits two adults & four children.",
+      "restrictions": "unknown",
+      "quote": "Through the ongoing support of Friends of Hadley Public Library, we are proud to provide the following museum passes.\nEach pass circulates for 2 days on a first-come, first-served basis. Passes are not holdable via CWMARS, however you can check the availability of each pass in the catalog, as well as find additional available passes at neighboring libraries. Terms of admission vary with each pass.",
+      "url": "https://www.hadleypubliclibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Eric Carle Picture Book Museum (admits two adults & four children)",
+          "url": "https://www.hadleypubliclibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Forest Park Zoo",
+      "details": "An admission pass is available for Forest Park Zoo.",
+      "limits": "Two days, first come. No CW MARS holds. Admits five.",
+      "restrictions": "unknown",
+      "quote": "Through the ongoing support of Friends of Hadley Public Library, we are proud to provide the following museum passes.\nEach pass circulates for 2 days on a first-come, first-served basis. Passes are not holdable via CWMARS, however you can check the availability of each pass in the catalog, as well as find additional available passes at neighboring libraries. Terms of admission vary with each pass.",
+      "url": "https://www.hadleypubliclibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Forest Park Zoo (admits five)",
+          "url": "https://www.hadleypubliclibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Hancock-Shaker Village",
+      "details": "An admission pass is available for Hancock-Shaker Village.",
+      "limits": "Two days, first come. No CW MARS holds. Admits two adults & all children.",
+      "restrictions": "unknown",
+      "quote": "Through the ongoing support of Friends of Hadley Public Library, we are proud to provide the following museum passes.\nEach pass circulates for 2 days on a first-come, first-served basis. Passes are not holdable via CWMARS, however you can check the availability of each pass in the catalog, as well as find additional available passes at neighboring libraries. Terms of admission vary with each pass.",
+      "url": "https://www.hadleypubliclibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Hancock-Shaker Village (admits two adults & all children)",
+          "url": "https://www.hadleypubliclibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Historic Deerfield",
+      "details": "An admission pass is available for Historic Deerfield.",
+      "limits": "Two days, first come. No CW MARS holds. Admits four.",
+      "restrictions": "unknown",
+      "quote": "Through the ongoing support of Friends of Hadley Public Library, we are proud to provide the following museum passes.\nEach pass circulates for 2 days on a first-come, first-served basis. Passes are not holdable via CWMARS, however you can check the availability of each pass in the catalog, as well as find additional available passes at neighboring libraries. Terms of admission vary with each pass.",
+      "url": "https://www.hadleypubliclibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Historic Deerfield (admits four)",
+          "url": "https://www.hadleypubliclibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "park_passes",
+      "name": "Mass. DCR Parks",
+      "details": "A parking pass is available for Mass. DCR Parks.",
+      "limits": "Two days, first come. No CW MARS holds. Parking for one vehicle.",
+      "restrictions": "unknown",
+      "quote": "Through the ongoing support of Friends of Hadley Public Library, we are proud to provide the following museum passes.\nEach pass circulates for 2 days on a first-come, first-served basis. Passes are not holdable via CWMARS, however you can check the availability of each pass in the catalog, as well as find additional available passes at neighboring libraries. Terms of admission vary with each pass.",
+      "url": "https://www.hadleypubliclibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Mass. DCR Parks (parking for one vehicle)",
+          "url": "https://www.hadleypubliclibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Mass MoCA",
+      "details": "An admission pass is available for Mass MoCA.",
+      "limits": "Two days, first come. No CW MARS holds. Admits two adults & four children.",
+      "restrictions": "unknown",
+      "quote": "Through the ongoing support of Friends of Hadley Public Library, we are proud to provide the following museum passes.\nEach pass circulates for 2 days on a first-come, first-served basis. Passes are not holdable via CWMARS, however you can check the availability of each pass in the catalog, as well as find additional available passes at neighboring libraries. Terms of admission vary with each pass.",
+      "url": "https://www.hadleypubliclibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Mass MoCA (admits two adults & four children)",
+          "url": "https://www.hadleypubliclibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Porter-Phelps-Huntington Museum",
+      "details": "An admission pass is available for Porter-Phelps-Huntington Museum.",
+      "limits": "Two days, first come. No CW MARS holds. Admits four.",
+      "restrictions": "unknown",
+      "quote": "Through the ongoing support of Friends of Hadley Public Library, we are proud to provide the following museum passes.\nEach pass circulates for 2 days on a first-come, first-served basis. Passes are not holdable via CWMARS, however you can check the availability of each pass in the catalog, as well as find additional available passes at neighboring libraries. Terms of admission vary with each pass.",
+      "url": "https://www.hadleypubliclibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Porter-Phelps-Huntington Museum (admits four)",
+          "url": "https://www.hadleypubliclibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "New Salem Museum of Fine Art",
+      "details": "An admission pass is available for New Salem Museum of Fine Art.",
+      "limits": "Two days, first come. No CW MARS holds.",
+      "restrictions": "unknown",
+      "quote": "Through the ongoing support of Friends of Hadley Public Library, we are proud to provide the following museum passes.\nEach pass circulates for 2 days on a first-come, first-served basis. Passes are not holdable via CWMARS, however you can check the availability of each pass in the catalog, as well as find additional available passes at neighboring libraries. Terms of admission vary with each pass.",
+      "url": "https://www.hadleypubliclibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "New Salem Museum of Fine Art",
+          "url": "https://www.hadleypubliclibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "The Clark Museum",
+      "details": "An admission pass is available for The Clark Museum.",
+      "limits": "Two days, first come. No CW MARS holds. Admits one adult.",
+      "restrictions": "unknown",
+      "quote": "Through the ongoing support of Friends of Hadley Public Library, we are proud to provide the following museum passes.\nEach pass circulates for 2 days on a first-come, first-served basis. Passes are not holdable via CWMARS, however you can check the availability of each pass in the catalog, as well as find additional available passes at neighboring libraries. Terms of admission vary with each pass.",
+      "url": "https://www.hadleypubliclibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Clark Museum (admits one adult)",
+          "url": "https://www.hadleypubliclibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Wistariahurst Museum",
+      "details": "An admission pass is available for Wistariahurst Museum.",
+      "limits": "Two days, first come. No CW MARS holds.",
+      "restrictions": "unknown",
+      "quote": "Through the ongoing support of Friends of Hadley Public Library, we are proud to provide the following museum passes.\nEach pass circulates for 2 days on a first-come, first-served basis. Passes are not holdable via CWMARS, however you can check the availability of each pass in the catalog, as well as find additional available passes at neighboring libraries. Terms of admission vary with each pass.",
+      "url": "https://www.hadleypubliclibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Wistariahurst Museum",
+          "url": "https://www.hadleypubliclibrary.org/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Kill A Watt by P3",
+      "details": "Borrow through the Hadley Library of Things.",
+      "limits": "First come, no holds. Three weeks with one automatic renewal on a valid unblocked account.",
+      "restrictions": "Hadley residents with a valid library card in good standing.",
+      "quote": "The HPL Library of Things (LOT) is a small, but growing, collection of useful items that our Hadley patrons may borrow as needed. This is especially useful with items that many people may find useful on occasion, but not enough to own and/or store them individually. It's a shared resource within the community, like the library itself, that all can contribute to and benefit from.\nBecause of the limited nature of the Library of Things, this collection is reserved for use by Hadley residents at this time. Patrons must have a valid library card in good standing to borrow these items. Items are not holdable and are available on a first come, first served basis. Click on the the photo of any item that you are interested in borrowing and you will be taken to the LOT record in the CWMARS catalog, which shows the current availability of each item.",
+      "url": "https://www.hadleypubliclibrary.org/hpl-library-of-things-1",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "LOT 001 - KILL A WATT BY P3",
+          "url": "https://www.hadleypubliclibrary.org/hpl-library-of-things-1",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Books, audio books, music CDs, and Library of Things items circulate for three weeks\nWi-fi Hot Spots circulate for two weeks\nDVDs and magazines circulate for one week\nWith the exception of Hot Spots, all items have one renewal that will take place automatically assuming your library account is not blocked, expired, or otherwise invalidated.",
+          "url": "https://www.hadleypubliclibrary.org/faq",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Logitech Blue Yeti Nano USB microphone",
+      "details": "Borrow through the Hadley Library of Things.",
+      "limits": "First come, no holds. Three weeks with one automatic renewal on a valid unblocked account.",
+      "restrictions": "Hadley residents with a valid library card in good standing.",
+      "quote": "The HPL Library of Things (LOT) is a small, but growing, collection of useful items that our Hadley patrons may borrow as needed. This is especially useful with items that many people may find useful on occasion, but not enough to own and/or store them individually. It's a shared resource within the community, like the library itself, that all can contribute to and benefit from.\nBecause of the limited nature of the Library of Things, this collection is reserved for use by Hadley residents at this time. Patrons must have a valid library card in good standing to borrow these items. Items are not holdable and are available on a first come, first served basis. Click on the the photo of any item that you are interested in borrowing and you will be taken to the LOT record in the CWMARS catalog, which shows the current availability of each item.",
+      "url": "https://www.hadleypubliclibrary.org/hpl-library-of-things-1",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "LOT 002 - LOGITECH BLUE YETI NANO USB MICROPHONE",
+          "url": "https://www.hadleypubliclibrary.org/hpl-library-of-things-1",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Books, audio books, music CDs, and Library of Things items circulate for three weeks\nWi-fi Hot Spots circulate for two weeks\nDVDs and magazines circulate for one week\nWith the exception of Hot Spots, all items have one renewal that will take place automatically assuming your library account is not blocked, expired, or otherwise invalidated.",
+          "url": "https://www.hadleypubliclibrary.org/faq",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Tripp-Lite dual USB port mobile power bank",
+      "details": "Borrow through the Hadley Library of Things.",
+      "limits": "First come, no holds. Three weeks with one automatic renewal on a valid unblocked account.",
+      "restrictions": "Hadley residents with a valid library card in good standing.",
+      "quote": "The HPL Library of Things (LOT) is a small, but growing, collection of useful items that our Hadley patrons may borrow as needed. This is especially useful with items that many people may find useful on occasion, but not enough to own and/or store them individually. It's a shared resource within the community, like the library itself, that all can contribute to and benefit from.\nBecause of the limited nature of the Library of Things, this collection is reserved for use by Hadley residents at this time. Patrons must have a valid library card in good standing to borrow these items. Items are not holdable and are available on a first come, first served basis. Click on the the photo of any item that you are interested in borrowing and you will be taken to the LOT record in the CWMARS catalog, which shows the current availability of each item.",
+      "url": "https://www.hadleypubliclibrary.org/hpl-library-of-things-1",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "LOT 003 - TRIPP-LITE DUAL USB PORT MOBILE POWER BANK",
+          "url": "https://www.hadleypubliclibrary.org/hpl-library-of-things-1",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Books, audio books, music CDs, and Library of Things items circulate for three weeks\nWi-fi Hot Spots circulate for two weeks\nDVDs and magazines circulate for one week\nWith the exception of Hot Spots, all items have one renewal that will take place automatically assuming your library account is not blocked, expired, or otherwise invalidated.",
+          "url": "https://www.hadleypubliclibrary.org/faq",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "USB to Lightning charging cables",
+      "details": "Borrow through the Hadley Library of Things.",
+      "limits": "First come, no holds. Three weeks with one automatic renewal on a valid unblocked account.",
+      "restrictions": "Hadley residents with a valid library card in good standing.",
+      "quote": "The HPL Library of Things (LOT) is a small, but growing, collection of useful items that our Hadley patrons may borrow as needed. This is especially useful with items that many people may find useful on occasion, but not enough to own and/or store them individually. It's a shared resource within the community, like the library itself, that all can contribute to and benefit from.\nBecause of the limited nature of the Library of Things, this collection is reserved for use by Hadley residents at this time. Patrons must have a valid library card in good standing to borrow these items. Items are not holdable and are available on a first come, first served basis. Click on the the photo of any item that you are interested in borrowing and you will be taken to the LOT record in the CWMARS catalog, which shows the current availability of each item.",
+      "url": "https://www.hadleypubliclibrary.org/hpl-library-of-things-1",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "LOT 004 - LOT 006 USB TO LIGHTNING CHARGING CABLES (iPHONE COMPATIBLE)",
+          "url": "https://www.hadleypubliclibrary.org/hpl-library-of-things-1",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Books, audio books, music CDs, and Library of Things items circulate for three weeks\nWi-fi Hot Spots circulate for two weeks\nDVDs and magazines circulate for one week\nWith the exception of Hot Spots, all items have one renewal that will take place automatically assuming your library account is not blocked, expired, or otherwise invalidated.",
+          "url": "https://www.hadleypubliclibrary.org/faq",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "USB to USB-C cables",
+      "details": "Borrow through the Hadley Library of Things.",
+      "limits": "First come, no holds. Three weeks with one automatic renewal on a valid unblocked account.",
+      "restrictions": "Hadley residents with a valid library card in good standing.",
+      "quote": "The HPL Library of Things (LOT) is a small, but growing, collection of useful items that our Hadley patrons may borrow as needed. This is especially useful with items that many people may find useful on occasion, but not enough to own and/or store them individually. It's a shared resource within the community, like the library itself, that all can contribute to and benefit from.\nBecause of the limited nature of the Library of Things, this collection is reserved for use by Hadley residents at this time. Patrons must have a valid library card in good standing to borrow these items. Items are not holdable and are available on a first come, first served basis. Click on the the photo of any item that you are interested in borrowing and you will be taken to the LOT record in the CWMARS catalog, which shows the current availability of each item.",
+      "url": "https://www.hadleypubliclibrary.org/hpl-library-of-things-1",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "LOT 007 - LOT 008 USB TO USB-C CABLES (ANDROID COMPATIBLE)",
+          "url": "https://www.hadleypubliclibrary.org/hpl-library-of-things-1",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Books, audio books, music CDs, and Library of Things items circulate for three weeks\nWi-fi Hot Spots circulate for two weeks\nDVDs and magazines circulate for one week\nWith the exception of Hot Spots, all items have one renewal that will take place automatically assuming your library account is not blocked, expired, or otherwise invalidated.",
+          "url": "https://www.hadleypubliclibrary.org/faq",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Sony CFD-10 CD radio cassette recorder",
+      "details": "Borrow through the Hadley Library of Things.",
+      "limits": "First come, no holds. Three weeks with one automatic renewal on a valid unblocked account.",
+      "restrictions": "Hadley residents with a valid library card in good standing.",
+      "quote": "The HPL Library of Things (LOT) is a small, but growing, collection of useful items that our Hadley patrons may borrow as needed. This is especially useful with items that many people may find useful on occasion, but not enough to own and/or store them individually. It's a shared resource within the community, like the library itself, that all can contribute to and benefit from.\nBecause of the limited nature of the Library of Things, this collection is reserved for use by Hadley residents at this time. Patrons must have a valid library card in good standing to borrow these items. Items are not holdable and are available on a first come, first served basis. Click on the the photo of any item that you are interested in borrowing and you will be taken to the LOT record in the CWMARS catalog, which shows the current availability of each item.",
+      "url": "https://www.hadleypubliclibrary.org/hpl-library-of-things-1",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "LOT 009 - SONY CFD-10 CD RADIO CASSETTE-RECORDER",
+          "url": "https://www.hadleypubliclibrary.org/hpl-library-of-things-1",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Books, audio books, music CDs, and Library of Things items circulate for three weeks\nWi-fi Hot Spots circulate for two weeks\nDVDs and magazines circulate for one week\nWith the exception of Hot Spots, all items have one renewal that will take place automatically assuming your library account is not blocked, expired, or otherwise invalidated.",
+          "url": "https://www.hadleypubliclibrary.org/faq",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Makala ukuleles",
+      "details": "Borrow through the Hadley Library of Things.",
+      "limits": "First come, no holds. Three weeks with one automatic renewal on a valid unblocked account.",
+      "restrictions": "Hadley residents with a valid library card in good standing.",
+      "quote": "The HPL Library of Things (LOT) is a small, but growing, collection of useful items that our Hadley patrons may borrow as needed. This is especially useful with items that many people may find useful on occasion, but not enough to own and/or store them individually. It's a shared resource within the community, like the library itself, that all can contribute to and benefit from.\nBecause of the limited nature of the Library of Things, this collection is reserved for use by Hadley residents at this time. Patrons must have a valid library card in good standing to borrow these items. Items are not holdable and are available on a first come, first served basis. Click on the the photo of any item that you are interested in borrowing and you will be taken to the LOT record in the CWMARS catalog, which shows the current availability of each item.",
+      "url": "https://www.hadleypubliclibrary.org/hpl-library-of-things-1",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "LOT 010 - LOT 014 MAKALA UKULELES",
+          "url": "https://www.hadleypubliclibrary.org/hpl-library-of-things-1",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Books, audio books, music CDs, and Library of Things items circulate for three weeks\nWi-fi Hot Spots circulate for two weeks\nDVDs and magazines circulate for one week\nWith the exception of Hot Spots, all items have one renewal that will take place automatically assuming your library account is not blocked, expired, or otherwise invalidated.",
+          "url": "https://www.hadleypubliclibrary.org/faq",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Ovation Balladeer acoustic guitar and case",
+      "details": "Borrow through the Hadley Library of Things.",
+      "limits": "First come, no holds. Three weeks with one automatic renewal on a valid unblocked account.",
+      "restrictions": "Hadley residents with a valid library card in good standing.",
+      "quote": "The HPL Library of Things (LOT) is a small, but growing, collection of useful items that our Hadley patrons may borrow as needed. This is especially useful with items that many people may find useful on occasion, but not enough to own and/or store them individually. It's a shared resource within the community, like the library itself, that all can contribute to and benefit from.\nBecause of the limited nature of the Library of Things, this collection is reserved for use by Hadley residents at this time. Patrons must have a valid library card in good standing to borrow these items. Items are not holdable and are available on a first come, first served basis. Click on the the photo of any item that you are interested in borrowing and you will be taken to the LOT record in the CWMARS catalog, which shows the current availability of each item.",
+      "url": "https://www.hadleypubliclibrary.org/hpl-library-of-things-1",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "LOT 015 - OVATION BALLADEER ACOUSTIC GUITAR & CASE",
+          "url": "https://www.hadleypubliclibrary.org/hpl-library-of-things-1",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Books, audio books, music CDs, and Library of Things items circulate for three weeks\nWi-fi Hot Spots circulate for two weeks\nDVDs and magazines circulate for one week\nWith the exception of Hot Spots, all items have one renewal that will take place automatically assuming your library account is not blocked, expired, or otherwise invalidated.",
+          "url": "https://www.hadleypubliclibrary.org/faq",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "MiFi X Pro 5G mobile hotspot",
+      "details": "Borrow through the Hadley Library of Things.",
+      "limits": "First come, no holds. Two weeks. Excluded from automatic renewal.",
+      "restrictions": "Hadley residents with a valid library card in good standing.",
+      "quote": "The HPL Library of Things (LOT) is a small, but growing, collection of useful items that our Hadley patrons may borrow as needed. This is especially useful with items that many people may find useful on occasion, but not enough to own and/or store them individually. It's a shared resource within the community, like the library itself, that all can contribute to and benefit from.\nBecause of the limited nature of the Library of Things, this collection is reserved for use by Hadley residents at this time. Patrons must have a valid library card in good standing to borrow these items. Items are not holdable and are available on a first come, first served basis. Click on the the photo of any item that you are interested in borrowing and you will be taken to the LOT record in the CWMARS catalog, which shows the current availability of each item.",
+      "url": "https://www.hadleypubliclibrary.org/hpl-library-of-things-1",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "LOT 016 - LOT 020 MIFI X PRO 5G MOBILE HOT SPOT",
+          "url": "https://www.hadleypubliclibrary.org/hpl-library-of-things-1",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Books, audio books, music CDs, and Library of Things items circulate for three weeks\nWi-fi Hot Spots circulate for two weeks\nDVDs and magazines circulate for one week\nWith the exception of Hot Spots, all items have one renewal that will take place automatically assuming your library account is not blocked, expired, or otherwise invalidated.",
+          "url": "https://www.hadleypubliclibrary.org/faq",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Casio CT-X700 portable keyboard",
+      "details": "Borrow through the Hadley Library of Things.",
+      "limits": "First come, no holds. Three weeks with one automatic renewal on a valid unblocked account.",
+      "restrictions": "Hadley residents with a valid library card in good standing.",
+      "quote": "The HPL Library of Things (LOT) is a small, but growing, collection of useful items that our Hadley patrons may borrow as needed. This is especially useful with items that many people may find useful on occasion, but not enough to own and/or store them individually. It's a shared resource within the community, like the library itself, that all can contribute to and benefit from.\nBecause of the limited nature of the Library of Things, this collection is reserved for use by Hadley residents at this time. Patrons must have a valid library card in good standing to borrow these items. Items are not holdable and are available on a first come, first served basis. Click on the the photo of any item that you are interested in borrowing and you will be taken to the LOT record in the CWMARS catalog, which shows the current availability of each item.",
+      "url": "https://www.hadleypubliclibrary.org/hpl-library-of-things-1",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "LOT 021 - CASIO CT-X700 PORTABLE KEYBOARD",
+          "url": "https://www.hadleypubliclibrary.org/hpl-library-of-things-1",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Books, audio books, music CDs, and Library of Things items circulate for three weeks\nWi-fi Hot Spots circulate for two weeks\nDVDs and magazines circulate for one week\nWith the exception of Hot Spots, all items have one renewal that will take place automatically assuming your library account is not blocked, expired, or otherwise invalidated.",
+          "url": "https://www.hadleypubliclibrary.org/faq",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "On Stage X-style keyboard stand",
+      "details": "Borrow through the Hadley Library of Things.",
+      "limits": "First come, no holds. Three weeks with one automatic renewal on a valid unblocked account.",
+      "restrictions": "Hadley residents with a valid library card in good standing.",
+      "quote": "The HPL Library of Things (LOT) is a small, but growing, collection of useful items that our Hadley patrons may borrow as needed. This is especially useful with items that many people may find useful on occasion, but not enough to own and/or store them individually. It's a shared resource within the community, like the library itself, that all can contribute to and benefit from.\nBecause of the limited nature of the Library of Things, this collection is reserved for use by Hadley residents at this time. Patrons must have a valid library card in good standing to borrow these items. Items are not holdable and are available on a first come, first served basis. Click on the the photo of any item that you are interested in borrowing and you will be taken to the LOT record in the CWMARS catalog, which shows the current availability of each item.",
+      "url": "https://www.hadleypubliclibrary.org/hpl-library-of-things-1",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "LOT 022 - ON STAGE X-STYLE KEYBOARD STAND",
+          "url": "https://www.hadleypubliclibrary.org/hpl-library-of-things-1",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Books, audio books, music CDs, and Library of Things items circulate for three weeks\nWi-fi Hot Spots circulate for two weeks\nDVDs and magazines circulate for one week\nWith the exception of Hot Spots, all items have one renewal that will take place automatically assuming your library account is not blocked, expired, or otherwise invalidated.",
+          "url": "https://www.hadleypubliclibrary.org/faq",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "LEGO DUPLO set",
+      "details": "Borrow through the Hadley Library of Things.",
+      "limits": "First come, no holds. Three weeks with one automatic renewal on a valid unblocked account.",
+      "restrictions": "Hadley residents with a valid library card in good standing.",
+      "quote": "The HPL Library of Things (LOT) is a small, but growing, collection of useful items that our Hadley patrons may borrow as needed. This is especially useful with items that many people may find useful on occasion, but not enough to own and/or store them individually. It's a shared resource within the community, like the library itself, that all can contribute to and benefit from.\nBecause of the limited nature of the Library of Things, this collection is reserved for use by Hadley residents at this time. Patrons must have a valid library card in good standing to borrow these items. Items are not holdable and are available on a first come, first served basis. Click on the the photo of any item that you are interested in borrowing and you will be taken to the LOT record in the CWMARS catalog, which shows the current availability of each item.",
+      "url": "https://www.hadleypubliclibrary.org/hpl-library-of-things-1",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "J LOT 001 - LEGO DUPLO SET",
+          "url": "https://www.hadleypubliclibrary.org/hpl-library-of-things-1",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Books, audio books, music CDs, and Library of Things items circulate for three weeks\nWi-fi Hot Spots circulate for two weeks\nDVDs and magazines circulate for one week\nWith the exception of Hot Spots, all items have one renewal that will take place automatically assuming your library account is not blocked, expired, or otherwise invalidated.",
+          "url": "https://www.hadleypubliclibrary.org/faq",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Katharine R. Nugent Community Room",
+      "details": "Reserve by appointment for meetings or quiet study.",
+      "limits": "Up to 80 seated attendees.",
+      "restrictions": "unknown",
+      "quote": "The Hadley Public Library offers several spaces that can be reserved by appointment for meetings and quiet study. These spaces are currently available for use only during the Library's hours of operation.",
+      "url": "https://www.hadleypubliclibrary.org/meeting-spaces",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Katharine R. Nugent Community Room (maximum capacity of 80 seated attendees)",
+          "url": "https://www.hadleypubliclibrary.org/meeting-spaces",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Quiet Study Room",
+      "details": "Reserve by appointment for meetings or quiet study.",
+      "limits": "Up to 8 seated attendees.",
+      "restrictions": "unknown",
+      "quote": "The Hadley Public Library offers several spaces that can be reserved by appointment for meetings and quiet study. These spaces are currently available for use only during the Library's hours of operation.",
+      "url": "https://www.hadleypubliclibrary.org/meeting-spaces",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Quiet Study Room (maximum seated capacity of 8)",
+          "url": "https://www.hadleypubliclibrary.org/meeting-spaces",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Margaret Noble Freeman Local History Room",
+      "details": "Reserve by appointment for meetings or quiet study.",
+      "limits": "Up to 8 seated attendees.",
+      "restrictions": "unknown",
+      "quote": "The Hadley Public Library offers several spaces that can be reserved by appointment for meetings and quiet study. These spaces are currently available for use only during the Library's hours of operation.",
+      "url": "https://www.hadleypubliclibrary.org/meeting-spaces",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Margaret Noble Freeman Local History Room (maximum seated capacity of 8)",
+          "url": "https://www.hadleypubliclibrary.org/meeting-spaces",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Local history collection",
+      "details": "Research Hadley and surrounding towns, including digitized cemetery records and town annual reports via Internet Archive.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Hadley Public Library's Margaret Noble Freeman Local History Room is a repository of materials relating to the history of Hadley, Massachusetts and surrounding towns.\nSome of our most frequently referred to collections, such as our cemetery records and town annual reports, have been digitized and can be accessed on the Web. These items, along with other print resources may be accessed via the Internet Archive. An ongoing digitization project has also been undertaken to make various historical photographs, maps, and other documents and ephemera available via the state's Digital Commonwealth project.",
+      "url": "https://www.hadleypubliclibrary.org/margaret-noble-freeman-local-history-room",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry.com",
+      "details": "Library subscription to Ancestry.com.",
+      "limits": "In-library use only.",
+      "restrictions": "unknown",
+      "quote": "HPL maintains a subscription to Ancestry.com, however access is limited to in-library use only.",
+      "url": "https://www.hadleypubliclibrary.org/margaret-noble-freeman-local-history-room",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "History of Hadley",
+      "details": "Searchable and downloadable local history via Internet Archive and Google Books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The standard work on the early history of Hadley from settlement through to the revolutionary era is Sylvester Judd's History of Hadley. The book is available both in the library as well as online as a downloadable/searchable text via the Internet Archive and Google Books",
+      "url": "https://www.hadleypubliclibrary.org/margaret-noble-freeman-local-history-room",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.hadleypubliclibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.hadleypubliclibrary.org/policies",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.hadleypubliclibrary.org/faq",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-ma-had.txt.gz"
+    },
+    {
+      "url": "https://cwmars.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-ma-cwmars.txt.gz"
+    },
+    {
+      "url": "https://www.hadleypubliclibrary.org/museum-passes",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-ma-hadm.txt.gz"
+    },
+    {
+      "url": "https://www.hadleypubliclibrary.org/hpl-library-of-things-1",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-ma-hadt.txt.gz"
+    },
+    {
+      "url": "https://www.hadleypubliclibrary.org/meeting-spaces",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-ma-hadr.txt.gz"
+    },
+    {
+      "url": "https://www.hadleypubliclibrary.org/margaret-noble-freeman-local-history-room",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-ma-hadl.txt.gz"
+    }
+  ]
+}
