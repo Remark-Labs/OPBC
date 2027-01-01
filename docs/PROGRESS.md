@@ -6,11 +6,11 @@ The coordinator uses `--write` to refresh this report and the README together.
 
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
-| 1. Final library statuses | 927 | 8,322 | Missing files: 8,287. Provisional outages: 35. |
-| 2. Site coverage | 801 | 8,448 | 8,287 missing and 161 access reviews open. Outstanding retry days: 70. |
-| 3. Perk evidence | 14,222 perks checked | 8,287 systems and 140 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
-| 4. Card fields | 962 systems | 8,287 systems | 1,460 quoted answers, 1,460 checked against archived text. 385 records have all six answers unknown. |
-| 5. State and DC records | 16 | 35 | Files: 16. Topics reviewed: 64/204. Supported benefits: 236. |
+| 1. Final library statuses | 936 | 8,313 | Missing files: 8,278. Provisional outages: 35. |
+| 2. Site coverage | 810 | 8,439 | 8,278 missing and 161 access reviews open. Outstanding retry days: 70. |
+| 3. Perk evidence | 14,516 perks checked | 8,278 systems and 140 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
+| 4. Card fields | 971 systems | 8,278 systems | 1,484 quoted answers, 1,484 checked against archived text. 386 records have all six answers unknown. |
+| 5. State and DC records | 16 | 35 | Files: 16. Topics reviewed: 64/204. Supported benefits: 238. |
 | 6. Accuracy audits | 0 precision, 0 recall | 100 precision, 30 recall | Awaiting a complete sampling frame and independent reviews. |
 | 7. README | 2 fields | 2 fields | Counts and as-of date computed. Both measured figures pending. |
 
@@ -21,12 +21,12 @@ The coordinator uses `--write` to refresh this report and the README together.
 | 1 | 1,548 | 150 | 142 | 1,398 |
 | 2 | 1,536 | 175 | 148 | 1,361 |
 | 3 | 1,536 | 176 | 130 | 1,360 |
-| 4 | 1,549 | 133 | 109 | 1,416 |
+| 4 | 1,549 | 142 | 118 | 1,407 |
 | 5 | 1,537 | 175 | 129 | 1,362 |
 | 6 | 1,543 | 153 | 123 | 1,390 |
-| **All** | 9,249 | 962 | 781 | 8,287 |
+| **All** | 9,249 | 971 | 790 | 8,278 |
 
-`blocked_by_robots` 42 · `done` 861 · `no_website` 15 · `nothing_found` 32 · `site_unreachable` 12
+`blocked_by_robots` 42 · `done` 870 · `no_website` 15 · `nothing_found` 32 · `site_unreachable` 12
 
 ## Evidence checks
 

@@ -1,0 +1,851 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Apply online. The library emails a card number and PIN within three business days and mails a physical card.",
+      "quote": "Can't visit the library in person? Apply for a library card today! Once you submit this form, you will receive an email within 3 business days with your library card number and PIN. You will then receive your physical card at the address you entered below.",
+      "url": "https://hcml.sc.gov/get-a-card",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "library_of_things",
+      "name": "Book Club Kits",
+      "details": "One borrower checks out 12 copies for a group.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Book Club Kits\nExpand the options your book club has through HCML Book Club Kits. Kits contain 12 copies of the same book that are checked out to one person and shared with members of their group.",
+      "url": "https://hcml.sc.gov/library-of-things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Adventure Packs",
+      "details": "Themed children’s backpacks with books and learning materials.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Adventure Packs\nExciting experiences for kids in themed backpacks that are filled with books and learning manipulatives. Themes include titles such as bears, colors, potty training, and more.",
+      "url": "https://hcml.sc.gov/library-of-things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Cake pans",
+      "details": "Use themed cake pans.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Cake Pans\nNeed a fun cake pan for one-time use? HCML has you covered. The library has an entire collection for patron use. Pans such as dinosaurs, footballs, racecars, and more are available.",
+      "url": "https://hcml.sc.gov/library-of-things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Discovery Kits",
+      "details": "Explore games and crafts in themed adult kits.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Discovery Kits\nThinking of learning a new hobby? Discovery Kits are a collection of themed materials for adults including games, craft supplies, and more.",
+      "url": "https://hcml.sc.gov/library-of-things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "OTTLites",
+      "details": "Daylight-style lamps for indoor use.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "OTTLites\nOTTLite's are designed to emulate natural daylight indoors, featuring full-spectrum technology that reduces glare and eyestrain.",
+      "url": "https://hcml.sc.gov/library-of-things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "park_passes",
+      "name": "ALL Park Passport",
+      "details": "Entry to South Carolina state parks.",
+      "limits": "Includes admission for four to the listed historic sites, home tours and Atalaya festival.",
+      "restrictions": "unknown",
+      "quote": "SC State Park Passes\nThe ALL Park Passport is valid for entry to ALL SC State Parks and includes FREE admission (for 4) to the Atalaya Arts & Crafts Festival, the Atalaya Castle, Hunting Island lighthouse, historic home tours at Redcliffe, Rose Hill & Hampton plantations. Explore all of South Carolina's 47 state parks.",
+      "url": "https://hcml.sc.gov/library-of-things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Tonie Box sets",
+      "details": "Screen-free audio player with four to six matching characters.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Tonie® Box Sets\nA screen free audio player that encourages imagination, creativity and cognitive skills. Each box is packaged with 4-6 characters that are programmed specifically for the TonieBox®.",
+      "url": "https://hcml.sc.gov/library-of-things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Ukulele kits",
+      "details": "Check out a ukulele, tuner and carrying case.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Ukulele Kits\nReady to learn how to play a musical instrument? Check out a ukulele kit from the library! Kits include 1ukulele, 1 tuner, and 1 carrying case.",
+      "url": "https://hcml.sc.gov/library-of-things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Wireless hotspots",
+      "details": "Connect Wi-Fi enabled devices at home or on the go.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Wireless Hotspots\nOn the go or at home, our hotspots can be used to access the internet through any Wi-Fi enabled device (laptops, smartphones, tablets, etc.). The hotspot kit comes with 1 wifi hotspot, 1 charging adapter and cable, and 1 case.",
+      "url": "https://hcml.sc.gov/library-of-things",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "seed_library",
+      "name": "Seed library",
+      "details": "Keep seeds for food crops, flowers and native plants. No return required.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Visit a seed library! Choose from food, flowers, and native plants. No borrowing, no returning. They are yours to keep!",
+      "url": "https://hcml.sc.gov/library-services/seed-library",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Preservation Lab",
+      "details": "Digitize photographs, home movies and other personal materials. One-on-one introductory assistance is available.",
+      "limits": "Free. Bring a USB flash drive or memory card. Complete the project independently after orientation.",
+      "restrictions": "unknown",
+      "quote": "The Preservation Lab, located in the Heritage and Research Library, provides equipment for personal archiving of documents, home movies, photographs, and more. We offer one-on-one guidance to help you get started learning how to use the equipment. Once you're familiar with the process, you'll complete your digitization project independently.\nThere is no fee to use the lab; however, you will need to bring your own USB flash drive or memory card to save your files.",
+      "url": "https://hcml.sc.gov/library-services/preservation-lab",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Items able to be preserved:\nPhotographs\nNegatives\nPhotographs\nSlides\nAudio/Visual\n8mm Reels\nCamcorder Tapes (8mm, VHS C, Mini DV)\nCassettes\nCDs\nDVDs\nMini DVDs\nVHS Tapes\n3.5 inch floppy disks\nAudio/Visual formats digitize in real time. If the tape has two hours of content, then it will take two hours to digitize that content. There is no way to speed up the process. All copyright laws must be followed when preserving items. If you do not own the copyright, we will unable to help you digitize the item.",
+          "url": "https://hcml.sc.gov/library-services/preservation-lab",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Printing and copying",
+      "details": "Print from a mobile device or library computer and make copies.",
+      "limits": "Print codes last 24 hours. Letter and legal sizes cost $0.20 monochrome or $0.50 color. Tabloid costs $0.50 or $1 respectively.",
+      "restrictions": "unknown",
+      "quote": "Horry County Memorial Libraries have printing, copying, scanning, and faxing available.\nPrint from a library computer or a mobile device.\nEmail your document to print@printme.com\nCheck your email inbox for a print code. Codes are active for 24 hours.\nUse the print code and a debit or credit card at the library print station. Patrons may pay cash at the circulation desk with staff assistance.\nPrint and Copy Fees:\n8.5 × 11 Black and White — 20¢ Color — 50¢\n8.5 × 14 Black and White — 20¢ Color — 50¢\n11 × 17 Black and White — 50¢ Color — $1.00",
+      "url": "https://hcml.sc.gov/library-services/document-services-",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Scan to USB for free.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Horry County Memorial Libraries have printing, copying, scanning, and faxing available.",
+      "url": "https://hcml.sc.gov/library-services/document-services-",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Fax — $1.00 per page Scan to USB — Free",
+          "url": "https://hcml.sc.gov/library-services/document-services-",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Faxing",
+      "details": "Send faxes for $1 per page.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Horry County Memorial Libraries have printing, copying, scanning, and faxing available.",
+      "url": "https://hcml.sc.gov/library-services/document-services-",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Fax — $1.00 per page Scan to USB — Free",
+          "url": "https://hcml.sc.gov/library-services/document-services-",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Academic Search Premier",
+      "details": "Search academic journals.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Academic Search Premier\nAcademic journals for scholarly research. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Adult Core Skills",
+      "details": "Practice math, reading, writing and public speaking.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Adult Core Skills\nSkill-building materials cover subjects like math, reading, writing, and public speaking. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "African-American History",
+      "details": "Explore more than five centuries of African American history and culture.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "African-American History\nExplore more than 500 years of African-American culture and history. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Alt HealthWatch",
+      "details": "Explore complementary, holistic and integrated approaches to health.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Alt HealthWatch\nThe many perspectives of complementary, holistic, and integrated approaches to health care and wellness. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry.com",
+      "details": "Research family history through genealogical records.",
+      "limits": "unknown",
+      "restrictions": "In-library access only.",
+      "quote": "Ancestry.com\nOnly accessible from within the library. Access to family history via documents that record the lineage of individuals from the United States, Canada, the United Kingdom, Europe, Australia, and more. Note: Only accessible within the library",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Animal Kingdom",
+      "details": "Learn about animals by name, group or habitat.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Animal Kingdom\nDiscover facts about animals by group, by habitat, or by name. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Applied Science & Technology",
+      "details": "Research applied science specialties.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Applied Science & Technology\nResources on a wide variety of applied science specialties. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Bloom's Literature",
+      "details": "Research authors and literary works.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Bloom's Literature\nSource for literary research on writers and their works throughout history and the world. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Escolar",
+      "details": "Consult a Spanish-language encyclopedia.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Britannica Escolar\nSpanish encyclopedia for students of all ages. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Britannica Fundamentals",
+      "details": "Use interactive early learning resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Britannica Fundamentals\nFour unique and engaging paths for learning: Play, Read, Create, Explore. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica ImageQuest Jr.",
+      "details": "Explore educational images and videos.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Britannica ImageQuest Jr.\nMore than 50,000 images and videos for students and teachers. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Library",
+      "details": "Use reference content for children, young adults and other researchers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Britannica Library\nAccess to three levels: Children, Young Adults, and the Reference Center for high school students and adults. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business Source Premier",
+      "details": "Read trade magazines and peer-reviewed business journals.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Business Source Premier\nArticles from trade magazines and peer-reviewed business journals, including the Harvard Business Review, along with Company Profiles. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Career Preparation",
+      "details": "Explore careers and build workplace and job search skills.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Career Preparation\nLearn about careers, job search, and workplace skills, and prepare for professional licensing exams.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Chilton Library",
+      "details": "Find repair and service instructions for cars, trucks, vans and SUVs.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Chilton Library\nAccess to repair, maintenance, and service information on the most popular cars, trucks, vans, and SUVs on the road today, as well as many new vehicles. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "College Admissions Test Preparation",
+      "details": "Prepare for ACT, SAT and AP exams.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "College Admissions Test Preparation\nPrepare for exams like the ACT, SAT, AP Tests, and more. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Health Complete",
+      "details": "Find consumer health information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Consumer Health Complete\nHealth information for the everyday healthcare consumer. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Credo Reference",
+      "details": "Consult hundreds of full-text reference sources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Credo Reference\nBackground information on topics from hundreds of full-text general and subject-specific reference titles, as well as 500,000 images and nearly 1,000 videos. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora for Elementary Schools",
+      "details": "Search magazines and other sources for elementary students.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Explora for Elementary Schools\nSearch interface that provides access to information from magazines and books on many topics for elementary schools. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora for High Schools",
+      "details": "Search magazines and other sources for high school students.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Explora for High Schools\nSearch interface that provides access to information from magazines and books on many topics for high schools. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora for Middle Schools",
+      "details": "Search magazines and other sources for middle school students.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Explora for Middle Schools\nSearch interface that provides access to information from magazines and books on many topics for middle schools. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora for Public Libraries",
+      "details": "Search magazine and reference content.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Explora for Public Libraries\nSearch interface that provides access to information from magazines and books on many topics. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "FamilySearch",
+      "details": "Find ancestor profiles, photographs and historical records.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "FamilySearch\nSearch billions of ancestor profiles, photographs, and historical documents at once.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Ferguson's Career Guidance Center",
+      "details": "Explore careers and plan career paths.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Ferguson's Career Guidance Center\nExploration and career planning for high school, undergraduate, graduate, nursing, or vocational and tech schools. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Find a Grave",
+      "details": "Search cemeteries and grave records.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Find a Grave\nSearch or browse cemeteries and grave records for people worldwide.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale in Context - Opposing Viewpoints",
+      "details": "Compare perspectives on contemporary social issues.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale in Context - Opposing Viewpoints\nPro and con viewpoint articles on contemporary social issues with content structured to promote critical-thinking skills and information literacy. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale in Context: Biography",
+      "details": "Read biographies of people from around the world.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale in Context: Biography\nBiographical information of people from around the world and throughout history. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale in Context: Elementary",
+      "details": "Find elementary research articles, maps and activities.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale in Context: Elementary\nArticles, images, maps, activities, experiments, and reference information on all elementary school subjects. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale in Context: Middle School",
+      "details": "Find middle school research articles, maps and activities.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gale in Context: Middle School\nArticles, images, maps, activities, experiments, and reference information on all middle school subjects. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Grant Research Assistance",
+      "details": "Get funding resources, proposal guidance and librarian support.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Grant Research Assistance\nThe South Carolina State Library's Grants Research Assistance Guide provides grant seekers with funding resources, research tools, proposal guidance, and librarian support to help identify and apply for grant opportunities.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "High School Equivalency Center",
+      "details": "Prepare for high school equivalency.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "High School Equivalency Center\nGuided support and preparation to help earn a high school equivalency credential. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Historic American Newspapers",
+      "details": "Read selected digitized newspaper pages from 1777 to 1963.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Historic American Newspapers\nProvides access to selected digitized newspaper pages from 1777 to 1963.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "History Reference Source",
+      "details": "Research US and world history.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "History Reference Source\nComprehensive U.S. and world history reference resource. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Horry County Archives Center",
+      "details": "Explore historical documents and photographs from the Horry County region.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Horry County Archives Center\nThe Horry County Archives Center on CCU Digital Commons is an online collection that preserves and provides public access to historical documents, photographs, and research materials focused on the history of Horry County and the surrounding region.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "InfoLaunch",
+      "details": "Find information on notable people, science and social studies.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "InfoLaunch\nAge-appropriate information on famous people, science, and social studies for children grades 4-8. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "InfoLaunch Elementary",
+      "details": "Find elementary-level information on notable people and science.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "InfoLaunch Elementary\nAge-appropriate information on famous people, science, and social studies for children grades K-4. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "International Code Council",
+      "details": "Consult model codes and building standards.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "International Code Council\nModel codes, standards, and supplements used to construct structures. Search by Code or State.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Learn360",
+      "details": "Use educational streaming video and interactive resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Learn360\nK-12 streaming media service featuring hundreds of thousands of videos, interactives, audio titles, printables, and more. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Library",
+      "details": "Access test preparation and career resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "LearningExpress Library\nSource for test preparation, skill building, and career resources for students, educators, and adult learners. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Literary Reference Source",
+      "details": "Study literary criticism and plot summaries.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Literary Reference Source\nProvides plot summaries, synopses, and work overviews, literary criticisms, biographies, classic and contemporary poems, short stories, and more. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MasterFILE Premier",
+      "details": "Search periodicals and reference works.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "MasterFILE Premier\nLarge collection of periodicals, reference books, and more covering various general interest topics. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "My Free Taxes",
+      "details": "File simple federal and state returns online for free.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "My Free Taxes\nFile your simple federal and state tax returns online for free.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newspaper Source Plus",
+      "details": "Read national and international news.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Newspaper Source Plus\nLatest news from the leading national and international news sources. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList K-8 Plus",
+      "details": "Find book recommendations for young readers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "NoveList K-8 Plus\nBook recommendations for students to find their next great fiction or nonfiction title to read. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "details": "Find fiction and nonfiction recommendations.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "NoveList Plus\nBook recommendations of fiction and nonfiction to guide older readers in finding their next title to read. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Pebble Go",
+      "details": "Explore learning articles, videos and activities.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Pebble Go\nContains articles, videos, and activities. Animals / Animales includes range maps for amphibians, animal behavior, dinosaurs, fish, mammals, and more. Science encompasses a wide range of topics, including weather, plants, simple machines, and technology. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Poetry for Students",
+      "details": "Find analysis of poems across cultures.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Poetry for Students\nFeatures discussion and analysis of poems of all time periods, nations, and cultures. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Points of View Reference Source",
+      "details": "Compare multiple sides of an issue.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Points of View Reference Source\nResources that present multiple sides of an issue through persuasive arguments and essays. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Recursos para Hispanohablantes / Resources for Spanish Speakers",
+      "details": "Prepare for the GED or citizenship in Spanish.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Recursos para Hispanohablantes / Resources for Spanish Speakers\nPrepárese para el examen de GED, Sea ciudadano estadounidense, y más. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Science Online",
+      "details": "Explore science through articles, videos and experiments.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Science Online\nOverview articles, videos and animations, experiments, diagrams, tables and data, a topic timeline, and suggested research ideas for middle school through adult learners. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Science Reference Source",
+      "details": "Search full-text research across scientific fields.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Science Reference Source\nComprehensive full-text database covering the major scientific fields of study. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Short Stories for Students",
+      "details": "Study critical overviews of short stories.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Short Stories for Students\nProvides critical overviews of short stories from all cultures and time periods. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Small Business Source",
+      "details": "Find guidance on starting and managing small businesses.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Small Business Source\nUp-to-date information on topics related to starting and managing small businesses. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "South Carolina State Newspapers",
+      "details": "Read text versions of newspapers across South Carolina.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "South Carolina State Newspapers\nAccess the text version of newspapers from all over the state of South Carolina.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Study SC",
+      "details": "Learn about South Carolina history and communities.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Study SC\nLearn about your community, South Carolina history, and the people who have made a significant impact on the state and the world. Also includes links to all SC Book Awards lists. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "TOPICsearch",
+      "details": "Explore current issues and events through research resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "TOPICsearch\nExplore current events, social, political, and economic issues, and scientific discoveries. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Today's Science",
+      "details": "Learn about scientific advances.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Today's Science\nProvides in-depth explanations of important advances in biology, chemistry, environmental science, space, physics, and technology for high school through adult researchers. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Transparent Language",
+      "details": "Study English, American Sign Language and other languages online.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Transparent Language\nLanguage learners can build vocabulary, skills, and confidence in ESL, ASL, and 140+ world languages with Transparent Language Online, available anytime, anywhere, on any device.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Tumble Math",
+      "details": "Explore math through animated and narrated picture books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Tumble Math\nAnimated and narrated math picture books covering addition and subtraction to fractions, finance, and graphing. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "TumbleBook Library",
+      "details": "Read storybooks and graphic novels for free with a library card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "TumbleBook Library\nRead storybooks, read-a-longs, graphic novels, and more for free with your library card. It is a great resource for tech-savvy kids and teaches them the joy of reading in a format they will love! Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Tutor.com",
+      "details": "Get tutoring in English and Spanish at any time without a tutoring account.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Tutor.com\nReal-Time Tutoring: 24 hours a day, seven days a week for English and Spanish speakers. Connect with a tutor on a variety of subjects, test prep assistance, or parent coaching. An account is not necessary to use this service. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Universal Class",
+      "details": "Take online courses and earn continuing education units.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Universal Class\nExplore hundreds of engaging online courses and earn Continuing Education Units.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Writer's Reference Center",
+      "details": "Find writing and research guidance.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Writer's Reference Center\nTools on how to write and research effectively, including a step-by-step guide to writing a good essay. Provided by DISCUS - South Carolina's Virtual Library.",
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://hcml.sc.gov/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://hcml.sc.gov/library-services",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://hcml.sc.gov/get-a-card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sc22-card.txt.gz"
+    },
+    {
+      "url": "https://hcml.sc.gov/library-of-things",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sc22-things.txt.gz"
+    },
+    {
+      "url": "https://hcml.sc.gov/library-services/seed-library",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sc22-seed.txt.gz"
+    },
+    {
+      "url": "https://hcml.sc.gov/library-services/preservation-lab",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sc22-lab.txt.gz"
+    },
+    {
+      "url": "https://hcml.sc.gov/library-services/document-services-",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sc22-doc.txt.gz"
+    },
+    {
+      "url": "https://hcml.sc.gov/online-resources",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-sc22-res.txt.gz"
+    }
+  ]
+}

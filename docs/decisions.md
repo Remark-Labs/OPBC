@@ -1,5 +1,28 @@
 # Decisions
 
+## 2027-01-01 · South Carolina, McCormick through Georgetown
+
+- Reviewed SC0028 through SC0020 in descending order. The previous
+  Florence correction covers SC0019 separately. The public directory
+  and library pages establish identity. No forms were submitted.
+- Keep eligibility specific to each service. McCormick limits Jasmine,
+  hoopla and Kanopy to resident cardholders. Greenville's reciprocal
+  cards exclude interlibrary loans, passes, downloads, streaming and
+  meeting room reservations. Georgetown lists Horry County separately
+  from its paid category without stating a reciprocal fee. Record only
+  the documented direction of each agreement.
+- Laurens gives an exception for specially authorized renewals in the
+  general policy and says no renewals in the interlibrary loan policy.
+  Leave interlibrary renewal terms unspecified. Record the three-week
+  loan period, pickup deadline and penalties. Its park pass term is
+  ten days. Kershaw specifies two weeks and Greenville one week.
+- Use direct local listings and the relevant access statements together.
+  Lexington's general remote-access instruction excludes Ancestry and
+  Candid, which explicitly require presence. Do not infer pass admission
+  value or group size from Lexington's named destinations. Omit bare
+  service menus and resource descriptions that do not establish access.
+  McCormick's magazine page returned HTTP 500. No service inferred there.
+
 ## 2027-01-01 · Connecticut eGO and Waterford retries
 
 - Matched six systems by library and town in the state library's saved
