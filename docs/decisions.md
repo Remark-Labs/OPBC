@@ -1,5 +1,18 @@
 # Decisions
 
+## 2027-01-01 · South Dakota statewide benefits
+
+- The State Library describes reciprocal borrowing using a participating
+  library card. Siouxland confirms access to both partners in Libby. Count
+  this under reciprocal cards with an explicit digital-only scope. No claim
+  about physical borrowing follows from that agreement. The separate
+  Siouxland news page exposed only its title and supplies no evidence.
+- The [current subscription list](https://library.sd.gov/LIB/ERD/index.aspx)
+  distinguishes active resources from discontinued titles. Keep those
+  distinctions and the educational-use restriction. Do not apply consortium
+  participation fees to patrons. The three-day park pass is available through
+  participating public libraries only.
+
 ## 2027-01-01 · Event listings in several shards
 
 - Removed 38 entries for story sessions, clubs, recurring meetings, workshops

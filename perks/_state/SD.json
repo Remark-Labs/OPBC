@@ -1,0 +1,109 @@
+{
+  "coverage": {
+    "databases": "documented",
+    "park_passes": "documented",
+    "shared_ebooks": "documented",
+    "reciprocal_cards": "documented"
+  },
+  "perks": [
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "South Dakota State Library electronic resources",
+      "scope": "Statewide in South Dakota",
+      "details": "General and subject-specific databases available through the State Library.",
+      "limits": "unknown",
+      "restrictions": "Educational use only.",
+      "quote": "The South Dakota State Library provides a variety of general and subject-based electronic resources with statewide access.",
+      "url": "https://library.sd.gov/LIB/ERD/index.aspx",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "databases",
+      "type": "online_learning_and_tutoring",
+      "name": "Gale Presents: Peterson's Test Prep",
+      "scope": "South Dakota",
+      "details": "Free test preparation, college search and career resources.",
+      "limits": "unknown",
+      "restrictions": "All South Dakota citizens. Educational use only.",
+      "quote": "Starting July 1, 2025, the South Dakota State Library will provide FREE statewide access to Gale Presents: Peterson's Test Prep for all SD citizens. This is a valuable online tool library patrons and students of all ages can use for standardized test preparation, researching and selecting college and graduate schools, finding tuition assistance, and exploring careers.",
+      "url": "https://library.sd.gov/LIB/ERD/index.aspx",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "EBSCO databases",
+      "scope": "Statewide in South Dakota",
+      "details": "Includes Academic Search Premier, Business Source Premier, Consumer Health Complete and other research databases.",
+      "limits": "unknown",
+      "restrictions": "Educational use only.",
+      "quote": "The South Dakota participates in a regental consortium with the South Dakota Board of Regents to provide statewide access to the following EBSCO databases:\nAcademic Search Premier\nAlt-Health Watch\nApplied Science & Technology Source Index\nBusiness Source Premier\nConsumer Health Complete (Consumer Edition)\nConsumer Health Complete (Journal Search)\nEBSCO eBook Collection\nERIC",
+      "url": "https://library.sd.gov/LIB/ERD/index.aspx",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "park_passes",
+      "type": "park_passes",
+      "name": "Check Out South Dakota State Parks",
+      "scope": "Participating South Dakota public libraries",
+      "details": "Borrow a vehicle pass for entry to state parks, recreation areas and nature areas.",
+      "limits": "One passenger vehicle for three days.",
+      "restrictions": "Library card required.",
+      "quote": "In partnership between the Department of Education and the Department of Game, Fish and Parks, library-card holders may check out a 3-day state park vehicle pass at their local participating public library. The Check Out South Dakota State Parks library park pass is valid for entry of one passenger vehicle into any South Dakota State Park, Recreation Area, or Nature Area.",
+      "url": "https://gfp.sd.gov/librarypass/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "South Dakota Titles To Go",
+      "scope": "Participating public libraries in South Dakota",
+      "details": "Borrow e-books and audiobooks through OverDrive.",
+      "limits": "Automatic return on the due date.",
+      "restrictions": "Local card from a member library.",
+      "quote": "South Dakota Titles to Go, provided by OverDrive and facilitated by the state library, gives participating public library patrons the ability to check out a variety of audiobooks and ebooks to their personal device. Titles are automatically returned when due.",
+      "url": "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby reciprocal lending",
+      "scope": "South Dakota Titles To Go, Black Hills Digital Library Consortium and Siouxland Libraries",
+      "details": "Use a participating library card to borrow digital books and audiobooks from partner collections.",
+      "limits": "unknown",
+      "restrictions": "Cardholders at participating libraries.",
+      "quote": "The South Dakota State Library is excited to announce a Reciprocal Lending Agreement (RLA) between the South Titles To Go (SDTTG) eBook Consortium, the Black Hills Digital Library Consortium and Siouxland Libraries, powered by OverDrive. This innovative partnership, launching Feb. 9, 2026, will broaden access to digital materials for library patrons across the state.\nThe RLA allows cardholders from participating libraries to borrow eBooks and audiobooks from other libraries within the agreement.",
+      "url": "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://library.sd.gov/LIB/ERD/index.aspx",
+      "date_read": "2027-01-01",
+      "snapshot": "sd-erd.txt.gz"
+    },
+    {
+      "url": "https://gfp.sd.gov/librarypass/",
+      "date_read": "2027-01-01",
+      "snapshot": "sd-parks.txt.gz"
+    },
+    {
+      "url": "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx",
+      "date_read": "2027-01-01",
+      "snapshot": "sd-titles.txt.gz"
+    },
+    {
+      "url": "https://www.siouxlandlib.org/news/2026/quarter-1-jan-feb-mar/sharing-in-libby",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.siouxlandlib.org/digital-library/apps",
+      "date_read": "2027-01-01",
+      "snapshot": "sd141-appbody.txt.gz"
+    }
+  ]
+}
