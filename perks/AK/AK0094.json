@@ -1,0 +1,60 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "other",
+      "name": "Interlibrary loan",
+      "details": "Request unavailable books and journal articles for free.",
+      "limits": "Average turnaround about three weeks. Loan periods set by lender.",
+      "restrictions": "Late returns may incur charges from the lending library.",
+      "url": "https://tuzzy.org/ILL",
+      "date_read": "2027-01-01",
+      "quote": "Use our Interlibrary Loan service to request a book or journal article that is not available at Tuzzy Library or in the Alaska Library Catalog."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Classroom",
+      "details": "Reserve a classroom with a projector and video conferencing.",
+      "limits": "Up to 25 people in lecture seating.",
+      "restrictions": "unknown",
+      "url": "https://tuzzy.org/meeting-rooms",
+      "date_read": "2027-01-01",
+      "quote": "The Tuzzy Consortium Library has a large classroom that can accommodate up to 25 people in a lecture-style setting."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Video conference room",
+      "details": "Reserve a small video conference room.",
+      "limits": "Groups of six to eight.",
+      "restrictions": "unknown",
+      "url": "https://tuzzy.org/meeting-rooms",
+      "date_read": "2027-01-01",
+      "quote": "We also offer a smaller Video conference room that can accommodate groups of 6-8 people."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://tuzzy.org/home",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://tuzzy.org/ILL",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://tuzzy.org/meeting-rooms",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    }
+  ]
+}
