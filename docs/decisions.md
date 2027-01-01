@@ -3618,3 +3618,20 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - NY0135. Card and circulation policies are PDFs. The HTML system guide confirms renewals, holds and TumbleBooks. The digital page describes online card applications for three other libraries only.
 - NY0136. The homebound page directs patrons to call and provides no specific service details. Did not infer delivery. Skipped the linked wireless policy document.
 - NY0137. Retained complete statements from the About page even where the source has no terminal punctuation. Standalone equipment and fee labels were insufficient to establish the service. The homepage explicitly confirms free cards regardless of residence.
+
+### 2027-01-01 · Shard 3 · New Hampshire · Batch 20
+
+- NH0207 states the interlibrary loan offer in a complete conditional sentence without final punctuation. Preserved the sentence verbatim. Other service list fragments were omitted.
+- NH0208 omits the Mount Washington offer explicitly dated 2026. The equipment and museum lists are backed by the library’s lending and discount statements.
+- NH0209 describes lobby pickup under a curbside heading. The record specifies lobby pickup. The physical collection fee does not establish the annually determined digital rate.
+- NH0213 discontinued Hoopla effective November 2026. General promotional text about streaming was excluded.
+- NH0216 excludes two unavailable museum passes and Bedrock Gardens dates from 2024. The two-week lending sentence ends with a colon introducing the equipment list. Each loan cites the named item as supporting evidence.
+- NH0218 lists nonresident prices and free categories together in a table. Preserved the full table in each affected card field. The @ character abbreviates “at” in the Hanover public schools entry.
+- NH0213 uses the word “password” to state that none is needed for Wi-Fi. No login details were saved.
+- NH0219 confirms an online public access catalog. The unmatched opening parenthesis in the source is preserved. No account access was attempted.
+- NH0230 shares the Dummer–Milan library with NH0041. Reused the town of Dummer’s page and cached policy after checking the URL offline.
+- NH0220 confirms an Apollo catalog. The public catalog includes a suspension notice of unclear scope. No digital subscription or suspension was assumed for all cardholders.
+- NH0231 advertised passes specifically for 2026. Excluded those offers from this 2027 review.
+- NH0239 returned HTTP 429 on the internet safety policy after six successful pages. Stopped all requests. The record uses those six pages only. The historical subscription price is superseded by the current free borrowing statement.
+- NH0217 used the replacement site linked by Hancock’s former blog, counting both hosts toward eight pages. The museum list lacked a sentence confirming admission terms.
+- NH0237 used the HTTP address published by the town and checked its HTTP robots file. The HTTPS address had a certificate hostname mismatch. No certificate checks were disabled.

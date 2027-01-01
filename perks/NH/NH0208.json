@@ -1,0 +1,838 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Start the card request online.",
+      "quote": "Request a Library Card: Many of the above require a library card, so start the process online — or come in for a tour!",
+      "url": "https://dunbarlibrary.org/borrow/",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "other",
+      "name": "Book dedication for children",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Every time a child is born in Grantham, or a child under 12 requests a library card, we celebrate them by adding a book in their name to the library collection.",
+      "quote": "Every time a child is born in Grantham, or a child under 12 requests a library card, we celebrate them by adding a book in their name to the library collection.",
+      "url": "https://dunbarlibrary.org/request-a-library-card/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Games and puzzles",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Catalog: Check our catalog for a book, audiobook, video, game or puzzle.",
+      "quote": "Catalog: Check our catalog for a book, audiobook, video, game or puzzle.",
+      "url": "https://dunbarlibrary.org/borrow/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "seed_library",
+      "name": "Seed library",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "We have a supply of seeds to get you started!",
+      "quote": "We have a supply of seeds to get you started!",
+      "url": "https://dunbarlibrary.org/borrow/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Overview online, current stock in person.",
+          "url": "https://dunbarlibrary.org/borrow/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "If Dunbar does not have a title that you are looking for, you may be able to borrow it from another library.",
+      "quote": "If Dunbar does not have a title that you are looking for, you may be able to borrow it from another library.",
+      "url": "https://dunbarlibrary.org/interlibrary-loan/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "We will contact you when it arrives.",
+          "url": "https://dunbarlibrary.org/interlibrary-loan/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "It usually takes about a week or two, although sometimes the host library will not share the item.",
+          "url": "https://dunbarlibrary.org/interlibrary-loan/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Before asking us to request an item, check that it was published more than six months ago — most libraries do not lend recent releases.",
+          "url": "https://dunbarlibrary.org/interlibrary-loan/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "American Precision Museum",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Museum Passes: DFL has discount passes to a handful of museums, some local and some as far away as Boston.",
+      "quote": "Museum Passes: DFL has discount passes to a handful of museums, some local and some as far away as Boston.",
+      "url": "https://dunbarlibrary.org/borrow/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To request or reserve museum passes, call us at 603-863-2172 or stop by the library.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Open May–October, daily, November-April, weekdays.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "This pass admits 4 people for free.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Billings Farm & Museum",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Museum Passes: DFL has discount passes to a handful of museums, some local and some as far away as Boston.",
+      "quote": "Museum Passes: DFL has discount passes to a handful of museums, some local and some as far away as Boston.",
+      "url": "https://dunbarlibrary.org/borrow/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To request or reserve museum passes, call us at 603-863-2172 or stop by the library.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Covers four admissions; children 3 and under always free.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Not for fee-based programs.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please return the physical pass promptly after use.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Currier Museum of Art",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Museum Passes: DFL has discount passes to a handful of museums, some local and some as far away as Boston.",
+      "quote": "Museum Passes: DFL has discount passes to a handful of museums, some local and some as far away as Boston.",
+      "url": "https://dunbarlibrary.org/borrow/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To request or reserve museum passes, call us at 603-863-2172 or stop by the library.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "50% off general admission for up to two adults (18+); accompanied 13–17 year olds free; children 12 and under always free.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Two passes usable per day.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Isabella Stewart Gardner Museum",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Museum Passes: DFL has discount passes to a handful of museums, some local and some as far away as Boston.",
+      "quote": "Museum Passes: DFL has discount passes to a handful of museums, some local and some as far away as Boston.",
+      "url": "https://dunbarlibrary.org/borrow/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To request or reserve museum passes, call us at 603-863-2172 or stop by the library.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "$5 admission per person for up to four people.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Under-18 always free.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "After getting the pass, get a timed-entry ticket at gardnermuseum.org/events.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "John Hay Estate at the Fells",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Museum Passes: DFL has discount passes to a handful of museums, some local and some as far away as Boston.",
+      "quote": "Museum Passes: DFL has discount passes to a handful of museums, some local and some as far away as Boston.",
+      "url": "https://dunbarlibrary.org/borrow/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To request or reserve museum passes, call us at 603-863-2172 or stop by the library.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Covers two adult admissions plus accompanying children under 18.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Not valid for special events/programs with fees.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "More than one pass usable per day.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "McAuliffe-Shepard Discovery Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Museum Passes: DFL has discount passes to a handful of museums, some local and some as far away as Boston.",
+      "quote": "Museum Passes: DFL has discount passes to a handful of museums, some local and some as far away as Boston.",
+      "url": "https://dunbarlibrary.org/borrow/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To request or reserve museum passes, call us at 603-863-2172 or stop by the library.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Admits up to four people to the exhibit galleries.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Extra fee for planetarium shows.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Mt. Kearsarge Indian Museum",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Museum Passes: DFL has discount passes to a handful of museums, some local and some as far away as Boston.",
+      "quote": "Museum Passes: DFL has discount passes to a handful of museums, some local and some as far away as Boston.",
+      "url": "https://dunbarlibrary.org/borrow/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To request or reserve museum passes, call us at 603-863-2172 or stop by the library.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Open May–mid-October.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Covers two admissions; does not cover special events/workshops.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Children under 6 always free.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum of Fine Arts",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Museum Passes: DFL has discount passes to a handful of museums, some local and some as far away as Boston.",
+      "quote": "Museum Passes: DFL has discount passes to a handful of museums, some local and some as far away as Boston.",
+      "url": "https://dunbarlibrary.org/borrow/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To request or reserve museum passes, call us at 603-863-2172 or stop by the library.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "$15/adult (18+), $10/youth (7–17); children 6 and under free.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Covers general admission and special exhibits.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Multiple passes usable per day.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum of Science",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Museum Passes: DFL has discount passes to a handful of museums, some local and some as far away as Boston.",
+      "quote": "Museum Passes: DFL has discount passes to a handful of museums, some local and some as far away as Boston.",
+      "url": "https://dunbarlibrary.org/borrow/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To request or reserve museum passes, call us at 603-863-2172 or stop by the library.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "50% off Exhibit Hall admission for up to four guests.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Pick up dated ticket from library, one available for every day the MOS open during the year.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Does not discount Theater or Planetarium shows.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "New Hampshire Historical Society",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Museum Passes: DFL has discount passes to a handful of museums, some local and some as far away as Boston.",
+      "quote": "Museum Passes: DFL has discount passes to a handful of museums, some local and some as far away as Boston.",
+      "url": "https://dunbarlibrary.org/borrow/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To request or reserve museum passes, call us at 603-863-2172 or stop by the library.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Open Tuesday–Saturday, closed federal holidays.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Admits two to the exhibits area.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Two physical passes available each day.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Please return promptly.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Squam Lakes Natural Science Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Museum Passes: DFL has discount passes to a handful of museums, some local and some as far away as Boston.",
+      "quote": "Museum Passes: DFL has discount passes to a handful of museums, some local and some as far away as Boston.",
+      "url": "https://dunbarlibrary.org/borrow/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To request or reserve museum passes, call us at 603-863-2172 or stop by the library.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Open daily May 1–Nov 1.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Four trail admissions at $15 each.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "One pass accepted per day.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Vermont Institute of Natural Science (VINS)",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Museum Passes: DFL has discount passes to a handful of museums, some local and some as far away as Boston.",
+      "quote": "Museum Passes: DFL has discount passes to a handful of museums, some local and some as far away as Boston.",
+      "url": "https://dunbarlibrary.org/borrow/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To request or reserve museum passes, call us at 603-863-2172 or stop by the library.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Open daily except Thanksgiving/Christmas.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Two physical passes, each admitting up to four guests at $10/guest; children 3 and under free.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Extremely popular — please return by the following morning.",
+          "url": "https://dunbarlibrary.org/museum-passes/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "TV with integrated DVD player",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "TV with integrated DVD player (29″ RCA LED29B30RQD): 1366×768 resolution, supports 1080i/720p/480p/480i content.",
+      "quote": "In addition to traditional media, we have an assortment of other things that you can borrow.",
+      "url": "https://dunbarlibrary.org/cool-things-to-borrow/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "TV with integrated DVD player (29″ RCA LED29B30RQD): 1366×768 resolution, supports 1080i/720p/480p/480i content.",
+          "url": "https://dunbarlibrary.org/cool-things-to-borrow/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Blu-Ray Player",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Blu-Ray Player (Samsung HT-F5500W): Includes remote, 2 AAA batteries and HDMI cable.",
+      "quote": "In addition to traditional media, we have an assortment of other things that you can borrow.",
+      "url": "https://dunbarlibrary.org/cool-things-to-borrow/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Blu-Ray Player (Samsung HT-F5500W): Includes remote, 2 AAA batteries and HDMI cable.",
+          "url": "https://dunbarlibrary.org/cool-things-to-borrow/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Record Player",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Record Player (Crosley CR8005F-TN): Plays 33-1/3, 45 and 78 RPM records.",
+      "quote": "In addition to traditional media, we have an assortment of other things that you can borrow.",
+      "url": "https://dunbarlibrary.org/cool-things-to-borrow/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Record Player (Crosley CR8005F-TN): Plays 33-1/3, 45 and 78 RPM records.",
+          "url": "https://dunbarlibrary.org/cool-things-to-borrow/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Nintendo Switch",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Nintendo Switch (HAC-001(-01)): Comes with one controller; up to two additional wireless controllers (model SW001) can also be borrowed.",
+      "quote": "In addition to traditional media, we have an assortment of other things that you can borrow.",
+      "url": "https://dunbarlibrary.org/cool-things-to-borrow/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Nintendo Switch (HAC-001(-01)): Comes with one controller; up to two additional wireless controllers (model SW001) can also be borrowed.",
+          "url": "https://dunbarlibrary.org/cool-things-to-borrow/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Telescope",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Telescope (Orion StarBlast 4.5″): There are instructional videos available at http://nhastro.com/ltp.php.",
+      "quote": "In addition to traditional media, we have an assortment of other things that you can borrow.",
+      "url": "https://dunbarlibrary.org/cool-things-to-borrow/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Telescope (Orion StarBlast 4.5″): There are instructional videos available at http://nhastro.com/ltp.php.",
+          "url": "https://dunbarlibrary.org/cool-things-to-borrow/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Meeting OWL 3",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Meeting OWL 3 (MTW300-1000): Improves hybrid video conferences with a 360° room view that auto-focuses on whoever is speaking.",
+      "quote": "In addition to traditional media, we have an assortment of other things that you can borrow.",
+      "url": "https://dunbarlibrary.org/cool-things-to-borrow/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Meeting OWL 3 (MTW300-1000): Improves hybrid video conferences with a 360° room view that auto-focuses on whoever is speaking.",
+          "url": "https://dunbarlibrary.org/cool-things-to-borrow/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Wi-Fi Hotspot",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Wi-Fi Hotspot (Franklin T10 with T-Mobile access): Portable 4G LTE hotspot for up to 15 devices at once.",
+      "quote": "In addition to traditional media, we have an assortment of other things that you can borrow.",
+      "url": "https://dunbarlibrary.org/cool-things-to-borrow/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Wi-Fi Hotspot (Franklin T10 with T-Mobile access): Portable 4G LTE hotspot for up to 15 devices at once.",
+          "url": "https://dunbarlibrary.org/cool-things-to-borrow/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "External CD/DVD Drive",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "External CD/DVD Drive (Roofull ECD819-SU3): Reads/writes CDs and DVDs via USB 3.0.",
+      "quote": "In addition to traditional media, we have an assortment of other things that you can borrow.",
+      "url": "https://dunbarlibrary.org/cool-things-to-borrow/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "External CD/DVD Drive (Roofull ECD819-SU3): Reads/writes CDs and DVDs via USB 3.0.",
+          "url": "https://dunbarlibrary.org/cool-things-to-borrow/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Weed Wrench",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Weed Wrench (Extractigator Classic): Tree puller for removing unwanted plants.",
+      "quote": "In addition to traditional media, we have an assortment of other things that you can borrow.",
+      "url": "https://dunbarlibrary.org/cool-things-to-borrow/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Weed Wrench (Extractigator Classic): Tree puller for removing unwanted plants.",
+          "url": "https://dunbarlibrary.org/cool-things-to-borrow/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Yogurt Maker",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Yogurt Maker (Euro Cuisine YM100): Add your own ingredients for fresh yogurt.",
+      "quote": "In addition to traditional media, we have an assortment of other things that you can borrow.",
+      "url": "https://dunbarlibrary.org/cool-things-to-borrow/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Yogurt Maker (Euro Cuisine YM100): Add your own ingredients for fresh yogurt.",
+          "url": "https://dunbarlibrary.org/cool-things-to-borrow/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "American Mah-Jongg Set",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "American Mah-Jongg Set: Includes a book to learn how to play.",
+      "quote": "In addition to traditional media, we have an assortment of other things that you can borrow.",
+      "url": "https://dunbarlibrary.org/cool-things-to-borrow/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "American Mah-Jongg Set: Includes a book to learn how to play.",
+          "url": "https://dunbarlibrary.org/cool-things-to-borrow/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Digital Radon Detector",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Digital Radon Detector (Airthings Corentium Home): Shows short- and long-term radon levels on an integrated display.",
+      "quote": "In addition to traditional media, we have an assortment of other things that you can borrow.",
+      "url": "https://dunbarlibrary.org/cool-things-to-borrow/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Digital Radon Detector (Airthings Corentium Home): Shows short- and long-term radon levels on an integrated display.",
+          "url": "https://dunbarlibrary.org/cool-things-to-borrow/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Kill-A-Watt EZ",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Kill-A-Watt EZ (model P4460): Measures household appliance power consumption and cost.",
+      "quote": "In addition to traditional media, we have an assortment of other things that you can borrow.",
+      "url": "https://dunbarlibrary.org/cool-things-to-borrow/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Kill-A-Watt EZ (model P4460): Measures household appliance power consumption and cost.",
+          "url": "https://dunbarlibrary.org/cool-things-to-borrow/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "NH Downloadable Books",
+      "limits": "unknown",
+      "restrictions": "Cardholders only.",
+      "details": "NH Downloadable Books (NHDB) (ebooks and audiobooks): Read/listen on desktop or laptop via NH Downloadable Books, or download the Libby app for Android/Apple/Kindle.",
+      "quote": "The library pays for access to the following sites, so access is limited to cardholders.",
+      "url": "https://dunbarlibrary.org/download-and-stream/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "NH Downloadable Books (NHDB) (ebooks and audiobooks): Read/listen on desktop or laptop via NH Downloadable Books, or download the Libby app for Android/Apple/Kindle.",
+          "url": "https://dunbarlibrary.org/download-and-stream/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "limits": "unknown",
+      "restrictions": "Cardholders only.",
+      "details": "Kanopy (movies, documentaries, foreign films, classic cinema, independent films, educational videos, and free kids videos): every patron gets a fixed number of tickets per month, consumed based on video length.",
+      "quote": "The library pays for access to the following sites, so access is limited to cardholders.",
+      "url": "https://dunbarlibrary.org/download-and-stream/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Kanopy (movies, documentaries, foreign films, classic cinema, independent films, educational videos, and free kids videos): every patron gets a fixed number of tickets per month, consumed based on video length.",
+          "url": "https://dunbarlibrary.org/download-and-stream/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Hoopla books and comics",
+      "limits": "unknown",
+      "restrictions": "Cardholders only.",
+      "details": "Hoopla (audiobooks, eBooks, comics, movies, TV and music): please look for content on Libby/Kanopy first since we pay per download.",
+      "quote": "The library pays for access to the following sites, so access is limited to cardholders.",
+      "url": "https://dunbarlibrary.org/download-and-stream/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Hoopla (audiobooks, eBooks, comics, movies, TV and music): please look for content on Libby/Kanopy first since we pay per download.",
+          "url": "https://dunbarlibrary.org/download-and-stream/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla music and video",
+      "limits": "unknown",
+      "restrictions": "Cardholders only.",
+      "details": "Hoopla (audiobooks, eBooks, comics, movies, TV and music): please look for content on Libby/Kanopy first since we pay per download.",
+      "quote": "The library pays for access to the following sites, so access is limited to cardholders.",
+      "url": "https://dunbarlibrary.org/download-and-stream/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Hoopla (audiobooks, eBooks, comics, movies, TV and music): please look for content on Libby/Kanopy first since we pay per download.",
+          "url": "https://dunbarlibrary.org/download-and-stream/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "ComicsPlus",
+      "limits": "unknown",
+      "restrictions": "Cardholders only.",
+      "details": "ComicsPlus (graphic novels, manga, picture books): unlimited, simultaneous access.",
+      "quote": "The library pays for access to the following sites, so access is limited to cardholders.",
+      "url": "https://dunbarlibrary.org/download-and-stream/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "ComicsPlus (graphic novels, manga, picture books): unlimited, simultaneous access.",
+          "url": "https://dunbarlibrary.org/download-and-stream/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Personalized reading list",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Answer a few questions and a staff member creates a personalized list (allow a week).",
+      "quote": "Answer a few questions and a staff member creates a personalized list (allow a week).",
+      "url": "https://dunbarlibrary.org/services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Free, confidential, for all ages.",
+          "url": "https://dunbarlibrary.org/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Book club loans",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Book Club Leader Request Form: Request multiple copies of books via Inter-Library Loan.",
+      "quote": "Book Club Leader Request Form: Request multiple copies of books via Inter-Library Loan.",
+      "url": "https://dunbarlibrary.org/services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Book must be published 6+ months ago; check NHAIS for available copies when planning your yearly list.",
+          "url": "https://dunbarlibrary.org/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://dunbarlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://dunbarlibrary.org/request-a-library-card/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://dunbarlibrary.org/borrow/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://dunbarlibrary.org/interlibrary-loan/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://dunbarlibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://dunbarlibrary.org/cool-things-to-borrow/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://dunbarlibrary.org/download-and-stream/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://dunbarlibrary.org/services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
