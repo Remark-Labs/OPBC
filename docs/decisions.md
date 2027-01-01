@@ -1,5 +1,22 @@
 # Decisions
 
+## 2027-01-01 · Michigan MI0042–MI0066 review
+
+- Removed scheduled computer training at River Rapids and the summer
+  performance and reading schedule at Coleman. Retained the separately
+  available reading app, take-home worksheets and on-request tours.
+- Matched eight systems by name on the archived
+  [Woodlands](https://woodlands.overdrive.com/support/card),
+  [Up North](https://upnorth.overdrive.com/support/card),
+  [Great Lakes](https://gldl.overdrive.com/support/card) and
+  [Lakeland](https://lakeland.overdrive.com/support/card) rosters.
+  The partner privileges apply to participating cards. They do not
+  establish who qualifies for a local card.
+- Rechecked the five exclusions offline. Kept those and the three
+  incomplete local reads open. Burlington and Carp Lake had directory
+  information, and Central Lake listed services without supporting
+  sentences. Preserved their original page histories.
+
 ## 2027-01-01 · Maryland state and regional benefits
 
 - The [Eastern Shore](https://www.esrl.org/pages/services.html) and

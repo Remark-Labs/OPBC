@@ -7,8 +7,8 @@ The coordinator uses `--write` to refresh this report and the README together.
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
 | 1. Final library statuses | 1,580 | 7,669 | Missing files: 7,609. Provisional outages: 60. |
-| 2. Site coverage | 1,275 | 7,974 | 7,609 missing and 365 access reviews open. Outstanding retry days: 120. |
-| 3. Perk evidence | 24,795 perks checked | 7,609 systems and 116 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
+| 2. Site coverage | 1,272 | 7,977 | 7,609 missing and 368 access reviews open. Outstanding retry days: 120. |
+| 3. Perk evidence | 24,817 perks checked | 7,609 systems and 116 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
 | 4. Card fields | 1,640 systems | 7,609 systems | 2,411 quoted answers, 2,411 checked against archived text. 756 records have all six answers unknown. |
 | 5. State and DC records | 22 | 29 | Files: 22. Topics reviewed: 88/204. Supported benefits: 448. |
 | 6. Accuracy audits | 0 precision, 0 recall | 100 precision, 30 recall | Awaiting a complete sampling frame and independent reviews. |
@@ -23,10 +23,10 @@ The coordinator uses `--write` to refresh this report and the README together.
 | 3 | 1,536 | 326 | 198 | 1,210 |
 | 4 | 1,549 | 205 | 165 | 1,344 |
 | 5 | 1,537 | 302 | 231 | 1,235 |
-| 6 | 1,543 | 282 | 211 | 1,261 |
-| **All** | 9,249 | 1,640 | 1,251 | 7,609 |
+| 6 | 1,543 | 282 | 208 | 1,261 |
+| **All** | 9,249 | 1,640 | 1,248 | 7,609 |
 
-`blocked_by_robots` 116 · `done` 1,443 · `no_website` 21 · `nothing_found` 44 · `site_unreachable` 16
+`blocked_by_robots` 111 · `done` 1,451 · `no_website` 21 · `nothing_found` 41 · `site_unreachable` 16
 
 ## Evidence checks
 
@@ -34,10 +34,10 @@ The offline validator checks source URLs and dates. It matches all perk quotes
 and archived card quotes to saved text after normalizing whitespace. A match cannot establish that a claim
 is true. [Independent audits](ACCURACY.md) test meaning and missed benefits separately.
 A read requires a content page. Flagged title-only or navigation-only visits stay unread.
-Partner evidence supports benefits for 220 systems without a substantive local read.
+Partner evidence supports benefits for 228 systems without a substantive local read.
 Of these, 7 have no identifiable local website,
 0 remained unreachable after retries and
-213 still need local review. These systems stay outside the read count.
+221 still need local review. These systems stay outside the read count.
 Of the 60 provisional outages, 44 have partner evidence.
 A missing website, blocked visit or outage
 requires individual site review. Outages also remain provisional for condition 1 until
@@ -264,11 +264,14 @@ two later, distinct UTC retry days are documented.
 - MI0033 — `done` — local site blocked by robots ([review](../data/reviews/MI0033.json))
 - MI0034 — `done` — local site blocked by robots ([review](../data/reviews/MI0034.json))
 - MI0036 — `done` — local site blocked by robots ([review](../data/reviews/MI0036.json))
-- MI0048 — `blocked_by_robots`
-- MI0049 — `blocked_by_robots`
-- MI0051 — `blocked_by_robots`
-- MI0054 — `blocked_by_robots`
-- MI0060 — `blocked_by_robots`
+- MI0047 — `done` — substantive read pending ([review](../data/reviews/MI0047.json))
+- MI0048 — `done` — local site blocked by robots ([review](../data/reviews/MI0048.json))
+- MI0049 — `done` — local site blocked by robots ([review](../data/reviews/MI0049.json))
+- MI0051 — `done` — local site blocked by robots ([review](../data/reviews/MI0051.json))
+- MI0053 — `done` — substantive read pending ([review](../data/reviews/MI0053.json))
+- MI0054 — `done` — local site blocked by robots ([review](../data/reviews/MI0054.json))
+- MI0058 — `done` — substantive read pending ([review](../data/reviews/MI0058.json))
+- MI0060 — `done` — local site blocked by robots ([review](../data/reviews/MI0060.json))
 - MO0001 — `blocked_by_robots`
 - MO0004 — `blocked_by_robots`
 - MO0007 — `done` — local site blocked by robots ([review](../data/reviews/MO0007.json))
