@@ -1,5 +1,30 @@
 # Decisions
 
+## 2027-01-01 · Illinois partner evidence and local access
+
+- Added 24 benefits at 14 libraries using 28 new snapshots. Checked all
+  142 excerpts across the revised records against saved text. Preserved
+  the original line breaks in Cairo’s existing IRIS quotation.
+- The [First Judicial Circuit](https://firstcircuitil.org/court-community-directory/legal-help-centers/)
+  confirms online legal self-help centers at Cairo, Carbondale, Anne West
+  Lindsey, Crab Orchard, Dodge Memorial and Eldorado. Classified these as
+  `other` because the court promises information and does not describe
+  personal advice or a searchable collection. Eldorado’s phone number,
+  city and street address match the SHARE entry under its full name.
+- Matched [Museum Adventure Pass](https://www.museumadventure.org/libraries/)
+  entries to the district and city. For Fox River Valley the
+  [NNLM listing](https://www.nnlm.gov/membership/directory/3746)
+  confirms that 555 Barrington in Dundee is the East Dundee address.
+  Used the partner directories for the named digital collections and
+  SHARE loans. No local eligibility or fee inferred.
+- Kept all eight new robots exclusions open, with no requests to excluded
+  sites. Dolton had two January 1 timeouts at the robots endpoint and
+  still needs two later retry days. The [Illinois L2 listing](https://librarylearning.org/dodge-memorial-public-library-district)
+  and court directory match Dodge Memorial in Olive Branch. Independent
+  searches by name and address also found no local website. Retained the
+  local search outcome with the court benefit. No requests to Effingham
+  following the 429 reported in the [worker log](workers/2.md).
+
 ## 2027-01-01 · Minnesota from Henderson through Brownsdale and access review
 
 - Matched 13 systems in descending roster order against the
