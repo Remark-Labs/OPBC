@@ -1154,3 +1154,7 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - KY0072. The Consumer Reports entry describes Capstone instead. Excluded the mislabeled claim. Omitted shared login instructions and kept the Gale sentence establishing e-book access.
 - KY0073. Phone registration for a digital-only card does not confirm online registration. Recreation areas use other because they are neither passes nor meeting rooms.
 - KY0074. Used the specific $5 annual rule for the five listed counties alongside the general adult card rule. Paired the pass reservation directions with each named listing and the seven-day circulation sentence. No admission value or party size assumed. Used the Library of Things circulation rule and individual checkout listings, counting the repeated Beach Umbrellas puzzle once.
+
+### Worker 6 · Kentucky robots correction
+
+- KY0008, KY0010, KY0016, KY0034, KY0039, KY0048, KY0069, KY0072 and KY0074. The initial parser used only the first wildcard group. A second wildcard group disallows all paths on each host. The named crawler exceptions do not apply to OPBC. Rechecked cached rules against every locally collected URL in the shard, discarded 409 perks and 58 snapshots, and changed these nine records to blocked_by_robots. This supersedes the previous extraction notes for these IDs. No repeat requests were made to the affected sites. The collection check now combines matching groups and tests wildcard paths before making requests.
