@@ -1,5 +1,27 @@
 # Decisions
 
+## 2027-01-01 · South Dakota SD0126–SD0140
+
+- Reviewed 11 more roster systems from the end of shard 4. Matched Langford,
+  Groton, Whitewood, Clear Lake and Sturgis through municipal pages. Matched
+  Dakota Club, Kennebec, Tripp, Wilmot and Wall through the library names and
+  towns on their South Dakota library sites. The State Library lists Bennett
+  County as a shared facility. Its district page provided no readable public
+  service text. Keep the public library review open.
+- The [State Library participation list](https://library.sd.gov/sdstateparks/participating.aspx)
+  supplies the checkout sentence plus the exact library and town for four
+  local records. Tripp County Library in Winner is a different system from
+  Tripp Public Library in Tripp. The latter's service labels lack sentences.
+  Its municipal robots endpoint returned HTML, so only the library site was read.
+- Groton's city page exposed navigation and a heading. Retain the independently
+  documented park pass but keep the local read open. Allow a coordinator review
+  flag on a record with evidence from a named partner. Test that such a record
+  adds no read or completed site review.
+- Langford and Whitewood list policy documents. No attachments were opened.
+  Sturgis publishes an annual membership option without a price on the pages
+  reviewed. Wall specifies a signature for minors without establishing general
+  eligibility. Keep unsupported answers unknown.
+
 ## 2027-01-01 · South Dakota statewide benefits
 
 - The State Library describes reciprocal borrowing using a participating

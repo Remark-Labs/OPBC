@@ -59,6 +59,15 @@ class CoordinatorTests(unittest.TestCase):
             path.write_text(json.dumps(review))
             self.assertEqual(counts(root)[2][2], 0)
             self.assertEqual(counts(root)[-1], [("AK0001", "nothing_found")])
+            # An official partner may confirm a perk while the local site
+            # still serves navigation only. Keep the local read pending.
+            record.update(status="done", perks=[{"name": "Partner benefit"}])
+            (root / "perks/AK/AK0001.json").write_text(json.dumps(record))
+            review.update(status="done")
+            path.write_text(json.dumps(review))
+            self.assertEqual(counts(root)[2][2], 0)
+            self.assertEqual(counts(root)[-1], [("AK0001", "done")])
+            self.assertIn("substantive read pending", follow_up(root, "AK0001", "done"))
             review.update(status="site_unreachable", details="Connection failed")
             path.write_text(json.dumps(review))
             self.assertIn("2025-03-01", follow_up(root, "AK0001", "site_unreachable"))

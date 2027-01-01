@@ -28,7 +28,7 @@ def counts(root):
         seen[shard] += 1
         statuses[status] += 1
         review = root / "data/reviews" / path.name
-        needs_reread = status == "nothing_found" and review.exists()
+        needs_reread = status in ("done", "nothing_found") and review.exists()
         if record["pages_read"] and not needs_reread:
             read[shard] += 1
         if status not in ("done", "nothing_found") or needs_reread:
@@ -48,7 +48,7 @@ def follow_up(root, key, status):
         return label + (" — initial failure details needed" if status == "site_unreachable" else "")
     review = load(path)
     link = f"[review](../data/reviews/{key}.json)"
-    if status == "nothing_found":
+    if status in ("done", "nothing_found"):
         return f"{label} — substantive read pending ({link})"
     attempts = review["retries"]
     last = attempts[-1] if attempts else review
