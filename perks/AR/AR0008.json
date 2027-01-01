@@ -1,12 +1,37 @@
 {
   "status": "done",
   "card": {
-    "residents": "unknown",
-    "non_residents": "unknown",
-    "non_resident_fee": "unknown",
+    "residents": {
+      "details": "The policy lists free first cards, Jefferson County residency, property or business interests and Arkansas ID. A parent or legal guardian must complete the application for children under 16. Present the application in person with photo ID and proof of current residence.",
+      "quote": "All applications for library cards must be presented in person and must be accompanied by a photo I.D. (driver's license, state I.D., employment I.D., passport, consular card, foreign I.D., etc.) and proof of current residence. Application forms must be completed in full. Accounts will be updated annually by presenting current I.D. to verify continued residence.\nIf the photo I.D. does not include the current address, one of the following may be used (together with photo I.D.) to verify residency: recent utility bill (electric, gas, water, cable T.V., etc.), lease, mortgage document, other recent canceled mail, etc.\nWho can get a library card?\nFirst-time library cards will be issued free of charge to the following people:\nBusiness/Organizations\nTemporary Resident\nMust be 16 years of age or older.\nIndividuals younger than 16 must have a parent or legal guardian to complete the application process.\nMust live within the boundaries of Jefferson County, AR. (ie. Pine Bluff, White Hall, Altheimer, Redfield, etc.)\nMust have property or own a registered business within the boundaries of Jefferson County, AR.\nMust have primary ID: Arkansas Driver's License or Arkansas ID card.\nIf under the age of 16, parent(s) or legal guardian(s) is/are willing to take full responsibility for the card.",
+      "url": "https://www.pineblufflibrary.org/about/policies/library-card-eligibility-policy/",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Visitors can use on-site services. A paid nonresident card permits borrowing up to six items at once.",
+      "quote": "Individuals from other states, countries, or counties within Arkansas are welcome to use library materials, public computers, and other on-site services in all library facilities. Those who wish to check out materials from the Pine Bluff/Jefferson Co. Library System may purchase a Non-Resident Card for $25 annually. This card allows users to check out no more than 6 items at any given time.",
+      "url": "https://www.pineblufflibrary.org/about/policies/library-card-eligibility-policy/",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": {
+      "details": "USD 25 per year.",
+      "quote": "Individuals from other states, countries, or counties within Arkansas are welcome to use library materials, public computers, and other on-site services in all library facilities. Those who wish to check out materials from the Pine Bluff/Jefferson Co. Library System may purchase a Non-Resident Card for $25 annually. This card allows users to check out no more than 6 items at any given time.",
+      "url": "https://www.pineblufflibrary.org/about/policies/library-card-eligibility-policy/",
+      "date_read": "2027-01-01"
+    },
     "statewide": "unknown",
-    "reciprocal": "unknown",
-    "online_signup": "unknown"
+    "reciprocal": {
+      "details": "Cardholders in good standing may get a Gateway card for physical loans from participating libraries. Database access depends on the vendor.",
+      "quote": "Pine Bluff/Jefferson Co. Library System cardholders in good standing may be issued a Gateway card, allowing them to check out physical materials from other libraries in the state that participate in the Gateway Program. Database access is at the discretion of the vendor.",
+      "url": "https://www.pineblufflibrary.org/about/policies/library-card-eligibility-policy/",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": {
+      "details": "Start an application online through the catalog.",
+      "quote": "You can apply for a Library Card Online through the online public access catalog just by clicking on the card registration link.",
+      "url": "https://www.pineblufflibrary.org/about/policies/library-card-eligibility-policy/",
+      "date_read": "2027-01-01"
+    }
   },
   "perks": [
     {
@@ -98,6 +123,56 @@
       "quote": "Fees are charged for printing, photocopying, and other special services.",
       "url": "https://www.pineblufflibrary.org/library-services/",
       "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Temporary resident cards",
+      "details": "Temporary Jefferson County residents may obtain a card with photo ID and proof of temporary residency.",
+      "limits": "Four months, renewable for four more with continuing proof.",
+      "restrictions": "unknown",
+      "quote": "Individuals living temporarily in Jefferson County (such as for medical treatments, temporary employment, etc.) may be issued cards on presentation of a photo I.D. and verification of their temporary residency status. Employment contracts, doctor's statements, etc., may serve as verification of status. Temporary cards will be active for 4 months from the date of issue and may be renewed for an additional 4 months with proof of continuing temporary residence status.",
+      "url": "https://www.pineblufflibrary.org/about/policies/library-card-eligibility-policy/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Business and organization cards",
+      "details": "Jefferson County businesses and established organizations can designate authorized users on letterhead and are responsible for their borrowing.",
+      "limits": "Update the list annually.",
+      "restrictions": "unknown",
+      "quote": "Businesses or established organizations in Jefferson County are eligible for library cards. The business owner or designee must provide a letter on business letterhead listing individuals who are eligible to use the business cards. This list must be updated annually. The business or organization will be held responsible for all materials checked out on its cards and for its cardholders' adherence to library policies.",
+      "url": "https://www.pineblufflibrary.org/about/policies/library-card-eligibility-policy/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Replacement library card",
+      "details": "Replace a card for USD 4.",
+      "limits": "unknown",
+      "restrictions": "Existing account with no outstanding fines or fees.",
+      "quote": "A replacement Library Card costs $4. The person must be in the integrated library system with no fines or fees owed to get a replacement card.",
+      "url": "https://www.pineblufflibrary.org/about/policies/library-card-eligibility-policy/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Online newspapers",
+      "details": "Read online newspapers with a library card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Access our databases, online newspapers, business directories, and other specialized content.",
+      "url": "https://www.pineblufflibrary.org/about/policies/library-card-eligibility-policy/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business directories",
+      "details": "Consult business directories with a library card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Access our databases, online newspapers, business directories, and other specialized content.",
+      "url": "https://www.pineblufflibrary.org/about/policies/library-card-eligibility-policy/",
+      "date_read": "2027-01-01"
     }
   ],
   "pages_read": [
@@ -115,6 +190,16 @@
       "url": "https://www.pineblufflibrary.org/library-services/",
       "date_read": "2027-01-01",
       "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.pineblufflibrary.org/about/policies/library-card-eligibility-policy/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-arstate-pine.txt.gz"
+    },
+    {
+      "url": "https://www.pineblufflibrary.org/library-services/apply-for-a-library-card/",
+      "date_read": "2027-01-01",
+      "snapshot": null
     }
   ]
 }
