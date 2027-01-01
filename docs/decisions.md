@@ -1,5 +1,23 @@
 # Decisions
 
+## 2027-01-01 · South Carolina programs
+
+- [Discus](https://scdiscus.org/accessing-discus) offers free resident
+  access but says that resources depend on affiliation. Pair that rule
+  with the specific entry in its [resource index](https://scdiscus.org/discus-resources)
+  or [career guide](https://scdiscus.org/job-career-resources). Count
+  repeated listings once. Avoid treating a statewide index as proof of a
+  particular local subscription.
+- [Check Out SC](https://www.statelibrary.sc.gov/index.php/libraries-librarians/services-programs/check-out-sc)
+  recommends seven days. Local loan periods, holds and fees vary. Use
+  the library's own policy for each system.
+- [SCLENDS](https://www.statelibrary.sc.gov/index.php/south-carolinians/sclends)
+  shares physical items. The [Greenwood FAQ](https://www.gwdlibrary.org/sclends-faq)
+  excludes digital access. Keep [Jasmine](https://jasmine.overdrive.com/support/card)
+  separate and require a named member before attributing it locally.
+  Scope the regional reciprocal cards to the exact partners and direction
+  documented by Greenwood, Spartanburg and Union County.
+
 ## 2027-01-01 · Keep partner evidence and local outage history together
 
 - The [Missouri](https://molib2go.overdrive.com/support/card) and
