@@ -1,0 +1,121 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Word processing",
+      "details": "Use word processing facilities.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.lakecountyca.gov/486/Law-Library",
+      "date_read": "2027-01-01",
+      "quote": "The Lake County Law Library is open to the public and has free resources, as well as word processing, copy and scan capabilities."
+    },
+    {
+      "type": "document_services",
+      "name": "Copies and scans",
+      "details": "Copy documents or request PDF scanning and email.",
+      "limits": "Copies cost $0.20 per page. PDF scanning and email cost $2 plus $0.20 per page.",
+      "restrictions": "unknown",
+      "url": "https://library.lakecountyca.gov/486/Law-Library",
+      "date_read": "2027-01-01",
+      "quote": "The Lake County Law Library is open to the public and has free resources, as well as word processing, copy and scan capabilities.",
+      "additional_sources": [
+        {
+          "quote": "Copies (20¢ per page)",
+          "url": "https://library.lakecountyca.gov/486/Law-Library",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Scan and Email PDF File (Flat fee of $2.00 plus 20¢ per page)",
+          "url": "https://library.lakecountyca.gov/486/Law-Library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "California legal materials",
+      "details": "Consult print and electronic resources on California law.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.lakecountyca.gov/486/Law-Library",
+      "date_read": "2027-01-01",
+      "quote": "We provide access to legal materials with a focus on the practice of law in California. Resources are in print and/or electronic format."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Reference assistance",
+      "details": "Get help finding legal resources in person, by phone or by email.",
+      "limits": "unknown",
+      "restrictions": "Staff cannot give legal advice.",
+      "url": "https://library.lakecountyca.gov/486/Law-Library",
+      "date_read": "2027-01-01",
+      "quote": "Library staff are available in person, by phone or by email to assist with legal resources.",
+      "additional_sources": [
+        {
+          "quote": "The Lake County Law Library is here for you, to help you find the answers to legal questions. While we cannot give legal advice, we can help direct you to the resources to find an answer. We welcome feedback and want to hear of any suggestions for acquisitions to our collection or better ways to serve you.",
+          "url": "https://library.lakecountyca.gov/486/Law-Library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "EBSCO Legal Information Reference Center",
+      "details": "Consult Nolo books and thousands of legal forms.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://library.lakecountyca.gov/486/Law-Library",
+      "date_read": "2027-01-01",
+      "quote": "This Legal Information Reference Center contains hundreds of full-text publications and thousands of legal forms. The full-text legal reference books are provided through Nolo, the nation's oldest and most-respected provider of legal information for consumers and small businesses. For more information and instructions for accessing the database, visit our Nolo eBooks page."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Legal Services of Northern California referrals",
+      "details": "Receive free administrative help, including document scanning, after qualifying through LSNC intake.",
+      "limits": "unknown",
+      "restrictions": "Low-income residents of Lake or Mendocino County over 18.",
+      "url": "https://library.lakecountyca.gov/518/Get-Legal-Help",
+      "date_read": "2027-01-01",
+      "quote": "Patrons must call LSNC in Ukiah and leave a message for a return call. You may also call the law library to let us know you are seeking LSNC services. After the intake procedure to qualify as a Referral, you will receive free administrative help from the Lake County Law Library, including scanning your documents to Ukiah.",
+      "additional_sources": [
+        {
+          "quote": "Lake County Law Library is now a Community Partner with LSNC without driving to Ukiah. LSNC specializes in evictions (tenants only), as well as government benefits, Elder Abuse, and other services. This non-profit legal service is for all residents of Mendocino or Lake County over 18 years of age with low income.",
+          "url": "https://library.lakecountyca.gov/518/Get-Legal-Help",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://library.lakecountyca.gov/486/Law-Library",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://library.lakecountyca.gov/582/Nolos-Legal-Reference-Center",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://library.lakecountyca.gov/581/Nolo-Books-Catalog",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://library.lakecountyca.gov/518/Get-Legal-Help",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    }
+  ]
+}
