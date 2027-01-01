@@ -1,5 +1,29 @@
 # Decisions
 
+## 2027-01-01 · Arizona regional programs and access reviews
+
+- [Reading Arizona](https://www.mohavecountylibrary.us/reading-arizona/)
+  is statewide. Its year-long Instant Digital Card is a route to that
+  collection. Mohave's Libby partners set their own limits. MAX uses
+  interlibrary loan through Scottsdale. Neither establishes unrestricted
+  physical borrowing at participating libraries.
+- Preserve Apache Junction's Board-defined eligibility and Coolidge's
+  “most” for Pinal County. Reused Coolidge's archived card page. Eloy's
+  broader wording applies to its own card. For databases, use the Navajo
+  Nation Library's description of state resources and limit provider
+  claims to the documented access route. Arizona State Library robots
+  requests returned HTTP 403, so no pages were requested there.
+- The [Glendale library](https://library.glendaleaz.gov/Beyond-Books/Activity-Backpacks-Kits)
+  explicitly includes a free state parks pass in its Discovery & Exploration
+  Backpacks. Record the local age and loan restrictions. Maricopa County's
+  retail pass and Culture Pass admission at arts institutions do not
+  establish a general library park program.
+- Reviewed the new Arizona batch against the worker notes. Exclude eight
+  limited local reads from coverage until fuller sources are available,
+  including the Hualapai directory listing. Preserve benefits separately
+  documented by the county. Fredonia's municipal service pages were
+  readable, but equipment labels alone do not establish loan terms.
+
 ## 2027-01-01 · Shard 4 from Rapid City through Presho
 
 - [Rapid City](https://rapidcitylibrary.org/library-card) identifies its
