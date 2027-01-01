@@ -1,0 +1,821 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "quote": "If you live or have property in the Town of Stonington, including Pawcatuck, Old Mystic, and the Stonington side of Mystic, we are your hometown library! Please come and get a library card with proof of residency (driver’s license, utility bill, lease, etc.).",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/using-the-library/",
+      "date_read": "2027-01-01",
+      "details": "Residents and property holders in Stonington can request a card with proof of residency."
+    },
+    "non_residents": {
+      "quote": "If you don’t live in CT or Westerly, RI, you can purchase a temporary card to use at Stonington Free Library for an annual fee of $25.00.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/using-the-library/",
+      "date_read": "2027-01-01",
+      "details": "Temporary paid cards available to people outside Connecticut and Westerly, Rhode Island."
+    },
+    "non_resident_fee": {
+      "quote": "If you don’t live in CT or Westerly, RI, you can purchase a temporary card to use at Stonington Free Library for an annual fee of $25.00.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/using-the-library/",
+      "date_read": "2027-01-01",
+      "details": "$25 per year outside Connecticut and Westerly, Rhode Island."
+    },
+    "statewide": {
+      "quote": "Stonington residents who have a Stonington Free Library card may borrow items from any public library in CT, through the statewide borrowIT program.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/using-the-library/",
+      "date_read": "2027-01-01",
+      "details": "Stonington residents can borrow at any Connecticut public library through borrowIT."
+    },
+    "reciprocal": {
+      "quote": "We give borrowing privileges to residents of other Connecticut towns and Westerly, RI at no charge. Just bring your hometown library card.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/using-the-library/",
+      "date_read": "2027-01-01",
+      "details": "Other Connecticut residents and Westerly, Rhode Island residents can borrow free using hometown cards."
+    },
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "other",
+      "name": "Beanstack",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Beanstack is a digital way to participate in our Reading Challenges throughout the year. With Beanstack, you can track the books or minutes you read, log activities, and more. There are two ways to use Beanstack: with the free app or online.",
+      "url": "https://www.stoningtonfreelibrary.org/",
+      "date_read": "2027-01-01",
+      "details": "Track reading and activities in challenges online or in the app."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Jigsaw puzzles",
+      "limits": "Three weeks.",
+      "restrictions": "Stonington card required.",
+      "quote": "Use your SFL card to check out a jigsaw puzzle from our collection for three weeks.",
+      "url": "https://www.stoningtonfreelibrary.org/",
+      "date_read": "2027-01-01",
+      "details": "Borrow jigsaw puzzles."
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Nintendo Switch Lite",
+      "limits": "14 days.",
+      "restrictions": "Over 18 with valid Connecticut library card. Return at the front desk.",
+      "quote": "The Stonington Free Library is pleased to offer a new selection of popular video games and Nintendo Switch Lites.",
+      "url": "https://www.stoningtonfreelibrary.org/",
+      "date_read": "2027-01-01",
+      "details": "Borrow Nintendo Switch Lite consoles.",
+      "additional_sources": [
+        {
+          "quote": "Nintendo Switch Game Console – 14 days",
+          "url": "https://www.stoningtonfreelibrary.org/my-library/using-the-library/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Patrons with a valid Connecticut library card can borrow our electronic devices. Devices are available to patrons over 18 years of age. Electronic devices must be returned in person at the front desk, not in the outdoor drop.",
+          "url": "https://www.stoningtonfreelibrary.org/my-library/using-the-library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "One-on-One Tech Help",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Stonington Free Library is pleased to offer our patrons One-on-One Tech Help appointments every Tuesday. These trainings are designed to help familiarize patrons with common computer and internet functions in order to foster a greater level of digital literacy in our community.",
+      "url": "https://www.stoningtonfreelibrary.org/",
+      "date_read": "2027-01-01",
+      "details": "Book a Tuesday technology appointment for computer and internet basics."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Solar charging station",
+      "limits": "unknown",
+      "restrictions": "Bring a USB cable.",
+      "quote": "Now you can charge your batteries in our beautiful outdoor seating area both literally and figuratively. Thanks to an ARPA grant through the Town of Stonington, SFL installed a battery charging station outside the library. The charger is powered by solar panels and has two USB ports. Bring along your own USB charger cord, and you can plug in your device. Charge your laptop or phone battery at no cost, using the power of the sun.",
+      "url": "https://www.stoningtonfreelibrary.org/",
+      "date_read": "2027-01-01",
+      "details": "Charge a phone or laptop for free outdoors."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby partner collections",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Reciprocal borrowing is now available in Libby! Download the app and log in with your library card to gain access to titles from partner libraries—no holds, no waitlists!",
+      "url": "https://www.stoningtonfreelibrary.org/",
+      "date_read": "2027-01-01",
+      "details": "Access partner libraries’ titles in Libby without holds or waitlists."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "PressReader",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "PressReader distributes digital versions of over 7,000 newspapers and magazines in more than 60 languages.",
+      "url": "https://www.stoningtonfreelibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "details": "Read digital newspapers and magazines in over 60 languages.",
+      "additional_sources": [
+        {
+          "quote": "PressReader is a website and app that gives SFL cardholders access to 7,000 magazines and newspapers from all over the world on any internet connected device.",
+          "url": "https://www.stoningtonfreelibrary.org/my-library/adults/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "A video streaming service made available to you for free by your library.",
+      "url": "https://www.stoningtonfreelibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "details": "Stream videos for free."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "findIT CT",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "For access to books and periodicals outside Stonington Free Library, you can search holdings of other libraries throughout the state.",
+      "url": "https://www.stoningtonfreelibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "details": "Search Connecticut library holdings for books and periodicals."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "researchIT CT",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Here you will find journal, magazine and newspaper articles for Connecticut public, K12, and academic libraries and their users.",
+      "url": "https://www.stoningtonfreelibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "details": "Find journal articles."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "researchIT CT",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Here you will find journal, magazine and newspaper articles for Connecticut public, K12, and academic libraries and their users.",
+      "url": "https://www.stoningtonfreelibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "details": "Read newspaper and magazine articles."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Video Library",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Our Video Library features recordings of special events and lectures you may have missed.",
+      "url": "https://www.stoningtonfreelibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "details": "Watch recorded lectures and special events."
+    },
+    {
+      "type": "other",
+      "name": "Wowbrary",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Sign up here for email alerts that showcase the newest items at the Stonington Free Library each week!",
+      "url": "https://www.stoningtonfreelibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "details": "Receive weekly new-item emails."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Connecticut State Library Digital Collections",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Digital Collections of the Connecticut State Library features materials from the Library, the Museum of Connecticut History, and the State Archives.",
+      "url": "https://www.stoningtonfreelibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "details": "View digital materials from the library, museum and archives."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Historic Stonington Newspaper Archive",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Historic Stonington is pleased to share their online archive of historical newspapers.",
+      "url": "https://www.stoningtonfreelibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "details": "Search historical newspapers online."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "The Palace Project",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The state library curates the titles that are available on Palace Project, so the collection might differ somewhat from Libby and Hoopla. SFL is happy to provide this additional catalog to give our patrons access to even more digital books.",
+      "url": "https://www.stoningtonfreelibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "details": "Access additional digital books curated by the state library."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Mystic River Historical Society",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Mystic River Historical Society is pleased to announce that many of the Society’s archives can now be accessed directly online.",
+      "url": "https://www.stoningtonfreelibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "details": "Access historical archives online."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "World Book Online",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "quote": "Students can access a vetted, online encyclopedia with World Book Online. All you need is a library card!",
+      "url": "https://www.stoningtonfreelibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "details": "Students can use an online encyclopedia."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "limits": "Six titles per month.",
+      "restrictions": "Library card and PIN required.",
+      "quote": "Borrow audiobooks, eBooks, comics/graphic novels, full music albums, movies, and TV with your library card and pin number. There are no holds or waiting! You may borrow up to 6 titles per month on your computer, tablet, or smartphone.",
+      "url": "https://www.stoningtonfreelibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "details": "Borrow audiobooks, comics, graphic novels and e-books."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "limits": "Six titles per month.",
+      "restrictions": "Library card and PIN required.",
+      "quote": "Borrow audiobooks, eBooks, comics/graphic novels, full music albums, movies, and TV with your library card and pin number. There are no holds or waiting! You may borrow up to 6 titles per month on your computer, tablet, or smartphone.",
+      "url": "https://www.stoningtonfreelibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "details": "Borrow full albums, films and television shows."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "My Library Account",
+      "limits": "unknown",
+      "restrictions": "Stonington card required.",
+      "quote": "Your Stonington Free Library card gives you access to a personalized online account where you can see a list of items currently checked out, place holds, renew materials and browse our collections.",
+      "url": "https://www.stoningtonfreelibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "details": "See loans, place holds, renew and browse online."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Overdue fine exemptions",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Replacement costs are charged for lost or damaged items. The Library only charges overdue fines for circulating electronics such as Wonderbooks, Wi-Fi Hotspots, Chromebooks, and Nintendo Switch Game Consoles.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/using-the-library/",
+      "date_read": "2027-01-01",
+      "details": "Only circulating electronics incur overdue fines. Replacement costs apply to damaged or lost items."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Outdoor book drop",
+      "limits": "unknown",
+      "restrictions": "No electronics.",
+      "quote": "Our outdoor book drop, located on the eastern side of the front door, is a convenient way to return what you’ve borrowed. All materials, with the exception of electronics, can be returned in the outdoor drop.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/using-the-library/",
+      "date_read": "2027-01-01",
+      "details": "Return materials in the outdoor drop."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds and renewals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Place holds on materials or request to renew your items in person, over the phone, or through your online account. In most cases, books that are eligible for renewal will be automatically renewed in your account.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/using-the-library/",
+      "date_read": "2027-01-01",
+      "details": "Place holds or request renewals by phone, online or in person. Most eligible books renew automatically."
+    },
+    {
+      "type": "library_of_things",
+      "name": "Projector",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "We have one for lending! Simply contact us via phone or email to borrow.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/using-the-library/",
+      "date_read": "2027-01-01",
+      "details": "Borrow a projector by contacting the library by phone or email.",
+      "additional_sources": [
+        {
+          "quote": "IN NEED OF A PROJECTOR?",
+          "url": "https://www.stoningtonfreelibrary.org/my-library/using-the-library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Kindle",
+      "limits": "21 days.",
+      "restrictions": "Valid Connecticut library card and over 18. Return to the front desk in person.",
+      "quote": "Patrons with a valid Connecticut library card can borrow our electronic devices. Devices are available to patrons over 18 years of age. Electronic devices must be returned in person at the front desk, not in the outdoor drop.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/using-the-library/",
+      "date_read": "2027-01-01",
+      "details": "Borrow a Kindle.",
+      "additional_sources": [
+        {
+          "quote": "Kindles – 21 days",
+          "url": "https://www.stoningtonfreelibrary.org/my-library/using-the-library/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "CHROMEBOOKS, WIFI HOTSPOTS, KINDLES",
+          "url": "https://www.stoningtonfreelibrary.org/my-library/using-the-library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public internet computers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Come and use our computers and internet for free with or without a library card!",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Use computers and the internet free with or without a card."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "On-site laptops",
+      "limits": "Half-hour increments for adult computers. Continue if no queue.",
+      "restrictions": "unknown",
+      "quote": "We have laptop computers for use in the library building. The adult computers are on the main level of the Library—simply request a laptop at the front desk for half-hour increments. If there’s no queue, continue your session.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Use a library laptop on site."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "AWE computers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "AWE computers are loaded with fun, interactive and educational activities in math, science, social studies, geography, reading, writing, art, and music among others. Find the children’s computers on the lower level of the library.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Children can use educational computing activities."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Connect to our public WiFi—SFL Guest— throughout the building and in the surrounding park.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Connect throughout the library and surrounding park."
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Chromebook",
+      "limits": "14 days.",
+      "restrictions": "Over 18 with a valid Connecticut card. Return to the front desk.",
+      "quote": "The Stonington Free Library Chromebook lending program is a free service that allows to check out a Chromebook laptop to use at home, school, or elsewhere.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Borrow a Chromebook for free.",
+      "additional_sources": [
+        {
+          "quote": "Chromebooks – 14 days",
+          "url": "https://www.stoningtonfreelibrary.org/my-library/using-the-library/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Patrons with a valid Connecticut library card can borrow our electronic devices. Devices are available to patrons over 18 years of age. Electronic devices must be returned in person at the front desk, not in the outdoor drop.",
+          "url": "https://www.stoningtonfreelibrary.org/my-library/using-the-library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Wi-Fi hotspot",
+      "limits": "14 days.",
+      "restrictions": "Over 18 with a valid Connecticut card. Return to the front desk.",
+      "quote": "Our hotspot lending program is a free service that allows holders of valid Connecticut library cards to check out a mobile hotspot device and connect to the internet from almost anywhere!",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Borrow a hotspot for free.",
+      "additional_sources": [
+        {
+          "quote": "Wi-Fi Hotspots – 14 days",
+          "url": "https://www.stoningtonfreelibrary.org/my-library/using-the-library/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Patrons with a valid Connecticut library card can borrow our electronic devices. Devices are available to patrons over 18 years of age. Electronic devices must be returned in person at the front desk, not in the outdoor drop.",
+          "url": "https://www.stoningtonfreelibrary.org/my-library/using-the-library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Video games",
+      "limits": "14 days.",
+      "restrictions": "unknown",
+      "quote": "The Stonington Free Library is pleased to offer a new selection of popular video games.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Borrow Nintendo Switch games.",
+      "additional_sources": [
+        {
+          "quote": "Nintendo Switch Game Cartridges – 14 days",
+          "url": "https://www.stoningtonfreelibrary.org/my-library/using-the-library/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newspapers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "We provide several newspapers and keep about a two week archive of issues.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Read newspapers and about two weeks of back issues."
+    },
+    {
+      "type": "document_services",
+      "name": "Copying",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "A public copier is located in the front lobby. Copies cost $.25 per page. If you need assistance we are always happy to help.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Use the lobby copier for $0.25 per page."
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "limits": "unknown",
+      "restrictions": "No international faxing.",
+      "quote": "We offer local and long distance, outgoing and incoming faxing. International faxing is not available. Our fax machine is located behind the front desk and staff will assist in the faxing process.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Local and long-distance faxing costs $1 per page. Incoming or toll-free costs $0.50 per page.",
+      "additional_sources": [
+        {
+          "quote": "Faxing fees – Local and Long Distance – $1 per page Incoming and Toll Free – $.50 per page",
+          "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Print from our devices or yours!",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Print from library or personal devices for $0.25 per page. Children and teens print homework and school materials free.",
+      "additional_sources": [
+        {
+          "quote": "Printing Cost: $.25 per page. Children and Teens: Homework and school materials print free of charge.",
+          "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "We offer scanning from our public copier in the front lobby. Scan to a USB or email address. There is no charge for scanning services.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Scan to USB or email free."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Book group copies",
+      "limits": "unknown",
+      "restrictions": "Register with the library.",
+      "quote": "If you are a member of a local book group, you can register with the Library to request multiple copies of books for your members.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Request multiple copies for local book groups.",
+      "additional_sources": [
+        {
+          "quote": "The Stonington Free Library also provides materials for private local book groups. Local book groups can request multiple copies of titles for specific dates so that their members can participate in the book discussions without having to purchase books every month. StoneRidge, Masonicare, and Stonington Human Services also host book groups with materials gathered by the Stonington Free Library.",
+          "url": "https://www.stoningtonfreelibrary.org/book-groups/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "SFL at Your Door",
+      "limits": "Monthly.",
+      "restrictions": "Unable to come in person.",
+      "quote": "For those who cannot get to the library in person, staff-selected materials can be delivered monthly right to your home.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Receive staff-selected library materials at home.",
+      "additional_sources": [
+        {
+          "quote": "Can't come to us? Our SFL at Your Door program gives homebound patrons access to the Library's collections.",
+          "url": "https://www.stoningtonfreelibrary.org/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary Loan",
+      "limits": "Usually one to three weeks.",
+      "restrictions": "Valid Stonington card required.",
+      "quote": "Looking for something (a book, DVD, audiobook, etc.) not in our collection? We might be able to purchase it or request it from another CT library! With a valid Stonington Free Library card, you can request items that are not currently in our catalog. Simply fill out the Book Request form, or contact us in person, by phone or email to place a request. When your item arrives, we’ll contact you! Requests normally arrive in 1 to 3 weeks.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Request an item for purchase or loan from another Connecticut library."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Local history assistance",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Together, the Stonington Free Library and the Stonington Historical Society’s Woolworth Library at the Palmer House, have a collection of materials on the history of Stonington. Some of these materials can be found at SFL. We can assist you or refer you to the Stonington Historical Society for further information (genealogical research, etc.).",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Get local history and genealogy assistance or referrals."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Connecticut Old State House",
+      "limits": "Two days.",
+      "restrictions": "Connecticut library card required.",
+      "quote": "Explore new exhibits or revisit favorites with free or reduced admission using museum passes from the Library! Passes can be checked out by Connecticut library card holders for two days.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Free admission up to 2 adults and 2 children",
+      "additional_sources": [
+        {
+          "quote": "Connecticut Old State House Free admission up to 2 adults and 2 children",
+          "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Connecticut Science Center",
+      "limits": "Two days.",
+      "restrictions": "Connecticut library card required.",
+      "quote": "Explore new exhibits or revisit favorites with free or reduced admission using museum passes from the Library! Passes can be checked out by Connecticut library card holders for two days.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "20% off general admission for up to 4 people",
+      "additional_sources": [
+        {
+          "quote": "Connecticut Science Center 20% off general admission for up to 4 people",
+          "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "park_passes",
+      "name": "Connecticut State Parks and Museums",
+      "limits": "Two days.",
+      "restrictions": "Connecticut library card required.",
+      "quote": "Explore new exhibits or revisit favorites with free or reduced admission using museum passes from the Library! Passes can be checked out by Connecticut library card holders for two days.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Waives admission fees for Dinosaur State Park in Rocky Hill, Gillette Castle in East Haddam and Fort Trumbull in New London.",
+      "additional_sources": [
+        {
+          "quote": "Connecticut State Parks and Museums Waives admission fees for Dinosaur State Park in Rocky Hill, Gillette Castle in East Haddam and Fort Trumbull in New London.",
+          "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Custom House Maritime Museum",
+      "limits": "Two days.",
+      "restrictions": "Connecticut library card required.",
+      "quote": "Explore new exhibits or revisit favorites with free or reduced admission using museum passes from the Library! Passes can be checked out by Connecticut library card holders for two days.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Two free passes",
+      "additional_sources": [
+        {
+          "quote": "Custom House Maritime Museum Two free passes",
+          "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Denison Pequotsepos Nature Center",
+      "limits": "Two days.",
+      "restrictions": "Connecticut library card required.",
+      "quote": "Explore new exhibits or revisit favorites with free or reduced admission using museum passes from the Library! Passes can be checked out by Connecticut library card holders for two days.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Free admission for up to 5 people",
+      "additional_sources": [
+        {
+          "quote": "Denison Pequotsepos Nature Center Free admission for up to 5 people",
+          "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Florence Griswold Museum",
+      "limits": "Two days.",
+      "restrictions": "Connecticut library card required.",
+      "quote": "Explore new exhibits or revisit favorites with free or reduced admission using museum passes from the Library! Passes can be checked out by Connecticut library card holders for two days.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Admits 2 adults and 2 children under 12. Please note there is a surcharge of $5 per person during the Wee Faerie Village event in the fall.",
+      "additional_sources": [
+        {
+          "quote": "Florence Griswold Museum Admits 2 adults and 2 children under 12. Please note there is a surcharge of $5 per person during the Wee Faerie Village event in the fall.",
+          "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Hamilton Family Aquarium (Save the Bay)",
+      "limits": "Two days.",
+      "restrictions": "Connecticut library card required.",
+      "quote": "Explore new exhibits or revisit favorites with free or reduced admission using museum passes from the Library! Passes can be checked out by Connecticut library card holders for two days.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Half-price admission for up to two adults and four children.",
+      "additional_sources": [
+        {
+          "quote": "Hamilton Family Aquarium (Save the Bay) Half-price admission for up to two adults and four children.",
+          "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Lyman Allyn Art Museum",
+      "limits": "Two days.",
+      "restrictions": "Connecticut library card required.",
+      "quote": "Explore new exhibits or revisit favorites with free or reduced admission using museum passes from the Library! Passes can be checked out by Connecticut library card holders for two days.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Free admission for library patrons and families of up to 6 people. Access to special exhibitions and select public programs. A 10% discount in the Museum Shop.",
+      "additional_sources": [
+        {
+          "quote": "Lyman Allyn Art Museum Free admission for library patrons and families of up to 6 people. Access to special exhibitions and select public programs. A 10% discount in the Museum Shop.",
+          "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Mashantucket Pequot Museum",
+      "limits": "Two days.",
+      "restrictions": "Connecticut library card required.",
+      "quote": "Explore new exhibits or revisit favorites with free or reduced admission using museum passes from the Library! Passes can be checked out by Connecticut library card holders for two days.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "4 free regular admissions tickets (up to 2 adult tickets & 2 youth tickets OR 1 adult & 3 youth tickets) Unlimited free admission for children under 6 10% discount at the Museum Gift Shop",
+      "additional_sources": [
+        {
+          "quote": "Mashantucket Pequot Museum 4 free regular admissions tickets (up to 2 adult tickets & 2 youth tickets OR 1 adult & 3 youth tickets) Unlimited free admission for children under 6 10% discount at the Museum Gift Shop",
+          "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Mystic Aquarium",
+      "limits": "Two days.",
+      "restrictions": "Connecticut library card required.",
+      "quote": "Explore new exhibits or revisit favorites with free or reduced admission using museum passes from the Library! Passes can be checked out by Connecticut library card holders for two days.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "$5 off admission tickets (up to 4) OR $5 off any level of membership",
+      "additional_sources": [
+        {
+          "quote": "Mystic Aquarium $5 off admission tickets (up to 4) OR $5 off any level of membership",
+          "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Mystic Seaport",
+      "limits": "Two days.",
+      "restrictions": "Connecticut library card required.",
+      "quote": "Explore new exhibits or revisit favorites with free or reduced admission using museum passes from the Library! Passes can be checked out by Connecticut library card holders for two days.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "50% off admission for up to 2 adults and 3 children",
+      "additional_sources": [
+        {
+          "quote": "Mystic Seaport 50% off admission for up to 2 adults and 3 children",
+          "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Wadsworth Atheneum Museum of Art",
+      "limits": "Two days.",
+      "restrictions": "Connecticut library card required.",
+      "quote": "Explore new exhibits or revisit favorites with free or reduced admission using museum passes from the Library! Passes can be checked out by Connecticut library card holders for two days.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "details": "Purchase one adult or senior admission (age 18+) and receive one adult or senior or 2 youth admissions for free",
+      "additional_sources": [
+        {
+          "quote": "Wadsworth Atheneum Museum of Art Purchase one adult or senior admission (age 18+) and receive one adult or senior or 2 youth admissions for free",
+          "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Poet’s Corner typewriter",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Write your own poem on Sandy's typewriter and take part in the Poet’s Corner competition thanks to the generosity of Robert Palm.",
+      "url": "https://www.stoningtonfreelibrary.org/my-library/adults/",
+      "date_read": "2027-01-01",
+      "details": "Write poetry on the typewriter in the J.D. McClatchy Memorial Corner."
+    },
+    {
+      "type": "other",
+      "name": "Little Free Libraries",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Five Little Free Libraries have been installed at Stonington Point, Mathews Park, the Children’s Playground near the Town Dock and Wimpfheimer Park near the Velvet Mill. This effort was funded by the Stonington Village Improvement Association and built by the shop class at Stonington High School. Our newest addition is located at New Heights in Pawcatuck. The SFL will be stocking and maintaining them. They are registered on the Little Free Library website.",
+      "url": "https://www.stoningtonfreelibrary.org/about-us/outreach/",
+      "date_read": "2027-01-01",
+      "details": "Visit library-stocked outdoor book collections in Stonington and Pawcatuck."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.stoningtonfreelibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://www.stoningtonfreelibrary.org/digital-library/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.stoningtonfreelibrary.org/my-library/using-the-library/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.stoningtonfreelibrary.org/my-library/library-services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.stoningtonfreelibrary.org/my-library/adults/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.stoningtonfreelibrary.org/my-library/youth/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.stoningtonfreelibrary.org/about-us/outreach/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.stoningtonfreelibrary.org/book-groups/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}

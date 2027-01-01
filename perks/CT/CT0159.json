@@ -1,0 +1,718 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "quote": "You can apply for a library card in person when you visit the Library. Please bring a valid photo ID with your current Torrington address. If you do not have a valid ID with you Torrington address, you can present a current piece of mail, such as a utility bill, with your current Torrington address and your ID.",
+      "url": "https://www.torringtonlibrary.org/apply-for-a-card.html",
+      "date_read": "2027-01-01",
+      "details": "Apply in person with photo ID showing a Torrington address or bring ID and current mail showing the local address."
+    },
+    "non_residents": {
+      "quote": "Out of town residents must bring their hometown library card and proof of ID.",
+      "url": "https://www.torringtonlibrary.org/apply-for-a-card.html",
+      "date_read": "2027-01-01",
+      "details": "Out-of-town applicants must bring a hometown card and proof of ID."
+    },
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "quote": "We are now accepting online library card applications and renewals. Once your application is received, we will mail you a library card. Please fill out this form for renewals, too. All cards processed will have a three year expiration date. In order to check out physical materials from the library or from a neighboring library, you must visit the library in person and present a photo ID with your Torrington address. If your current photo ID does not have your Torrington address, you may present a current piece of mail, such as a utility bill.",
+      "url": "https://www.torringtonlibrary.org/apply-for-a-card.html",
+      "date_read": "2027-01-01",
+      "details": "Apply or renew online. Cards are mailed and last three years. Verify ID and local address in person to borrow physical items."
+    }
+  },
+  "perks": [
+    {
+      "type": "in_person_services",
+      "name": "Historical collection tours",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "If you would like to schedule a tour of the Library to view these items, please email Jessica, Library Director.",
+      "url": "https://www.torringtonlibrary.org/museum-and-special-collections.html",
+      "date_read": "2027-01-01",
+      "details": "Schedule a library tour to see historical items.",
+      "additional_sources": [
+        {
+          "quote": "​Throughout our 160 years in Torrington, the Library has acquired a variety of historical items. In some cases, we know the donor and date of donation. Unfortunately, and in many cases, we do not know when or by whom the item(s) were donated.",
+          "url": "https://www.torringtonlibrary.org/museum-and-special-collections.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Early American historical documents",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Library has a collection of original, Early American historical documents available for scholarly or personal research.",
+      "url": "https://www.torringtonlibrary.org/museum-and-special-collections.html",
+      "date_read": "2027-01-01",
+      "details": "Use original historical documents for scholarly or personal research."
+    },
+    {
+      "type": "other",
+      "name": "Local history collection",
+      "limits": "unknown",
+      "restrictions": "In-library use only.",
+      "quote": "This room features our local history collection, which is accessible to all patrons within the library. The entire collection is catalogued and in our online system. Books from this collection cannot be taken from the library.",
+      "url": "https://www.torringtonlibrary.org/museum-and-special-collections.html",
+      "date_read": "2027-01-01",
+      "details": "Browse the catalogued local history collection."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eBooks and Resources for Grades Pre-K - 4",
+      "limits": "unknown",
+      "restrictions": "Torrington library card required.",
+      "quote": "All resources are FREE with your Torrington Library card.",
+      "url": "https://www.torringtonlibrary.org/online-resources.html",
+      "date_read": "2027-01-01",
+      "details": "Access e-books for pre-K through grade four.",
+      "additional_sources": [
+        {
+          "quote": "eBooks and Resources for Grades Pre-K - 4",
+          "url": "https://www.torringtonlibrary.org/online-resources.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Language Learning for Teens and Adults",
+      "limits": "unknown",
+      "restrictions": "Torrington library card required.",
+      "quote": "All resources are FREE with your Torrington Library card.",
+      "url": "https://www.torringtonlibrary.org/online-resources.html",
+      "date_read": "2027-01-01",
+      "details": "Use language learning resources for teens and adults.",
+      "additional_sources": [
+        {
+          "quote": "Language Learning for Teens and Adults",
+          "url": "https://www.torringtonlibrary.org/online-resources.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Online Movie Streaming for Teens and Adults",
+      "limits": "unknown",
+      "restrictions": "Torrington library card required.",
+      "quote": "All resources are FREE with your Torrington Library card.",
+      "url": "https://www.torringtonlibrary.org/online-resources.html",
+      "date_read": "2027-01-01",
+      "details": "Stream movies for teens and adults.",
+      "additional_sources": [
+        {
+          "quote": "Online Movie Streaming for Teens and Adults",
+          "url": "https://www.torringtonlibrary.org/online-resources.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Research Databases for All Ages",
+      "limits": "unknown",
+      "restrictions": "Torrington library card required.",
+      "quote": "All resources are FREE with your Torrington Library card.",
+      "url": "https://www.torringtonlibrary.org/online-resources.html",
+      "date_read": "2027-01-01",
+      "details": "Use research databases for all ages.",
+      "additional_sources": [
+        {
+          "quote": "Research Databases for All Ages",
+          "url": "https://www.torringtonlibrary.org/online-resources.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eBooks/eAudiobooks for All Ages",
+      "limits": "unknown",
+      "restrictions": "Torrington library card required.",
+      "quote": "All resources are FREE with your Torrington Library card.",
+      "url": "https://www.torringtonlibrary.org/online-resources.html",
+      "date_read": "2027-01-01",
+      "details": "Borrow digital books and audiobooks for all ages.",
+      "additional_sources": [
+        {
+          "quote": "eBooks/eAudiobooks for All Ages",
+          "url": "https://www.torringtonlibrary.org/online-resources.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "limits": "unknown",
+      "restrictions": "Excludes DVDs, materials on hold and items at the renewal limit.",
+      "quote": "Materials may be renewed: Online via your account; By phone; In person; Materials excluded from renewal are: DVDs, materials that are on hold for another patron, or when the renewal limit has been reached.",
+      "url": "https://www.torringtonlibrary.org/renewals.html",
+      "date_read": "2027-01-01",
+      "details": "Renew online, by phone or in person."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary Loan",
+      "limits": "Three active requests per patron. Late fee of $0.10 per day.",
+      "restrictions": "Torrington residents with a valid current Torrington card.",
+      "quote": "Interlibrary Loan requests are accepted from Torrington residents holding a current, valid Torrington Library card. There is a limit of thee (3) requests per patron anywhere in the Interlibrary Loan system at one time. Lost materials will be billed in accordance with the Lending Library’s policy. An overdue fine of 10 cents per day will be charged for overdue Interlibrary Loan materials.",
+      "url": "https://www.torringtonlibrary.org/interlibrary-loan.html",
+      "date_read": "2027-01-01",
+      "details": "Request materials from other libraries."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Action Wildlife",
+      "limits": "Three days. $5 per day overdue. One pass per household at a time except for specified pairs.",
+      "restrictions": "Adult cardholders only. First come, first served without holds. Return inside the library.",
+      "quote": "The Torrington Library is glad to provide passes for these fine attractions.",
+      "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+      "date_read": "2027-01-01",
+      "details": "Borrow a pass for Action Wildlife.",
+      "additional_sources": [
+        {
+          "quote": "The passes circulate for 3 days. (Late fee of $5.00 per day) Only ONE pass per household is allowed at any given time. Exceptions are the following passes which may be borrowed together: Beardsley Zoo & Earthplace Harriet Beecher Stowe Center & Mark Twain House and Museum New England Air Museum & Springfield Museums Norman Rockwell & Ventford Hall Only adult card holders can borrow passes. The passes must be returned INSIDE the Library, not in the outdoor book drop. Patron is responsible for the full replacement value for lost or damaged passes. Please call for pass availability! Passes are first come, first served. We regret that we are unable to accept hold requests for the Library Pass Program. It is impossible to predict the availability of a pass for a particular attraction weeks in advance. We will be happy to hold a currently available pass for only that one business day of the request. For example if you call on Monday to request a pass, we can only hold the pass for that Monday. You cannot call on a Monday and have us hold the pass for a Tuesday.",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Action Wildlife Goshen, CT",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Berkshire Botanical Gardens",
+      "limits": "Three days. $5 per day overdue. One pass per household at a time except for specified pairs.",
+      "restrictions": "Adult cardholders only. First come, first served without holds. Return inside the library.",
+      "quote": "The Torrington Library is glad to provide passes for these fine attractions.",
+      "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+      "date_read": "2027-01-01",
+      "details": "Borrow a pass for Berkshire Botanical Gardens. Seasonal availability.",
+      "additional_sources": [
+        {
+          "quote": "The passes circulate for 3 days. (Late fee of $5.00 per day) Only ONE pass per household is allowed at any given time. Exceptions are the following passes which may be borrowed together: Beardsley Zoo & Earthplace Harriet Beecher Stowe Center & Mark Twain House and Museum New England Air Museum & Springfield Museums Norman Rockwell & Ventford Hall Only adult card holders can borrow passes. The passes must be returned INSIDE the Library, not in the outdoor book drop. Patron is responsible for the full replacement value for lost or damaged passes. Please call for pass availability! Passes are first come, first served. We regret that we are unable to accept hold requests for the Library Pass Program. It is impossible to predict the availability of a pass for a particular attraction weeks in advance. We will be happy to hold a currently available pass for only that one business day of the request. For example if you call on Monday to request a pass, we can only hold the pass for that Monday. You cannot call on a Monday and have us hold the pass for a Tuesday.",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Berkshire Botanical Gardens Stockbridge, MA (Seasonal)",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Connecticut's Beardsley Zoo",
+      "limits": "Three days. $5 per day overdue. One pass per household at a time except for specified pairs.",
+      "restrictions": "Adult cardholders only. First come, first served without holds. Return inside the library.",
+      "quote": "The Torrington Library is glad to provide passes for these fine attractions.",
+      "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+      "date_read": "2027-01-01",
+      "details": "Borrow a pass for Connecticut's Beardsley Zoo.",
+      "additional_sources": [
+        {
+          "quote": "The passes circulate for 3 days. (Late fee of $5.00 per day) Only ONE pass per household is allowed at any given time. Exceptions are the following passes which may be borrowed together: Beardsley Zoo & Earthplace Harriet Beecher Stowe Center & Mark Twain House and Museum New England Air Museum & Springfield Museums Norman Rockwell & Ventford Hall Only adult card holders can borrow passes. The passes must be returned INSIDE the Library, not in the outdoor book drop. Patron is responsible for the full replacement value for lost or damaged passes. Please call for pass availability! Passes are first come, first served. We regret that we are unable to accept hold requests for the Library Pass Program. It is impossible to predict the availability of a pass for a particular attraction weeks in advance. We will be happy to hold a currently available pass for only that one business day of the request. For example if you call on Monday to request a pass, we can only hold the pass for that Monday. You cannot call on a Monday and have us hold the pass for a Tuesday.",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Connecticut's Beardsley Zoo Bridgeport, CT",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Carousel Museum",
+      "limits": "Three days. $5 per day overdue. One pass per household at a time except for specified pairs.",
+      "restrictions": "Adult cardholders only. First come, first served without holds. Return inside the library.",
+      "quote": "The Torrington Library is glad to provide passes for these fine attractions.",
+      "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+      "date_read": "2027-01-01",
+      "details": "Borrow a pass for Carousel Museum.",
+      "additional_sources": [
+        {
+          "quote": "The passes circulate for 3 days. (Late fee of $5.00 per day) Only ONE pass per household is allowed at any given time. Exceptions are the following passes which may be borrowed together: Beardsley Zoo & Earthplace Harriet Beecher Stowe Center & Mark Twain House and Museum New England Air Museum & Springfield Museums Norman Rockwell & Ventford Hall Only adult card holders can borrow passes. The passes must be returned INSIDE the Library, not in the outdoor book drop. Patron is responsible for the full replacement value for lost or damaged passes. Please call for pass availability! Passes are first come, first served. We regret that we are unable to accept hold requests for the Library Pass Program. It is impossible to predict the availability of a pass for a particular attraction weeks in advance. We will be happy to hold a currently available pass for only that one business day of the request. For example if you call on Monday to request a pass, we can only hold the pass for that Monday. You cannot call on a Monday and have us hold the pass for a Tuesday.",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Carousel Museum Bristol, CT",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Connecticut Science Center",
+      "limits": "Three days. $5 per day overdue. One pass per household at a time except for specified pairs.",
+      "restrictions": "Adult cardholders only. First come, first served without holds. Return inside the library.",
+      "quote": "The Torrington Library is glad to provide passes for these fine attractions.",
+      "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+      "date_read": "2027-01-01",
+      "details": "Borrow a pass for Connecticut Science Center.",
+      "additional_sources": [
+        {
+          "quote": "The passes circulate for 3 days. (Late fee of $5.00 per day) Only ONE pass per household is allowed at any given time. Exceptions are the following passes which may be borrowed together: Beardsley Zoo & Earthplace Harriet Beecher Stowe Center & Mark Twain House and Museum New England Air Museum & Springfield Museums Norman Rockwell & Ventford Hall Only adult card holders can borrow passes. The passes must be returned INSIDE the Library, not in the outdoor book drop. Patron is responsible for the full replacement value for lost or damaged passes. Please call for pass availability! Passes are first come, first served. We regret that we are unable to accept hold requests for the Library Pass Program. It is impossible to predict the availability of a pass for a particular attraction weeks in advance. We will be happy to hold a currently available pass for only that one business day of the request. For example if you call on Monday to request a pass, we can only hold the pass for that Monday. You cannot call on a Monday and have us hold the pass for a Tuesday.",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "​Connecticut Science Center Harford, CT",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Connecticut Trolley Museum",
+      "limits": "Three days. $5 per day overdue. One pass per household at a time except for specified pairs.",
+      "restrictions": "Adult cardholders only. First come, first served without holds. Return inside the library.",
+      "quote": "The Torrington Library is glad to provide passes for these fine attractions.",
+      "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+      "date_read": "2027-01-01",
+      "details": "Borrow a pass for Connecticut Trolley Museum.",
+      "additional_sources": [
+        {
+          "quote": "The passes circulate for 3 days. (Late fee of $5.00 per day) Only ONE pass per household is allowed at any given time. Exceptions are the following passes which may be borrowed together: Beardsley Zoo & Earthplace Harriet Beecher Stowe Center & Mark Twain House and Museum New England Air Museum & Springfield Museums Norman Rockwell & Ventford Hall Only adult card holders can borrow passes. The passes must be returned INSIDE the Library, not in the outdoor book drop. Patron is responsible for the full replacement value for lost or damaged passes. Please call for pass availability! Passes are first come, first served. We regret that we are unable to accept hold requests for the Library Pass Program. It is impossible to predict the availability of a pass for a particular attraction weeks in advance. We will be happy to hold a currently available pass for only that one business day of the request. For example if you call on Monday to request a pass, we can only hold the pass for that Monday. You cannot call on a Monday and have us hold the pass for a Tuesday.",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Connecticut Trolley Museum East Windsor, CT",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "park_passes",
+      "name": "Connecticut State Park Pass",
+      "limits": "Three days. $5 per day overdue. One pass per household at a time except for specified pairs.",
+      "restrictions": "Adult cardholders only. First come, first served without holds. Return inside the library.",
+      "quote": "The Torrington Library is glad to provide passes for these fine attractions.",
+      "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+      "date_read": "2027-01-01",
+      "details": "Borrow a pass for Connecticut State Park Pass.",
+      "additional_sources": [
+        {
+          "quote": "The passes circulate for 3 days. (Late fee of $5.00 per day) Only ONE pass per household is allowed at any given time. Exceptions are the following passes which may be borrowed together: Beardsley Zoo & Earthplace Harriet Beecher Stowe Center & Mark Twain House and Museum New England Air Museum & Springfield Museums Norman Rockwell & Ventford Hall Only adult card holders can borrow passes. The passes must be returned INSIDE the Library, not in the outdoor book drop. Patron is responsible for the full replacement value for lost or damaged passes. Please call for pass availability! Passes are first come, first served. We regret that we are unable to accept hold requests for the Library Pass Program. It is impossible to predict the availability of a pass for a particular attraction weeks in advance. We will be happy to hold a currently available pass for only that one business day of the request. For example if you call on Monday to request a pass, we can only hold the pass for that Monday. You cannot call on a Monday and have us hold the pass for a Tuesday.",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Connecticut State Park Pass State of Connecticut",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Earthplace",
+      "limits": "Three days. $5 per day overdue. One pass per household at a time except for specified pairs.",
+      "restrictions": "Adult cardholders only. First come, first served without holds. Return inside the library.",
+      "quote": "The Torrington Library is glad to provide passes for these fine attractions.",
+      "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+      "date_read": "2027-01-01",
+      "details": "Borrow a pass for Earthplace.",
+      "additional_sources": [
+        {
+          "quote": "The passes circulate for 3 days. (Late fee of $5.00 per day) Only ONE pass per household is allowed at any given time. Exceptions are the following passes which may be borrowed together: Beardsley Zoo & Earthplace Harriet Beecher Stowe Center & Mark Twain House and Museum New England Air Museum & Springfield Museums Norman Rockwell & Ventford Hall Only adult card holders can borrow passes. The passes must be returned INSIDE the Library, not in the outdoor book drop. Patron is responsible for the full replacement value for lost or damaged passes. Please call for pass availability! Passes are first come, first served. We regret that we are unable to accept hold requests for the Library Pass Program. It is impossible to predict the availability of a pass for a particular attraction weeks in advance. We will be happy to hold a currently available pass for only that one business day of the request. For example if you call on Monday to request a pass, we can only hold the pass for that Monday. You cannot call on a Monday and have us hold the pass for a Tuesday.",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Earthplace Westport, CT",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "The Harriet Beecher Stowe Center",
+      "limits": "Three days. $5 per day overdue. One pass per household at a time except for specified pairs.",
+      "restrictions": "Adult cardholders only. First come, first served without holds. Return inside the library.",
+      "quote": "The Torrington Library is glad to provide passes for these fine attractions.",
+      "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+      "date_read": "2027-01-01",
+      "details": "Borrow a pass for The Harriet Beecher Stowe Center.",
+      "additional_sources": [
+        {
+          "quote": "The passes circulate for 3 days. (Late fee of $5.00 per day) Only ONE pass per household is allowed at any given time. Exceptions are the following passes which may be borrowed together: Beardsley Zoo & Earthplace Harriet Beecher Stowe Center & Mark Twain House and Museum New England Air Museum & Springfield Museums Norman Rockwell & Ventford Hall Only adult card holders can borrow passes. The passes must be returned INSIDE the Library, not in the outdoor book drop. Patron is responsible for the full replacement value for lost or damaged passes. Please call for pass availability! Passes are first come, first served. We regret that we are unable to accept hold requests for the Library Pass Program. It is impossible to predict the availability of a pass for a particular attraction weeks in advance. We will be happy to hold a currently available pass for only that one business day of the request. For example if you call on Monday to request a pass, we can only hold the pass for that Monday. You cannot call on a Monday and have us hold the pass for a Tuesday.",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The Harriet Beecher Stowe Center Hartford, CT",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "The Hill-Stead Museum",
+      "limits": "Three days. $5 per day overdue. One pass per household at a time except for specified pairs.",
+      "restrictions": "Adult cardholders only. First come, first served without holds. Return inside the library.",
+      "quote": "The Torrington Library is glad to provide passes for these fine attractions.",
+      "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+      "date_read": "2027-01-01",
+      "details": "Borrow a pass for The Hill-Stead Museum.",
+      "additional_sources": [
+        {
+          "quote": "The passes circulate for 3 days. (Late fee of $5.00 per day) Only ONE pass per household is allowed at any given time. Exceptions are the following passes which may be borrowed together: Beardsley Zoo & Earthplace Harriet Beecher Stowe Center & Mark Twain House and Museum New England Air Museum & Springfield Museums Norman Rockwell & Ventford Hall Only adult card holders can borrow passes. The passes must be returned INSIDE the Library, not in the outdoor book drop. Patron is responsible for the full replacement value for lost or damaged passes. Please call for pass availability! Passes are first come, first served. We regret that we are unable to accept hold requests for the Library Pass Program. It is impossible to predict the availability of a pass for a particular attraction weeks in advance. We will be happy to hold a currently available pass for only that one business day of the request. For example if you call on Monday to request a pass, we can only hold the pass for that Monday. You cannot call on a Monday and have us hold the pass for a Tuesday.",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The Hill-Stead Museum Farmington, CT",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "KidsPlay Children's Museum",
+      "limits": "Three days. $5 per day overdue. One pass per household at a time except for specified pairs.",
+      "restrictions": "Adult cardholders only. First come, first served without holds. Return inside the library.",
+      "quote": "The Torrington Library is glad to provide passes for these fine attractions.",
+      "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+      "date_read": "2027-01-01",
+      "details": "Borrow a pass for KidsPlay Children's Museum.",
+      "additional_sources": [
+        {
+          "quote": "The passes circulate for 3 days. (Late fee of $5.00 per day) Only ONE pass per household is allowed at any given time. Exceptions are the following passes which may be borrowed together: Beardsley Zoo & Earthplace Harriet Beecher Stowe Center & Mark Twain House and Museum New England Air Museum & Springfield Museums Norman Rockwell & Ventford Hall Only adult card holders can borrow passes. The passes must be returned INSIDE the Library, not in the outdoor book drop. Patron is responsible for the full replacement value for lost or damaged passes. Please call for pass availability! Passes are first come, first served. We regret that we are unable to accept hold requests for the Library Pass Program. It is impossible to predict the availability of a pass for a particular attraction weeks in advance. We will be happy to hold a currently available pass for only that one business day of the request. For example if you call on Monday to request a pass, we can only hold the pass for that Monday. You cannot call on a Monday and have us hold the pass for a Tuesday.",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "KidsPlay Children's Museum ​Torrington, CT",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Lyman Allyn Art Museum",
+      "limits": "Three days. $5 per day overdue. One pass per household at a time except for specified pairs.",
+      "restrictions": "Adult cardholders only. First come, first served without holds. Return inside the library.",
+      "quote": "The Torrington Library is glad to provide passes for these fine attractions.",
+      "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+      "date_read": "2027-01-01",
+      "details": "Borrow a pass for Lyman Allyn Art Museum.",
+      "additional_sources": [
+        {
+          "quote": "The passes circulate for 3 days. (Late fee of $5.00 per day) Only ONE pass per household is allowed at any given time. Exceptions are the following passes which may be borrowed together: Beardsley Zoo & Earthplace Harriet Beecher Stowe Center & Mark Twain House and Museum New England Air Museum & Springfield Museums Norman Rockwell & Ventford Hall Only adult card holders can borrow passes. The passes must be returned INSIDE the Library, not in the outdoor book drop. Patron is responsible for the full replacement value for lost or damaged passes. Please call for pass availability! Passes are first come, first served. We regret that we are unable to accept hold requests for the Library Pass Program. It is impossible to predict the availability of a pass for a particular attraction weeks in advance. We will be happy to hold a currently available pass for only that one business day of the request. For example if you call on Monday to request a pass, we can only hold the pass for that Monday. You cannot call on a Monday and have us hold the pass for a Tuesday.",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Lyman Allyn Art Museum, New London, CT",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Mattatuck Museum",
+      "limits": "Three days. $5 per day overdue. One pass per household at a time except for specified pairs.",
+      "restrictions": "Adult cardholders only. First come, first served without holds. Return inside the library.",
+      "quote": "The Torrington Library is glad to provide passes for these fine attractions.",
+      "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+      "date_read": "2027-01-01",
+      "details": "Borrow a pass for Mattatuck Museum.",
+      "additional_sources": [
+        {
+          "quote": "The passes circulate for 3 days. (Late fee of $5.00 per day) Only ONE pass per household is allowed at any given time. Exceptions are the following passes which may be borrowed together: Beardsley Zoo & Earthplace Harriet Beecher Stowe Center & Mark Twain House and Museum New England Air Museum & Springfield Museums Norman Rockwell & Ventford Hall Only adult card holders can borrow passes. The passes must be returned INSIDE the Library, not in the outdoor book drop. Patron is responsible for the full replacement value for lost or damaged passes. Please call for pass availability! Passes are first come, first served. We regret that we are unable to accept hold requests for the Library Pass Program. It is impossible to predict the availability of a pass for a particular attraction weeks in advance. We will be happy to hold a currently available pass for only that one business day of the request. For example if you call on Monday to request a pass, we can only hold the pass for that Monday. You cannot call on a Monday and have us hold the pass for a Tuesday.",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Mattatuck Museum Waterbury, CT",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "The Mark Twain House",
+      "limits": "Three days. $5 per day overdue. One pass per household at a time except for specified pairs.",
+      "restrictions": "Adult cardholders only. First come, first served without holds. Return inside the library.",
+      "quote": "The Torrington Library is glad to provide passes for these fine attractions.",
+      "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+      "date_read": "2027-01-01",
+      "details": "Borrow a pass for The Mark Twain House.",
+      "additional_sources": [
+        {
+          "quote": "The passes circulate for 3 days. (Late fee of $5.00 per day) Only ONE pass per household is allowed at any given time. Exceptions are the following passes which may be borrowed together: Beardsley Zoo & Earthplace Harriet Beecher Stowe Center & Mark Twain House and Museum New England Air Museum & Springfield Museums Norman Rockwell & Ventford Hall Only adult card holders can borrow passes. The passes must be returned INSIDE the Library, not in the outdoor book drop. Patron is responsible for the full replacement value for lost or damaged passes. Please call for pass availability! Passes are first come, first served. We regret that we are unable to accept hold requests for the Library Pass Program. It is impossible to predict the availability of a pass for a particular attraction weeks in advance. We will be happy to hold a currently available pass for only that one business day of the request. For example if you call on Monday to request a pass, we can only hold the pass for that Monday. You cannot call on a Monday and have us hold the pass for a Tuesday.",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The Mark Twain House Hartford, CT",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Mystic Seaport",
+      "limits": "Three days. $5 per day overdue. One pass per household at a time except for specified pairs.",
+      "restrictions": "Adult cardholders only. First come, first served without holds. Return inside the library.",
+      "quote": "The Torrington Library is glad to provide passes for these fine attractions.",
+      "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+      "date_read": "2027-01-01",
+      "details": "Borrow a pass for Mystic Seaport.",
+      "additional_sources": [
+        {
+          "quote": "The passes circulate for 3 days. (Late fee of $5.00 per day) Only ONE pass per household is allowed at any given time. Exceptions are the following passes which may be borrowed together: Beardsley Zoo & Earthplace Harriet Beecher Stowe Center & Mark Twain House and Museum New England Air Museum & Springfield Museums Norman Rockwell & Ventford Hall Only adult card holders can borrow passes. The passes must be returned INSIDE the Library, not in the outdoor book drop. Patron is responsible for the full replacement value for lost or damaged passes. Please call for pass availability! Passes are first come, first served. We regret that we are unable to accept hold requests for the Library Pass Program. It is impossible to predict the availability of a pass for a particular attraction weeks in advance. We will be happy to hold a currently available pass for only that one business day of the request. For example if you call on Monday to request a pass, we can only hold the pass for that Monday. You cannot call on a Monday and have us hold the pass for a Tuesday.",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "​Mystic Seaport Mystic, CT",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Norman Rockwell Museum",
+      "limits": "Three days. $5 per day overdue. One pass per household at a time except for specified pairs.",
+      "restrictions": "Adult cardholders only. First come, first served without holds. Return inside the library.",
+      "quote": "The Torrington Library is glad to provide passes for these fine attractions.",
+      "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+      "date_read": "2027-01-01",
+      "details": "Borrow a pass for Norman Rockwell Museum.",
+      "additional_sources": [
+        {
+          "quote": "The passes circulate for 3 days. (Late fee of $5.00 per day) Only ONE pass per household is allowed at any given time. Exceptions are the following passes which may be borrowed together: Beardsley Zoo & Earthplace Harriet Beecher Stowe Center & Mark Twain House and Museum New England Air Museum & Springfield Museums Norman Rockwell & Ventford Hall Only adult card holders can borrow passes. The passes must be returned INSIDE the Library, not in the outdoor book drop. Patron is responsible for the full replacement value for lost or damaged passes. Please call for pass availability! Passes are first come, first served. We regret that we are unable to accept hold requests for the Library Pass Program. It is impossible to predict the availability of a pass for a particular attraction weeks in advance. We will be happy to hold a currently available pass for only that one business day of the request. For example if you call on Monday to request a pass, we can only hold the pass for that Monday. You cannot call on a Monday and have us hold the pass for a Tuesday.",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Norman Rockwell Museum Stockbridge, MA",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "New Britain Museum of American Art",
+      "limits": "Three days. $5 per day overdue. One pass per household at a time except for specified pairs.",
+      "restrictions": "Adult cardholders only. First come, first served without holds. Return inside the library.",
+      "quote": "The Torrington Library is glad to provide passes for these fine attractions.",
+      "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+      "date_read": "2027-01-01",
+      "details": "Borrow a pass for New Britain Museum of American Art.",
+      "additional_sources": [
+        {
+          "quote": "The passes circulate for 3 days. (Late fee of $5.00 per day) Only ONE pass per household is allowed at any given time. Exceptions are the following passes which may be borrowed together: Beardsley Zoo & Earthplace Harriet Beecher Stowe Center & Mark Twain House and Museum New England Air Museum & Springfield Museums Norman Rockwell & Ventford Hall Only adult card holders can borrow passes. The passes must be returned INSIDE the Library, not in the outdoor book drop. Patron is responsible for the full replacement value for lost or damaged passes. Please call for pass availability! Passes are first come, first served. We regret that we are unable to accept hold requests for the Library Pass Program. It is impossible to predict the availability of a pass for a particular attraction weeks in advance. We will be happy to hold a currently available pass for only that one business day of the request. For example if you call on Monday to request a pass, we can only hold the pass for that Monday. You cannot call on a Monday and have us hold the pass for a Tuesday.",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "New Britain Museum of American Art New Britain, CT",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "The New England Air Museum",
+      "limits": "Three days. $5 per day overdue. One pass per household at a time except for specified pairs.",
+      "restrictions": "Adult cardholders only. First come, first served without holds. Return inside the library.",
+      "quote": "The Torrington Library is glad to provide passes for these fine attractions.",
+      "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+      "date_read": "2027-01-01",
+      "details": "Borrow a pass for The New England Air Museum.",
+      "additional_sources": [
+        {
+          "quote": "The passes circulate for 3 days. (Late fee of $5.00 per day) Only ONE pass per household is allowed at any given time. Exceptions are the following passes which may be borrowed together: Beardsley Zoo & Earthplace Harriet Beecher Stowe Center & Mark Twain House and Museum New England Air Museum & Springfield Museums Norman Rockwell & Ventford Hall Only adult card holders can borrow passes. The passes must be returned INSIDE the Library, not in the outdoor book drop. Patron is responsible for the full replacement value for lost or damaged passes. Please call for pass availability! Passes are first come, first served. We regret that we are unable to accept hold requests for the Library Pass Program. It is impossible to predict the availability of a pass for a particular attraction weeks in advance. We will be happy to hold a currently available pass for only that one business day of the request. For example if you call on Monday to request a pass, we can only hold the pass for that Monday. You cannot call on a Monday and have us hold the pass for a Tuesday.",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The New England Air Museum Windsor Locks, CT",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Springfield Museums/Dr. Seuss Museum",
+      "limits": "Three days. $5 per day overdue. One pass per household at a time except for specified pairs.",
+      "restrictions": "Adult cardholders only. First come, first served without holds. Return inside the library.",
+      "quote": "The Torrington Library is glad to provide passes for these fine attractions.",
+      "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+      "date_read": "2027-01-01",
+      "details": "Borrow a pass for Springfield Museums/Dr. Seuss Museum.",
+      "additional_sources": [
+        {
+          "quote": "The passes circulate for 3 days. (Late fee of $5.00 per day) Only ONE pass per household is allowed at any given time. Exceptions are the following passes which may be borrowed together: Beardsley Zoo & Earthplace Harriet Beecher Stowe Center & Mark Twain House and Museum New England Air Museum & Springfield Museums Norman Rockwell & Ventford Hall Only adult card holders can borrow passes. The passes must be returned INSIDE the Library, not in the outdoor book drop. Patron is responsible for the full replacement value for lost or damaged passes. Please call for pass availability! Passes are first come, first served. We regret that we are unable to accept hold requests for the Library Pass Program. It is impossible to predict the availability of a pass for a particular attraction weeks in advance. We will be happy to hold a currently available pass for only that one business day of the request. For example if you call on Monday to request a pass, we can only hold the pass for that Monday. You cannot call on a Monday and have us hold the pass for a Tuesday.",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Springfield Museums/Dr. Seuss Museum Springfield, MA",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Torrington Historical Society",
+      "limits": "Three days. $5 per day overdue. One pass per household at a time except for specified pairs.",
+      "restrictions": "Adult cardholders only. First come, first served without holds. Return inside the library.",
+      "quote": "The Torrington Library is glad to provide passes for these fine attractions.",
+      "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+      "date_read": "2027-01-01",
+      "details": "Borrow a pass for Torrington Historical Society.",
+      "additional_sources": [
+        {
+          "quote": "The passes circulate for 3 days. (Late fee of $5.00 per day) Only ONE pass per household is allowed at any given time. Exceptions are the following passes which may be borrowed together: Beardsley Zoo & Earthplace Harriet Beecher Stowe Center & Mark Twain House and Museum New England Air Museum & Springfield Museums Norman Rockwell & Ventford Hall Only adult card holders can borrow passes. The passes must be returned INSIDE the Library, not in the outdoor book drop. Patron is responsible for the full replacement value for lost or damaged passes. Please call for pass availability! Passes are first come, first served. We regret that we are unable to accept hold requests for the Library Pass Program. It is impossible to predict the availability of a pass for a particular attraction weeks in advance. We will be happy to hold a currently available pass for only that one business day of the request. For example if you call on Monday to request a pass, we can only hold the pass for that Monday. You cannot call on a Monday and have us hold the pass for a Tuesday.",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Torrington Historical Society Torrington, CT",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Ventford Hall and Gilded Age Mansion",
+      "limits": "Three days. $5 per day overdue. One pass per household at a time except for specified pairs.",
+      "restrictions": "Adult cardholders only. First come, first served without holds. Return inside the library.",
+      "quote": "The Torrington Library is glad to provide passes for these fine attractions.",
+      "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+      "date_read": "2027-01-01",
+      "details": "Borrow a pass for Ventford Hall and Gilded Age Mansion.",
+      "additional_sources": [
+        {
+          "quote": "The passes circulate for 3 days. (Late fee of $5.00 per day) Only ONE pass per household is allowed at any given time. Exceptions are the following passes which may be borrowed together: Beardsley Zoo & Earthplace Harriet Beecher Stowe Center & Mark Twain House and Museum New England Air Museum & Springfield Museums Norman Rockwell & Ventford Hall Only adult card holders can borrow passes. The passes must be returned INSIDE the Library, not in the outdoor book drop. Patron is responsible for the full replacement value for lost or damaged passes. Please call for pass availability! Passes are first come, first served. We regret that we are unable to accept hold requests for the Library Pass Program. It is impossible to predict the availability of a pass for a particular attraction weeks in advance. We will be happy to hold a currently available pass for only that one business day of the request. For example if you call on Monday to request a pass, we can only hold the pass for that Monday. You cannot call on a Monday and have us hold the pass for a Tuesday.",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Ventford Hall and Gilded Age Mansion Lenox, MA",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "The Wadsworth Atheneum Museum of Art",
+      "limits": "Three days. $5 per day overdue. One pass per household at a time except for specified pairs.",
+      "restrictions": "Adult cardholders only. First come, first served without holds. Return inside the library.",
+      "quote": "The Torrington Library is glad to provide passes for these fine attractions.",
+      "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+      "date_read": "2027-01-01",
+      "details": "Borrow a pass for The Wadsworth Atheneum Museum of Art.",
+      "additional_sources": [
+        {
+          "quote": "The passes circulate for 3 days. (Late fee of $5.00 per day) Only ONE pass per household is allowed at any given time. Exceptions are the following passes which may be borrowed together: Beardsley Zoo & Earthplace Harriet Beecher Stowe Center & Mark Twain House and Museum New England Air Museum & Springfield Museums Norman Rockwell & Ventford Hall Only adult card holders can borrow passes. The passes must be returned INSIDE the Library, not in the outdoor book drop. Patron is responsible for the full replacement value for lost or damaged passes. Please call for pass availability! Passes are first come, first served. We regret that we are unable to accept hold requests for the Library Pass Program. It is impossible to predict the availability of a pass for a particular attraction weeks in advance. We will be happy to hold a currently available pass for only that one business day of the request. For example if you call on Monday to request a pass, we can only hold the pass for that Monday. You cannot call on a Monday and have us hold the pass for a Tuesday.",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The Wadsworth Atheneum Museum of Art Hartford, CT",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "White Memorial Conservation Center & Museum",
+      "limits": "Three days. $5 per day overdue. One pass per household at a time except for specified pairs.",
+      "restrictions": "Adult cardholders only. First come, first served without holds. Return inside the library.",
+      "quote": "The Torrington Library is glad to provide passes for these fine attractions.",
+      "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+      "date_read": "2027-01-01",
+      "details": "Borrow a pass for White Memorial Conservation Center & Museum.",
+      "additional_sources": [
+        {
+          "quote": "The passes circulate for 3 days. (Late fee of $5.00 per day) Only ONE pass per household is allowed at any given time. Exceptions are the following passes which may be borrowed together: Beardsley Zoo & Earthplace Harriet Beecher Stowe Center & Mark Twain House and Museum New England Air Museum & Springfield Museums Norman Rockwell & Ventford Hall Only adult card holders can borrow passes. The passes must be returned INSIDE the Library, not in the outdoor book drop. Patron is responsible for the full replacement value for lost or damaged passes. Please call for pass availability! Passes are first come, first served. We regret that we are unable to accept hold requests for the Library Pass Program. It is impossible to predict the availability of a pass for a particular attraction weeks in advance. We will be happy to hold a currently available pass for only that one business day of the request. For example if you call on Monday to request a pass, we can only hold the pass for that Monday. You cannot call on a Monday and have us hold the pass for a Tuesday.",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "White Memorial Conservation Center & Museum Litchfield, CT",
+          "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.torringtonlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.torringtonlibrary.org/museum-and-special-collections.html",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.torringtonlibrary.org/online-resources.html",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.torringtonlibrary.org/loan-periods.html",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.torringtonlibrary.org/renewals.html",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.torringtonlibrary.org/interlibrary-loan.html",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.torringtonlibrary.org/apply-for-a-card.html",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-card-07.txt.gz"
+    },
+    {
+      "url": "https://www.torringtonlibrary.org/library-pass-program.html",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
