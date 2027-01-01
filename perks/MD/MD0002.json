@@ -1,5 +1,5 @@
 {
-  "status": "blocked_by_robots",
+  "status": "done",
   "card": {
     "residents": "unknown",
     "non_residents": "unknown",
@@ -8,6 +8,45 @@
     "reciprocal": "unknown",
     "online_signup": "unknown"
   },
-  "perks": [],
-  "pages_read": []
+  "perks": [
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Maryland’s Digital Library",
+      "details": "Borrow digital titles and manage holds and a wish list through OverDrive.",
+      "limits": "unknown",
+      "restrictions": "Library card.",
+      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+      "url": "https://maryland.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Support - Maryland's Digital Library - OverDrive",
+          "url": "https://maryland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "EBOOKS",
+          "url": "https://maryland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "AUDIOBOOKS",
+          "url": "https://maryland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Anne Arundel County Public Library",
+          "url": "https://maryland.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://maryland.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-md-members.txt.gz"
+    }
+  ]
 }
