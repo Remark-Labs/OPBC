@@ -1,5 +1,22 @@
 # Decisions
 
+## 2027-01-01 · Recovery of the first Alabama batch
+
+- The worker checkout still had 14 unpublished Alabama records. Copied its
+  records, 36 snapshots and discovery notes without editing the checkout.
+  Removed preschool story time and a genealogy workshop as events. Updated
+  25 categories and recovered 13 benefits from the same saved text. All
+  116 remaining quotes match their source snapshots verbatim.
+- AL0001–AL0009 share system resources and circulation policies. The regional
+  directory identifies five separately listed members and the FAQ confirms
+  cross-member access. Only the system and Jasper list the Jasper meeting room.
+  Proctoring stays at system level because participating locations are unclear.
+- AL0015 remains open. The municipal page returned HTTP 403. This does not
+  establish a robots denial or an outage. See the [handoff](workers/4.md).
+- The latest Arizona batch adds two initial connection failures and one
+  navigation-only visit. Flagged all three for review. Same-day timeouts
+  count as one failure day.
+
 ## 2027-01-01 · Recurring services in the first 137 records
 
 - The first 137 merged library records used `other`, in-person help and
