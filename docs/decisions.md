@@ -453,6 +453,16 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-01 · Worker 5 · Batch 5
+
+- GA0050 gives conflicting rules for requesting media from other systems. Recorded only the circulating books covered by both FAQ answers. The annual out-of-state fee appears only in a list fragment, so the amount remains unknown.
+- GA0066 had two timeouts on the directory host. [PINES](https://pines.georgialibraries.org/news/changes-to-library-systems-in-eastern-georgia/) says the roster system split in 2026. Neither successor covers the original footprint, so their offers cannot be assigned systemwide.
+- ID0003 has no website listed by the state commission or [Library Technology Guides](https://librarytechnology.org/library/17101). The [Arco directory](https://public-libraries.com/idaho/arco/) links a matching WordPress site. Only a label and link mention OverDrive, so no perk is recorded.
+- ID0008 lists copying and printing prices using decimal values followed by “cents.” Recorded the services without converting the ambiguous prices to dollars.
+- ID0012 returned only page titles and an image link. Recorded nothing_found with a title-only flag in the worker log for coordinator review. No service was inferred from search snippets.
+- ID0013 lists membership prices in a table without a sentence, so the card terms remain unknown. The library website without www matches the state directory name and street address.
+- ID0015 lists two identically labeled six-month rates. Retained both figures without inferring that the second is for seniors. The homebound page explicitly confirms two deliveries per month.
+
 ## 2027-01-01 · Worker 5 · Batch 4
 
 - GA0023 redirects its robots file to webgen1files1.revize.com, which disallows the target path. GA0024 describes eligibility as over 18 for some equipment and 18 or older for hotspots. Preserved that distinction.

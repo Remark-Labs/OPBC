@@ -1,0 +1,200 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Movie loans",
+      "limits": "Four per account, one renewal if no hold.",
+      "restrictions": "Overdue fine of $0.25 per item per day.",
+      "details": "Borrow movies for seven days.",
+      "quote": "Patrons are allowed 4 movies per account.\nMovies are good for 7 days and can be renewed once, if not on hold for someone else.",
+      "url": "https://www.aflibrary.org/about/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Fines are $0.25 per item per day, once overdue. A $2 fine will be placed on patron’s account for cleaning over 4 minutes on any type of disc. Parents are to oversee children’s usage of DVD’s.",
+          "url": "https://www.aflibrary.org/about/get-a-library-card/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Books, music and audiobooks",
+      "limits": "New books for 14 days and other books, music and audiobooks for 28 days. Two renewals if no hold.",
+      "restrictions": "Overdue fine of $0.15 per item per day.",
+      "details": "Borrow books, music and audiobooks without a quantity limit.",
+      "quote": "There are no limits on the number of books, music, or audiobooks that can be checked out at any given time.\nThese items can be renewed twice, if they are not on hold for someone else.\nNew books are good for 14 days; Children’s backpacks are 7 days, and all other books, music, and audiobooks are good for 28 days.",
+      "url": "https://www.aflibrary.org/about/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Fines are $0.15 per item per day, once overdue.",
+          "url": "https://www.aflibrary.org/about/get-a-library-card/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Children’s backpacks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow children’s backpacks for seven days.",
+      "quote": "New books are good for 14 days; Children’s backpacks are 7 days, and all other books, music, and audiobooks are good for 28 days.",
+      "url": "https://www.aflibrary.org/about/get-a-library-card/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Magazine loans",
+      "limits": "One renewal if no hold.",
+      "restrictions": "Overdue fine of $0.15 per item per day.",
+      "details": "Borrow magazines for 14 days with no quantity limit.",
+      "quote": "There are no limits on the number of magazines that can be checked out at any given time.\nMagazines are good for 14 days and can be renewed once, if not on hold for someone else.",
+      "url": "https://www.aflibrary.org/about/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Fines are $0.15 per item per day, once overdue.",
+          "url": "https://www.aflibrary.org/about/get-a-library-card/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Get help setting up devices to check out eBooks and audiobooks.",
+      "quote": "This website will help you set up your electronic devices and navigate through the process of checking out eBooks and eAudiobooks.",
+      "url": "https://www.aflibrary.org/reading/overdrive-ebooks-eaudiobooks/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Test proctoring",
+      "limits": "unknown",
+      "restrictions": "Students are responsible for scheduling and setup.",
+      "details": "Students can arrange test proctoring.",
+      "quote": "Proctoring is available. Scheduling and setup is the responsibility of the student. Please contact us at (208) 226-2335 for further information.",
+      "url": "https://www.aflibrary.org/about/my-library-account/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study rooms",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Reserve one of two free study rooms or walk in.",
+      "quote": "Two study rooms free for reservation or walk-ins. Contact the library at (208) 226-2335 to reserve a room ahead of time.",
+      "url": "https://www.aflibrary.org/about/my-library-account/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Fax service",
+      "limits": "$1 per page.",
+      "restrictions": "unknown",
+      "details": "Receive faxes through the library.",
+      "quote": "The library can receive faxes for individuals; prior notification is appreciated!",
+      "url": "https://www.aflibrary.org/about/my-library-account/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Faxes and Scanning to Email:\n$1.00 per page, sending or receiving",
+          "url": "https://www.aflibrary.org/about/my-library-account/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Outdoor book drop",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Return books on the Tyhee Street side.",
+      "quote": "There is an outdoor book drop available on the Tyhee Street side of the library.",
+      "url": "https://www.aflibrary.org/about/my-library-account/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Computer access",
+      "limits": "unknown",
+      "restrictions": "Parent must fill out the library permission form.",
+      "details": "Minors may use computers without a parent present with prior permission.",
+      "quote": "MINORS MUST HAVE PARENTAL PERMISSION TO USE COMPUTERS WITHOUT THEIR PARENT BEING PRESENT BY FILLING OUT OUR 3 TEIRED CARD PERMISSION FORM.",
+      "url": "https://www.aflibrary.org/about/my-library-account/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Community room",
+      "limits": "$100 deposit. A $75 refund may be available for nonprofit events.",
+      "restrictions": "Library approval and completed contract required.",
+      "details": "Reserve the community room during library hours.",
+      "quote": "The community room is only available during open library hours (see in Hours and Directions portion of website). To reserve the community room, you must contact the library at (208) 226-2335 or come in personally to reserve the room. Make sure to read all agreements and stipulations before submitting the contract to the American Falls District Library along with a $100 deposit ($75 may be refundable for nonprofit events as outlined in the rental agreement form below).",
+      "url": "https://www.aflibrary.org/about/community-room-information/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The room is not reserved until the completed contract form and the $100 deposit ($75 and $25 separated in cash or checks) have been signed and submitted to and approved by the library.",
+          "url": "https://www.aflibrary.org/about/community-room-information/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.aflibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.aflibrary.org/about/get-a-library-card/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.aflibrary.org/teen/teen-scene/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.aflibrary.org/reading/overdrive-ebooks-eaudiobooks/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.aflibrary.org/reading/new-books-movies-at-the-library/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.aflibrary.org/about/my-library-account/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.aflibrary.org/about/community-room-information/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.aflibrary.org/reading/adult-reading-resources/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}
