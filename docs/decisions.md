@@ -1602,3 +1602,20 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - MO0232 · The directory domain displayed only its name. Adrian’s dedicated library site lists the Adrian mailing address and phone. Counted both homepages within the eight-page cap.
 - MS0003 · Portable chargers are for library use only. Classified charging equipment as other, since it is neither a take-home device nor equipment for making or digitizing materials.
 - MS0004 · The local FAQ specifically offers hoopla digital books to cardholders. It does not tie this service to the discontinued commission subscription. Quoted the shared printing, faxing and scanning heading with its fee statement and left amounts unknown.
+
+## Worker 2, 2027-01-01, ninth batch
+
+- CA0212. The suggested $5 registration donation and one-time $5 borrowing charge are separate. The listed double-sided print and copy prices have malformed decimal points. Recorded only the unambiguous single-sided amounts. Omitted database credentials and the app code.
+- CA0215. Deferred [Butte County Public Law Library](https://www.buttecountylawlibrary.org/). The robots endpoint returned HTML, leaving the rules unverified.
+- CA0220. Deferred [El Dorado County Law Library](https://www.eldoradocountylawlibrary.org/). Both robots requests ended in a connection reset, so the rules could not be verified.
+- CA0216. County Counsel explicitly identifies the law library inside the San Andreas main branch and confirms use of a printed County Code. Kept that service only, without transferring general public library benefits.
+- CA0221. Fresno’s home page still announces a COVID-related visitor closure. Used remote reference and attorney interlibrary loan evidence, flagged the closure and omitted on-site services.
+- CA0215. The separate Butte County Superior Court page explicitly names the law library as its free Small Claims Advisor. Preserved that partner evidence while the local site remains pending. The relevant sentence was inside the court page header, so the page was read a second time retaining headings and deduplicated in pages_read.
+- CA0231. Deferred [Madera County Law Library](https://www.maderacounty.com/government/madera-county-library) via [California Courts directory](https://selfhelp.courts.ca.gov/court-basics/law-libraries). The directory points to the same county host as CA0064, where the robots check returned HTTP 403.
+- CA0224. Both requests for the library robots file returned HTTP 503. The county court separately names the library in its October 2024 Westlaw pilot announcement. Preserved only the documented pilot, with current availability unconfirmed and local access pending.
+- CA0228. Lake County lists both general scanning fees and free administrative scanning after a qualifying Legal Services of Northern California referral. Kept the eligibility rule with the latter.
+- CA0244. Deferred [Riverside County Law Library](https://rclawlibrary.org/). The robots request returned HTTP 403.
+- CA0249. Deferred [San Francisco Law Library](https://www.sf.gov/departments/san-francisco-law-library). The city domain and the former sflawlibrary.org domain both returned HTTP 202 with HTML at their robots endpoints.
+- CA0232. Kept the individual legal consultation service and omitted dated registration details.
+- CA0241. Document delivery prices vary between the narrative and the method-specific table. Left the exact charge unconfirmed.
+- CA0256. California Courts lists only contact information for Shasta County Public Law Library. The linked county announcement from 211 returned 404. Searches by current address, phone and library name found no active library site, so recorded no_website.

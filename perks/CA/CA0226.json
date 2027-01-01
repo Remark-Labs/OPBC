@@ -1,0 +1,186 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "document_services",
+      "name": "Printing and photocopying",
+      "details": "Print and copy documents.",
+      "limits": "$0.20 per page or $0.50 in color. Photocopies are cash only.",
+      "restrictions": "unknown",
+      "url": "https://kclawlib.org/services/",
+      "date_read": "2027-01-01",
+      "quote": "The Law Library charges twenty cents per page for printing and photocopying (fifty cents for color). Otherwise, library staff will not ask you for payment for any services provided.",
+      "additional_sources": [
+        {
+          "quote": "Copies at $.20 per copy. This service is payable in cash only (bills or coins, exact change not required).",
+          "url": "https://kclawlib.org/services/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "There is no charge to use the computer. Printing is 20 cents per page for black and white, 50 cents per page for color.",
+          "url": "https://kclawlib.org/services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Ask staff to obtain materials from other libraries when available.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kclawlib.org/services/",
+      "date_read": "2027-01-01",
+      "quote": "When available the staff may be able to acquire material from other libraries."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Prepare forms and conduct legal research at no charge.",
+      "limits": "One-hour limit may apply when busy.",
+      "restrictions": "unknown",
+      "url": "https://kclawlib.org/services/",
+      "date_read": "2027-01-01",
+      "quote": "The library offers computers for completing and preparing forms and for performing legal research.",
+      "additional_sources": [
+        {
+          "quote": "There is no charge to use the computer. Printing is 20 cents per page for black and white, 50 cents per page for color.",
+          "url": "https://kclawlib.org/services/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "The Law Library offers public Internet access to aid in legal research on its computer terminals. Access to the Internet is free of charge, however, there is a charge for printing. When there is heavy computer traffic, a one hour time limit may be enforced, so please keep in mind that others may be waiting.",
+          "url": "https://kclawlib.org/online-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Print checkout",
+      "details": "Check out print materials for a week.",
+      "limits": "Replacement cost plus $100 administrative fee for loss or damage.",
+      "restrictions": "Active California State Bar membership and signed agreement required for this checkout option.",
+      "url": "https://kclawlib.org/checkout-policy/",
+      "date_read": "2027-01-01",
+      "quote": "Active members of the State Bar of California may check out print materials for one week at a time. A checkout agreement must be signed by the borrower, and it is solely the responsibility of the borrower to pick up and return the print materials they check out in a timely manner. Any lost or damaged print materials will be replaced solely at the expense of the borrower, plus a $100.00 administrative fee."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "CEB OnLAW",
+      "details": "Consult CEB publications on library terminals.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kclawlib.org/online-services/",
+      "date_read": "2027-01-01",
+      "quote": "Ask a staff member to give you digital access on one of our computer terminals and you can review the most up to date versions of CEB’s publications, including Jefferson on Evidence, California Conservatorship Practice, California Guardianship Practice, and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Lexis Advance",
+      "details": "Research primary law, practice guides and forms.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kclawlib.org/online-services/",
+      "date_read": "2027-01-01",
+      "quote": "The Law Library offers access to Lexis Advance, which gives researchers access to primary law, secondary materials like treatises and practice guides, and more. Lexis Advance users can research tribal law, California primary law, and hundreds of practice guides, treatises, and sample forms. Most content can be forwarded to the researcher’s email from the research platform for review at a later time."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "LexisNexis Digital Library",
+      "details": "Access digital California practice books and forms remotely with a staff-created account.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kclawlib.org/online-services/",
+      "date_read": "2027-01-01",
+      "quote": "California Forms of Pleading and Practice, California Legal Forms, and California Probate Practice among others are available in digital form through our LexisNexis Digital Library. You can also access this wherever you have access to the internet – just ask for a member of the law library staff to create a user ID for you.",
+      "additional_sources": [
+        {
+          "quote": "Please contact the law library staff to get information about how to access LexisNexis Digital Library for free. Please just contact us for registration details.",
+          "url": "https://kclawlib.org/available-resources/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Print collection",
+      "details": "Use print materials on site during regular hours.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kclawlib.org/available-resources/",
+      "date_read": "2027-01-01",
+      "quote": "Our print collection is available to the public to use during regular hours of operation on site at the Kern County Law Library."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Nolo Online",
+      "details": "Read legal self-help books online.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://kclawlib.org/nolo-books/",
+      "date_read": "2027-01-01",
+      "quote": "We now have Nolo books available online. If you are looking for information on what to file, how to file, when to file, or a particular issue in your case, Nolo Online is a great place to start."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Research assistance",
+      "details": "Ask for help using the collection and for procedural information.",
+      "limits": "unknown",
+      "restrictions": "No legal advice.",
+      "url": "https://kclawlib.org/about/",
+      "date_read": "2027-01-01",
+      "quote": "Our goal is to provide current legal materials in a timely manner, so everyone may have equal access to justice. Assistance in using the collection shall be provided by the staff. Staff may provide procedural information but is not permitted to give legal advice."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://kclawlib.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://kclawlib.org/services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://kclawlib.org/checkout-policy/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://kclawlib.org/online-services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://kclawlib.org/available-resources/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://kclawlib.org/nolo-books/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://kclawlib.org/state-prisoner-library-requests/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://kclawlib.org/about/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
