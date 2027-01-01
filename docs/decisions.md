@@ -1,5 +1,32 @@
 # Decisions
 
+## 2027-01-01 · New York statewide and regional sources
+
+- Used [OWWL's NOVELny directory](https://novelny.owwl.org/) for 50
+  named resources. Paired the entries with [Lakewood's statewide
+  description](https://lakewoodlibrary.org/digital-resources/) and
+  [Prendergast's location restriction](https://prendergastlibrary.org/databases-r/)
+  for Gale. The New York Times entry describes a searchable collection
+  beginning in 1985. No standalone newspaper subscription inferred.
+- [Monroe County](https://libraryweb.org/using_the_library/out-of-county-residents/)
+  distinguishes a paid out-of-county card, property exemptions and a free
+  restricted card. Retained the effective date on the $25 charge without
+  assuming a renewal period. Excluded suspended eCard registration as a
+  benefit. The county and Aurora document Empire Pass loans. Kept each
+  lending boundary separate from the statewide vehicle admission rules.
+- [Mid-York](https://midyork.overdrive.com/support/card) and
+  [Chautauqua-Cattaraugus](https://ccls.overdrive.com/support/card)
+  explicitly list each other for digital borrowing. Kept physical borrowing
+  separate. Olean and Prendergast give different membership totals, so
+  the description omits a system size. Prendergast also documents one
+  route to an NYPL digital card. No terms inferred for other city systems.
+- Rechecked the saved rules for all cited locations and matched the
+  quotations offline. The NYPL and Queens FAQ hosts and Culture Pass
+  excluded a covered crawler. Two state education domains failed TLS
+  verification. No content requested from those hosts. Respected the
+  earlier Brooklyn deferral. This is a review of all four topics, with
+  geographic limits preserved for each documented program.
+
 ## 2027-01-01 · Montana MT0030 through MT0023
 
 - Continued down shard 4 from Fort Benton through Dillon. [Chouteau
