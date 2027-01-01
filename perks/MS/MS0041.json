@@ -1,0 +1,87 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Residents of Perry, Greene and Stone counties who live and work in the service area.",
+      "quote": "Who is Eligible for a Library Card?\nThe residents of Perry, Greene, and Stone counties who live and work in our service area.",
+      "url": "https://www.pineforest.lib.ms.us/library-card-2/",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "research_and_reference_databases",
+      "name": "MAGNOLIA",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "MAGNOLIA is a statewide consortium funded by the Mississippi Legislature which provides online research databases for publicly funded K-12 schools, public libraries, community college libraries, and university libraries in Mississippi.",
+      "quote": "MAGNOLIA is a statewide consortium funded by the Mississippi Legislature which provides online research databases for publicly funded K-12 schools, public libraries, community college libraries, and university libraries in Mississippi.",
+      "url": "https://www.pineforest.lib.ms.us/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Learning Express",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Learning Express offers the practice tests, exercises, skill-building courses, eBooks, and information you need to achieve the results you want—at school, at work, or in life.",
+      "quote": "Learning Express offers the practice tests, exercises, skill-building courses, eBooks, and information you need to achieve the results you want—at school, at work, or in life.",
+      "url": "https://www.pineforest.lib.ms.us/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "unknown",
+      "restrictions": "Valid card, late items returned and all fines and fees paid.",
+      "details": "Computer access for cardholders.",
+      "quote": "To use PFRL’s public access computers, individuals must have a valid library card.",
+      "url": "https://www.pineforest.lib.ms.us/technical-services/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Late items must be returned and all fines and fees must be paid.",
+          "url": "https://www.pineforest.lib.ms.us/technical-services/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Print from public computers for a fee that varies by location.",
+      "quote": "Patrons are able to print items from the computers for a fee, which varies by location.",
+      "url": "https://www.pineforest.lib.ms.us/technical-services/",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.pineforest.lib.ms.us/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-01.txt.gz"
+    },
+    {
+      "url": "https://www.pineforest.lib.ms.us/library-card-2/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.pineforest.lib.ms.us/technical-services/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.pineforest.lib.ms.us/about-us/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}

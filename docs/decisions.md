@@ -1932,3 +1932,28 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - MI0010 and MI0013. The [Lakeland Library Cooperative](https://llcoop.org/member-directory/) and [Suburban Library Cooperative](https://libcoop.net/member-library-directory/) link to the Belding and Armada sites. Both robots files exclude GPTBot on all paths. No content requested.
 - MI0012. The district boundary excludes Northfield Township. Online account setup and online renewal do not establish online card issuance. The Michigan Activity Pass appeared as a service link without a sentence establishing the benefit.
 - MI0014. The [Michigan directory](https://publiclibraries.com/state/michigan/) matches the Athens library. Card rules appeared as document links, which were not followed. Excluded sign-in details, uncertain resource names and printing marked unavailable. The Activity Pass statement establishes checkout only.
+
+## 2027-01-01 · Worker 3, twelfth batch
+
+- MS0031 · The system overview mentions free notaries at all branches and the FAQ names Potts Camp. Recorded one service with the specifically confirmed location.
+- MS0032 · The card page returned HTTP 404. The remaining seven pages provided no card terms. Project Gutenberg was described as an open external website.
+- MS0048 · The robots endpoint redirected to /robots.txt/ which returned an HTML document instead of a readable policy. Stopped on this host and deferred the record.
+- MS0034 · Neshoba says employment qualifies applicants from age five and separately states a one-time $10 fee for people living outside the county. No waiver for commuters was assumed.
+- MS0035 · Northeast Regional’s cloudLibrary page and homepage give a January 13, 2027 launch date. Omitted that future service. The library specifically describes Libby, hoopla borrowing and BingePass. The ABCmouse page describes subscriber access without stating a library entitlement.
+- MS0036 · Preserved the bicycle fee exactly as printed because the spacing is ambiguous. Omitted fax prices because the page only lists rates. The database menu also lacks service sentences.
+- MS0038 · The card policy was linked as a PDF. Kept card terms unknown. The OverDrive section contained a checkout fragment and app directions, so only the separate hoopla sentence supported an ebook perk.
+- MS0033 · The policy text supplies the service sentences missing from the price list. Left out the ambiguous black-and-white print price. Kept the policy’s adult ebook restriction and the stated digital borrowing limits.
+- MS0040 · The first digital loan block does not name a provider in the extracted text. Used the second block, which explicitly names cloudLibrary. Heritage Quest is described as unavailable.
+- MS0043 · The one-day visitor card appears in the computer-use policy. Recorded it for computer access only. A home banner announces a transition away from Libby without explaining current borrowing terms.
+- MS0047 · The MakerSpace page still describes a future opening in fall 2025. No confirmation of current access appeared. The children’s page explicitly confirms tablet loans.
+- MS0042 · The seed library link returned 404. Four permanent redirects led to HTML pages on the same host, giving seven successfully read content pages. The Libby page refers to both four loans and ten borrows. Kept the four-hold limit and unlimited magazine issues without claiming a book checkout limit.
+- MS0045 · The services page uses a single introductory clause with a list as its grammatical completion. Preserved the clause and entire continuous list together. The test practice format is unspecified.
+- MS0046 · Tombigbee confirms a shared catalog but says nothing about card reciprocity or interlibrary requests. Its other resources were logos, links or posted hours. The application must be returned in person, which does not rule out other registration methods.
+- MS0049 · The digital magazines page explicitly says the RBDigital pilot has ended. Excluded its legacy signup instructions and kept the separate hoopla book service.
+- MS0050 · The homepage describes collection goals. Resources is a directory of external sites without an offer of library-provided access.
+- MS0052 · The online research and service pages contain only labels. The card and meeting room links lead to PDF files, which were not downloaded.
+- MS8001 · The bookmobile description uses future tense. Omitted it without a statement that it has started serving patrons.
+- MS8002 · The first card is free but the text does not distinguish residents from nonresidents. Saved no database access codes. The computer class is scheduled weekly and was excluded.
+- NH0003 · Tucker Free Library confirms account-based reservations, requests and renewals. Its question about kits and Libby did not independently establish access. The detailed policy links are documents.
+- NH0004 · The railway and Auto Road offers were limited to June 2025. Kept only the separately stated museum, observatory and park offers. The undated May curbside restart notice did not establish current availability.
+- MS0051 · Preserved the annual fee, stated ZIP code exemptions and teacher eligibility. No dollar amount or teacher fee waiver was specified. The resource directory and branch histories did not establish a cardholder benefit.
