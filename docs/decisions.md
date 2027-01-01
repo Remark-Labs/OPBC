@@ -1,5 +1,23 @@
 # Decisions
 
+## 2027-01-01 · Montana statewide and regional programs
+
+- [MontanaLibrary2Go](https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/)
+  serves participating libraries. Keep the State Library's separate
+  [restricted card](https://www.msl.mt.gov/research/interlibrary_loan/state_employee_library_card)
+  and subscriber databases out of general public benefits. Identify the
+  Montana History Portal and public agency directory as open resources.
+- [Great Falls](https://greatfallslibrary.org/library-partner-sharing-and-interlibrary-loans/)
+  describes Partners as a group within the Montana Shared Catalog.
+  Record cross-library borrowing and delivery only within that group.
+  Catalog membership alone does not establish either privilege.
+- Searched for Montana library park pass loans and checked
+  [state park fees and passes](https://fwp.mt.gov/stateparks/fees-and-general-information)
+  and the [library and parks partnership](https://news.mt.gov/Montana-State-Library/Montana-State-Library-and-Montana-Fish-Wildlife-Parks-Partner-to-Support-Early-Literacy).
+  The partnership describes educational trunks. Neither source established
+  admission with a library card. Mark the search `not_found` and leave
+  open the possibility of other local programs.
+
 ## 2027-01-01 · Nevada systems NV0012 through NV0001
 
 - All 21 survey IDs in Nevada have a file. Fifteen have a substantive
