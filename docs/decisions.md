@@ -2344,3 +2344,18 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - MI0064. Retained the October 2021 date on River Rapids collection examples. Used descriptive names for school resources where service logos had no readable names. Excluded general external web directories.
 - MI0065. The Clinton Township FAQ does not give the annual family fee amount. Its early phased reopening fine waiver does not establish a current fine policy.
 - MI0066. Coleman states a general $10 refundable deposit and has a separate image caption saying no deposit is needed. Preserved both passages without guessing which item is exempt. No rental agreements or policy files opened.
+
+## Worker 2, 2027-01-01, thirteenth batch
+
+- FL0254. Reclassified routine desk pickup under borrowing and holds per the service boundaries. The separate off-site kiosk remains under delivery and pickup.
+- IL0002. Used the Acorn card page’s explicit fine exceptions and omitted the ambiguous TV series loan period. Recorded only the two rooms described in the policy.
+- IL0010. [Village of Altona directory](https://altonaillinois.weebly.com/welcome-new-residents.html) and [Illinois public library directory](https://publiclibraries.com/state/illinois/) both identify Ransom Memorial Public Library at 110 E. Main Street. Neither supplies a library website. Independent name, address and town searches found village notices and third-party listings only.
+- IL0011. [PrairieCat directory](https://support.prairiecat.info/library/pankhurst-memorial-library) matches Pankhurst Memorial Library at 3 South Jefferson Avenue, Amboy. The [catalog](https://pankhurst-prcat.na2.iiivega.com/) is the listed public endpoint. Its [robots file](https://pankhurst-prcat.na2.iiivega.com/robots.txt) disallows the root.
+- IL0020. The homepage announces replacement of Boundless by Palace, while the catalog and accessibility page still name Boundless. Recorded Libby only for digital book loans.
+- IL0021. Stopped on HTTP 429 at the Ashley Public Library About page. No retry or outage classification. Keep the three successful pages for resumption.
+- IL0021 resumed from cached pages only. Document prices and Cloud Library appeared as list fragments without supporting sentences, so omitted them.
+- IL0022. Recorded facility rentals from the village page. The library service list has no supporting sentences for individual services.
+- IL0023. City page supplies only contact information and hours. The [University of Illinois directory](https://www.library.illinois.edu/inp/participant_results_wp.php?location=Assumption+Public+Library+District) points to a social profile. No benefit sentence on the municipal page.
+- IL0024. The [University of Illinois directory](https://www.library.illinois.edu/inp/participant_results_wp.php?location=Astoria+Public+Library+District) identifies the Weebly site at the roster location. Robots disallow access.
+- IL0027. The services page and adult page list different print rates. The services page calls faxing free but also lists a per-page price. Left both prices unknown. The online card heading says coming soon, so online signup remains unknown.
+- IL0011 update. The [University of Illinois directory](https://www.library.illinois.edu/inp/participant_results_wp.php?location=Pankhurst+Memorial+Library) lists the [library site](https://amboy.lib.il.us/) separately from the catalog. Its services page names Pankhurst, and the card page confirms Amboy. Used only that permitted site, leaving the catalog untouched.
