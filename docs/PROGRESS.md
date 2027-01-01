@@ -6,11 +6,11 @@ The coordinator uses `--write` to refresh this report and the README together.
 
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
-| 1. Final library statuses | 796 | 8,453 | Missing files: 8,430. Provisional outages: 23. |
-| 2. Site coverage | 693 | 8,556 | 8,430 missing and 126 access reviews open. Outstanding retry days: 46. |
-| 3. Perk evidence | 11,397 perks checked | 8,430 systems and 140 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
-| 4. Card fields | 819 systems | 8,430 systems | 1,196 quoted answers, 1,196 checked against archived text. 332 records have all six answers unknown. |
-| 5. State and DC records | 16 | 35 | Files: 16. Topics reviewed: 64/204. Supported benefits: 230. |
+| 1. Final library statuses | 850 | 8,399 | Missing files: 8,366. Provisional outages: 33. |
+| 2. Site coverage | 744 | 8,505 | 8,366 missing and 139 access reviews open. Outstanding retry days: 66. |
+| 3. Perk evidence | 12,552 perks checked | 8,366 systems and 140 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
+| 4. Card fields | 883 systems | 8,366 systems | 1,346 quoted answers, 1,346 checked against archived text. 352 records have all six answers unknown. |
+| 5. State and DC records | 16 | 35 | Files: 16. Topics reviewed: 64/204. Supported benefits: 235. |
 | 6. Accuracy audits | 0 precision, 0 recall | 100 precision, 30 recall | Awaiting a complete sampling frame and independent reviews. |
 | 7. README | 2 fields | 2 fields | Counts and as-of date computed. Both measured figures pending. |
 
@@ -20,13 +20,13 @@ The coordinator uses `--write` to refresh this report and the README together.
 | --- | ---: | ---: | ---: | ---: |
 | 1 | 1,548 | 125 | 118 | 1,423 |
 | 2 | 1,536 | 150 | 125 | 1,386 |
-| 3 | 1,536 | 151 | 118 | 1,385 |
-| 4 | 1,549 | 118 | 99 | 1,431 |
-| 5 | 1,537 | 150 | 104 | 1,387 |
+| 3 | 1,536 | 176 | 133 | 1,360 |
+| 4 | 1,549 | 132 | 110 | 1,417 |
+| 5 | 1,537 | 175 | 129 | 1,362 |
 | 6 | 1,543 | 125 | 109 | 1,418 |
-| **All** | 9,249 | 819 | 673 | 8,430 |
+| **All** | 9,249 | 883 | 724 | 8,366 |
 
-`blocked_by_robots` 42 · `done` 717 · `no_website` 15 · `nothing_found` 32 · `site_unreachable` 13
+`blocked_by_robots` 42 · `done` 770 · `no_website` 15 · `nothing_found` 33 · `site_unreachable` 23
 
 ## Evidence checks
 
@@ -34,11 +34,11 @@ The offline validator checks source URLs and dates. It matches all perk quotes
 and archived card quotes to saved text after normalizing whitespace. A match cannot establish that a claim
 is true. [Independent audits](ACCURACY.md) test meaning and missed benefits separately.
 A read requires a content page. Flagged title-only or navigation-only visits stay unread.
-Partner evidence supports benefits for 61 systems without a substantive local read.
+Partner evidence supports benefits for 64 systems without a substantive local read.
 Of these, 7 have no identifiable local website,
 0 remained unreachable after retries and
-54 still need local review. These systems stay outside the read count.
-Of the 23 provisional outages, 10 have partner evidence.
+57 still need local review. These systems stay outside the read count.
+Of the 33 provisional outages, 10 have partner evidence.
 A missing website, blocked visit or outage
 requires individual site review. Outages also remain provisional for condition 1 until
 two later, distinct UTC retry days are documented.
@@ -152,6 +152,19 @@ two later, distinct UTC retry days are documented.
 - MO0051 — `done` — local site `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/MO0051.json))
 - MO0054 — `done` — local site `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/MO0054.json))
 - MO0060 — `done` — local site `site_unreachable` — 0/2 retry days, next eligible 2027-01-02 UTC ([review](../data/reviews/MO0060.json))
+- MO0062 — `site_unreachable` — initial failure details needed
+- MO0072 — `site_unreachable` — initial failure details needed
+- MO0073 — `site_unreachable` — initial failure details needed
+- MO0076 — `site_unreachable` — initial failure details needed
+- MO0079 — `site_unreachable` — initial failure details needed
+- MO0084 — `site_unreachable` — initial failure details needed
+- MO0085 — `site_unreachable` — initial failure details needed
+- MO0087 — `site_unreachable` — initial failure details needed
+- MO0088 — `site_unreachable` — initial failure details needed
+- MO0089 — `site_unreachable` — initial failure details needed
+- SC0033 — `done` — substantive read pending ([review](../data/reviews/SC0033.json))
+- SC8002 — `done` — substantive read pending ([review](../data/reviews/SC8002.json))
+- SC8003 — `done` — substantive read pending ([review](../data/reviews/SC8003.json))
 - SD0004 — `done` — substantive read pending ([review](../data/reviews/SD0004.json))
 - SD0009 — `done` — substantive read pending ([review](../data/reviews/SD0009.json))
 - SD0017 — `done` — substantive read pending ([review](../data/reviews/SD0017.json))

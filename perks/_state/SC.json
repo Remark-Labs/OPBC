@@ -1796,6 +1796,92 @@
           "date_read": "2027-01-01"
         }
       ]
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "other",
+      "name": "Pickens County reciprocal borrowing",
+      "scope": "Greenville, Anderson and Oconee county residents applying in Pickens County.",
+      "details": "Free reciprocal card in Pickens County.",
+      "limits": "Downloads require the $25 yearly out-of-county fee.",
+      "restrictions": "Good standing at the home library.",
+      "quote": "Residents within our reciprocity area (Greenville, Anderson, and Oconee Counties) may obtain a free card provided they are in good standing with their county library system. Reciprocal borrowing cards do not permit access to the library’s downloadable collections. If reciprocal borrowers wish to obtain this access, they may pay the yearly out-of-county fee.",
+      "url": "https://pickenscountylibrarysystem.com/services/library-card/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Residents outside of our reciprocal borrowing area may purchase a library card for $25 per year.",
+          "url": "https://pickenscountylibrarysystem.com/services/library-card/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "other",
+      "name": "Oconee County reciprocal borrowing",
+      "scope": "Pickens and Anderson county residents applying in Oconee County.",
+      "details": "Get a free card for physical borrowing.",
+      "limits": "Reciprocal cards excluded from the free digital library.",
+      "restrictions": "Photo ID and proof of current address.",
+      "quote": "If you are a resident of Pickens or Anderson counties, you are eligible to physical borrow items from the Oconee County Public Library. You must provide identification (photo ID and proof of current address showing your residency in either of those counties) to receive your card. College students may also get a card for free with student ID. Those from counties other than Pickens or Anderson may obtain an out-of-county card with payment of a $20 annual fee.",
+      "url": "https://oconeelibrary.org/faq/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Oconee County Public Library cards are available for free to individuals of any age who:\nlive in Oconee County\nwork in Oconee County\nown property in Oconee County\nlive in any one of the jurisdictions that participate in the regional reciprocal borrowing program",
+          "url": "https://oconeelibrary.org/faq/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Oconee County Public Library is pleased to offer downloadable digital content for our patrons. This digital library is FREE with an Oconee County Library card, excluding reciprocal cards. For additional help with our digital library or for personal assistance, visit your local library branch or call 864-638-4133.",
+          "url": "https://oconeelibrary.org/downloads/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "other",
+      "name": "Palmetto Library Consortium borrowing",
+      "scope": "Sumter County cardholders.",
+      "details": "Sumter lists borrowing at consortium libraries in Marlboro, Darlington, Georgetown, Marion and Dillon counties.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The library card is valid at all library locations and may also be used to borrow materials at Central Carolina Technical College and all Palmetto Library Consortium libraries: Marlboro, Darlington, Georgetown, Marion and Dillon Counties.",
+      "url": "https://www.sumtercountylibrary.org/library-procedures",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "Palmetto Library Consortium digital collection",
+      "scope": "Marlboro County library users.",
+      "details": "Access e-books and e-audiobooks through the consortium. Contact the library for account setup information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Access to thousands of eBooks and eAudiobooks through the Palmetto Library Consortium. Call the library for more info on setting up your account!",
+      "url": "https://edelmanpubliclibrary.org/index.html",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "other",
+      "name": "SCLENDS borrowing with a York County card",
+      "scope": "York County Library cardholders.",
+      "details": "Borrow, place holds and use online resources at SCLENDS libraries.",
+      "limits": "No holds on items less than six months old at other SCLENDS libraries.",
+      "restrictions": "unknown",
+      "quote": "York County Library cards are free to all York County residents, property owners, workers, and students of higher education. Fees apply to non-residents. Cards are valid at all York County Library locations and SCLENDS libraries to borrow materials, place holds, and access online resources.",
+      "url": "https://www.yclibrary.org/library-cards",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Placing a hold on an item allows patrons to reserve currently unavailable materials by adding their names to a waiting list. Materials that are newer than six months old cannot be placed on hold from other SCLENDS libraries. Holds can be placed at the library, by phone, or online by simply selecting \"Place Hold\" by the desired item. The library will then notify the patron when that item is available to pick up.",
+          "url": "https://www.yclibrary.org/library-cards",
+          "date_read": "2027-01-01"
+        }
+      ]
     }
   ],
   "pages_read": [
@@ -1873,6 +1959,36 @@
       "url": "https://scdiscus.org/job-career-resources",
       "date_read": "2027-01-01",
       "snapshot": "sc-job.txt.gz"
+    },
+    {
+      "url": "https://pickenscountylibrarysystem.com/services/library-card/",
+      "date_read": "2027-01-01",
+      "snapshot": "sc34-library-card.txt.gz"
+    },
+    {
+      "url": "https://oconeelibrary.org/faq/",
+      "date_read": "2027-01-01",
+      "snapshot": "sc32-faq.txt.gz"
+    },
+    {
+      "url": "https://oconeelibrary.org/downloads/",
+      "date_read": "2027-01-01",
+      "snapshot": "sc32-downloads.txt.gz"
+    },
+    {
+      "url": "https://www.sumtercountylibrary.org/library-procedures",
+      "date_read": "2027-01-01",
+      "snapshot": "sc37-policy.txt.gz"
+    },
+    {
+      "url": "https://edelmanpubliclibrary.org/index.html",
+      "date_read": "2027-01-01",
+      "snapshot": "sc30-index.txt.gz"
+    },
+    {
+      "url": "https://www.yclibrary.org/library-cards",
+      "date_read": "2027-01-01",
+      "snapshot": "sc40-cards.txt.gz"
     }
   ]
 }
