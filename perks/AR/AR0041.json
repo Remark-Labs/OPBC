@@ -21,12 +21,12 @@
     },
     {
       "type": "ebooks_and_audiobooks",
-      "name": "Arkansas Digital Library Consortium",
+      "name": "Arkansas Digital Library Consortium (OverDrive)",
+      "details": "Borrow e-books and audiobooks through the Arkansas Digital Library Consortium.",
       "limits": "unknown",
-      "restrictions": "unknown",
-      "details": "Access the shared digital collection through ebook services.",
-      "quote": "ADLC, or Arkansas Digital Library Consortium is a digital collection that provides an additional collection of over 100,000 items available to our patrons.",
-      "url": "https://www.lclibraries.org/services",
+      "restrictions": "Patrons of member libraries.",
+      "quote": "The Arkansas Digital Library Consortium (ADLC) is an Overdrive open consortium formed to facilitate the acquisition and use of digital content by pooling the buying power of Arkansas public libraries. ADLC currently contracts with OverDrive to provide eBooks and audiobooks to the patrons of member libraries.",
+      "url": "https://www.lclibraries.org/services/adlc",
       "date_read": "2027-01-01"
     },
     {
@@ -58,6 +58,16 @@
       "quote": "Patrons seeking a location for proctored tests can utilize the Cabot Public Library for this service. More information is on the Cabot Page.",
       "url": "https://www.lclibraries.org/services",
       "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "OverDrive purchase recommendations",
+      "details": "Recommend a title to the library for purchase through OverDrive.",
+      "limits": "For titles available in OverDrive that the library does not own.",
+      "restrictions": "unknown",
+      "quote": "A: Log in to OverDrive and search for the book’s title. If the title is available in OverDrive, but your library doesn’t own it, it will appear at the bottom of the page under “Didn’t find what you’re looking for?” with an option to recommend the title for purchase to your library.",
+      "url": "https://www.lclibraries.org/services/adlc",
+      "date_read": "2027-01-01"
     }
   ],
   "pages_read": [
@@ -70,6 +80,11 @@
       "url": "https://www.lclibraries.org/services",
       "date_read": "2027-01-01",
       "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.lclibraries.org/services/adlc",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-arstate-adlc.txt.gz"
     }
   ]
 }

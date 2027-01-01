@@ -1,5 +1,19 @@
 # Decisions
 
+## 2027-01-01 · Arkansas card and lending policies
+
+- Reused four libraries’ public policy and service pages read during the
+  statewide review. Pine Bluff/Jefferson County describes both online
+  applications and in-person presentation with ID. Report both steps and
+  leave statewide eligibility unknown. Its list of residency, property and
+  ID criteria does not clearly distinguish alternatives, so preserve the list.
+- Keep Lonoke County’s shared collection and OverDrive delivery as one
+  borrowing benefit. The purchase recommendation is a separate action.
+  The service description specifies formats and member eligibility, so use
+  that evidence in preference to a title count.
+- The new Connecticut batch includes a weekly email about additions to the
+  collection. This is a subscription service and belongs in scope.
+
 ## 2027-01-01 · Arkansas programs
 
 - Traveler's access page requires Arkansas residency, physical presence in
