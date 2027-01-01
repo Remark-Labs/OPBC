@@ -1,0 +1,906 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free for adults with photo ID and address verification. Minors can get full or limited privileges.",
+      "quote": "A free library card is available to anyone age 18 or older. A valid photo ID and proof of current address is required.\nJuvenile borrowers (under 18 years of age) may obtain a library card in one of two ways:\nA parent or legal guardian may present acceptable identification and sign for the juvenile to receive full borrowing privileges.\nThe juvenile may present proof of name (textbook, school ID, mail, etc.) and receive limited borrowing privileges.",
+      "url": "https://www.cc-pl.org/borrowing-information",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "Out-of-state workers in Campbell County and students in Kentucky higher education remain eligible for free full access with proof.",
+      "quote": "The Campbell County Public Library will end reciprocity for free full access library cards to those living outside the state of Kentucky. We will continue to offer free full access library cards to those living outside the state but who work in Campbell County, or are enrolled in higher education courses in Kentucky (proof will be required). Beginning January 3, 2027, for residents of Hamilton and Clermont Counties in Ohio, we will offer a Nonresident Card for free. Nonresident Cards provide the cardholder the ability to check out up to three physical items (two books and one non-book item checked out at a time), log onto library computers and access our online databases.",
+      "url": "https://www.cc-pl.org/library-card",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Regional network members can use their card to obtain cards from other participating libraries.",
+      "quote": "Campbell County Public Library belongs to a regional library network that allows you to use your library card to obtain a library card from other participating libraries in the area. Ask at a branch for details.",
+      "url": "https://www.cc-pl.org/borrowing-information",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": {
+      "details": "Register remotely for a digital card through the Digital Branch.",
+      "quote": "You can have access to e-books, audiobooks and online resources without ever setting a foot inside one of our branches with our Digital Patron Cards.\nHere's how it works:\nFollow this link to our registration page.\nClick or tap on the \"register now\" link.\nSelect \"Digital Branch\" and enter your zip code.\nSelect the city you live in.\nThen fill out the form:",
+      "url": "https://www.cc-pl.org/library-card",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Juvenile borrowing",
+      "details": "Minors can obtain full privileges with guardian authorization or limited privileges with proof of name.",
+      "quote": "Juvenile borrowers (under 18 years of age) may obtain a library card in one of two ways:\nA parent or legal guardian may present acceptable identification and sign for the juvenile to receive full borrowing privileges.\nThe juvenile may present proof of name (textbook, school ID, mail, etc.) and receive limited borrowing privileges.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/library-card",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Teacher card",
+      "details": "Receive classroom books, arrange a librarian visit or schedule a tour.",
+      "quote": "A Teacher Card is in addition to a personal library card and is for professional needs and educational purposes. Teacher Cards are available to those working in adult education, K-12 public/private schools, preschools, daycare centers and organizations working with individuals with special needs.\nBenefits of Teacher Cards include:\nAccess to reliable online databases.\nOnline practice tests for AP exams and college entrance exams.\nUsers can receive books for the classroom, have children’s librarians visit their classrooms, or arrange for a tour of the library. Teacher Cards are not restricted to Campbell County teachers or residents. Just bring in current proof of employment or verification of homeschool participation to receive your card.",
+      "limits": "unknown",
+      "restrictions": "Eligible educators with proof of employment or homeschool participation.",
+      "url": "https://www.cc-pl.org/library-card",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Digital card database access",
+      "details": "Get immediate access to online databases.",
+      "quote": "You have immediate access to our online databases. After verifying your local address by contacting one of our branches, you can download eBooks and audiobooks on Kentucky Libraries Unbound.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/library-card",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Digital card holds",
+      "details": "Place holds on physical materials with a digital card.",
+      "quote": "Can I use my Digital Patron Card to place holds for “real” books, music and movies to pick up at a CCPL branch?\nYes, but you can’t check out the items until you get a physical card. All you need is a picture ID and proof of your current address to get a library card with CCPL.",
+      "limits": "unknown",
+      "restrictions": "Physical card required to check out held items.",
+      "url": "https://www.cc-pl.org/library-card",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Cross-branch returns",
+      "details": "Return items at any branch using round-the-clock book drops.",
+      "quote": "Book drops are located at all branches and are open 24 hours a day. Any materials borrowed at one branch may be returned at any other branch of the Campbell County Public Library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/borrowing-information",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Automatic renewals",
+      "details": "Most items renew three days before the due date.",
+      "quote": "Most items will be renewed for two additional loan periods if there are no reserves or other restrictions. Items that are more than 35 days overdue are not eligible for renewal and will cause your account to be suspended until the issue is resolved.\nIf you have an account balance over $10, your items will not automatically renew.\nItems will renew three days before they are due, unless they're on hold or have already been renewed twice. Check your account online or call our automated renewal line at 859-572-5041 to verify when your items are due.",
+      "limits": "Two additional loan periods.",
+      "restrictions": "No holds or other restrictions. Account balances over $10 prevent automatic renewal.",
+      "url": "https://www.cc-pl.org/borrowing-information",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free borrowing",
+      "details": "No overdue fines. Replacement charges apply after 60 days overdue.",
+      "quote": "The Campbell County Public Library is fine free! There are no overdue fines on books, magazines, movies, video games and other materials.\nItems still need to be returned so that everyone may enjoy them. Please return items on their due dates. Materials more than 60 days overdue will be considered lost and a replacement fee will be charged.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/borrowing-information",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Hold and overdue notices",
+      "details": "Receive notices by email, text, automated phone or mail.",
+      "quote": "The library can notify you about overdue materials or items on hold through e-mail, text, a 24-hour automated phone messaging system or by post office mail.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/borrowing-information",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Academic Search Complete",
+      "details": "Scholarly full-text research.",
+      "quote": "Academic Search Complete - EBSCOhost\nEBSCOhost – Academic Search Complete is a scholarly, full-text database designed for academic institutions.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Agricola",
+      "details": "Agricultural bibliographic records.",
+      "quote": "Agricola\nAGRICOLA contains bibliographic records from the U.S. Department of Agriculture’s National Agricultural Library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Alt-PressWatch",
+      "details": "Independent magazines and newspapers.",
+      "quote": "Alt-PressWatch\nAlt-PressWatch includes full-text newspapers and magazines from alternative, independent presses, providing an unmatched, multidisciplinary resource for researchers seeking an alternative to mainstream media perspectives.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "APA PsycINFO",
+      "details": "Psychology article citations and summaries.",
+      "quote": "APA PsycINFO\nThis database contains more than one million citations and summaries of journal articles, book chapters, books, dissertations and technical reports, all in the field of psychology.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Academic",
+      "details": "Academic reference materials.",
+      "quote": "Britannica Academic\nCombines Encyclopedia Britannica and Merriam-Websters Collegiate Dictionary & Thesaurus, plus magazines and periodicals, an atlas, biographies, eBooks and other tools.\nBritannica Academic delivers fast and easy access to high-quality, comprehensive information. The rich combination of the insightful Encyclopedia Britannica, Merriam-Webster’s Collegiate Dictionary and Thesaurus, magazines, periodicals and many other research tools provides the variety of reliable sources that students need to consult when conducting thorough research—all from one resource.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Enciclopedia Moderna",
+      "details": "Advanced Spanish-language reference.",
+      "quote": "Britannica Enciclopedia Moderna\nBritannica Enciclopedia Moderna is a Spanish language reference center for more advanced users. It features articles, images, a dictionary, an atlas and timelines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Britannica Fundamentals",
+      "details": "Early learning for young students.",
+      "quote": "Britannica Fundamentals\nBritannica Fundamentals is an early learning product for students in grade levels kindergarten through second grade. Formerly the Learning Zone, the updated platform has improved the utilization of Britannica School by providing content designed and written specifically for early learners.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Library",
+      "details": "Three encyclopedias and digital reference resources.",
+      "quote": "Britannica Library\nWelcome to the Britannica Library!\nTo start, users can choose one of three encyclopedias. Digital resources include current magazines, thousands of up-to-date articles, images, videos, audio clips, primary sources, maps, research tools and recommended websites. Instantly define words with Merriam-Webster’s pop-up Dictionary & Thesaurus.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica School",
+      "details": "Academic resources for elementary through high school.",
+      "quote": "Britannica School\nAccess academic resources for elementary through high school students with this easy-to-navigate service. The content of Britannica School is reliable, age-appropriate, updated continuously and closely correlated to all curriculum standards.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business Source Premier",
+      "details": "Business journal indexing and abstracts.",
+      "quote": "Business Source Premier\nBusiness Source Premier offers both indexing and abstracts for 350 scholarly business journals, dating back to the first published issue in 1965. This database covers full-text journals in all disciplines of business. This includes marketing, management, MIS, POM, accounting, finance, econometrics and economics.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Career and Technical Education",
+      "details": "Career and technical education research.",
+      "quote": "Career and Technical Education\nDesigned for both students and instructors, ProQuest Career and Technical Education is an excellent source of vocational information for community colleges, two-year institutions, public libraries and high schools offering technical courses.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "CINAHL Nursing Research Database",
+      "details": "Nursing and allied health research.",
+      "quote": "CINAHL Nursing Research Database\nCINAHL is the authoritative resource for nursing and allied health professionals, students, educators and researchers. This database covers nursing, biomedicine, health sciences librarianship, consumer health and 17 allied health disciplines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Health Complete",
+      "details": "Health and wellness reference materials.",
+      "quote": "Consumer Health Complete\nConsumer Health Complete provides content covering all areas of health and wellness from mainstream medicine to the many perspectives of complementary, holistic and integrated medicine. This database is for consumers, not doctors, so the information is easy-to-find and understand. Materials include videos, articles, magazines, drug and herb information, a medical dictionary, recent news and more.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports",
+      "details": "Product reviews.",
+      "quote": "Consumer Reports\nAccess product reports from the most trusted name in reviews, Consumer Reports. Consumer Reports offers in-depth reviews for cars, appliances, electronics and more.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Digital Public Library of America",
+      "details": "Digitized materials from US cultural institutions.",
+      "quote": "Digital Public Library of America\nThe Digital Public Library of America connects people to the riches held within America’s libraries, archives, museums and other cultural heritage institutions. All of the materials found through DPLA—photographs, books, maps, news footage, oral histories, personal letters, museum objects, artwork, government documents and so much more—are free and immediately available in digital format. The cultural institutions participating in DPLA represent the richness and diversity of America itself, from the smallest local history museum to our nation’s largest cultural institutions.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "DigitalLearn.org",
+      "details": "Digital literacy learning resources.",
+      "quote": "DigitalLearn.org\nDigitalLearn.org is an Institute of Museum and Library Services grant-funded project to create an online hub for digital literacy support and training. The site launched in June 2013 and is intended to build upon and foster the work of libraries and community organizations as they work to increase digital literacy across the nation.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "EBSCO’s K-8 eBook Collection",
+      "details": "E-books for kindergarten through eighth grade.",
+      "quote": "EBSCO’s K-8 eBook Collection\nThis eBook collection supports a quality learning experience for K-8 students across all subject areas taught in elementary and middle schools. It’s an effective way to provide educators with full-text eBooks to support their curricula.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Educate Station",
+      "details": "Learning activities for young students.",
+      "quote": "Educate Station\nEducate Station is a one-stop destination for young learners. The site encourages hands-on learning through materials organized by age/grade level and subject.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ERIC – Education Resource Information Center",
+      "details": "Education research literature.",
+      "quote": "ERIC – Education Resource Information Center\nThe Education Resource Information Center (ERIC) provides access to educational literature and resources. The database contains more than one million records and links to more than 260,000 full-text documents dating back to 1966.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora",
+      "details": "Student research and classroom materials.",
+      "quote": "Explora\nExplora supports both student research and classroom instruction with rich, reliable content and easy-to-use functionality.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora Educator’s Edition",
+      "details": "Lesson plans and curriculum standards.",
+      "quote": "Explora Educator’s Edition\nExplora Educator’s Edition provides access to lesson plans, curriculum standards and other professional development resources for educators",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Famous Quotations",
+      "details": "Searchable collection of quotations.",
+      "quote": "Famous Quotations\nThe most complete and useful web resource about famous quotes! Browse over 25,000 quotes online from over 6,700 famous authors for free.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Funk & Wagnall’s New World Encyclopedia",
+      "details": "Encyclopedia research.",
+      "quote": "Funk & Wagnall’s New World Encyclopedia\nFor students and adults alike, the Funk & Wagnalls New World Encyclopedia database indexes over 25,000 records, covering an array of topics.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale in Context: Opposing Viewpoints",
+      "details": "Viewpoints on current issues.",
+      "quote": "Gale in Context: Opposing Viewpoints\nGale In Context: Opposing Viewpoints is the premier online resource covering today’s hottest social issues, from capital punishment to immigration to cannabis. This cross-curricular resource supports science, social studies, current events and language arts classes. Informed, differing views help learners develop critical-thinking skills and draw their own conclusions.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "GreenFILE",
+      "details": "Environmental research.",
+      "quote": "GreenFILE\nGreenFILE is an informative resource for anyone concerned about the issues facing our planet. This includes well-researched but accessible information on topics ranging from climate change to recycling to alternate fuel sources and beyond. Composed of scholarly and general interest titles, as well as government documents and reports.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Source",
+      "details": "Health information.",
+      "quote": "Health Source\nHealth Source helps you find authoritative information on health-related questions. This database is perfect for people looking for common health information!",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Kentucky Digital Library",
+      "details": "Kentucky digital research collections.",
+      "quote": "Kentucky Digital Library\nKentucky Digital Library works to provide the public with many sources to expand research, knowledge and interest. This resource makes it easy to view primary and secondary sources relating to Kentucky history. It houses collections from universities, real estate listings, newspapers, maps, images and more.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearnFree.org",
+      "details": "Essential skills training.",
+      "quote": "LearnFree.org\nThe LearnFree.org program has helped millions around the world learn the essential skills they need to live and work in the 21st century. LearnFree offers more than 300 topics, including more than 6,000 lessons, more than 2,000 videos, and more than 50 interactives and games, completely free.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Library",
+      "details": "Online tutorials and practice tests.",
+      "quote": "LearningExpress Library\nWhatever your goal, LearningExpress will help you succeed. Each of its Learning Centers offer the practice tests, exercises, skill-building courses, eBooks and information you need to achieve the results you want—at school, at work or in life.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress: Adult Core Skills Center",
+      "details": "Adult basic skills.",
+      "quote": "LearningExpress: Adult Core Skills Center\nThe Adult Core Skills Center helps adults achieve their personal, education and career goals by offering resources to help them improve their basic skills in reading, writing and math. The center also has materials to help adults prepare for the U.S. citizenship exam.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress: College Center",
+      "details": "College academic skills.",
+      "quote": "LearningExpress: College Center\nThe College Center provides valuable resources that help college students strengthen their academic skills, prepare for placement tests and get ready for graduate school entrance exams.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress: Computer Skills",
+      "details": "Computer skills video courses.",
+      "quote": "LearningExpress: Computer Skills\nVideo courses are the fastest and easiest way to learn how to use a computer. Use the videos and materials in the Computer Skills Center to learn the basics of computers, from searching the internet to using popular software programs for word processing, creating spreadsheets and databases, implementing design and more.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress: High School Students",
+      "details": "Homework and study skills.",
+      "quote": "LearningExpress: High School Students\nThis LearningExpress Library Center provides resources to help you build classroom and homework skills in math, English language arts, social studies, science and technology.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "LearningExpress: Job & Career Accelerator",
+      "details": "Career and job search tools.",
+      "quote": "LearningExpress: Job & Career Accelerator\nWhether you’re looking to find a new job in your current field or pursue a career in an exciting new industry, Job & Career Accelerator has the powerful tools and expert guidance to help you through every step of the process to succeed in today’s job market. Don’t wait. Get started now!",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "LISTA",
+      "details": "Library and information science indexing.",
+      "quote": "LISTA\nLibrary, Information Science & Technology Abstracts (LISTA) indexes more than 600 core journals and more than 80 selective journals. Coverage in this free research database extends as far back as the mid-1960s. LISTA also includes author profiles and a robust thesaurus.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MAS Ultra",
+      "details": "High school research materials.",
+      "quote": "MAS Ultra\nDesigned specifically for high school libraries, MAS Ultra – School Edition contains nearly 500 popular high school magazines covering a wide-range of subject areas including history, science, careers and more.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "MasterFILE Premier",
+      "details": "Full-text reference magazines.",
+      "quote": "MasterFILE Premier\nMasterFILE Premier contains full text for thousands of general reference magazines and publications. It covers a wide-range of subject areas including business, health, education, general science, multicultural issues and much more.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MEDLINE",
+      "details": "Medical and nursing information.",
+      "quote": "MEDLINE\nMEDLINE provides authoritative medical information on medicine, nursing, dentistry, veterinary medicine and much more. Created by the National Library of Medicine, MEDLINE uses MeSH (Medical Subject Headings) to search abstracts from over 4,800 current biomedical journals.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Middle Search Plus",
+      "details": "Primary source documents.",
+      "quote": "Middle Search Plus\nMiddle Search Plus contains primary source documents including Essential Documents in American History, reference books such as the Funk & Wagnalls New World Encyclopedia, the Encyclopedia of Animals, and more than 1.2 million relevant photos, maps and flags.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newspaper Source",
+      "details": "Full-text newspapers.",
+      "quote": "Newspaper Source\nNewspaper Source provides cover-to-cover full text for hundreds of national (U.S.), international and regional newspapers. In addition, it offers television and radio news transcripts from major networks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Northern Kentucky Views",
+      "details": "Northern Kentucky historical images and texts.",
+      "quote": "Northern Kentucky Views\nBrowse this collection of images and texts on the history of Northern Kentucky, including some visual histories for Boone, Campbell, Kenton and other NKY counties.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList",
+      "details": "Fiction reading recommendations.",
+      "quote": "NoveList\nIf you are a fiction fan, try to find your next great read using NoveList. NoveList is an easy to search database of fiction titles. Using the titles and authors you like, NoveList searches for the right titles for you.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Open Dissertations",
+      "details": "Dissertation records.",
+      "quote": "Open Dissertations\nEBSCO Open Dissertations is a multi-disciplinary database with records for more than 800,000 electronic theses and dissertations from around the world.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Primary Search",
+      "details": "General-interest research for children.",
+      "quote": "Primary Search\nPrimary Search covers a wide range of general interest topics for children. The database includes the Encyclopedia of Animals, The American Heritage Children’s Dictionary and an image collection of photos, maps and flags.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Regional Business News",
+      "details": "Regional business publications.",
+      "quote": "Regional Business News\nRegional Business News provides comprehensive coverage for regional business publications. Regional Business News incorporates coverage of 75 business journals, newspapers and newswires from all metropolitan and rural areas within the United States. This database is updated on a daily basis.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Senior Planet",
+      "details": "Digital skills training for older adults.",
+      "quote": "Senior Planet\nSenior Planet from AARP equips older adults with training and resources to navigate the digital world. The library offers monthly technology trainings through a partnership with Senior Planet.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Small Business Reference Center",
+      "details": "Small business research.",
+      "quote": "Small Business Reference Center\nThe Small Business Reference Center is a comprehensive resource for small business owners and those interested in starting a business, offering full-text periodicals and reports, sample business plans, U.S. tax forms, videos and reference books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Sociological Collection",
+      "details": "Full-text sociology journals.",
+      "quote": "Sociological Collection\nWith hundreds of full-text scholarly journals and coverage spanning over 100 years, Sociological Collection provides an indispensable source of content pertaining to sociology and its related areas of study.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Teacher Reference Center",
+      "details": "Education journal indexing.",
+      "quote": "Teacher Reference Center\nThis index of over 260 titles from the most popular teacher and administrator trade journals, periodicals and books is here to help you succeed.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "TeenBookCloud",
+      "details": "E-books for middle and high school.",
+      "quote": "Teen Book Cloud\nTeen Book Cloud is an online database of eBooks and educator resources perfect for middle or high schoolers. It offers over 1,000 titles in a variety of formats including eBooks, graphic novels, classic literature, National Geographic videos, educator resources and audiobooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "TOPICsearch",
+      "details": "Research on current events.",
+      "quote": "TOPICsearch\nThis current events database allows researchers to explore social, political & economic issues, scientific discoveries and other popular topics discussed in today’s classrooms including controversial opinions and viewpoints.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "TumbleBookLibrary",
+      "details": "Animated and narrated picture books.",
+      "quote": "TumbleBooks\nAccess story books that are created by adding animation and narration to existing picture books. The electronic picture books can be read by children or to them.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Universal Class",
+      "details": "Free online coursework with a library card.",
+      "quote": "Universal Class\nUniversal Class is the place to continue your education online and fulfill all your lifelong learning goals. There are over 500 courses that are accessible 24/7 online.\nUniversal Class is completely free with your library card. Courses include lessons, videos, exams, assignments and discussion boards. All courses are self-paced. You can also earn a certificate documenting your continuing education units (CEUs), contact hours and course completion.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Value Line",
+      "details": "Investment research.",
+      "quote": "Value Line Digital\nInvest smarter. Whether you’re a beginning investor or a veteran looking for high-impact ideas, Value Line can position you for financial success quickly and easily.\nThe uncontested authority in reliable, unbiased information, Value Line puts you in the driver’s seat with accurate and insightful investment research on companies, industries, markets and economies. Value Line gathers the latest data from expert analysis to provide you with the power to evaluate investments with confidence. Make smarter, more profitable decisions with Value Line.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "details": "Research family history using genealogy records.",
+      "quote": "Ancestry Library Edition\nAre you related to a famous historical figure? Does royal blood run in your family? Research your family tree at the library!\nThe world’s most popular consumer online genealogy resource is available to in-library users, whether on our public computers or your own device via our public Wi-Fi. Answers await everyone — professional or hobbyist, expert or novice, genealogist or historian – inside the more than 7,000 available databases. Unlock the story of your family with sources like censuses, vital records, immigration records, family histories, military records, court and legal documents, directories, photos, maps and more.\nStart Researching:\nYou can only access Ancestry Library Edition while at the library. Access the website on our public computers or on your own device while connected to our public Wi-Fi.\nAll information obtained on the website can be downloaded onto removable storage devices such as a flash or external hard drive. The website also has a feature that allows you to send documents to your email address.",
+      "limits": "unknown",
+      "restrictions": "In-library use only.",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "TumbleBookLibrary",
+      "details": "Watch National Geographic videos.",
+      "quote": "The TumbleBooks Library also includes:\n• eBooks for early readers and advanced readers\n• Graphic novels\n• Non-fiction titles\n• Videos from National Geographic",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "TANK 1-Day Pass",
+      "details": "Unlimited rides on TANK routes for emergency appointments.",
+      "quote": "Bus passes are available to those in need of emergency transportation to medical appointments, job interviews, housing or other social service-related appointments. Anyone can request a bus pass. County residency or library card is not required to obtain a bus pass. Bus passes are intended for short-term social service needs and are not intended to solve long-term transportation requirements.\nBus passes are distributed Monday through Friday, 10 am to 2 pm, at all Campbell County Public Library locations. To receive a bus pass, you must provide proof of need. Example of proof: Email, text, letter or card with the appointment date and name of patron. One pass per patron per week.\nPasses available include:\nTANK 1-Day Pass: Valid for 1 day (24 hours from activation). Unlimited rides on all TANK routes; to be issued for any one appointment, or multiple appointments on the same day",
+      "limits": "One pass per patron per week. Valid for 24 hours.",
+      "restrictions": "Proof of need required. No residency or library card requirement.",
+      "url": "https://www.cc-pl.org/bus-passes-17386",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "TANK/METRO 1-Day Pass",
+      "details": "Unlimited TANK and Metro Zone 1 rides for emergency appointments.",
+      "quote": "Bus passes are available to those in need of emergency transportation to medical appointments, job interviews, housing or other social service-related appointments. Anyone can request a bus pass. County residency or library card is not required to obtain a bus pass. Bus passes are intended for short-term social service needs and are not intended to solve long-term transportation requirements.\nBus passes are distributed Monday through Friday, 10 am to 2 pm, at all Campbell County Public Library locations. To receive a bus pass, you must provide proof of need. Example of proof: Email, text, letter or card with the appointment date and name of patron. One pass per patron per week.\nPasses available include:\nTANK 1-Day Pass: Valid for 1 day (24 hours from activation). Unlimited rides on all TANK routes; to be issued for any one appointment, or multiple appointments on the same day\nTANK/METRO 1-DAY Pass: Valid for 1 day (24 hours from activation). Unlimited rides on all TANK and Metro Zone 1 routes; to be issued for any one appointment, or multiple appointments on the same day.",
+      "limits": "One pass per patron per week. Valid for 24 hours.",
+      "restrictions": "Proof of need required. No residency or library card requirement.",
+      "url": "https://www.cc-pl.org/bus-passes-17386",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Free internet computers with reservations when all are in use.",
+      "quote": "Each branch provides free access to computers with internet access. You must have a library card and PIN to access our computers. If you do not have a library card, you can get a guest pass.\nComputers are available on a first-come, first-served basis. If all the computers are in use, reservations can be made at the Information Services desk or at the Reservation Station. Please speak to a staff member if you have any questions about using the library’s computers and laptops.\nWeb browsers and Microsoft Office are installed on all adult computers.",
+      "limits": "unknown",
+      "restrictions": "Card and PIN or guest pass. Desktop users with fines over $10 must pay $1 toward them.",
+      "url": "https://www.cc-pl.org/computers-internet",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "If you have a fine over $10, you must pay $1 toward your fines to use our desktop computers.",
+          "url": "https://www.cc-pl.org/computers-internet",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Free wireless internet in public areas at all branches.",
+      "quote": "All branches provide free Wi-Fi in all public areas. Any wireless device with a web browser should be able to use our wireless service. No password is required.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/computers-internet",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Library laptops",
+      "details": "Use library laptops at listed branches.",
+      "quote": "Each branch provides free access to computers with internet access. You must have a library card and PIN to access our computers. If you do not have a library card, you can get a guest pass.\nComputers are available on a first-come, first-served basis. If all the computers are in use, reservations can be made at the Information Services desk or at the Reservation Station. Please speak to a staff member if you have any questions about using the library’s computers and laptops.\nWeb browsers and Microsoft Office are installed on all adult computers.\nAlexandria: 5 laptops\nCold Spring: 12 desktop computers and 4 laptops\nCarrico/Fort Thomas: 9 desktop computers and 4 laptops\nNewport: 20 desktop computers, 4 laptops and 4 laptop docking stations\nIf you have a fine over $10, you must pay $1 toward your fines to use our desktop computers.\nPatrons with charges of $25 or more on their accounts will not be allowed to use library laptops. If you owe between $10 and $25, you may pay $1 per use to use a library laptop until your balance is below $10.",
+      "limits": "unknown",
+      "restrictions": "Balances of $25 or more block use. A $1 payment per use applies for balances between $10 and $25.",
+      "url": "https://www.cc-pl.org/computers-internet",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Remote printing",
+      "details": "Send print requests from home for branch pickup.",
+      "quote": "You can use your computer, smartphone or tablet to send a printing request from home to pick up at one of our branches.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/print-scan-fax",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Copying",
+      "details": "Letter size costs $0.20 black and white or $0.40 color. Tabloid costs $0.30 or $0.60 respectively.",
+      "quote": "Printed or photocopied 8.5×11 black & white pages are $0.20 and 8.5×11 color pages are $0.40. Printed or photocopied 11×17 black & white pages are $0.30 and 11×17 color pages are $0.60.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/print-scan-fax",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Letter size costs $0.20 black and white or $0.40 color. Tabloid costs $0.30 or $0.60 respectively.",
+      "quote": "Printed or photocopied 8.5×11 black & white pages are $0.20 and 8.5×11 color pages are $0.40. Printed or photocopied 11×17 black & white pages are $0.30 and 11×17 color pages are $0.60.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/print-scan-fax",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Scan to email or USB free at all branches.",
+      "quote": "All of our branches are equipped with an all-in-one station which can scan to an email address, USB flash drive or fax machine. Please note: It does not have the capability to do confirmation pages when faxing. Scanning and faxing services are free of charge.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/print-scan-fax",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Fax service",
+      "details": "Fax for free at all branches. Confirmation pages are unavailable.",
+      "quote": "All of our branches are equipped with an all-in-one station which can scan to an email address, USB flash drive or fax machine. Please note: It does not have the capability to do confirmation pages when faxing. Scanning and faxing services are free of charge.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/print-scan-fax",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Borrow e-books and audiobooks free through Kentucky Libraries Unbound.",
+      "quote": "Kentucky Libraries Unbound is a free service that allows you to download e-books, audiobooks and digital magazines to computers, smartphones, e-readers or tablets.\nLibby\nLibby is a free app from OverDrive. You can borrow e-books, audiobooks and digital magazines instantly.\nGetting started is easy—all you need is the Libby app and your library card. Libby features a built-in e-book reader and audiobook player, or books can be set up to be sent to your Kindle automatically.",
+      "limits": "Up to 20 items at once. Loans last 21 days or less by choice.",
+      "restrictions": "Library card and PIN required.",
+      "url": "https://www.cc-pl.org/kentucky-libraries-unbound",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To sign in to Libby, a library card and PIN are required. PINs can be reset by accessing your library account online or by visiting any of our branches.",
+          "url": "https://www.cc-pl.org/kentucky-libraries-unbound",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "How many titles can I check out simultaneously?\nYou can have up to 20 items checked out at one time.\nHow long do digital titles check-out?\nItems are checked out for 21 days. You may choose a shorter checkout period if you desire.",
+          "url": "https://www.cc-pl.org/kentucky-libraries-unbound",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "details": "Borrow digital magazines free through Kentucky Libraries Unbound.",
+      "quote": "Kentucky Libraries Unbound is a free service that allows you to download e-books, audiobooks and digital magazines to computers, smartphones, e-readers or tablets.\nLibby\nLibby is a free app from OverDrive. You can borrow e-books, audiobooks and digital magazines instantly.\nGetting started is easy—all you need is the Libby app and your library card. Libby features a built-in e-book reader and audiobook player, or books can be set up to be sent to your Kindle automatically.",
+      "limits": "Up to 20 items at once. Loans last 21 days or less by choice.",
+      "restrictions": "Library card and PIN required.",
+      "url": "https://www.cc-pl.org/kentucky-libraries-unbound",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To sign in to Libby, a library card and PIN are required. PINs can be reset by accessing your library account online or by visiting any of our branches.",
+          "url": "https://www.cc-pl.org/kentucky-libraries-unbound",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "How many titles can I check out simultaneously?\nYou can have up to 20 items checked out at one time.\nHow long do digital titles check-out?\nItems are checked out for 21 days. You may choose a shorter checkout period if you desire.",
+          "url": "https://www.cc-pl.org/kentucky-libraries-unbound",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Technology training",
+      "details": "Schedule free one-on-one training.",
+      "quote": "You can always ask a staff member at the Information Services Desk. If you need additional help, set up a free 1-on-1 tech training session.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/kentucky-libraries-unbound",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Digital renewals",
+      "details": "Renew digital titles starting about two days before the due date.",
+      "quote": "Can I renew digital items?\nYes, if there are no holds on the title. You will begin seeing a renewal option in the \"Loans\" area of your account approximately two days before the due date.",
+      "limits": "unknown",
+      "restrictions": "No holds on the title.",
+      "url": "https://www.cc-pl.org/kentucky-libraries-unbound",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Digital holds",
+      "details": "Receive availability notifications by email or in Libby.",
+      "quote": "Can I place a title on hold?\nYes. You can place up to 20 titles on hold at a given time.\nHow will I be notified when a hold is available?\nOnce the title becomes available for checkout, you will receive an email or Libby app notification indicating that it is available. You must check out your item within 48 hours of the email or notification being sent or the item will return to the library's collection.",
+      "limits": "Up to 20 holds. Check out within 48 hours of notification.",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/kentucky-libraries-unbound",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Digital returns",
+      "details": "Digital titles return automatically and most e-books and audiobooks can be returned early.",
+      "quote": "How do I return a borrowed item?\nYou do not need to return a borrowed item. Once the lending period has elapsed, the title is automatically returned to the library.\nCan I return a borrowed item early?\nMost e-books and audiobooks may be returned early. For some formats, you must wait until the checkout period expires. You can also choose a shorter checkout period during the checkout process if desired. Kindle users may return items early or delete items using the “Manage Your Content and Device” option in their Amazon.com account. Libby users will see a \"Manage Loan\" menu item where the item may be returned early if the option is available.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.cc-pl.org/kentucky-libraries-unbound",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.cc-pl.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.cc-pl.org/library-card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.cc-pl.org/borrowing-information",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.cc-pl.org/online-resources",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.cc-pl.org/bus-passes-17386",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.cc-pl.org/computers-internet",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.cc-pl.org/print-scan-fax",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.cc-pl.org/kentucky-libraries-unbound",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
