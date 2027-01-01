@@ -54,3 +54,15 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
   content page, stopped reading that host and made no Georgia claims.
   Check both the research agent and relevant AI-specific rules before
   reading content. Seek independent public sources for Georgia.
+
+## 2027-01-01 · Connecticut, Maine and Massachusetts
+
+- Use current participant descriptions for Connecticut and Maine park passes.
+  The Connecticut state announcement covers 2021–22. Essex and Ledyard describe
+  the same three sites and admission limits. Bowdoinham and Thomas Memorial
+  describe the Maine pass but set different local loan periods. Keep those
+  terms local. A parking waiver in Massachusetts does not imply admission.
+- Maine InfoNet describes a planned 2027-02-02 platform change. Keep the shared
+  collection name and avoid presenting a future Libby migration as current.
+- The Maine government robots endpoint returned 403. No content was collected
+  from that host. Program operators and participating libraries provided evidence.

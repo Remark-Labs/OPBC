@@ -1,0 +1,85 @@
+{
+  "coverage": {
+    "databases": "documented",
+    "park_passes": "documented",
+    "shared_ebooks": "documented",
+    "reciprocal_cards": "documented"
+  },
+  "perks": [
+    {
+      "topic": "reciprocal_cards",
+      "type": "other",
+      "name": "Massachusetts public library borrowing",
+      "scope": "Public libraries across Massachusetts",
+      "details": "Check out materials at other public libraries.",
+      "limits": "The lending library may issue its own card.",
+      "restrictions": "Massachusetts library cardholders.",
+      "quote": "As a Massachusetts library card holder you can visit and check out materials at any public library, but libraries may decide to issue you a card specific to their system instead of using another library’s card.",
+      "url": "https://libraries.state.ma.us/get-library-card",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "scope": "Eight Massachusetts library networks participating in Library eBooks and Audiobooks (LEA)",
+      "details": "Borrow e-books and audiobooks from the statewide collection.",
+      "limits": "unknown",
+      "restrictions": "Use a local library card.",
+      "quote": "Borrow eBooks and audiobooks instantly using your local library card – and now with LEA (Library eBooks and Audiobooks), Massachusetts library users can borrow from a statewide collection of more than 1.6 million items, thanks to an innovative collaboration from eight participating library networks.",
+      "url": "https://libraries.state.ma.us/libby",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "park_passes",
+      "type": "park_passes",
+      "name": "ParksPass",
+      "scope": "Participating Massachusetts libraries",
+      "details": "Borrow a pass for free state park parking.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Visit state parks and avoid daily parking fees. Check your local library or recreation center for free parking passes.",
+      "url": "https://www.mass.gov/info-details/find-where-you-can-borrow-a-parkspass",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Massachusetts statewide databases",
+      "scope": "Massachusetts Libraries portal",
+      "details": "Free access to research and reference resources.",
+      "limits": "unknown",
+      "restrictions": "Available to Massachusetts residents.",
+      "quote": "The Massachusetts Libraries public portal gives residents instant free access a wide array of reliable research and reference sources suitable for all ages.",
+      "url": "https://mblc.state.ma.us/resource-sharing/database-licensing.php",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://libraries.state.ma.us/get-library-card",
+      "date_read": "2027-01-01",
+      "snapshot": "ma-card.txt.gz"
+    },
+    {
+      "url": "https://libraries.state.ma.us/libby",
+      "date_read": "2027-01-01",
+      "snapshot": "ma-libby.txt.gz"
+    },
+    {
+      "url": "https://www.mass.gov/info-details/find-where-you-can-borrow-a-parkspass",
+      "date_read": "2027-01-01",
+      "snapshot": "ma-parks.txt.gz"
+    },
+    {
+      "url": "https://mblc.state.ma.us/resource-sharing/database-licensing.php",
+      "date_read": "2027-01-01",
+      "snapshot": "ma-db.txt.gz"
+    },
+    {
+      "url": "https://mblc.state.ma.us/news/news-releases/2026/nr260126.php",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}

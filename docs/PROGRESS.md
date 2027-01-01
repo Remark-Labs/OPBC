@@ -8,9 +8,9 @@ The coordinator uses `--write` to refresh this report and the README together.
 | --- | ---: | ---: | --- |
 | 1. Final library statuses | 0 | 9,249 | 9,249 missing files and 0 provisional outages. |
 | 2. Site coverage | 0 | 9,249 | 9,249 missing and 0 access or site-discovery reviews open. |
-| 3. Perk evidence | 5 perks checked | 9,249 systems and 200 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
+| 3. Perk evidence | 17 perks checked | 9,249 systems and 188 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
 | 4. Card fields | 0 systems | 9,249 systems | 0 quoted answers. 0 records have all six answers unknown. |
-| 5. State and DC records | 1 | 50 | Files: 1. Topics reviewed: 4/204. Supported benefits: 5. |
+| 5. State and DC records | 4 | 47 | Files: 4. Topics reviewed: 16/204. Supported benefits: 17. |
 | 6. Accuracy audits | 0 precision, 0 recall | 100 precision, 30 recall | Awaiting a complete sampling frame and independent reviews. |
 | 7. README | 2 fields | 2 fields | Counts and as-of date computed. Both measured figures pending. |
 
