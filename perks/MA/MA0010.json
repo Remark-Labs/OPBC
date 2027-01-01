@@ -1,5 +1,5 @@
 {
-  "status": "blocked_by_robots",
+  "status": "done",
   "card": {
     "residents": "unknown",
     "non_residents": "unknown",
@@ -8,6 +8,131 @@
     "reciprocal": "unknown",
     "online_signup": "unknown"
   },
-  "perks": [],
-  "pages_read": []
+  "perks": [
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive",
+      "details": "Borrow e-books and audiobooks and place holds through Minuteman Library Network.",
+      "limits": "unknown",
+      "restrictions": "Participating library card.",
+      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+      "url": "https://minuteman.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Support - Minuteman Library Network - OverDrive",
+          "url": "https://minuteman.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "EBOOKS",
+          "url": "https://minuteman.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "AUDIOBOOKS",
+          "url": "https://minuteman.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
+          "url": "https://minuteman.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Robbins Library",
+          "url": "https://minuteman.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "OverDrive",
+      "details": "Access digital magazines through Minuteman Library Network.",
+      "limits": "unknown",
+      "restrictions": "Participating library card.",
+      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+      "url": "https://minuteman.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Support - Minuteman Library Network - OverDrive",
+          "url": "https://minuteman.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Magazines",
+          "url": "https://minuteman.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
+          "url": "https://minuteman.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Robbins Library",
+          "url": "https://minuteman.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive partner borrowing",
+      "details": "Borrow titles from seven additional partner collections.",
+      "limits": "unknown",
+      "restrictions": "Minuteman Library Network card.",
+      "quote": "You can use your Minuteman Library Network card to borrow titles from these partner libraries:\nBoston Public Library\nCLAMS\nCW MARS\nMerrimack Valley Library Consortium\nNOBLE: North of Boston Library Exchange\nOld Colony Library Network\nSAILS Library Network",
+      "url": "https://minuteman.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+          "url": "https://minuteman.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
+          "url": "https://minuteman.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Robbins Library",
+          "url": "https://minuteman.overdrive.com/support/card",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "park_passes",
+      "name": "ParksPass",
+      "details": "Borrow a free pass to avoid daily state park parking fees.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Visit state parks and avoid daily parking fees. Check your local library or recreation center for free parking passes.",
+      "url": "https://www.mass.gov/info-details/find-where-you-can-borrow-a-parkspass",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Robbins LibraryArlington",
+          "url": "https://www.mass.gov/info-details/find-where-you-can-borrow-a-parkspass",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://minuteman.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-ma-min.txt.gz"
+    },
+    {
+      "url": "https://www.mass.gov/info-details/find-where-you-can-borrow-a-parkspass",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-ma-parks.txt.gz"
+    }
+  ]
 }

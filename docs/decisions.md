@@ -1,5 +1,28 @@
 # Decisions
 
+## 2027-01-01 · Access review for Illinois, Indiana, Massachusetts and New Hampshire
+
+- Verified 174 excerpts in 34 additional snapshots for 37 benefits at 17
+  libraries. Retained earlier visits and card fields. Added three records
+  supported only by partner evidence for Deerfield, Salem and North Webster.
+  HTTP 403 and unusable robots redirects remain unresolved.
+- [Museum Adventure Pass](https://www.museumadventure.org/libraries/) lists
+  Cook Memorial in Libertyville and Crystal Lake. Both sites timed out
+  twice on January 1. Each still needs retries on two later UTC days.
+  [Massachusetts DCR](https://www.mass.gov/info-details/find-where-you-can-borrow-a-parkspass)
+  confirms parking passes in Andover and Arlington. Both local sites
+  remain excluded. No denied pages requested.
+- Matched Goose Creek by the DeLand directory name and the township
+  Carnegie name reported in the [worker notes](workers/2.md). Confirmed
+  [SHARE membership](https://share.illinoisheartland.org/connect/member-libraries)
+  separately. Retained the local website search outcomes for Cutler,
+  Goose Creek, Ayer, Joyce in Orland and Thayer in Ashuelot.
+- Reopened four limited reads. Dry Point lists service labels, Gay-Kimball
+  links forms, Warren describes its historic room and the Wakefield
+  Friends site describes a separate library. Retained all visits and left
+  Gafney's services with NH0129. The four no longer count as substantive
+  local reads. Partner evidence supports the first three.
+
 ## 2027-01-01 · Minnesota statewide and regional benefits
 
 - [eLibrary Minnesota](https://elibrarymn.org/about) establishes resident

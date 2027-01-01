@@ -1,5 +1,5 @@
 {
-  "status": "site_unreachable",
+  "status": "done",
   "card": {
     "residents": "unknown",
     "non_residents": "unknown",
@@ -8,6 +8,40 @@
     "reciprocal": "unknown",
     "online_signup": "unknown"
   },
-  "perks": [],
-  "pages_read": []
+  "perks": [
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum Adventure Pass",
+      "details": "Request a pass through the home library for free admission or a special discount. Offers vary by destination.",
+      "limits": "One per family per seven-day loan period. Limited supplies, first come, first served. Single use and nontransferable.",
+      "restrictions": "Registered borrowers of the issuing library. The borrower must use the pass and may be asked for photo ID or a library card.",
+      "quote": "To begin your Museum Adventure, visit your local public library to check out a pass. Passes are restricted to registered borrowers of each library.",
+      "url": "https://www.museumadventure.org/libraries/",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Cook Memorial Public Library District\n413 North Milwaukee Avenue\nLibertyville IL, 60048",
+          "url": "https://www.museumadventure.org/libraries/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Libraries have a limited number of passes for each participating museum, and are available on a first-come, first-served basis whether requested in person or online.\nOne Museum Adventure Pass may be checked out per family, per loan period. The loan period is SEVEN DAYS and will expire after the date printed on the pass.\nAdmission offers vary per museum. For some, two or four people may be admitted free per pass, or by carload. If admission is free, another special discount will be offered.\nPasses MAY NOT BE DUPLICATED, are non-transferrable, must be used by the patron checking out the pass, and may only be used once. Patrons may be asked for photo identification and/or library card to gain admission to the participating museum. Abuse of pass use may result in the patron's suspension from the program.",
+          "url": "https://www.museumadventure.org/about/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.museumadventure.org/libraries/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-map.txt.gz"
+    },
+    {
+      "url": "https://www.museumadventure.org/about/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-maprules.txt.gz"
+    }
+  ]
 }
