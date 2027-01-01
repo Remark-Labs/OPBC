@@ -1,0 +1,854 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "From age five with ID and proof of current address in person. No waiting period.",
+      "quote": "Massachusetts residents may obtain a library card in person by presenting identification and proof of current address. There is no waiting period for a library card. You must be at least five years old to get a card.",
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": {
+      "details": "Massachusetts residents age five and up qualify.",
+      "quote": "Massachusetts residents may obtain a library card in person by presenting identification and proof of current address. There is no waiting period for a library card. You must be at least five years old to get a card.",
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01"
+    },
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum passes",
+      "limits": "One active reservation per pass, four total and two per day.",
+      "restrictions": "Minuteman account in good standing. Present reserving card to pick up returnable passes.",
+      "details": "Returnable passes, pickup coupons and electronic vouchers. Returnable passes cost $5 per day late.",
+      "quote": "NOTE: There are three types of passes: returnable passes checked out to your library card, coupons that must be picked up but are not returned, and e-vouchers, which are emailed/texted to you and do not require you to visit the library.\nReturnable and coupon passes are available for pickup at the Main Library Reference Desk.\nPasses may be picked up the day before your reservation or the day of your reservation by 11am. The library reserves the right to give the pass to another patron if you do not pick up the pass by 11am on the day of your reservation.\nPatrons must present the valid Minuteman library card used to reserve the museum pass when picking up a returnable pass.\nThe library card account must be in good standing to reserve or checkout a pass.\nMaximum number of active reservations for a specific pass per patron: 1\nMaximum number of total active reservations per patron: 4\nMaximum number of reservations per patron per day: 2",
+      "url": "https://framinghamlibrary.org/services/museum-passes",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Returnable passes will be checked out to your card. Please check the due date on your account and return the pass on that date.\nTo ensure that your pass is checked in promptly, please return the pass to the Main Library Reference Desk, or the Main Library book-drop after hours.\nThere will be a charge of $5.00 per day for late returns.",
+          "url": "https://framinghamlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Temporary card",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Download ebooks.",
+      "quote": "You may sign up for a temporary library card, which allows you to download eBooks and access state provided databases.",
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Temporary card",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use state databases.",
+      "quote": "You may sign up for a temporary library card, which allows you to download eBooks and access state provided databases.",
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Card updates",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Contact the library to update an expired card. Inactive cards deleted after five years.",
+      "quote": "Library cards expire periodically so that we may verify current contact information. If your card expires, please contact us to update your card. If a card is completely inactive for a period of 5 years, it will be deleted from the database.",
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Request in person, by phone or online.",
+      "quote": "To request to renew an item you may do so:\nby phone by calling the Main Library at 508-532-5570 or the McAuliffe Branch at 508-532-5636\nthrough your online account, or\nin person",
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Late fee waiver",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "No current late fees for library items generally. Lost or damaged items may incur charges. Returnable museum passes have a separate late fee.",
+      "quote": "We are currently not charging late fees for Framingham Public Library items. Replacement charges may still apply for lost or damaged items.",
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Returnable passes will be checked out to your card. Please check the due date on your account and return the pass on that date.\nTo ensure that your pass is checked in promptly, please return the pass to the Main Library Reference Desk, or the Main Library book-drop after hours.\nThere will be a charge of $5.00 per day for late returns.",
+          "url": "https://framinghamlibrary.org/services/museum-passes",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Reservations",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Request online, in person or by phone. Email or mail notice.",
+      "quote": "You are welcome to reserve library materials in person, by phone, or by logging on to your account. When the items you request come in, we will notify you by email, or mail if you did not register an email with your account.",
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Returns",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use Minuteman libraries except for interlibrary loans, passes, games and Library of Things items, which must go back to the pickup library.",
+      "quote": "Library materials may be returned to either Framingham Public Library branch or any Minuteman Network library.\nExceptions: items borrowed via Interlibrary Loan, museum passes, games, and items that belong to the Library of Things must be returned to the library where they were picked up.",
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Games",
+      "limits": "Three items at once. Two weeks and two renewals.",
+      "restrictions": "Minuteman card and signed agreement.",
+      "details": "Request by phone, or online for Framingham residents. Collect and return at the owning branch desk.",
+      "quote": "The Library of Things is a collection of items such as games, tools, consumer electronics and more that you can check out with your library card!",
+      "url": "https://framinghamlibrary.org/collections/library-of-things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To borrow a Thing, you must have a Minuteman Network Library card and sign the appropriate Library of Things agreement:",
+          "url": "https://framinghamlibrary.org/collections/library-of-things",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Framingham residents may request items online or by phone. Non-Framingham residents may request items only by phone.\nThings cannot be sent to any other library, and must be picked up in person.\nYou will receive a notification when your item(s) are ready. Things can be picked up at the circulation desk.\nThings can only be checked out and returned to their home library, at the circulation desk. They cannot be placed in a book drop or returned to another library in our network.",
+          "url": "https://framinghamlibrary.org/collections/library-of-things",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Adult items go out for 14 days, 2 renewals allowed.\nChildren's items go out for 14 days, 2 renewals allowed.\n3 Library of Things items may be checked out at once.",
+          "url": "https://framinghamlibrary.org/collections/library-of-things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Tools",
+      "limits": "Three items at once. Two weeks and two renewals.",
+      "restrictions": "Minuteman card and signed agreement.",
+      "details": "Request by phone, or online for Framingham residents. Collect and return at the owning branch desk.",
+      "quote": "The Library of Things is a collection of items such as games, tools, consumer electronics and more that you can check out with your library card!",
+      "url": "https://framinghamlibrary.org/collections/library-of-things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To borrow a Thing, you must have a Minuteman Network Library card and sign the appropriate Library of Things agreement:",
+          "url": "https://framinghamlibrary.org/collections/library-of-things",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Framingham residents may request items online or by phone. Non-Framingham residents may request items only by phone.\nThings cannot be sent to any other library, and must be picked up in person.\nYou will receive a notification when your item(s) are ready. Things can be picked up at the circulation desk.\nThings can only be checked out and returned to their home library, at the circulation desk. They cannot be placed in a book drop or returned to another library in our network.",
+          "url": "https://framinghamlibrary.org/collections/library-of-things",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Adult items go out for 14 days, 2 renewals allowed.\nChildren's items go out for 14 days, 2 renewals allowed.\n3 Library of Things items may be checked out at once.",
+          "url": "https://framinghamlibrary.org/collections/library-of-things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Consumer electronics",
+      "limits": "Three items at once. Two weeks and two renewals.",
+      "restrictions": "Minuteman card and signed agreement.",
+      "details": "Request by phone, or online for Framingham residents. Collect and return at the owning branch desk.",
+      "quote": "The Library of Things is a collection of items such as games, tools, consumer electronics and more that you can check out with your library card!",
+      "url": "https://framinghamlibrary.org/collections/library-of-things",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "To borrow a Thing, you must have a Minuteman Network Library card and sign the appropriate Library of Things agreement:",
+          "url": "https://framinghamlibrary.org/collections/library-of-things",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Framingham residents may request items online or by phone. Non-Framingham residents may request items only by phone.\nThings cannot be sent to any other library, and must be picked up in person.\nYou will receive a notification when your item(s) are ready. Things can be picked up at the circulation desk.\nThings can only be checked out and returned to their home library, at the circulation desk. They cannot be placed in a book drop or returned to another library in our network.",
+          "url": "https://framinghamlibrary.org/collections/library-of-things",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Adult items go out for 14 days, 2 renewals allowed.\nChildren's items go out for 14 days, 2 renewals allowed.\n3 Library of Things items may be checked out at once.",
+          "url": "https://framinghamlibrary.org/collections/library-of-things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Boston Public Library eCard",
+      "limits": "unknown",
+      "restrictions": "Live, work, attend school or own property in Massachusetts.",
+      "details": "Download ebooks and audiobooks.",
+      "quote": "Still want more digital content? Get a Boston Public Library eCard for access to BPL's extensive list of downloadable content (including eBooks, eAudiobooks, eMagazines, downloadable music and movies) as well as their online databases. Anyone who lives, works, attends school, or owns property in Massachusetts is eligible.",
+      "url": "https://framinghamlibrary.org/collections/digital-collections",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Boston Public Library eCard",
+      "limits": "unknown",
+      "restrictions": "Live, work, attend school or own property in Massachusetts.",
+      "details": "Download music and movies.",
+      "quote": "Still want more digital content? Get a Boston Public Library eCard for access to BPL's extensive list of downloadable content (including eBooks, eAudiobooks, eMagazines, downloadable music and movies) as well as their online databases. Anyone who lives, works, attends school, or owns property in Massachusetts is eligible.",
+      "url": "https://framinghamlibrary.org/collections/digital-collections",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Boston Public Library eCard",
+      "limits": "unknown",
+      "restrictions": "Live, work, attend school or own property in Massachusetts.",
+      "details": "Access digital magazines.",
+      "quote": "Still want more digital content? Get a Boston Public Library eCard for access to BPL's extensive list of downloadable content (including eBooks, eAudiobooks, eMagazines, downloadable music and movies) as well as their online databases. Anyone who lives, works, attends school, or owns property in Massachusetts is eligible.",
+      "url": "https://framinghamlibrary.org/collections/digital-collections",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Boston Public Library eCard",
+      "limits": "unknown",
+      "restrictions": "Live, work, attend school or own property in Massachusetts.",
+      "details": "Access online databases.",
+      "quote": "Still want more digital content? Get a Boston Public Library eCard for access to BPL's extensive list of downloadable content (including eBooks, eAudiobooks, eMagazines, downloadable music and movies) as well as their online databases. Anyone who lives, works, attends school, or owns property in Massachusetts is eligible.",
+      "url": "https://framinghamlibrary.org/collections/digital-collections",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use computers in the library.",
+      "quote": "We have a number of computers available for use in the library. Computers can be used for accessing the Internet, and are configured with Microsoft Office. All of our computers use Microsoft Windows 7 or 11. Our computers have time limits. Details vary by location, and may change depending on demand.",
+      "url": "https://framinghamlibrary.org/services/technology-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Guest computer passes",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Guest passes available without a card.",
+      "quote": "We encourage patrons to use their Minuteman library card to sign on to the computers. If you do not have a library card, guest passes are available.",
+      "url": "https://framinghamlibrary.org/services/technology-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Cash only. Black and white $0.20 or color $0.30 per page.",
+      "quote": "You can print in black & white ($0.20 a page) or color ($0.30 a page); at this time, only cash (coins or dollar bills) is accepted at the print station.",
+      "url": "https://framinghamlibrary.org/services/technology-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Free at Main and McAuliffe.",
+      "quote": "Public Wi-Fi is available at both the Main Library and the McAuliffe Branch.\nBy using the free wireless service, you are agreeing to abide by the Framingham Public Library Internet Policy. All users are expected to use the Library’s wireless access in a legal and responsible manner.",
+      "url": "https://framinghamlibrary.org/services/technology-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Scan at either location to print, email, Google Docs or flash drive.",
+      "quote": "Both the Main Library and McAuliffe Branch have easy-to-use scanners located near the Reference desk. You can scan documents, photos, pages from books, and more, and save your documents in formats such as PDF, Word, and JPEG. You have four choices for your documents, you can: (1) print in black & white or color, (2) send to e-mail, (3) upload to Google Docs, or (4) save to a flash drive.",
+      "url": "https://framinghamlibrary.org/services/technology-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "First page $1.75 and each additional page $1. Debit or credit card required.",
+      "quote": "To fax a document, you must have a debit or credit card. Price is $1.75 for the first page, $1.00 per additional page. Please ask for assistance at the Reference Desk.\nAvailable at both the Main Library and the Christa McAuliffe Branch Library.",
+      "url": "https://framinghamlibrary.org/services/technology-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Copying",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Cash only. Black and white $0.20 or color $0.30 per page.",
+      "quote": "Our copier costs 20 cents per page for black and white, 30 cents per page for color. Please bring cash, either in coins or dollar bills; the copier does not accept credit or debit cards.\nAvailable at both the Main Library and the Christa McAuliffe Branch Library.",
+      "url": "https://framinghamlibrary.org/services/technology-resources",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Spark Lab",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Hands-on creation space by appointment. Equipment stays on site.",
+      "quote": "Thank you for your interest in the Spark Lab! The Spark Lab is a space for hands-on learning, creativity, and invention. We are continuously working with staff and volunteers on updating our technology and programming for Adults, Children, and Teens. Check out our upcoming programs here. Please keep in mind that use of the Spark Lab is shared with the Library and in-library equipment may be unavailable due to Library use.",
+      "url": "https://framinghamlibrary.org/services/makerspace",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Can I use any of this at home? Our Spark Lab items do not circulate, but we do have many similar items in our Library of Things that you can see here.",
+          "url": "https://framinghamlibrary.org/services/makerspace",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "May I drop in to use the Spark Lab? We do not have open hours or tours at this time. Please schedule an appointment with us in advance for use of the Spark Lab equipment or space.",
+          "url": "https://framinghamlibrary.org/services/makerspace",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Snapmaker A350t",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Staff handle all 3D printing.",
+      "quote": "May I use your 3D Printer? At the Spark Lab we have a Snapmaker A350t 3D printer. Unfortunately due to the time involved in the printing\nprocess, all printing is done by staff. For more information, or to set up a print job, please fill out this form.",
+      "url": "https://framinghamlibrary.org/services/makerspace",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "seed_library",
+      "name": "Seed Libraries",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Collect seeds from Main, McAuliffe or the Bookmobile March through July. No card required.",
+      "quote": "Discover the joy of growing your own food with our Seed Libraries. Designed to help local residents lend, share, and save seeds, this program offers free seeds and gardening workshops for all skill levels. Find our collections at the Main Library, McAuliffe Branch, and Bookmobile.\nHow It Works\nBrowse & Borrow: Visit the Main Library, McAuliffe Branch, or Bookmobile between March and July to pick out your seeds—no library card required!",
+      "url": "https://framinghamlibrary.org/collections/seed-library",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Video magnification",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "View enlarged images of books or objects.",
+      "quote": "We have stations that assist patrons with impaired vision. Our technology includes:",
+      "url": "https://framinghamlibrary.org/services/technology-resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Devices to magnify books or objects, displaying the magnified image on a screen",
+          "url": "https://framinghamlibrary.org/services/technology-resources",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Available at both the Main Library and the Christa McAuliffe Branch Library.",
+          "url": "https://framinghamlibrary.org/services/technology-resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "JAWS and screen enlargement",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use accessible PCs with JAWS and magnification software.",
+      "quote": "We have stations that assist patrons with impaired vision. Our technology includes:",
+      "url": "https://framinghamlibrary.org/services/technology-resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "PCs with software to enlarge screen elements (for those with partial vision), and JAWS software, which allows completely blind patrons to use the computer",
+          "url": "https://framinghamlibrary.org/services/technology-resources",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Available at both the Main Library and the Christa McAuliffe Branch Library.",
+          "url": "https://framinghamlibrary.org/services/technology-resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Portable magnifier",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use a portable magnifier inside the building.",
+      "quote": "We have stations that assist patrons with impaired vision. Our technology includes:",
+      "url": "https://framinghamlibrary.org/services/technology-resources",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "A portable magnifier that patrons can use within the building",
+          "url": "https://framinghamlibrary.org/services/technology-resources",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Available at both the Main Library and the Christa McAuliffe Branch Library.",
+          "url": "https://framinghamlibrary.org/services/technology-resources",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Adult audiobooks",
+      "limits": "10 total audiobooks",
+      "restrictions": "unknown",
+      "details": "3 weeks with two renewals.",
+      "quote": "To request to renew an item you may do so:\nby phone by calling the Main Library at 508-532-5570 or the McAuliffe Branch at 508-532-5636\nthrough your online account, or\nin person",
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Audiobooks\nType\nLength\nLimit\nRenewals",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Adult\n3 Weeks\n10 total audiobooks\n2",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Adult New audiobooks",
+      "limits": "3 total audiobooks",
+      "restrictions": "unknown",
+      "details": "2 weeks with two renewals.",
+      "quote": "To request to renew an item you may do so:\nby phone by calling the Main Library at 508-532-5570 or the McAuliffe Branch at 508-532-5636\nthrough your online account, or\nin person",
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Audiobooks\nType\nLength\nLimit\nRenewals",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Adult New\n2 weeks\n3 total audiobooks\n2",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Children's audiobooks",
+      "limits": "No limit",
+      "restrictions": "unknown",
+      "details": "3 weeks with two renewals.",
+      "quote": "To request to renew an item you may do so:\nby phone by calling the Main Library at 508-532-5570 or the McAuliffe Branch at 508-532-5636\nthrough your online account, or\nin person",
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Audiobooks\nType\nLength\nLimit\nRenewals",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Children's\n3 weeks\nNo limit\n2",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Adult books",
+      "limits": "No limit",
+      "restrictions": "unknown",
+      "details": "3 weeks with two renewals.",
+      "quote": "To request to renew an item you may do so:\nby phone by calling the Main Library at 508-532-5570 or the McAuliffe Branch at 508-532-5636\nthrough your online account, or\nin person",
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Books\nType\nLength\nLimit\nRenewals",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Adult books\n3 weeks\nNo limit\n2",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Adult new books",
+      "limits": "No limit",
+      "restrictions": "unknown",
+      "details": "2 weeks with two renewals.",
+      "quote": "To request to renew an item you may do so:\nby phone by calling the Main Library at 508-532-5570 or the McAuliffe Branch at 508-532-5636\nthrough your online account, or\nin person",
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Books\nType\nLength\nLimit\nRenewals",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Adult new books\n2 weeks\nNo limit\n2",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Children's books",
+      "limits": "3 per series or subject, 5 per holiday, No other limit",
+      "restrictions": "unknown",
+      "details": "3 weeks with two renewals.",
+      "quote": "To request to renew an item you may do so:\nby phone by calling the Main Library at 508-532-5570 or the McAuliffe Branch at 508-532-5636\nthrough your online account, or\nin person",
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Books\nType\nLength\nLimit\nRenewals",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Children's books\n3 weeks\n3 per series or subject, 5 per holiday, No other limit\n2",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Summer Reading books",
+      "limits": "2 YA & 5 children's",
+      "restrictions": "unknown",
+      "details": "3 weeks with two renewals.",
+      "quote": "To request to renew an item you may do so:\nby phone by calling the Main Library at 508-532-5570 or the McAuliffe Branch at 508-532-5636\nthrough your online account, or\nin person",
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Books\nType\nLength\nLimit\nRenewals",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Summer Reading books\n3 weeks\n2 YA & 5 children's\n2",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Express Books",
+      "limits": "5",
+      "restrictions": "unknown",
+      "details": "2 weeks without renewal.",
+      "quote": "To request to renew an item you may do so:\nby phone by calling the Main Library at 508-532-5570 or the McAuliffe Branch at 508-532-5636\nthrough your online account, or\nin person",
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Books\nType\nLength\nLimit\nRenewals",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Express Books\n2 weeks\n5\nNone",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Adult CDs",
+      "limits": "No limit",
+      "restrictions": "unknown",
+      "details": "3 weeks with two renewals.",
+      "quote": "To request to renew an item you may do so:\nby phone by calling the Main Library at 508-532-5570 or the McAuliffe Branch at 508-532-5636\nthrough your online account, or\nin person",
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Music\nType\nLength\nLimit\nRenewals",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Adult CDs\n3 weeks\nNo limit\n2",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Adult new CDs",
+      "limits": "10 total CDs",
+      "restrictions": "unknown",
+      "details": "2 weeks with two renewals.",
+      "quote": "To request to renew an item you may do so:\nby phone by calling the Main Library at 508-532-5570 or the McAuliffe Branch at 508-532-5636\nthrough your online account, or\nin person",
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Music\nType\nLength\nLimit\nRenewals",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Adult new CDs\n2 weeks\n10 total CDs\n2",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "LPs",
+      "limits": "3 total LPs",
+      "restrictions": "unknown",
+      "details": "2 weeks with two renewals.",
+      "quote": "To request to renew an item you may do so:\nby phone by calling the Main Library at 508-532-5570 or the McAuliffe Branch at 508-532-5636\nthrough your online account, or\nin person",
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Music\nType\nLength\nLimit\nRenewals",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "LPs\n2 weeks\n3 total LPs\n2",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Children's CDs",
+      "limits": "No limit",
+      "restrictions": "unknown",
+      "details": "3 weeks with two renewals.",
+      "quote": "To request to renew an item you may do so:\nby phone by calling the Main Library at 508-532-5570 or the McAuliffe Branch at 508-532-5636\nthrough your online account, or\nin person",
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Music\nType\nLength\nLimit\nRenewals",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Children's CDs\n3 weeks\nNo limit\n2",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "DVD & Blu-Ray",
+      "limits": "10 adult & 10 children's",
+      "restrictions": "unknown",
+      "details": "1 week with two renewals.",
+      "quote": "To request to renew an item you may do so:\nby phone by calling the Main Library at 508-532-5570 or the McAuliffe Branch at 508-532-5636\nthrough your online account, or\nin person",
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "DVDs\nType\nLength\nLimit\nRenewals",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "DVD & Blu-Ray\n1 week\n10 adult & 10 children's\n2",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "TV Series",
+      "limits": "10 adult",
+      "restrictions": "unknown",
+      "details": "3 weeks with two renewals.",
+      "quote": "To request to renew an item you may do so:\nby phone by calling the Main Library at 508-532-5570 or the McAuliffe Branch at 508-532-5636\nthrough your online account, or\nin person",
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "DVDs\nType\nLength\nLimit\nRenewals",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "TV Series\n3 weeks\n10 adult\n2",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Nonfic DVD & Blu-Ray",
+      "limits": "10 adult",
+      "restrictions": "unknown",
+      "details": "3 weeks with two renewals.",
+      "quote": "To request to renew an item you may do so:\nby phone by calling the Main Library at 508-532-5570 or the McAuliffe Branch at 508-532-5636\nthrough your online account, or\nin person",
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "DVDs\nType\nLength\nLimit\nRenewals",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Nonfic DVD & Blu-Ray\n3 weeks\n10 adult\n2",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Bookmobile Items",
+      "limits": "No limit",
+      "restrictions": "unknown",
+      "details": "6 weeks with one renewal.",
+      "quote": "To request to renew an item you may do so:\nby phone by calling the Main Library at 508-532-5570 or the McAuliffe Branch at 508-532-5636\nthrough your online account, or\nin person",
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Other\nType\nLength\nLimit\nRenewals",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Bookmobile Items\n6 weeks\nNo limit\n1",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Magazines",
+      "limits": "No limit",
+      "restrictions": "unknown",
+      "details": "2 weeks with two renewals.",
+      "quote": "To request to renew an item you may do so:\nby phone by calling the Main Library at 508-532-5570 or the McAuliffe Branch at 508-532-5636\nthrough your online account, or\nin person",
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Other\nType\nLength\nLimit\nRenewals",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Magazines\n2 weeks\nNo limit\n2",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Video Games",
+      "limits": "3 per person",
+      "restrictions": "unknown",
+      "details": "2 weeks without renewal.",
+      "quote": "To request to renew an item you may do so:\nby phone by calling the Main Library at 508-532-5570 or the McAuliffe Branch at 508-532-5636\nthrough your online account, or\nin person",
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Other\nType\nLength\nLimit\nRenewals",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Video Games\n2 weeks\n3 per person\n0",
+          "url": "https://framinghamlibrary.org/services/cards-borrowing",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.framinghamlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://framinghamlibrary.org/services/museum-passes",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://framinghamlibrary.org/services/cards-borrowing",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://framinghamlibrary.org/collections/library-of-things",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://framinghamlibrary.org/collections/digital-collections",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://framinghamlibrary.org/services/technology-resources",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://framinghamlibrary.org/services/makerspace",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://framinghamlibrary.org/collections/seed-library",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}

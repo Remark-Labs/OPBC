@@ -2132,6 +2132,33 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-01 · Worker 5 · Batch 20
+
+- MA0108 uses the municipal library description. The combined printer, scanner and copier has a nominal cost with no amount specified. Omitted the linked policy documents.
+- MA0109 uses the Gosnold municipal library page for the Cuttyhunk listing. The Massachusetts directory gives the location but no site address. The municipal calendar entry does not establish a perk.
+- MA0095 omits the temporarily unavailable New England Aquarium and Boston Museum of Science passes. The out-of-state fee has no stated period. Retained the explicit property and employment exceptions.
+- MA0086 includes five linked Eastham LibGuides within eight pages. Applied the aquarium season and direct JFK Hyannis card discount separately. Omitted game titles where game instructions alone did not establish lending.
+- MA0107 lists the Digital Learning Lab without naming equipment in the readable text. Recorded lab reservations only. The eCard page names Hoopla without specifying formats, so it is under other.
+- MA0088 uses the explicit lending statement with each matching Borrow It entry. Separated Queset House equipment from take-home items. Omitted the upcoming Elgato and did not infer access rules from missing icons.
+- MA0096 uses the online resources introduction with named entries and keeps the in-building genealogy restriction. Omitted a database listing with credentials. The Library of Things has its own return rule.
+- MA0089 omitted the MFA promotion with conflicting age-seven pricing and excluded redemption information. The two beach locations require separate passes. Recorded the one-day parking benefit separately from the three-day loan period.
+- MA0090 publishes its registration form as a PDF. No file was opened or eligibility inferred. Retained just the borrowing sentence from the ebook section.
+- MA0114 uses the more specific 18+ policy for hotspots and technology kits. Omitted truncated fee amounts and online resource labels lacking service sentences.
+- MA0110 pairs the physical-card equipment and loan policy with individual Library of Things descriptions. Merged repeated item names. Omitted conflicting one- and three-week DVD terms and applied specific museum pass and equipment exceptions to fine-free borrowing.
+- MA0117 remains pending after HTTP 403 from the municipal library page. This does not establish an outage or a robots denial.
+- MA0111 applies the age and signature conditions to specialty items only. Used the attraction listing with the pass reservation rules. The application form alone does not confirm card eligibility.
+- MA0099 combines the online subscription statement with named resource entries and explicit access labels. Counted repeated subject and alphabetical listings once. Kept the stated overdue charges for returnable passes and Library of Things.
+- MA0115 leaves the advance booking interval out of the summary because the source equates eight weeks with 60 days. Applied the stronger annual Butterfly Place restriction.
+- MA0097 uses Fitchburg municipal library pages after two connection resets on the directory domain. No fee assumed for residents. Excluded standalone EBT benefits and heading-only provider links.
+- MA0116 checked the host provider’s robots rules before reading the redirected robots path, which returned 404. Digital service navigation alone does not confirm specific formats.
+- MA0100 uses the dedicated $5 daily museum pass late fee alongside the general late fee waiver. Wireless printing was expressly unavailable. Temporary card wording alone did not confirm online registration.
+- MA0120 pass list is dated August 2021. Retained quoted terms as published. Omitted the contact-only listing and did not infer Mango access from navigation.
+- MA0122 remains pending after the Hanover library page returned HTTP 403. No repeat visit to the denied page.
+- MA0121 identifies Boston eCard benefits separately from local eligibility. Excluded generic entertainment websites and a donation link.
+- MA0101 used the current Franklin municipal library page. The JFK discount requires showing a Massachusetts card, while free public attractions without a card requirement were excluded.
+- MA0118 distinguishes the under-16 parent signature requirement for applications from possible co-signing at pickup for online applicants under 18. Museum links alone did not establish a pass benefit.
+- MA0123 pairs each named Hanson item with its lending policy and fee row. Repeated puzzle and kit listings count once. Excluded the in-library Chromebook from take-home items. Retained the published Hoopla loan period and dated Kanopy limit as stated.
+
 ## 2027-01-01 · Worker 5 · Batch 19
 
 - MA0056 uses the pass page for same-day access and advance booking. Counted repeated equipment only once, including the two descriptions of an external optical drive.
