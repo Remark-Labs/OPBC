@@ -1,5 +1,20 @@
 # Decisions
 
+## 2027-01-01 · Independent evidence after shard 3 corrections
+
+- Matched 31 systems to the saved Missouri Libraries 2Go member list,
+  two to the St. Louis County consortium's OverDrive directory and two
+  to the Colorado Libraries Collaborate public library roster. The
+  [shard notes](workers/3.md) confirm Keller in Dexter, Carnegie in
+  Shelbina and Bud Werner in East Routt. Oregon Public Library is
+  distinct from Oregon County Library District. No match credited there.
+- Retain the independent West Plains city review. Keep 28 local robots
+  exclusions open. Keep the six new outages provisional despite verified
+  digital access. Camden reported no route to host. Albany, Christian,
+  Douglas, St. Clair and Texas County reported connection timeouts.
+  Both attempts at each happened January 1 and count as one initial day.
+  Use two later dates. No sites were revisited for this work.
+
 ## 2027-01-01 · State sources under the shared robots defaults
 
 - The narrower check of archived worker sources used OPBC, OPBCResearch
