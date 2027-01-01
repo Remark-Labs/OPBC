@@ -1,7 +1,7 @@
 """Compute the coordinator's checkpoint report from the current checkout, offline."""
 import argparse
 from collections import Counter
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 
 if __package__:
     from .validate import ROOT, STATUSES, check_review, load, validate
@@ -27,10 +27,11 @@ def counts(root):
         status = record["status"]
         seen[shard] += 1
         statuses[status] += 1
-        if record["pages_read"]:
+        review = root / "data/reviews" / path.name
+        needs_reread = status == "nothing_found" and review.exists()
+        if record["pages_read"] and not needs_reread:
             read[shard] += 1
-        if status not in ("done", "nothing_found"):
-            review = root / "data/reviews" / path.name
+        if status not in ("done", "nothing_found") or needs_reread:
             if not review.exists() or not check_review(load(review), status):
                 pending.append((key, status))
         perks += len(record["perks"])
@@ -40,21 +41,41 @@ def counts(root):
     return total, seen, read, statuses, perks, known, all_unknown, pending
 
 
+def follow_up(root, key, status):
+    label = f"- {key} — `{status}`"
+    path = root / f"data/reviews/{key}.json"
+    if not path.exists():
+        return label + (" — initial failure details needed" if status == "site_unreachable" else "")
+    review = load(path)
+    link = f"[review](../data/reviews/{key}.json)"
+    if status == "nothing_found":
+        return f"{label} — substantive read pending ({link})"
+    attempts = review["retries"]
+    last = attempts[-1] if attempts else review
+    due = date.fromisoformat(last["date_read"]) + timedelta(days=1)
+    return f"{label} — {len(attempts)}/2 retry days, next eligible {due} UTC ({link})"
+
+
 def render(root, day):
     total, seen, read, statuses, perks, known, unknown, pending = counts(root)
     size, records, visited = total.total(), seen.total(), read.total()
     missing = size - records
     reviewed = records - len(pending)
-    final = records - sum(status == "site_unreachable" for _, status in pending)
+    outages = [key for key, status in pending if status == "site_unreachable"]
+    final = records - len(outages)
+    attempts_due = 0
+    for key in outages:
+        path = root / f"data/reviews/{key}.json"
+        attempts_due += 2 - len(load(path)["retries"]) if path.exists() else 2
     state_records = [load(path) for path in (root / "perks/_state").glob("*.json")]
     complete = sum("pending" not in r["coverage"].values() for r in state_records)
     benefits = sum(len(r["perks"]) for r in state_records)
     topics = sum(v != "pending" for r in state_records for v in r["coverage"].values())
     rows = [
         ("1. Final library statuses", f"{final:,}", f"{size-final:,}",
-         f"{missing:,} missing files and {records-final:,} provisional outages."),
+         f"Missing files: {missing:,}. Provisional outages: {len(outages):,}."),
         ("2. Site coverage", f"{reviewed:,}", f"{size-reviewed:,}",
-         f"{missing:,} missing and {len(pending):,} access or site-discovery reviews open."),
+         f"{missing:,} missing and {len(pending):,} access reviews open. Outstanding retry days: {attempts_due}."),
         ("3. Perk evidence", f"{perks+benefits:,} perks checked", f"{missing:,} systems and {204-topics} state topics to review",
          "Final perk count unknown until collection ends. See evidence checks below."),
         ("4. Card fields", f"{records:,} systems", f"{missing:,} systems",
@@ -85,11 +106,12 @@ def render(root, day):
         "The offline validator runs before counting. It checks source URLs, dates and perk quotes",
         "against saved text with whitespace normalized. A text match cannot establish that a claim",
         "is true. [Independent audits](ACCURACY.md) test meaning and missed benefits separately.",
-        "A read requires a recorded content page. A missing website, blocked visit or outage",
+        "A read requires a content page. Flagged title-only or navigation-only visits stay unread.",
+        "A missing website, blocked visit or outage",
         "requires individual site review. Outages also remain provisional for condition 1 until",
         "two later, distinct UTC retry days are documented.", "",
         "## Coordinator follow-up", "",
-        *([f"- {key} — `{status}`" for key, status in pending] or ["No access exceptions recorded yet."]),
+        *([follow_up(root, key, status) for key, status in pending] or ["No access exceptions recorded yet."]),
         "",
     ]
     summary = f"""**Data as of {day} UTC** · {size:,} systems listed · {records:,} records · {visited:,} libraries read · {perks:,} local perks documented.
@@ -98,7 +120,7 @@ State and DC research covers {topics} of 204 topics with {benefits} documented b
 
 Precision and recall are **not yet measured**. See the [audit plan](docs/ACCURACY.md)
 and [checkpoint counts](docs/PROGRESS.md). Missing records are pending. A record
-counts as read when it lists at least one content page. Access failures are
+counts as read when it lists a content page without an open reread flag. Access failures are
 tracked separately from successful reviews."""
     return "\n".join(lines), summary
 

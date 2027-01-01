@@ -122,7 +122,7 @@ def check_state(record, directory):
 
 def check_review(review, status):
     fields(review, {"status", "url", "date_read", "details", "retries"})
-    require(review["status"] == status and status in {"site_unreachable", "no_website"},
+    require(review["status"] == status and status in {"site_unreachable", "no_website", "nothing_found"},
             "review must match a site exception")
     _, initial = page_key(review)
     text(review["details"], "initial evidence")
