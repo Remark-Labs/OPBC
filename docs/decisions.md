@@ -967,6 +967,16 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-01 · Worker 5 · Batch 10
+
+- IN0065 Bourbon names a catalog of books and movies but does not state lending terms or another supported service. Excluded scheduled events and did not download the policy attachment.
+- IN0073 Allen County repeats merchant listings for different layouts. Used a single 2026–27 program sentence with each distinct merchant offer as supporting evidence. The retailer’s published promotional code is part of the public discount terms, not a login credential. Subscription and PLAC fee amounts were dated 2026.
+- IN0080 Huntington’s hctpl.info directory alias failed two certificate checks before content access. The current official domain www.huntingtonpub.lib.in.us matched the address and phone and served its own robots file and pages. Recorded the working site.
+- IN0094 York Township redirected its robots request to a path disallowed by the hosting provider’s cached rules. Stopped before reading the destination or library website.
+- IN0095 Earl Park lists free scanner use and a separate per-page scan price with no explanation. Omitted scanning and left the contradictory DVD age threshold unresolved. Kept the separate wireless printing sentence and copy rates.
+- IN0086 Kendallville’s rooms 1–4 have contradictory wording about free use. Kept only the explicit for-profit charge for these rooms.
+- IN0088 Steuben County lists a nonresident price for 2026 only. Left the current fee unknown. Its media sentence names no platform, so used descriptive names.
+
 ## 2027-01-01 · Worker 5 · Batch 9
 
 - IN0045 names its Library of Things without a lending statement and shows curbside service only as a footer label. Omitted both. Kept the imperative borrowing sentences for Hoopla and OverDrive as printed without terminal punctuation.
