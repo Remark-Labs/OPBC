@@ -1,0 +1,105 @@
+{
+  "coverage": {
+    "databases": "documented",
+    "park_passes": "documented",
+    "shared_ebooks": "documented",
+    "reciprocal_cards": "documented"
+  },
+  "perks": [
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "researchIT CT",
+      "scope": "Statewide in Connecticut",
+      "details": "Access licensed databases through the statewide research service.",
+      "limits": "unknown",
+      "restrictions": "Available to Connecticut citizens.",
+      "quote": "Through researchIT CT, a core level of information resources including secured access to licensed databases is available to every citizen in Connecticut.",
+      "url": "https://libguides.ctstatelibrary.org/dld/researchIT_CT/about-researchIT_CT/for-users",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "other",
+      "name": "borrowIT CT",
+      "scope": "Participating Connecticut public libraries",
+      "details": "Use a home library card to borrow from other participating libraries.",
+      "limits": "unknown",
+      "restrictions": "Connecticut residents with a valid home library card.",
+      "quote": "\"borrowIT CT\" (formerly known as Connecticard) is a cooperative program among public libraries in Connecticut that allows a resident of any town in the state who holds a valid borrower card issued by their home library to use that card to borrow materials from any of the 190 public libraries participating in the program.",
+      "url": "https://libguides.ctstatelibrary.org/dld/borrowit",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "eGO CT",
+      "scope": "Participating Connecticut public libraries",
+      "details": "Statewide e-book platform from the Connecticut State Library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "eGO is the Connecticut State Library’s statewide library eBook platform, currently being rolled out to academic, public libraries, and now K12s.",
+      "url": "https://egoct.org/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "park_passes",
+      "type": "park_passes",
+      "name": "CT State Parks Centers and Historical Buildings Day Pass",
+      "scope": "Connecticut state park pass offered through Essex and Ledyard public libraries",
+      "details": "Free admission to the centers and historical buildings at Dinosaur, Gillette Castle and Fort Trumbull state parks.",
+      "limits": "Two adults and four children aged 12 or younger.",
+      "restrictions": "unknown",
+      "quote": "Free admission for 2 adults and 4 children, 12 years and under, to the centers and historical buildings at Dinosaur State Park and Visitor Center in Rocky Hill, Gillette Castle State Park in East Haddam and Fort Trumball State Park and Visitor Center in New London.",
+      "url": "https://www.youressexlibrary.org/about/museum-passes/",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://libguides.ctstatelibrary.org/dld/researchIT_CT/about-researchIT_CT/for-users",
+      "date_read": "2027-01-01",
+      "snapshot": "ct-db.txt.gz"
+    },
+    {
+      "url": "https://libguides.ctstatelibrary.org/dld/borrowit",
+      "date_read": "2027-01-01",
+      "snapshot": "ct-card.txt.gz"
+    },
+    {
+      "url": "https://egoct.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "ct-ego.txt.gz"
+    },
+    {
+      "url": "https://portal.ct.gov/NCLI/Parks/No-Child-Left-Inside-Library-Pass",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://portal.ct.gov/deep/state-parks/special-passes---ct-state-parks-and-forests",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://libguides.ctstatelibrary.org/dld/researchIT_CT/about-researchIT_CT/helpebooks",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://sheltonlibrarysystem.org/services/museum-passes/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.youressexlibrary.org/about/museum-passes/",
+      "date_read": "2027-01-01",
+      "snapshot": "ct-essex.txt.gz"
+    },
+    {
+      "url": "https://ledyardlibrary.org/services/museums/",
+      "date_read": "2027-01-01",
+      "snapshot": "ct-ledge.txt.gz"
+    }
+  ]
+}

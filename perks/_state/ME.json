@@ -1,0 +1,95 @@
+{
+  "coverage": {
+    "databases": "documented",
+    "park_passes": "documented",
+    "shared_ebooks": "documented",
+    "reciprocal_cards": "documented"
+  },
+  "perks": [
+    {
+      "topic": "databases",
+      "type": "research_and_reference_databases",
+      "name": "Digital Maine Library",
+      "scope": "Statewide in Maine",
+      "details": "Online research resources at no charge.",
+      "limits": "unknown",
+      "restrictions": "Available to Maine residents.",
+      "quote": "Digital Maine Library (DML), a collection of online resources available at no cost to all Maine residents, promotes lifelong learning, enhances economic development, and improves the quality of life for Mainers of all ages.",
+      "url": "https://digitalmainelibrary.org/about/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "shared_ebooks",
+      "type": "ebooks_and_audiobooks",
+      "name": "Maine InfoNet Download Library",
+      "scope": "Maine InfoNet Download Library member libraries",
+      "details": "Borrow from a shared collection of e-books and audiobooks.",
+      "limits": "Up to three books at a time for 21 days.",
+      "restrictions": "unknown",
+      "quote": "The collection is shared between over 200 libraries and consists of over 20,000 ebooks and audiobooks.\nUsers of the system can check out up to 3 books at a time with a loan period of 21 days.",
+      "url": "https://www.maineinfonet.org/download/about/",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "other",
+      "name": "Maine Reciprocal Borrowing Program",
+      "scope": "Participating Maine libraries",
+      "details": "Borrow materials in person from other participating libraries.",
+      "limits": "unknown",
+      "restrictions": "Valid card from a participating library.",
+      "quote": "The Maine Reciprocal Borrowing Program allows anyone with a valid library card from one of 38 participating libraries to visit any of the other participating libraries and check out materials in person.",
+      "url": "https://www.jesuplibrary.org/reciprocal-borrowing",
+      "date_read": "2027-01-01"
+    },
+    {
+      "topic": "park_passes",
+      "type": "park_passes",
+      "name": "Maine State Park Pass",
+      "scope": "Maine state park pass offered through Bowdoinham Public Library and Thomas Memorial Library",
+      "details": "Free vehicle day use at most Maine state parks and historic sites.",
+      "limits": "One vehicle with a capacity of up to 17 passengers. Some sites excluded.",
+      "restrictions": "unknown",
+      "quote": "This pass allows all the occupants of up to a 17-passenger vehicle to free day-use at most of Maine’s State Parks and historic sites.",
+      "url": "https://bowdoinhamlibrary.org/museum-and-park-passes/",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://digitalmainelibrary.org/about/",
+      "date_read": "2027-01-01",
+      "snapshot": "me-dml.txt.gz"
+    },
+    {
+      "url": "https://www.maineinfonet.org/download/about/",
+      "date_read": "2027-01-01",
+      "snapshot": "me-ebooks.txt.gz"
+    },
+    {
+      "url": "https://www.jesuplibrary.org/reciprocal-borrowing",
+      "date_read": "2027-01-01",
+      "snapshot": "me-jesup.txt.gz"
+    },
+    {
+      "url": "https://lplonline.org/services/services-maine-reciprocal-borrowing-program/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.maineinfonet.org/download/download-library-migration-to-overdrive-libby-faq/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://bowdoinhamlibrary.org/museum-and-park-passes/",
+      "date_read": "2027-01-01",
+      "snapshot": "me-bow.txt.gz"
+    },
+    {
+      "url": "https://www.thomasmemoriallibrary.org/museum-passes/",
+      "date_read": "2027-01-01",
+      "snapshot": "me-park.txt.gz"
+    }
+  ]
+}
