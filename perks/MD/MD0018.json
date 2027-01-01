@@ -1,0 +1,662 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free five-year cards for Maryland residents and people working in the county.",
+      "quote": "Everyone! Queen Anne’s County Library cards are free for Maryland residents and those who work in the County. The card is valid for five years. Cardholders of other Maryland public libraries may choose to have that card registered in our automated system as long as it has a compatible barcode. Maryland nonresidents are charged $30.00 per year for a Queen Anne’s County library card.",
+      "url": "https://www.qaclibrary.org/get-a-libary-card",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": {
+      "details": "$30 annually for Maryland nonresidents. Those working in the county qualify for free cards.",
+      "quote": "Everyone! Queen Anne’s County Library cards are free for Maryland residents and those who work in the County. The card is valid for five years. Cardholders of other Maryland public libraries may choose to have that card registered in our automated system as long as it has a compatible barcode. Maryland nonresidents are charged $30.00 per year for a Queen Anne’s County library card.",
+      "url": "https://www.qaclibrary.org/get-a-libary-card",
+      "date_read": "2027-01-01"
+    },
+    "non_resident_fee": {
+      "details": "$30 annually for Maryland nonresidents. Those working in the county qualify for free cards.",
+      "quote": "Everyone! Queen Anne’s County Library cards are free for Maryland residents and those who work in the County. The card is valid for five years. Cardholders of other Maryland public libraries may choose to have that card registered in our automated system as long as it has a compatible barcode. Maryland nonresidents are charged $30.00 per year for a Queen Anne’s County library card.",
+      "url": "https://www.qaclibrary.org/get-a-libary-card",
+      "date_read": "2027-01-01"
+    },
+    "statewide": {
+      "details": "Free five-year cards for Maryland residents and people working in the county.",
+      "quote": "Everyone! Queen Anne’s County Library cards are free for Maryland residents and those who work in the County. The card is valid for five years. Cardholders of other Maryland public libraries may choose to have that card registered in our automated system as long as it has a compatible barcode. Maryland nonresidents are charged $30.00 per year for a Queen Anne’s County library card.",
+      "url": "https://www.qaclibrary.org/get-a-libary-card",
+      "date_read": "2027-01-01"
+    },
+    "reciprocal": {
+      "details": "Register another Maryland public library card with a compatible barcode.",
+      "quote": "Everyone! Queen Anne’s County Library cards are free for Maryland residents and those who work in the County. The card is valid for five years. Cardholders of other Maryland public libraries may choose to have that card registered in our automated system as long as it has a compatible barcode. Maryland nonresidents are charged $30.00 per year for a Queen Anne’s County library card.",
+      "url": "https://www.qaclibrary.org/get-a-libary-card",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": {
+      "details": "30-day temporary number for holds and databases including Libby. Bring proof of residence for a permanent card, computer use or checkouts.",
+      "quote": "Online Card Registration\nCan’t wait for library hours to get your card? Click HERE to create a temporary card number. This number will allow you to place holds on items and use our databases (including Overdrive/Libby). It will expire in 30 days. Visit any library location with proof of residence to receive a permanent card, use a computer, or check out items.",
+      "url": "https://www.qaclibrary.org/get-a-libary-card",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Queen Anne’s County Library app",
+      "details": "Use self-checkout and access materials with a card and PIN.",
+      "quote": "The Library in your pocket! Download the Queen Anne’s County Library app and login with your Library card and PIN to access materials, reserve meeting rooms, listen to audiobooks, use self-checkout, view upcoming events, and more!",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/digital-library",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting rooms",
+      "details": "Reserve through the library app with a card and PIN.",
+      "quote": "The Library in your pocket! Download the Queen Anne’s County Library app and login with your Library card and PIN to access materials, reserve meeting rooms, listen to audiobooks, use self-checkout, view upcoming events, and more!",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/digital-library",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Borrow e-books and audiobooks.",
+      "quote": "Libby, Overdrive’s new app, has some great features to make borrowing, using, and returning electronic and audio books from Overdrive even easier. Libby is available for both iOS (Apple) and Android (Google Play). Learn more at OverDrive’s Libby website.",
+      "limits": "Ten titles total including up to three Lucky Day titles.",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/digital-library",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "QACL is introducing a new Lucky Day collection to help patrons access high-demand titles faster — no waiting required!\nLucky Day titles are audiobooks that are available on a first-come, first-served basis with no waitlists and no renewals. Lucky Day items check out for 14 days, compared to the standard 21-day lending period.\nPatrons may borrow up to 10 titles total, including a maximum of 3 Lucky Day titles at one time.",
+          "url": "https://www.qaclibrary.org/digital-library",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Lucky Day",
+      "details": "Get audiobooks first come, first served without waitlists.",
+      "quote": "QACL is introducing a new Lucky Day collection to help patrons access high-demand titles faster — no waiting required!\nLucky Day titles are audiobooks that are available on a first-come, first-served basis with no waitlists and no renewals. Lucky Day items check out for 14 days, compared to the standard 21-day lending period.\nPatrons may borrow up to 10 titles total, including a maximum of 3 Lucky Day titles at one time.",
+      "limits": "Three at once within the ten-title limit, for 14 days instead of 21.",
+      "restrictions": "No renewals.",
+      "url": "https://www.qaclibrary.org/digital-library",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "details": "Stream curated PLUS Packs of films, documentaries and children’s content with a card.",
+      "quote": "With Kanopy PLUS Packs, you can enjoy unlimited streaming access to curated collections of films, documentaries, kids’ content, and more — all with your QACL library card.",
+      "limits": "Unlimited streaming.",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/digital-library",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Blackstone Adult Core Collection",
+      "details": "Over 7,000 audiobook titles without holds or waiting lists.",
+      "quote": "We’re excited to add the Blackstone Adult Core Collection to our digital library offerings! This collection includes more than 7,000 audiobook titles available in an unlimited-use format — meaning no holds, no waiting lists, and no checkout caps for patrons.",
+      "limits": "Unlimited checkouts.",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/digital-library",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Chilton Library",
+      "details": "Round-the-clock vehicle maintenance and repair information.",
+      "quote": "Chilton Library\nAccess trustworthy, 24/7 automotive repair and maintenance manuals and guidance on more than 18,000 vehicles from the 1940s to the current year. The database is continually updated to provide users with the detailed information needed to tackle preventative vehicle maintenance and repairs.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Udemy",
+      "details": "Nearly 20,000 video courses in business, technology and personal development.",
+      "quote": "Udemy is an online learning platform that provides nearly 20,000 online video-based learning courses in areas such as business, technology, software, and personal development.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Little Pim",
+      "details": "Language immersion for children ages 0–6.",
+      "quote": "Designed for ages 0-6, Little Pim uses an entertainment immersion method to introduce new languages, tapping into a child’s natural love of play. Courses are available through Mango Languages website.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "OverDrive",
+      "details": "Download digital magazines.",
+      "quote": "Overdrive\nDownload eBooks, audiobooks, and magazines to a computer or mobile device. Instructions on how to download and use OverDrive on your device.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Peterson’s Test and Career Prep",
+      "details": "Prepare for tests and careers.",
+      "quote": "Gale Presents: Peterson’s Test and Career Prep‍ ‍\nThis website helps people of all ages to prepare for both college and careers. Discover comprehensive test prep and career solutions from Peterson's, a world-leading educational provider.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "other",
+      "name": "Beanstack",
+      "details": "Participate in online reading challenges.",
+      "quote": "Beanstack‍ ‍\nParticipate in online reading challenges and earn virtual badges all while receiving tailored reading recommendations sent directly to your inbox.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "National Geographic Kids",
+      "details": "Access full-text magazines.",
+      "quote": "National Geographic Kids‍ ‍\nFind full-text magazines and books, as well as videos and images. With just a few clicks students can explore science, animals, technology, cultures, and history.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "National Geographic Kids",
+      "details": "Read full-text digital books.",
+      "quote": "National Geographic Kids‍ ‍\nFind full-text magazines and books, as well as videos and images. With just a few clicks students can explore science, animals, technology, cultures, and history.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "National Geographic Kids",
+      "details": "Access videos.",
+      "quote": "National Geographic Kids‍ ‍\nFind full-text magazines and books, as well as videos and images. With just a few clicks students can explore science, animals, technology, cultures, and history.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "details": "Search genealogy records, photographs and books.",
+      "quote": "Ancestry.com Library Edition‍ ‍\nLocate genealogical and historical records from around the world, including census and vital records, immigration and passport records, plus books, photos, and more. This resource is only available within the library.",
+      "limits": "unknown",
+      "restrictions": "In-library use only.",
+      "url": "https://www.qaclibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Digital Maryland",
+      "details": "Explore Maryland’s digital history collection.",
+      "quote": "Digital Maryland is a collaborative, state-wide digitization headquarted at the Enoch Pratt Free Library State Library Resource Center in Baltimore. It’s mission is to facilitate the digitization and digital exhibition of historic and cultural documents, images, audio, and video held by Maryland institutions.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MedlinePlus",
+      "details": "Find health information from the National Institutes of Health.",
+      "quote": "Medline Plus‍ ‍\nMedlinePlus is the National Institutes of Health’s Web site for patients and their families and friends. Produced by the National Library of Medicine, the world’s largest medical library, it brings you information about diseases, conditions, and wellness issues in language you can understand.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse",
+      "details": "Test prep, homework help and multilingual tutoring.",
+      "quote": "BrainFuse is a database for test preparation, tutoring, and homework help; available 24 hours a day, seven days a week. Multi-language tutors available.",
+      "limits": "24 hours a day, seven days a week.",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Academic OneFile",
+      "details": "Search scholarly publications.",
+      "quote": "Gale Academic OneFile Select‍ ‍\nFull-text, abstracts, and indexes are integrated with core titles in every major academic concentration, from art and literature to economics and the sciences as well as new vocational/technical titles used by community college students.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Maryland Judiciary Case Search",
+      "details": "Look up court records.",
+      "quote": "Maryland Judiciary Case Search‍ ‍\nThis website provides public access to the case records of the Maryland Judiciary.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Legal Forms",
+      "details": "Research Maryland legal procedures and forms.",
+      "quote": "Gale Legal Forms - Maryland\nFind help understanding common legal procedures and access to thousands of customizable legal documents. Using the templated forms, users can create accurate, reliable legal documents specific to their state without stress or uncertainty.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Record-Observer",
+      "details": "Search digital newspaper archives from 1933–2019.",
+      "quote": "We now have digital archives for the Record-Observer (1933-2019) and Bay Times (1965-2019). Easy to read and searchable, this new service is essential for any local history researcher or genealogist.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Bay Times",
+      "details": "Search digital newspaper archives from 1965–2019.",
+      "quote": "We now have digital archives for the Record-Observer (1933-2019) and Bay Times (1965-2019). Easy to read and searchable, this new service is essential for any local history researcher or genealogist.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "NewsBank",
+      "details": "Search full-text local newspaper archives.",
+      "quote": "NewsBank Local Newspapers of Delmarva‍ ‍\nSearch full-text and archived articles from local newspapers including Bay Times (8/2/06-Current), The Capital (1/1/02-Current), Dorchester Star (6/30/06-Current), Kent County News (11/30/06-Current), Record Observer (8/4/06-Current) , Star Democrat (11/16/05-Current),Sunday Star (11/13/05-Current), and the Times Record (8/2/06-Current).",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Driving-Tests.org",
+      "details": "Free practice tests and manuals for Maryland car, motorcycle and commercial licenses.",
+      "quote": "Driving-Tests.org‍ ‍\nThis site provides free online practice tests and manuals for Maryland drivers seeking to earn a car, motorcycle, and/or CDL license.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "details": "Discover books, authors and series.",
+      "quote": "NoveList Plus\nDiscover new books, authors, or series from a trusted source of experts. This database features read-alike recommendations, reviews, articles, lists, lexile ratings, and discussion guides for book clubs.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/databases",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Accessible computers",
+      "details": "Wheelchair-accessible computer at each branch. All public computers include Narrator and Magnifier.",
+      "quote": "One computer in each branch is wheelchair accessible. All public computers are equipped with Windows Narrator screen reader software, and Windows Magnifier text-enlarging software.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/accessibility",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Large print",
+      "details": "Place catalog holds on large print materials at all locations.",
+      "quote": "Large Print materials are available at all library locations. Browse and place holds on Large Print materials from our online catalog.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/accessibility",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "ADA Accessible Workstations",
+      "details": "MAGiC, JAWS, a 27-inch monitor and large type keyboard at Centreville and Kent Island.",
+      "quote": "ADA Accessible Workstations are available at Centreville and Kent Island branches. These workstations include:\nComputers with:\nMAGiC text enlarging and screen reader software for those with low or deteriorating vision\nJAWS screen reader software for the blind\n27\" monitor\nLarge type keyboard",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/accessibility",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Sign-language interpreters",
+      "details": "Request interpretation for library-sponsored programs.",
+      "quote": "Sign-language interpreters are available with advance notice for library-sponsored programs. For more information or to schedule an interpreter,complete this request formno later than one week prior to the event date.",
+      "limits": "unknown",
+      "restrictions": "At least one week in advance.",
+      "url": "https://www.qaclibrary.org/accessibility",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Library By Mail",
+      "details": "Free mailed loans with prepaid returns.",
+      "quote": "Library By Mailis a personalized library service for county residents of all ages who are homebound, either permanently or temporarily, due to illness, disability or injury. Delivers a full range of library services via the mail, free of charge. Library materials are sent via US Mail in a pouch that includes pre-paid postage to return the items to the Library.",
+      "limits": "unknown",
+      "restrictions": "Homebound county residents of any age with temporary or permanent illness, disability or injury.",
+      "url": "https://www.qaclibrary.org/accessibility",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Youth borrowing",
+      "details": "Juvenile cards allow books and audio. Ages 13–18 can get young adult cards with parent permission for movies and video games.",
+      "quote": "Children ages 0 to 18 will be issued a juvenile card which allows the check out of books and audio materials.\nParents of children ages 13 to 18 can sign permission for their child to have a young adult card. In addition to books and audio materials, this card allows for the check out of DVDs, Blu-Ray discs, videogames, and more.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/get-a-libary-card",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Teacher and homeschool cards",
+      "details": "Teachers and homeschooling parents can borrow up to 99 items.",
+      "quote": "Teachers and parents who home school may apply for a teacher or homeschool card which allows up to 99 items to be checked out (some item restrictions apply).",
+      "limits": "unknown",
+      "restrictions": "Some item restrictions apply.",
+      "url": "https://www.qaclibrary.org/get-a-libary-card",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Thermal imaging cameras",
+      "details": "Locate heat loss and other temperature differences.",
+      "quote": "Thermal imaging cameras detect temperature differences, helping you identify hot and cold spots that may reveal poor insulation, air leaks, water leaks, or overheating electrical and mechanical systems. They can also help locate pests in hidden spaces and identify potential structural issues. . Thermal Imaging Cameras can be checked out for two weeks.",
+      "limits": "Two weeks.",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/libraryofthings",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Roku Streaming Stick",
+      "details": "Borrow a streaming stick with a selection of preloaded services.",
+      "quote": "Enjoy a variety of streaming entertainment with a Roku Streaming Stick. Each stick comes pre-loaded with a specific selection of streaming services, including Apple TV+ & Peacock, Hallmark+, Prime Video, Paramount+ & SHOWTIME, or PBS Passport & Acorn TV.\nA television with an available HDMI port and a home internet connection are required to use the Roku Streaming Stick. Roku Streaming Sticks can be checked out for a two-week period.",
+      "limits": "Two weeks.",
+      "restrictions": "HDMI television and home internet required.",
+      "url": "https://www.qaclibrary.org/libraryofthings",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Memory kits",
+      "details": "Activities for people with memory loss and caregivers.",
+      "quote": "These curated kits are designed to support people living with memory loss or dementia and the family members who care for them. They include comforting activities, sensory tools, and simple prompts like photos, questions, or short stories—gentle supports that can spark recognition, reduce anxiety, and encourage meaningful conversation and connection in everyday moments. Kits are available for a two-week checkout period.",
+      "limits": "Two weeks.",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/libraryofthings",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Birding kits",
+      "details": "Binoculars, local guide and logbook.",
+      "quote": "Explore the natural world around you with our new birding kits. Each kit includes a pair of binoculars, a local birding guide, and a logbook to share your finds with your community. Kits can be checked out for a 2-week period.",
+      "limits": "Two weeks.",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/libraryofthings",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Yard games",
+      "details": "Choose outdoor games including bocce and ring toss.",
+      "quote": "Enjoy a variety of yard games, available to checkout for a two-week period. Games available include: Bocce Ball, 3-in-1 Checkers, Flickin’ Chicken, Kan Jam, Ladder Golf, and Ring Toss.",
+      "limits": "Two weeks.",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/libraryofthings",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Spire Studio",
+      "details": "Borrow a digital recording device and edit recordings in the library studio.",
+      "quote": "Spire Studio\nThis digital recording device is designed to capture high-quality vocals and musical instruments using the free Spire Studio app. Musical instruments can be connected directly to the device for recording.\nFinished audio files may be imported into the Library’s Audio Recording Studio software for further editing, mixing, and production.\nThe checkout period for this item is two weeks.",
+      "limits": "Two weeks.",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/libraryofthings",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Toniebox kits and characters",
+      "details": "Borrow children’s audio players and individual characters.",
+      "quote": "Toniebox Kits & Tonie Characters\nTonieboxes are audio players designed for kids ages 3+. Play as. a speaker or with provided headphones. All Toniebox kits include a Toniebox, charging station, headphones, instructions, and 5-6 Tonies.\nIndividual Tonie characters are also available to use with our Tonie Boxes, or yours! Each character features early literacy stories and songs.\nTonieboxes and Tonie characters can be checked out for a two week period.",
+      "limits": "Two weeks.",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/libraryofthings",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Bike Repair Kit",
+      "details": "Borrow bicycle tools and a mini pump.",
+      "quote": "Make simple bike repairs using our Bike Repair Kit. This kit includes: a 16-in-1 bike multi tool, tube repair kit (glueless patches), 16mm spanner wrench, two tire levers, rank puller, all-iron bone wrench, mini bike pump, materials sheet and a Bicycle repair kit bag. Bike kits can be checked out for a two week period.",
+      "limits": "Two weeks.",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/libraryofthings",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "LED page magnifier",
+      "details": "Borrow an anti-glare lighted magnifier.",
+      "quote": "Make reading small print a little easier with a lighted Page Magnifier. These magnifiers are LED-lit and provide anti-glare magnification for books, electronic devices, and more. Magnifiers can be checked out for a two-week time period.",
+      "limits": "Two weeks.",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/libraryofthings",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Board games",
+      "details": "Choose family games to take home.",
+      "quote": "Expand your family game night selections with one of our Board Games. Titles include Apples To Apples, Bananagrams, Candy Land, Cards Against Humanity Family Edition, Checkers, Chess, Clue. Exploding Kittens, Fluxx, Hoot Owl Hoot, Jenga, Mancala, Slamwich, Sushi Go Party, Taco Cat Goat Cheese Pizza, Yeti In My Spaghetti, Zombie Dice, and Zombies. Board Games can be checked out for a two week period.",
+      "limits": "Two weeks.",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/libraryofthings",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Diagnostic code readers",
+      "details": "Check vehicle dashboard warnings.",
+      "quote": "Need help figuring out what that light on your car dashboard means? Borrow our diagnostic code reader and find out for sure! Code Readers can be checked out for a two week time period.",
+      "limits": "Two weeks.",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/libraryofthings",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Fishing poles",
+      "details": "Borrow fishing equipment.",
+      "quote": "Take a turn at a local fishing hole with one of our fishing poles. Fishing poles can be checked out for 2 weeks. A valid fishing license is still required to fish in public waters.",
+      "limits": "Two weeks.",
+      "restrictions": "Valid fishing license required for public waters.",
+      "url": "https://www.qaclibrary.org/libraryofthings",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Wi-Fi hotspots",
+      "details": "Connect Wi-Fi devices to the internet.",
+      "quote": "These devices allow instant internet access to your wi-fi enabled device. Hotspots can be checked out for a two week period.",
+      "limits": "Two weeks.",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/libraryofthings",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Irons",
+      "details": "Borrow an iron for projects.",
+      "quote": "Whether you are working on a craft project of your own, or following along with a Library tutorial video, irons can be very helpful in creating your masterpiece. Irons can be checked out for a two week time period.",
+      "limits": "Two weeks.",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/libraryofthings",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "LEGO kits",
+      "details": "Borrow mixed bricks.",
+      "quote": "Expand your current set or start something new with our mixed Lego kit for checkout. A two week checkout period is allowed for Legos.",
+      "limits": "Two weeks.",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/libraryofthings",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Portable Blu-ray and DVD players",
+      "details": "Borrow a portable disc player.",
+      "quote": "Need an easy way to watch all the great DVDs the Library has available to borrow? This Portable Blu-Ray or DVD Player is great for travel and is small enough for movie lovers of all ages to use. Players can be checked out for two weeks.",
+      "limits": "Two weeks.",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/libraryofthings",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "STEM kits",
+      "details": "Borrow kits with STEM activities.",
+      "quote": "Check out one of our STEM Kit bags and try your hand at one of the STEM actvities included. STEM kits can be checked out for a two week time period.",
+      "limits": "Two weeks.",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/libraryofthings",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Ukuleles",
+      "details": "Borrow a ukulele and access video tutorials.",
+      "quote": "‍ ‍Check out a Ukulele and a beginner’s booklet to learn this easy to play string instrument. Ukulele tutorial videos can also be found on the Queen Anne’s County Library YouTube page. Ukuleles can be checked out for a two week period.",
+      "limits": "Two weeks.",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/libraryofthings",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Vlogging Kits",
+      "details": "Borrow creator equipment for marketing and content production.",
+      "quote": "Our Creator Kits make it easy for small businesses, entrepreneurs, and content creators to elevate their marketing with professional equipment available to borrow for up to two weeks. Available kits include; Vlogging Kits, Podcasting Kits, Digital Photography Kits, Green Screen Kits, and Studio Light Box Kits.",
+      "limits": "Up to two weeks.",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/libraryofthings",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Podcasting Kits",
+      "details": "Borrow creator equipment for marketing and content production.",
+      "quote": "Our Creator Kits make it easy for small businesses, entrepreneurs, and content creators to elevate their marketing with professional equipment available to borrow for up to two weeks. Available kits include; Vlogging Kits, Podcasting Kits, Digital Photography Kits, Green Screen Kits, and Studio Light Box Kits.",
+      "limits": "Up to two weeks.",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/libraryofthings",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Digital Photography Kits",
+      "details": "Borrow creator equipment for marketing and content production.",
+      "quote": "Our Creator Kits make it easy for small businesses, entrepreneurs, and content creators to elevate their marketing with professional equipment available to borrow for up to two weeks. Available kits include; Vlogging Kits, Podcasting Kits, Digital Photography Kits, Green Screen Kits, and Studio Light Box Kits.",
+      "limits": "Up to two weeks.",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/libraryofthings",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Green Screen Kits",
+      "details": "Borrow creator equipment for marketing and content production.",
+      "quote": "Our Creator Kits make it easy for small businesses, entrepreneurs, and content creators to elevate their marketing with professional equipment available to borrow for up to two weeks. Available kits include; Vlogging Kits, Podcasting Kits, Digital Photography Kits, Green Screen Kits, and Studio Light Box Kits.",
+      "limits": "Up to two weeks.",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/libraryofthings",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Studio Light Box Kits",
+      "details": "Borrow creator equipment for marketing and content production.",
+      "quote": "Our Creator Kits make it easy for small businesses, entrepreneurs, and content creators to elevate their marketing with professional equipment available to borrow for up to two weeks. Available kits include; Vlogging Kits, Podcasting Kits, Digital Photography Kits, Green Screen Kits, and Studio Light Box Kits.",
+      "limits": "Up to two weeks.",
+      "restrictions": "unknown",
+      "url": "https://www.qaclibrary.org/libraryofthings",
+      "date_read": "2027-01-01"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.qaclibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.qaclibrary.org/services",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.qaclibrary.org/how-do-i-list",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.qaclibrary.org/digital-library",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.qaclibrary.org/databases",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.qaclibrary.org/accessibility",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.qaclibrary.org/get-a-libary-card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.qaclibrary.org/libraryofthings",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
