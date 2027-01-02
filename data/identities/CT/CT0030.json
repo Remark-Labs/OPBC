@@ -1,9 +1,19 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://cornwalllibrary.org/",
-    "https://cornwalllibrary.org/digital-resources-collections/",
-    "https://cornwalllibrary.org/printresources/"
+  "proofs": [
+    {
+      "url": "https://cornwalllibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-local-1.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://cornwalllibrary.org/",
+        "https://cornwalllibrary.org/digital-resources-collections/",
+        "https://cornwalllibrary.org/printresources/"
+      ],
+      "name": "The Cornwall Library",
+      "location": "Cornwall, Connecticut"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

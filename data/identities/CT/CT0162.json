@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.rockvillepubliclibrary.org/",
-    "https://www.rockvillepubliclibrary.org/books-more/museum-passes/",
-    "https://www.rockvillepubliclibrary.org/digital-content/databases/",
-    "https://www.rockvillepubliclibrary.org/digital-content/ebooks/",
-    "https://www.rockvillepubliclibrary.org/digital-content/hoopla/",
-    "https://www.rockvillepubliclibrary.org/library-of-things/",
-    "https://www.rockvillepubliclibrary.org/use-the-library/borrowing-information/",
-    "https://www.rockvillepubliclibrary.org/use-the-library/computers-wifi/"
+  "proofs": [
+    {
+      "url": "https://www.rockvillepubliclibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-local-1.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://www.rockvillepubliclibrary.org/",
+        "https://www.rockvillepubliclibrary.org/books-more/museum-passes/",
+        "https://www.rockvillepubliclibrary.org/library-of-things/",
+        "https://www.rockvillepubliclibrary.org/use-the-library/borrowing-information/",
+        "https://www.rockvillepubliclibrary.org/digital-content/ebooks/",
+        "https://www.rockvillepubliclibrary.org/digital-content/databases/",
+        "https://www.rockvillepubliclibrary.org/digital-content/hoopla/",
+        "https://www.rockvillepubliclibrary.org/use-the-library/computers-wifi/"
+      ],
+      "name": "Rockville Public Library",
+      "location": "Vernon, CT"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

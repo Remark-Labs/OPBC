@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://danburylibrary.org/",
-    "https://danburylibrary.org/community-resources/",
-    "https://danburylibrary.org/ebooks-downloads/",
-    "https://danburylibrary.org/loans-fees/",
-    "https://danburylibrary.org/museum-passes/"
+  "proofs": [
+    {
+      "url": "https://danburylibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-local-1.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://danburylibrary.org/",
+        "https://danburylibrary.org/museum-passes/",
+        "https://danburylibrary.org/ebooks-downloads/",
+        "https://danburylibrary.org/loans-fees/",
+        "https://danburylibrary.org/community-resources/"
+      ],
+      "name": "Danbury Library",
+      "location": "Danbury, CT"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
