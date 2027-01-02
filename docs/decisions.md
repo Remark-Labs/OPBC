@@ -86,6 +86,36 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Kentucky Libraries Unbound membership and terms
+
+Checked 25 flagged library records and the two Unbound entries in the
+Kentucky state record. Zero wrong-library assignments confirmed. Removed
+zero perks. Re-cited 50 local and two state perks. The [state guide](https://kdla.ky.gov/Library-Support/directors-toolkit/Pages/StatewideConsortiums.aspx)
+explicitly offers all three formats. The [provider list](https://kyunbound.overdrive.com/support/card)
+names each participating library. Removed generic card instructions and
+set the exact card requirement to unknown on all 52 entries. Kept the
+original snapshots and visits. No changes to the card fields.
+
+Twenty-four [state main office entries](https://kdla.ky.gov/Library-Support/Pages/Public-Library-Directory.aspx)
+match the survey county, city, state, street and ZIP. Anderson, Boone,
+Floyd and Franklin counties also matched survey phone numbers despite
+different official names. Franklin County uses Paul Sawyier Public Library.
+Boone’s provider row omits the directory’s “ - Main Library” suffix.
+
+For KY0093 the state directory lists Lee Avenue as the main office.
+The [public survey directory](https://librarycardcatalog.com/systems/ky/)
+identifies Pike County Public Library District at 119 College Street in
+Pikeville, matching the FY2024 administrative file. The [Kentucky Public
+Library Association](https://kpla.org/public-library-directory/) gives
+the same full district name and survey office phone. The provider lists
+that district by its full name. These establish system membership only.
+No claim about the current office location. The alternate pikelibrary.org
+robots request timed out. It earns no extra retry day.
+
+All 25 local reviews remain open, including 20 robots exclusions, two
+outages with one later retry each and three HTTP 403 responses. None of
+the partner checks count as local reads. No excluded site was requested.
+
 ## 2027-01-02 · South Dakota alternate membership names
 
 Rechecked the remaining 19 shared-source cases. Six now have verified

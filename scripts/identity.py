@@ -131,8 +131,15 @@ def partner_registry(root):
             require(rule["role"] == "directory" and rule["match"] == "survey_directory",
                     "directory must be identity-only")
             state = partners.get(rule["state_url"], {})
-            require(state.get("role") == "state_library" and state.get("state") == rule["state"]
+            require(state.get("role") in {"state_library", "association"} and state.get("state") == rule["state"]
                     and state.get("match") == "name", "directory needs a state name list")
+        if rule["role"] == "association":
+            require(rule["match"] == "name" and STATE_NAMES.get(rule["state"], "") in rule["heading"],
+                    "association must be a statewide name list")
+        if rule["match"] == "state_offices":
+            required.add("vendor_urls")
+            require(rule["role"] == "state_library" and rule["state"] in STATE_NAMES
+                    and STATE_NAMES[rule["state"]] in rule["heading"], "expected official state office list")
         if "table_section" in rule:
             required |= {"table_section", "vendor_urls"}
             text(rule["table_section"], "participation table section")
@@ -180,11 +187,12 @@ def partner_registry(root):
                     and prefix.endswith("="), "invalid official directory prefix")
             text(rule["entry_type"], "directory membership type")
         fields(rule, required | ({"membership_url"} if program else set()))
-        require(rule["role"] in {"state_library", "vendor", "parent", "directory"} and rule["state"] in STATE_NAMES,
+        require(rule["role"] in {"state_library", "vendor", "parent", "directory", "association"}
+                and rule["state"] in STATE_NAMES,
                 "expected partner role and jurisdiction")
         text(rule["heading"], "specific partner page heading")
         require(rule["match"] in {"name", "name_city", "joined_name_city", "program", "statewide", "state_members",
-                                  "survey_directory"},
+                                  "survey_directory", "state_offices"},
                 "unknown partner match")
         if program:
             member = partners.get(rule["membership_url"], {})
@@ -209,7 +217,7 @@ def member_tokens(name):
     return [w for w in words(name) if w not in ignored]
 
 
-def check_link(proof, lib, lines, rules, anchors, names):
+def check_link(proof, lib, lines, rules, anchors, names, aliases):
     url = proof["url"]
     rule = rules.get(url)
     require(rule and proof["role"] == rule["role"] and lib["state"] == rule["state"],
@@ -242,13 +250,14 @@ def check_link(proof, lib, lines, rules, anchors, names):
     from_directory = (prefix and anchors.get(target) == "state_library"
                       and target.startswith(prefix) and target[len(prefix):].isdecimal())
     directory = rules.get(target, {})
-    listed = (anchors.get(target) == "directory" and directory.get("match") == "survey_directory"
-              and (url == directory["state_url"] or url in directory["vendor_urls"])
-              and rule["match"] == "name")
-    # The table establishes geography only. Still require a complete unique
-    # member row on the approved provider page, including for program links.
-    from_table = (anchors.get(target) == "state_library" and "table_section" in directory
-                  and rule.get("membership_url", url) in directory["vendor_urls"]
+    survey = anchors.get(target) == "directory" and directory.get("match") == "survey_directory"
+    listed = survey and url == directory["state_url"] and rule["match"] == "name"
+    require(rule["role"] != "association" or listed, "association needs the survey directory")
+    # Geography alone never proves a benefit. Check the provider's unique
+    # name row here, even when a separate program page describes the offer.
+    state_list = (anchors.get(target) == "state_library" and
+                  ("table_section" in directory or directory.get("match") == "state_offices"))
+    from_table = ((state_list or survey) and rule.get("membership_url", url) in directory["vendor_urls"]
                   and member.get("match") == "name" and member.get("role") == "vendor")
     require(anchors.get(target) == "library" or from_directory or listed or from_table,
             "partner lacks a direct local identity or approved state directory entry")
@@ -261,6 +270,14 @@ def check_link(proof, lib, lines, rules, anchors, names):
         return
     if rule["match"] == "name":
         require(names.get(name_key(lib)) == 1, "ambiguous member name within this state")
+        alias = aliases.get(lib["id"], {})
+        if directory.get("match") == "state_offices" and alias.get("url") == target:
+            label = alias["name"].removesuffix(" - Main Library")
+            same_name = sum(words(a["name"].removesuffix(" - Main Library")) == words(label)
+                            for a in aliases.values() if a["url"] == target)
+            require(label in lines and name_key(dict(lib, name=label)) not in names and same_name == 1,
+                    "expected unique registered office name on provider list")
+            return
     if rule["match"] == "joined_name_city":
         # A flattened two-column table can have no whitespace at the cell boundary.
         row = (lib["name"] + lib["city"]).casefold()
@@ -320,13 +337,41 @@ def check_alias(proof, lib, raw, aliases):
             "alternate library name needs the matching survey address and ZIP")
 
 
+def check_office(proof, lib, raw, rule, office, aliases):
+    """One county main office under the state directory heading."""
+    require(office and proof["role"] == rule["role"] == "state_library" and rule["state"] == lib["state"]
+            and proof["sources"] == [proof["url"]], "unrelated office directory")
+    lines = [line.strip() for line in raw.splitlines() if line.strip()]
+    require(len(lines) == 5 and lines[0] == rule["heading"]
+            and words(lines[1]) == words(lib["county"] + " County, Main Office")
+            and lines[2] == proof["name"] and lines[4] == proof["location"],
+            "expected one county main office row")
+    alias = aliases.get(lib["id"], {})
+    if alias.get("url") == proof["url"]:
+        require(lines[2] == alias["name"] and all(alias[k] == office[k] for k in ("address", "zip")),
+                "unregistered office name")
+    else:
+        require(name_re(lib).fullmatch(plain(lines[2])), "office name differs from roster")
+    # A mailing box can follow the physical street, never replace it.
+    address = re.sub(r" (?:po|p o) box [a-z0-9]+$", "", street(lines[3]))
+    place = re.fullmatch(r"(.+) (\d{5})(?:-\d{4})?", lines[4])
+    require(address and address == street(office["address"]) and place and place[2] == office["zip"]
+            and location_re(lib).fullmatch(plain(place[1])), "office must match survey street, city, state and ZIP")
+
+
 def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, office):
     linked = "linked_to" in proof
     required = {"role", "url", "date_read", "snapshot", "sources"}
+    if rules.get(proof["url"], {}).get("match") == "state_offices":
+        require(not linked, "office directory needs a direct proof")
+    if proof["role"] == "association" or rules.get(proof["url"], {}).get("role") == "association":
+        require(linked and proof["role"] == "association" and "member_name" not in proof,
+                "association is only a corroborating list")
     if linked and "member_name" in proof:
         required.add("member_name")
     fields(proof, required | ({"linked_to"} if linked else {"name", "location"}))
-    require(proof["role"] in {"library", "parent", "state_library", "vendor", "directory"}, "invalid site role")
+    require(proof["role"] in {"library", "parent", "state_library", "vendor", "directory", "association"},
+            "invalid site role")
     key = page_key(proof)
     if host(proof["url"]).endswith(".overdrive.com"):
         require(proof["role"] == "vendor", "OverDrive is a vendor")
@@ -375,9 +420,12 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, offi
         return urls
     if linked:
         lines = [space(line) for line in raw.splitlines() if line.strip()]
-        check_link(proof, lib, lines, rules, anchors, names)
+        check_link(proof, lib, lines, rules, anchors, names, aliases)
         return urls
     rule = rules.get(proof["url"], {})
+    if rule.get("match") == "state_offices":
+        check_office(proof, lib, raw, rule, office, aliases)
+        return urls
     if "table_section" in rule:
         require(proof["role"] == rule["role"] == "state_library" and rule["state"] == lib["state"]
                 and urls == [proof["url"]], "state participation table only proves its own page")
@@ -459,13 +507,15 @@ def check_identity(lib, record, identity, folder, legacy=None, rules=None, names
     member_links = {(p["url"], p["linked_to"]) for p in identity["proofs"] if "linked_to" in p}
     for proof in identity["proofs"]:
         urls = check_proof(proof, lib, record, folder, rules, anchors, names or {}, aliases or {}, office)
-        if proof["role"] == "directory":
-            url = proof["url"]
-            rule = rules[url]
-            require((rule["state_url"], url) in member_links
-                    and any((vendor, url) in member_links for vendor in rule["vendor_urls"]),
-                    "missing corroborating state or vendor entry")
-            identity_only = {url, rule["state_url"]}
+        url = proof["url"]
+        rule = rules.get(url, {})
+        if proof["role"] == "directory" or rule.get("match") == "state_offices":
+            identity_only = {url}
+            if proof["role"] == "directory":
+                require((rule["state_url"], url) in member_links, "missing corroborating state entry")
+                identity_only.add(rule["state_url"])
+            require(any((vendor, url) in member_links for vendor in rule["vendor_urls"]),
+                    "missing corroborating vendor entry")
             claims = [v for v in record["card"].values() if isinstance(v, dict)]
             for perk in record["perks"]:
                 claims.extend([perk, *perk.get("additional_sources", [])])

@@ -1,8 +1,37 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://kyunbound.overdrive.com/support/card",
-    "https://kdla.ky.gov/Library-Support/directors-toolkit/Pages/StatewideConsortiums.aspx"
+  "proofs": [
+    {
+      "url": "https://kdla.ky.gov/Library-Support/Pages/Public-Library-Directory.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "id-ky-dir-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://kdla.ky.gov/Library-Support/Pages/Public-Library-Directory.aspx"
+      ],
+      "name": "Johnson County Public Library",
+      "location": "Paintsville, KY 41240-0788"
+    },
+    {
+      "url": "https://kyunbound.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-ky-members-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://kyunbound.overdrive.com/support/card"
+      ],
+      "linked_to": "https://kdla.ky.gov/Library-Support/Pages/Public-Library-Directory.aspx"
+    },
+    {
+      "url": "https://kdla.ky.gov/Library-Support/directors-toolkit/Pages/StatewideConsortiums.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "id-ky-digital-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://kdla.ky.gov/Library-Support/directors-toolkit/Pages/StatewideConsortiums.aspx"
+      ],
+      "linked_to": "https://kdla.ky.gov/Library-Support/Pages/Public-Library-Directory.aspx"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -270,6 +270,61 @@ class IdentityTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "different state program"):
             self.linked()
 
+    def test_main_office_needs_matching_address_and_provider(self):
+        vendor = "https://consortium.example/members"
+        program = "https://state.example/collection"
+        self.lib["county"] = "SANGAMON"
+        self.add_link(vendor, "name", "Illinois Consortium\nSpringfield Public Library")
+        self.add_link(program, "program", "Illinois Consortium", "state_library")
+        self.registry[program]["membership_url"] = vendor
+        self.registry[self.url] = dict(role="state_library", state="IL", match="state_offices",
+                                       heading="Illinois offices", vendor_urls=[vendor])
+        self.proof.update(role="state_library", location="Springfield, IL 62701-0001")
+        body = ("Illinois offices\nSangamon County, Main Office\nSpringfield Public Library\n"
+                "12 Main Street, P.O. Box 247\nSpringfield, IL 62701-0001")
+        self.record.update(card={}, perks=[dict(url=program)])
+        self.write(body)
+        self.assertTrue(self.linked())
+        for original, replacement in [("Sangamon", "Clark"), ("Main Office", "Branch"),
+                                      ("12 Main Street", "12 Main Avenue"), ("12 Main Street, ", ""),
+                                      ("Springfield Public", "Other Public")]:
+            self.write(body.replace(original, replacement))
+            with self.assertRaises(ValueError):
+                self.linked()
+        self.write(body)
+        self.record["perks"][0]["url"] = self.url
+        with self.assertRaisesRegex(ValueError, "cannot substantiate"):
+            self.linked()
+        self.record["perks"][0]["url"] = program
+        self.meta["proofs"].pop(1)
+        with self.assertRaisesRegex(ValueError, "missing corroborating vendor"):
+            self.linked()
+
+    def test_office_alias_must_be_the_same_member(self):
+        vendor = "https://consortium.example/list"
+        self.lib["county"] = "SANGAMON"
+        self.add_link(vendor, "name", "Illinois Consortium\nLincoln Library")
+        self.registry[self.url] = dict(role="state_library", state="IL", match="state_offices",
+                                       heading="Illinois offices", vendor_urls=[vendor])
+        self.proof.update(role="state_library", name="Lincoln Library - Main Library",
+                          location="Springfield, IL 62701")
+        self.write("Illinois offices\nSangamon County, Main Office\nLincoln Library - Main Library\n"
+                   "12 Main Street\nSpringfield, IL 62701")
+        self.record.update(card={}, perks=[dict(url=vendor)])
+        office = dict(address="12 MAIN STREET", zip="62701")
+        aliases = {self.lib["id"]: dict(name=self.proof["name"], url=self.url, **office)}
+        def check():
+            return check_identity(self.lib, self.record, self.meta, self.folder, rules=self.registry,
+                                  names=self.names, office=office, aliases=aliases)
+        self.assertTrue(check())
+        aliases["IL0100"] = aliases[self.lib["id"]]
+        with self.assertRaisesRegex(ValueError, "unique registered office"):
+            check()
+        del aliases["IL0100"]
+        (self.folder / "partner-name.txt.gz").write_bytes(gzip.compress(b"Illinois Consortium\nOther Library"))
+        with self.assertRaisesRegex(ValueError, "unique registered office"):
+            check()
+
     def test_survey_directory_cannot_replace_state_or_provider(self):
         state = "https://state.example/systems"
         vendor = "https://consortium.example/members"
@@ -288,6 +343,13 @@ class IdentityTests(unittest.TestCase):
         self.write(body)
         self.record.update(card={}, perks=[dict(url=vendor)])
         self.assertTrue(self.linked())
+        self.registry[state]["role"] = self.meta["proofs"][1]["role"] = "association"
+        self.assertTrue(self.linked())
+        self.record["perks"][0]["url"] = state
+        with self.assertRaisesRegex(ValueError, "cannot substantiate"):
+            self.linked()
+        self.record["perks"][0]["url"] = vendor
+        self.registry[state]["role"] = self.meta["proofs"][1]["role"] = "state_library"
         branch = body.replace("Central library", "Branch library")
         self.write(branch)
         self.assertTrue(self.linked())
