@@ -14,10 +14,18 @@
         "https://myerslibrary.org/long-range-plan/",
         "https://myerslibrary.org/policies/"
       ]
+    },
+    {
+      "url": "https://ccls.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-ny-ccls.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://ccls.overdrive.com/support/card"
+      ],
+      "linked_to": "https://myerslibrary.org/"
     }
   ],
-  "unresolved": [
-    "https://ccls.overdrive.com/support/card"
-  ],
+  "unresolved": [],
   "attempted": null
 }
