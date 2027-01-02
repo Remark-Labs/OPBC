@@ -1,0 +1,504 @@
+{
+  "coverage": {
+    "databases": "documented",
+    "park_passes": "not_found",
+    "shared_ebooks": "documented",
+    "reciprocal_cards": "documented"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fairfax County reciprocal borrowing",
+      "details": "Fairfax County and DC Public Library provide reciprocal privileges.",
+      "limits": "unknown",
+      "restrictions": "Citizens of the participating jurisdictions.",
+      "quote": "Fairfax County Public Library participates with the libraries of the District of Columbia; Montgomery and Prince George's Counties, Maryland; the Cities of Falls Church and Alexandria; and Arlington, Fauquier, Loudoun and Prince William Counties in Virginia, in providing reciprocal privileges for citizens of each jurisdiction.",
+      "url": "https://research.fairfaxcounty.gov/board-policy-manual/addendum-10",
+      "date_read": "2027-01-02",
+      "topic": "reciprocal_cards",
+      "scope": "District of Columbia and Fairfax County, Virginia.",
+      "additional_sources": [
+        {
+          "quote": "Reciprocal Jurisdictions\nReciprocal Jurisdictions\nDistrict of Columbia",
+          "url": "https://research.fairfaxcounty.gov/my-account/reciprocal-jurisdictions",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context",
+      "details": "Use Elementary to explore books, news and magazine articles, images and video with research tools.",
+      "limits": "unknown",
+      "restrictions": "For children, parents and educators.",
+      "quote": "Children, parents, and educators can access videos, magazines and news articles, images, and books in an age-appropriate resource with tools designed to develop research skills and explore interests inside and outside the classroom.\nExplore Gale in Context: Elementary",
+      "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/4267e54",
+      "date_read": "2027-01-02",
+      "topic": "databases",
+      "scope": "DC Public Library, District of Columbia."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Comics Plus",
+      "details": "Read digital comics, graphic novels and manga on any device.",
+      "limits": "Unlimited access.",
+      "restrictions": "Library card required.",
+      "quote": "Comics aren’t just fun—they support reading, visual literacy, and critical thinking for all ages. Keep the inspiration going with Comics Plus, our digital collection of unlimited‑access comics, graphic novels, and manga available on any device with your library card.",
+      "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/4267e54",
+      "date_read": "2027-01-02",
+      "topic": "shared_ebooks",
+      "scope": "DC Public Library, District of Columbia."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ProQuest eLibrary",
+      "details": "Use a general reference collection and research topics curated by editors.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "ProQuest eLibrary is a user-friendly general reference tool that provides content, context and pathways to beginning students as they research a topic. With ProQuest eLibrary's Research Topics, users can review the best content, curated by editors.",
+      "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/4267e54",
+      "date_read": "2027-01-02",
+      "topic": "databases",
+      "scope": "DC Public Library, District of Columbia."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Library",
+      "details": "Use practice tests and courses to prepare for academic and licensing exams.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Find practice tests and courses designed to help students and adult learners improve skills and pass academic and licensing tests.\nExplore Learning Express Library",
+      "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/4267e54",
+      "date_read": "2027-01-02",
+      "topic": "databases",
+      "scope": "DC Public Library, District of Columbia."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Business: Entrepreneurship",
+      "details": "Learn business planning, marketing and product launch strategies.",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "quote": "August is National Black Business Month, and there’s no better time to tap into the wealth of entrepreneurship and small business resources available at DC Public Library. Whether you’re refining an existing business or shaping a brand‑new idea, the library offers powerful tools to help you plan, research, and grow. With your library card, you can access Gale Business: Entrepreneurship to learn how to build a business plan, craft a marketing strategy, or launch a product. You can even find legal forms specifically created for the District of Columbia—saving time and helping you move forward with confidence.",
+      "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/4255875",
+      "date_read": "2027-01-02",
+      "topic": "databases",
+      "scope": "DC Public Library, District of Columbia."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "District of Columbia legal forms",
+      "details": "Find legal forms created specifically for the District.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "August is National Black Business Month, and there’s no better time to tap into the wealth of entrepreneurship and small business resources available at DC Public Library. Whether you’re refining an existing business or shaping a brand‑new idea, the library offers powerful tools to help you plan, research, and grow. With your library card, you can access Gale Business: Entrepreneurship to learn how to build a business plan, craft a marketing strategy, or launch a product. You can even find legal forms specifically created for the District of Columbia—saving time and helping you move forward with confidence.",
+      "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/4255875",
+      "date_read": "2027-01-02",
+      "topic": "databases",
+      "scope": "DC Public Library, District of Columbia."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business Source Complete",
+      "details": "Research business and market information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "For those diving deeper into business and market research, the library provides robust databases like Business Source Complete, Gale Business: Insights, and Mergent Archives for everything from industry trends to corporate histories. Tools like Reference Solutions and the Washington Business Journal offer insights into target markets, competitors, and business landscapes across the region. This August, empower your entrepreneurial journey with free, high-quality resources designed to support small businesses and celebrate the innovators driving our communities forward.",
+      "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/4255875",
+      "date_read": "2027-01-02",
+      "topic": "databases",
+      "scope": "DC Public Library, District of Columbia."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Business: Insights",
+      "details": "Research business and market information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "For those diving deeper into business and market research, the library provides robust databases like Business Source Complete, Gale Business: Insights, and Mergent Archives for everything from industry trends to corporate histories. Tools like Reference Solutions and the Washington Business Journal offer insights into target markets, competitors, and business landscapes across the region. This August, empower your entrepreneurial journey with free, high-quality resources designed to support small businesses and celebrate the innovators driving our communities forward.",
+      "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/4255875",
+      "date_read": "2027-01-02",
+      "topic": "databases",
+      "scope": "DC Public Library, District of Columbia."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Mergent Archives",
+      "details": "Research business and market information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "For those diving deeper into business and market research, the library provides robust databases like Business Source Complete, Gale Business: Insights, and Mergent Archives for everything from industry trends to corporate histories. Tools like Reference Solutions and the Washington Business Journal offer insights into target markets, competitors, and business landscapes across the region. This August, empower your entrepreneurial journey with free, high-quality resources designed to support small businesses and celebrate the innovators driving our communities forward.",
+      "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/4255875",
+      "date_read": "2027-01-02",
+      "topic": "databases",
+      "scope": "DC Public Library, District of Columbia."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Data Axle Reference Solutions",
+      "details": "Research target markets, competitors and regional business conditions.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "For those diving deeper into business and market research, the library provides robust databases like Business Source Complete, Gale Business: Insights, and Mergent Archives for everything from industry trends to corporate histories. Tools like Reference Solutions and the Washington Business Journal offer insights into target markets, competitors, and business landscapes across the region. This August, empower your entrepreneurial journey with free, high-quality resources designed to support small businesses and celebrate the innovators driving our communities forward.",
+      "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/4255875",
+      "date_read": "2027-01-02",
+      "topic": "databases",
+      "scope": "DC Public Library, District of Columbia."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Washington Business Journal",
+      "details": "Research target markets, competitors and regional business conditions.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "For those diving deeper into business and market research, the library provides robust databases like Business Source Complete, Gale Business: Insights, and Mergent Archives for everything from industry trends to corporate histories. Tools like Reference Solutions and the Washington Business Journal offer insights into target markets, competitors, and business landscapes across the region. This August, empower your entrepreneurial journey with free, high-quality resources designed to support small businesses and celebrate the innovators driving our communities forward.",
+      "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/4255875",
+      "date_read": "2027-01-02",
+      "topic": "databases",
+      "scope": "DC Public Library, District of Columbia."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "PressReader",
+      "details": "Read international newspapers and magazines, including puzzles.",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "quote": "Plus: your library card unlocks even more ways to puzzle. PressReader, already your gateway to thousands of newspapers and magazines from around the world, now includes crosswords, Sudoku, and other classics, just like the ones you’d find in the print editions of your favorite publications. You can also use your card to access major newspapers like The New York Times and The Washington Post—no paywalls included.",
+      "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/42446c2",
+      "date_read": "2027-01-02",
+      "topic": "databases",
+      "scope": "DC Public Library, District of Columbia."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "details": "Read newspaper coverage without a paywall.",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "quote": "Plus: your library card unlocks even more ways to puzzle. PressReader, already your gateway to thousands of newspapers and magazines from around the world, now includes crosswords, Sudoku, and other classics, just like the ones you’d find in the print editions of your favorite publications. You can also use your card to access major newspapers like The New York Times and The Washington Post—no paywalls included.",
+      "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/42446c2",
+      "date_read": "2027-01-02",
+      "topic": "databases",
+      "scope": "DC Public Library, District of Columbia."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Washington Post",
+      "details": "Read newspaper coverage without a paywall.",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "quote": "Plus: your library card unlocks even more ways to puzzle. PressReader, already your gateway to thousands of newspapers and magazines from around the world, now includes crosswords, Sudoku, and other classics, just like the ones you’d find in the print editions of your favorite publications. You can also use your card to access major newspapers like The New York Times and The Washington Post—no paywalls included.",
+      "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/42446c2",
+      "date_read": "2027-01-02",
+      "topic": "databases",
+      "scope": "DC Public Library, District of Columbia."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Borrow digital e-books and audiobooks through DC Public Library.",
+      "limits": "Up to 15 digital holds across the account.",
+      "restrictions": "Library card required.",
+      "quote": "As you gear up for a new school year, the DC Public Library has everything you need to start strong—from research essentials to entertainment for your downtime. Customers can borrow a wide array of materials, including books, DVDs, music CDs, children’s speaker books, Playaways, books on disc, and an extensive collection of digital materials like Libby eBooks, eAudiobooks and magazines. Most items check out for 21 days, except DVDs and music CDs, which have a 7‑day loan period. You can also place holds on most items and even manage up to 25 physical and 15 digital holds at a time—perfect for curating your back-to-school reading list in advance.",
+      "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/42446c2",
+      "date_read": "2027-01-02",
+      "topic": "shared_ebooks",
+      "scope": "DC Public Library, District of Columbia.",
+      "additional_sources": [
+        {
+          "quote": "Support - District of Columbia Public Library - OverDrive",
+          "url": "https://dclibrary.overdrive.com/support/card",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+          "url": "https://dclibrary.overdrive.com/support/card",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "EBOOKS",
+          "url": "https://dclibrary.overdrive.com/support/card",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "AUDIOBOOKS",
+          "url": "https://dclibrary.overdrive.com/support/card",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "details": "Borrow digital magazines through DC Public Library.",
+      "limits": "Up to 15 digital holds across the account.",
+      "restrictions": "Library card required.",
+      "quote": "As you gear up for a new school year, the DC Public Library has everything you need to start strong—from research essentials to entertainment for your downtime. Customers can borrow a wide array of materials, including books, DVDs, music CDs, children’s speaker books, Playaways, books on disc, and an extensive collection of digital materials like Libby eBooks, eAudiobooks and magazines. Most items check out for 21 days, except DVDs and music CDs, which have a 7‑day loan period. You can also place holds on most items and even manage up to 25 physical and 15 digital holds at a time—perfect for curating your back-to-school reading list in advance.",
+      "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/42446c2",
+      "date_read": "2027-01-02",
+      "topic": "shared_ebooks",
+      "scope": "DC Public Library, District of Columbia.",
+      "additional_sources": [
+        {
+          "quote": "Support - District of Columbia Public Library - OverDrive",
+          "url": "https://dclibrary.overdrive.com/support/card",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+          "url": "https://dclibrary.overdrive.com/support/card",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "MAGAZINES",
+          "url": "https://dclibrary.overdrive.com/support/card",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "National Library Service for the Blind and Print Disabled",
+      "details": "Borrow audio cartridges with a free Talking Book player.",
+      "limits": "unknown",
+      "restrictions": "Eligible District residents with difficulty using standard print due to blindness, low vision, physical disability or reading disability.",
+      "quote": "The DC Public Library is proud to support the DC Talking Book and Braille Program, part of the National Library Service for the Blind and Print Disabled (NLS). During Dyslexia Awareness Month, we’re especially committed to highlighting resources for District residents who have difficulty using standard print—whether due to blindness, low vision, a physical disability, or a reading disability such as dyslexia. Through this partnership, readers can enjoy books and magazines in accessible formats designed to meet a wide variety of reading needs.\nPatrons can borrow audio materials on easy-to-use cartridges, paired with a free Talking Book player supplied by the library, or instantly download thousands of titles through the BARD mobile app. Braille readers can receive materials by mail or read digital braille on a library-loaned braille eReader through Perkins Library. Eligible readers can also use NFB Newsline to listen to newspapers and magazines over the phone.",
+      "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/42e03dd",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "The DC Public Library is proud to support the DC Talking Book and Braille Program, part of the National Library Service for the Blind and Print Disabled (NLS). Through this partnership, District residents who have difficulty using standard print—whether due to blindness, low vision, a physical disability, or a reading disability such as dyslexia—can enjoy books and magazines in accessible formats designed to meet a wide variety of reading needs.\nPatrons can borrow audio materials on easy-to-use cartridges, paired with a free Talking Book player supplied by the library, or instantly download thousands of titles through the BARD mobile app. Braille readers can receive materials by mail or read digital braille on a library-loaned braille eReader through Perkins Library. Eligible readers can also use NFB Newsline to listen to newspapers and magazines over the phone.",
+          "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/4224a63",
+          "date_read": "2027-01-02"
+        }
+      ],
+      "topic": "shared_ebooks",
+      "scope": "DC Talking Book and Braille Program."
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "BARD",
+      "details": "Download accessible titles in the mobile app.",
+      "limits": "unknown",
+      "restrictions": "Eligible District residents with difficulty using standard print due to blindness, low vision, physical disability or reading disability.",
+      "quote": "The DC Public Library is proud to support the DC Talking Book and Braille Program, part of the National Library Service for the Blind and Print Disabled (NLS). During Dyslexia Awareness Month, we’re especially committed to highlighting resources for District residents who have difficulty using standard print—whether due to blindness, low vision, a physical disability, or a reading disability such as dyslexia. Through this partnership, readers can enjoy books and magazines in accessible formats designed to meet a wide variety of reading needs.\nPatrons can borrow audio materials on easy-to-use cartridges, paired with a free Talking Book player supplied by the library, or instantly download thousands of titles through the BARD mobile app. Braille readers can receive materials by mail or read digital braille on a library-loaned braille eReader through Perkins Library. Eligible readers can also use NFB Newsline to listen to newspapers and magazines over the phone.",
+      "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/42e03dd",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "The DC Public Library is proud to support the DC Talking Book and Braille Program, part of the National Library Service for the Blind and Print Disabled (NLS). Through this partnership, District residents who have difficulty using standard print—whether due to blindness, low vision, a physical disability, or a reading disability such as dyslexia—can enjoy books and magazines in accessible formats designed to meet a wide variety of reading needs.\nPatrons can borrow audio materials on easy-to-use cartridges, paired with a free Talking Book player supplied by the library, or instantly download thousands of titles through the BARD mobile app. Braille readers can receive materials by mail or read digital braille on a library-loaned braille eReader through Perkins Library. Eligible readers can also use NFB Newsline to listen to newspapers and magazines over the phone.",
+          "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/4224a63",
+          "date_read": "2027-01-02"
+        }
+      ],
+      "topic": "shared_ebooks",
+      "scope": "DC Talking Book and Braille Program."
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Braille reading materials",
+      "details": "Receive braille by mail or use a library-loaned digital braille reader through Perkins Library.",
+      "limits": "unknown",
+      "restrictions": "Eligible District residents with difficulty using standard print due to blindness, low vision, physical disability or reading disability.",
+      "quote": "The DC Public Library is proud to support the DC Talking Book and Braille Program, part of the National Library Service for the Blind and Print Disabled (NLS). During Dyslexia Awareness Month, we’re especially committed to highlighting resources for District residents who have difficulty using standard print—whether due to blindness, low vision, a physical disability, or a reading disability such as dyslexia. Through this partnership, readers can enjoy books and magazines in accessible formats designed to meet a wide variety of reading needs.\nPatrons can borrow audio materials on easy-to-use cartridges, paired with a free Talking Book player supplied by the library, or instantly download thousands of titles through the BARD mobile app. Braille readers can receive materials by mail or read digital braille on a library-loaned braille eReader through Perkins Library. Eligible readers can also use NFB Newsline to listen to newspapers and magazines over the phone.",
+      "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/42e03dd",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "The DC Public Library is proud to support the DC Talking Book and Braille Program, part of the National Library Service for the Blind and Print Disabled (NLS). Through this partnership, District residents who have difficulty using standard print—whether due to blindness, low vision, a physical disability, or a reading disability such as dyslexia—can enjoy books and magazines in accessible formats designed to meet a wide variety of reading needs.\nPatrons can borrow audio materials on easy-to-use cartridges, paired with a free Talking Book player supplied by the library, or instantly download thousands of titles through the BARD mobile app. Braille readers can receive materials by mail or read digital braille on a library-loaned braille eReader through Perkins Library. Eligible readers can also use NFB Newsline to listen to newspapers and magazines over the phone.",
+          "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/4224a63",
+          "date_read": "2027-01-02"
+        }
+      ],
+      "topic": "shared_ebooks",
+      "scope": "DC Talking Book and Braille Program."
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "NFB-NEWSLINE",
+      "details": "Listen to newspapers and magazines by phone.",
+      "limits": "unknown",
+      "restrictions": "Eligible District residents with difficulty using standard print due to blindness, low vision, physical disability or reading disability.",
+      "quote": "The DC Public Library is proud to support the DC Talking Book and Braille Program, part of the National Library Service for the Blind and Print Disabled (NLS). During Dyslexia Awareness Month, we’re especially committed to highlighting resources for District residents who have difficulty using standard print—whether due to blindness, low vision, a physical disability, or a reading disability such as dyslexia. Through this partnership, readers can enjoy books and magazines in accessible formats designed to meet a wide variety of reading needs.\nPatrons can borrow audio materials on easy-to-use cartridges, paired with a free Talking Book player supplied by the library, or instantly download thousands of titles through the BARD mobile app. Braille readers can receive materials by mail or read digital braille on a library-loaned braille eReader through Perkins Library. Eligible readers can also use NFB Newsline to listen to newspapers and magazines over the phone.",
+      "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/42e03dd",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "The DC Public Library is proud to support the DC Talking Book and Braille Program, part of the National Library Service for the Blind and Print Disabled (NLS). Through this partnership, District residents who have difficulty using standard print—whether due to blindness, low vision, a physical disability, or a reading disability such as dyslexia—can enjoy books and magazines in accessible formats designed to meet a wide variety of reading needs.\nPatrons can borrow audio materials on easy-to-use cartridges, paired with a free Talking Book player supplied by the library, or instantly download thousands of titles through the BARD mobile app. Braille readers can receive materials by mail or read digital braille on a library-loaned braille eReader through Perkins Library. Eligible readers can also use NFB Newsline to listen to newspapers and magazines over the phone.",
+          "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/4224a63",
+          "date_read": "2027-01-02"
+        }
+      ],
+      "topic": "shared_ebooks",
+      "scope": "DC Talking Book and Braille Program."
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "borrowing_holds_and_fines",
+      "name": "Frederick County reciprocal card",
+      "scope": "District of Columbia and Frederick County, Maryland.",
+      "details": "Obtain a free Frederick County card with a valid DC library card.",
+      "limits": "Cards expire after two years of inactivity. Without address proof, a provisional card permits three items. Provide proof by the next visit or within 60 days, whichever comes first.",
+      "restrictions": "Valid DC card, photo ID and current address proof. Under 12 requires an accompanying parent or guardian with address proof.",
+      "quote": "Library cards are free to anyone who lives or works in Maryland and to anyone with a valid card from any of the following libraries: District of Columbia; Cities of Alexandria and Falls Church; and Arlington, Fairfax, Loudoun, and Prince William Counties in Virginia. Proof of name and address required.",
+      "url": "https://www.fcpl.org/about-us/library-policies/library-cards",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "To obtain a library card, registrants must produce photo identification and proof of their current address. Examples of acceptable proof of address include, but are not limited to, personal checks with name and address, bills that reflect name and address, or a signed lease agreement that shows name and address.\nIf no proof of address is available, a registrant may receive a card and check out 3 items. Upon their next visit or within 60 days, whichever comes first, the individual must present proof of address or the account will be removed from the system. Cards expire if not used in 2 years.\nA person under the age of 12 is eligible for a children’s library card and must be accompanied by a parent or legal guardian to obtain one. The parent or legal guardian must provide proper proof of address.",
+          "url": "https://www.fcpl.org/about-us/library-policies/library-cards",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "borrowing_holds_and_fines",
+      "name": "Prince George’s County library card",
+      "scope": "District of Columbia residents applying in Prince George’s County, Maryland.",
+      "details": "Get a free card for access to physical and digital library resources.",
+      "limits": "Three-year term. Renew at a branch. Disability accommodations available on request.",
+      "restrictions": "DC residents qualify.",
+      "quote": "Your library card gives you access to a vast collection of physical and digital library materials and resources. For full eligibility information, visit Borrowing Policies.\nResidents of Maryland, the District of Columbia, and some Virginia locations (Alexandria, Arlington County, Fairfax County, Falls Church, Loudoun County or Prince William County) may obtain a library card free of charge.",
+      "url": "https://www.pgcmls.info/library-card-services",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Library Card Expiration\nLibrary cards expire every three years. To renew your card, visit any PGCMLS branch. Accommodations for individuals with disabilities are available upon request. Please send us an email using the Account Problems webform or call Public Services at 301-699-3500.",
+          "url": "https://www.pgcmls.info/library-card-services",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "borrowing_holds_and_fines",
+      "name": "Arlington reciprocal library card",
+      "scope": "District of Columbia and Arlington County, Virginia.",
+      "details": "DC residents can get a free Arlington card. Arlington residents may apply for a DC card.",
+      "limits": "Apply online or in person. Bring identification and proof of address on the first visit.",
+      "restrictions": "DC residents applying in Arlington. Children through age 13 need an accompanying parent or guardian with ID. Ages 14–17 may apply independently with acceptable ID and proof of residence.",
+      "quote": "You can get a free library card if you live, work, attend school or own property in Arlington. You are also eligible if you live in one of the participating reciprocal jurisdictions. Arlington residents may apply for library cards in any of these jurisdictions, and residents there may apply for an Arlington Public Library card.\nReciprocal Jurisdictions:\nThe District of Columbia\nVirginia: City of Alexandria, City of Falls Church, Fairfax County, Fauquier County, Loudoun County, Prince William County\nMaryland: Frederick County, Montgomery County, and Prince George's County",
+      "url": "https://library.arlingtonva.us/services/accounts-and-borrowing/get-a-free-library-card/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Get a Library Card\nYou can get a library card at any Arlington Public Library location, or you can apply online now. You'll need to bring one form of identification & one proof of residential address on your first visit to the library (see table below).",
+          "url": "https://library.arlingtonva.us/services/accounts-and-borrowing/get-a-free-library-card/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "For minors age 0 to 17. Child Library Card Application [PDF].\nChildren (ages 0-13) may apply for a card when accompanied by a parent/guardian with proper identification.\nYoung Adults (ages 14-17)\nWith acceptable identification and proof of residency within the library’s jurisdiction are eligible to receive an Arlington Public Library card.\nWithout acceptable identification and proof of residency may apply for a card when accompanied by a parent/guardian with proper identification.\nParents/guardians are responsible for helping children return books on time and arranging to pay for lost or damaged items.",
+          "url": "https://library.arlingtonva.us/services/accounts-and-borrowing/get-a-free-library-card/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "topic": "reciprocal_cards",
+      "type": "borrowing_holds_and_fines",
+      "name": "Loudoun reciprocal borrowing",
+      "scope": "District of Columbia and Loudoun County, Virginia.",
+      "details": "DC residents can apply at a Loudoun branch. Loudoun residents can apply in DC under the partner’s application process.",
+      "limits": "Loudoun cards expire after five years. Show proof of eligibility at a branch to renew.",
+      "restrictions": "DC residents applying in Loudoun must show photo identification and proof of address.",
+      "quote": "If you live in one of the following areas that participate in the regional reciprocal borrowing program, you are eligible for a reciprocal card. Please bring a photo ID and proof of address to any LCPL branch to apply.\nThe cities of Falls Church, Alexandria and Winchester\nThe District of Columbia\nArlington, Fairfax, Fauquier, Prince William, Clarke and Frederick counties in Virginia\nMontgomery, Prince George's and Frederick counties in Maryland\nIf you are a Loudoun resident, you are eligible to apply for a reciprocal card with these systems. Please note that LCPL does not share patron data or catalog information with any other libraries. To obtain a card with another district, you will have to go through their application process.",
+      "url": "https://library.loudoun.gov/Borrowing",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "When does my card expire?\nResident and Reciprocal cards: every five years",
+          "url": "https://library.loudoun.gov/Borrowing",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Reciprocal, Work/Study/Educators: If you live in a reciprocal jurisdiction or qualify through employment, school enrollment, or property in Loudoun, you must present proof of eligibility at any branch for renewal.",
+          "url": "https://library.loudoun.gov/Borrowing",
+          "date_read": "2027-01-02"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/4267e54",
+      "date_read": "2027-01-02",
+      "snapshot": "dc-news.txt.gz"
+    },
+    {
+      "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/42446c2",
+      "date_read": "2027-01-02",
+      "snapshot": "dc-42446c2.txt.gz"
+    },
+    {
+      "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/4255875",
+      "date_read": "2027-01-02",
+      "snapshot": "dc-4255875.txt.gz"
+    },
+    {
+      "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/4224a63",
+      "date_read": "2027-01-02",
+      "snapshot": "dc-4224a63.txt.gz"
+    },
+    {
+      "url": "https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/42e03dd",
+      "date_read": "2027-01-02",
+      "snapshot": "dc-42e03dd.txt.gz"
+    },
+    {
+      "url": "https://research.fairfaxcounty.gov/board-policy-manual/addendum-10",
+      "date_read": "2027-01-02",
+      "snapshot": "dc-fairpolicy.txt.gz"
+    },
+    {
+      "url": "https://research.fairfaxcounty.gov/my-account/reciprocal-jurisdictions",
+      "date_read": "2027-01-02",
+      "snapshot": "dc-fair.txt.gz"
+    },
+    {
+      "url": "https://dclibrary.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "dc-lib.txt.gz"
+    },
+    {
+      "url": "https://www.fcpl.org/about-us/library-policies/library-cards",
+      "date_read": "2027-01-02",
+      "snapshot": "dc-policy.txt.gz"
+    },
+    {
+      "url": "https://www.pgcmls.info/library-card-services",
+      "date_read": "2027-01-02",
+      "snapshot": "dc-pg.txt.gz"
+    },
+    {
+      "url": "https://library.arlingtonva.us/services/accounts-and-borrowing/get-a-free-library-card/",
+      "date_read": "2027-01-02",
+      "snapshot": "va-arl.txt.gz"
+    },
+    {
+      "url": "https://library.loudoun.gov/Borrowing",
+      "date_read": "2027-01-02",
+      "snapshot": "va-lou.txt.gz"
+    },
+    {
+      "url": "https://dpr.dc.gov/service/memberships-and-passes",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://dpr.dc.gov/page/dpr-account",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.nps.gov/rocr/planyourvisit/basicinfo.htm",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.nps.gov/thingstodo/visit-national-mall-and-memorial-parks.htm",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    }
+  ]
+}
