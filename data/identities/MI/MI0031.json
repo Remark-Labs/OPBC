@@ -1,13 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.bsclibrary.org/",
-    "https://www.bsclibrary.org/books-more",
-    "https://www.bsclibrary.org/comics-plus",
-    "https://www.bsclibrary.org/how-to-get-a-library-card",
-    "https://www.bsclibrary.org/language-learning-for-everyone",
-    "https://www.bsclibrary.org/libby-reciprocal-lending-program",
-    "https://www.bsclibrary.org/services"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.bsclibrary.org/contact-us",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Berrien Springs Community Library",
+      "location": "Berrien Springs MI",
+      "sources": [
+        "https://www.bsclibrary.org/",
+        "https://www.bsclibrary.org/books-more",
+        "https://www.bsclibrary.org/comics-plus",
+        "https://www.bsclibrary.org/how-to-get-a-library-card",
+        "https://www.bsclibrary.org/language-learning-for-everyone",
+        "https://www.bsclibrary.org/libby-reciprocal-lending-program",
+        "https://www.bsclibrary.org/services",
+        "https://www.bsclibrary.org/contact-us"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

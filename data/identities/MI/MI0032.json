@@ -1,8 +1,27 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.cityofbessemer.org/library/",
-    "https://gldl.overdrive.com/support/card"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.cityofbessemer.org/library/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Bessemer Public Library",
+      "location": "Bessemer, Michigan",
+      "sources": [
+        "https://www.cityofbessemer.org/library/"
+      ]
+    },
+    {
+      "url": "https://gldl.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mi-gl.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://gldl.overdrive.com/support/card"
+      ],
+      "linked_to": "https://www.cityofbessemer.org/library/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

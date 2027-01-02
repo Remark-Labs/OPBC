@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.ransomlibrary.org/",
-    "https://www.ransomlibrary.org/elibrary/",
-    "https://www.ransomlibrary.org/elibrary/ebooks-audio-books/",
-    "https://www.ransomlibrary.org/resources/",
-    "https://www.ransomlibrary.org/services/",
-    "https://www.ransomlibrary.org/services/design-lab/",
-    "https://www.ransomlibrary.org/services/library-cards/",
-    "https://www.ransomlibrary.org/services/print-scan-fax/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.ransomlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Ransom District Library",
+      "location": "Plainwell, MI",
+      "sources": [
+        "https://www.ransomlibrary.org/",
+        "https://www.ransomlibrary.org/elibrary/",
+        "https://www.ransomlibrary.org/elibrary/ebooks-audio-books/",
+        "https://www.ransomlibrary.org/resources/",
+        "https://www.ransomlibrary.org/services/",
+        "https://www.ransomlibrary.org/services/design-lab/",
+        "https://www.ransomlibrary.org/services/library-cards/",
+        "https://www.ransomlibrary.org/services/print-scan-fax/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

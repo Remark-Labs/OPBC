@@ -1,9 +1,19 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.colonlibrary.org/",
-    "https://www.colonlibrary.org/digitalresources",
-    "https://www.colonlibrary.org/services"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.colonlibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Colon Township Library",
+      "location": "Colon, MI",
+      "sources": [
+        "https://www.colonlibrary.org/",
+        "https://www.colonlibrary.org/digitalresources",
+        "https://www.colonlibrary.org/services"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
