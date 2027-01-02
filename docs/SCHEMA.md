@@ -85,9 +85,13 @@ allows the survey to omit an accent. A different name requires a reviewed
 entry in [identity-aliases.json](../data/identity-aliases.json) keyed by
 FSCSKEY. Verify its official URL, exact public name, survey street address
 and ZIP against the original administrative entity file. Keep the name,
-street, city, state and ZIP on the same public page. Abbreviating Street
-as St. is allowed. Changing the street type or number is not. The roster
-builder checks each registered address and ZIP against the original survey.
+street, city, state and ZIP on the same public page. Preserve the page’s
+exact wording. The validator recognizes street abbreviations, compass
+directions and first through tenth as ordinals. After the complete street
+it accepts a suite, PO box or “on Hwy” route note. A house number such as
+71-100 must remain intact. Check the street number, type, direction and
+ZIP against the survey. The roster builder checks registered addresses
+and ZIPs against the original survey.
 
 A member list can establish participation alongside a separate local proof.
 See [Centerville](../data/identities/SD/SD0006.json). Check the program and
