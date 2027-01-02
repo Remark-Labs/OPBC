@@ -6120,3 +6120,14 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NJ0260’s services page lists labels without lending or access sentences. The event mailing list advertises updates only. Recorded nothing_found after six pages. NJ0270 publishes membership rates in a table, with no sentence confirming the card fees. Kept those fields unknown.
 - NJ0272’s original [directory site](https://www.pennsvillelibrary.org/robots.txt) failed TLS verification twice. The [municipal library page](https://www.pennsville.org/225/Public-Library) confirms the name, city and state but only describes books, technology and programming in general terms. No specific benefit was confirmed there.
 - NJ0274 mentions a $5 nonresident fee in its history of the 1954 opening. The current rules require paid nonresident membership without stating an amount. Left the amount unknown.
+
+### Shard 3 · New Jersey · 2027-01-02
+
+- NJ0277 gives the USS Constitution Museum pass its own eight-day loan period. The special term applies only to that pass.
+- NJ0280 lists some resources without a statement of what patrons receive. Those listings alone were insufficient.
+- NJ0288 lists different prices on its [online resources page](https://www.cranfordlibrary.org/online-resources-a-z) and [printing page](https://www.cranfordlibrary.org/fax-printing-scanning-at-the-cranford-public-library). The printing price remains unknown.
+- NJ0292 remains pending. The [local site](https://hillsidepl.org/) gives Hillside Public Library at 1409 Liberty Ave. The roster names Hillside Free Public Library at John F. Kennedy Plaza. Neither the complete name nor the survey street was confirmed on the eight pages.
+- NJ0296 remains pending. The [directory](https://pillarlibraries.org/libraries-hours-and-contact/) led to a redirect whose destination robots file names an unrelated brand. No destination content was requested.
+- NJ0302 returned HTTP 421 twice at the [directory-listed homepage](https://www.springfieldpubliclibrary.com/) on January 2 after the robots check allowed access. The outage is provisional.
+- NJ0299 refers to an EPL card in its [RBDigital description](https://rosellelibrary.org/research-resources/). That wording does not establish a Roselle entitlement. That entry and the retired Boundless service were omitted.
+- NJ0301 explicitly dates the end of LearningExpress Library access to June 30, 2026. NJ0306 still mentions Axis360. Neither service was included.
