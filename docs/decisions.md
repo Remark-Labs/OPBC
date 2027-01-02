@@ -4756,3 +4756,24 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - AL0064 · Sheffield gives conflicting Freegal download limits of three and five songs a week. Retained both quotes without choosing a weekly allowance.
 - AL0065–AL0074 · Applied the regional FAQ only to Northwest Regional and the seven members it names. Kept books by mail at the regional system only. Guin and Russellville were assessed separately.
 - AL0076 · Free walk-in study room use and paid advance reservations have different terms. AL0079’s database list did not clearly tie individual products to cardholder access. Omitted those claims.
+
+## 2027-01-02 · Worker 3 · Batch 25
+
+- NJ0099. Counted both township pages toward the eight-page limit. The township board listing linked directly to Waterford Township Public Library, where the card terms, passes and hotspot policy were documented.
+- NJ0100. Checked the linked cmcl.org host separately. The kits page pairs descriptions with names below them. Omitted the karaoke placeholder and game inventories without service sentences.
+- NJ0102. Kept the list of 18 free destinations with the common pass policy. The resource directory only listed names. Preserved the free membership exceptions alongside the visitor fees.
+- NJ0104. Used the description naming MEDLINE for the citation database despite the Medline Plus heading. The seed page explicitly allows borrowing without a library card.
+- NJ0109. Vineland lists three paid terms for applicants outside Vineland, Bridgeton and Millville. The separate free county card belongs to Cumberland County Library. Omitted the meeting room application and floor plan because they supply no sentence establishing access.
+- NJ0110. Kept the $10 American Museum of Natural History vouchers separate from the free pass program. Omitted headings with no service sentence.
+- NJ0111. The cake pan exception explicitly extends borrowing to active BCCLS and ReBL cardholders. Kept it separate from the adult Bloomfield device policy.
+- NJ0112. The annual Plus membership includes ReBL. The Standard listing does not confirm ReBL. Classified the Sandy Hook parking hangtag under park passes.
+- NJ0117. Rejected irvingtonlibrary.org after its homepage linked to the Westchester system in New York. Excluded that page and used the Essex County Civic Square listing in LibraryLinkNJ.
+- NJ0115. The brief card landing page says residency is required. The detailed Library Cards policy names exceptions for workers and for residents of North Caldwell and Essex Fells. Used those explicit exceptions without generalizing them to other applicants.
+- NJ0118. The township facility listing links to www.livingstonlibrary.org. Its robots file explicitly disallows ChatGPT-User at /. Recorded the block and retained only the visited directory URL. No requests for library content.
+- NJ0121. Omitted the temporarily unavailable American Museum of Natural History pass and the discontinued Grounds For Sculpture program. The hotspot page limits eligibility to households without home internet.
+- NJ0105. The Woodruff Museum page announces the end of visits in November 2025, so no museum access was recorded. The township rate table distinguishes Bridgeton-only access from the three-library option.
+- NJ0105. Adult Services says members have unlimited access. The printing page states one hour of computer use daily. Kept both quotations and left the overall time limit unknown.
+- NJ0120. Millburn’s township directory linked to a missing municipal page. Matched Millburn Free Public Library by name, address and phone, then checked the canonical library host separately.
+- NJ0125. Kept both the 24-hour code terms and the New York Times on-site access exclusions. The policy distinguishes basic and upgraded annual memberships.
+- NJ0127. Omitted 3D printing because the library marked its printer out of order.
+- NJ0120. The two pay-card prices are explicitly labeled 2026. Kept those labels and left the current rate unknown.
