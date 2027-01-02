@@ -4991,3 +4991,9 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - MS0002, MS0025, MS0041 and MS8001. The system pages name local branches in Coffeeville, Tupelo, Richton and Purvis. Used the branch locations for the corresponding system and retained the branch labels in the identity evidence.
 - MS0012. Used the Greenwood library address in the FAQ. The parade notice on the homepage was insufficient evidence for the library location.
 - MS0017. The roster name ends in “FORREST C” while the library uses “Forrest County”. Left unresolved instead of truncating the published name.
+
+### Worker 3 · Third identity review, after PR #264
+
+- CO0017. The municipal page names Cañon City Public Library and gives its location as Canon City, CO. Kept each spelling as published.
+- CO0011 and MS0017. The original survey street and ZIP match the local contact details for Berthoud Library and The Library of Hattiesburg Petal & Forrest County. Registered the exact public names and URLs, resolving the earlier discrepancies.
+- CO0050 and CO0078. Kept the highway abbreviation and numbered street discrepancy pending. CO0087 includes an intervening postal box in the street address. Left that proof unresolved as well.

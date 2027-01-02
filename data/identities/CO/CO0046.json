@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://poudrelibraries.org/",
-    "https://poudrelibraries.org/borrow/",
-    "https://poudrelibraries.org/download/",
-    "https://poudrelibraries.org/library-cards/",
-    "https://poudrelibraries.org/things/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://poudrelibraries.org/borrow/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Poudre Libraries",
+      "location": "Fort Collins, CO",
+      "sources": [
+        "https://poudrelibraries.org/",
+        "https://poudrelibraries.org/library-cards/",
+        "https://poudrelibraries.org/things/",
+        "https://poudrelibraries.org/download/",
+        "https://poudrelibraries.org/borrow/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
