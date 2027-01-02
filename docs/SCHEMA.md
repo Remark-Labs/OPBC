@@ -95,6 +95,16 @@ it accepts a suite, PO box or “on Hwy” route note. A house number such as
 ZIP against the survey. The roster builder checks registered addresses
 and ZIPs against the original survey.
 
+A linked `name` or `name_city` proof may use `member_name` for a second
+name the library itself uses. See [Potter County](../data/identities/SD/SD0084.json).
+Check that the name refers to this system in context. The exact alternate
+name must be present in the verified local excerpt (up to 1,200 characters)
+and form an entire membership row or name cell. Keep all applicable city
+and library classification checks. Only the words “public”, “free”,
+“community”, “Carnegie” and “library” may differ, with “library” required
+at the end. Other words must match in order. The roster name must be unique
+in its state and the alternate cannot match another system there.
+
 A member list can establish participation alongside a separate local proof.
 See [Centerville](../data/identities/SD/SD0006.json). Check the program and
 the jurisdiction before registering its exact page in

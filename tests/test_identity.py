@@ -196,6 +196,33 @@ class IdentityTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "matching program membership"):
             self.linked()
 
+    def test_member_label_needs_both_local_and_partner_evidence(self):
+        from scripts.identity import name_counts
+        label = "Springfield Community Library"
+        url = "https://state.example/parks"
+        self.add_link(url, "name_city", "Illinois Consortium\n" + label + "\nSpringfield", "state_library")
+        self.meta["proofs"][1]["member_name"] = label
+        with self.assertRaisesRegex(ValueError, "local excerpt"):
+            self.linked()
+        self.write("Springfield Public Library, Springfield, IL\n" + label)
+        self.assertTrue(self.linked())
+        self.registry[url]["entry_type"] = "Library - Public"
+        with self.assertRaisesRegex(ValueError, "exact alternate"):
+            self.linked()
+        del self.registry[url]["entry_type"]
+        self.names = name_counts([self.lib, dict(self.lib, name=label)])
+        with self.assertRaisesRegex(ValueError, "collides"):
+            self.linked()
+        self.names = name_counts([self.lib])
+        path = self.folder / "partner-name_city.txt.gz"
+        for row in (label + "\nElsewhere", "West " + label + "\nSpringfield"):
+            path.write_bytes(gzip.compress(("Illinois Consortium\n" + row).encode()))
+            with self.assertRaisesRegex(ValueError, "exact alternate"):
+                self.linked()
+        self.meta["proofs"][1]["member_name"] = "West " + label
+        with self.assertRaisesRegex(ValueError, "changes system"):
+            self.linked()
+
     def test_city_prefix_is_exact_and_opt_in(self):
         url = "https://consortium.example/names"
         self.add_link(url, "name", "Illinois Consortium\nSpringfield - Springfield Public Library")

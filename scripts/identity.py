@@ -204,6 +204,11 @@ def name_counts(libraries):
     return Counter(name_key(lib) for lib in libraries)
 
 
+def member_tokens(name):
+    ignored = {"public", "free", "community", "carnegie", "library"}
+    return [w for w in words(name) if w not in ignored]
+
+
 def check_link(proof, lib, lines, rules, anchors, names):
     url = proof["url"]
     rule = rules.get(url)
@@ -212,6 +217,22 @@ def check_link(proof, lib, lines, rules, anchors, names):
     require(proof["sources"] == [url], "linked proof covers only the registered page")
     require(rule["heading"] in lines, "partner heading missing")
     target = proof["linked_to"]
+    if "member_name" in proof:
+        # An alternate label must appear in the local proof too. Check
+        # that snapshot only after its path and host have been validated.
+        label = proof["member_name"]
+        text(label, "member name")
+        require(anchors.get(target) == "library" and rule["match"] in {"name", "name_city"}
+                and names.get(name_key(lib)) == 1, "alternate member name needs a unique local system")
+        other = dict(lib, name=label)
+        require(name_key(other) not in names, "alternate member name collides with a roster system")
+        require(member_tokens(label) and member_tokens(label) == member_tokens(lib["name"])
+                and words(label)[-1] == "library", "alternate member name changes system identity")
+        require(any(row == label and (rule["match"] == "name" or
+                    (i + 1 < len(lines) and words(lines[i+1]) == words(lib["city"])))
+                    and ("entry_type" not in rule or lines[i+2:i+3] == [rule["entry_type"]])
+                    for i, row in enumerate(lines)), "expected exact alternate member row")
+        return
     member = rules.get(rule["membership_url"], {}) if rule["match"] == "program" else rule
     if member.get("match") == "state_members":
         require(rule["match"] == "program" and target == rule["membership_url"]
@@ -302,6 +323,8 @@ def check_alias(proof, lib, raw, aliases):
 def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, office):
     linked = "linked_to" in proof
     required = {"role", "url", "date_read", "snapshot", "sources"}
+    if linked and "member_name" in proof:
+        required.add("member_name")
     fields(proof, required | ({"linked_to"} if linked else {"name", "location"}))
     require(proof["role"] in {"library", "parent", "state_library", "vendor", "directory"}, "invalid site role")
     key = page_key(proof)
@@ -457,6 +480,14 @@ def check_identity(lib, record, identity, folder, legacy=None, rules=None, names
                 require(required in member_links, "no matching program membership proof")
         require(proven.isdisjoint(urls), "duplicate identity proof")
         proven.update(urls)
+    for proof in identity["proofs"]:
+        if "member_name" not in proof:
+            continue
+        local = next(p for p in identity["proofs"] if p["url"] == proof["linked_to"])
+        with gzip.open(folder / local["snapshot"], "rt", encoding="utf-8") as f:
+            excerpt = space(f.read())
+        require(re.search(r"(?<!\w)" + re.escape(proof["member_name"]) + r"(?!\w)", excerpt)
+                and len(excerpt) <= 1200, "alternate member name missing from the local excerpt")
     pending = identity["unresolved"]
     require(isinstance(pending, list) and sorted(expected - proven) == sorted(pending)
             and proven <= expected, "identity must cover every page URL exactly once")

@@ -86,6 +86,28 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · South Dakota alternate membership names
+
+Rechecked the remaining 19 shared-source cases. Six now have verified
+sources, with all 18 perks and six card answers unchanged. Checked 23
+program citations against the January 2 captures. No confirmed wrong
+library assignments, removals or re-citations. Local reviews remain open
+in Eureka, Burke and Presho. Their municipal directories name the library
+and city with state, and the original survey phones match the entries.
+
+The [Alcester city page](https://alcester.sdcity.gov/library) calls the
+same shared facility Alcester Public Library and Alcester Community Library.
+[Lake Andes](https://lakeandes.yoursdlibrary.org/) includes Carnegie in
+its title and omits it in its contact block. [Potter County](https://pottercounty.yoursdlibrary.org/)
+uses Free in its heading and omits it in its mission. Save both forms on the
+local page. Require each alternate verbatim in the local proof and on the
+corresponding state or vendor list. A similar name by itself is insufficient.
+
+Thirteen cases remain open. For example, Hamlin-Codington now cites Hayti
+where the survey says Watertown, and the Elk Point provider omits “Library”.
+The Cozard contact page gives a matching phone but lacks the city and state.
+The Dakota at Home robots policy excluded access. No content was requested.
+
 ## 2027-01-02 · South Dakota park and digital membership audit
 
 Checked 40 systems flagged for the shared South Dakota sources. Resolved
