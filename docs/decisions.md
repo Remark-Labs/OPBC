@@ -4973,6 +4973,8 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - AL0066 · [Hamilton](https://northwestregional.net/clyde-nix-public-library/) lists 350 Bexar Ave without the survey’s West.
 - AL0072 · [Vernon](https://northwestregional.net/mary-wallace-cobb-memorial-library/) lists 44425 Hwy 17. The survey gives 110 First Avenue West.
 - AL0073 · [Red Bay](https://northwestregional.net/weatherford-public-library/) lists 307 4th Ave SE. The survey gives South. No aliases added for these three cases.
+- AL0092 · [O’Neal Library](https://www.oneallibrary.org/temporary-location) gives 56 Church Street as its temporary location. The mention of 50 Oak Street describes a closed book return. Kept the two addresses separate.
+- AL0095 and AL0107 · [JCLC](https://www.jclc.org/info/libraries.aspx) gives 995 Rocket Way for Gardendale and 300 Montgomery Street for Warrior. Survey addresses are 995 Mt. Olive Road and 101 First Street, respectively. No alternate names registered against either address.
 
 ## 2027-01-02 · Worker 1 · Connecticut identity audit
 
