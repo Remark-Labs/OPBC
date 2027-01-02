@@ -3160,6 +3160,25 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-02 · Worker 5 · Batch 33
+- PA0014 has a dedicated Fredericktown resources page linked directly from its county-hosted library page. Excluded a countywide pass list from 2023 without current local confirmation.
+- PA0011 uses Charleroi Area Public Library today. Its history records John K. Tener Public Library at the former post office, and the contact page confirms the survey street and ZIP. Copy rates use ambiguous fractional cents.
+- PA0016 uses the county site’s blank-3 path. The Marianna library page labels it Resources and the destination identifies itself as Marianna Resources. No shared pass claims from the 2023 list.
+- PA0018 digital media page places a general database description under ScienceFlix. Did not assign those resources to ScienceFlix. WAGGIN delivery is recorded as interlibrary loan.
+- PA0021 confirms Hoopla borrowing through January 31, 2027 at 5 PM. Biblio+ and Comics Plus have an announced early January launch without a confirmed start date. Left them out.
+- PA0019 lists $10 for an out-of-state card without a billing period. Kept the period unknown and separated Makerspace To Go lending conditions from on-site use.
+- PA0026 confirms Experience Kits and Heinz History Center admission on its service page. The separate venue list specifies 2026, so no other venue was assumed current. Newspaper access is by appointment, with online availability described as future.
+- PA0028’s general services page groups scanning with paid printing. The scanning and printing page explicitly makes scanning free with a personal USB device. Used the detailed terms.
+- PA0020 uses Avella Area Public Library at the survey address of 11 School Court, Avella, PA 15312. The Pennsylvania Trolley Museum family pass was a September to November 2026 offer and is excluded.
+- PA0031 labels its main branch Edgewood. Its Visit page gives the survey mailing address of 1 Pennwood Ave, Pittsburgh PA 15218 for that branch.
+- PA0025 describes current Experience Kit terms but labels its location map 2026. Retained the general benefit without assuming those specific venues continue.
+- PA0033 held. Eight local pages including Contact The Library name Jefferson Hills Public Library without confirming Jefferson Hills, PA as the library location. Directory evidence alone cannot establish the local host.
+- PA0027 identifies itself by the roster name and city. Its move notice and location text confirm 609 Miller Avenue, replacing the older survey street number.
+- PA0029 held. Roster city Pittsburgh. All eight pages, including Visit and About, give Crafton, PA 15205 at the survey street. No local Pittsburgh address confirmed.
+- PA0038 shows 245 Foster Road in North Versailles. The county association identifies that address as temporary. The local services and policies link returned 404, so no rules were assumed from it.
+- PA0030 invites out-of-county visitors to ask in person but says a card only may be available. Eligibility and fees remain unknown.
+- PA0036 gives three business days to collect prints on Services & Facilities and five on 3D Printing. Left the pickup deadline unknown. The dedicated page specifies that staff operate both printers.
+
 ## 2027-01-02 · Worker 5 · Batch 32
 - NC0066 held. The main library page gives 249 Nash St. N in Wilson. The survey gives 249 Nash St W. Pages naming the system lack the city and state together. No address alias asserted.
 - NC0080 ties each dated or year-round partner entry to the Borrow an Experience eligibility sentence and the corresponding ticket allocation. Library Elf is expressly unaffiliated and excluded.
