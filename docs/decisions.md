@@ -3082,6 +3082,26 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-02 · Worker 5 · Batch 32
+- NC0066 held. The main library page gives 249 Nash St. N in Wilson. The survey gives 249 Nash St W. Pages naming the system lack the city and state together. No address alias asserted.
+- NC0080 ties each dated or year-round partner entry to the Borrow an Experience eligibility sentence and the corresponding ticket allocation. Library Elf is expressly unaffiliated and excluded.
+- NC0083 held. The older city URL failed DNS lookup twice. The town redirects its robots file to a disallowed host. The library calendar also excludes automated reading and the digital archive did not establish headquarters. No current site confirmed.
+- NC0093 town About Us page confirms the municipal library name and service area. The home page separately lists the main branch at 170 W Connecticut Ave. The temporary eCard expressly excludes Libby.
+- NC0100 public name omits Jacob. The address and ZIP match the survey in Kings Mountain. Meeting and study room links were redirects with no supporting text retained.
+- NC0107 county library page uses both Gunn Memorial and the exact county system name and supplies the matching survey address. Used the county’s own service statements only.
+- NC0099 uses an ampersand and omits Public in its site name. The street and ZIP match the survey. The card fees come from the service table.
+- NC0101 gives both two weeks and 21 days for general loans. Left that period unknown. The interlibrary loan section separately confirms 21 days.
+- NC0102 identifies the library and Nashville, NC together in the municipal department page title. NC LIVE availability statewide does not establish eligibility for a Cooley card.
+- PA0001 gives conflicting collection totals. Omitted counts and used the item-specific book renewal policy. The FAQ describes two additional weeks for most materials.
+- NC0106 lists Charles R. Jonas Library as a system location. Its facility page matches the administrative street, city and ZIP. The eLibrary page explicitly names Lincoln County Public Library.
+- PA0002 describes museum lending in the present tense but identifies the venue list as 2025. Recorded the program only and left current venues unknown.
+- NC0109 held. The county library link returned 404 and the county department directory presented a validation challenge. No bypass attempted.
+- PA0003 uses ambiguous fractional-cent notation for copying, printing and faxing. Left those rates unknown. Fishing and museum kits appear only in a list without a supporting sentence.
+- PA0006 failed TLS verification twice while requesting robots.txt. Recorded the site as unreachable without disabling certificate verification.
+- NC0112 held. Village site uses Given Memorial Library and the Tufts Archives. The 150 Cherokee Road page says 28374 while the survey says 28370. Cannot establish an alias.
+- PA0009 lists storytime but is seeking an adult leader. Recorded the toys available during visits and left the event schedule unconfirmed.
+- PA0010 gives a general 14-day loan but specifies one week for DVDs and two weeks with no renewals for Launchpads. Applied the format-specific rules.
+
 ## 2027-01-02 · Worker 5 · Batch 31
 - NC0040 official name adds Public. The library and administrative survey agree on 201 N Tradd Street, Statesville 28677 despite the secondary outlet directory listing 28687. The printing rate says “.30 cents” so the amount remains unknown.
 - NC0041 lists both 1–2 and 3–5 business days for virtual card processing. Omitted the turnaround estimate.
