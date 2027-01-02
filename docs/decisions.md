@@ -4991,3 +4991,9 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - MS0002, MS0025, MS0041 and MS8001. The system pages name local branches in Coffeeville, Tupelo, Richton and Purvis. Used the branch locations for the corresponding system and retained the branch labels in the identity evidence.
 - MS0012. Used the Greenwood library address in the FAQ. The parade notice on the homepage was insufficient evidence for the library location.
 - MS0017. The roster name ends in “FORREST C” while the library uses “Forrest County”. Left unresolved instead of truncating the published name.
+
+### Shard 4 · Regional library address differences · 2027-01-02
+
+- AL0066 · [Hamilton](https://northwestregional.net/clyde-nix-public-library/) lists 350 Bexar Ave without the survey’s West.
+- AL0072 · [Vernon](https://northwestregional.net/mary-wallace-cobb-memorial-library/) lists 44425 Hwy 17. The survey gives 110 First Avenue West.
+- AL0073 · [Red Bay](https://northwestregional.net/weatherford-public-library/) lists 307 4th Ave SE. The survey gives South. No aliases added for these three cases.
