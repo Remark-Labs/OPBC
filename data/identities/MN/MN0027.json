@@ -10,16 +10,55 @@
       "sources": [
         "https://mountainiron.gov/public-library/"
       ]
+    },
+    {
+      "url": "https://www.alslib.info/connect-with-your-public-library-website/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-als-2027-01-02.txt.gz",
+      "role": "parent",
+      "sources": [
+        "https://www.alslib.info/connect-with-your-public-library-website/",
+        "https://www.alslib.info/how-to-get-a-library-card/"
+      ],
+      "name": "Mountain Iron Public Library",
+      "location": "Mountain Iron, MN"
+    },
+    {
+      "url": "https://www.mountainironlibrary.com/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-local-2027-01-02.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://www.mountainironlibrary.com/",
+        "https://www.mountainironlibrary.com/library-information",
+        "https://www.mountainironlibrary.com/library-policies",
+        "https://www.mountainironlibrary.com/quick-links",
+        "https://www.mountainironlibrary.com/services"
+      ],
+      "name": "Mountain Iron Public Library",
+      "location": "Mountain Iron MN"
+    },
+    {
+      "url": "https://arrowhead.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-arrowhead-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://arrowhead.overdrive.com/support/card"
+      ],
+      "linked_to": "https://www.mountainironlibrary.com/"
+    },
+    {
+      "url": "https://www.alslib.info/blog/als-library-card-application-and-resources-available/",
+      "date_read": "2027-01-02",
+      "snapshot": "als-overdrive-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://www.alslib.info/blog/als-library-card-application-and-resources-available/"
+      ],
+      "linked_to": "https://arrowhead.overdrive.com/support/card"
     }
   ],
-  "unresolved": [
-    "https://www.mountainironlibrary.com/",
-    "https://www.mountainironlibrary.com/library-information",
-    "https://www.mountainironlibrary.com/library-policies",
-    "https://www.mountainironlibrary.com/quick-links",
-    "https://www.mountainironlibrary.com/services",
-    "https://www.alslib.info/how-to-get-a-library-card/",
-    "https://arrowhead.overdrive.com/support/card"
-  ],
+  "unresolved": [],
   "attempted": null
 }

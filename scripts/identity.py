@@ -236,7 +236,8 @@ def partner_registry(root):
         if "member_labels" in rule:
             required.add("member_labels")
             require(rule["match"] == "name" and rule["role"] == "vendor" and rule["state"] == "MN"
-                    and url in {"https://selco.overdrive.com/support/card", "https://tds.overdrive.com/support/card"},
+                    and url in {"https://selco.overdrive.com/support/card", "https://tds.overdrive.com/support/card",
+                                "https://arrowhead.overdrive.com/support/card", PLUM_CREEK},
                     "expected a Minnesota collection")
             labels = rule["member_labels"]
             require(isinstance(labels, dict) and labels, "missing reviewed labels")
@@ -372,6 +373,13 @@ def check_link(proof, lib, lines, rules, anchors, names, aliases):
         reviewed = rule.get("member_labels", {}).get(lib["id"])
         if reviewed:
             label = reviewed["name"]
+            if url == PLUM_CREEK:
+                full, city = words(lib["name"]), words(lib["city"])
+                require(directory.get("match") == "office_row" and target == reviewed["local_url"]
+                        and label in lines and name_key(dict(lib, name=label)) not in names
+                        and (words(label) == full + city or city + words(label) == full),
+                        "Plum Creek spelling must preserve the name and office city")
+                return
             if rule.get("county_suffix") and label.endswith(" Co.)"):
                 require(label.casefold().endswith(f" ({lib['county']} co.)".casefold()),
                         "reviewed entry has the wrong county")
@@ -473,7 +481,12 @@ def check_office_row(proof, lib, lines, rule, office, aliases):
     require(name_re(lib).fullmatch(plain(name)) or (alias.get("url") == proof["url"]
             and alias["name"] == name and all(alias[k] == office[k] for k in ("address", "zip"))),
             "office row name differs from roster")
-    row = re.fullmatch(re.escape(name) + r"([^,]+), " + re.escape(city + office["zip"])
+    prefix = ""
+    if lib["id"] in {"MN0055", "MN0057"} and proof["url"] == "https://publiclibraries.com/state/minnesota/":
+        # The two headquarters are marked as part of their county systems.
+        # Retain the entire row, including the location label before the system name.
+        prefix = {"MN0055": "Jackson County Central Library", "MN0057": "Marshall"}[lib["id"]] + "Part of "
+    row = re.fullmatch(re.escape(prefix + name) + r"([^,]+), " + re.escape(city + office["zip"])
                        + r"([^()]+)(\(\d{3}\) \d{3}-\d{4})", lines[2])
     # The Illinois directory joins De Witt as Dewitt. Preserve every
     # letter of the county and the full street, ZIP and office phone.
@@ -527,6 +540,16 @@ def check_alias(proof, lib, raw, aliases, office=None):
             and alias["name"] == proof["name"], "library name differs from roster")
     expected = street(alias["address"])
     actual = street(raw)
+    if lib["id"] == "MN0132":
+        # The FAQ prints the city as part of the address rather than the title.
+        require(office and proof["url"] == "https://meinderslibrary.com/faqs/"
+                and words(lib["name"]) == words(lib["city"]) + words(proof["name"])
+                and len(office["phone"]) == 10 and re.search(
+                    r"(?<!\d)" + r"-?".join(office["phone"]) + r"(?!\d)", raw)
+                and any(street(line) == "find " + street(proof["name"]) + " at " + expected +
+                        " " + street(proof["location"]) for line in raw.splitlines()),
+                "Meinders needs the survey street, city, state and phone on its FAQ")
+        return
     if lib["id"] == "MN0099":
         require(office and len(office["phone"]) == 10 and re.search(
                 re.escape(office["zip"]) + r"\s+Phone: " + r"-?".join(office["phone"]) + r"(?!\d)", raw),
@@ -639,9 +662,81 @@ def check_aspen(proof, lib, raw, office, aliases, record):
                 "academic profile alone cannot establish public benefits")
 
 
+PLUM_CREEK = "https://plumcreeklibrary.overdrive.com/support/card"
+WABASSO = "https://wabasso.org/library/"
+CAREERFORCE = "https://careerforce.mn.gov/careerforce-location/library-careerforce-corner-"
+
+
+def check_careerforce(proof, lib, raw, office, record):
+    """Require an exact service location, even on pages sharing program text."""
+    city = lib["city"].title()
+    town = city + " County" if lib["id"] == "MN0055" else city
+    title = "Library CareerForce Corner in " + town
+    suffix = " Library" if town != city else " Public Library"
+    url = CAREERFORCE + town.lower().replace(" ", "-")
+    require(office and lib["state"] == "MN" and words(lib["name"]) == words(town + suffix)
+            and proof["url"] == url and proof["role"] == "vendor" and proof["sources"] == [url]
+            and proof["name"] == title and proof["location"] == city + ", MN",
+            "CareerForce location must identify the survey library")
+    lines = [line for line in raw.splitlines() if line]
+    require(len(lines) in {7, 8} and lines[:3] == [title, "Location Details", "Address"]
+            and (len(lines) == 7 or re.fullmatch(r"PO Box [0-9]+", lines[4]))
+            and lines[-3:-1] == [proof["location"] + " " + office["zip"], "Phone"]
+            and len(office["phone"]) == 10 and re.fullmatch(
+                "Main " + "-?".join(office["phone"]) + r"(?: ext: [0-9]+)?", lines[-1]),
+            "CareerForce office ZIP or phone mismatch")
+    expected = street(office["address"])
+    if lib["id"] == "MN0052":
+        expected = expected.replace(" av ", " ave ")
+    if lib["id"] == "MN0054":
+        expected += " st"
+    if lib["id"] == "MN0064" and expected.endswith(" n"):
+        number, rest = expected[:-2].split(" ", 1)
+        expected = number + " n " + rest
+    require(street(lines[3]) == expected, "CareerForce street mismatch")
+    claims = [p for p in record["perks"] if p["url"] == url or
+              any(c["url"] == url for c in p.get("additional_sources", []))]
+    require(len(claims) == 1 and claims[0]["name"] == "CareerForce Corner"
+            and claims[0]["type"] == "in_person_services" and claims[0]["url"] == url
+            and claims[0]["date_read"] == proof["date_read"]
+            and "CareerForce Corner" in claims[0]["quote"]
+            and any(c["url"] == url and c["quote"].startswith(title + "\n" + lines[3] + "\n")
+                    for c in claims[0].get("additional_sources", []))
+            and not any(isinstance(c, dict) and c["url"] == url for c in record["card"].values()),
+            "CareerForce page is only evidence for its local job service")
+
+
+ARROWHEAD = "https://www.alslib.info/connect-with-your-public-library-website/"
+
+
+def check_arrowhead(proof, lib, raw, office):
+    """Validate the parent directory entry, including any captured homepage href."""
+    lines = [line for line in raw.splitlines() if line]
+    site = proof.get("website")
+    require(lib["state"] == "MN" and office and proof["role"] == "parent"
+            and lines[:1] == ["CONNECT WITH YOUR PUBLIC LIBRARY WEBSITE"]
+            and len(lines) == (5 if site else 4), "expected one Arrowhead entry")
+    name, phone, address = lines[-3:]
+    require(name == proof["name"] and name_re(lib).fullmatch(plain(name))
+            and location_re(lib).fullmatch(plain(proof["location"]))
+            and address.endswith(", " + proof["location"] + " " + office["zip"])
+            and len(office["phone"]) == 10 and re.sub(r"\D", "", phone) == office["phone"],
+            "Arrowhead member name, phone or location mismatch")
+    if site:
+        require(lines[1] == site and site.startswith("https://") and urlsplit(site).path == "/"
+                and street(address.split(",")[0]) == street(office["address"]),
+                "Arrowhead website needs the listed link and survey street")
+
+
 def check_listed_site(proof, lib, raw, profiles, office, rule):
     """An official website link must reach the exact tenant or government department."""
     profile = profiles.get(proof["listed_by"])
+    if proof["listed_by"] == ARROWHEAD:
+        require(profile and lib["state"] == "MN" and proof["role"] == "library"
+                and "redirect_from" not in proof and proof["url"] == profile["website"]
+                and proof["name"] == profile["name"] and proof["name"] in raw.splitlines(),
+                "local homepage must match the Arrowhead link and member name")
+        return
     require(profile and lib["state"] == "MT" and office and profile["url"] == ASPEN + office["libid"],
             "missing survey-matched website listing")
     site = urlsplit(profile["website"])
@@ -734,7 +829,9 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, offi
                ({"redirect_from"} if "redirect_from" in proof and proof["role"] == "library" else set()))
     else:
         if "website" in proof:
-            require(not linked and proof["role"] == "state_library", "invalid website listing")
+            require(not linked and (proof["role"] == "state_library" or
+                                    (proof["role"] == "parent" and proof["url"] == ARROWHEAD)),
+                    "invalid website listing")
             required.add("website")
         fields(proof, required | ({"linked_to"} if linked else {"name", "location"}))
     require(proof["role"] in {"library", "parent", "state_library", "vendor", "directory", "association"},
@@ -782,6 +879,14 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, offi
         for perk in record["perks"]:
             claims.extend([perk, *perk.get("additional_sources", [])])
         require(all(c["url"] != proof["url"] for c in claims), "ASPeN profile is identity only")
+    if proof["url"].startswith(CAREERFORCE):
+        require(not linked and "listed_by" not in proof, "expected direct CareerForce location")
+        check_careerforce(proof, lib, raw, office, record)
+        return urls
+    if proof["url"] == ARROWHEAD:
+        require(not linked and "listed_by" not in proof, "expected direct Arrowhead entry")
+        check_arrowhead(proof, lib, raw, office)
+        return urls
     if "website" in proof:
         check_aspen(proof, lib, raw, office, aliases, record)
         return urls
@@ -813,7 +918,8 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, offi
         check_member_office(proof, lib, raw, rule, office, rules, anchors)
         return urls
     if rule.get("match") == "collection":
-        require(linked, "collection statement needs membership proof")
+        publisher = (lib["id"] == "MN0065" and proof["url"] == WABASSO and proof["role"] == "library")
+        require(linked or publisher, "collection statement needs membership proof")
     if linked:
         lines = [space(line) for line in raw.splitlines() if line.strip()]
         check_link(proof, lib, lines, rules, anchors, names, aliases)
@@ -999,7 +1105,7 @@ def check_identity(lib, record, identity, folder, legacy=None, rules=None, names
                 claims.extend([perk, *perk.get("additional_sources", [])])
             require(not any(c["url"] in identity_only for c in claims),
                     "identity directories cannot substantiate a benefit")
-        if rule.get("match") == "collection":
+        if rule.get("match") == "collection" and "linked_to" in proof:
             check_collection(record, proof, rule, identity["proofs"], lib, aliases or {}, rules)
         if "linked_to" in proof and rule.get("match") == "card_acceptance":
             answer = record["card"]["reciprocal"]

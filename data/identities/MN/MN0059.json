@@ -1,7 +1,37 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://plumcreeklibrary.overdrive.com/support/card"
+  "proofs": [
+    {
+      "url": "https://publiclibraries.com/state/minnesota/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-mn-office-2027-01-01.txt.gz",
+      "role": "directory",
+      "sources": [
+        "https://publiclibraries.com/state/minnesota/"
+      ],
+      "name": "Mountain Lake Public Library",
+      "location": "Mountain Lake"
+    },
+    {
+      "url": "https://plumcreeklibrary.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-plum-creek-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://plumcreeklibrary.overdrive.com/support/card"
+      ],
+      "linked_to": "https://publiclibraries.com/state/minnesota/"
+    },
+    {
+      "url": "https://wabasso.org/library/",
+      "date_read": "2027-01-01",
+      "snapshot": "plum-creek-ebooks-2027-01-01.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://wabasso.org/library/"
+      ],
+      "linked_to": "https://plumcreeklibrary.overdrive.com/support/card"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

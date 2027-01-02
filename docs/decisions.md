@@ -86,6 +86,20 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Plum Creek e-books and CareerForce offices
+
+- Checked 21 Minnesota systems against the saved sources. Closed 19 outstanding identity reviews and rechecked the two previously verified records. Confirmed wrong-library assignments 0. Re-cited 21 local perks, removed two and added one regional e-book entry. Local access exclusions remain open.
+- Wabasso explicitly describes e-books available to patrons throughout Plum Creek. Paired this sentence with the exact digital member entry and an independent library or survey office match. Applied it to Wabasso and 16 other systems. No regional claim for audio, holds, borrowing periods or specific apps. Used local statements instead for Nobles County, Redwood Falls, Windom and Meinders.
+- Verified the Jackson and Marshall headquarters using the entire office row, including the named system after “Part of”, street, city, county, ZIP and phone. The provider prints Luverne after Rock County Community Library and omits the Hendricks prefix for Siverson. Both have independent office matches. Meinders prints its full street, town and state with the library name and supplies its survey phone on the same FAQ.
+- Six state CareerForce location pages match the named locality, street, ZIP and telephone. The survey abbreviates Avenue as AV in Edgerton, omits St after Harold in Ivanhoe and puts N last in Tyler. Withdrew Lake Benton (507-368-5647 on the listing, 507-368-4641 in the survey) and Morgan (56226 versus 56266). Neither discrepancy establishes a wrong assignment. Preserved robots findings and made no further requests to those sites.
+
+## 2027-01-02 · Arrowhead member and collection evidence
+
+- Checked 15 Minnesota records. All 15 now have evidence tying their content sources to the library. Confirmed wrong assignments 0. Removed 14 local perks and re-cited 16. Removed one state perk and re-cited one.
+- The parent directory confirms 14 library names, towns, states, ZIPs and phones. International Falls also matches its listed website link, street and local site title. Mountain Iron’s verified library site anchors the provider’s “Mt. Iron Public Library” entry.
+- Kinney appears in the digital member list and matches the independent Minnesota office row. It is absent from the regional library directory. Withdrew three card answers and preserved the local website search in the review. The digital listing does not resolve local access.
+- Arrowhead’s April 2020 description explicitly assigns downloadable e-books and audiobooks to OverDrive. The current parent directory still lists OverDrive/Libby and the provider identifies the members. Preferred direct local format statements at Gilbert, International Falls and Virginia. Only Virginia explicitly supports Libby magazines. Removed unsupported holds and wish-list claims. Kept all local access exclusions.
+
 ## 2027-01-02 · SELCO and Traverse des Sioux
 
 - Checked the 35 SELCO and 19 Traverse des Sioux systems with generic vendor citations. All 54 now have complete source proofs. Cleared 14 open identities and found zero confirmed wrong-library assignments. Kept every local review, retry history and card answer. A partner list alone still does not count as a local read.
@@ -3176,6 +3190,19 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-02 · Worker 5 · Batch 34
+- PA0039 advertises rooms but reports a lower-level closure without identifying the affected rooms. Cited both pages and left current availability unknown. The card policy link targets an admin editor, so only public service text was used.
+- PA0040 explicitly limits faxing to the Sharpsburg branch. The Library of Things page has an inventory without a borrowing sentence, so only its purchase suggestion service was recorded from that page.
+- PA0042 held. Robots request returned HTTP 403. No content read. The response does not establish a robots exclusion or outage.
+- PA0049 posted a renovation closure for its multipurpose room despite a general description of free bookings. Excluded that room. Kanopy is explicitly restricted to resident patrons.
+- PA0045 explicitly identifies its 2026–2027 Experience Kit season, separate reservation limits for the Heinz and other kits, and year-round operation for the Heinz kit only. Recorded the listed sites with season bounds.
+- PA0061 held. The F.D. Campbell site names Bessemer Borough as its service area but lacks a matching city and state together on the reviewed pages. Identity pending.
+- PA0050 held. The official hours page gives 605 Ross Ave, Pittsburgh, PA 15221 and describes the Wilkinsburg Borough Building. Street and ZIP match but the postal city differs from roster Wilkinsburg. Held for geographic review.
+- PA0051 uses Castle Shannon Library on its home page. The street, city and ZIP match the original Community Library of Castle Shannon survey entry.
+- PA0077 only lists names of children’s items without a borrowing sentence. Excluded inventory-only entries. The card statement confirms free community cards without specifying exact residence boundaries.
+- PA0044 uses Northland Public Library without Authority. Its home page gives the original survey street, city and ZIP. The Books-By-Mail page limits eligibility to five municipalities and excludes people who qualify for LAMP.
+- PA0047 names Northern Tier as the lender of preloaded readers, so no Springdale reader loan was recorded. The same page explicitly gives current Allegheny County cardholders OverDrive access.
+
 ## 2027-01-02 · Worker 5 · Batch 33
 - PA0014 has a dedicated Fredericktown resources page linked directly from its county-hosted library page. Excluded a countywide pass list from 2023 without current local confirmation.
 - PA0011 uses Charleroi Area Public Library today. Its history records John K. Tener Public Library at the former post office, and the contact page confirms the survey street and ZIP. Copy rates use ambiguous fractional cents.
@@ -6258,6 +6285,26 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NY0371 pending. HTTP 403 at https://www.oysterbaylibrary.org/robots.txt. No readable robots rules. Stopped without reading content.
 - NY0372 pending. Identity mismatch on 2027-01-02. https://plainedgelibrary.org/contact/ shows Plainedge Public Library at 1085 Hicksville Road, Seaford, NY 11783. Roster lists 1060 Hicksville Road, North Massapequa, NY 11758. Phone matches, but none of eight pages confirms the roster city. No benefits assigned.
 
+## 2027-01-02 · Worker 1 · Twenty-second collection batch
+
+- NY0376 pending. https://www.rooseveltlibrary.org/ exposed the library name and a closure notice but no public city and state or usable page links. No identity confirmed.
+- NY0379 pending. HTTP 403 at https://www.seafordlibrary.org/robots.txt. No readable robots rules. Stopped without reading content.
+- NY0381 pending. After robots review the home page https://www.uniondalelibrary.org/ returned HTTP 403. Stopped without retrying.
+- NY0382 pending. HTTP 403 at https://www.valleystreamlibrary.org/robots.txt. No readable robots rules. Stopped without reading content.
+- NY0383 pending. HTTP 403 at https://www.wantaghlibrary.org/robots.txt. No readable robots rules. Stopped without reading content.
+- NY0386 pending. HTTP 403 at https://www.willistonparklibrary.org/robots.txt. No readable robots rules. Stopped without reading content.
+- NY0385 omits bare copy and print price rows. NY0390 restricts temporary cards from interlibrary loan. NY0391 lists both one and two renewals and gives one and two weeks for DVDs. Retained both statements without choosing a disputed limit. The aquarium section repeats a gallery introduction, so only its aquarium-specific terms were used.
+- NY0392 uses the roster name Corfu Public Library at 7 Maple Avenue. The state link uses the historic name Corfu Free Library. The home page announces a construction closure, so only online benefits are recorded.
+- NY0393 has different daily computer limits on its FAQ and technology page. Both are preserved and the maximum is unknown. The FAQ and card page also differ on acceptable combinations of ID. No single combination asserted.
+- NY0395 pending. https://hollwedellibrary.org/ shows Hollwedel Memorial Public Library at 5 Woodrow Drive, Pavilion, NY. https://hollwedellibrary.org/about-us confirms the former name. No exact roster name or survey ZIP 14525 in eight pages, so no alias registered.
+- NY0400 pending. The NY directory path https://newfanelibrary.org/newfane/ returned 404. The root showed unrelated gambling content. Automated same-host discovery reached missing contact and about pages and the root without a slash before inspection. No library identity or benefits established. Do not revisit this host.
+- NY0399 omits Fort Niagara, described as coming soon. NY0401 uses eight pages after a failed index.html. The general restriction says over $5 and the computer policy says $5 or more, so computer eligibility at exactly $5 remains unknown. No admission count assigned to an individual museum.
+- NY0402 stopped when a dated technology event returned HTTP 403. The four previously read local pages include the complete adult services list and its introductory sentence. No additional requests.
+- NY0405 confirms the Wilson Community Library name change and address on the history page. Omitted planned facilities. NY0406 confirms museum pass circulation despite an unfinished museum page. Admission terms remain unknown.
+- NY0407 uses Hoag Library at the survey street and ZIP, with the Albion link from the Nioga directory. Its history confirms the Swan transition. The fishing collection is still a proposal. The card instructions do not cover age 13.
+- NY0409 quotes both the FAQ and computer policy. Parental consent procedures conflict for ages 13–17. The FAQ describes nearby cards with fines over $5 and the local block starts at $5. No inference about reciprocal eligibility at exactly $5.
+- NY0412 has placeholder text for registration and several bare service labels. Omitted unsupported details and cited the FAQ for pass loans without inferring admission coverage.
+
 ### Worker 3 · Third identity review, after PR #264
 
 - CO0017. The municipal page names Cañon City Public Library and gives its location as Canon City, CO. Kept each spelling as published.
@@ -6383,3 +6430,17 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - TX0030 remains pending after eight pages. The main branch address lacks city and state together on the same page.
 - TX0048’s [county page](https://www.jeffdaviscounty.texas.gov/page/CountyLibrary) identifies Jeff Davis County Library and gives its hours. The separate library site excludes automated access. No service was inferred from the contact information.
 - TX0042’s [contact page](https://www.farmersvilletx.com/library/page/contact-us) says 203 Orange Street. The survey says 203 Orange Ave. That discrepancy remains unresolved. No alias was approved. The city’s [Libby page](https://www.farmersvilletx.com/library/page/e-books-libby-app) separately pairs the full roster name with Farmersville, TX.
+
+### Shard 3 · Texas · 2027-01-02
+
+- TX0050’s robots rules exclude the library services paths for resident cards and research tools. No request went to either path. The [branch list](https://www.fortworthtexas.gov/departments/library/branches) identifies the community library at 200 Texas Street, distinct from the city hall footer and History Center.
+- TX0045’s county page says Wilson County Libraries and lists 1103 4th Street in Floresville. The linked library site gives the full survey name and matching location. Services and card terms are cited to the library site.
+- TX0054’s [home page](https://www.frionalibrary.org/) prints ZIP 79005. The directory and survey use 79035. The page matches the exact library name and Friona, Texas. The snapshot preserves the printed ZIP without correction.
+- TX0056’s [site](https://rosenberg-library.org/) uses Sealy Ave. where the survey has Sealy St. The exact library name and Galveston, Texas appear together. The street suffix was not used for an alias.
+- TX0061 and TX0064 show an electronic resources suspension notice. The catalog listings alone were not treated as active subscriptions. The Gilmer Mirror digitization announcement at Upshur County separately directs readers to the archive.
+- TX0070 redirected its robots request to a path on cms3.revize.com. That host’s robots rules excluded the path, so no library content was requested.
+- TX0077 remains pending. [Groveton’s library page](https://cityofgroveton.com/public-library/) lists Ethel Reese Library at 126 W. 1st St., while the survey has Ethel R Reese Public Library at 125 W First St. The street number difference prevents a name variant match.
+- TX0062’s directory host failed certificate verification. The [Georgetown catalog](https://catalog.georgetowntexas.gov/catalog/) identifies the library by name and address. No certificate checks were disabled.
+- TX0068 remains pending. The [city page](https://www.arlingtontx.gov/City-Services/Library) lists a municipal address, insufficient to match a library name variant. The linked library host disallows GPTBot.
+- TX0072 and TX0079 remain pending. Grand Saline’s website returned 404 on both the home and About Us paths. No verified current site was found for Gruver. Neither was classified as having no website.
+- TX0071’s interlibrary loan page announces a break through January 4, 2027. The citation and service name preserve the temporary suspension.

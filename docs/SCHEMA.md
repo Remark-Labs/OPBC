@@ -107,6 +107,15 @@ and library classification checks. Only the words “public”, “free”,
 at the end. Other words must match in order. The roster name must be unique
 in its state and the alternate cannot match another system there.
 
+For Minnesota’s Arrowhead Library System, a `parent` proof saves the
+directory heading and a single entry with the library name, phone and
+full address. Check the name, town, state, ZIP and phone against the survey.
+To use its homepage link as `website`, save the exact link target directly
+above the name and match the survey street too. The local `listed_by` proof
+must reproduce the same library name on the exact linked homepage. See
+[International Falls](../data/identities/MN/MN0021.json). A digital
+collection listing alone cannot establish regional card eligibility.
+
 A Montana ASPeN organization profile must match the state-assigned
 `LIBID` in the [survey extract](../data/montana-survey.json). It establishes
 identity only. To verify the listed website, save the directory heading,
@@ -220,6 +229,20 @@ line in the dated snapshot, plus the evidence below.
   against the survey. A different spelling on the local page still needs
   its own proof. Collection citations must reproduce the provider’s exact
   entry and date. See [Owatonna](../data/identities/MN/MN0085.json).
+- Plum Creek’s shared e-book statement comes from the verified Wabasso
+  city page. Its use for other libraries requires the exact member entry
+  and an independent office or library proof. On the Plum Creek list,
+  Luverne follows the Rock County name and Hendricks is omitted before
+  Siverson. Match the remaining words exactly and verify the town in the
+  office row. For Jackson and Marshall retain the complete headquarters
+  label including “Part of” and the system name. Meinders requires the
+  city shown in the roster prefix, the street and state in its location
+  line, and the ten-digit survey phone on the same FAQ.
+- For Minnesota CareerForce, save one location heading and the office
+  block from “Location Details” through the telephone. Match the library
+  town or county, street, ZIP and phone to the survey. The location
+  citation must include the heading and street. It supports only that
+  office’s job-search assistance. Keep the library access finding separate.
 - `member_office` links a partner’s shortened participant name to an
   independent `office_row` using `linked_to`. Register the exact label by
   survey ID, the heading, and the allowed URLs in `data/partners.json`.

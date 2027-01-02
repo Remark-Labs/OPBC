@@ -1,12 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://meinderslibrary.com/",
-    "https://meinderslibrary.com/about/",
-    "https://meinderslibrary.com/about/policies/",
-    "https://meinderslibrary.com/faqs/",
-    "https://meinderslibrary.com/quick-links/",
-    "https://plumcreeklibrary.overdrive.com/support/card"
+  "proofs": [
+    {
+      "role": "library",
+      "name": "Meinders Community Library",
+      "location": "Pipestone MN",
+      "url": "https://meinderslibrary.com/faqs/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-meinders-2027-01-01.txt.gz",
+      "sources": [
+        "https://meinderslibrary.com/",
+        "https://meinderslibrary.com/about/",
+        "https://meinderslibrary.com/about/policies/",
+        "https://meinderslibrary.com/faqs/",
+        "https://meinderslibrary.com/quick-links/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
