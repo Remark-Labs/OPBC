@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.sterlingheights.gov/1233/Services",
-    "https://www.sterlingheights.gov/1234/Library-Cards",
-    "https://www.sterlingheights.gov/1235/Resources",
-    "https://www.sterlingheights.gov/1264/Digital-Checkouts",
-    "https://www.sterlingheights.gov/1578/Get-a-Library-Card",
-    "https://www.sterlingheights.gov/2136/Library",
-    "https://www.sterlingheights.gov/666/Loan-Periods",
-    "https://www.sterlingheights.gov/682/Renewals-Holds"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.sterlingheights.gov/666/Loan-Periods",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Sterling Heights Library",
+      "location": "Sterling Heights, MI",
+      "sources": [
+        "https://www.sterlingheights.gov/1233/Services",
+        "https://www.sterlingheights.gov/1234/Library-Cards",
+        "https://www.sterlingheights.gov/1235/Resources",
+        "https://www.sterlingheights.gov/1264/Digital-Checkouts",
+        "https://www.sterlingheights.gov/1578/Get-a-Library-Card",
+        "https://www.sterlingheights.gov/2136/Library",
+        "https://www.sterlingheights.gov/666/Loan-Periods",
+        "https://www.sterlingheights.gov/682/Renewals-Holds"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

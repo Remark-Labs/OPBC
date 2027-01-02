@@ -1,13 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://ssldl.info/",
-    "https://ssldl.info/3d-print-request/",
-    "https://ssldl.info/drive-up-and-locker-pickup/",
-    "https://ssldl.info/get-a-card/",
-    "https://ssldl.info/homebound-delivery/",
-    "https://ssldl.info/resources/",
-    "https://ssldl.info/services/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://ssldl.info/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Salem-South Lyon District Library",
+      "location": "South Lyon, MI",
+      "sources": [
+        "https://ssldl.info/",
+        "https://ssldl.info/3d-print-request/",
+        "https://ssldl.info/drive-up-and-locker-pickup/",
+        "https://ssldl.info/get-a-card/",
+        "https://ssldl.info/homebound-delivery/",
+        "https://ssldl.info/resources/",
+        "https://ssldl.info/services/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
