@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.navajocountylibraries.org/",
-    "https://www.navajocountylibraries.org/act-one-culture-pass/",
-    "https://www.navajocountylibraries.org/databases/",
-    "https://www.navajocountylibraries.org/ebooks-eaudiobooks/",
-    "https://www.navajocountylibraries.org/librarymember/whiteriver-public-library/"
+  "proofs": [
+    {
+      "role": "parent",
+      "url": "https://www.navajocountylibraries.org/librarymember/whiteriver-public-library/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Whiteriver Public Library",
+      "location": "Whiteriver, AZ",
+      "sources": [
+        "https://www.navajocountylibraries.org/",
+        "https://www.navajocountylibraries.org/act-one-culture-pass/",
+        "https://www.navajocountylibraries.org/databases/",
+        "https://www.navajocountylibraries.org/ebooks-eaudiobooks/",
+        "https://www.navajocountylibraries.org/librarymember/whiteriver-public-library/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

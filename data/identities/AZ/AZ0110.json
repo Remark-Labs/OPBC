@@ -1,12 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.bensonaz.gov/189/Benson-Public-Library",
-    "https://www.bensonaz.gov/202/Culture-Passes",
-    "https://www.bensonaz.gov/270/Kanopy-and-Kanopy-Kids",
-    "https://www.bensonaz.gov/271/Kids-Read-Away-Your-Overdue-Fines",
-    "https://www.bensonaz.gov/272/Story-Time",
-    "https://www.bensonaz.gov/336/Programs"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.bensonaz.gov/189/Benson-Public-Library",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Benson Public Library",
+      "location": "Benson, AZ",
+      "sources": [
+        "https://www.bensonaz.gov/189/Benson-Public-Library",
+        "https://www.bensonaz.gov/202/Culture-Passes",
+        "https://www.bensonaz.gov/270/Kanopy-and-Kanopy-Kids",
+        "https://www.bensonaz.gov/271/Kids-Read-Away-Your-Overdue-Fines",
+        "https://www.bensonaz.gov/272/Story-Time",
+        "https://www.bensonaz.gov/336/Programs"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

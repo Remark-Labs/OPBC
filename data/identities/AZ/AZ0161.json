@@ -1,14 +1,34 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.pinetoplakesideaz.gov/371/Get-a-Library-Card",
-    "https://www.pinetoplakesideaz.gov/372/Manage-Your-Account",
-    "https://www.pinetoplakesideaz.gov/392/Library",
-    "https://www.pinetoplakesideaz.gov/399/Computers-Wifi",
-    "https://www.pinetoplakesideaz.gov/409/Borrow",
-    "https://www.navajocountylibraries.org/act-one-culture-pass/",
-    "https://www.navajocountylibraries.org/ebooks-eaudiobooks/",
-    "https://www.navajocountylibraries.org/librarymember/pinetop-lakeside-public-library/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.pinetoplakesideaz.gov/371/Get-a-Library-Card",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Pinetop-Lakeside Public Library",
+      "location": "Pinetop-Lakeside, AZ",
+      "sources": [
+        "https://www.pinetoplakesideaz.gov/371/Get-a-Library-Card",
+        "https://www.pinetoplakesideaz.gov/372/Manage-Your-Account",
+        "https://www.pinetoplakesideaz.gov/392/Library",
+        "https://www.pinetoplakesideaz.gov/399/Computers-Wifi",
+        "https://www.pinetoplakesideaz.gov/409/Borrow"
+      ]
+    },
+    {
+      "role": "parent",
+      "url": "https://www.navajocountylibraries.org/librarymember/pinetop-lakeside-public-library/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-2.txt.gz",
+      "name": "Pinetop- Lakeside Public Library",
+      "location": "Pinetop-Lakeside, AZ",
+      "sources": [
+        "https://www.navajocountylibraries.org/act-one-culture-pass/",
+        "https://www.navajocountylibraries.org/ebooks-eaudiobooks/",
+        "https://www.navajocountylibraries.org/librarymember/pinetop-lakeside-public-library/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
