@@ -208,6 +208,18 @@ line in the dated snapshot, plus the evidence below.
   Give one additional citation for the specific member on the same dated
   page. Preserve both in its snapshot. A reciprocal list does not establish
   which formats are in the home collection.
+  For Minnesota, preserve the survey ZIP and full office phone when the
+  direction follows the street type in Pine Island or Brownsdale. Require
+  the phone directly after the address on Comfrey’s municipal library page.
+  [Lake City](../data/identities/MN/MN0081.json) names its town and
+  southeastern Minnesota in adjoining sentences. Its proof also requires
+  the independent office row and SELCO membership.
+- Minnesota `member_labels` in the partner registry bind a reviewed provider
+  spelling to a single survey ID and verified local page. Preserve the
+  entire entry, including any county or combined label. Check each county
+  against the survey. A different spelling on the local page still needs
+  its own proof. Collection citations must reproduce the provider’s exact
+  entry and date. See [Owatonna](../data/identities/MN/MN0085.json).
 - `member_office` links a partner’s shortened participant name to an
   independent `office_row` using `linked_to`. Register the exact label by
   survey ID, the heading, and the allowed URLs in `data/partners.json`.

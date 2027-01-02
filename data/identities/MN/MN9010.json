@@ -1,13 +1,31 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://winnebago.tdslib.org/",
-    "https://winnebago.tdslib.org/about-us",
-    "https://winnebago.tdslib.org/faq",
-    "https://winnebago.tdslib.org/muir-library-policies",
-    "https://winnebago.tdslib.org/services",
-    "https://tds.overdrive.com/support/card",
-    "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://winnebago.tdslib.org/about-us",
+      "date_read": "2027-01-01",
+      "snapshot": "id-regional-2027-01-01.txt.gz",
+      "name": "Muir Library",
+      "location": "Winnebago, MN",
+      "sources": [
+        "https://winnebago.tdslib.org/",
+        "https://winnebago.tdslib.org/about-us",
+        "https://winnebago.tdslib.org/faq",
+        "https://winnebago.tdslib.org/muir-library-policies",
+        "https://winnebago.tdslib.org/services"
+      ]
+    },
+    {
+      "url": "https://tds.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn-tds-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://tds.overdrive.com/support/card"
+      ],
+      "linked_to": "https://winnebago.tdslib.org/about-us"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

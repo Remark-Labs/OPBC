@@ -111,28 +111,18 @@
     },
     {
       "type": "newspapers_and_magazines",
-      "name": "OverDrive",
-      "details": "Read magazines from the SELCO collection.",
+      "name": "SELCO OverDrive Digital Collection",
+      "details": "Access digital magazines in the shared SELCO collection.",
       "limits": "unknown",
-      "restrictions": "SELCO library card.",
-      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
-      "url": "https://selco.overdrive.com/support/card",
-      "date_read": "2027-01-01",
+      "restrictions": "Participating SELCO libraries.",
+      "quote": "Established in 2012, the SELCO OverDrive Digital Collection is a regional collection of ebooks, audiobooks and digital magazines.",
+      "url": "https://sels.selco.info/public-library-resources/overdrive",
+      "date_read": "2027-01-02",
       "additional_sources": [
         {
-          "quote": "Magazines",
           "url": "https://selco.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
-          "url": "https://selco.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Northfield Public Library",
-          "url": "https://selco.overdrive.com/support/card",
-          "date_read": "2027-01-01"
+          "date_read": "2027-01-02",
+          "quote": "Northfield Public Library"
         }
       ]
     },
@@ -400,11 +390,6 @@
       "snapshot": "2027-01-01-mn084d.txt.gz"
     },
     {
-      "url": "https://selco.overdrive.com/support/card",
-      "date_read": "2027-01-01",
-      "snapshot": "2027-01-01-mn-selco.txt.gz"
-    },
-    {
       "url": "https://mynpl.org/cool-things-we-lend",
       "date_read": "2027-01-01",
       "snapshot": "2027-01-01-mn084t.txt.gz"
@@ -428,6 +413,11 @@
       "url": "https://selco.overdrive.com/support/card",
       "date_read": "2027-01-02",
       "snapshot": "id-mn-selco-2027-01-02.txt.gz"
+    },
+    {
+      "url": "https://sels.selco.info/public-library-resources/overdrive",
+      "date_read": "2027-01-02",
+      "snapshot": "selco-collection-2027-01-02.txt.gz"
     }
   ]
 }
