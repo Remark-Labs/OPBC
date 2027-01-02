@@ -5620,6 +5620,15 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, Maine ME0036 through ME0066
+
+- Checked 26 systems using the [Maine directory](https://publiclibraries.com/state/maine/) and independent discovery. Verified 20 library identities. No confirmed wrong assignments, removals or re-citations.
+- ME0036, ME0044 and ME0053 municipal hosts exclude GPTBot. No content requested. ME0037 uses the full Association name in its own footer. ME0038’s city page describes Calais computer access without stating registration rules. ME0039’s free public computers and laptops have separate requirements. ME0040 limits teen Kindle use to one hour in the building.
+- ME0041’s statewide Libby transition is prospective. ME0042’s 2025 activities are excluded. ME0043 describes free membership without requiring residency. ME0046’s visitor deposit is refundable subject to the September 30 deadline. ME0049’s [homepage](https://www.cherryfieldlibrary.com/) says interlibrary loan is free but the [policy](https://www.cherryfieldlibrary.com/policies.html) specifies $3 per request. Retained both excerpts and omitted a price from the description.
+- ME0055’s Portland card is separate from Bonney membership. Its Libby announcement is dated for February 2. ME0057 lists services without a supporting sentence. ME0058’s card link redirected to an application, so used its public borrowing page for fees and eligibility. ME0059’s private workspaces have age, time and card requirements distinct from the shared room.
+- ME0060’s [robots URL](https://www.skidompha.org/robots.txt) timed out on two distinct HTTPS connections on January 2, each after 18 seconds. ME0061’s Ancestry access is on site. ME0062’s genealogy access requires library Wi-Fi. ME0063’s unlabeled dollar price was omitted. ME0064’s museum pass label had no service sentence. ME0065 searches by library, municipality, street and telephone found listings, town reports and regional history only. ME0066’s seasonal deposit is refundable. The local newspaper archives have differing end years, so only the start is stated.
+- ME0045 pending. [Maine directory](https://publiclibraries.com/state/maine/) and [Casco Public Library](https://www.cascopubliclibrary.org/). No complete town and state in public HTML on six pages including contact and policies. No linked files opened.
+
 ## Worker 2, 2027-01-02, Maine ME0006 through ME0035
 
 - Checked 27 systems against the [Maine directory](https://publiclibraries.com/state/maine/). Verified 22 sites. No confirmed wrong assignments, removals or re-citations. CA0196 and FL8002 still match the full survey streets and ZIPs in the alias registry.
