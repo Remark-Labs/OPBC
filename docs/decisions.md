@@ -2955,6 +2955,26 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-02 · Worker 5 · Batch 31
+- NC0040 official name adds Public. The library and administrative survey agree on 201 N Tradd Street, Statesville 28677 despite the secondary outlet directory listing 28687. The printing rate says “.30 cents” so the amount remains unknown.
+- NC0041 lists both 1–2 and 3–5 business days for virtual card processing. Omitted the turnaround estimate.
+- NC0043 uses the plural Madison County Public Libraries. The county links the site, whose Marshall address matches 1335 N Main Street and ZIP 28753 in the survey.
+- NC0042 documents the closure of Hawkins Avenue and identifies the new main library at 1740 Bragg Street in Sanford. Its card page gives conflicting $5 account block thresholds, so no exact threshold was asserted.
+- NC0048 held. Onslow County returned HTTP 403 for robots.txt. No library pages requested without verified rules.
+- NC0046 held. The Braswell site names the library and mentions Rocky Mount events, but the eight pages do not confirm the library location with state.
+- NC0047 county services page identifies the main library at 230 Grace Street in Wilmington instead of the survey address on Chestnut Street. The full roster name and city and state match.
+- NC0051 describes a paid annual nonresident card but provides no price in the eligibility text. Amount left unknown.
+- NC0053 reports printing rates as “.20 cents” and “.50 cents” per page. Kept the original wording in the source and omitted amounts from the summary because the units are ambiguous.
+- NC0055 uses RPL Headquarters on the library branch page with the exact survey address and ZIP. The card page explicitly pairs Rowan Public Library with RPL. No amount given for the nonresident fee.
+- NC0056 held. The site places the main location in Rutherfordton. Its references to Spindale describe a separate municipal library, not the roster headquarters.
+- NC0050 references a bookmobile schedule ending June 2026 and conflicting read-along quantities. No specific schedule or read-along maximum recorded.
+- NC0060 directs readers to a notice about changes to hoopla without confirming current access. Omitted hoopla and retained the named film and concert services.
+- NC0057 county branch directory names the Sampson-Clinton Public Library catalog and places both library services and the J.C. Holliday branch at the survey address in Clinton.
+- NC0052 card page identifies Randolph County Public Library headquarters at the survey street and ZIP. Used only its public student benefit sentence and excluded account instructions.
+- NC0075 official town page confirms the library department and street. Its linked domain redirects to an HTTP address. Used the town’s explicit services only and omitted the unclear phrase “wireless hotpots”.
+- NC0061 Union County library locations page labels the Monroe facility Main Library and gives the exact survey street and ZIP. The card page identifies Union County Library. Pass eligibility is quoted by card type without inferring that other cards qualify.
+- NC0062 omits H. Leslie from the displayed name but matches the survey address and ZIP. The printing page says PrinterOn is unavailable. Recorded computer printing only.
+
 ## 2027-01-02 · Worker 5 · Batch 30
 - NC0007 held. Dare County reported East Albemarle Regional Library would dissolve at the end of June 2026. Pasquotank County’s NC Kids instructions still mention the old system, but do not establish current regional eligibility.
 - NC0008 kept the Marianna Black Library service list specific to Bryson City. Left nonresident fees unknown because the fee table has no accompanying eligibility sentence.
