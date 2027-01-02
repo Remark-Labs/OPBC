@@ -86,6 +86,25 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Replace six withdrawn locations with library contact details
+
+Reviewed the 12 unresolved systems with prior location withdrawals. Re-read
+eight previously visited public pages, preserving the contact blocks omitted
+by earlier extraction. Six now have independent same-site matches to the
+roster name, city and state and the survey street address and ZIP.
+
+- ID0105 uses the library contact at 201 Fourth Avenue East. Exclude art tour locations.
+- IN0029 uses 564 State Street. IN0215 uses 536 Fifth Street in Columbus.
+- MA0002 uses Acton Memorial at 486 Main St. The same page also lists West Acton.
+- MA0128 uses 99 Main Street on the homepage. The FAQ remains withdrawn.
+- MA0136 uses 250 Chestnut Street from the library homepage.
+
+The six original errors stay in the log. All 221 perks and all card fields
+are unchanged. Zero confirmed wrong-library assignments, removals or
+re-citations in this review. GA0038’s about page lacks a location. MA0117
+has a valid address but the vendor uses a different name. Those two reviews
+remain open along with FL0025, AL0106, ID0009 and ID0092.
+
 ## 2027-01-02 · Minnesota exchange, 18 further member checks
 
 Checked 18 systems with unique matching member rows. Re-read 15 local
