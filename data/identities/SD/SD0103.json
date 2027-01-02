@@ -1,9 +1,37 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://cityofpresho.com/links/",
-    "https://southdakota.overdrive.com/support/card",
-    "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx"
+  "proofs": [
+    {
+      "url": "https://cityofpresho.com/links/",
+      "snapshot": "id-local-names-2027-01-02.txt.gz",
+      "date_read": "2027-01-02",
+      "role": "library",
+      "sources": [
+        "https://cityofpresho.com/links/"
+      ],
+      "name": "PRESHO PUBLIC LIBRARY",
+      "location": "Presho, SD"
+    },
+    {
+      "url": "https://southdakota.overdrive.com/support/card",
+      "snapshot": "id-lending-2027-01-02.txt.gz",
+      "date_read": "2027-01-02",
+      "role": "vendor",
+      "sources": [
+        "https://southdakota.overdrive.com/support/card"
+      ],
+      "linked_to": "https://cityofpresho.com/links/"
+    },
+    {
+      "url": "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx",
+      "snapshot": "id-titles-2027-01-02.txt.gz",
+      "date_read": "2027-01-02",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx"
+      ],
+      "linked_to": "https://cityofpresho.com/links/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

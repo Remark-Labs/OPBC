@@ -6,20 +6,20 @@ The coordinator uses `--write` to refresh this report and the README together.
 
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
-| 1. Final library statuses | 3,913 | 5,336 | Missing files: 5,225. Provisional outages: 111. |
-| 2. Site coverage | 2,191 | 7,058 | 5,225 missing and 1,833 access or identity reviews open. Outstanding retry days: 121. |
-| 3. Perk evidence | 73,946 perks checked | 5,225 systems and 52 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
-| 4. Card fields | 4,024 systems | 5,225 systems | 6,237 quoted answers, 6,237 checked against archived text. 1,884 records have all six answers unknown. |
+| 1. Final library statuses | 3,963 | 5,286 | Missing files: 5,175. Provisional outages: 111. |
+| 2. Site coverage | 2,234 | 7,015 | 5,175 missing and 1,840 access or identity reviews open. Outstanding retry days: 121. |
+| 3. Perk evidence | 75,072 perks checked | 5,175 systems and 52 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
+| 4. Card fields | 4,074 systems | 5,175 systems | 6,313 quoted answers, 6,313 checked against archived text. 1,908 records have all six answers unknown. |
 | 5. State and DC records | 38 | 13 | Files: 38. Topics reviewed: 152/204. Supported benefits: 1374. |
 | 6. Accuracy audits | 0 precision, 0 recall | 100 precision, 30 recall | Awaiting a complete sampling frame and independent reviews. |
 | 7. README | 2 fields | 2 fields | Counts and as-of date computed. Both measured figures pending. |
 
 ## Source identity audit
 
-Checked 4,024 records. 2,344 have identity evidence for all content sources,
-314 document an access or discovery attempt without content, and
-1,366 still need source verification. These flagged records contain 25,481 perks.
-Across library and host pairs, 3,071 have matching evidence and 1,749 remain unresolved.
+Checked 4,074 records. 2,397 have identity evidence for all content sources,
+317 document an access or discovery attempt without content, and
+1,360 still need source verification. These flagged records contain 25,463 perks.
+Across library and host pairs, 3,136 have matching evidence and 1,733 remain unresolved.
 
 Confirmed wrong-library records: 0. Incorrect location proofs withdrawn: 18 systems.
 Systems with out-of-scope citations corrected: 121. Perks removed for identity errors: 103.
@@ -36,13 +36,13 @@ Records with unresolved sources are excluded from local reads. Their archived cl
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 1 | 1,548 | 425 | 297 | 1,123 | 84 |
 | 2 | 1,536 | 849 | 404 | 687 | 313 |
-| 3 | 1,536 | 708 | 404 | 828 | 170 |
-| 4 | 1,549 | 469 | 182 | 1,080 | 233 |
+| 3 | 1,536 | 733 | 426 | 803 | 170 |
+| 4 | 1,549 | 469 | 185 | 1,080 | 227 |
 | 5 | 1,537 | 740 | 425 | 797 | 217 |
-| 6 | 1,543 | 833 | 435 | 710 | 349 |
-| **All** | 9,249 | 4,024 | 2,147 | 5,225 | 1,366 |
+| 6 | 1,543 | 858 | 453 | 685 | 349 |
+| **All** | 9,249 | 4,074 | 2,190 | 5,175 | 1,360 |
 
-`blocked_by_robots` 233 · `done` 3,584 · `no_website` 49 · `nothing_found` 115 · `site_unreachable` 43
+`blocked_by_robots` 236 · `done` 3,625 · `no_website` 49 · `nothing_found` 121 · `site_unreachable` 43
 
 ## Evidence checks
 
@@ -50,10 +50,10 @@ The offline validator checks source URLs and dates. It matches all perk quotes
 and archived card quotes to saved text after normalizing whitespace. A match cannot establish that a claim
 is true. [Independent audits](ACCURACY.md) test meaning and missed benefits separately.
 A read requires a content page. Flagged title-only or navigation-only visits stay unread.
-Partner evidence supports benefits for 598 systems without a substantive local read.
+Partner evidence supports benefits for 601 systems without a substantive local read.
 Of these, 20 have no identifiable local website,
 0 remained unreachable after retries and
-578 still need local review. These systems stay outside the read count.
+581 still need local review. These systems stay outside the read count.
 Of the 111 provisional outages, 68 have partner evidence.
 A missing website, blocked visit or outage
 requires individual site review. Outages also remain provisional for condition 1 until
@@ -849,6 +849,9 @@ two later, distinct UTC retry days are documented.
 - NE0106 — `blocked_by_robots`
 - NE0142 — `blocked_by_robots`
 - NE0187 — `site_unreachable` — initial failure details needed
+- NE0205 — `done` — local site blocked by robots ([review](../data/reviews/NE0205.json))
+- NE0211 — `done` — local site blocked by robots ([review](../data/reviews/NE0211.json))
+- NE0233 — `done` — local site blocked by robots ([review](../data/reviews/NE0233.json))
 - NH0006 — `blocked_by_robots`
 - NH0009 — `blocked_by_robots`
 - NH0011 — `site_unreachable` — 1/2 retry days, next eligible 2027-01-03 UTC ([review](../data/reviews/NH0011.json))
@@ -894,6 +897,9 @@ two later, distinct UTC retry days are documented.
 - NJ0186 — `blocked_by_robots`
 - NJ0199 — `blocked_by_robots`
 - NJ0200 — `site_unreachable` — initial failure details needed
+- NJ0228 — `blocked_by_robots`
+- NJ0240 — `blocked_by_robots`
+- NJ0243 — `blocked_by_robots`
 - NV0006 — `blocked_by_robots`
 - NV0014 — `done` — substantive read pending ([review](../data/reviews/NV0014.json))
 - NV0018 — `done` — substantive read pending ([review](../data/reviews/NV0018.json))

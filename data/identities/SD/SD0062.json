@@ -1,20 +1,38 @@
 {
   "proofs": [
     {
-      "role": "library",
       "url": "https://lakeandes.yoursdlibrary.org/",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-1.txt.gz",
-      "name": "Lake Andes Public Library",
-      "location": "Lake Andes, SD",
+      "snapshot": "id-local-names-2027-01-02.txt.gz",
+      "date_read": "2027-01-02",
+      "role": "library",
       "sources": [
         "https://lakeandes.yoursdlibrary.org/"
-      ]
+      ],
+      "name": "Lake Andes Public Library",
+      "location": "Lake Andes, SD"
+    },
+    {
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "snapshot": "id-parks-2027-01-02.txt.gz",
+      "date_read": "2027-01-02",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/sdstateparks/participating.aspx"
+      ],
+      "linked_to": "https://lakeandes.yoursdlibrary.org/",
+      "member_name": "Lake Andes Carnegie Public Library"
+    },
+    {
+      "url": "https://southdakota.overdrive.com/support/card",
+      "snapshot": "id-lending-2027-01-02.txt.gz",
+      "date_read": "2027-01-02",
+      "role": "vendor",
+      "sources": [
+        "https://southdakota.overdrive.com/support/card"
+      ],
+      "linked_to": "https://lakeandes.yoursdlibrary.org/"
     }
   ],
-  "unresolved": [
-    "https://southdakota.overdrive.com/support/card",
-    "https://library.sd.gov/sdstateparks/participating.aspx"
-  ],
+  "unresolved": [],
   "attempted": null
 }

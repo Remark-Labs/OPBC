@@ -12,12 +12,40 @@
         "https://www.alcesterlibrary.com/about-us",
         "https://www.alcesterlibrary.com/resources"
       ]
+    },
+    {
+      "url": "https://alcester.sdcity.gov/library",
+      "snapshot": "id-local-names-2027-01-02.txt.gz",
+      "date_read": "2027-01-02",
+      "role": "library",
+      "sources": [
+        "https://alcester.sdcity.gov/library"
+      ],
+      "name": "Alcester Public Library",
+      "location": "Alcester, SD"
+    },
+    {
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "snapshot": "id-parks-2027-01-02.txt.gz",
+      "date_read": "2027-01-02",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/sdstateparks/participating.aspx"
+      ],
+      "linked_to": "https://alcester.sdcity.gov/library",
+      "member_name": "Alcester Community Library"
+    },
+    {
+      "url": "https://southdakota.overdrive.com/support/card",
+      "snapshot": "id-lending-2027-01-02.txt.gz",
+      "date_read": "2027-01-02",
+      "role": "vendor",
+      "sources": [
+        "https://southdakota.overdrive.com/support/card"
+      ],
+      "linked_to": "https://alcester.sdcity.gov/library"
     }
   ],
-  "unresolved": [
-    "https://alcester.sdcity.gov/library",
-    "https://southdakota.overdrive.com/support/card",
-    "https://library.sd.gov/sdstateparks/participating.aspx"
-  ],
+  "unresolved": [],
   "attempted": null
 }

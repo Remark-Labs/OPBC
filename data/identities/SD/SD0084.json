@@ -1,20 +1,39 @@
 {
   "proofs": [
     {
-      "role": "library",
       "url": "https://pottercounty.yoursdlibrary.org/",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-1.txt.gz",
-      "name": "Potter County Free Library",
-      "location": "Gettysburg, SD",
+      "snapshot": "id-local-names-2027-01-02.txt.gz",
+      "date_read": "2027-01-02",
+      "role": "library",
       "sources": [
         "https://pottercounty.yoursdlibrary.org/"
-      ]
+      ],
+      "name": "Potter County Free Library",
+      "location": "Gettysburg, SD"
+    },
+    {
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "snapshot": "id-parks-2027-01-02.txt.gz",
+      "date_read": "2027-01-02",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/sdstateparks/participating.aspx"
+      ],
+      "linked_to": "https://pottercounty.yoursdlibrary.org/",
+      "member_name": "Potter County Library"
+    },
+    {
+      "url": "https://southdakota.overdrive.com/support/card",
+      "snapshot": "id-lending-2027-01-02.txt.gz",
+      "date_read": "2027-01-02",
+      "role": "vendor",
+      "sources": [
+        "https://southdakota.overdrive.com/support/card"
+      ],
+      "linked_to": "https://pottercounty.yoursdlibrary.org/",
+      "member_name": "Potter County Library"
     }
   ],
-  "unresolved": [
-    "https://library.sd.gov/sdstateparks/participating.aspx",
-    "https://southdakota.overdrive.com/support/card"
-  ],
+  "unresolved": [],
   "attempted": null
 }
