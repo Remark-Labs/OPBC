@@ -1,0 +1,950 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Adult residents can apply for a card. Separate application for children.",
+      "quote": "Do you need help with your library card? Select one of the options below to be directed to the correct form. Apply for a new card (For Adult Residents or People Employed in the PWPL service area) Apply for a new Children’s card",
+      "url": "https://pwpl.org/get-a-library-card/",
+      "date_read": "2027-01-02"
+    },
+    "non_residents": {
+      "details": "People employed in the service area can apply.",
+      "quote": "Do you need help with your library card? Select one of the options below to be directed to the correct form. Apply for a new card (For Adult Residents or People Employed in the PWPL service area)",
+      "url": "https://pwpl.org/get-a-library-card/",
+      "date_read": "2027-01-02"
+    },
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Nassau Public Libraries Mobile",
+      "details": "Manage checkouts and holds, see upcoming events and access digital books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Forgot to bring your Library card? Download the new Nassau's Public Libraries Mobile App! With the app, you can easily view and manage your PWPL checkouts & holds, see what events for all ages are coming up at the Library, quickly visit our website, access museum passes, digital books, social media, & more!",
+      "url": "https://pwpl.org/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum passes",
+      "details": "Access passes in the app or reserve them for curbside pickup.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Forgot to bring your Library card? Download the new Nassau's Public Libraries Mobile App! With the app, you can easily view and manage your PWPL checkouts & holds, see what events for all ages are coming up at the Library, quickly visit our website, access museum passes, digital books, social media, & more!",
+      "url": "https://pwpl.org/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "What items are available to reserve for curbside pickup? Anything the library loans out can be held for curbside pickup. This includes the items in our Games and Gadgets collection, our museum passes, and of course, books, movies, and CDs.",
+          "url": "https://pwpl.org/curbside-faqs/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Games and Gadgets",
+      "details": "Reserve games and gadgets for curbside pickup.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "What items are available to reserve for curbside pickup? Anything the library loans out can be held for curbside pickup. This includes the items in our Games and Gadgets collection, our museum passes, and of course, books, movies, and CDs.",
+      "url": "https://pwpl.org/curbside-faqs/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Online reservations",
+      "details": "Place holds in the catalog.",
+      "limits": "unknown",
+      "restrictions": "Library barcode and PIN.",
+      "quote": "How do I reserve an item? Click here to visit our online catalog and get started! To place a reserve using the catalog, search for the item you’re looking for. When you see the correct item, you can click the “Request It” button to the right. From here you will need to enter your library barcode and PIN. If you do not know your PIN, you can reset it from this page or call us for assistance. For further instructions with screenshots, please click here.",
+      "url": "https://pwpl.org/curbside-faqs/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Curbside pickup",
+      "details": "Pick up loanable items during visiting hours after notification. Staff bring items to the car.",
+      "limits": "No overdue fines for curbside checkouts. Return boxes available around the clock.",
+      "restrictions": "unknown",
+      "quote": "Once your items are ready for pickup, we will notify you via email or phone. Once you’ve received that notification, you can come during our curbside hours to pick up your materials. When is curbside pickup available? Currently, you may pick up your items during our normal visiting hours, Monday, Tuesday, Thursday, or Friday from 9am-9pm, Wednesday from 11am-9pm, Saturday from 9am-5pm or Sunday from 1pm-5pm. What items are available to reserve for curbside pickup? Anything the library loans out can be held for curbside pickup. This includes the items in our Games and Gadgets collection, our museum passes, and of course, books, movies, and CDs.",
+      "url": "https://pwpl.org/curbside-faqs/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "What happens when I come for pickup? Pull up to the front entrance and text your name to 516-415-0744, and a PWPL staff member will bring out your books and materials right to your car. How do I return my materials? We’ll have our return boxes available 24/7 for returns and will also accept returns when you come for pickup. What if I’m late returning? There are no overdue fines on items checked out via our curbside service but we do ask you return your items when you are finished with them so others can enjoy them too.",
+          "url": "https://pwpl.org/curbside-faqs/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Book and movie recommendations",
+      "details": "Request a librarian-selected collection for curbside pickup.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "What if I don’t know what I want to check out? You can fill out one of our book or movie recommendation forms to get a selection of materials put together by our librarians, which you can then pickup via the curbside service. You will be notified when your recommendations are ready for pickup.",
+      "url": "https://pwpl.org/curbside-faqs/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "3D prints",
+      "details": "Collect 3D prints at curbside.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "What if I need to print something? We are currently offering curbside pickup of both paper printouts and 3D prints. For more information on how to submit documents for printing, please click here.",
+      "url": "https://pwpl.org/curbside-faqs/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Use one of 20 computers in the Computer Center or children’s computers for younger students.",
+      "limits": "unknown",
+      "restrictions": "Computer Center for adults and grade seven or higher. Sign in by name or card number.",
+      "quote": "There are currently 20 computers available in the Computer Center. Who may use the computers? All adults, and any students 7th grade and up, may use the computers in the Computer Center. Children not yet in 7th grade may use the computers in the Children’s Room. How do I sign up? How long can I stay on? Simply choose any available computer and sign in with a name or library card number.",
+      "url": "https://pwpl.org/computer/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Can I save my work on the computers? You must use a USB flash drive to save your work or to save a download from the Internet. Our computers delete all downloaded and saved material upon sign-off.",
+          "url": "https://pwpl.org/computer/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Computer help",
+      "details": "Ask staff for basic computer guidance.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Can I get help with the computers? Absolutely. While we generally can’t provide in-depth training, we can provide simple guidance and instruction. If the staff member who’s on duty can’t help, he or she may be able to call someone who can, or tell you when someone who can help will be at the desk. Tasks that require extensive assistance may best be completed through a Tech One-on-One reservation. Click here to schedule an appointment.",
+      "url": "https://pwpl.org/computer/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Computer classes",
+      "details": "Attend single-session computer classes.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Do you have computer classes? Yes we do. Watch the library calendar for dates! The classes here are single session classes. Our Linkedin Learning subscription offers an extensive listing of video-based Computer Instruction. If you’re looking for something more in-depth, try Adult Ed at the Port Washington Public Schools; catalogs are available at the Library’s Reference Desk.",
+      "url": "https://pwpl.org/computer/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing and copying",
+      "details": "Use a daily printing or copying credit on guest or library cards. Paper prints can be collected curbside.",
+      "limits": "$0.50 free daily without rollover. Additional pages $0.05 black and white or $0.10 color.",
+      "restrictions": "unknown",
+      "quote": "Can I print from the computers? Is there a charge? Yes. Everyone receives 50 cents of free printing/copying each day. The free 50 cents is automatically applied to both guest cards and library cards and is non-cumulative, the free printing balance resets to 50 cents each day. For print jobs that will cost more than 50 cents, money can still be added to cards at the Add Value Stations. Additional pages beyond 50 cents cost 5 cents a page for Black and White and 10 cents a page for Color. Free printing is supported by the Friends of the Port Washington Public Library (FOL). In addition to traditional printing, we now also offer poster printing. Poster printing costs $2.00/foot and we have glossy, matte, and waterproof vinyl available as paper options.",
+      "url": "https://pwpl.org/computer/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "What if I need to print something? We are currently offering curbside pickup of both paper printouts and 3D prints. For more information on how to submit documents for printing, please click here.",
+          "url": "https://pwpl.org/curbside-faqs/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Poster printing",
+      "details": "Print posters on glossy, matte or waterproof vinyl.",
+      "limits": "$2 per foot.",
+      "restrictions": "unknown",
+      "quote": "Can I print from the computers? Is there a charge? Yes. Everyone receives 50 cents of free printing/copying each day. The free 50 cents is automatically applied to both guest cards and library cards and is non-cumulative, the free printing balance resets to 50 cents each day. For print jobs that will cost more than 50 cents, money can still be added to cards at the Add Value Stations. Additional pages beyond 50 cents cost 5 cents a page for Black and White and 10 cents a page for Color. Free printing is supported by the Friends of the Port Washington Public Library (FOL). In addition to traditional printing, we now also offer poster printing. Poster printing costs $2.00/foot and we have glossy, matte, and waterproof vinyl available as paper options.",
+      "url": "https://pwpl.org/computer/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Use flatbed scanners or South Wing feeder scanners.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Is a scanner provided? Currently, we have one PC and one Mac with attached flatbed scanners. We also have additional scanners with a feeder tray available for use in our South Wing.",
+      "url": "https://pwpl.org/computer/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "document_services",
+      "name": "MobilePrint",
+      "details": "Print from a personal device.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Will I be able to print from my own device? We offer a MobilePrint service. For instructions on how to use this service, click here.",
+      "url": "https://pwpl.org/computer/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Use the public wireless network.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Can I use WiFi in the library? We do offer a public WiFi network. The network name is PWPL-Hotspot. While connected to our network, you must abide by the library’s Acceptable Use policy.",
+      "url": "https://pwpl.org/computer/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Notary public",
+      "details": "Visit the Administration Wing on weekdays. Appointments strongly encouraged.",
+      "limits": "No certification of copies, photos or protests.",
+      "restrictions": "Direct communication in English required. For documents in another language, certificate and signature must be in English.",
+      "quote": "In-person notary public service is available in our Administration Wing during the following hours: Monday – 9:30am-12:30pm and 2:30pm-4:30pm Tuesday – 9:30am-12:30pm and 2:30pm-4:30pm Wednesday – 11:00am-12:30pm and 2:30pm-4:30pm Thursday – 9:30am-12:30pm and 2:30pm-4:30pm Friday – 9:30am-12:30pm and 2:30pm-4:30pm Appointments are strongly encouraged. Email notary@pwpl.org to make an appointment or call 516-883-4400 ext. 1100. What a Notary Can & Cannot Do New York Notaries cannot certify copies of documents. New York notaries cannot notarize photos. Notaries at PWPL do not have the specialized knowledge required to execute a protest and therefore will decline any requests to notarize a protest. Please contact your attorney or Bank Representative. New York Notary’s can notarize a document in another language if the Notarial Certificate and document signature are in English. Under no circumstances can we perform a notarization if the signer and the notary cannot directly communicate with one another in English.",
+      "url": "https://pwpl.org/notary-service/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "details": "Redeem a repeatable all-access pass.",
+      "limits": "24 hours per redemption.",
+      "restrictions": "Library barcode and new or existing account.",
+      "quote": "New York Times – 24-hour ALL access pass to newspaper. Simply enter your Library barcode number, hit redeem code, and either create a free account or login with your existing NYT account information for 24-hour access. Once your code expires, simply repeat the process again.",
+      "url": "https://pwpl.org/research/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "New York Times All Access Full access to the NYTimes.com site edition. Simply enter your Library barcode number, hit redeem code, and either create a free account or login with your existing account information for 24-hour access.",
+          "url": "https://pwpl.org/research/online-resources-a-z/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "CollegeNow",
+      "details": "Get admissions, financial aid and interview help. Receive essay feedback in 24 hours.",
+      "limits": "Live counselors Monday to Thursday 2 to 11 p.m.",
+      "restrictions": "unknown",
+      "quote": "CollegeNow Live guidance counselors are available Mon – Thurs from 2pm-11pm to connect with students. They provide assistance with college applications, financial aid and admission interviews. Submit a college essay online and receive expert feedback in 24 hours. The eParachute features helps you find college majors and careers that match your skills and interests. Sponsored by the Friends of the Library.",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "JobNow",
+      "details": "Get live career coaching and interview help, build résumés and assess careers.",
+      "limits": "Live help daily from 2 to 11 p.m.",
+      "restrictions": "unknown",
+      "quote": "JobNow JobNow provides live online career coaching and interview assistance daily from 2pm – 11pm. Students or job seekers will find the tools necessary to get hired by employers. Create professional resumes in minutes using the Optimal Resume software program. The eParachute feature provides an online career assessment tool to find careers best suited for you. Sponsored by the Friends of the Library.",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "details": "Watch documentaries, movies, television and educational video.",
+      "limits": "30 tickets per cardholder per month. Films available for two to three days and Great Course content for 21 days.",
+      "restrictions": "unknown",
+      "quote": "Kanopy Videos Kanopy includes more than 30,000 documentaries, movies, TV shows and educational videos for all ages. Each cardholder gets 30 tickets a month. Films can be viewed for 2 – 3 days and Great Course content is available for 21 days. Kanopy Kids provides unlimited access for 30 days and does NOT require tickets.",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy Kids",
+      "details": "Watch children’s videos without tickets.",
+      "limits": "Unlimited for 30 days.",
+      "restrictions": "unknown",
+      "quote": "Kanopy Videos Kanopy includes more than 30,000 documentaries, movies, TV shows and educational videos for all ages. Each cardholder gets 30 tickets a month. Films can be viewed for 2 – 3 days and Great Course content is available for 21 days. Kanopy Kids provides unlimited access for 30 days and does NOT require tickets.",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LinkedIn Learning",
+      "details": "Watch over 25,000 courses taught in seven languages.",
+      "limits": "unknown",
+      "restrictions": "Mobile login requires the PWPL library ID, card number and PIN. No LinkedIn profile required.",
+      "quote": "LinkedIn Learning Access over 25,000 online video courses on a wide range of topics from business to technology. Classes are taught in 7 different languages by industry experts. Please Note: When using the Mobile app you must first enter PWPL for the Library ID before you can login with your PWPL Library card number and PIN. A LinkedIn profile is not required to use the service.",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "OverDrive magazines",
+      "details": "Access over 6,400 digital magazines.",
+      "limits": "Up to 21 days per checkout. Most include three years of back issues.",
+      "restrictions": "unknown",
+      "quote": "OverDrive Magazines Access over 6,400 popular digital magazines online. Titles can be checked out for up to 21 days. Three years of back issues are available for most publications.",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Peterson’s Test & Career Prep",
+      "details": "Prepare for exams and search for schools, scholarships and jobs.",
+      "limits": "unknown",
+      "restrictions": "Create an account for access.",
+      "quote": "Peterson’s Test & Career Prep Peterson’s provides test prep assistance for AP, SAT, ACT, TOEFL, CLEP exams and more. Students can also search for schools, scholarships and job opportunities on the site. Create an account to access the resources and save your progress.",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Pronunciator",
+      "details": "Learn over 160 languages and prepare for citizenship.",
+      "limits": "unknown",
+      "restrictions": "Create an account online before using mobile access.",
+      "quote": "Pronunciator Learn over 160 world languages designed for all ages. ESOL courses taught in 146 home languages for non-English speakers and includes access to U.S. Citizenship prep class. Create an account online before using the mobile version. Then use the web browser on your mobile device to access the service or download the mobile app for iOS, Android or Kindle Fire.",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Academic OneFile",
+      "details": "Search peer-reviewed journals since 1980.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Academic OneFile Search full-text peer reviewed journals from 1980-present",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Agriculture Collection",
+      "details": "Search farming and horticulture titles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Agriculture Collection Search 400 titles on farming, horticulture & more from 1980-present",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "America’s News Magazines",
+      "details": "Research current events in magazines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "America’s News Magazines Research topics and current events from The Atlantic, Education Week, Newsweek, Popular Science, Smithsonian and more",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library",
+      "details": "Search census, passenger and vital records.",
+      "limits": "unknown",
+      "restrictions": "Library use only.",
+      "quote": "Ancestry Library Search your family history with access to 1790-1950 Census data, passenger lists, birth, death, marriage and military records. Library Use Only.",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Books and Authors",
+      "details": "Find books by title, author, genre or topic.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Books and Authors Search by author, title, genre or topic to find “what to read next” with this online reader’s advisory service.",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Academic Edition",
+      "details": "Search articles, videos and images.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Britannica Academic Edition Search for articles, images, videos, primary sources, dictionaries, eBooks, journals and periodicals on a wide range of subjects",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business Economics & Theory Collection",
+      "details": "Search economic publications from 1980 onward.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Business Economics & Theory Collection Search economic publications from 1980-present",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Career & Personal Finance (PWPL YouTube Videos)",
+      "details": "Watch recorded library career and finance events.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Career & Personal Finance (PWPL YouTube Videos) View our collection of video captures of Port Washington Public Library ‘Career and Personal Finance’ on-line events.",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Communications & Mass Media Collection",
+      "details": "Search advertising and public relations titles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Communications & Mass Media Collection Search 250 titles on advertising, PR, & linguistics from 1980- present",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Computer Science",
+      "details": "Search technology publications.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Computer Science Search technology & electronic publications from 1980- present",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Coronavirus Research Database",
+      "details": "Research COVID-19.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Coronavirus Research Database Search for articles and information on COVID-19",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Craftsy",
+      "details": "Watch over 1,400 craft classes.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Craftsy Access over 1,400 in-depth instructional crafts video classes. Each course includes downloadable class materials, articles, supplemental projects and tips. Crafty is also available through the Libby App on mobile devices.",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Craftsy en Espanol",
+      "details": "Watch over 150 craft classes in Spanish.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Craftsy en Espanol Access over 150 arts and crafts video classes taught by experts in Spanish. Craftsy en Espanol is also available through the Libby App on mobile devices.",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Creativebug",
+      "details": "Enjoy unlimited access to over 1,000 art and craft classes.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Creativebug Creativebug provides unlimited access to more than 1,000 award-winning arts and crafts video classes. There are projects for every occasion with downloadable patterns, templates and recipes. A mobile app is available for iOS or Android devices which will allow you to download and watch videos on the go.",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Criminal Justice Collection",
+      "details": "Search 700 law and criminology publications.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Criminal Justice Collection Search 700 law & criminology publications from 1980-present",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Culinary Arts Collection",
+      "details": "Search 250 food industry and nutrition titles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Culinary Arts Collection Search 250 cooking, nutrition, and food industry publications from 1980-present",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Diversity Studies Collection",
+      "details": "Explore journals on cultural differences.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Diversity Studies Collection Search 150 journals on cultural differences from 1980-present",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Environmental Studies & Policy Collection",
+      "details": "Search 700 environmental publications.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Environmental Studies & Policy Collection Search 700 publications from 1980-present",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Fine Arts & Music Collection",
+      "details": "Find articles on drama, music and art.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Fine Arts & Music Collection Search for articles on drama, music, art history & filmmaking from 1980-present",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Full Text Finder",
+      "details": "Locate databases with full-text coverage.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Full Text Finder Find which online database will provide full-text article coverage",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gardening, Landscape & Horticulture Collection",
+      "details": "Search horticulture publications.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gardening, Landscape & Horticulture Collection Search over 100 trade & academic horticulture journals from 1980-present",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gender Studies Collection",
+      "details": "Explore gender studies journals.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Gender Studies Collection Search 30 journals on gender studies & family issues from 1980-present",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "General Science Collection",
+      "details": "Search 300 science publications.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "General Science Collection Search 300 publications on physics, mathematics, technology & scientific issues",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Great Courses",
+      "details": "Watch over 250 courses.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Great Courses View over 250 courses taught by industry experts in a broad range of subjects including science, history, fine arts, travel, business, personal development and more. The Great Courses are also available through the Libby app on mobile devices.",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health & Medicine",
+      "details": "Search medical and professional journals.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Health & Medicine Search medical & professional journals, health magazines, reference books and pamphlets from 1980-present",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health & Wellness",
+      "details": "Search medical journals and magazines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Health & Wellness Search medical journals, magazines, reference works, multimedia and more for consumer health information.",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "High School",
+      "details": "Search journals, magazines and newspapers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "High School Search magazines, journals, newspapers, reference sources and more.",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Home Improvement Collection",
+      "details": "Research architectural techniques, tools and zoning.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Home Improvement Collection Search for architectural techniques, material & tool selection, and zoning requirements from 1980-present",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Hospitality, Tourism & Leisure Collection",
+      "details": "Search over 800 travel and leisure journals.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Hospitality, Tourism & Leisure Collection Search over 800 travel and leisure industry journals from 1980-present",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Information Science & Library Issues Collection",
+      "details": "Search 100 industry journals.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Information Science & Library Issues Collection Search 100 industry journals from 1980-present",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Insurance & Liability Collection",
+      "details": "Research labor relations and insurance.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Insurance & Liability Collection Search 20 journals on labor relations, mortgage banking, & legal issues",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Leadership & Management",
+      "details": "Find management articles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Leadership & Management Search for articles and information on organizational management, dynamics and current issues.",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Legal Forms",
+      "details": "Find New York legal forms with selected Spanish and bilingual versions.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Legal Forms Gales New York State legal forms for wills, power of attorney, divorce, landlord tenant and more. A selection of Spanish language and Spanish-English bilingual versions are available.",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Long Island Telephone Directories Historical",
+      "details": "Search historical Long Island telephone directories.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Long Island Telephone Directories Historical Search Long Island (1924-1937), Nassau (1925-1947) and Port Washington (1931-1971) telephone directories",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "details": "Study 71 languages with films and conversations.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Mango Languages Choose from 71 languages and learn through films and conversations with native speakers. Includes 21 ESOL courses. A mobile app is available for iOS, Android and Kindle Fire.",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Middle School",
+      "details": "Search magazines, newspapers and videos.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Middle School Search magazines, newspapers, videos, primary sources and more",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Military & Intelligence Collection",
+      "details": "Search 500 military and intelligence titles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Military & Intelligence Collection Search 500 titles including reference books, magazines and newwire sources",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Morningstar Online",
+      "details": "Read monthly investment newsletters.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Morningstar Online Online Investment Research Database includes monthly newsletters",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "New York Times National Edition",
+      "details": "Search national edition coverage from 1985.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "New York Times National Edition Search full text coverage from 1985-present (National Edition)",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "News OneFile",
+      "details": "Search 2,300 newspapers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "News OneFile Search 2,300 major international & national newspapers",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newsday.com",
+      "details": "Search current issues online.",
+      "limits": "unknown",
+      "restrictions": "Library use only.",
+      "quote": "Newsday.com Search current issues of Newsday.com online. Library Use Only. “Read Today’s Paper” link not available for library access.",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "details": "Read reviews and find similar books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "NoveList Plus Fiction & non-fiction reader’s advisory service provides reviews and helps you find similar titles",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Nursing & Allied Health Collection",
+      "details": "Search over 1,000 nursing journals.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Nursing & Allied Health Collection Search over 1,000 journals on patient care and health care administration from 1980-present",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Nuwav Legal Forms",
+      "details": "Create legal documents.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Nuwav Legal Forms Create ready to use legal documents in minutes. Categories include Wills, Lease Agreements, Contracts & more.",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Physical Therapy & Sports Medicine Collection",
+      "details": "Research physical therapy treatments.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Physical Therapy & Sports Medicine Collection Search 60 titles on treatments & research from 1980-present",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Popular Magazines",
+      "details": "Search over 1,000 publications.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Popular Magazines Search over 1,000 publications for current events, science, sports, health and more from 1980-present",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Port Washington News",
+      "details": "Search local news from 1997.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Port Washington News Search full-text coverage for local news from 1997-present",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "ProCitizen Espanol",
+      "details": "Prepare for the naturalization test in Spanish.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "ProCitizen Espanol Use this database to prepare for the civics, reading and writing portions of the US Citizenship Naturalization Test in Spanish.",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Psychology Collection",
+      "details": "Explore 500 psychology journals.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Psychology Collection Search 500 journals on the mind, behavior & emotions from 1980- present",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Religion & Philosophy Collection",
+      "details": "Search 250 periodicals on religion and philosophy.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Religion & Philosophy Collection Search 250 periodicals from 1980-present on religion, philosophy, archaeology & anthropology",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Salem History",
+      "details": "Research American history.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Salem History Search for information on American history from the 50s, 60s, & 70s including full text historical documents from 1763 – 2003",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Science",
+      "details": "Search earth science and technology.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Science Search earth science, space, technology, life science, mathematics and biographical resources",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "U.S. History",
+      "details": "Search US history journals and newspapers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "U.S. History Search scholarly journals, newspapers, magazines, books & videos for events and issues in American history.",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "U.S. Newsstream",
+      "details": "Search newspapers and newswires from 1980.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "U.S. Newsstream Search national, regional and local newspapers including newswires from 1980-present",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Value Line Investment Survey",
+      "details": "Research stocks and historical data.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Value Line Investment Survey Value Line includes Large Cap companies (1,700), Small & Mid-Cap companies (1,700), Selection & Opinion, industry listings, historical data, stock screener and printable PDFs. This service offers the tools necessary to help investors make informed financial decisions.",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Virtual Reference Library-Ebooks",
+      "details": "Search reference ebooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Virtual Reference Library-Ebooks Search the full text of popular reference e-books",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Vocations, Careers & Technical Education Collection",
+      "details": "Search 300 industry publications.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Vocations, Careers & Technical Education Collection Search 300 industry publications & specialized journals",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "War & Terrorism Collection",
+      "details": "Search 100 global conflict periodicals.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "War & Terrorism Collection Search 100 periodicals on global conflicts from 1980-present",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "World History",
+      "details": "Search primary sources, articles and maps.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "World History Search primary documents, articles, maps & books for historical events and topics.",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Yearbooks",
+      "details": "Browse Port Light high school yearbooks from 1916 to 2000.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Yearbooks Search or browse editions of Port Washington’s High School Yearbook, the Port Light, from 1916-2000",
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://pwpl.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-01.txt.gz"
+    },
+    {
+      "url": "https://pwpl.org/get-a-library-card/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-02.txt.gz"
+    },
+    {
+      "url": "https://pwpl.org/research/online-resources-a-z/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-03.txt.gz"
+    },
+    {
+      "url": "https://pwpl.org/research/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-04.txt.gz"
+    },
+    {
+      "url": "https://pwpl.org/computer/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-05.txt.gz"
+    },
+    {
+      "url": "https://pwpl.org/notary-service/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-06.txt.gz"
+    },
+    {
+      "url": "https://pwpl.org/curbside-faqs/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-07.txt.gz"
+    },
+    {
+      "url": "https://pwpl.org/blog/get-a-library-card-today-2/",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    }
+  ]
+}
