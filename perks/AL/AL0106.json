@@ -1,0 +1,570 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free for Jefferson County residents.",
+      "quote": "All Jefferson County (Alabama) residents qualify for a FREE library card.",
+      "url": "https://vestavialibrary.org/library-membership/",
+      "date_read": "2027-01-02"
+    },
+    "non_residents": {
+      "details": "Alabama residents outside the county may buy cards for family use.",
+      "quote": "Residents of counties outside Jefferson County and within the state of Alabama may purchase a library card for an annual fee of $50. These cards are issued in the applicant’s name, but may be used by that person’s entire family.",
+      "url": "https://vestavialibrary.org/library-membership/",
+      "date_read": "2027-01-02"
+    },
+    "non_resident_fee": {
+      "details": "USD 50 annually.",
+      "quote": "Residents of counties outside Jefferson County and within the state of Alabama may purchase a library card for an annual fee of $50. These cards are issued in the applicant’s name, but may be used by that person’s entire family.",
+      "url": "https://vestavialibrary.org/library-membership/",
+      "date_read": "2027-01-02"
+    },
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Use at any Jefferson County public library. Local loan and return terms may vary.",
+      "quote": "You can use your library card at any Jefferson County Public Library. For a complete list of locations and hours, CLICK HERE. Please note that if you borrow materials from other Jefferson County libraries, checkout time, late charges and return requirements may vary.",
+      "url": "https://vestavialibrary.org/faqs/",
+      "date_read": "2027-01-02"
+    },
+    "online_signup": {
+      "details": "Online registration available.",
+      "quote": "Click here for information and to register for a library card online!",
+      "url": "https://vestavialibrary.org/faqs/",
+      "date_read": "2027-01-02"
+    }
+  },
+  "perks": [
+    {
+      "type": "delivery_and_pickup",
+      "name": "Curbside pickup",
+      "details": "Collect reserved materials at the library",
+      "limits": "Reserve at least 24 hours before pickup",
+      "restrictions": "unknown",
+      "quote": "Curbside service continues with pick-ups available daily from 10am to 6pm, Monday through Saturday.",
+      "url": "https://vestavialibrary.org/faqs/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Yes. Hold items are available for pickup utilizing Curbside Pickup or the remote lockers at Liberty Pharmacy. Be sure to reserve materials online or by calling 205.978.0155 ext. 2 at least 24 hours prior to pick-up.",
+          "url": "https://vestavialibrary.org/faqs/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Remote lockers",
+      "details": "Collect holds at Liberty Pharmacy",
+      "limits": "Reserve at least 24 hours before pickup",
+      "restrictions": "unknown",
+      "quote": "Remote lockers at Liberty Pharmacy are open. Click here to reserve materials or call the number below.",
+      "url": "https://vestavialibrary.org/faqs/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Yes. Hold items are available for pickup utilizing Curbside Pickup or the remote lockers at Liberty Pharmacy. Be sure to reserve materials online or by calling 205.978.0155 ext. 2 at least 24 hours prior to pick-up.",
+          "url": "https://vestavialibrary.org/faqs/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Remote book drop",
+      "details": "Backdated returns at Fire Station #5",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Book Drop at VH Fires Station #5, 3241 Cahaba Heights Rd, Vestavia Hills, AL 35243 All materials returned to our book drops are backdated to compensate for any transportation delays including holidays, library closures, weather events or weekends. For additional questions, call us the number below.",
+      "url": "https://vestavialibrary.org/faqs/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Library app",
+      "details": "Digital card, catalog search and renewals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Yes! The Vestavia Hills Public Library app is available for both Apple and Android devices. Download today to check your account, search the catalog, use your digital library card, renew items and get the latest recommended reads:",
+      "url": "https://vestavialibrary.org/faqs/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "NOOKs",
+      "details": "E-reader borrowing. $1 per day overdue.",
+      "limits": "Three weeks",
+      "restrictions": "unknown",
+      "quote": "Books, audiobooks, playaways (self-playing audiobooks), NOOKs and music CDs may be checked out for 3 weeks. DVDs, Blu-Rays, and HotSpots check out for 7 days. Patrons may check out a maximum of 150 items at any given time.",
+      "url": "https://vestavialibrary.org/faqs/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Fines for overdue books, audiobooks, playaways (self-playing audiobooks), and music CDs are $0.25 per day. Fines for DVDs, Blu-rays and NOOKs are $1.00 per day. Hotspots are $5.00 per day.",
+          "url": "https://vestavialibrary.org/faqs/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Wi-Fi hotspots",
+      "details": "Hotspot loans. $5 per day overdue.",
+      "limits": "Seven days",
+      "restrictions": "unknown",
+      "quote": "Books, audiobooks, playaways (self-playing audiobooks), NOOKs and music CDs may be checked out for 3 weeks. DVDs, Blu-Rays, and HotSpots check out for 7 days. Patrons may check out a maximum of 150 items at any given time.",
+      "url": "https://vestavialibrary.org/faqs/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Fines for overdue books, audiobooks, playaways (self-playing audiobooks), and music CDs are $0.25 per day. Fines for DVDs, Blu-rays and NOOKs are $1.00 per day. Hotspots are $5.00 per day.",
+          "url": "https://vestavialibrary.org/faqs/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Loan periods",
+      "details": "Three weeks for books and music CDs. Seven days for DVDs and Blu-rays.",
+      "limits": "150 total items",
+      "restrictions": "unknown",
+      "quote": "Books, audiobooks, playaways (self-playing audiobooks), NOOKs and music CDs may be checked out for 3 weeks. DVDs, Blu-Rays, and HotSpots check out for 7 days. Patrons may check out a maximum of 150 items at any given time.",
+      "url": "https://vestavialibrary.org/faqs/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Fines for overdue books, audiobooks, playaways (self-playing audiobooks), and music CDs are $0.25 per day. Fines for DVDs, Blu-rays and NOOKs are $1.00 per day. Hotspots are $5.00 per day.",
+          "url": "https://vestavialibrary.org/faqs/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "County requests",
+      "details": "Order from other JCLC libraries for local pickup",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Materials from other JCLC libraries can be requested by patrons for pick up at the Vestavia Hills Library in the Forest. These requests can be made online by visiting the JCLC database or by calling 205.978.0155.",
+      "url": "https://vestavialibrary.org/faqs/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "County returns",
+      "details": "Return most books, audiobooks, CDs and DVDs at any county public library",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Books, audiobooks, CDs and DVDs may be checked out and returned to any public library branch in Jefferson County unless otherwise stated. If you are returning materials to the Vestavia Hills Library in the Forest, please take advantage of our quick access exterior return slots located near the main entrance.",
+      "url": "https://vestavialibrary.org/faqs/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Automatic renewal",
+      "details": "Automatic and manual renewal of eligible physical items without holds",
+      "limits": "Two renewals for most items",
+      "restrictions": "unknown",
+      "quote": "Any non-digital item checked out at a JCLC location will be renewed automatically at the end of its lending period, with the following exceptions: Another patron places a reserve on that item The item has reached its maximum number of renewals (2 for most items) Your account has accrued $5.01 or more in fines If the item is not renewable Your account activity has been blocked The item is an eBook (digital item) You may also renew items in person, online by clicking the “Renew Online” button below or by calling 205.226.3790 (anytime) or by calling 205.978.0155 during normal library hours. Be sure to have your library card available. All items can be renewed twice unless another patron has the item on hold.",
+      "url": "https://vestavialibrary.org/faqs/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Borrowing with fines",
+      "details": "Continue borrowing with fines up to $5",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Turn in your overdue items anyway to prevent accruing even more fines. You can still check out items if your fines are $5.00 or less.",
+      "url": "https://vestavialibrary.org/faqs/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Books, article copies and government publications unavailable in the county",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Interlibrary loan (ILL) acquires books, photocopies of non-circulating materials (such as magazine articles), and government publications not already owned by the public libraries of Jefferson County.",
+      "url": "https://vestavialibrary.org/faqs/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "other",
+      "name": "Voter registration forms",
+      "details": "Obtain forms and submit them at the library",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Yes, the library offers voter registration forms. You can complete and submit the form onsite or complete later and mail.",
+      "url": "https://vestavialibrary.org/faqs/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Free eBooks and audiobooks",
+      "limits": "unknown",
+      "restrictions": "Library card",
+      "quote": "Instantly borrow thousands of eBooks & audiobooks for FREE, on your phone or device.",
+      "url": "https://vestavialibrary.org/online-resources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Our wide range of digital resources are accessible from home using your library card.",
+          "url": "https://vestavialibrary.org/online-resources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "details": "Free eBooks and audiobooks",
+      "limits": "unknown",
+      "restrictions": "Vestavia Hills residents with library cards",
+      "quote": "VH residents can download or stream movies, TV shows, music, audiobooks and ebooks for FREE.",
+      "url": "https://vestavialibrary.org/online-resources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Our wide range of digital resources are accessible from home using your library card.",
+          "url": "https://vestavialibrary.org/online-resources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "details": "Free films, TV and music",
+      "limits": "unknown",
+      "restrictions": "Vestavia Hills residents with library cards",
+      "quote": "VH residents can download or stream movies, TV shows, music, audiobooks and ebooks for FREE.",
+      "url": "https://vestavialibrary.org/online-resources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Our wide range of digital resources are accessible from home using your library card.",
+          "url": "https://vestavialibrary.org/online-resources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "details": "Movies and documentaries",
+      "limits": "unknown",
+      "restrictions": "Library card",
+      "quote": "Enjoy critically-acclaimed movies, inspiring documentaries, award-winning foreign films and more!",
+      "url": "https://vestavialibrary.org/online-resources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Our wide range of digital resources are accessible from home using your library card.",
+          "url": "https://vestavialibrary.org/online-resources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Account text messages",
+      "details": "Track library account by text",
+      "limits": "unknown",
+      "restrictions": "Library card",
+      "quote": "Keep up-to-date with your library account on your using the our text messaging service.",
+      "url": "https://vestavialibrary.org/online-resources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Our wide range of digital resources are accessible from home using your library card.",
+          "url": "https://vestavialibrary.org/online-resources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Universal Class",
+      "details": "Self-paced courses with live instructor email contact",
+      "limits": "unknown",
+      "restrictions": "Library card",
+      "quote": "Take courses at your own pace while you interact with a live instructor via email.",
+      "url": "https://vestavialibrary.org/online-resources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Our wide range of digital resources are accessible from home using your library card.",
+          "url": "https://vestavialibrary.org/online-resources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Driving-Tests.org",
+      "details": "Permit test practice",
+      "limits": "unknown",
+      "restrictions": "Library card",
+      "quote": "Practice with real exam-like questions that mirror your permit test.",
+      "url": "https://vestavialibrary.org/online-resources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Our wide range of digital resources are accessible from home using your library card.",
+          "url": "https://vestavialibrary.org/online-resources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Monochrome $0.10 and color $0.50",
+      "limits": "unknown",
+      "restrictions": "Library card or computer pass",
+      "quote": "Patrons may print using our Comprise Automated Print System from the computers on the main floor near Adult Services, and on the bottom floor in the Teen department. Patrons can use their library card or a computer pass to access the computers to print. Black & white prints – $0.10 each Color prints – $0.50 each",
+      "url": "https://vestavialibrary.org/printing-copying/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Guest computer passes",
+      "details": "Request a pass at a staff desk or create one at the print kiosk without a library card",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "If you do not have a library card, you can get a guest pass from any of the staff desks to access the patron computers. You can also create a guest pass at the Print Kiosk (located next to the Adult Services Desk) and select “Create a Visitor Pass”",
+      "url": "https://vestavialibrary.org/printing-copying/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "document_services",
+      "name": "SmartALEC",
+      "details": "Wireless printing from computers and mobile devices",
+      "limits": "unknown",
+      "restrictions": "Supported document formats only",
+      "quote": "Following the instructions below if you have a library card, and would like to print from your personal computer, or mobile device, Instructions for Wireless Printing Click here for Wireless Printing Click the link above to access Smart Alec, the printing website powered by Comprise. Whatever it is that you want to print must be saved as a document first; a pdf, or jpg is best. Only pdf, doc, docx, xls, xlsx, ppt, pptx, csv, txt, html, rtf, jpg, png, bmp, jpeg, and heic files are allowed.",
+      "url": "https://vestavialibrary.org/printing-copying/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "document_services",
+      "name": "Copying",
+      "details": "Copier access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Copier and scanner services are also available. For more information on these services, call 205.978.0155 or speak with any library personnel.",
+      "url": "https://vestavialibrary.org/printing-copying/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Free scanning for digital storage",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "There is no charge for scanning documents and saving them digitally.",
+      "url": "https://vestavialibrary.org/printing-copying/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Notary",
+      "details": "Weekday appointments subject to availability",
+      "limits": "unknown",
+      "restrictions": "Government photo ID, complete unsigned English documents and own witnesses required. Excludes real estate, wills, powers of attorney, family law and other listed document types.",
+      "quote": "Notary Services are available by appointment from 9:30am to 5:00pm Monday through Friday. Patrons seeking Notary Service should call the Library at 205-978-0155 prior to their visit to ensure that a Notary is available. Notary Service is not guaranteed for customers who do not call in advance to make an appointment. Valid government-issued photo identification is required of any patron seeking Notary Service. Notary Service is NOT available for the following documents: Deeds, mortgages, or other real estate transactions Wills, Power of Attorney, living wills, living trusts, codicils, or depositions c. I-9 forms (employment verification forms) d. Custody, adoption, or forms pertaining to family law e. Insurance documents requiring verification of damage Certain public documents cannot be copied and notarized. Examples of these include birth certificates, death certificates, and marriage certificates. Documents in any language other than English will not be notarized. The Library Notary is not permitted to make use of a translator to communicate with a Notary Service patron. The patron and Notary must be able to directly communicate with each other. Documents must be complete and ready for signature. Documents may not be entirely handwritten. Printed forms with handwritten answers in ink are acceptable. All documents must be signed in the presence of the Notary. No pre-signed documents will be notarized. In situations where a witness is required, the Library will not provide witnesses and witnesses may not be solicited from patrons using the library. To serve as a witness, the witness must personally know the individual whose document is being notarized and must be in possession of valid photo identification.",
+      "url": "https://vestavialibrary.org/notaryservice/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study rooms",
+      "details": "Four first-come rooms. No reservations.",
+      "limits": "Two-hour blocks subject to availability. May shorten to one hour in heavy use.",
+      "restrictions": "Requester must be at least 14, remain present and leave ID or library card. No paid tutoring.",
+      "quote": "The library has four study rooms for patron use available on a first-come, first-served basis. Study room reservations are NOT available. If you wish to reserve a room in advance, please visit the Meeting Rooms page to select the appropriate space. (Rental fees are required to reserve Meeting Rooms.) The following uses are expressly prohibited of the library study rooms: (1) buying, selling, advertising or trading products or services; or (2) providing paid tutoring sessions.",
+      "url": "https://vestavialibrary.org/study-rooms/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Requests for study rooms should be made at the Circulation Desk on the main floor of the Library. They are scheduled on a first-come, first-served basis. Reservations, whether by phone or in person, are not accepted. Individuals requesting a study room must be at least 14 years of age. The individual initiating the request must be present during the period of usage. When checking out a key to a study room, patrons must leave their library card, license, or other form of ID as collateral. Preference is given to groups of two or more for studying or work-related purposes. Individuals may use the rooms if available. Study rooms are scheduled in two-hour blocks. Sessions may be extended if there is no waitlist. Once their time expires, all patrons in the room must wait two hours before requesting the use of a room again. The Library reserves the right to shorten the blocks to one hour during heavy usage. Study rooms close 15 minutes before the Library closes. If the patron leaves the premises, they must turn in the key and relinquish the room. If a room is available upon their return, they may request it. Paid tutors are not allowed to utilize the study rooms for tutoring sessions.",
+          "url": "https://vestavialibrary.org/study-rooms/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "3D printers",
+      "details": "Makerbot Z-18 and Flashforge Creator Pro",
+      "limits": "unknown",
+      "restrictions": "Makerspace access during Open Maker Labs and scheduled training",
+      "quote": "The Makerspace is open to the public during Open Maker Labs as well as scheduled training classes that will teach you how to use the various resources in the space.",
+      "url": "https://vestavialibrary.org/makerspace/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "What is in the Makerspace? Makerbot Z-18 3D Printer Flashforge Creator Pro 3D Printer U.S. Cutter MH Series Vinyl Cutter Cricut Cutter HTV Heat Press Nomad CNC Milling Machine Einstar 3D Scanner Photography Resources (Lighting, Greenscreen, etc)",
+          "url": "https://vestavialibrary.org/makerspace/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Vinyl cutter",
+      "details": "U.S. Cutter MH Series",
+      "limits": "unknown",
+      "restrictions": "Makerspace access during Open Maker Labs and scheduled training",
+      "quote": "The Makerspace is open to the public during Open Maker Labs as well as scheduled training classes that will teach you how to use the various resources in the space.",
+      "url": "https://vestavialibrary.org/makerspace/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "What is in the Makerspace? Makerbot Z-18 3D Printer Flashforge Creator Pro 3D Printer U.S. Cutter MH Series Vinyl Cutter Cricut Cutter HTV Heat Press Nomad CNC Milling Machine Einstar 3D Scanner Photography Resources (Lighting, Greenscreen, etc)",
+          "url": "https://vestavialibrary.org/makerspace/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Cricut",
+      "details": "Cricut cutter",
+      "limits": "unknown",
+      "restrictions": "Makerspace access during Open Maker Labs and scheduled training",
+      "quote": "The Makerspace is open to the public during Open Maker Labs as well as scheduled training classes that will teach you how to use the various resources in the space.",
+      "url": "https://vestavialibrary.org/makerspace/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "What is in the Makerspace? Makerbot Z-18 3D Printer Flashforge Creator Pro 3D Printer U.S. Cutter MH Series Vinyl Cutter Cricut Cutter HTV Heat Press Nomad CNC Milling Machine Einstar 3D Scanner Photography Resources (Lighting, Greenscreen, etc)",
+          "url": "https://vestavialibrary.org/makerspace/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "HTV heat press",
+      "details": "Heat press access",
+      "limits": "unknown",
+      "restrictions": "Makerspace access during Open Maker Labs and scheduled training",
+      "quote": "The Makerspace is open to the public during Open Maker Labs as well as scheduled training classes that will teach you how to use the various resources in the space.",
+      "url": "https://vestavialibrary.org/makerspace/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "What is in the Makerspace? Makerbot Z-18 3D Printer Flashforge Creator Pro 3D Printer U.S. Cutter MH Series Vinyl Cutter Cricut Cutter HTV Heat Press Nomad CNC Milling Machine Einstar 3D Scanner Photography Resources (Lighting, Greenscreen, etc)",
+          "url": "https://vestavialibrary.org/makerspace/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "CNC milling machine",
+      "details": "Nomad mill",
+      "limits": "unknown",
+      "restrictions": "Makerspace access during Open Maker Labs and scheduled training",
+      "quote": "The Makerspace is open to the public during Open Maker Labs as well as scheduled training classes that will teach you how to use the various resources in the space.",
+      "url": "https://vestavialibrary.org/makerspace/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "What is in the Makerspace? Makerbot Z-18 3D Printer Flashforge Creator Pro 3D Printer U.S. Cutter MH Series Vinyl Cutter Cricut Cutter HTV Heat Press Nomad CNC Milling Machine Einstar 3D Scanner Photography Resources (Lighting, Greenscreen, etc)",
+          "url": "https://vestavialibrary.org/makerspace/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "3D scanner",
+      "details": "Einstar scanner",
+      "limits": "unknown",
+      "restrictions": "Makerspace access during Open Maker Labs and scheduled training",
+      "quote": "The Makerspace is open to the public during Open Maker Labs as well as scheduled training classes that will teach you how to use the various resources in the space.",
+      "url": "https://vestavialibrary.org/makerspace/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "What is in the Makerspace? Makerbot Z-18 3D Printer Flashforge Creator Pro 3D Printer U.S. Cutter MH Series Vinyl Cutter Cricut Cutter HTV Heat Press Nomad CNC Milling Machine Einstar 3D Scanner Photography Resources (Lighting, Greenscreen, etc)",
+          "url": "https://vestavialibrary.org/makerspace/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Photography equipment",
+      "details": "Lighting and green screen",
+      "limits": "unknown",
+      "restrictions": "Makerspace access during Open Maker Labs and scheduled training",
+      "quote": "The Makerspace is open to the public during Open Maker Labs as well as scheduled training classes that will teach you how to use the various resources in the space.",
+      "url": "https://vestavialibrary.org/makerspace/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "What is in the Makerspace? Makerbot Z-18 3D Printer Flashforge Creator Pro 3D Printer U.S. Cutter MH Series Vinyl Cutter Cricut Cutter HTV Heat Press Nomad CNC Milling Machine Einstar 3D Scanner Photography Resources (Lighting, Greenscreen, etc)",
+          "url": "https://vestavialibrary.org/makerspace/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Online 3D printing",
+      "details": "Send a model for a cost estimate and pick up the completed print",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "We also offer online 3D print fulfillment. Can’t make it to an Open Maker Lab? You can send us a 3D model, receive an estimate, and then pick up your print once it has been completed.",
+      "url": "https://vestavialibrary.org/makerspace/",
+      "date_read": "2027-01-02"
+    }
+  ],
+  "pages_read": [
+    {
+      "snapshot": null,
+      "url": "https://vestavialibrary.org/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": "2027-01-02-02.txt.gz",
+      "url": "https://vestavialibrary.org/library-membership/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": "2027-01-02-03.txt.gz",
+      "url": "https://vestavialibrary.org/faqs/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": "2027-01-02-04.txt.gz",
+      "url": "https://vestavialibrary.org/online-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": "2027-01-02-05.txt.gz",
+      "url": "https://vestavialibrary.org/printing-copying/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": "2027-01-02-06.txt.gz",
+      "url": "https://vestavialibrary.org/notaryservice/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": "2027-01-02-07.txt.gz",
+      "url": "https://vestavialibrary.org/study-rooms/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": "2027-01-02-08.txt.gz",
+      "url": "https://vestavialibrary.org/makerspace/",
+      "date_read": "2027-01-02"
+    }
+  ]
+}
