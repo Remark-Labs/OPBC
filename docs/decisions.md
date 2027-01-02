@@ -86,6 +86,13 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Finger Lakes member links and lending partners
+
+- Checked 19 New York records containing 385 perks. All 19 now have complete source attribution. Confirmed wrong-library assignments 0. Removed 0 perks and re-cited 6. Local access reviews and retry history are unchanged.
+- Used the saved public guide’s county, town and exact link. Matched 17 to verified library websites. Waterloo’s lowercase state code appears with the survey street and ZIP. The Weedsport link uses HTTP. Phillips and Newfield list www links while their verified library pages use the same domains without www.
+- For Ovid and Groton, matched the same town links against the named county entries in Seneca Falls Library’s directory. Neither is a local read. Removed Seneca Falls citations from four online hold claims because the parent guide directly states that benefit.
+- Dropped the obsolete Powers domain from content sources. No benefit relied on it. Kept the finding in its local review. Re-cited Powers and Cortland partner borrowing from one provider page naming each library and all three lending systems. Checked the remaining directory evidence from saved text and links without new requests to local or regional library sites.
+
 ## 2027-01-02 · Plum Creek e-books and CareerForce offices
 
 - Checked 21 Minnesota systems against the saved sources. Closed 19 outstanding identity reviews and rechecked the two previously verified records. Confirmed wrong-library assignments 0. Re-cited 21 local perks, removed two and added one regional e-book entry. Local access exclusions remain open.

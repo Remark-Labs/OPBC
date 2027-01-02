@@ -15,10 +15,18 @@
         "https://www.hazardlibrary.org/services/",
         "https://www.hazardlibrary.org/your-library-card/"
       ]
+    },
+    {
+      "role": "parent",
+      "url": "https://www.flls.org/public/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-finger-lakes-2027-01-01.txt.gz",
+      "linked_to": "https://www.hazardlibrary.org/",
+      "sources": [
+        "https://www.flls.org/public/"
+      ]
     }
   ],
-  "unresolved": [
-    "https://www.flls.org/public/"
-  ],
+  "unresolved": [],
   "attempted": null
 }

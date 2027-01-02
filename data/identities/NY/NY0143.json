@@ -14,12 +14,29 @@
         "https://cortlandfreelibrary.org/copy-print-scan-and-or-fax-something/",
         "https://cortlandfreelibrary.org/get-a-library-card/"
       ]
+    },
+    {
+      "role": "parent",
+      "url": "https://www.flls.org/public/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-finger-lakes-2027-01-01.txt.gz",
+      "linked_to": "https://cortlandfreelibrary.org/",
+      "sources": [
+        "https://www.flls.org/flls-out-of-system-interlibrary-loan/",
+        "https://www.flls.org/public/"
+      ]
+    },
+    {
+      "url": "https://flls.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-finger-partners-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://flls.overdrive.com/support/card"
+      ],
+      "linked_to": "https://cortlandfreelibrary.org/"
     }
   ],
-  "unresolved": [
-    "https://flls.overdrive.com/",
-    "https://www.flls.org/flls-out-of-system-interlibrary-loan/",
-    "https://www.flls.org/public/"
-  ],
+  "unresolved": [],
   "attempted": null
 }

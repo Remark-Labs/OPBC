@@ -662,6 +662,85 @@ def check_aspen(proof, lib, raw, office, aliases, record):
                 "academic profile alone cannot establish public benefits")
 
 
+FINGER_LAKES = "https://www.flls.org/public/"
+SENECA = "https://senecafallslibrary.org/about-us/services/"
+FINGER_OVERDRIVE = "https://flls.overdrive.com/support/card"
+FINGER_MEMBERS = {
+    "NY0149": ("Edith B. Ford Memorial (Ovid) Library", "http://ovidlibrary.org/"),
+    "NY0159": ("Groton Public Library", "https://grotonpubliclibrary.net/"),
+}
+
+
+def check_finger_lakes(proof, lib, raw, anchors):
+    """Pair a town link on the regional guide with an independently named library."""
+    lines = [line for line in raw.splitlines() if line]
+    require(lib["state"] == "NY" and proof["role"] == "parent" and "linked_to" in proof
+            and len(lines) == 6 and lines[:2] == ["Public | Finger Lakes Library System", "Member Libraries"]
+            and lines[2].casefold() == lib["county"].casefold() + " county"
+            and words(lines[3]) == words(lib["city"])
+            and lines[5] == "Do you live in Cayuga, Cortland, Seneca, Tioga or Tompkins County in New York? "
+                            "You are eligible to receive a library card that can be used at any one of "
+                            "our 33 member libraries.", "Finger Lakes county, town or service area mismatch")
+    allowed = {FINGER_LAKES, "https://www.flls.org/onecard/",
+               "https://www.flls.org/flls-out-of-system-interlibrary-loan/",
+               "https://www.flls.org/member-libraries/"}
+    require(set(proof["sources"]) <= allowed, "unexpected Finger Lakes source")
+    target = proof["linked_to"]
+    if target == SENECA:
+        require(lib["id"] in FINGER_MEMBERS and anchors.get(target) == "vendor"
+                and lines[4] == FINGER_MEMBERS[lib["id"]][1].replace("http://", "https://"),
+                "missing named Finger Lakes member confirmation")
+    else:
+        link = lines[4]
+        expected = host(target)
+        if lib["id"] in {"NY0144", "NY0161"}:
+            expected = "www." + expected
+        scheme = "http" if lib["id"] == "NY0141" else "https"
+        require(anchors.get(target) == "library" and link == f"{scheme}://{expected}/"
+                and not tenant(target), "Finger Lakes link differs from verified library")
+
+
+def check_seneca_list(proof, lib, raw, record):
+    """This corroborates two member names only, never a local card or service claim."""
+    require(lib["id"] in FINGER_MEMBERS and proof["role"] == "vendor" and proof["sources"] == [SENECA],
+            "unrecognized Seneca Falls membership row")
+    member, url = FINGER_MEMBERS[lib["id"]]
+    county = lib["county"].title() + " County"
+    require(proof["name"] == member and proof["location"] == county and raw.splitlines() == [
+            "Library Cards – Seneca Falls Library", "The Libraries in the Finger Lakes Library System are:",
+            county, member, url], "wrong Seneca Falls member name, county or link")
+    claims = [v for v in record["card"].values() if isinstance(v, dict)]
+    for p in record["perks"]:
+        claims.extend([p, *p.get("additional_sources", [])])
+    require(all(c["url"] != SENECA for c in claims), "membership evidence only")
+
+
+def check_finger_borrowing(proof, lib, raw, record, anchors, aliases):
+    """The vendor must name both the home library and the exact lending partners."""
+    url = proof["url"]
+    target = proof.get("linked_to")
+    label = lib["name"].title()
+    if lib["id"] == "NY0138":
+        alias = aliases.get(lib["id"], {})
+        require(alias.get("url") == target, "Powers Library needs its verified alias")
+        label = alias["name"]
+    lines = raw.splitlines()
+    require(lib["state"] == "NY" and anchors.get(target) == "library" and proof["role"] == "vendor"
+            and proof["sources"] == [url] and len(lines) == 6
+            and lines[:2] == ["Support - Finger Lakes Library System - OverDrive", label]
+            and lines[2:] == ["You can use your Finger Lakes Library System card to borrow titles from these partner libraries:",
+                             "Four County Library System", "OWWL Library System", "Southern Tier Library System"],
+            "expected the named Finger Lakes OverDrive member and partners")
+    uses = [p for p in record["perks"] if p["url"] == url or
+            any(c["url"] == url for c in p.get("additional_sources", []))]
+    require(len(uses) == 1 and uses[0]["url"] == url and uses[0]["name"] == "OverDrive partner borrowing"
+            and uses[0]["quote"] == "\n".join(lines[2:]) and uses[0]["date_read"] == proof["date_read"]
+            and uses[0].get("additional_sources") == [
+                {"url": url, "date_read": proof["date_read"], "quote": label}]
+            and not any(isinstance(v, dict) and v["url"] == url for v in record["card"].values()),
+            "expected one dated borrowing claim with the exact member citation")
+
+
 PLUM_CREEK = "https://plumcreeklibrary.overdrive.com/support/card"
 WABASSO = "https://wabasso.org/library/"
 CAREERFORCE = "https://careerforce.mn.gov/careerforce-location/library-careerforce-corner-"
@@ -879,6 +958,16 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, offi
         for perk in record["perks"]:
             claims.extend([perk, *perk.get("additional_sources", [])])
         require(all(c["url"] != proof["url"] for c in claims), "ASPeN profile is identity only")
+    if proof["url"] == FINGER_LAKES:
+        check_finger_lakes(proof, lib, raw, anchors)
+        return urls
+    if proof["url"] == SENECA and lib["id"] != "NY0150":
+        require(not linked and "listed_by" not in proof, "expected direct membership entry")
+        check_seneca_list(proof, lib, raw, record)
+        return urls
+    if proof["url"] == FINGER_OVERDRIVE:
+        check_finger_borrowing(proof, lib, raw, record, anchors, aliases)
+        return urls
     if proof["url"].startswith(CAREERFORCE):
         require(not linked and "listed_by" not in proof, "expected direct CareerForce location")
         check_careerforce(proof, lib, raw, office, record)
@@ -1123,10 +1212,14 @@ def check_identity(lib, record, identity, folder, legacy=None, rules=None, names
             if alias.get("url") == target:
                 require(target in profiles and profiles[target]["name"] == alias["name"],
                         "alternate participant needs its complete profile")
-        if "linked_to" in proof and rules[proof["url"]]["match"] == "statewide":
+        if url == FINGER_OVERDRIVE:
+            require((FINGER_LAKES, proof["linked_to"]) in member_links, "missing home system link")
+        if url == SENECA and lib["id"] != "NY0150":
+            require((FINGER_LAKES, SENECA) in member_links, "missing matching directory link")
+        if "linked_to" in proof and rule.get("match") == "statewide":
             local = {p["url"]: p["sources"] for p in identity["proofs"] if p["role"] == "library"}
             check_statewide_use(record, proof, local, rules[proof["url"]])
-        if "linked_to" in proof and rules[proof["url"]]["match"] == "program":
+        if "linked_to" in proof and rule.get("match") == "program":
             required = (rules[proof["url"]]["membership_url"], proof["linked_to"])
             if rules.get(required[0], {}).get("match") != "state_members":
                 require(required in member_links, "no matching program membership proof")
