@@ -1,10 +1,29 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://westplains.gov/departments/community-services/west-plains-public-library/",
-    "https://westplains.gov/departments/community-services/west-plains-public-library/about-us/",
-    "https://molib2go.overdrive.com/support/card",
-    "https://www.nplmo.org/ebooks-info"
+  "proofs": [
+    {
+      "url": "https://westplains.gov/departments/community-services/west-plains-public-library/contact-the-west-plains-library/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mo-west-contact-2027-01-02.txt.gz",
+      "role": "library",
+      "name": "West Plains Library",
+      "location": "West Plains, MO",
+      "sources": [
+        "https://westplains.gov/departments/community-services/west-plains-public-library/",
+        "https://westplains.gov/departments/community-services/west-plains-public-library/about-us/",
+        "https://westplains.gov/departments/community-services/west-plains-public-library/contact-the-west-plains-library/"
+      ]
+    },
+    {
+      "url": "https://molib2go.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mo-card-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://molib2go.overdrive.com/support/card"
+      ],
+      "linked_to": "https://westplains.gov/departments/community-services/west-plains-public-library/contact-the-west-plains-library/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

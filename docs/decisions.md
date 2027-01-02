@@ -86,6 +86,37 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Missouri exceptions and survey office checks
+
+Checked all 23 remaining Missouri Libraries 2Go cases plus Ferguson in
+the St. Louis County consortium. Zero confirmed wrong-library assignments.
+Removed 38 unsupported perks and re-cited 11 magazine offers. No other
+perks or card answers changed. No accuracy sample drawn.
+
+Use the checked FY2024 administrative entity extract for all 9,249 office
+addresses. Compare every alias and directory address in CI. Allow an
+initial “St.” in the two unique Saint names and count spelling collisions.
+Ten matches have the same system ID, administrative street, city, state
+and ZIP plus the system name on both the state and vendor pages. Six
+directories label the office location a branch. That row identifies the
+office only. No branch benefits are inferred. West Plains’ separate
+[municipal library contact page](https://westplains.gov/departments/community-services/west-plains-public-library/contact-the-west-plains-library/)
+lists 750 W Broadway St, matching the survey. The general footer gives
+City Hall’s address. Retain the municipal reference service. No requests
+were made to its excluded catalog.
+
+For the other 13 cases, restore the recorded access results and keep the
+failed match reasons in the identity files. Eight exclusions remain in force.
+All five outages retain the original failure date and January 2 retry.
+These are still unread. The January 1 partner visits were to the
+[St. Louis County list](https://mlcstl.overdrive.com/support/card) for MO0073
+and to [Missouri Libraries 2Go](https://molib2go.overdrive.com/support/card)
+and [Nevada Public Library](https://www.nplmo.org/ebooks-info) for MO0007,
+MO0024, MO0043, MO0048, MO0062, MO0102, MO0110, MO0175, MO0178, MO0199,
+MO0205 and MO0233. The entries differ in name, office address or scope.
+Reconsider those offers only with additional evidence. See the
+[correction log](../data/identity-corrections.json) for individual reasons.
+
 ## 2027-01-02 · St. Louis County consortium and Missouri regional claims
 
 Reviewed seven local records and the Missouri record against saved source text.
