@@ -11,12 +11,30 @@
         "https://share.illinoisheartland.org/about",
         "https://share.illinoisheartland.org/connect/member-libraries"
       ]
+    },
+    {
+      "role": "library",
+      "url": "https://www.greenfieldpl.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-local.txt.gz",
+      "name": "Greenfield Public Library",
+      "location": "Greenfield, IL",
+      "sources": [
+        "https://www.greenfieldpl.org/",
+        "https://www.greenfieldpl.org/about"
+      ]
+    },
+    {
+      "role": "vendor",
+      "linked_to": "https://www.greenfieldpl.org/",
+      "sources": [
+        "https://dlil.overdrive.com/support/card"
+      ],
+      "url": "https://dlil.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-dlil.txt.gz"
     }
   ],
-  "unresolved": [
-    "https://www.greenfieldpl.org/",
-    "https://www.greenfieldpl.org/about",
-    "https://dlil.overdrive.com/support/card"
-  ],
+  "unresolved": [],
   "attempted": null
 }

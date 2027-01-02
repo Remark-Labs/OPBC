@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.hartfordpubliclibrarydistrict.org/",
-    "https://www.hartfordpubliclibrarydistrict.org/get-a-library-card",
-    "https://www.hartfordpubliclibrarydistrict.org/resources",
-    "https://www.hartfordpubliclibrarydistrict.org/services"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.hartfordpubliclibrarydistrict.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Hartford Public Library District",
+      "location": "Hartford, IL",
+      "sources": [
+        "https://www.hartfordpubliclibrarydistrict.org/",
+        "https://www.hartfordpubliclibrarydistrict.org/get-a-library-card",
+        "https://www.hartfordpubliclibrarydistrict.org/services",
+        "https://www.hartfordpubliclibrarydistrict.org/resources"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
