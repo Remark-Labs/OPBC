@@ -2,7 +2,13 @@
   "status": "done",
   "url": "https://www.lincolntownshiplibrary.org/robots.txt",
   "date_read": "2027-01-01",
-  "retries": [],
+  "retries": [
+    {
+      "url": "https://www.lincolntownshiplibrary.org/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:06:55 UTC. Connection timed out while checking robots.txt. No content requested."
+    }
+  ],
   "details": "Lincoln Township Public Library in Stevensville. Two connection timeouts minutes apart at the robots endpoint. No library content requested. Two subsequent UTC retry days required. Southwest Michigan Digital Library names Lincoln Township Public Library. Partner evidence only. Keep the local review open.",
   "local_status": "site_unreachable"
 }

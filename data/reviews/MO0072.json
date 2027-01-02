@@ -3,6 +3,12 @@
   "url": "https://www.carrolltonlibrary.com/robots.txt",
   "date_read": "2027-01-01",
   "details": "Worker 3 recorded two connection timeouts at the robots endpoint on January 1. Neither attempt reached an HTTP response. No local content page was read. Both attempts belong to the initial observation day. The Missouri Libraries 2Go directory identifies Carrollton Public Library as a participant. The local site still needs later-day verification.",
-  "retries": [],
+  "retries": [
+    {
+      "url": "https://www.carrolltonlibrary.com/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:11:06 UTC. Connection timed out while checking robots.txt. No content requested."
+    }
+  ],
   "local_status": "site_unreachable"
 }

@@ -3,5 +3,11 @@
   "url": "https://www.cummington-ma.gov/Boards.php?97=",
   "date_read": "2027-01-01",
   "details": "The Cummington municipal page for Bryant Free Library returned HTTP 500 twice after successful robots checks. Two later UTC retry days required.",
-  "retries": []
+  "retries": [
+    {
+      "url": "https://www.cummington-ma.gov/Boards.php?97=",
+      "date_read": "2027-01-02",
+      "details": "01:05:17 UTC. HTTP 500 at the listed page after a robots check (HTTP 200)."
+    }
+  ]
 }

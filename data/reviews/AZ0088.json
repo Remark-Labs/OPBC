@@ -3,5 +3,11 @@
   "url": "https://library.peoriaaz.gov/robots.txt",
   "date_read": "2027-01-01",
   "details": "Worker 6 reported two connection timeouts at the directory-listed host before any HTTP response. Both occurred on the initial day.",
-  "retries": []
+  "retries": [
+    {
+      "url": "https://library.peoriaaz.gov/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:20:54 UTC. Connection timed out while checking robots.txt. No content requested."
+    }
+  ]
 }

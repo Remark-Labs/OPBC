@@ -3,5 +3,11 @@
   "url": "http://www.philolibrary.info/",
   "date_read": "2027-01-01",
   "details": "The Philo homepage listed by Illinois L2 returned HTTP 500 twice after the listed origin allowed access with a ten-second delay. HTTPS failed certificate verification.",
-  "retries": []
+  "retries": [
+    {
+      "url": "http://www.philolibrary.info/",
+      "date_read": "2027-01-02",
+      "details": "01:21:40 UTC. HTTP 500 at the listed page after a robots check (HTTP 200)."
+    }
+  ]
 }

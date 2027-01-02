@@ -3,6 +3,12 @@
   "url": "https://www.rockhillpubliclibrary.org/robots.txt",
   "date_read": "2027-01-01",
   "details": "Worker 3 recorded two connection timeouts at the robots endpoint on January 1. Neither attempt reached an HTTP response. No local content page was read. Both attempts belong to the initial observation day. The OverDrive directory for the Municipal Library Consortium of St. Louis County identifies Rock Hill Public Library as a participant. The local site still requires later-day retries.",
-  "retries": [],
+  "retries": [
+    {
+      "url": "https://www.rockhillpubliclibrary.org/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:12:36 UTC. Connection timed out while checking robots.txt. No content requested."
+    }
+  ],
   "local_status": "site_unreachable"
 }

@@ -2,7 +2,13 @@
   "status": "done",
   "url": "https://joomla.uproc.lib.mi.us/robots.txt",
   "date_read": "2027-01-01",
-  "retries": [],
+  "retries": [
+    {
+      "url": "https://joomla.uproc.lib.mi.us/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:07:31 UTC. DNS lookup failed while checking robots.txt. No content requested."
+    }
+  ],
   "details": "The McMillan Township Library host for Ewen failed DNS resolution on two requests for robots. No content read. Two later UTC retry days required. Great Lakes Digital Libraries lists McMillan Township Library. Partner evidence only. Keep the local review open.",
   "local_status": "site_unreachable"
 }

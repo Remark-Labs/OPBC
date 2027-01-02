@@ -1,13 +1,135 @@
 {
-  "status": "site_unreachable",
+  "status": "done",
   "card": {
-    "residents": "unknown",
-    "non_residents": "unknown",
-    "non_resident_fee": "unknown",
+    "residents": {
+      "details": "Free to Hillsborough or Windsor residents aged seven or in first grade or older. Children under 14 need written parent or guardian permission to borrow. Apply in person with identification, a physical address and contact information for someone outside the household.",
+      "quote": "Any resident of the Town of Hillsborough or Windsor, age 7 or in first grade or older, may have a library card free of charge. Children under 14 must have written parental or guardian permission to borrow.\n** Beginning January 1, 2025, non-residents must pay an annual membership fee of $50.00 per card. The annual membership begins on the day of your payment. Senior citizens 65 or older will pay $45. This amount reflects the amount Hillsborough tax payers pay yearly through their taxes for the Library.\nNon-resident students in the Hillsborough-Deering School District, and those who work in Hillsborough may also obtain a card free of charge. We will ask to see proof of employment.\nHow to get a Library Card\nCome to the library with identification, preferably a driver’s license or a piece of mail from a utility company that shows your physical (street) address. We apologize but P.O. Box numbers cannot be accepted. We also need the name and phone number of a contact person not living with you where we can leave a message or contact you should you move.",
+      "url": "https://www.fullerlibrary.info/services/library-card/",
+      "date_read": "2027-01-02"
+    },
+    "non_residents": {
+      "details": "Paid annual membership. Nonresident Hillsborough-Deering district students and people who work in Hillsborough can get a free card. Workers must show proof of employment.",
+      "quote": "** Beginning January 1, 2025, non-residents must pay an annual membership fee of $50.00 per card. The annual membership begins on the day of your payment. Senior citizens 65 or older will pay $45. This amount reflects the amount Hillsborough tax payers pay yearly through their taxes for the Library.\nNon-resident students in the Hillsborough-Deering School District, and those who work in Hillsborough may also obtain a card free of charge. We will ask to see proof of employment.",
+      "url": "https://www.fullerlibrary.info/services/library-card/",
+      "date_read": "2027-01-02"
+    },
+    "non_resident_fee": {
+      "details": "USD 50 annually per card, or USD 45 for ages 65 and older, starting on payment. Free for eligible students and workers.",
+      "quote": "** Beginning January 1, 2025, non-residents must pay an annual membership fee of $50.00 per card. The annual membership begins on the day of your payment. Senior citizens 65 or older will pay $45. This amount reflects the amount Hillsborough tax payers pay yearly through their taxes for the Library.\nNon-resident students in the Hillsborough-Deering School District, and those who work in Hillsborough may also obtain a card free of charge. We will ask to see proof of employment.",
+      "url": "https://www.fullerlibrary.info/services/library-card/",
+      "date_read": "2027-01-02"
+    },
     "statewide": "unknown",
     "reciprocal": "unknown",
     "online_signup": "unknown"
   },
-  "perks": [],
-  "pages_read": []
+  "perks": [
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "New England museum reimbursement",
+      "details": "Submit a museum receipt and reimbursement form to receive a check for up to $25 toward admission.",
+      "limits": "Once per household per year, capped at actual admission. Excludes the Museum of Fine Arts.",
+      "restrictions": "Hillsborough residents or taxpayers in good standing.",
+      "quote": "Museum Reimbursement Program\nOffered to Hillsborough residents/taxpayers in good standing.\nHow will this work? Visit any museum in New England and we will reimburse your household $25 (not to exceed the admission fees) once per year! Save your receipt from the museum, return it to the Library, fill out the reimbursement form and we will send you a check!\nNot included in this program is the Museum of Fine Arts, we will continue to purchase this pass.\nWe encourage you to explore other states and museums, as well as the fantastic museums in NH! This program is available for museum visits only.",
+      "url": "https://www.fullerlibrary.info/services/museum-passes/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum of Fine Arts pass",
+      "details": "The library purchases a separate pass for this museum.",
+      "limits": "Excluded from the reimbursement program.",
+      "restrictions": "unknown",
+      "quote": "How will this work? Visit any museum in New England and we will reimburse your household $25 (not to exceed the admission fees) once per year! Save your receipt from the museum, return it to the Library, fill out the reimbursement form and we will send you a check!\nNot included in this program is the Museum of Fine Arts, we will continue to purchase this pass.",
+      "url": "https://www.fullerlibrary.info/services/museum-passes/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Download e-books and audiobooks through NH Downloadable Books.",
+      "limits": "Overdue items or an expired card may prevent downloads.",
+      "restrictions": "Library card required.",
+      "quote": "With NH Downloadable Books, you can download e-books, audiobooks, and magazines to your computer, tablet, smartphone or Kindle. Download the Libby for Overdrive app from your device’s App Store. Open the Libby app, you will need to find your library, add your library card and phone number (minus the “603” and hyphen). If you are using a Kindle you will need to give permission to add apps from another location, find this in your settings.\nIf you experience any issues, please call us and we will help, 464-3595.\nLibby is linked to your library card, so if you are not able to download an item it may be because you have overdues on your account, or your card has expired.",
+      "url": "https://www.fullerlibrary.info/elibrary/e-books-and-audiobooks/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "details": "Download magazines through NH Downloadable Books.",
+      "limits": "Overdue items or an expired card may prevent downloads.",
+      "restrictions": "Library card required.",
+      "quote": "With NH Downloadable Books, you can download e-books, audiobooks, and magazines to your computer, tablet, smartphone or Kindle. Download the Libby for Overdrive app from your device’s App Store. Open the Libby app, you will need to find your library, add your library card and phone number (minus the “603” and hyphen). If you are using a Kindle you will need to give permission to add apps from another location, find this in your settings.\nIf you experience any issues, please call us and we will help, 464-3595.\nLibby is linked to your library card, so if you are not able to download an item it may be because you have overdues on your account, or your card has expired.",
+      "url": "https://www.fullerlibrary.info/elibrary/e-books-and-audiobooks/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Use internet browsers and Microsoft Office after checking in at circulation.",
+      "limits": "Up to one hour for patrons in good standing when nobody is waiting. Guests get 15 minutes.",
+      "restrictions": "Under 18 requires parental or guardian consent for unattended use. Under 12 requires a parent or guardian present.",
+      "quote": "We require that you check in at the Circulation Desk to use a computer.\nThe Fuller Library currently have many public access computers equipped with Microsoft Office which includes Word, Excel, Access, Publisher & PowerPoint and several browsers for the Internet.\nPatrons in good standing are able to use the computer for up to one hour if no one is waiting and guests may use the computers for 15 minutes.\nThe library computers are not filtered so children under the age of 18 must have consent from a parent or guardian to use the computers unattended. Children under the age of 12 must have a parent or guardian with them at all times when using the computers.",
+      "url": "https://www.fullerlibrary.info/services/computers-internet/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Request books, movies and music from other New Hampshire libraries. Search NHPAC for titles.",
+      "limits": "Books typically arrive in 5–10 days. New releases and best sellers are usually unavailable.",
+      "restrictions": "unknown",
+      "quote": "Patrons are able to borrow books, movies and music from other NH libraries through the Interlibrary Loan Program. If you are researching a specific subject you can browse the NHPAC (New Hampshire Public Access Catalog). to find appropriate titles. Once you find the book(s) you can contact us with your request. It usually takes between 5 – 10 days to receive your books. Please be aware that libraries do not typically loan new releases and best sellers through the ILL program.",
+      "url": "https://www.fullerlibrary.info/services/interlibrary-loans/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Hillsborough Messenger archive",
+      "details": "Access digitized local newspapers.",
+      "limits": "1891–2001.",
+      "restrictions": "unknown",
+      "quote": "Digital Archives\nHillsborough Messenger newspapers from 1891-2001 can be found here:\nHillsborough Messengers",
+      "url": "https://www.fullerlibrary.info/services/digital-archives/",
+      "date_read": "2027-01-02"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.fullerlibrary.info/",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.fullerlibrary.info/services/library-card/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-nh005c.txt.gz"
+    },
+    {
+      "url": "https://www.fullerlibrary.info/services/museum-passes/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-nh005m.txt.gz"
+    },
+    {
+      "url": "https://www.fullerlibrary.info/elibrary/e-books-and-audiobooks/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-nh005e.txt.gz"
+    },
+    {
+      "url": "https://www.fullerlibrary.info/services/computers-internet/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-nh005t.txt.gz"
+    },
+    {
+      "url": "https://www.fullerlibrary.info/services/interlibrary-loans/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-nh005i.txt.gz"
+    },
+    {
+      "url": "https://www.fullerlibrary.info/services/digital-archives/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-nh005a.txt.gz"
+    }
+  ]
 }

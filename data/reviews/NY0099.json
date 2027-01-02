@@ -3,5 +3,11 @@
   "date_read": "2027-01-01",
   "url": "https://www.pypl.org/robots.txt",
   "details": "Penn Yan timed out twice with backoff on January 1 at the robots endpoint. No content requested. Two later retry days required.",
-  "retries": []
+  "retries": [
+    {
+      "url": "https://www.pypl.org/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:20:18 UTC. Connection timed out while checking robots.txt. No content requested."
+    }
+  ]
 }

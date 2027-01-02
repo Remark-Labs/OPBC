@@ -2,7 +2,13 @@
   "status": "done",
   "url": "https://www.chelseadistrictlibrary.org/robots.txt",
   "date_read": "2027-01-01",
-  "retries": [],
+  "retries": [
+    {
+      "url": "https://www.chelseadistrictlibrary.org/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:07:13 UTC. Connection timed out while checking robots.txt. No content requested."
+    }
+  ],
   "details": "Two connections to the Chelsea District Library robots endpoint timed out. No content read. Two later UTC retry days required. Download Destination lists Chelsea District Library. Partner evidence only. Keep the local review open.",
   "local_status": "site_unreachable"
 }

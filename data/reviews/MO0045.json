@@ -3,6 +3,12 @@
   "url": "https://www.trailslibrary.org/robots.txt",
   "date_read": "2027-01-01",
   "details": "Worker 3 recorded two attempts to read robots.txt on January 1 UTC. Both connections timed out before any HTTP response. No content page was read. Neither attempt counts as a later retry. The Missouri Libraries 2Go directory identifies Trails Regional Library as a participant. The local site still needs later-day verification.",
-  "retries": [],
+  "retries": [
+    {
+      "url": "https://www.trailslibrary.org/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:09:17 UTC. Connection timed out while checking robots.txt. No content requested."
+    }
+  ],
   "local_status": "site_unreachable"
 }

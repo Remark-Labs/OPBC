@@ -2,7 +2,13 @@
   "status": "done",
   "url": "https://www.informationplace.org/robots.txt",
   "date_read": "2027-01-01",
-  "retries": [],
+  "retries": [
+    {
+      "url": "https://www.informationplace.org/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:04:52 UTC. Connection timed out while checking robots.txt. No content requested."
+    }
+  ],
   "local_status": "site_unreachable",
   "details": "The state directory identifies Lee Avenue Public Library as the Pike County main office. Worker 6 recorded two connection timeouts before HTTP on January 1. No local content retrieved. Two later retry days still required. Kentucky Libraries Unbound identifies Pike County Public Library District as a participant."
 }

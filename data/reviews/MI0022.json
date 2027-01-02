@@ -2,7 +2,13 @@
   "status": "done",
   "url": "https://www.sdl.michlibrary.org/robots.txt",
   "date_read": "2027-01-01",
-  "retries": [],
+  "retries": [
+    {
+      "url": "https://www.sdl.michlibrary.org/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:06:42 UTC. TLS certificate hostname mismatch while checking robots.txt. No content requested."
+    }
+  ],
   "local_status": "site_unreachable",
   "details": "Two robots requests failed certificate hostname validation on January 1. No TLS override. Two later retry days required. Participation is established specifically for the named Bayliss affiliation. Great Lakes Digital Libraries lists Superior District Library - Bayliss Public as a member. Partner evidence only."
 }

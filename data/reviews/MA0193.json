@@ -3,5 +3,11 @@
   "url": "https://mountwashington-ma.gov/robots.txt",
   "date_read": "2027-01-01",
   "details": "The municipal host listed in the Massachusetts directory for Mount Washington Public Library timed out twice before returning HTTP. No local pages read.",
-  "retries": []
+  "retries": [
+    {
+      "url": "https://mountwashington-ma.gov/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:06:06 UTC. Connection timed out while checking robots.txt. No content requested."
+    }
+  ]
 }

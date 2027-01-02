@@ -3,5 +3,11 @@
   "date_read": "2027-01-01",
   "url": "https://branchportlibrary.org/",
   "details": "Branchport returned HTTP 500 twice with backoff on January 1 after robots review. Two later retry days required.",
-  "retries": []
+  "retries": [
+    {
+      "url": "https://branchportlibrary.org/",
+      "date_read": "2027-01-02",
+      "details": "01:20:11 UTC. HTTP 500 at the listed page after a robots check (HTTP 200)."
+    }
+  ]
 }
