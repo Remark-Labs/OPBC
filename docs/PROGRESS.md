@@ -6,11 +6,11 @@ The coordinator uses `--write` to refresh this report and the README together.
 
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
-| 1. Final library statuses | 3,205 | 6,044 | Missing files: 5,942. Provisional outages: 102. |
-| 2. Site coverage | 2,540 | 6,709 | 5,942 missing and 767 access reviews open. Outstanding retry days: 170. |
-| 3. Perk evidence | 59,244 perks checked | 5,942 systems and 68 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
-| 4. Card fields | 3,307 systems | 5,942 systems | 5,234 quoted answers, 5,234 checked against archived text. 1,497 records have all six answers unknown. |
-| 5. State and DC records | 34 | 17 | Files: 34. Topics reviewed: 136/204. Supported benefits: 1261. |
+| 1. Final library statuses | 3,280 | 5,969 | Missing files: 5,867. Provisional outages: 102. |
+| 2. Site coverage | 2,601 | 6,648 | 5,867 missing and 781 access reviews open. Outstanding retry days: 170. |
+| 3. Perk evidence | 60,590 perks checked | 5,867 systems and 64 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
+| 4. Card fields | 3,382 systems | 5,867 systems | 5,331 quoted answers, 5,331 checked against archived text. 1,537 records have all six answers unknown. |
+| 5. State and DC records | 35 | 16 | Files: 35. Topics reviewed: 140/204. Supported benefits: 1281. |
 | 6. Accuracy audits | 0 precision, 0 recall | 100 precision, 30 recall | Awaiting a complete sampling frame and independent reviews. |
 | 7. README | 2 fields | 2 fields | Counts and as-of date computed. Both measured figures pending. |
 
@@ -21,12 +21,12 @@ The coordinator uses `--write` to refresh this report and the README together.
 | 1 | 1,548 | 350 | 315 | 1,198 |
 | 2 | 1,536 | 724 | 512 | 812 |
 | 3 | 1,536 | 608 | 446 | 928 |
-| 4 | 1,549 | 394 | 298 | 1,155 |
-| 5 | 1,537 | 615 | 496 | 922 |
-| 6 | 1,543 | 616 | 421 | 927 |
-| **All** | 9,249 | 3,307 | 2,488 | 5,942 |
+| 4 | 1,549 | 419 | 312 | 1,130 |
+| 5 | 1,537 | 640 | 519 | 897 |
+| 6 | 1,543 | 641 | 441 | 902 |
+| **All** | 9,249 | 3,382 | 2,545 | 5,867 |
 
-`blocked_by_robots` 140 · `done` 3,050 · `no_website` 35 · `nothing_found` 54 · `site_unreachable` 28
+`blocked_by_robots` 144 · `done` 3,108 · `no_website` 39 · `nothing_found` 63 · `site_unreachable` 28
 
 ## Evidence checks
 
@@ -34,10 +34,10 @@ The offline validator checks source URLs and dates. It matches all perk quotes
 and archived card quotes to saved text after normalizing whitespace. A match cannot establish that a claim
 is true. [Independent audits](ACCURACY.md) test meaning and missed benefits separately.
 A read requires a content page. Flagged title-only or navigation-only visits stay unread.
-Partner evidence supports benefits for 591 systems without a substantive local read.
+Partner evidence supports benefits for 595 systems without a substantive local read.
 Of these, 20 have no identifiable local website,
 0 remained unreachable after retries and
-571 still need local review. These systems stay outside the read count.
+575 still need local review. These systems stay outside the read count.
 Of the 102 provisional outages, 74 have partner evidence.
 A missing website, blocked visit or outage
 requires individual site review. Outages also remain provisional for condition 1 until
@@ -57,6 +57,13 @@ two later, distinct UTC retry days are documented.
 - AK0103 — `nothing_found` — substantive read pending ([review](../data/reviews/AK0103.json))
 - AK0139 — `done` — substantive read pending ([review](../data/reviews/AK0139.json))
 - AK0142 — `nothing_found` — substantive read pending ([review](../data/reviews/AK0142.json))
+- AL0031 — `nothing_found` — substantive read pending ([review](../data/reviews/AL0031.json))
+- AL0032 — `nothing_found` — substantive read pending ([review](../data/reviews/AL0032.json))
+- AL0037 — `blocked_by_robots`
+- AL0041 — `blocked_by_robots`
+- AL0042 — `nothing_found` — substantive read pending ([review](../data/reviews/AL0042.json))
+- AL0044 — `nothing_found` — substantive read pending ([review](../data/reviews/AL0044.json))
+- AL0047 — `nothing_found` — substantive read pending ([review](../data/reviews/AL0047.json))
 - AR0002 — `blocked_by_robots`
 - AR0010 — `site_unreachable` — 1/2 retry days, next eligible 2027-01-03 UTC ([review](../data/reviews/AR0010.json))
 - AR0011 — `blocked_by_robots`
@@ -424,6 +431,8 @@ two later, distinct UTC retry days are documented.
 - MA0214 — `blocked_by_robots`
 - MA0219 — `blocked_by_robots`
 - MA0225 — `blocked_by_robots`
+- MA0233 — `blocked_by_robots`
+- MA0251 — `blocked_by_robots`
 - MD0002 — `done` — local site blocked by robots ([review](../data/reviews/MD0002.json))
 - MD0008 — `done` — local site blocked by robots ([review](../data/reviews/MD0008.json))
 - MD0013 — `done` — local site blocked by robots ([review](../data/reviews/MD0013.json))
@@ -562,6 +571,11 @@ two later, distinct UTC retry days are documented.
 - MI0422 — `done` — local site blocked by robots ([review](../data/reviews/MI0422.json))
 - MI0427 — `done` — local site blocked by robots ([review](../data/reviews/MI0427.json))
 - MI0432 — `done` — substantive read pending ([review](../data/reviews/MI0432.json))
+- MI9020 — `done` — local site blocked by robots ([review](../data/reviews/MI9020.json))
+- MI9022 — `done` — local site blocked by robots ([review](../data/reviews/MI9022.json))
+- MI9023 — `nothing_found` — substantive read pending ([review](../data/reviews/MI9023.json))
+- MI9024 — `done` — local site blocked by robots ([review](../data/reviews/MI9024.json))
+- MI9026 — `done` — local site blocked by robots ([review](../data/reviews/MI9026.json))
 - MN0014 — `done` — local site blocked by robots ([review](../data/reviews/MN0014.json))
 - MN0018 — `done` — substantive read pending ([review](../data/reviews/MN0018.json))
 - MN0019 — `done` — local site blocked by robots ([review](../data/reviews/MN0019.json))
