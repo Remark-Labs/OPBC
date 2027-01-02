@@ -1,0 +1,47 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "delivery_and_pickup",
+      "name": "Curbside pickup",
+      "details": "Call during library hours to request items and give a pickup time.",
+      "limits": "unknown",
+      "restrictions": "Excludes Kearney Public Library materials.",
+      "url": "https://villageofshelton.com/library/",
+      "date_read": "2027-01-02",
+      "quote": "Curbside pickup: Call during library hours with what items you would like to checkout and the time you will be over to get them.",
+      "additional_sources": [
+        {
+          "url": "https://villageofshelton.com/library/",
+          "date_read": "2027-01-02",
+          "quote": "(The above services do not apply to books or materials provided by the Kearney Public Library)"
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Home delivery",
+      "details": "Call to request items and schedule delivery.",
+      "limits": "unknown",
+      "restrictions": "Shelton residents who are disabled, elderly or homebound. Excludes Kearney Public Library materials.",
+      "url": "https://villageofshelton.com/library/",
+      "date_read": "2027-01-02",
+      "quote": "Home Delivery: For disabled, elderly & homebound residents of Shelton, call to let them know the items you would like delivered and to set up a time for delivery.\n(The above services do not apply to books or materials provided by the Kearney Public Library)"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://villageofshelton.com/library/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-01.txt.gz"
+    }
+  ]
+}
