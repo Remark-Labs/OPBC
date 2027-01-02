@@ -7,25 +7,25 @@ The coordinator uses `--write` to refresh this report and the README together.
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
 | 1. Final library statuses | 4,274 | 4,975 | Missing files: 4,800. Provisional outages: 118. Incomplete negative findings: 57. |
-| 2. Site coverage | 2,569 | 6,680 | 4,800 missing and 1,880 access or identity reviews open. Outstanding retry days: 135. |
-| 3. Perk evidence | 81,447 archive matches | 4,800 systems and 52 state topics to review | 1,013 perks still cite the generic OverDrive prompt. Meaning checks remain open. |
+| 2. Site coverage | 2,572 | 6,677 | 4,800 missing and 1,877 access or identity reviews open. Outstanding retry days: 135. |
+| 3. Perk evidence | 81,430 archive matches | 4,800 systems and 52 state topics to review | 979 perks still cite the generic OverDrive prompt. Meaning checks remain open. |
 | 4. Card fields | 4,449 systems | 4,800 systems | 6,889 quoted answers, 6,889 checked against archived text. 2,084 records have all six answers unknown. |
-| 5. State and DC records | 38 | 13 | Files: 38. Topics reviewed: 152/204. Supported benefits: 1374. |
+| 5. State and DC records | 38 | 13 | Files: 38. Topics reviewed: 152/204. Supported benefits: 1373. |
 | 6. Accuracy audits | 0 precision, 0 recall | 100 precision, 30 recall | Awaiting a complete sampling frame and independent reviews. |
 | 7. README | 2 fields | 2 fields | Counts and as-of date computed. Both measured figures pending. |
 
 ## Source identity audit
 
-Checked 4,449 records. 2,806 have identity evidence for all content sources,
+Checked 4,449 records. 2,820 have identity evidence for all content sources,
 397 document an access or discovery attempt without content, and
-1,246 still need source verification. These flagged records contain 24,731 perks.
-Across library and host pairs, 3,702 have matching evidence and 1,502 remain unresolved.
+1,232 still need source verification. These flagged records contain 24,703 perks.
+Across library and host pairs, 3,745 have matching evidence and 1,486 remain unresolved.
 
 Confirmed wrong-library records: 0. Incorrect location proofs withdrawn: 18 systems.
-Systems with out-of-scope citations corrected: 207. Perks removed for identity errors: 138.
-Perks re-cited for identity errors: 230. See the [correction log](../data/identity-corrections.json).
+Systems with out-of-scope citations corrected: 223. Perks removed for identity errors: 154.
+Perks re-cited for identity errors: 246. See the [correction log](../data/identity-corrections.json).
 Of the corrected systems, 13 now have only an access finding. They remain outside verified reads.
-Separate [state corrections](../data/state-corrections.json) affected 5 of 51 jurisdictions. State perks removed: 2. Re-cited: 11.
+Separate [state corrections](../data/state-corrections.json) affected 5 of 51 jurisdictions. State perks removed: 3. Re-cited: 12.
 The number of additional errors among unresolved records is unknown. No accuracy sample has been drawn.
 See [the per-library files](../data/identities) for exact URLs and [the rules](SCHEMA.md#source-identity) for proof requirements.
 Records with unresolved sources are excluded from local reads. Their archived claims remain under review.
@@ -35,22 +35,22 @@ Records with unresolved sources are excluded from local reads. Their archived cl
 | Shard | Assigned | Files | Read | Missing files | Identity pending |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 1 | 1,548 | 500 | 336 | 1,048 | 84 |
-| 2 | 1,536 | 949 | 476 | 587 | 292 |
+| 2 | 1,536 | 949 | 476 | 587 | 278 |
 | 3 | 1,536 | 783 | 472 | 753 | 170 |
 | 4 | 1,549 | 469 | 224 | 1,080 | 182 |
 | 5 | 1,537 | 815 | 494 | 722 | 194 |
 | 6 | 1,543 | 933 | 520 | 610 | 324 |
-| **All** | 9,249 | 4,449 | 2,522 | 4,800 | 1,246 |
+| **All** | 9,249 | 4,449 | 2,522 | 4,800 | 1,232 |
 
 `blocked_by_robots` 301 · `done` 3,905 · `no_website` 58 · `nothing_found` 135 · `site_unreachable` 50
 
 ## Evidence checks
 
-The generic OverDrive card prompt remains in 961 local perks
-across 431 systems. It is the primary quote for 762,
-including 349 magazine or newspaper perks. Another
-199 cite it only as additional evidence.
-Of 52 state perks citing the same prompt, 41 use it as the primary quote.
+The generic OverDrive card prompt remains in 929 local perks
+across 415 systems. It is the primary quote for 731,
+including 333 magazine or newspaper perks. Another
+198 cite it only as additional evidence.
+Of 50 state perks citing the same prompt, 39 use it as the primary quote.
 Each perk counts once even if the sentence appears in multiple citations.
 These counts cover one known sentence. Other repeated quotes still need review.
 
@@ -290,7 +290,6 @@ two later, distinct UTC retry days are documented.
 - IL0052 — `done` — local site blocked by robots ([review](../data/reviews/IL0052.json))
 - IL0060 — `done` — local site `site_unreachable` — 1/2 retry days, next eligible 2027-01-03 UTC ([review](../data/reviews/IL0060.json))
 - IL0064 — `site_unreachable` — 1/2 retry days, next eligible 2027-01-03 UTC ([review](../data/reviews/IL0064.json))
-- IL0065 — `done` — substantive read pending ([review](../data/reviews/IL0065.json))
 - IL0066 — `done` — local site blocked by robots ([review](../data/reviews/IL0066.json))
 - IL0073 — `done` — local site blocked by robots ([review](../data/reviews/IL0073.json))
 - IL0074 — `done` — substantive read pending ([review](../data/reviews/IL0074.json))
@@ -310,7 +309,6 @@ two later, distinct UTC retry days are documented.
 - IL0125 — `done` — local site `site_unreachable` — 1/2 retry days, next eligible 2027-01-03 UTC ([review](../data/reviews/IL0125.json))
 - IL0132 — `done` — local site blocked by robots ([review](../data/reviews/IL0132.json))
 - IL0134 — `done` — substantive read pending ([review](../data/reviews/IL0134.json))
-- IL0137 — `done` — substantive read pending ([review](../data/reviews/IL0137.json))
 - IL0138 — `done` — local site blocked by robots ([review](../data/reviews/IL0138.json))
 - IL0142 — `done` — substantive read pending ([review](../data/reviews/IL0142.json))
 - IL0143 — `done` — local site `site_unreachable` — 1/2 retry days, next eligible 2027-01-03 UTC ([review](../data/reviews/IL0143.json))
@@ -357,7 +355,6 @@ two later, distinct UTC retry days are documented.
 - IL0284 — `done` — local site blocked by robots ([review](../data/reviews/IL0284.json))
 - IL0287 — `done` — substantive read pending ([review](../data/reviews/IL0287.json))
 - IL0295 — `done` — local site blocked by robots ([review](../data/reviews/IL0295.json))
-- IL0299 — `done` — substantive read pending ([review](../data/reviews/IL0299.json))
 - IL0301 — `done` — local site `site_unreachable` — 1/2 retry days, next eligible 2027-01-03 UTC ([review](../data/reviews/IL0301.json))
 - IL0306 — `done` — substantive read pending ([review](../data/reviews/IL0306.json))
 - IL0308 — `done` — substantive read pending ([review](../data/reviews/IL0308.json))

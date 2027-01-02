@@ -86,6 +86,38 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Alliance Digital Media Library
+
+Checked all 16 Illinois records citing the Alliance OverDrive card
+prompt. Resolved 14 outstanding identities. Filger and Morrison & Mary
+Wiley already had local proofs. Confirmed wrong assignments 0. Of 58
+local perks, removed 16 and re-cited 16, leaving 42. Removed one state
+perk and re-cited one. Kept all 15 local access reviews, including the
+January 2 Henry retry. Card answers and local read counts did not change.
+
+- [Resource Sharing Alliance](https://support.librariesofrsa.org/project/adml/)
+  holds the OverDrive contract. Its [Libby guidance](https://support.librariesofrsa.org/project/ebooks-overview/)
+  names both e-books and audiobooks and requires a participating public
+  library card and PIN. Paired that statement with the exact
+  [member names](https://alliance.overdrive.com/support/card) for 15
+  libraries. At Elmwood, retained the two local Libby citations and
+  the named membership row. Removed the generic support instructions.
+- The collection site’s magazine menu does not establish eligibility.
+  [Eureka](https://www.eurekapl.org/digital-resources.html) specifically
+  confirms magazines for its patrons. That record stands independently.
+  Neither the operator guidance nor the public membership list extended
+  that offer to the 16 systems reviewed here.
+- Matched the 14 offices in the archived [Illinois directory](https://publiclibraries.com/state/illinois/)
+  by name, street, town, state, county, ZIP and phone. For Farmer City,
+  the survey has “DE WITT” and the row has “Dewitt”. Allow differences
+  in county spacing and case while requiring the same letters in order.
+- Retired three January 1 discovery visits from the active evidence.
+  The [Bushnell municipal list](https://bushnell.illinois.gov/living-in-bushnell.html)
+  gives a street and phone but no borrowing terms. The [Forman Valley
+  home page](https://formanvalleylibrary.com/) and [about page](https://formanvalleylibrary.com/about-us/)
+  returned no readable body text. The local review remains open.
+  Preserved all prior exclusions. No requests went to excluded hosts.
+
 ## 2027-01-02 · Digital Library of Illinois
 
 Checked all 22 systems with Digital Library of Illinois claims, including

@@ -342,7 +342,8 @@
     "match": "office_row",
     "vendor_urls": [
       "https://www.ecclibraries.info/members",
-      "https://dlil.overdrive.com/support/card"
+      "https://dlil.overdrive.com/support/card",
+      "https://alliance.overdrive.com/support/card"
     ]
   },
   "https://www.ecclibraries.info/": {
@@ -359,6 +360,20 @@
     "membership_urls": [
       "https://www.ecclibraries.info/members",
       "https://dlil.overdrive.com/support/card"
+    ]
+  },
+  "https://support.librariesofrsa.org/project/ebooks-overview/": {
+    "state": "IL",
+    "role": "vendor",
+    "match": "collection",
+    "heading": "Alliance Digital Media Library (ADML)",
+    "service": "Alliance Digital Media Library",
+    "quote": "Libby is the new app from Overdrive to download eBooks and audiobooks from ADML directly to your mobile device. Requires a valid library card and PIN from a participating RSA Public Library.",
+    "types": [
+      "ebooks_and_audiobooks"
+    ],
+    "membership_urls": [
+      "https://alliance.overdrive.com/support/card"
     ]
   }
 }

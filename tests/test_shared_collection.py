@@ -58,6 +58,16 @@ class SharedCollectionTests(unittest.TestCase):
             with self.subTest(change=new), self.assertRaises(ValueError):
                 self.check()
 
+    def test_county_spacing_preserves_name(self):
+        self.lib["county"] = "DE WITT"
+        page = self.folder / "0.txt.gz"
+        page.write_bytes(gzip.compress(self.row.replace("Lake", "Dewitt").encode()))
+        self.assertTrue(self.check())
+        for county in ("De Wit", "Witt", "Dewitt County", "Dewitt2"):
+            page.write_bytes(gzip.compress(self.row.replace("Lake", county).encode()))
+            with self.assertRaisesRegex(ValueError, "county"):
+                self.check()
+
     def test_roster_requires_exact_member(self):
         (self.folder / "1.txt.gz").write_bytes(gzip.compress(b"Participating libraries\nExample Library North"))
         with self.assertRaisesRegex(ValueError, "exact member"):

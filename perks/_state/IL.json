@@ -560,104 +560,13 @@
       "topic": "shared_ebooks",
       "type": "ebooks_and_audiobooks",
       "name": "Alliance Digital Media Library",
-      "scope": "Libraries participating in Alliance Digital Media Library, including Alpha Park Public Library District.",
-      "details": "Borrow e-books and audiobooks through OverDrive and place holds.",
+      "scope": "Libraries participating in Alliance Digital Media Library.",
+      "details": "Download e-books and audiobooks from Alliance Digital Media Library through Libby.",
       "limits": "unknown",
-      "restrictions": "Participating library card.",
-      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
-      "url": "https://alliance.overdrive.com/support/card",
-      "date_read": "2027-01-01",
-      "additional_sources": [
-        {
-          "quote": "Support - Alliance Digital Media Library - OverDrive",
-          "url": "https://alliance.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "EBOOKS",
-          "url": "https://alliance.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "AUDIOBOOKS",
-          "url": "https://alliance.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
-          "url": "https://alliance.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Alpha Park Public Library District",
-          "url": "https://alliance.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Astoria Public Library District",
-          "url": "https://alliance.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Atkinson Public Library",
-          "url": "https://alliance.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Atlanta Public Library District",
-          "url": "https://alliance.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "topic": "shared_ebooks",
-      "type": "newspapers_and_magazines",
-      "name": "Alliance Digital Media Library",
-      "scope": "Libraries participating in Alliance Digital Media Library, including Alpha Park Public Library District.",
-      "details": "Access the digital magazine collection through OverDrive.",
-      "limits": "unknown",
-      "restrictions": "Participating library card.",
-      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
-      "url": "https://alliance.overdrive.com/support/card",
-      "date_read": "2027-01-01",
-      "additional_sources": [
-        {
-          "quote": "Support - Alliance Digital Media Library - OverDrive",
-          "url": "https://alliance.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "MAGAZINES",
-          "url": "https://alliance.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
-          "url": "https://alliance.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Alpha Park Public Library District",
-          "url": "https://alliance.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Astoria Public Library District",
-          "url": "https://alliance.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Atkinson Public Library",
-          "url": "https://alliance.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Atlanta Public Library District",
-          "url": "https://alliance.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        }
-      ]
+      "restrictions": "Requires a valid card and PIN from a participating RSA public library.",
+      "quote": "Libby is the new app from Overdrive to download eBooks and audiobooks from ADML directly to your mobile device. Requires a valid library card and PIN from a participating RSA Public Library.",
+      "url": "https://support.librariesofrsa.org/project/ebooks-overview/",
+      "date_read": "2027-01-02"
     },
     {
       "topic": "reciprocal_cards",
@@ -1349,11 +1258,6 @@
       "snapshot": "il-media.txt.gz"
     },
     {
-      "url": "https://alliance.overdrive.com/support/card",
-      "date_read": "2027-01-01",
-      "snapshot": "il-alliance.txt.gz"
-    },
-    {
       "url": "https://www.oppl.org/about/policies/reciprocal-borrowing/",
       "date_read": "2027-01-01",
       "snapshot": "il-oakrecip.txt.gz"
@@ -1457,6 +1361,11 @@
       "url": "https://www.ecclibraries.info/",
       "date_read": "2027-01-02",
       "snapshot": "ecc-collection-2027-01-02.txt.gz"
+    },
+    {
+      "url": "https://support.librariesofrsa.org/project/ebooks-overview/",
+      "date_read": "2027-01-02",
+      "snapshot": "rsa-adml-2027-01-02.txt.gz"
     }
   ]
 }
