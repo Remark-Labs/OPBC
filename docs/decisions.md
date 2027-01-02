@@ -86,6 +86,84 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Remaining Montana local sites
+
+Checked 12 flagged systems with 176 perks. Resolved the 12 source
+identities. Confirmed wrong assignments 0, perks removed 0, perks
+re-cited 0. Card answers are unchanged. Of Montana’s 84 systems, 82 now
+have evidence for every content source. MT0022 has a robots exclusion
+and MT0083 has an outage. Only 64 systems count as local reads.
+
+- For Billings, Helena, Plentywood, Twin Bridges and West Yellowstone,
+  used the library’s contact block. The town in the Montana Room’s
+  subject description and the event venue in Plentywood were unsuitable.
+  Helena’s state directory phone differs from the survey. The library’s
+  own card page gives the exact system, street, town, state and ZIP.
+- Flathead County’s card page gives the Kalispell address under its
+  library locations. The site phone ends in 5820 and the survey and
+  directory give 5821. Matched the alias by physical address and ZIP.
+  In Winifred the town’s library contact block and the state listing both
+  give PO Box 181 and the survey phone. The [state profile](https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1591)
+  explicitly locates the library at the town’s 210 Main Street address.
+  Both addresses agree with the survey. Retained the nickname in the
+  municipal spelling and both addresses in the state excerpt.
+- The [Meagher County profile](https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1075)
+  gives White Sulphur Springs. The survey’s 20-character CITY field stops
+  at “Spring”. The library and county independently give the full town,
+  ZIP and survey phone. Used the state listing for the exact street.
+  The county omits SW, and the library adds St.
+- The listed Choteau www host returned a 301 to the bare domain on
+  January 2. The local line gives the exact name, town, ZIP and phone
+  and places North before Main Avenue. The state listing places North
+  last, as in the survey. For Moore, the state link ends in an encoded
+  space. Matched the municipal library page by its own 403 Fergus
+  Avenue and phone. Excluded the town hall footer at 201 W Fergus.
+- Preston Hot Springs uses the exact listed website and library name.
+  For Sidney-Richland, the state links directly to the county library
+  department. Saved six exact links and labels from “My Library” along
+  with the local system name and phone. Other county departments remain
+  outside this proof.
+
+## 2027-01-02 · Montana directory links and public access
+
+Checked 12 flagged Montana systems against the Montana
+State Library’s ASPeN profiles and the original FY 2024 survey. All 12
+matched by state-assigned ID, name or documented alias, street, town,
+state, ZIP and telephone. Confirmed wrong assignments 0. Of 134 perks,
+removed two and re-cited four, leaving 132. Narrowed one card answer.
+Ten have local evidence. The other two still need local review.
+Across all 84 systems, 70 have verified sources, two have access attempts
+only and 12 others still have unresolved sources.
+
+- For Butte and North Jefferson, the [provider](https://montana.overdrive.com/support/card)
+  gives the roster names. The [public member list](https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29)
+  uses the corresponding profile names and towns. Kept both citations
+  with the service terms. North Jefferson’s robots timeout on January 2
+  was the first later-day retry. The next is due January 3.
+- Removed a courier claim for Lincoln County. The January 1
+  [Plains policy](https://plainslibrary.org/partner-libraries/) describes
+  service to its own patrons. For Harlem, the [lender’s own policy](https://havrehilllibrary.org/about/)
+  establishes only that Havre-Hill accepts Harlem cards. Kept that direction.
+- The [Rocky Boy profile](https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1000)
+  and January 1 member list describe academic participation. Removed the
+  digital claim. The January 1 [grant](https://www.imls.gov/grants/awarded/nae-250426-ols-21)
+  and [earlier award](https://www.imls.gov/grants/awarded/ng-03-18-0164-18)
+  cannot establish public borrowing terms. Retired these discovery pages
+  and the academic member entry. Preserved the local Retry-After finding.
+  The state profile alone leaves the record provisional. Count all open
+  negative findings separately from final statuses for the same reason.
+- For eight local sites, saved the state directory’s exact website link
+  target alongside the listing. Limited shared sites to the listed path.
+  For Plains the listed www address returned a 301 to the bare domain
+  on January 2. The local phone and town also match. For Boulder, the
+  county page identifies the system, library, location, phone and site.
+- Retired two unused January 1 discovery visits. The [Broadus town page](https://www.townofbroadus.com/library)
+  gives 101 South Lincoln, while the survey and profile give 102. Used
+  the listed county library page without inferring an address from the
+  county header. For Petroleum County, the profile links directly to
+  the library’s Wix page. The [county department](https://petroleumcountymt.org/departments/library-department/)
+  supplied no claims.
+
 ## 2027-01-02 · Montana shared collections and local borrowing
 
 Checked 33 flagged systems with state or Plains sources. Resolved 21
@@ -3004,6 +3082,26 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-02 · Worker 5 · Batch 32
+- NC0066 held. The main library page gives 249 Nash St. N in Wilson. The survey gives 249 Nash St W. Pages naming the system lack the city and state together. No address alias asserted.
+- NC0080 ties each dated or year-round partner entry to the Borrow an Experience eligibility sentence and the corresponding ticket allocation. Library Elf is expressly unaffiliated and excluded.
+- NC0083 held. The older city URL failed DNS lookup twice. The town redirects its robots file to a disallowed host. The library calendar also excludes automated reading and the digital archive did not establish headquarters. No current site confirmed.
+- NC0093 town About Us page confirms the municipal library name and service area. The home page separately lists the main branch at 170 W Connecticut Ave. The temporary eCard expressly excludes Libby.
+- NC0100 public name omits Jacob. The address and ZIP match the survey in Kings Mountain. Meeting and study room links were redirects with no supporting text retained.
+- NC0107 county library page uses both Gunn Memorial and the exact county system name and supplies the matching survey address. Used the county’s own service statements only.
+- NC0099 uses an ampersand and omits Public in its site name. The street and ZIP match the survey. The card fees come from the service table.
+- NC0101 gives both two weeks and 21 days for general loans. Left that period unknown. The interlibrary loan section separately confirms 21 days.
+- NC0102 identifies the library and Nashville, NC together in the municipal department page title. NC LIVE availability statewide does not establish eligibility for a Cooley card.
+- PA0001 gives conflicting collection totals. Omitted counts and used the item-specific book renewal policy. The FAQ describes two additional weeks for most materials.
+- NC0106 lists Charles R. Jonas Library as a system location. Its facility page matches the administrative street, city and ZIP. The eLibrary page explicitly names Lincoln County Public Library.
+- PA0002 describes museum lending in the present tense but identifies the venue list as 2025. Recorded the program only and left current venues unknown.
+- NC0109 held. The county library link returned 404 and the county department directory presented a validation challenge. No bypass attempted.
+- PA0003 uses ambiguous fractional-cent notation for copying, printing and faxing. Left those rates unknown. Fishing and museum kits appear only in a list without a supporting sentence.
+- PA0006 failed TLS verification twice while requesting robots.txt. Recorded the site as unreachable without disabling certificate verification.
+- NC0112 held. Village site uses Given Memorial Library and the Tufts Archives. The 150 Cherokee Road page says 28374 while the survey says 28370. Cannot establish an alias.
+- PA0009 lists storytime but is seeking an adult leader. Recorded the toys available during visits and left the event schedule unconfirmed.
+- PA0010 gives a general 14-day loan but specifies one week for DVDs and two weeks with no renewals for Launchpads. Applied the format-specific rules.
+
 ## 2027-01-02 · Worker 5 · Batch 31
 - NC0040 official name adds Public. The library and administrative survey agree on 201 N Tradd Street, Statesville 28677 despite the secondary outlet directory listing 28687. The printing rate says “.30 cents” so the amount remains unknown.
 - NC0041 lists both 1–2 and 3–5 business days for virtual card processing. Omitted the turnaround estimate.
@@ -5450,6 +5548,17 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, Maine ME0006 through ME0035
+
+- Checked 27 systems against the [Maine directory](https://publiclibraries.com/state/maine/). Verified 22 sites. No confirmed wrong assignments, removals or re-citations. CA0196 and FL8002 still match the full survey streets and ZIPs in the alias registry.
+- ME0006 uses the local town and library evidence without attributing Madison services. ME0008 had only directories and news by name, town and phone. Maine’s state robots file returned 403. ME0009 excludes OPBCResearch. ME0019 excludes GPTBot on the town site. No requests to excluded content.
+- ME0010 omits closed gardens and a future Libby migration and retains the monthly park pass restriction. ME0011’s town page names Woodland and its public computers. ME0012 documents the separate Portland card. ME0013 distinguishes digital access from on-site newspaper use. ME0014’s reciprocal borrowing terms do not establish local card eligibility. ME0015’s public Chromebooks are for in-library use. ME0016 has different pass and general borrowing rules.
+- ME0017’s Association and ME0032’s Free Public Library match the survey streets and ZIPs at the exact URLs. Brownville lists hours and contact information only. ME0018’s card page includes Public in the name. ME0020 lists conflicting Farnsworth headcounts. Left the limit unknown.
+- ME0022 excludes Hoopla for Courtesy Cards. ME0023 requests postage per interlibrary title. No admission benefit stated for the railway attraction. ME0026 includes on-demand author recordings only. ME0027’s game kits remain on site. ME0029 restricts Ancestry to in-library use. ME0030’s /search rule prevented a collection page request. ME0033’s Chocolate Church offer ended in July 2026.
+- ME0035 lists a 2025 park pass and a 2025 garden season. Excluded both and the future statewide Libby transition.
+- ME0021 pending. [Maine directory](https://publiclibraries.com/state/maine/) and [East Blue Hill Public Library](https://www.eastbluehillpubliclibrary.org/home). Physical address has East Blue Hill without state. Mailing address uses Blue Hill, Maine. Neither page confirms the complete roster location.
+- ME0034 pending. [Maine directory](https://publiclibraries.com/state/maine/) and [Zadoc Long Free Library](https://townofbuckfield.com/robots.txt). The town robots request returned HTTP 403. No content requested. State directory host also denied robots access.
+
 ## Worker 2, 2027-01-02, Illinois IL0668 through Maine ME0005
 
 - Checked 25 systems against the [Illinois](https://publiclibraries.com/state/illinois/) and [Maine](https://publiclibraries.com/state/maine/) directories. Verified 18 library sites. No confirmed wrong assignments, removals or re-citations.
@@ -6044,3 +6153,14 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NJ0260’s services page lists labels without lending or access sentences. The event mailing list advertises updates only. Recorded nothing_found after six pages. NJ0270 publishes membership rates in a table, with no sentence confirming the card fees. Kept those fields unknown.
 - NJ0272’s original [directory site](https://www.pennsvillelibrary.org/robots.txt) failed TLS verification twice. The [municipal library page](https://www.pennsville.org/225/Public-Library) confirms the name, city and state but only describes books, technology and programming in general terms. No specific benefit was confirmed there.
 - NJ0274 mentions a $5 nonresident fee in its history of the 1954 opening. The current rules require paid nonresident membership without stating an amount. Left the amount unknown.
+
+### Shard 3 · New Jersey · 2027-01-02
+
+- NJ0277 gives the USS Constitution Museum pass its own eight-day loan period. The special term applies only to that pass.
+- NJ0280 lists some resources without a statement of what patrons receive. Those listings alone were insufficient.
+- NJ0288 lists different prices on its [online resources page](https://www.cranfordlibrary.org/online-resources-a-z) and [printing page](https://www.cranfordlibrary.org/fax-printing-scanning-at-the-cranford-public-library). The printing price remains unknown.
+- NJ0292 remains pending. The [local site](https://hillsidepl.org/) gives Hillside Public Library at 1409 Liberty Ave. The roster names Hillside Free Public Library at John F. Kennedy Plaza. Neither the complete name nor the survey street was confirmed on the eight pages.
+- NJ0296 remains pending. The [directory](https://pillarlibraries.org/libraries-hours-and-contact/) led to a redirect whose destination robots file names an unrelated brand. No destination content was requested.
+- NJ0302 returned HTTP 421 twice at the [directory-listed homepage](https://www.springfieldpubliclibrary.com/) on January 2 after the robots check allowed access. The outage is provisional.
+- NJ0299 refers to an EPL card in its [RBDigital description](https://rosellelibrary.org/research-resources/). That wording does not establish a Roselle entitlement. That entry and the retired Boundless service were omitted.
+- NJ0301 explicitly dates the end of LearningExpress Library access to June 30, 2026. NJ0306 still mentions Axis360. Neither service was included.

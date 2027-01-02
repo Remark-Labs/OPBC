@@ -1,14 +1,35 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=874",
-    "https://garflibr.wixsite.com/books",
-    "https://garflibr.wixsite.com/books/ill",
-    "https://garflibr.wixsite.com/books/montana-shared-catalog",
-    "https://garflibr.wixsite.com/books/montanalibrary2go",
-    "https://garflibr.wixsite.com/books/policies",
-    "https://garflibr.wixsite.com/books/services",
-    "https://garflibr.wixsite.com/books/services-1"
+  "proofs": [
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=874",
+      "date_read": "2027-01-02",
+      "snapshot": "id-aspen-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=874"
+      ],
+      "name": "Garfield County Free Library",
+      "location": "Jordan, MT 59337-0069",
+      "website": "https://garflibr.wixsite.com/books"
+    },
+    {
+      "url": "https://garflibr.wixsite.com/books",
+      "date_read": "2027-01-01",
+      "snapshot": "id-mt42a-listed-2027-01-01.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://garflibr.wixsite.com/books",
+        "https://garflibr.wixsite.com/books/services",
+        "https://garflibr.wixsite.com/books/ill",
+        "https://garflibr.wixsite.com/books/policies",
+        "https://garflibr.wixsite.com/books/services-1",
+        "https://garflibr.wixsite.com/books/montanalibrary2go",
+        "https://garflibr.wixsite.com/books/montana-shared-catalog"
+      ],
+      "listed_by": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=874",
+      "name": "GARFIELD COUNTY LIBRARY"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,0 +1,730 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "In Town Membership: free for adult and children ages 5 and up.",
+      "quote": "In Town Membership: free for adult and children ages 5 and up.",
+      "url": "https://spartalibrary.com/using-the-library/",
+      "date_read": "2027-01-02"
+    },
+    "non_residents": {
+      "details": "People who work in town (for local use): membership is free.",
+      "quote": "People who work in town (for local use): membership is free.",
+      "url": "https://spartalibrary.com/using-the-library/",
+      "date_read": "2027-01-02"
+    },
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "An Open Borrowing account can give out of town patrons the ability to check out Sparta Library items. Patrons should go to their home library and get a library card. Then bring that card to the Sparta Library and ask for an Open Borrowing account.",
+      "quote": "An Open Borrowing account can give out of town patrons the ability to check out Sparta Library items. Patrons should go to their home library and get a library card. Then bring that card to the Sparta Library and ask for an Open Borrowing account.",
+      "url": "https://spartalibrary.com/using-the-library/",
+      "date_read": "2027-01-02"
+    },
+    "online_signup": {
+      "details": "Click here to start the process for self-registration. After you register you will need to come into the library to get your full library card. Self-registered patron cards will expire in six months.",
+      "quote": "Click here to start the process for self-registration. After you register you will need to come into the library to get your full library card. Self-registered patron cards will expire in six months.",
+      "url": "https://spartalibrary.com/using-the-library/",
+      "date_read": "2027-01-02"
+    }
+  },
+  "perks": [
+    {
+      "type": "other",
+      "name": "Wowbrary",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Wowbrary provides you with a weekly update of all the latest books, movies, music CDs, and audio books that are new to our collection.",
+      "quote": "Wowbrary provides you with a weekly update of all the latest books, movies, music CDs, and audio books that are new to our collection.",
+      "url": "https://spartalibrary.com/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "LOTE4Kids",
+      "limits": "unknown",
+      "restrictions": "To access, please click here and enter your library card number!",
+      "details": "LOTE4Kids is an online digital resource of children’s audio-picture books, created to support English and bilingual language learning through storytelling.",
+      "quote": "LOTE4Kids is an online digital resource of children’s audio-picture books, created to support English and bilingual language learning through storytelling.",
+      "url": "https://spartalibrary.com/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "The platform offers over 8,000+ titles in more than 100+ world languages, from widely spoken languages like Spanish, Mandarin, and Hindi to highly sought-after options such as Ukrainian, Tagalog, and American Sign Language (ASL).",
+          "url": "https://spartalibrary.com/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Each book is read aloud by native speakers (not AI), and features English translations, leveled texts, multiple reading formats, and built-in comprehension quizzes.",
+          "url": "https://spartalibrary.com/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "To access, please click here and enter your library card number!",
+          "url": "https://spartalibrary.com/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Quiet rooms",
+      "limits": "You may reserve the room for up to four hours per day, and up to a maximum of two times per week.",
+      "restrictions": "unknown",
+      "details": "The Sparta Library has two quiet rooms that are available for the public to use.",
+      "quote": "The Sparta Library has two quiet rooms that are available for the public to use.",
+      "url": "https://spartalibrary.com/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "You may reserve the room for up to four hours per day, and up to a maximum of two times per week.",
+          "url": "https://spartalibrary.com/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Poster printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Posters can also be printed from scanned documents!",
+      "quote": "Posters can also be printed from scanned documents!",
+      "url": "https://spartalibrary.com/using-the-library/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Email finished poster and banner designs stating the type of paper desired, size and number of copies.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Homebound delivery",
+      "limits": "The maximum number of items that can be checked out is six (6).",
+      "restrictions": "Must be a Sparta resident to be eligible for this service.",
+      "details": "Apply to have the Sparta Library bring library materials to your home if you are unable to get to the library.",
+      "quote": "Apply to have the Sparta Library bring library materials to your home if you are unable to get to the library.",
+      "url": "https://spartalibrary.com/using-the-library/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "You may keep items for four (4) weeks.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Specific requests will be honored if possible, though items with holds lists will not be available.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "No Inter-Library loans will be taken.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "The maximum number of items that can be checked out is six (6).",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Must be a Sparta resident to be eligible for this service.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Wireless printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "You can now print to the color laserjet printer from your laptop while in the Sparta Public Library or from your computer at home.",
+      "quote": "You can now print to the color laserjet printer from your laptop while in the Sparta Public Library or from your computer at home.",
+      "url": "https://spartalibrary.com/using-the-library/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "MakerSpace",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The MakerSpace is where people can design and create—an incubator for ideas and entrepreneurship.",
+      "quote": "The MakerSpace is where people can design and create—an incubator for ideas and entrepreneurship.",
+      "url": "https://spartalibrary.com/using-the-library/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "In addition to the 3D printer, there is an Ellison manual die-cutting machine, laminator, a Cricut electronic die cutting machine, button makers (one gets loaned out), a Canon photo printer that prints from your camera, and a mat cutter, just to name a few!",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "3D printing",
+      "limits": "unknown",
+      "restrictions": "Patrons must be 10 years and older to use the 3D printer (alone), and they (or, if they are under 18, their parents) must have signed and filed a liability waiver.",
+      "details": "Patrons must be 10 years and older to use the 3D printer (alone), and they (or, if they are under 18, their parents) must have signed and filed a liability waiver.",
+      "quote": "Patrons must be 10 years and older to use the 3D printer (alone), and they (or, if they are under 18, their parents) must have signed and filed a liability waiver.",
+      "url": "https://spartalibrary.com/using-the-library/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "They must also sign up for a training session.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "It is prohibited to print any sort of gun, gun components, or shooting device on the 3D printer.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Training: free!",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "limits": "We will process no more than 5 ILL items per patron at one time.",
+      "restrictions": "unknown",
+      "details": "Make Requests for items that we do not own, through Inter Library Loan (ILL).",
+      "quote": "Make Requests for items that we do not own, through Inter Library Loan (ILL).",
+      "url": "https://spartalibrary.com/using-the-library/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "We will process no more than 5 ILL items per patron at one time.",
+          "url": "https://spartalibrary.com/make-requests/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Upstairs Meeting Room",
+      "limits": "Each reservation is limited to a four-hour period.",
+      "restrictions": "unknown",
+      "details": "The Upstairs Meeting Room, located next to the main office, is designed to be used by small, not-for-profit groups or individuals who need a space to meet on a non-regular basis.",
+      "quote": "The Upstairs Meeting Room, located next to the main office, is designed to be used by small, not-for-profit groups or individuals who need a space to meet on a non-regular basis.",
+      "url": "https://spartalibrary.com/policies/meeting-room-policy-upstairs/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "The room can accommodate up to 10 people and is available during normal library business hours.",
+          "url": "https://spartalibrary.com/policies/meeting-room-policy-upstairs/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Groups may reserve a meeting room for a maximum of two meetings per week, up to two months in advance.",
+          "url": "https://spartalibrary.com/policies/meeting-room-policy-upstairs/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "The room may not be used by profit-making ventures or by representatives of profit-making companies and/or organizations to advertise or sell goods or services.",
+          "url": "https://spartalibrary.com/policies/meeting-room-policy-upstairs/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "The meeting room may not be used by individuals or groups for social events.",
+          "url": "https://spartalibrary.com/policies/meeting-room-policy-upstairs/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Each reservation is limited to a four-hour period.",
+          "url": "https://spartalibrary.com/policies/meeting-room-policy-upstairs/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Non-traditional items",
+      "limits": "unknown",
+      "restrictions": "Your card must be in good standing to use this service.",
+      "details": "The Sparta Library has a number of non-traditional items that are available for circulation.",
+      "quote": "The Sparta Library has a number of non-traditional items that are available for circulation.",
+      "url": "https://spartalibrary.com/using-the-library/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "These items are circulated and can be reserved for specific dates as opposed to the first come, first serve circulation model of traditional items.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "These items include a WiFi hotspot, Projectors, Screens, Cotton Candy Machine, Popcorn Machine, and Hot Dog Machine.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Due to the timely nature these items circulate in fines are $5 per day if overdue.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "There is also a $10 fine for items that require cleaning when returned.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Your card must be in good standing to use this service.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "WiFi hotspot",
+      "limits": "unknown",
+      "restrictions": "Your card must be in good standing to use this service.",
+      "details": "These items include a WiFi hotspot, Projectors, Screens, Cotton Candy Machine, Popcorn Machine, and Hot Dog Machine.",
+      "quote": "These items include a WiFi hotspot, Projectors, Screens, Cotton Candy Machine, Popcorn Machine, and Hot Dog Machine.",
+      "url": "https://spartalibrary.com/using-the-library/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "The Sparta Library has a number of non-traditional items that are available for circulation.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "These items are circulated and can be reserved for specific dates as opposed to the first come, first serve circulation model of traditional items.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Due to the timely nature these items circulate in fines are $5 per day if overdue.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Your card must be in good standing to use this service.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Notary services",
+      "limits": "Notary service is limited to three (3) documents per person, per visit.",
+      "restrictions": "Valid (government-issued) photo identification is required for everyone requesting notary service.",
+      "details": "Notary service is provided free of charge to Sparta Library card holders.",
+      "quote": "Notary service is provided free of charge to Sparta Library card holders.",
+      "url": "https://spartalibrary.com/using-the-library/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Notary service is not available during the 20 minutes before closing.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Notary service is on a first-come, first-served basis.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "For those without a card, the fee is $2.50 charge per Notary signature.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Documents in any language other than English cannot be notarized here.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Notary service is not available for deeds, codicils, or depositions.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Notary service is limited to three (3) documents per person, per visit.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Valid (government-issued) photo identification is required for everyone requesting notary service.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Copying, scanning and faxing",
+      "limits": "There is a limit of ten (10) minutes per copying, scanning, or faxing session.",
+      "restrictions": "unknown",
+      "details": "The self-service photocopier (with scanning feature) and fax machine are for the convenience of the public.",
+      "quote": "The self-service photocopier (with scanning feature) and fax machine are for the convenience of the public.",
+      "url": "https://spartalibrary.com/using-the-library/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Photocopy: There is a 0.10¢ per page fee for the copier, 0.20¢ for duplex copies.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Color copies are 0.20¢ per page, 0.40¢ for color duplex copies.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Fax Machine: Free for Sparta cardholders only.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Others pay $1.00 for each of first five incoming or outgoing pages; 6+ pages for 0.50¢ each.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "International Faxes are $1.00 per page regardless of residency.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "There is a 10c per page charge for all incoming faxes over 9 pages.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Scanning: Our copy machines allow you to scan to email or flash drive.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "There is a limit of ten (10) minutes per copying, scanning, or faxing session.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library edition",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Ancestry Library edition\nAncestry® Library Edition, distributed exclusively by ProQuest and powered by Ancestry.com, delivers billions of records in census data, vital records, directories, photos, and more from countries all over the world.",
+      "quote": "Ancestry Library edition\nAncestry® Library Edition, distributed exclusively by ProQuest and powered by Ancestry.com, delivers billions of records in census data, vital records, directories, photos, and more from countries all over the world.",
+      "url": "https://spartalibrary.com/research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Capstone Interactive",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Capstone Interactive\nInteractive Ebooks for children as well as graphic novels.",
+      "quote": "Capstone Interactive\nInteractive Ebooks for children as well as graphic novels.",
+      "url": "https://spartalibrary.com/research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Consumer Reports\nBuying smart is just the start. Choose right, be safe, and stay informed.",
+      "quote": "Consumer Reports\nBuying smart is just the start. Choose right, be safe, and stay informed.",
+      "url": "https://spartalibrary.com/research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "EBSCOHost Research Databases",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "EBSCOHost Research Databases\nAn Online Research System providing access to full-text articles and images from a multi-disciplinary database of general interest, business, medical and academic publications.",
+      "quote": "EBSCOHost Research Databases\nAn Online Research System providing access to full-text articles and images from a multi-disciplinary database of general interest, business, medical and academic publications.",
+      "url": "https://spartalibrary.com/research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora Public Libraries",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explora Public Libraries\nEnsure student and educator success with EBSCO’s new interface for schools and public libraries. Designed to meet the unique needs of its users, Explora supports both student research and classroom instruction with rich, reliable content and easy-to-use functionality.",
+      "quote": "Explora Public Libraries\nEnsure student and educator success with EBSCO’s new interface for schools and public libraries. Designed to meet the unique needs of its users, Explora supports both student research and classroom instruction with rich, reliable content and easy-to-use functionality.",
+      "url": "https://spartalibrary.com/research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Flipster",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Flipster\nChoose magazines that you can read at home or on your device. FAQ",
+      "quote": "Flipster\nChoose magazines that you can read at home or on your device. FAQ",
+      "url": "https://spartalibrary.com/research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Freading",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Freading\nAn e-book collection that offers tens of thousands of eBooks that are available anytime, anywhere. FAQs.",
+      "quote": "Freading\nAn e-book collection that offers tens of thousands of eBooks that are available anytime, anywhere. FAQs.",
+      "url": "https://spartalibrary.com/research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Freegal Music",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Freegal Music\nDownload and stream music twenty-four hours every day from popular music labels such as Sony Music. FAQs.",
+      "quote": "Freegal Music\nDownload and stream music twenty-four hours every day from popular music labels such as Sony Music. FAQs.",
+      "url": "https://spartalibrary.com/research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "HeritageQuest",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "HeritageQuest\nDelivers a comprehensive treasury of American genealogical sources, including the U.S. Federal Census from 1790-1940, Revolutionary War Records, U.S. Freedman’s Bank Records, and City Directories. Access to this database is provided by the New Jersey State Library.",
+      "quote": "HeritageQuest\nDelivers a comprehensive treasury of American genealogical sources, including the U.S. Federal Census from 1790-1940, Revolutionary War Records, U.S. Freedman’s Bank Records, and City Directories. Access to this database is provided by the New Jersey State Library.",
+      "url": "https://spartalibrary.com/research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Hoopla\nStream Movies and TV shows. Download ebooks, graphic novels, and audiobooks.",
+      "quote": "Hoopla\nStream Movies and TV shows. Download ebooks, graphic novels, and audiobooks.",
+      "url": "https://spartalibrary.com/research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla for Kids",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Hoopla for Kids\nA selection of music, movies, audiobooks, comics, and television shows for kids.",
+      "quote": "Hoopla for Kids\nA selection of music, movies, audiobooks, comics, and television shows for kids.",
+      "url": "https://spartalibrary.com/research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "JerseyClicks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "JerseyClicks\nSearch full-text magazines, journals and encyclopedias from home with your public library card.",
+      "quote": "JerseyClicks\nSearch full-text magazines, journals and encyclopedias from home with your public library card.",
+      "url": "https://spartalibrary.com/research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Libby\nBorrow ebooks, audiobooks, and magazines to read on your phone or tablet using the Libby app by OverDrive. You can even send and read your borrowed ebooks to your Kindle ereader (U.S. only)! It’s free and easy to get started. Learn more at overdrive.com/apps/libby/.",
+      "quote": "Libby\nBorrow ebooks, audiobooks, and magazines to read on your phone or tablet using the Libby app by OverDrive. You can even send and read your borrowed ebooks to your Kindle ereader (U.S. only)! It’s free and easy to get started. Learn more at overdrive.com/apps/libby/.",
+      "url": "https://spartalibrary.com/research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Mango Languages\nPowered by intelligent technology and an adaptive algorithm, Mango empowers you to communicate with confidence, preparing you for uncharted experiences with language and culture.",
+      "quote": "Mango Languages\nPowered by intelligent technology and an adaptive algorithm, Mango empowers you to communicate with confidence, preparing you for uncharted experiences with language and culture.",
+      "url": "https://spartalibrary.com/research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Novelist",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Novelist\nPerfect for fiction lovers, NoveList offers lists of award-winning books, book discussion guides, book talk guides, recommended reads, and more.",
+      "quote": "Novelist\nPerfect for fiction lovers, NoveList offers lists of award-winning books, book discussion guides, book talk guides, recommended reads, and more.",
+      "url": "https://spartalibrary.com/research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "PressReader",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "PressReader\nThousands of newspapers and magazines. To start from you computer go to www.pressreader.com then:",
+      "quote": "PressReader\nThousands of newspapers and magazines. To start from you computer go to www.pressreader.com then:",
+      "url": "https://spartalibrary.com/research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Value Line Research Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Value Line Research Center\nValue Line offers industry-leading research for an array of financial and investment professionals.",
+      "quote": "Value Line Research Center\nValue Line offers industry-leading research for an array of financial and investment professionals.",
+      "url": "https://spartalibrary.com/research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum Pass Program",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Check out a Museum Pass!",
+      "quote": "Check out a Museum Pass!",
+      "url": "https://spartalibrary.com/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Your FREE entry to art, culture, entertainment and so much more!",
+          "url": "https://spartalibrary.com/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Click here to reserve a Museum Pass !",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "This service is a premium service for Sparta card holders.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Your card must be in good standing to utilize this service.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "There is a $15.00 a day charge for late returns.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Also, there is a $50.00 charge for a lost pass.",
+          "url": "https://spartalibrary.com/using-the-library/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Children’s programs",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Sparta Public Library offers books and programming for children of all ages and their families.",
+      "quote": "Sparta Public Library offers books and programming for children of all ages and their families.",
+      "url": "https://spartalibrary.com/programs-and-information/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "in_person_services",
+      "name": "1,000 Books Before Kindergarten",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "1,000 Books Before Kindergarten is a reading program meant to promote reading to newborns, infants, and toddlers, and to encourage parent and child bonding through reading.",
+      "quote": "1,000 Books Before Kindergarten is a reading program meant to promote reading to newborns, infants, and toddlers, and to encourage parent and child bonding through reading.",
+      "url": "https://spartalibrary.com/programs-and-information/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "other",
+      "name": "Birthday Club",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Join our Birthday Club and your child will receive a personalized card sent to your home from the Youth Services Librarians during their birthday month.",
+      "quote": "Join our Birthday Club and your child will receive a personalized card sent to your home from the Youth Services Librarians during their birthday month.",
+      "url": "https://spartalibrary.com/programs-and-information/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Inside you will receive a birthday gift from us!",
+          "url": "https://spartalibrary.com/programs-and-information/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "3D printer training",
+      "limits": "unknown",
+      "restrictions": "For ages 10 and older.",
+      "details": "Signup to be trained on how our 3D-Printer works.",
+      "quote": "Signup to be trained on how our 3D-Printer works.",
+      "url": "https://spartalibrary.com/programs-and-information/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "You must go through a training session before you will be allowed to sign up for a printing time.",
+          "url": "https://spartalibrary.com/programs-and-information/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "For ages 10 and older.",
+          "url": "https://spartalibrary.com/programs-and-information/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://spartalibrary.com/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-01.txt.gz"
+    },
+    {
+      "url": "https://spartalibrary.com/using-the-library/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-02.txt.gz"
+    },
+    {
+      "url": "https://spartalibrary.com/research/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-03.txt.gz"
+    },
+    {
+      "url": "https://spartalibrary.com/make-requests/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-04.txt.gz"
+    },
+    {
+      "url": "https://spartalibrary.com/about-us/",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://spartalibrary.com/policies/meeting-room-policy-upstairs/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-06.txt.gz"
+    },
+    {
+      "url": "https://spartalibrary.com/resource/pressreader/",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://spartalibrary.com/programs-and-information/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-08.txt.gz"
+    }
+  ]
+}

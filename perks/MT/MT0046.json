@@ -237,28 +237,6 @@
           "date_read": "2027-01-01"
         }
       ]
-    },
-    {
-      "type": "interlibrary_loan",
-      "name": "Plains and Lincoln County resource sharing",
-      "details": "Share books with Plains through the Montana Partners network.",
-      "limits": "unknown",
-      "restrictions": "Participating libraries.",
-      "quote": "Plains public library is a member of Montana Shared Catalog, known as Partners. Your library card\nworks at over 130 member libraries in Montana. You can check out materials at any of those\nlibraries. You can also access statewide materials via the online catalog. The materials will be\nshipped via courier to our library. We will give you a call when they get here! It opens up a whole world of materials from around the state and endless digital\nmaterials online.",
-      "url": "https://plainslibrary.org/partner-libraries/",
-      "date_read": "2027-01-01",
-      "additional_sources": [
-        {
-          "quote": "The Libraries that have agreed to share books for the benefit of their patrons and ours:",
-          "url": "https://plainslibrary.org/partner-libraries/",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Lincoln County Libraries",
-          "url": "https://plainslibrary.org/partner-libraries/",
-          "date_read": "2027-01-01"
-        }
-      ]
     }
   ],
   "pages_read": [
@@ -298,9 +276,19 @@
       "snapshot": "2027-01-01-mts-2go.txt.gz"
     },
     {
-      "url": "https://plainslibrary.org/partner-libraries/",
-      "date_read": "2027-01-01",
-      "snapshot": "2027-01-01-mts-plains.txt.gz"
+      "url": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1303",
+      "date_read": "2027-01-02",
+      "snapshot": "id-aspen-2027-01-02.txt.gz"
+    },
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-members-2027-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-program-2027-01-02.txt.gz"
     }
   ]
 }

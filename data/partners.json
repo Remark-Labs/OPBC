@@ -299,5 +299,34 @@
     "vendor_urls": [
       "https://idl.overdrive.com/support/card"
     ]
+  },
+  "https://havrehilllibrary.org/about/": {
+    "state": "MT",
+    "role": "vendor",
+    "match": "card_acceptance",
+    "provider": "MT0038",
+    "heading": "About - Havre - Hill County Library",
+    "quote": "Also, we honor cards from Blaine County Library, Harlem Public Library, and Liberty County Library in addition to ours."
+  },
+  "https://montana.overdrive.com/support/card": {
+    "state": "MT",
+    "role": "vendor",
+    "heading": "Support - MontanaLibrary2Go - OverDrive",
+    "match": "name"
+  },
+  "https://www.richland.org/library.html": {
+    "role": "parent",
+    "state": "MT",
+    "match": "department_menu",
+    "system": "MT0064",
+    "heading": "My Library",
+    "links": {
+      "https://www.richland.org/concierge.html": "Concierge",
+      "https://www.richland.org/lets-go-digital.html": "Let's Go Digital",
+      "https://www.richland.org/print-from-anywhere.html": "Print from Anywhere",
+      "https://www.richland.org/library-of-thiings.html": "library of things",
+      "https://www.richland.org/fax--scan-services.html": "fax & scan services",
+      "https://www.richland.org/our-policies.html": "Policies"
+    }
   }
 }

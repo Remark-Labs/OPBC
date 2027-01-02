@@ -23,6 +23,13 @@ These fields support identity verification only. The build regenerates
 the extract alongside the roster. Validation checks its SHA-256 digest,
 all roster IDs, each alias address and each survey directory match offline.
 
+The [Montana extract](../data/montana-survey.json) keeps the same file’s
+state-assigned `LIBID` and `PHONE` for all 84 Montana systems. The builder
+regenerates it and validation checks its digest and IDs. Use the state ID
+for ASPeN organization profiles. The administrative entity layout in the
+IMLS guide gives `CITY` a width of 20 characters. Preserve that value in
+the roster even when the verified site gives a longer town name.
+
 Negative survey codes become JSON null (40 populations, 5 branch counts).
 Zero remains zero. Source SHA-256 is
 `73910b723f23d5ab6a45d472195621d5733a26c79e089494ae1e45f908bbbb8c`.

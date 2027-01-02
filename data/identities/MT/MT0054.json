@@ -1,12 +1,53 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://plainslibrary.org/",
-    "https://plainslibrary.org/mobile-apps/",
-    "https://plainslibrary.org/partner-libraries/",
-    "https://plainslibrary.org/policies/",
-    "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
-    "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+  "proofs": [
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1239",
+      "date_read": "2027-01-02",
+      "snapshot": "id-aspen-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1239"
+      ],
+      "name": "Plains Public Library District",
+      "location": "Plains, MT 59859-0399",
+      "website": "http://www.plainslibrary.org"
+    },
+    {
+      "url": "https://plainslibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mta-mt54a-listed-2027-01-02.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://plainslibrary.org/policies/",
+        "https://plainslibrary.org/",
+        "https://plainslibrary.org/partner-libraries/",
+        "https://plainslibrary.org/mobile-apps/"
+      ],
+      "listed_by": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1239",
+      "name": "Plains Public Library",
+      "redirect_from": "https://www.plainslibrary.org/"
+    },
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-members-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29"
+      ],
+      "linked_to": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1239"
+    },
+    {
+      "url": "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-program-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+      ],
+      "linked_to": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1239"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

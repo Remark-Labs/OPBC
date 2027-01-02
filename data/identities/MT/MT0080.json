@@ -1,25 +1,52 @@
 {
   "proofs": [
     {
-      "role": "state_library",
       "url": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=660",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-1.txt.gz",
-      "name": "Petroleum County School-Community Library",
-      "location": "Winnett, MT",
+      "date_read": "2027-01-02",
+      "snapshot": "id-aspen-2027-01-02.txt.gz",
+      "role": "state_library",
       "sources": [
-        "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=660",
+        "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=660"
+      ],
+      "name": "Petroleum County School-Community Library",
+      "location": "Winnett, MT 59087-0188",
+      "website": "http://petroleumcolibrary.wixsite.com/petroleum-county"
+    },
+    {
+      "url": "https://petroleumcolibrary.wixsite.com/petroleum-county",
+      "date_read": "2027-01-01",
+      "snapshot": "id-mt80b-listed-2027-01-01.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://petroleumcolibrary.wixsite.com/petroleum-county/about",
+        "https://petroleumcolibrary.wixsite.com/petroleum-county/about1",
+        "https://petroleumcolibrary.wixsite.com/petroleum-county",
+        "https://petroleumcolibrary.wixsite.com/petroleum-county/books"
+      ],
+      "listed_by": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=660",
+      "name": "Petroleum County Community Library"
+    },
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-members-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
         "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29"
-      ]
+      ],
+      "linked_to": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=660"
+    },
+    {
+      "url": "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-program-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+      ],
+      "linked_to": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=660"
     }
   ],
-  "unresolved": [
-    "https://petroleumcountymt.org/departments/library-department/",
-    "https://petroleumcolibrary.wixsite.com/petroleum-county",
-    "https://petroleumcolibrary.wixsite.com/petroleum-county/about",
-    "https://petroleumcolibrary.wixsite.com/petroleum-county/about1",
-    "https://petroleumcolibrary.wixsite.com/petroleum-county/books",
-    "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
-  ],
+  "unresolved": [],
   "attempted": null
 }

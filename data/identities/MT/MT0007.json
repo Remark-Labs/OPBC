@@ -1,12 +1,62 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://jeffersoncounty-mt.gov/libraries/",
-    "https://bouldermtcommunitylibrary.org/",
-    "https://bouldermtcommunitylibrary.org/adults-breakroom/",
-    "https://bouldermtcommunitylibrary.org/kids-corner/",
-    "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
-    "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+  "proofs": [
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1063",
+      "date_read": "2027-01-02",
+      "snapshot": "id-aspen-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1063"
+      ],
+      "name": "Jefferson County Library - Boulder",
+      "location": "Boulder, MT 59632-0589",
+      "website": "https://bouldermtcommunitylibrary.org/"
+    },
+    {
+      "url": "https://bouldermtcommunitylibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-mt7l-listed-2027-01-01.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://bouldermtcommunitylibrary.org/",
+        "https://bouldermtcommunitylibrary.org/adults-breakroom/",
+        "https://bouldermtcommunitylibrary.org/kids-corner/"
+      ],
+      "listed_by": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1063",
+      "name": "Boulder Montana Community Library"
+    },
+    {
+      "url": "https://jeffersoncounty-mt.gov/libraries/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-mt7-county-2027-01-01.txt.gz",
+      "role": "parent",
+      "sources": [
+        "https://jeffersoncounty-mt.gov/libraries/"
+      ],
+      "name": "Jefferson County Library System",
+      "listed_by": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1063"
+    },
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-members-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29"
+      ],
+      "linked_to": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1063"
+    },
+    {
+      "url": "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-program-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+      ],
+      "linked_to": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1063"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

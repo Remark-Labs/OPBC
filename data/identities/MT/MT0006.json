@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://billingslibrary.org/326/How-to-get-a-card",
-    "https://billingslibrary.org/357/eLIBRARY",
-    "https://billingslibrary.org/359/SERVICES",
-    "https://billingslibrary.org/367/Borrower-Policies",
-    "https://billingslibrary.org/391/A-to-Z-Databases",
-    "https://billingslibrary.org/483/Mobile-Hotspots",
-    "https://billingslibrary.org/523/Hoopla",
-    "https://billingslibrary.org/562/Checkout-Billings"
+  "proofs": [
+    {
+      "url": "https://billingslibrary.org/326/How-to-get-a-card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mta-mt6-office-2027-01-02.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://billingslibrary.org/326/How-to-get-a-card",
+        "https://billingslibrary.org/367/Borrower-Policies",
+        "https://billingslibrary.org/359/SERVICES",
+        "https://billingslibrary.org/357/eLIBRARY",
+        "https://billingslibrary.org/391/A-to-Z-Databases",
+        "https://billingslibrary.org/483/Mobile-Hotspots",
+        "https://billingslibrary.org/523/Hoopla",
+        "https://billingslibrary.org/562/Checkout-Billings"
+      ],
+      "name": "Billings Public Library",
+      "location": "Billings, MT"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

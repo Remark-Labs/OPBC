@@ -107,6 +107,49 @@ and library classification checks. Only the words “public”, “free”,
 at the end. Other words must match in order. The roster name must be unique
 in its state and the alternate cannot match another system there.
 
+A Montana ASPeN organization profile must match the state-assigned
+`LIBID` in the [survey extract](../data/montana-survey.json). It establishes
+identity only. To verify the listed website, save the directory heading,
+library classification, phone, name, street, city/state/ZIP, “Visit Website”
+label and its exact link target as in [Boulder](../data/identities/MT/MT0007.json).
+Record that target in `website`. Check the phone and full office address
+against the survey and register any alternate name. Academic membership
+alone cannot support public access. A public member row must give the
+matching name, city and public classification. Preserve a separate provider
+entry for a district whose roster name differs from the state listing.
+
+For a local proof using this profile, replace `location` with `listed_by`
+pointing at the profile. Save the site name and corroborating local text.
+Use the linked path and its descendants on HTTPS. A shortened title must
+retain distinctive name words and match a local phone or location. Record
+an observed www-to-apex redirect in `redirect_from` only when the phone
+and location both match. A county system proof on its government page
+must also name the local library and give the listed host. Keep a local
+access review whenever the state profile is the only identity anchor.
+
+For a county library page with sibling URLs, register a `department_menu`
+in [partners.json](../data/partners.json) under the exact state-listed
+URL. Include the `system` ID, county role `parent`, state, menu heading
+and a `links` map of reviewed URLs to their visible labels. The local
+proof must carry the full library name and matching survey phone. In the
+excerpt keep the menu heading at the start of its own block and put each
+link target immediately before its label. Separate blocks with blank
+lines. Only the named department can use these links. See
+[Sidney-Richland](../data/identities/MT/MT0064.json).
+
+Montana directory comparisons allow three narrow variations.
+
+- If a 20-character survey town loses its final “s”, keep the full
+  spelling in the state profile and local contact evidence. Require
+  the exact system name, same full location, ZIP and phone locally.
+- For a recorded www redirect with a mixed-case postal abbreviation,
+  the local line must include the name, street, town, state, ZIP and
+  survey phone. A final cardinal direction in the survey address may
+  precede the street name on that line.
+- Keep a trailing encoded space in the state listing. A municipal
+  `.gov` page without that one space needs the matching street and
+  phone on the page and can cover only its own URL.
+
 A member list can establish participation alongside a separate local proof.
 See [Centerville](../data/identities/SD/SD0006.json). Check the program and
 the jurisdiction before registering its exact page in
@@ -116,6 +159,12 @@ local proof in the same record or the specific directory proof allowed
 below. Keep the official program heading on its own
 line in the dated snapshot, plus the evidence below.
 
+- `card_acceptance` covers only the reciprocal answer. Register the
+  lending system ID as `provider` and its exact policy sentence as `quote`.
+  Its verified local site and own reciprocal answer must confirm the
+  same URL and quote. The sentence must name the unique beneficiary
+  library. Link to that library’s own proof and keep the direction of
+  acceptance explicit. See [Harlem](../data/identities/MT/MT0036.json).
 - `name_city` requires the full member name followed by its city on the next
   line of the member list. Do not join unrelated rows.
 - `name` requires the full name on its own line. It must be unique in the
