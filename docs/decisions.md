@@ -3212,6 +3212,22 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-02 · Worker 5 · Batch 36
+- PA0106 uses Norwin Public Library without Association. Its Irwin street address and ZIP match the survey.
+- PA0108 describes meeting room reservations in its overview but explicitly suspends them further down the same page. Omitted room reservations.
+- PA0114 names North Belle Vernon as the physical borough. The library’s own mailing address at 505 Speer St., Belle Vernon, PA 15012 matches the complete survey address. Saved both statements.
+- PA0111 lists Fort Ligonier in its overview but explicitly dates that pass through December 31, 2026. Omitted the expired pass. Kept the seasonal restrictions for other venues.
+- PA0112 held. No matching city and state in the eight reviewed pages, including About Us.
+- PA0116 held. The library home page returned only Home. The borough names the library and street but does not pair Scottdale with a state in its location text.
+- PA0118 identifies the original Trafford Community Public Library and its 2024 transition to a Penn Area branch. Its stated goals are aspirational. Did not import services from the parent.
+- PA0122 names an Everett Free Library card in the Comics Plus description. Omitted Comics Plus from Saxton. Its Hoopla description explicitly includes all Bedford County system patrons.
+- PA0131 and other Cambria members link to the same system card, digital and lending pages. Reused dated text from the identical URLs. Kept system benefits distinct from equipment limited to the Johnstown building or unspecified branches.
+- PA0133 uses Ebensburg Cambria Public Library instead of Ebensburg Free Public Library. The 225 W. Highland Ave. address and 15931 ZIP agree with the original survey.
+- PA0120 held. The Bedford system directory gives 240 South Wood St. as a member library address. It does not identify this as the administrative office. No member-only services attributed to the system.
+- PA0136 uses Cambria County Library System without the survey administrative suffix. The system explicitly places headquarters in Johnstown and its own contact block matches the 248 Main Street address and ZIP. Used system pages only.
+- PA0138 states that it is fine free and specifies 90 days for lost-item billing. Kept the 90-day rule and did not infer a borrowing block from neighboring libraries.
+- PA0119 held. Survey street number 128C appears on the library site as 128 Washington Ave C or 128 Washington Avenue. The site omits Association. Alias remains unverified.
+
 ## 2027-01-02 · Worker 5 · Batch 35
 - PA0059 includes the Orion Starblast under three-week materials on its general borrowing list. Used the dedicated telescope page’s more specific one-week loan and excluded navigation-only electronic resources.
 - PA0080 held. Eight pages reviewed, including directions and history. North East is named but no matching city and state appear together in accessible library text. No identity proof recorded.
