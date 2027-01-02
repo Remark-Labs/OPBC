@@ -5627,6 +5627,23 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NY0213 and NY0214. GPTBot excluded from both sites. Livingston’s robots URL redirected to http://livingstonfreelibrary.org/robots.txt. No library content requested.
 - NY0215 through NY0219. Each site independently returned a robots file with a root exclusion for GPTBot. Recorded each exclusion without requesting library content.
 
+## 2027-01-02 · Worker 1 · Seventeenth collection batch
+
+- NY0220. Used the library’s own Beacon address rather than any attraction address. Paired the museum program’s full eligibility and checkout rules with the individual venue statements. The Mohonk Preserve description does not specify terms for age 15. Recorded only the stated ages. The Library of Things summary confirms the selected equipment categories. Omitted unrelated standalone inventory labels. No request to the excluded card registration host.
+- NY0221 through NY0224. Each robots file independently disallowed GPTBot at the root. The state directory distinguishes East Fishkill from Beekman in Hopewell Junction.
+- NY0225. The service page prints fractional cents for copying and laminating. Kept the original rates in the snapshot and reported the explicit free allotments without converting those rates to dollars. The hotspot and tool loan terms describe most items, without guaranteeing every item a 14-day loan. Temporary online registration provides digital access only until year-end.
+- NY0226. The Millerton site disallows GPTBot at the root.
+- NY0227. The library marks two museum passes inactive in 2025 and the Empire Pass as coming soon. No reactivation was confirmed. Recorded only the Lakeside waterfront passes. The detailed homebound page limits eligibility to Pawling, Whaley Lake and Holmes. Video games still incur late fines.
+- NY0228. Applied the Library of Things checkout rule only to circulating equipment and the museum pass. The drawing tablet, paper trimmers and laminator are for in-library use. The print rates specify per-side charges. Copy rates remain unspecified beyond color and page sides.
+- NY0229. The Pleasant Valley site excludes GPTBot.
+- NY0230. Poughkeepsie Public Library District lists Adriance Memorial Library at 93 Market Street, Poughkeepsie, NY 12601, the exact survey street and ZIP for Greater Poughkeepsie Library District. The district’s database page distinguishes on-site use from remote access. Kept the 20 free daily print pages specific to the Sadie Peterson Delaney branch.
+- NY0231. The state directory links laglib.org under Poughkeepsie. Dutchess County and the library itself identify 1110 Route 55, LaGrangeville, NY 12540, which matches the original survey. Museum passes have narrower residency rules than the general Library of Things. The FAQ separately describes temporary resident cards and temporary online access.
+- NY0232 and NY0233. The Beekman and Red Hook sites both disallow GPTBot at the root.
+- NY0234. Starr Library’s public address matches Starr Institute at 68 West Market Street, Rhinebeck, New York 12572. The borrowing page includes Rhinecliff in home delivery but the dedicated service page limits delivery to Rhinebeck. Retained both quotes with Rhinecliff unconfirmed. Applied the pass page’s specific $10 late fee. Omitted unnamed passes.
+- NY0235 through NY0239. Verified the GPTBot root exclusion on each library’s robots file before recording blocked status.
+- NY0240. The location page gives a service and price list with no sentence stating a specific benefit. The mission alone does not establish a free service. The online resources redirect reached a system catalog without the library’s identity, counted against the visit cap and excluded from the verified source set. No vendor citation.
+- NY0241 through NY0244. Each library’s robots file excluded GPTBot at the root. No library content requested.
+
 ### Worker 3 · Third identity review, after PR #264
 
 - CO0017. The municipal page names Cañon City Public Library and gives its location as Canon City, CO. Kept each spelling as published.
