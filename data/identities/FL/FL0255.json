@@ -1,12 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.santarosa.fl.gov/1015/Books-Reading",
-    "https://www.santarosa.fl.gov/547/Services",
-    "https://www.santarosa.fl.gov/548/Resources",
-    "https://www.santarosa.fl.gov/557/Library-Cards",
-    "https://www.santarosa.fl.gov/752/Interlibrary-Loan",
-    "https://www.santarosa.fl.gov/975/Library-System"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.santarosa.fl.gov/975/Library-System",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Santa Rosa County Library System",
+      "location": "Milton, FL",
+      "sources": [
+        "https://www.santarosa.fl.gov/975/Library-System",
+        "https://www.santarosa.fl.gov/557/Library-Cards",
+        "https://www.santarosa.fl.gov/547/Services",
+        "https://www.santarosa.fl.gov/548/Resources",
+        "https://www.santarosa.fl.gov/1015/Books-Reading",
+        "https://www.santarosa.fl.gov/752/Interlibrary-Loan"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

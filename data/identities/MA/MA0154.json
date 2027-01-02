@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.carylibrary.org/",
-    "https://www.carylibrary.org/databases",
-    "https://www.carylibrary.org/library-cards",
-    "https://www.carylibrary.org/library-things",
-    "https://www.carylibrary.org/museum-passes",
-    "https://www.carylibrary.org/policies",
-    "https://www.carylibrary.org/services/ill",
-    "https://www.carylibrary.org/services/pcs-wifi-and-printing"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.carylibrary.org/policies",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Cary Memorial Library",
+      "location": "Lexington, MA",
+      "sources": [
+        "https://www.carylibrary.org/",
+        "https://www.carylibrary.org/library-cards",
+        "https://www.carylibrary.org/library-things",
+        "https://www.carylibrary.org/databases",
+        "https://www.carylibrary.org/services/ill",
+        "https://www.carylibrary.org/policies",
+        "https://www.carylibrary.org/museum-passes",
+        "https://www.carylibrary.org/services/pcs-wifi-and-printing"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,5 +1,22 @@
 # Decisions
 
+## 2027-01-02 · Worker 5 · Identity review 11
+
+- MA0144 and MA0154 use the full library name on municipal borrowing and policy pages. MA0149’s contact page lists the association and Lee address together. MA0182’s contact page pairs the town and state in the title with the full public library name in the footer.
+- MA0142 has local proof but lacks complete evidence for its shared pages. MA0145’s abbreviated local name lacks a matching survey address in the saved text. Retained the remaining unverified sites as unresolved.
+
+## 2027-01-02 · Worker 5 · Identity review 10
+
+- GA0011’s Athens-Clarke County branch page names the system and gives the Athens address. Observed the 600-second delay between the robots request, redirect and page. Retained the final URL.
+- MA0089 and MA0107 use variant names at the exact FY 2024 survey addresses and ZIP codes. MA0097 and MA0116 identify their towns and libraries on the same page. MA0104 and MA0121 supply complete addresses on their contact pages.
+- MA0090’s directory did not give the roster location. MA0096 refers to a deed as identification. MA0109’s municipal contact and directory pages did not establish the Cuttyhunk identity. MA0117 retains local evidence but has a pending vendor URL. Left other incomplete matches unresolved.
+
+## 2027-01-02 · Worker 5 · Identity review 9
+
+- MA0059’s municipal page pairs the town and state with Hamilton Memorial Library under its library links. The vendor remains unresolved. No request was made to the disallowed catalog.
+- MA0070 and MA0076 confirm their addresses on contact and directions pages. MA0075 uses Dennis Memorial Library at the exact survey street and ZIP. MA0086’s Library of Things guide gives the library name and Eastham address. All five LibGuides pages name the same library.
+- MA0072 mentions Dartmouth Public Libraries as a history book title. The title alone does not prove the organization’s name. Kept other unmatched pages and shared programs without complete identity evidence pending.
+
 ## 2027-01-02 · Worker 5 · Identity review 8
 
 - IN0231 and IN0248 supply the system name and location in their own state-hosted profiles. IN0234 and IN0236 associate Osgood and Scottsburg with the corresponding local branches on their contact pages.
@@ -4887,6 +4904,20 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, source review FL0036–FL0255
+
+- Verified six systems. FL0047 names Martin County Library System on the card page and gives a Stuart contact at 2401 SE Monterey Road. The survey lists 2351 SE Monterey Road. FL0065 lists its administrative office at the survey address under Pasco County Libraries.
+- FL0046. Used the Central Library address from the same dated Manatee County page. The separate database host still lacks a location. FL0094 has a confirmed city library page, while the other host returned a loading screen. FL0101 retains only the Walton library host proof.
+- FL0036, FL0042, FL0053, FL0092, FL0095, FL0099, FL0109, FL0149 and FL0249. Partner pages lack an independent local identity. Kept access restrictions and partner reviews in place.
+- FL0044 lists Leon County Main Library at the survey address. Left the system name unresolved. FL0146 gives the name and location on separate pages. FL0048, FL0064, FL0106, FL0150 and FL0248 lack a full match within the available eight pages.
+
+## Worker 2, 2027-01-02, source review CA0242–FL0035
+
+- Verified five systems. Matched Placer County Sparks Law Library and Flagler Beach Library against the original survey street and ZIP. CA0251 returned a connection reset, then supplied the library name and San Luis Obispo address on retry.
+- FL0025. Withdrew a partial identity proof from the initial audit. The [museum pass page](https://mdpls.org/museum-pass) gives Miami, FL 33130 for the Museum of Miami at 101 West Flagler St. That address cannot establish the library location. Restored all eight URLs to unresolved without changing the perks.
+- CA0247. The San Bernardino street address appears on a court self-help listing. CA0250, CA0255, CA0260, CA0273, FL0004, FL0024, FL0030 and FL0035 lack the required name and location together in the available text. FL0005 uses Orange County Library System without the survey street and ZIP together on the reviewed page.
+- FL0001, FL0003, FL0007, FL0011, FL0012, FL0019, FL0020, FL0021 and FL0032 have partner evidence only. Kept the outstanding local access reviews and existing restrictions. No independent local proof was available to link the member pages.
+
 ## Worker 2, 2027-01-02, source review CA0145–CA0241
 
 - Verified 10 systems. CA0147, CA0206, CA0212 and CA0230 use alternate names backed by the original survey street and ZIP. CA0159 lists its current contact at 915 8th Street in Marysville. The survey gives 303 Second Street in the same city. The full system name matches.
@@ -5033,6 +5064,7 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - AL0073 · [Red Bay](https://northwestregional.net/weatherford-public-library/) lists 307 4th Ave SE. The survey gives South. No aliases added for these three cases.
 - AL0092 · [O’Neal Library](https://www.oneallibrary.org/temporary-location) gives 56 Church Street as its temporary location. The mention of 50 Oak Street describes a closed book return. Kept the two addresses separate.
 - AL0095 and AL0107 · [JCLC](https://www.jclc.org/info/libraries.aspx) gives 995 Rocket Way for Gardendale and 300 Montgomery Street for Warrior. Survey addresses are 995 Mt. Olive Road and 101 First Street, respectively. No alternate names registered against either address.
+- 2027-01-02 · [Worker 4’s Alabama review](workers/4.md#2027-01-02--alabama-phone-and-address-review) found survey phone matches for 22 of 25 open identities. Kept all open. A matching phone cannot establish a different street address or extend proof to a separate host. AL0001 lists a branch number, AL0031 lists a different local number and AL0073 has a different area code. None alone establishes a wrong assignment.
 
 ## 2027-01-02 · Worker 1 · Connecticut identity audit
 
@@ -5089,6 +5121,28 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NY0139–NY0161. The [Finger Lakes public page](https://www.flls.org/public/) lists towns and links to local sites. The town labels lack full roster names. The borrowing pages do not supply individual membership evidence. [Seneca Falls](https://senecafallslibrary.org/about-us/services/) names Candor, Spencer and Groton as members but is a peer library. Kept these links unresolved. The Waterloo site prints “waterloo, ny” on its history page, which lacks the required uppercase state code or full state name.
 - CT0030, CT0033, CT0101, CT0109, CT0143 and CT0162. Reviewed the public names against the original survey street and ZIP. North Branford Libraries lists Atwater Memorial Library at the survey address. Kept the branch label in the snapshot. Bakerville’s independent site is confirmed, but its separate catalog uses the shorter name and remains unresolved.
 
+## 2027-01-02 · Worker 1 · Fifteenth collection batch and two earlier identities
+
+- NY0164. The [robots file](https://www.thebcpl.org/robots.txt) explicitly disallowed / on 2027-01-01. Recorded blocked_by_robots without requesting content.
+- NY0165. The copy page says five computers and the computer page says three. Omitted the count. The first-come rule and session limits are on the dedicated computer page.
+- NY0166. The hotspot policy lists $3 per overdue day but the use guide says $5 per day capped at $15. Left the rate unconfirmed. Used the specific circulation policy for video games and pass terms, and limited the confirmed free hold to available local items requested by phone. The first five pages were read January 1, the final three January 2.
+- NY0167. On 2027-01-02 the town listing redirected to cms8.revize.com/revize/fentonny/Library/Fentonlibrary.htm. The [destination robots rules](https://cms8.revize.com/robots.txt) denied that path. No destination content requested.
+- NY0168. The one-week attraction pass loan is a complete sentence without terminal punctuation. No specific destination is identified. The truncated spice announcement was excluded.
+- NY0170. The linked Four County Research Center path was disallowed by its host. No catalog page requested. The library’s separate internet policies establish access, guest identification, wireless hours and print charges.
+- NY0171. The service pages explicitly withdraw notary service and interlibrary loan. The policy still allows holds on member items. The fine-free statement applies specifically to Vestal materials, while the renewal section mentions possible late charges. Preserved both passages.
+- NY0175. Accepted complete service descriptions lacking terminal punctuation. Wi-Fi mentions both 24/7 and open hours, so no availability schedule was inferred. The museum is on site, with no pass or admission terms stated.
+- NY0176. On 2027-01-02 the [New Berlin Library site](https://libraries.4cls.org/newberlin/wp/) returned HTTP 500 twice with backoff after the system robots check. Provisional site_unreachable for coordinator retry.
+- NY0179. The digital page attributes media collectively to Libby and hoopla, so the records do not assign movies or music to either app individually. Sensory kits appear only as a heading.
+- NY0180. State directory index.html returned 404. [New York 211](https://search.211newyork.org/search/350d1342-2e9f-5503-9f6e-90d3847d2f18) identifies the same 4CLS directory and 7 East Main Street address as the live WordPress site.
+- NY0181. State directory path ending in /wp/ returned 404. Confirmed name and South New Berlin street address on the Four County parent page.
+- NY0185. Identity pending. The state directory identifies Cannon Free Library in Delhi, NY but none of the eight cached pages on the library host contains Delhi together with the state. No extra page requested.
+- NY0188. The June fishing equipment promotion appears as a seasonal post title without current loan terms. Omitted it.
+- NY0189. The directory domain failed DNS resolution. New York 211 lists the Four County site at the matching address. Used that library site for evidence.
+- NY0170. The Nineveh homepage prints 3029 NY-7. The FY 2024 survey uses 3029 NY STATE HWY 7 and abbreviates the library name. Kept pending.
+- NY0177. Guernsey Memorial Library at 3 Court Street, Norwich, NY 13815 matches the survey address and ZIP for Guernsey Memorial Library of Norwich.
+- NY0190. The library card page gives 42 member libraries. Applied that count only to Sidney. The room fee schedule distinguishes verified local groups, other nonprofits and private bookings. Omitted general web links and the dated Coursera announcement.
+- CT0179 and DE0022. Verified the public names of Guilford Smith Memorial Library and Wilmington Library against the original survey street and ZIP. Wilmington’s downtown location gives 10 E 10th Street. Its mailing box and other branch addresses were excluded from the match.
+
 ### Worker 3 · Third identity review, after PR #264
 
 - CO0017. The municipal page names Cañon City Public Library and gives its location as Canon City, CO. Kept each spelling as published.
@@ -5100,3 +5154,10 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NJ0019 and NJ0118. The Richard A. Mola Public Library and Livingston Public Library pages show the street, municipality, state and ZIP in the original administrative survey. Registered the published names and exact URLs.
 - NJ0025. The public address abbreviates Drive as DR. Kept the proof open because the address comparison does not equate those forms.
 - NJ0074. The county site identifies Beverly Free Library. Kept it out of this group while reviewing the scope of the separate county service pages.
+
+### Shard 3 · Fifth identity review · 2027-01-02
+
+- CO0001. The Anythink board page identifies Rangeview Library District. The system locations page identifies Anythink Libraries and lists the Wright Farms address matching the survey street and ZIP in Thornton.
+- NJ0074, NJ0075 and NJ0079. Burlington County Library System publishes individual location profiles naming Beverly Free Library, Florence Township Library and Riverside Public Library with their local addresses. Used those profiles for the county host and retained the separate municipal evidence where present.
+- MO0030. The contact address is 1301 Olive Street. The survey lists 1415 Olive Street. Left the alias unresolved. CO9025 also remains open because the published address uses Hwy for Highway.
+- MS0052. The contact page gives Woodville Public Library at the survey address. Left the system name pending because the same page lists two locations and does not spell out the system name.

@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://edgartownlibrary.org/",
-    "https://edgartownlibrary.org/about/policies",
-    "https://edgartownlibrary.org/eresources/digital-media",
-    "https://edgartownlibrary.org/services/circulation-reference",
-    "https://edgartownlibrary.org/services/library-of-things",
-    "https://edgartownlibrary.org/services/meeting-rooms",
-    "https://edgartownlibrary.org/services/museum-passes",
-    "https://edgartownlibrary.org/services/technology"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://edgartownlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Edgartown Public Library",
+      "location": "Edgartown, MA",
+      "sources": [
+        "https://edgartownlibrary.org/",
+        "https://edgartownlibrary.org/services/circulation-reference",
+        "https://edgartownlibrary.org/services/library-of-things",
+        "https://edgartownlibrary.org/eresources/digital-media",
+        "https://edgartownlibrary.org/services/technology",
+        "https://edgartownlibrary.org/about/policies",
+        "https://edgartownlibrary.org/services/museum-passes",
+        "https://edgartownlibrary.org/services/meeting-rooms"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

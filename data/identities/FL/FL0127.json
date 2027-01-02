@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://pplc.us/",
-    "https://pplc.us/countywide-services/",
-    "https://pplc.us/databases/",
-    "https://pplc.us/get-a-library-card/",
-    "https://pplc.us/museums/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://pplc.us/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Pinellas Public Library Cooperative",
+      "location": "Clearwater, FL",
+      "sources": [
+        "https://pplc.us/",
+        "https://pplc.us/get-a-library-card/",
+        "https://pplc.us/countywide-services/",
+        "https://pplc.us/databases/",
+        "https://pplc.us/museums/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

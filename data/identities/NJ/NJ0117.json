@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.irvingtonpubliclibrary.org/",
-    "https://www.irvingtonpubliclibrary.org/our-collection/research-databases",
-    "https://www.irvingtonpubliclibrary.org/policies/circulation-policy",
-    "https://www.irvingtonpubliclibrary.org/policies/museum-pass-policy",
-    "https://www.irvingtonpubliclibrary.org/services/circulation",
-    "https://www.irvingtonpubliclibrary.org/services/computer-classes",
-    "https://www.irvingtonpubliclibrary.org/services/notary",
-    "https://www.irvingtonpubliclibrary.org/services/proctoring"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.irvingtonpubliclibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Irvington Public Library",
+      "location": "Irvington, NJ",
+      "sources": [
+        "https://www.irvingtonpubliclibrary.org/",
+        "https://www.irvingtonpubliclibrary.org/policies/circulation-policy",
+        "https://www.irvingtonpubliclibrary.org/policies/museum-pass-policy",
+        "https://www.irvingtonpubliclibrary.org/our-collection/research-databases",
+        "https://www.irvingtonpubliclibrary.org/services/circulation",
+        "https://www.irvingtonpubliclibrary.org/services/notary",
+        "https://www.irvingtonpubliclibrary.org/services/proctoring",
+        "https://www.irvingtonpubliclibrary.org/services/computer-classes"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

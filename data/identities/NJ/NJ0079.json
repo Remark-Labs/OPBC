@@ -10,16 +10,25 @@
       "sources": [
         "https://riversidetwp.org/library/"
       ]
+    },
+    {
+      "role": "parent",
+      "url": "https://bcls.lib.nj.us/locations/20/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-2.txt.gz",
+      "name": "Riverside Public Library",
+      "location": "Riverside, NJ",
+      "sources": [
+        "https://bcls.lib.nj.us/borrow-by-mail/",
+        "https://bcls.lib.nj.us/borrow-from-other-libraries/",
+        "https://bcls.lib.nj.us/borrow-technology/",
+        "https://bcls.lib.nj.us/faq/borrowing-materials/",
+        "https://bcls.lib.nj.us/get-a-bcls-card/",
+        "https://bcls.lib.nj.us/locations/20/",
+        "https://bcls.lib.nj.us/museum-passes/"
+      ]
     }
   ],
-  "unresolved": [
-    "https://bcls.lib.nj.us/borrow-by-mail/",
-    "https://bcls.lib.nj.us/borrow-from-other-libraries/",
-    "https://bcls.lib.nj.us/borrow-technology/",
-    "https://bcls.lib.nj.us/faq/borrowing-materials/",
-    "https://bcls.lib.nj.us/get-a-bcls-card/",
-    "https://bcls.lib.nj.us/locations/20/",
-    "https://bcls.lib.nj.us/museum-passes/"
-  ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,12 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.dennismemoriallibrary.org/",
-    "https://www.dennismemoriallibrary.org/about-us.html",
-    "https://www.dennismemoriallibrary.org/gerty.html",
-    "https://www.dennismemoriallibrary.org/how-to.html",
-    "https://www.dennismemoriallibrary.org/quick-links.html",
-    "https://www.dennismemoriallibrary.org/services.html"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.dennismemoriallibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Dennis Memorial Library",
+      "location": "Dennis, MA",
+      "sources": [
+        "https://www.dennismemoriallibrary.org/",
+        "https://www.dennismemoriallibrary.org/services.html",
+        "https://www.dennismemoriallibrary.org/how-to.html",
+        "https://www.dennismemoriallibrary.org/quick-links.html",
+        "https://www.dennismemoriallibrary.org/about-us.html",
+        "https://www.dennismemoriallibrary.org/gerty.html"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

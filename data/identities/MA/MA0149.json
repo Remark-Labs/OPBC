@@ -1,13 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.leelibraryma.org/",
-    "https://www.leelibraryma.org/about",
-    "https://www.leelibraryma.org/catalogs-services",
-    "https://www.leelibraryma.org/familieskidsteens",
-    "https://www.leelibraryma.org/historical-collections",
-    "https://www.leelibraryma.org/museum-passes",
-    "https://www.leelibraryma.org/online-resource"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.leelibraryma.org/contact-us",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Lee Library Association",
+      "location": "Lee, MA",
+      "sources": [
+        "https://www.leelibraryma.org/",
+        "https://www.leelibraryma.org/museum-passes",
+        "https://www.leelibraryma.org/online-resource",
+        "https://www.leelibraryma.org/catalogs-services",
+        "https://www.leelibraryma.org/historical-collections",
+        "https://www.leelibraryma.org/about",
+        "https://www.leelibraryma.org/familieskidsteens",
+        "https://www.leelibraryma.org/contact-us"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

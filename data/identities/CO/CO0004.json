@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.alamosalibrary.org/",
-    "https://www.alamosalibrary.org/1-on-1-technology-help",
-    "https://www.alamosalibrary.org/ebooks",
-    "https://www.alamosalibrary.org/econtent-changes-at-the-library",
-    "https://www.alamosalibrary.org/ill-requests",
-    "https://www.alamosalibrary.org/library-cards",
-    "https://www.alamosalibrary.org/online-resources",
-    "https://www.alamosalibrary.org/the-apl-maker-suite"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.alamosalibrary.org/library-cards",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Alamosa Public Library",
+      "location": "Alamosa CO",
+      "sources": [
+        "https://www.alamosalibrary.org/",
+        "https://www.alamosalibrary.org/library-cards",
+        "https://www.alamosalibrary.org/online-resources",
+        "https://www.alamosalibrary.org/ebooks",
+        "https://www.alamosalibrary.org/the-apl-maker-suite",
+        "https://www.alamosalibrary.org/1-on-1-technology-help",
+        "https://www.alamosalibrary.org/ill-requests",
+        "https://www.alamosalibrary.org/econtent-changes-at-the-library"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

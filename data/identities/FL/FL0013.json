@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://lighthousepointlibrary.com/wp/",
-    "https://lighthousepointlibrary.com/wp/elibrary/",
-    "https://lighthousepointlibrary.com/wp/library-cards/",
-    "https://lighthousepointlibrary.com/wp/online-applications/",
-    "https://lighthousepointlibrary.com/wp/patron-technologies/",
-    "https://lighthousepointlibrary.com/wp/personal-librarian/",
-    "https://lighthousepointlibrary.com/wp/steam-to-go-kits/",
-    "https://lighthousepointlibrary.com/wp/youth-links/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://lighthousepointlibrary.com/wp/library-cards/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Doreen Gauthier Lighthouse Point Library",
+      "location": "Lighthouse Point, Florida",
+      "sources": [
+        "https://lighthousepointlibrary.com/wp/",
+        "https://lighthousepointlibrary.com/wp/library-cards/",
+        "https://lighthousepointlibrary.com/wp/patron-technologies/",
+        "https://lighthousepointlibrary.com/wp/elibrary/",
+        "https://lighthousepointlibrary.com/wp/steam-to-go-kits/",
+        "https://lighthousepointlibrary.com/wp/personal-librarian/",
+        "https://lighthousepointlibrary.com/wp/youth-links/",
+        "https://lighthousepointlibrary.com/wp/online-applications/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

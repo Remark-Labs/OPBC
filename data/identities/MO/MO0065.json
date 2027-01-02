@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://scenicregional.org/",
-    "https://scenicregional.org/about-us/technology/printing-and-copying-services/",
-    "https://scenicregional.org/booksbymail/",
-    "https://scenicregional.org/create/",
-    "https://scenicregional.org/databases/",
-    "https://scenicregional.org/how-do-i/get-a-library-card/",
-    "https://scenicregional.org/telescopesbinoculars/",
-    "https://scenicregional.org/virtual-library/download-stream/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://scenicregional.org/how-do-i/get-a-library-card/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Scenic Regional Library",
+      "location": "Union, Missouri",
+      "sources": [
+        "https://scenicregional.org/",
+        "https://scenicregional.org/how-do-i/get-a-library-card/",
+        "https://scenicregional.org/virtual-library/download-stream/",
+        "https://scenicregional.org/databases/",
+        "https://scenicregional.org/booksbymail/",
+        "https://scenicregional.org/create/",
+        "https://scenicregional.org/telescopesbinoculars/",
+        "https://scenicregional.org/about-us/technology/printing-and-copying-services/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,11 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.library.littletonco.gov/Home",
-    "https://www.library.littletonco.gov/Services/Community/Home-Delivery",
-    "https://www.library.littletonco.gov/Services/Get-a-Library-Card",
-    "https://www.library.littletonco.gov/Services/Technology/Computers-and-WiFi",
-    "https://www.library.littletonco.gov/Services/Technology/Print-and-Copy"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.library.littletonco.gov/About-Us/Hours-and-Location",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Bemis Public Library",
+      "location": "Littleton, CO",
+      "sources": [
+        "https://www.library.littletonco.gov/Home",
+        "https://www.library.littletonco.gov/Services/Get-a-Library-Card",
+        "https://www.library.littletonco.gov/Services/Technology/Computers-and-WiFi",
+        "https://www.library.littletonco.gov/Services/Community/Home-Delivery",
+        "https://www.library.littletonco.gov/Services/Technology/Print-and-Copy",
+        "https://www.library.littletonco.gov/About-Us/Hours-and-Location"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

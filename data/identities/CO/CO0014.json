@@ -1,11 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.emcld.org/",
-    "https://www.emcld.org/computer-services",
-    "https://www.emcld.org/home-delivery",
-    "https://www.emcld.org/interlibrary-loan",
-    "https://www.emcld.org/library-card"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.emcld.org/contact-us",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "East Morgan County Library District",
+      "location": "Brush, CO",
+      "sources": [
+        "https://www.emcld.org/",
+        "https://www.emcld.org/library-card",
+        "https://www.emcld.org/home-delivery",
+        "https://www.emcld.org/computer-services",
+        "https://www.emcld.org/interlibrary-loan",
+        "https://www.emcld.org/contact-us"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

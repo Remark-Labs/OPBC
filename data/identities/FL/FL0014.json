@@ -1,12 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://oaklandparkfl.gov/200/Oakland-Park-Library",
-    "https://oaklandparkfl.gov/213/Public-Computer-Use",
-    "https://oaklandparkfl.gov/526/About-Us",
-    "https://oaklandparkfl.gov/666/Mobile-Printing",
-    "https://oaklandparkfl.gov/730/Library-Resources",
-    "https://oaklandparkfl.gov/731/Using-the-Library"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://oaklandparkfl.gov/526/About-Us",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Ethel M. Gordon Oakland Park Library",
+      "location": "Oakland Park, FL",
+      "sources": [
+        "https://oaklandparkfl.gov/200/Oakland-Park-Library",
+        "https://oaklandparkfl.gov/731/Using-the-Library",
+        "https://oaklandparkfl.gov/730/Library-Resources",
+        "https://oaklandparkfl.gov/213/Public-Computer-Use",
+        "https://oaklandparkfl.gov/666/Mobile-Printing",
+        "https://oaklandparkfl.gov/526/About-Us"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
