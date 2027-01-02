@@ -1,13 +1,24 @@
 {
-  "proofs": [],
+  "proofs": [
+    {
+      "url": "https://essexlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-local-1.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://essexlibrary.org/",
+        "https://essexlibrary.org/museum-passes/",
+        "https://essexlibrary.org/get-a-library-card/",
+        "https://essexlibrary.org/digital-materials/",
+        "https://essexlibrary.org/faq/",
+        "https://essexlibrary.org/estimates/",
+        "https://essexlibrary.org/library-policies/"
+      ],
+      "name": "Belden Noble Memorial Library",
+      "location": "Essex, New York"
+    }
+  ],
   "unresolved": [
-    "https://essexlibrary.org/",
-    "https://essexlibrary.org/digital-materials/",
-    "https://essexlibrary.org/estimates/",
-    "https://essexlibrary.org/faq/",
-    "https://essexlibrary.org/get-a-library-card/",
-    "https://essexlibrary.org/library-policies/",
-    "https://essexlibrary.org/museum-passes/",
     "https://cefls.org/library-patrons/overdrive/"
   ],
   "attempted": null

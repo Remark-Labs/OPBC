@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://fairhavenlibrary.org/",
-    "https://fairhavenlibrary.org/3d-printing/",
-    "https://fairhavenlibrary.org/about/",
-    "https://fairhavenlibrary.org/flls/",
-    "https://fairhavenlibrary.org/services/"
+  "proofs": [
+    {
+      "url": "https://fairhavenlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-local-1.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://fairhavenlibrary.org/",
+        "https://fairhavenlibrary.org/services/",
+        "https://fairhavenlibrary.org/3d-printing/",
+        "https://fairhavenlibrary.org/about/",
+        "https://fairhavenlibrary.org/flls/"
+      ],
+      "name": "Fair Haven Public Library",
+      "location": "Fair Haven, NY"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
