@@ -86,6 +86,21 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Equivalent survey addresses
+
+Checked the original survey address fields for AL0129, CA0196, CO0050,
+CO0078, CO0087, FL8002 and NJ0025. Workers reported ordinal, compass,
+Highway and Drive variants, an adjoining PO box and a highway note. Accept
+these forms only when the full street matches and the city, state and
+survey ZIP follow. Preserve hyphenated house numbers. A PO box or a nearby
+highway alone proves nothing. Keep the exact survey values in the alias
+registry and archive the original site wording.
+
+Tested the seven address pairs and two additional controls. A different
+number, street type, route, direction or ZIP fails. This change does not
+assign any of the seven records automatically. Zero wrong-library
+assignments identified here, zero perks removed and zero re-cited.
+
 ## 2027-01-02 · Allow withdrawal of incorrect location evidence
 
 The first audit manifest omitted records considered verified at that time.
