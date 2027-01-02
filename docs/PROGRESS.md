@@ -7,7 +7,7 @@ The coordinator uses `--write` to refresh this report and the README together.
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
 | 1. Final library statuses | 3,571 | 5,678 | Missing files: 5,572. Provisional outages: 106. |
-| 2. Site coverage | 1,797 | 7,452 | 5,572 missing and 1,880 access or identity reviews open. Outstanding retry days: 111. |
+| 2. Site coverage | 1,807 | 7,442 | 5,572 missing and 1,870 access or identity reviews open. Outstanding retry days: 111. |
 | 3. Perk evidence | 66,850 perks checked | 5,572 systems and 52 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
 | 4. Card fields | 3,677 systems | 5,572 systems | 5,764 quoted answers, 5,764 checked against archived text. 1,688 records have all six answers unknown. |
 | 5. State and DC records | 38 | 13 | Files: 38. Topics reviewed: 152/204. Supported benefits: 1376. |
@@ -16,14 +16,14 @@ The coordinator uses `--write` to refresh this report and the README together.
 
 ## Source identity audit
 
-Checked 3,677 records. 1,834 have identity evidence for all content sources,
+Checked 3,677 records. 1,846 have identity evidence for all content sources,
 255 document an access or discovery attempt without content, and
-1,588 still need source verification. These flagged records contain 27,462 perks.
-Across library and host pairs, 2,333 have matching evidence and 2,116 remain unresolved.
+1,576 still need source verification. These flagged records contain 27,389 perks.
+Across library and host pairs, 2,346 have matching evidence and 2,095 remain unresolved.
 
-Confirmed wrong-library records: 0. Incorrect location proofs withdrawn: 4 systems.
-Systems with out-of-scope citations corrected: 18. Perks removed for identity errors: 0.
-Perks re-cited for identity errors: 19. See the [correction log](../data/identity-corrections.json).
+Confirmed wrong-library records: 0. Incorrect location proofs withdrawn: 5 systems.
+Systems with out-of-scope citations corrected: 26. Perks removed for identity errors: 0.
+Perks re-cited for identity errors: 27. See the [correction log](../data/identity-corrections.json).
 The number of additional errors among unresolved records is unknown. No accuracy sample has been drawn.
 See [the per-library files](../data/identities) for exact URLs and [the rules](SCHEMA.md#source-identity) for proof requirements.
 Records with unresolved sources are excluded from local reads. Their archived claims remain under review.
@@ -33,12 +33,12 @@ Records with unresolved sources are excluded from local reads. Their archived cl
 | Shard | Assigned | Files | Read | Missing files | Identity pending |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 1 | 1,548 | 375 | 272 | 1,173 | 84 |
-| 2 | 1,536 | 799 | 305 | 737 | 374 |
+| 2 | 1,536 | 799 | 309 | 737 | 370 |
 | 3 | 1,536 | 633 | 331 | 903 | 269 |
-| 4 | 1,549 | 469 | 154 | 1,080 | 275 |
+| 4 | 1,549 | 469 | 160 | 1,080 | 267 |
 | 5 | 1,537 | 690 | 367 | 847 | 236 |
 | 6 | 1,543 | 711 | 325 | 832 | 350 |
-| **All** | 9,249 | 3,677 | 1,754 | 5,572 | 1,588 |
+| **All** | 9,249 | 3,677 | 1,764 | 5,572 | 1,576 |
 
 `blocked_by_robots` 183 · `done` 3,335 · `no_website` 45 · `nothing_found` 81 · `site_unreachable` 33
 

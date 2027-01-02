@@ -126,6 +126,10 @@ def partner_registry(root):
     for url, rule in partners.items():
         program = rule.get("match") == "program"
         required = {"role", "state", "heading", "match"}
+        if "county_suffix" in rule:
+            required.add("county_suffix")
+            require(rule["role"] == "vendor" and rule["match"] == "name"
+                    and rule["county_suffix"] is True, "invalid county suffix rule")
         if "directory_prefix" in rule:
             required |= {"directory_prefix", "entry_type"}
             prefix = rule["directory_prefix"]
@@ -174,6 +178,10 @@ def check_link(proof, lib, lines, rules, anchors, names):
     if rule["match"] == "name":
         require(names.get(name_key(lib)) == 1, "ambiguous member name within this state")
     for i, line in enumerate(lines):
+        if rule.get("county_suffix") and lib.get("county"):
+            suffix = " (" + lib["county"] + " Co.)"
+            if line.casefold().endswith(suffix.casefold()):
+                line = line[:-len(suffix)]
         if name_re(lib).fullmatch(plain(line)):
             if rule["match"] == "name":
                 return

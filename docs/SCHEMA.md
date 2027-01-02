@@ -86,6 +86,9 @@ line in the dated snapshot, plus the evidence below.
   line of the member list. Do not join unrelated rows.
 - `name` requires the full name on its own line. It must be unique in the
   state's roster. Use a list whose jurisdiction and membership are clear.
+  A vendor list registered with `county_suffix: true` can append the survey
+  county in parentheses, for example `Wells Public Library (Faribault Co.)`.
+  Keep the entire line. The county must match the same roster entry.
 - `program` is for a state library's explanation of a specific shared
   program. It also requires the registered membership page for that program
   to name the same local library. A program description cannot be its own

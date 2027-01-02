@@ -3,8 +3,8 @@
     {
       "role": "library",
       "url": "https://www.hendersonmnlibrary.org/",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-1.txt.gz",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn9041-2027-01-02.txt.gz",
       "name": "Henderson Public Library",
       "location": "Henderson, MN",
       "sources": [
@@ -13,11 +13,18 @@
         "https://www.hendersonmnlibrary.org/faq",
         "https://www.hendersonmnlibrary.org/services"
       ]
+    },
+    {
+      "url": "https://tds.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn-tds-2027-01-02.txt.gz",
+      "role": "vendor",
+      "linked_to": "https://www.hendersonmnlibrary.org/",
+      "sources": [
+        "https://tds.overdrive.com/support/card"
+      ]
     }
   ],
-  "unresolved": [
-    "https://tds.overdrive.com/support/card",
-    "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/"
-  ],
+  "unresolved": [],
   "attempted": null
 }

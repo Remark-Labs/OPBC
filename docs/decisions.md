@@ -66,6 +66,24 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Traverse des Sioux county labels and LeRoy
+
+Checked 15 county-labelled member rows against the roster. All 15 county
+names matched. Twelve library names matched after separating the county.
+Comfrey, Dyckman and Muir need additional evidence. Allow a county label only
+on a registered vendor page with a unique full name and the exact survey
+county. Preserve the complete member line in each saved excerpt.
+
+Re-read eight local sites. Seven county-labelled members and LeRoy now
+have complete identity proofs. LeRoy’s previous excerpt described a church
+photo. The library’s own contact block on its history page confirms the
+survey address at 605 North Broadway, ZIP 55951. Record one false location
+proof and zero confirmed wrong-library assignments. Keep both existing
+local review flags. Of 47 perks, zero removed and eight re-cited to the
+named exchange terms without borrowing Rochester’s restrictions. This
+leaves 27 of the original 53 partner cases and nine generic primary quotes
+in this batch for further review.
+
 ## 2027-01-02 · Minnesota digital borrowing and visitor terms
 
 Re-read 21 official library pages and three provider membership pages.

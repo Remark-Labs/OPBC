@@ -2,9 +2,9 @@
   "proofs": [
     {
       "role": "library",
-      "url": "https://leroy.lib.mn.us/about/",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-1.txt.gz",
+      "url": "https://leroy.lib.mn.us/library-history/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn9026hist-2027-01-02.txt.gz",
       "name": "LeRoy Public Library",
       "location": "LeRoy, Minnesota",
       "sources": [
@@ -12,11 +12,18 @@
         "https://leroy.lib.mn.us/about/",
         "https://leroy.lib.mn.us/library-history/"
       ]
+    },
+    {
+      "url": "https://selco.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn-selco-2027-01-02.txt.gz",
+      "role": "vendor",
+      "linked_to": "https://leroy.lib.mn.us/library-history/",
+      "sources": [
+        "https://selco.overdrive.com/support/card"
+      ]
     }
   ],
-  "unresolved": [
-    "https://selco.overdrive.com/support/card",
-    "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/"
-  ],
+  "unresolved": [],
   "attempted": null
 }
