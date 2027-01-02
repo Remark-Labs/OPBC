@@ -86,6 +86,34 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Missouri Libraries 2Go source correction
+
+Checked all 73 library records using Nevada Public Library’s explanation
+of Missouri Libraries 2Go. Nevada’s terms cannot establish another member’s
+benefits. The provider names 64 systems exactly. Fifty also have a unique
+name on the [Missouri State Library list](https://s1.sos.mo.gov/library/LibraryDirectory)
+and a matching system ID, name, street, city, state and ZIP on the
+[public survey directory](https://librarycardcatalog.com/systems/mo/).
+The directory republishes survey data. Use it only to identify the system,
+and check the address against the original administrative entity file.
+No forms were submitted. No local sites were requested.
+
+The [provider page](https://molib2go.overdrive.com/support/card) names each
+of those members and explicitly invites patrons to check out magazines.
+The invitation appeared on two of 94 cached card pages in the coordinator
+cache, including South Jersey. It describes the specific format offered
+within this collection. A sign-in prompt, format tab or browsing link
+does not establish e-book and audiobook loans. Restore those claims only
+when a qualifying sentence is available. Removing a claim does not prove
+that the service is unavailable.
+
+Zero confirmed wrong-library assignments. Corrected 50 systems, removed
+50 unsupported combined e-book and audiobook claims and re-cited 50
+magazine claims. Preserve all 33 local robots exclusions and 17 outage
+histories. The other 23 records remain flagged for further review, including
+name differences, missing central address matches and West Plains’ local
+sources. The separate state summary still needs review.
+
 ## 2027-01-02 · Colorado Libraries Collaborate membership
 
 Reviewed 24 flagged systems against the Colorado Virtual Library’s public

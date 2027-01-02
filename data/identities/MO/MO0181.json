@@ -1,8 +1,37 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://molib2go.overdrive.com/support/card",
-    "https://www.nplmo.org/ebooks-info"
+  "proofs": [
+    {
+      "url": "https://librarycardcatalog.com/systems/mo/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mo-city-catalog-2027-01-02.txt.gz",
+      "role": "directory",
+      "sources": [
+        "https://librarycardcatalog.com/systems/mo/"
+      ],
+      "name": "Polk County Library",
+      "location": "Bolivar MO 65613"
+    },
+    {
+      "url": "https://s1.sos.mo.gov/library/LibraryDirectory",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mo-roster-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://s1.sos.mo.gov/library/LibraryDirectory"
+      ],
+      "linked_to": "https://librarycardcatalog.com/systems/mo/"
+    },
+    {
+      "url": "https://molib2go.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mo-card-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://molib2go.overdrive.com/support/card"
+      ],
+      "linked_to": "https://librarycardcatalog.com/systems/mo/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

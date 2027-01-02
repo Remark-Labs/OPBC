@@ -1,5 +1,6 @@
 """Rebuild the FY 2024 roster and worker assignments from the IMLS ZIP."""
 import csv
+import gzip
 import hashlib
 import io
 import json
@@ -26,6 +27,21 @@ def build(archive):
     for key, alias in json.loads((ROOT / "data/identity-aliases.json").read_text()).items():
         if alias["address"] != by_id[key]["ADDRESS"] or alias["zip"] != by_id[key]["ZIP"]:
             raise ValueError(f"Identity alias address differs from the survey for {key}")
+    if __package__:
+        from .identity import words
+    else:
+        from identity import words
+    for path in (ROOT / "data/identities").glob("??/*.json"):
+        for proof in json.loads(path.read_text())["proofs"]:
+            if proof["role"] != "directory":
+                continue
+            row = by_id[path.stem]
+            snapshot = ROOT / "pages" / row["STABR"] / path.stem / proof["snapshot"]
+            with gzip.open(snapshot, "rt", encoding="utf-8") as stream:
+                lines = [line.strip() for line in stream if line.strip()]
+            if (len(lines) != 7 or words(lines[5]) != words(row["ADDRESS"]) or
+                    lines[6].split()[-1] != row["ZIP"]):
+                raise ValueError(f"Directory address differs from the survey for {path.stem}")
     libraries = [
         dict(id=r["FSCSKEY"], name=r["LIBNAME"], state=r["STABR"],
              city=r["CITY"], county=r["CNTY"], website=None,

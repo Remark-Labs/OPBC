@@ -178,5 +178,25 @@
     "heading": "Colorado Libraries Collaborate",
     "match": "program",
     "membership_url": "https://www.coloradovirtuallibrary.org/resource-sharing/clc-member-libraries/"
+  },
+  "https://librarycardcatalog.com/systems/mo/": {
+    "state": "MO",
+    "role": "directory",
+    "match": "survey_directory",
+    "heading": "All library systems / Missouri",
+    "state_url": "https://s1.sos.mo.gov/library/LibraryDirectory",
+    "vendor_url": "https://molib2go.overdrive.com/support/card"
+  },
+  "https://s1.sos.mo.gov/library/LibraryDirectory": {
+    "state": "MO",
+    "role": "state_library",
+    "match": "name",
+    "heading": "Missouri Public Library Directory"
+  },
+  "https://molib2go.overdrive.com/support/card": {
+    "state": "MO",
+    "role": "vendor",
+    "match": "name",
+    "heading": "Support - Missouri Libraries 2Go - OverDrive"
   }
 }
