@@ -24,13 +24,14 @@ def build(archive):
         raw = source.read("CSV/PLS_FY24_AE_pud24i.csv")
     rows = list(csv.DictReader(io.StringIO(raw.decode("cp1252"), newline="")))
     by_id = {row["FSCSKEY"]: row for row in rows}
-    for key, alias in json.loads((ROOT / "data/identity-aliases.json").read_text()).items():
+    aliases = json.loads((ROOT / "data/identity-aliases.json").read_text())
+    for key, alias in aliases.items():
         if alias["address"] != by_id[key]["ADDRESS"] or alias["zip"] != by_id[key]["ZIP"]:
             raise ValueError(f"Identity alias address differs from the survey for {key}")
     if __package__:
-        from .identity import street
+        from .identity import check_office_row, street
     else:
-        from identity import street
+        from identity import check_office_row, street
     partners = json.loads((ROOT / "data/partners.json").read_text())
     for path in (ROOT / "data/identities").glob("??/*.json"):
         for proof in json.loads(path.read_text())["proofs"]:
@@ -40,6 +41,11 @@ def build(archive):
             snapshot = ROOT / "pages" / row["STABR"] / path.stem / proof["snapshot"]
             with gzip.open(snapshot, "rt", encoding="utf-8") as stream:
                 lines = [line.strip() for line in stream if line.strip()]
+            if partners[proof["url"]]["match"] == "office_row":
+                check_office_row(proof, dict(id=path.stem, state=row["STABR"], name=row["LIBNAME"],
+                                 city=row["CITY"], county=row["CNTY"]), lines, partners[proof["url"]],
+                                 dict(address=row["ADDRESS"], zip=row["ZIP"], phone=row["PHONE"]), aliases)
+                continue
             expected = 4 if partners[proof["url"]]["match"] == "county_offices" else 7
             if (len(lines) != expected or street(lines[-2]) != street(row["ADDRESS"]) or
                     lines[-1].split()[-1] != row["ZIP"]):
@@ -67,6 +73,10 @@ def build(archive):
                for k, r in sorted(by_id.items()) if r["STABR"] == "MT"}
     (ROOT / "data/montana-survey.json").write_text(
         json.dumps(montana, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    phones = {k: r["PHONE"] for k, r in sorted(by_id.items()) if r["STABR"] == "IL"}
+    (ROOT / "data/illinois-phones.json").write_text(
+        json.dumps(phones, indent=2) + "\n", encoding="utf-8")
 
     counts = Counter(lib["state"] for lib in libraries)
     groups = [[] for _ in range(6)]

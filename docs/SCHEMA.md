@@ -184,6 +184,24 @@ line in the dated snapshot, plus the evidence below.
   statewide access. The URL, type, service and quote must match the
   state record. Include a separate citation from the linked local library
   naming the service. Never use a statewide benefit to infer local card rules.
+- `office_row` identifies a system in a state directory. Keep the state
+  heading, table header and exactly one intact row from the page. Use the
+  row’s library name and town in `name` and `location`. The office street,
+  town, ZIP, county and phone must all match the survey. A registered
+  alternate name also needs an independent local or parent listing under
+  the survey name. The directory cannot substantiate a perk or card rule.
+  Require a separate named provider entry from `vendor_urls` and preserve
+  any local access review. See [Goose Creek](../data/identities/IL/IL0136.json).
+  On Illinois SHARE, the forms “Du Quoin” and “Twp” require the full
+  survey office address and phone in the same member row.
+- `collection` links an operator’s benefit statement to a particular
+  participant list. Register the operator’s exact statement, service
+  name, types and allowed `membership_urls`. Match the state record.
+  Point the operator proof’s `linked_to` at the list and the list’s
+  proof at an independent library or office proof. Each perk needs the
+  exact dated operator statement and an additional citation naming this
+  library on that list. A card prompt, login message or navigation label
+  cannot establish available formats. See [Arcola](../data/identities/IL/IL0016.json).
 - `survey_directory` is for an identity-only `directory` entry. See
   [Adair County](../data/identities/MO/MO0015.json). Keep the state heading,
   FSCSKEY line, full system name, location label, location name, street and

@@ -10,6 +10,16 @@ else:
     from validate import ROOT, STATUSES, check_review, load, validate
 
 
+OVERDRIVE_PROMPT = ("You need a library card to borrow digital titles, place holds, "
+                    "and add titles to your wish list.")
+
+
+def generic_evidence(perks, *, primary_only=False):
+    return Counter(p["type"] for p in perks if any(
+        " ".join(c["quote"].split()) == OVERDRIVE_PROMPT
+        for c in ([p] if primary_only else [p, *p.get("additional_sources", [])])))
+
+
 def identity_summary(root):
     results = Counter()
     owner = {state: i for i in range(1, 7) for state in
@@ -21,10 +31,17 @@ def identity_summary(root):
         matched = {urlsplit(p["url"]).netloc.lower() for p in info["proofs"]}
         results["proven_sites"] += len(matched - unresolved)
         results["pending_sites"] += len(unresolved)
+        record = load(root / "perks" / path.parent.name / path.name)
+        generic = generic_evidence(record["perks"])
+        results["generic_records"] += bool(generic)
+        results["generic_perks"] += generic.total()
+        if generic:
+            primary = generic_evidence(record["perks"], primary_only=True)
+            results["generic_primary"] += primary.total()
+            results["generic_magazines"] += primary["newspapers_and_magazines"]
         if info["unresolved"]:
             results["flagged"] += 1
             results[owner[path.parent.name]] += 1
-            record = load(root / "perks" / path.parent.name / path.name)
             results["flagged_perks"] += len(record["perks"])
         elif info["attempted"]:
             results["no_page"] += 1
@@ -130,7 +147,9 @@ def render(root, day):
     state_records = [load(path) for path in (root / "perks/_state").glob("*.json")]
     complete = sum("pending" not in r["coverage"].values() for r in state_records)
     benefits = sum(len(r["perks"]) for r in state_records)
+    generic_state = sum(generic_evidence(r["perks"]).total() for r in state_records)
     topics = sum(v != "pending" for r in state_records for v in r["coverage"].values())
+    primary_state = sum(generic_evidence(r["perks"], primary_only=True).total() for r in state_records)
     partner_only = Counter()
     partner_outages = 0
     for path in (root / "data/reviews").glob("*.json"):
@@ -148,8 +167,8 @@ def render(root, day):
          f"Incomplete negative findings: {provisional_empty:,}."),
         ("2. Site coverage", f"{reviewed:,}", f"{size-reviewed:,}",
          f"{missing:,} missing and {len(pending):,} access or identity reviews open. Outstanding retry days: {attempts_due}."),
-        ("3. Perk evidence", f"{perks+benefits:,} perks checked", f"{missing:,} systems and {204-topics} state topics to review",
-         "Final perk count unknown until collection ends. See evidence checks below."),
+        ("3. Perk evidence", f"{perks+benefits:,} archive matches", f"{missing:,} systems and {204-topics} state topics to review",
+         f"{audit['generic_perks']+generic_state:,} perks still cite the generic OverDrive prompt. Meaning checks remain open."),
         ("4. Card fields", f"{records:,} systems", f"{missing:,} systems",
          f"{known:,} quoted answers, {archived:,} checked against archived text. {unknown:,} records have all six answers unknown."),
         ("5. State and DC records", str(complete), str(51-complete),
@@ -190,6 +209,13 @@ def render(root, day):
         f"| **All** | {size:,} | {records:,} | {visited:,} | {missing:,} | {audit['flagged']:,} |", "",
         " · ".join(f"`{s}` {statuses[s]:,}" for s in sorted(STATUSES)), "",
         "## Evidence checks", "",
+        f"The generic OverDrive card prompt remains in {audit['generic_perks']:,} local perks",
+        f"across {audit['generic_records']:,} systems. It is the primary quote for {audit['generic_primary']:,},",
+        f"including {audit['generic_magazines']:,} magazine or newspaper perks. Another",
+        f"{audit['generic_perks']-audit['generic_primary']:,} cite it only as additional evidence.",
+        f"Of {generic_state:,} state perks citing the same prompt, {primary_state:,} use it as the primary quote.",
+        "Each perk counts once even if the sentence appears in multiple citations.",
+        "These counts cover one known sentence. Other repeated quotes still need review.", "",
         "The offline validator checks source URLs and dates. It matches all perk quotes",
         "and archived card quotes to saved text after normalizing whitespace. A match cannot establish that a claim",
         "is true. [Independent audits](ACCURACY.md) test meaning and missed benefits separately.",

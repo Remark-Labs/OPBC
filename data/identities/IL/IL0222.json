@@ -25,14 +25,24 @@
       ]
     },
     {
+      "url": "https://dlil.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-dlil.txt.gz",
       "role": "vendor",
-      "linked_to": "https://www.greenfieldpl.org/",
       "sources": [
         "https://dlil.overdrive.com/support/card"
       ],
-      "url": "https://dlil.overdrive.com/support/card",
-      "date_read": "2027-01-01",
-      "snapshot": "2027-01-01-il-dlil.txt.gz"
+      "linked_to": "https://www.greenfieldpl.org/"
+    },
+    {
+      "url": "https://www.ecclibraries.info/",
+      "date_read": "2027-01-02",
+      "snapshot": "ecc-collection-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://www.ecclibraries.info/"
+      ],
+      "linked_to": "https://dlil.overdrive.com/support/card"
     }
   ],
   "unresolved": [],
