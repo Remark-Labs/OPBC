@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://blackstonepubliclibrary.org/",
-    "https://blackstonepubliclibrary.org/borrow-a-book/",
-    "https://blackstonepubliclibrary.org/digital-catalog/",
-    "https://blackstonepubliclibrary.org/library-of-things/",
-    "https://blackstonepubliclibrary.org/meeting-room/",
-    "https://blackstonepubliclibrary.org/museum-passes",
-    "https://blackstonepubliclibrary.org/museum-passes/",
-    "https://blackstonepubliclibrary.org/trial-court-law-libraries-of-massachusetts/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://blackstonepubliclibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Blackstone Public Library",
+      "location": "Blackstone, MA",
+      "sources": [
+        "https://blackstonepubliclibrary.org/",
+        "https://blackstonepubliclibrary.org/library-of-things/",
+        "https://blackstonepubliclibrary.org/digital-catalog/",
+        "https://blackstonepubliclibrary.org/trial-court-law-libraries-of-massachusetts/",
+        "https://blackstonepubliclibrary.org/meeting-room/",
+        "https://blackstonepubliclibrary.org/museum-passes",
+        "https://blackstonepubliclibrary.org/borrow-a-book/",
+        "https://blackstonepubliclibrary.org/museum-passes/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
