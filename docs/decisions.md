@@ -5247,3 +5247,21 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NJ0041, NJ0065 and NJ0112. Montvale, Wallington and Caldwell publish street addresses different from the survey. Did not register alternate names based on municipality alone.
 - NJ0127. The library and township both publish Verona Public Library at 17 Gould Street. The roster includes Free in its name. Left both URLs pending because a single URL alias cannot establish both hosts.
 - MO0232. The library site gives Adrian, MO and the matching street but a different ZIP. The separate domain supplies no identifying text. Kept the record unresolved.
+
+## 2027-01-02 · Worker 3 · Batch 26
+
+- NJ0137. Newfield Borough’s robots file excludes GPTBot from all paths. No content requested.
+- NJ0149 · The robots endpoint returned HTTP 403. No content read. Stopped on this host and deferred the record.
+- NJ0146 · Robots allowed the homepage, which returned HTTP 403. Stopped without reading content. Stopped on this host and deferred the record.
+- NJ0154. The township’s Weehawken library page lists hours, notices and an external catalog link. No service sentence was available. Skipped newsletter files and external catalog navigation.
+- NJ0130. Kept the in-person Please Touch Museum pass separate from printable passes. Omitted the closed Academy listing and the Mullica Hill laser cutter marked down for maintenance. Applied the separate hotspot policy.
+- NJ0131. Omitted the historical society pass marked unavailable during renovations. The Academy of Natural Sciences remains listed here, but the [Gloucester County pass page](https://www.gcls.org/museum-pass-program-3/) reports permanent closure on September 30, 2026. Omitted that conflicting offer.
+- NJ0141–NJ0143. Deptford’s renovation notice applies to its pass. Retained the historical society offers separately described by Heggan, Wenonah and West Deptford. Current availability remains unconfirmed.
+- NJ0145. Discarded three pages from a namesake serving Orange County, NY. Read five pages across the New Jersey city site and the library site linked by the city.
+- NJ0148. Excluded technology loans and the makerspace while the main branch is closed. Library of Things lending is described separately at Grand Street.
+- NJ0151. The card link returned 404. Used the card and Chromebook clauses in Policies & Services, including the local residency restriction on device loans.
+- NJ0163 · Milford served an HTML document instead of usable robots rules. No content requested. Stopped on this host and deferred the record.
+- NJ0129. The West Orange site lists 10 Rooney Circle and omits Free from the name. The survey lists 46 Mt. Pleasant Avenue. Left this identity pending.
+- NJ0131, NJ0133, NJ0152, NJ0155 and NJ0161. Registered public name variants only after verifying the street address and ZIP against the original survey and saving both with the library name.
+- NJ0136. The municipal building address on the library page does not match the survey library street. Left the identity pending.
+- NJ0162. The library publishes 08350, while the survey gives 08530. The full name, city, state and 6 Lilly Street agree. Preserved the published ZIP in the snapshot. No name alias was used.
