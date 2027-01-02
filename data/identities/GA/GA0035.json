@@ -1,12 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.azalealibraries.org/",
-    "https://www.azalealibraries.org/ebooks",
-    "https://www.azalealibraries.org/getalibrarycard",
-    "https://www.azalealibraries.org/services-accounts",
-    "https://www.azalealibraries.org/technology-printing",
-    "https://www.azalealibraries.org/wg-library"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.azalealibraries.org/locations",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Azalea Regional Library System",
+      "location": "Madison, Georgia",
+      "sources": [
+        "https://www.azalealibraries.org/",
+        "https://www.azalealibraries.org/getalibrarycard",
+        "https://www.azalealibraries.org/services-accounts",
+        "https://www.azalealibraries.org/ebooks",
+        "https://www.azalealibraries.org/technology-printing",
+        "https://www.azalealibraries.org/wg-library",
+        "https://www.azalealibraries.org/locations"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

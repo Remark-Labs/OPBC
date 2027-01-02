@@ -1,12 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://mountainlibrary.com/",
-    "https://mountainlibrary.com/about-us/policies/",
-    "https://mountainlibrary.com/elibrary/",
-    "https://mountainlibrary.com/explore-connect/partnerships-passes/",
-    "https://mountainlibrary.com/locations/mrl/",
-    "https://mountainlibrary.com/play-cards/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://mountainlibrary.com/locations/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Mountain Regional Library System",
+      "location": "Young Harris, GA",
+      "sources": [
+        "https://mountainlibrary.com/",
+        "https://mountainlibrary.com/explore-connect/partnerships-passes/",
+        "https://mountainlibrary.com/elibrary/",
+        "https://mountainlibrary.com/about-us/policies/",
+        "https://mountainlibrary.com/play-cards/",
+        "https://mountainlibrary.com/locations/mrl/",
+        "https://mountainlibrary.com/locations/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www1.youseemore.com/prairiecountyrl/contentpages.asp?loc=42",
-    "https://www1.youseemore.com/prairiecountyrl/contentpages.asp?loc=48",
-    "https://www1.youseemore.com/prairiecountyrl/default.asp",
-    "https://www1.youseemore.com/prairiecountyrl/readyref.asp"
+  "proofs": [
+    {
+      "role": "vendor",
+      "url": "https://www1.youseemore.com/prairiecountyrl/contentpages.asp?loc=42",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Prairie County Library",
+      "location": "Hazen, AR",
+      "sources": [
+        "https://www1.youseemore.com/prairiecountyrl/contentpages.asp?loc=42",
+        "https://www1.youseemore.com/prairiecountyrl/default.asp",
+        "https://www1.youseemore.com/prairiecountyrl/readyref.asp",
+        "https://www1.youseemore.com/prairiecountyrl/contentpages.asp?loc=48"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

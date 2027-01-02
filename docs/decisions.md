@@ -1,5 +1,12 @@
 # Decisions
 
+## 2027-01-02 · Worker 5 · Identity review 2
+
+- AR0083’s vendor page identifies the Hazen branch of the Prairie County system and gives the Hazen address. All four URLs are under the same library profile. It remains a vendor-only record for read counting.
+- AR0071 lacks the incorporated name. AR0078’s city page uses Iva Jane Public Library at 121 N. Main St., Decatur, AR 72722. The coordinator confirmed the survey address. Hold for alternate-name validation. AR0080’s city page lists Black Avenue where the survey lists Black Street. AR0079’s municipal pages lack the full library name.
+- GA0026 and GA0051 have separate location and system-name pages. GA0001, GA0017, GA0025, GA0031 and GA0056 did not establish the full name and location together within eight pages. GA0011 remains pending under its 600-second crawl delay.
+- ID0002 and ID0006 reached the page limit without a full match. ID0003 identifies itself as Lost Rivers Community Library and ID0012 returned titles only. Kept all four unresolved.
+
 ## 2027-01-02 · Worker 5 · Arkansas identity review 1
 
 - AR0009’s history page identifies the Craighead County Jonesboro and Poinsett systems together as Crowley Ridge Regional Library. AR0012’s locations page lists the Dardanelle branch under the regional system. AR0019 names the regional system and its Searcy library in the same notice.
