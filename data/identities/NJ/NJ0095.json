@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.pennsaukenlibrary.org/",
-    "https://www.pennsaukenlibrary.org/digital-library",
-    "https://www.pennsaukenlibrary.org/librarycard",
-    "https://www.pennsaukenlibrary.org/museumpass",
-    "https://www.pennsaukenlibrary.org/research",
-    "https://www.pennsaukenlibrary.org/services",
-    "https://www.pennsaukenlibrary.org/using-the-library",
-    "https://www.pennsaukenlibrary.org/wifihotspot"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.pennsaukenlibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Pennsauken Free Public Library",
+      "location": "Pennsauken, NJ",
+      "sources": [
+        "https://www.pennsaukenlibrary.org/librarycard",
+        "https://www.pennsaukenlibrary.org/using-the-library",
+        "https://www.pennsaukenlibrary.org/services",
+        "https://www.pennsaukenlibrary.org/wifihotspot",
+        "https://www.pennsaukenlibrary.org/museumpass",
+        "https://www.pennsaukenlibrary.org/digital-library",
+        "https://www.pennsaukenlibrary.org/research",
+        "https://www.pennsaukenlibrary.org/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

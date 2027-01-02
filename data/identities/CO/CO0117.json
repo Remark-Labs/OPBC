@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://telluridelibrary.org/",
-    "https://telluridelibrary.org/downloads/ebooks/",
-    "https://telluridelibrary.org/downloads/emovies-tv-shows/",
-    "https://telluridelibrary.org/meeting-rooms/",
-    "https://telluridelibrary.org/services/get-a-library-card/",
-    "https://telluridelibrary.org/services/memory-lab/",
-    "https://telluridelibrary.org/services/wireless-printing/",
-    "https://telluridelibrary.org/unusual-items-to-borrow/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://telluridelibrary.org/services/get-a-library-card/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Wilkinson Public Library",
+      "location": "Telluride , CO",
+      "sources": [
+        "https://telluridelibrary.org/",
+        "https://telluridelibrary.org/services/get-a-library-card/",
+        "https://telluridelibrary.org/unusual-items-to-borrow/",
+        "https://telluridelibrary.org/services/memory-lab/",
+        "https://telluridelibrary.org/meeting-rooms/",
+        "https://telluridelibrary.org/downloads/ebooks/",
+        "https://telluridelibrary.org/downloads/emovies-tv-shows/",
+        "https://telluridelibrary.org/services/wireless-printing/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

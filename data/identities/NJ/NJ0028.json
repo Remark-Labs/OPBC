@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.johnsonlib.org/",
-    "https://www.johnsonlib.org/databases",
-    "https://www.johnsonlib.org/e-library",
-    "https://www.johnsonlib.org/interlibrary-loan",
-    "https://www.johnsonlib.org/lot",
-    "https://www.johnsonlib.org/membership",
-    "https://www.johnsonlib.org/museum-passes",
-    "https://www.johnsonlib.org/wifi-hotspots"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.johnsonlib.org/membership",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Johnson Public Library",
+      "location": "Hackensack, NJ",
+      "sources": [
+        "https://www.johnsonlib.org/",
+        "https://www.johnsonlib.org/membership",
+        "https://www.johnsonlib.org/museum-passes",
+        "https://www.johnsonlib.org/lot",
+        "https://www.johnsonlib.org/wifi-hotspots",
+        "https://www.johnsonlib.org/interlibrary-loan",
+        "https://www.johnsonlib.org/e-library",
+        "https://www.johnsonlib.org/databases"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

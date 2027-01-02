@@ -1,12 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.pawls.org/",
-    "https://www.pawls.org/ebooks",
-    "https://www.pawls.org/genealogy",
-    "https://www.pawls.org/longleaf-consortium",
-    "https://www.pawls.org/services",
-    "https://www.pawls.org/test-prep"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.pawls.org/contact-us",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Pike-Amite-Walthall Library System",
+      "location": "McComb, MS",
+      "sources": [
+        "https://www.pawls.org/",
+        "https://www.pawls.org/services",
+        "https://www.pawls.org/ebooks",
+        "https://www.pawls.org/genealogy",
+        "https://www.pawls.org/test-prep",
+        "https://www.pawls.org/longleaf-consortium",
+        "https://www.pawls.org/contact-us"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

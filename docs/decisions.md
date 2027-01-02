@@ -5108,3 +5108,10 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NJ0019 and NJ0118. The Richard A. Mola Public Library and Livingston Public Library pages show the street, municipality, state and ZIP in the original administrative survey. Registered the published names and exact URLs.
 - NJ0025. The public address abbreviates Drive as DR. Kept the proof open because the address comparison does not equate those forms.
 - NJ0074. The county site identifies Beverly Free Library. Kept it out of this group while reviewing the scope of the separate county service pages.
+
+### Shard 3 · Fifth identity review · 2027-01-02
+
+- CO0001. The Anythink board page identifies Rangeview Library District. The system locations page identifies Anythink Libraries and lists the Wright Farms address matching the survey street and ZIP in Thornton.
+- NJ0074, NJ0075 and NJ0079. Burlington County Library System publishes individual location profiles naming Beverly Free Library, Florence Township Library and Riverside Public Library with their local addresses. Used those profiles for the county host and retained the separate municipal evidence where present.
+- MO0030. The contact address is 1301 Olive Street. The survey lists 1415 Olive Street. Left the alias unresolved. CO9025 also remains open because the published address uses Hwy for Highway.
+- MS0052. The contact page gives Woodville Public Library at the survey address. Left the system name pending because the same page lists two locations and does not spell out the system name.
