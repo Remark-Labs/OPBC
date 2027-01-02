@@ -52,9 +52,31 @@ a familiar domain, an area code or a matching library name alone cannot do this.
   those records at the audit boundary. It permits only unchanged legacy
   content while identity proofs are collected. Never add an exception.
   Complete the proofs before amending content. An unresolved system
-  cannot count as a verified read. For each confirmed wrong assignment,
-  add its `id`, reason, evidence and counts `removed` and `recited`
-  to [the correction log](../data/identity-corrections.json).
+  cannot count as a verified read. For each correction use the
+  [correction log](../data/identity-corrections.json). Record the library
+  `id`, original `source` URL, `reason`, counts `removed` and `recited`, and
+  `kind`. Use `wrong_library` for a different system, `location_evidence`
+  when the address or place name describes another subject, and
+  `source_scope` for unsupported use of a partner’s terms. A withdrawn
+  location page cannot serve as that library’s identity proof. Its actual
+  services may still be cited once the host is verified independently.
+  Inspect the address in context. A museum, event venue or book title
+  can share the library’s city, state and ZIP.
+
+### Withdrawing a false location
+
+Log the original proof URL as `location_evidence`. Remove the proof and
+any partner proofs linked to it. Put the exact set of URLs they covered
+in `unresolved`. Retain every other valid proof. Leave the entire library
+record unchanged, including visits and citations, until the sources are
+verified again. Keep snapshots referenced by the record. Use a separate,
+verified address page to restore the match.
+
+For records already verified at PR #302, the frozen withdrawal index
+recognizes only the previously merged record, the withdrawn proof URLs
+and their precise set of dependent URLs. It cannot authorize a new record
+or a change to a claim. Do not edit either frozen index. Reopened records
+stay out of verified counts.
 
 ### Name differences and shared programs
 
@@ -79,6 +101,9 @@ line in the dated snapshot, plus the evidence below.
   line of the member list. Do not join unrelated rows.
 - `name` requires the full name on its own line. It must be unique in the
   state's roster. Use a list whose jurisdiction and membership are clear.
+  A vendor list registered with `county_suffix: true` can append the survey
+  county in parentheses, for example `Wells Public Library (Faribault Co.)`.
+  Keep the entire line. The county must match the same roster entry.
 - `program` is for a state library's explanation of a specific shared
   program. It also requires the registered membership page for that program
   to name the same local library. A program description cannot be its own

@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.bunkerhilllibrary.org/",
-    "https://www.bunkerhilllibrary.org/about",
-    "https://www.bunkerhilllibrary.org/policies-minutes",
-    "https://www.bunkerhilllibrary.org/services"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.bunkerhilllibrary.org/services",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Bunker Hill Public Library District",
+      "location": "Bunker Hill, IL",
+      "sources": [
+        "https://www.bunkerhilllibrary.org/",
+        "https://www.bunkerhilllibrary.org/services",
+        "https://www.bunkerhilllibrary.org/about",
+        "https://www.bunkerhilllibrary.org/policies-minutes"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

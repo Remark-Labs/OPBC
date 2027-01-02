@@ -172,12 +172,40 @@ def check_review(review, status):
     return local_status == "no_website" or len(review["retries"]) >= 2
 
 
+def check_corrections(changes, roster):
+    require(isinstance(changes, list), "expected an identity correction log")
+    seen = set()
+    withdrawn = set()
+    for row in changes:
+        fields(row, {"id", "kind", "source", "reason", "removed", "recited"})
+        key = row["id"]
+        require(key in roster, "unknown library in identity corrections")
+        kind = row["kind"]
+        require(kind in {"wrong_library", "location_evidence", "source_scope"},
+                "unknown identity correction kind")
+        text(row["reason"], "identity correction explanation")
+        url = row["source"]
+        text(url, "identity correction source")
+        parsed = urlsplit(url)
+        require(parsed.scheme in {"http", "https"} and parsed.hostname and not parsed.username
+                and not any(c.isspace() for c in url), "invalid corrected URL")
+        item = key, kind, url
+        require(item not in seen, "duplicate identity correction")
+        seen.add(item)
+        for field in ("removed", "recited"):
+            require(type(row[field]) is int and row[field] >= 0, "invalid correction count")
+        if kind == "location_evidence":
+            withdrawn.add((key, url))
+    return withdrawn
+
+
 def validate(root):
     if __package__:
-        from .identity import baseline, check_identity, identity_path, name_counts, partner_registry
+        from .identity import baseline, check_identity, identity_path, name_counts, partner_registry, withdrawal_index
     else:
-        from identity import baseline, check_identity, identity_path, name_counts, partner_registry
+        from identity import baseline, check_identity, identity_path, name_counts, partner_registry, withdrawal_index
     legacy = baseline(root)
+    withdrawals = withdrawal_index(root)
     taxonomy = load(root / "data/taxonomy.json")
     fields(taxonomy, TYPES)
     for entry in taxonomy.values():
@@ -189,6 +217,7 @@ def validate(root):
                 text(value, k)
     libraries = load(root / "data/libraries.json")
     roster = {lib["id"]: lib for lib in libraries}
+    withdrawn = check_corrections(load(root / "data/identity-corrections.json"), roster)
     rules, names = partner_registry(root), name_counts(libraries)
     aliases = load(root / "data/identity-aliases.json")
     for key, alias in aliases.items():
@@ -227,7 +256,11 @@ def validate(root):
             identity_file = identity_path(root, lib)
             require(identity_file.is_file() and not identity_file.is_symlink(),
                     "missing source identity file")
-            check_identity(lib, record, load(identity_file), folder, legacy.get(path.stem), rules, names, aliases)
+            identity = load(identity_file)
+            check_identity(lib, record, identity, folder, legacy.get(path.stem), rules, names, aliases,
+                           withdrawn=withdrawn, permitted=withdrawals.get(path.stem, ()))
+            require(all((path.stem, p["url"]) not in withdrawn for p in identity["proofs"]),
+                    "withdrawn location proof reused as identity evidence")
             count += 1
         except (ValueError, TypeError, OSError, EOFError) as exc:
             errors.append(f"{path.relative_to(root)}: {exc}")

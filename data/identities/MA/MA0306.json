@@ -1,12 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://warelibrary.org/",
-    "https://warelibrary.org/?page_id=101",
-    "https://warelibrary.org/?page_id=120",
-    "https://warelibrary.org/?page_id=131",
-    "https://warelibrary.org/?page_id=2942",
-    "https://warelibrary.org/?page_id=96"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://warelibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Ware Library (YMLA)",
+      "location": "Ware, MA",
+      "sources": [
+        "https://warelibrary.org/",
+        "https://warelibrary.org/?page_id=120",
+        "https://warelibrary.org/?page_id=96",
+        "https://warelibrary.org/?page_id=2942",
+        "https://warelibrary.org/?page_id=131",
+        "https://warelibrary.org/?page_id=101"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

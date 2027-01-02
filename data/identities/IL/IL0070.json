@@ -1,13 +1,24 @@
 {
-  "proofs": [],
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://cpplibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Calumet Park Public Library",
+      "location": "Calumet Park, IL",
+      "sources": [
+        "https://cpplibrary.org/",
+        "https://cpplibrary.org/library-services/library-cards/",
+        "https://cpplibrary.org/library-services/borrowing-from-the-library/",
+        "https://cpplibrary.org/library-services/museum-pass/",
+        "https://cpplibrary.org/library-services/",
+        "https://cpplibrary.org/library-services/computer-and-internet-policies/",
+        "https://cpplibrary.org/reference-services/"
+      ]
+    }
+  ],
   "unresolved": [
-    "https://cpplibrary.org/",
-    "https://cpplibrary.org/library-services/",
-    "https://cpplibrary.org/library-services/borrowing-from-the-library/",
-    "https://cpplibrary.org/library-services/computer-and-internet-policies/",
-    "https://cpplibrary.org/library-services/library-cards/",
-    "https://cpplibrary.org/library-services/museum-pass/",
-    "https://cpplibrary.org/reference-services/",
     "https://www.villageofcalumetpark.org/village-of-calumet-park-library"
   ],
   "attempted": null

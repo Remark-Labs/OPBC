@@ -1,12 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.deercreeklibrary.org/",
-    "https://www.deercreeklibrary.org/about/community-links",
-    "https://www.deercreeklibrary.org/about/policies",
-    "https://www.deercreeklibrary.org/ebooks",
-    "https://www.deercreeklibrary.org/library-card",
-    "https://www.deercreeklibrary.org/resources"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.deercreeklibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Deer Creek District Library",
+      "location": "Deer Creek, IL",
+      "sources": [
+        "https://www.deercreeklibrary.org/",
+        "https://www.deercreeklibrary.org/library-card",
+        "https://www.deercreeklibrary.org/resources",
+        "https://www.deercreeklibrary.org/ebooks",
+        "https://www.deercreeklibrary.org/about/policies",
+        "https://www.deercreeklibrary.org/about/community-links"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

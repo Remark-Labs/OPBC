@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.stoughton.org/1819/Borrow-a-Thing",
-    "https://www.stoughton.org/275/Adult-Literacy-ESOL",
-    "https://www.stoughton.org/340/Learn",
-    "https://www.stoughton.org/342/Electronic-Tools-Resources",
-    "https://www.stoughton.org/594/Borrow",
-    "https://www.stoughton.org/637/How-Do-I",
-    "https://www.stoughton.org/657/Library",
-    "https://www.stoughton.org/680/Get-a-Library-Card"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.stoughton.org/340/Learn",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Stoughton Public Library",
+      "location": "Stoughton, MA",
+      "sources": [
+        "https://www.stoughton.org/657/Library",
+        "https://www.stoughton.org/637/How-Do-I",
+        "https://www.stoughton.org/594/Borrow",
+        "https://www.stoughton.org/680/Get-a-Library-Card",
+        "https://www.stoughton.org/1819/Borrow-a-Thing",
+        "https://www.stoughton.org/340/Learn",
+        "https://www.stoughton.org/275/Adult-Literacy-ESOL",
+        "https://www.stoughton.org/342/Electronic-Tools-Resources"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

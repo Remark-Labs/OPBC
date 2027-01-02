@@ -3,8 +3,8 @@
     {
       "role": "library",
       "url": "https://www.martincountylibrary.org/index.php/locations/fairmont",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-3.txt.gz",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn0105-2027-01-02.txt.gz",
       "name": "Martin County Library",
       "location": "Fairmont, MN",
       "sources": [
@@ -15,11 +15,18 @@
         "https://www.martincountylibrary.org/index.php/frequently-asked-questions/libby-how-to",
         "https://www.martincountylibrary.org/index.php/locations/fairmont"
       ]
+    },
+    {
+      "url": "https://tds.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn-tds-2027-01-02.txt.gz",
+      "role": "vendor",
+      "linked_to": "https://www.martincountylibrary.org/index.php/locations/fairmont",
+      "sources": [
+        "https://tds.overdrive.com/support/card"
+      ]
     }
   ],
-  "unresolved": [
-    "https://tds.overdrive.com/support/card",
-    "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/"
-  ],
+  "unresolved": [],
   "attempted": null
 }

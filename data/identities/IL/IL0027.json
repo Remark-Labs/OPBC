@@ -1,13 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.atwoodhammondlibrary.org/",
-    "https://www.atwoodhammondlibrary.org/adult",
-    "https://www.atwoodhammondlibrary.org/librarycards",
-    "https://www.atwoodhammondlibrary.org/policies",
-    "https://www.atwoodhammondlibrary.org/services",
-    "https://www.atwoodhammondlibrary.org/teens",
-    "https://www.atwoodhammondlibrary.org/youth"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.atwoodhammondlibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "ATWOOD-HAMMOND PUBLIC LIBRARY DISTRICT",
+      "location": "Atwood, IL",
+      "sources": [
+        "https://www.atwoodhammondlibrary.org/",
+        "https://www.atwoodhammondlibrary.org/librarycards",
+        "https://www.atwoodhammondlibrary.org/services",
+        "https://www.atwoodhammondlibrary.org/policies",
+        "https://www.atwoodhammondlibrary.org/adult",
+        "https://www.atwoodhammondlibrary.org/teens",
+        "https://www.atwoodhammondlibrary.org/youth"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

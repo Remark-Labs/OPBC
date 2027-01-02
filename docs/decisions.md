@@ -1,5 +1,19 @@
 # Decisions
 
+## 2027-01-02 · Worker 5 · Identity review 13
+
+- MA0269’s former site gives the Shutesbury address and telephone number for the library and its Friends group. Both match the original survey. Retained the blocked status for the separate current site and made no requests there.
+- MA0277 and MA0306 use shorter library names at the original survey address and ZIP. MA0282’s town page identifies the library with its physical address.
+- MA0263 ends one entry with the town name before an unrelated Massachusetts Archives heading. MA0271’s text identifies publication locations. Neither establishes a library address.
+
+## 2027-01-02 · Worker 5 · Identity review 12
+
+- MA0218’s contact page matches the Oak Bluffs survey address and ZIP. Observed its ten-minute crawl delay. MA0248 and MA0249 list the Rockland and Rockport library addresses on their own pages.
+
+- MA0200 lists the New Marlborough Town Library in Mill River. MA0206’s genealogy page supplies the full North Adams name and address. MA0258’s municipal page lists both town hall and the library. Used the library address at 142 Main Street.
+- Rechecked earlier names using the original survey and the full saved text. AR0015’s [library homepage](https://www.phillipscountylibrary.com/) says it houses the regional office. AR0040’s [state directory entry](https://library.arkansas.gov/facilities/blytheville-public-library-mississippi-county-hq/) identifies the Blytheville headquarters. Their local street, ZIP and phone numbers match the survey. Retained the existing scope of each claim.
+- ID0097’s [about page](https://salmonlibrary.org/about-us/) explains that Salmon Public Library operates under contract with Lemhi County Library District. IN0223’s New Albany Central address matches the survey. MA0079, MA0088 and MA0145 use shorter names at the survey street and ZIP. The MBLC directory also matches Dracut’s name, address and domain, although its phone differs from the survey. Phone numbers alone did not establish any identity.
+
 ## 2027-01-02 · Worker 5 · Identity review 11
 
 - MA0144 and MA0154 use the full library name on municipal borrowing and policy pages. MA0149’s contact page lists the association and Lee address together. MA0182’s contact page pairs the town and state in the title with the full public library name in the footer.
@@ -65,6 +79,75 @@
 - AR0004 and AR0007 remain open for coordinator review of regional headquarters and member locations. AR0062 uses Mount Ida instead of the roster’s Mt. Ida and cites two separate member libraries.
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
+
+## 2027-01-02 · Allow withdrawal of incorrect location evidence
+
+The first audit manifest omitted records considered verified at that time.
+A contributor who later identified a bad location could not withdraw it
+without finding a replacement immediately. Freeze the 1,582 additional
+verified records at a780fbe0 (PR #302) that lack a matching original
+manifest digest. Keep the first manifest unchanged.
+
+For each system and each nonempty subset of direct proof URLs, store the
+SHA-256 digest of the JSON array containing the ID, the whole record digest,
+the sorted subset and the sorted source URLs it covered, including linked
+partner proofs. Use the canonical encoding in scripts/identity.py. The
+1,708 digests allow only logged withdrawals and never count as verification.
+Tested the withdrawal in memory on IN0215, MA0128 and MA0136. Their worker
+will log findings with the actual changes. This validator update changes
+zero library assignments, removes zero perks and re-cites zero perks.
+
+## 2027-01-02 · Traverse des Sioux county labels and LeRoy
+
+Checked 15 county-labelled member rows against the roster. All 15 county
+names matched. Twelve library names matched after separating the county.
+Comfrey, Dyckman and Muir need additional evidence. Allow a county label only
+on a registered vendor page with a unique full name and the exact survey
+county. Preserve the complete member line in each saved excerpt.
+
+Re-read eight local sites. Seven county-labelled members and LeRoy now
+have complete identity proofs. LeRoy’s previous excerpt described a church
+photo. The library’s own contact block on its history page confirms the
+survey address at 605 North Broadway, ZIP 55951. Record one false location
+proof and zero confirmed wrong-library assignments. Keep both existing
+local review flags. Of 47 perks, zero removed and eight re-cited to the
+named exchange terms without borrowing Rochester’s restrictions. This
+leaves 27 of the original 53 partner cases and nine generic primary quotes
+in this batch for further review.
+
+## 2027-01-02 · Minnesota digital borrowing and visitor terms
+
+Re-read 21 official library pages and three provider membership pages.
+Each match uses an exact member name unique in Minnesota plus local library
+name, city and state. These 21 systems have 290 perks. Zero confirmed
+wrong-library assignments, zero perks removed, 19 re-cited across 18 systems.
+
+Rochester describes guest borrowing for two consortia. Its page does not
+identify the participating local systems. For 18 partner borrowing claims,
+keep the exchange named on the provider page with that member’s entry and
+mark the holds limit unknown. Replace the separate Rushford loan citation
+with the archived local loan terms. The retired Rochester reference was
+read January 1 and is logged for each affected system. Of the original 53
+other-system records citing Rochester, 35 still need review. The 36 remaining
+generic OverDrive primary quotes in these 21 records still need the separate
+benefit evidence review. Identity alone does not substantiate a benefit.
+
+## 2027-01-02 · Check what each location actually describes
+
+The Florida review withdrew FL0025’s Museum of Miami address. I screened
+1,707 local proofs for nearby survey street numbers and possible venue or
+listing references in the cached text and URL. Reviewing the 12 leads
+identified two more false location matches in my earlier work. NH0064 used
+Fuller Gardens and MI0056 used a local history book title. I re-read the
+library directions in North Hampton (239 Atlantic Avenue) and the library
+contact page in Cedar Springs (107 N. Main Street) and saved replacement
+proofs. FL0025 still needs verification.
+
+Count these three incorrect proofs separately from confirmed wrong-library
+assignments (zero identified here). The two new fixes leave all 60 perks
+unchanged, with zero removals and zero re-citations. The screening rules
+can miss other errors. Reject these pages as identity evidence for these
+IDs in validation and inspect the subject of each future location match.
 
 ## 2027-01-02 · Montana identity review and worker updates through PR #276
 
@@ -4904,6 +4987,45 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, source review IL0154–IL0189
+
+- Verified seven systems. The archived First Judicial Circuit entry identifies Rick Warren Memorial Public Library District in Elkville. The [Alliance member list](https://alliance.overdrive.com/support/card) names Morrison and Mary Wiley Library, unique in Illinois. Linked this entry to the existing Elmwood proof. Forrest’s shorter public name matches the survey street and ZIP.
+- IL0184. The accessibility page gives the Progress Center’s Madison Street address. It cannot verify the library. IL0161 uses Elizabeth and Elizabethtown without an address. Kept both open.
+- IL0154, IL0158, IL0159, IL0160, IL0179, IL0183 and IL0188. Partner records remain unresolved. The court uses Eldorado Public Library without the full district name. Retained the access restrictions.
+- IL0155, IL0157, IL0165, IL0172, IL0178, IL0180, IL0182, IL0187 and IL0189 lack a complete match in the eight pages reviewed.
+
+## Worker 2, 2027-01-02, source review IL0119–IL0153
+
+- Verified Coulterville, Deer Creek, Prairie Creek, Earlville and East Alton. Earlville’s homepage gives the survey street and ZIP under its shorter public name.
+- IL0121 and IL0142. The court listings give the survey addresses but omit District from the library names. The alternate name rule applies only to direct library evidence. IL0120 and IL0148 also have name differences in the SHARE directory.
+- IL0144. The Dongola entry lacks a ZIP. Other businesses on the same page have ZIP codes that cannot establish the library address. IL0131 gives the Dupo address without the district name on that page.
+- IL0125, IL0134, IL0136, IL0137, IL0138, IL0143, IL0146 and IL0147. Retained partner reviews and local access restrictions. No independent library evidence established the outstanding URLs.
+- IL0123, IL0124, IL0135, IL0139, IL0145 and IL0153 lack the required name and location together in the available eight pages.
+
+## Worker 2, 2027-01-02, source review IL0073–IL0117
+
+- Verified nine systems. Cary Area Public Library uses the survey address and ZIP without the district suffix. Christopher’s city page and the SHARE directory agree on its East Market Street address. Retained the separate local review.
+- IL0074 and IL0081. The First Judicial Circuit’s archived entries identify the respective libraries in Carbondale and Carterville. Added the court proofs and left the OverDrive listings open. IL0073, IL0078, IL0091, IL0099 and IL0111 also lack independent local proof. Preserved all access restrictions.
+- IL0089 and IL0093. The addresses omit the street type. IL0094 mentions Chatsworth in a resource title. None established the required match.
+- IL0085, IL0096, IL0098, IL0100, IL0110 and IL0115 lack the full name and location together in the available eight pages.
+
+## Worker 2, 2027-01-02, source review IL0035–IL0072
+
+- Verified four systems. The Bertolet contact page and Blandinsville-Hire homepage match the original survey streets and ZIP codes. Bunker Hill names the district and lists its Warren Street address on the services page.
+- IL0068. The archived First Judicial Circuit legal help center listing explicitly names Cairo Public Library at 1609 Washington Avenue, Cairo, IL 62914. Used the existing dated snapshot for the supervising agency. The robots endpoint redirected on review and no new court content was requested.
+- IL0070. Verified the library site. The village page names Calumet Park without the state beside it.
+- IL0054. The address on the library homepage belongs to Barnes & Noble. Excluded this event venue. IL0072 puts a post office box between the street and city. Left the name variant pending.
+- IL0035, IL0037, IL0042, IL0043, IL0046, IL0047, IL0050, IL0052, IL0060, IL0065 and IL0066 lack independent local proof for the partner listings. Existing access restrictions remain in place.
+- IL0049, IL0055, IL0056, IL0058, IL0061, IL0067 and IL0071 lack the required name and location together within eight pages.
+
+## Worker 2, 2027-01-02, source review FL0258–IL0034
+
+- Verified six Illinois systems. IL0023, IL0028 and IL0032 match the survey street and ZIP under the local names Assumption Public Library, Auburn Public Library and Barrington Area Library.
+- IL0023. The [city page](https://www.cityofassumption.org/library) and the Illinois Heartland SHARE directory identify the same address. Linked the existing [Rolling Prairie](https://rpls.overdrive.com/support/card) member entry for Assumption Public Library District to the city proof. The district name is unique in Illinois. Kept the local benefit review open.
+- FL8002. The homepage inserts “(on Hwy 98)” between the survey street and city. Retained the exact text locally and reported it for review. FL0259 identifies Bronson as one community served. GU0001 uses Hagåtña where the survey uses Agana.
+- FL0258, FL8001, FL8003, IL0003, IL0015, IL0016, IL0018, IL0024 and IL0034 lack an independent local proof. Kept the partner reviews and access restrictions.
+- IL0006, IL0007, IL0008, IL0009, IL0011 and IL0013 lack the required name and location together. IL0029 mentions the district foundation on a page about Aurora residents. Kept the library identity open.
+
 ## Worker 2, 2027-01-02, source review FL0036–FL0255
 
 - Verified six systems. FL0047 names Martin County Library System on the card page and gives a Stuart contact at 2401 SE Monterey Road. The survey lists 2351 SE Monterey Road. FL0065 lists its administrative office at the survey address under Pasco County Libraries.
@@ -5066,6 +5188,8 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - AL0092 · [O’Neal Library](https://www.oneallibrary.org/temporary-location) gives 56 Church Street as its temporary location. The mention of 50 Oak Street describes a closed book return. Kept the two addresses separate.
 - AL0095 and AL0107 · [JCLC](https://www.jclc.org/info/libraries.aspx) gives 995 Rocket Way for Gardendale and 300 Montgomery Street for Warrior. Survey addresses are 995 Mt. Olive Road and 101 First Street, respectively. No alternate names registered against either address.
 - 2027-01-02 · [Worker 4’s Alabama review](workers/4.md#2027-01-02--alabama-phone-and-address-review) found survey phone matches for 22 of 25 open identities. Kept all open. A matching phone cannot establish a different street address or extend proof to a separate host. AL0001 lists a branch number, AL0031 lists a different local number and AL0073 has a different area code. None alone establishes a wrong assignment.
+- 2027-01-02 · AL0106 · The [Vestavia Hills FAQ](https://vestavialibrary.org/faqs/) locates a remote book drop at 3241 Cahaba Heights Road. Withdrew that location proof and reopened the eight library URLs. For AL0054 the [Millbrook page](https://cityofmillbrook.org/millbrook-public-library/) separately identifies the library’s physical address, so replaced the municipal header excerpt with that text. Neither case establishes a wrong-library perk.
+- 2027-01-02 · AL0001 · The [Carl Elliott directory](https://www2.youseemore.com/cerl/directory.asp) uses the regional system as the page heading. The Jasper Public branch is the first of six entries. Its address and phone belong to that entry. Kept the system pending at eight pages.
 
 ## 2027-01-02 · Worker 1 · Connecticut identity audit
 
@@ -5162,3 +5286,29 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NJ0074, NJ0075 and NJ0079. Burlington County Library System publishes individual location profiles naming Beverly Free Library, Florence Township Library and Riverside Public Library with their local addresses. Used those profiles for the county host and retained the separate municipal evidence where present.
 - MO0030. The contact address is 1301 Olive Street. The survey lists 1415 Olive Street. Left the alias unresolved. CO9025 also remains open because the published address uses Hwy for Highway.
 - MS0052. The contact page gives Woodville Public Library at the survey address. Left the system name pending because the same page lists two locations and does not spell out the system name.
+
+### Shard 3 · Sixth identity review · 2027-01-02
+
+- NJ0073. Delanco Public Library and Burlington County’s location page both name the library at 1303 Burlington Avenue in Delanco. Kept a separate proof for each host.
+- NJ0126. South Orange Village’s department page describes the library’s service to the village and identifies South Orange, NJ. Retained the municipal office label with the geographic excerpt so that address cannot be mistaken for the library’s address.
+- NJ0041, NJ0065 and NJ0112. Montvale, Wallington and Caldwell publish street addresses different from the survey. Did not register alternate names based on municipality alone.
+- NJ0127. The library and township both publish Verona Public Library at 17 Gould Street. The roster includes Free in its name. Left both URLs pending because a single URL alias cannot establish both hosts.
+- MO0232. The library site gives Adrian, MO and the matching street but a different ZIP. The separate domain supplies no identifying text. Kept the record unresolved.
+
+## 2027-01-02 · Worker 3 · Batch 26
+
+- NJ0137. Newfield Borough’s robots file excludes GPTBot from all paths. No content requested.
+- NJ0149 · The robots endpoint returned HTTP 403. No content read. Stopped on this host and deferred the record.
+- NJ0146 · Robots allowed the homepage, which returned HTTP 403. Stopped without reading content. Stopped on this host and deferred the record.
+- NJ0154. The township’s Weehawken library page lists hours, notices and an external catalog link. No service sentence was available. Skipped newsletter files and external catalog navigation.
+- NJ0130. Kept the in-person Please Touch Museum pass separate from printable passes. Omitted the closed Academy listing and the Mullica Hill laser cutter marked down for maintenance. Applied the separate hotspot policy.
+- NJ0131. Omitted the historical society pass marked unavailable during renovations. The Academy of Natural Sciences remains listed here, but the [Gloucester County pass page](https://www.gcls.org/museum-pass-program-3/) reports permanent closure on September 30, 2026. Omitted that conflicting offer.
+- NJ0141–NJ0143. Deptford’s renovation notice applies to its pass. Retained the historical society offers separately described by Heggan, Wenonah and West Deptford. Current availability remains unconfirmed.
+- NJ0145. Discarded three pages from a namesake serving Orange County, NY. Read five pages across the New Jersey city site and the library site linked by the city.
+- NJ0148. Excluded technology loans and the makerspace while the main branch is closed. Library of Things lending is described separately at Grand Street.
+- NJ0151. The card link returned 404. Used the card and Chromebook clauses in Policies & Services, including the local residency restriction on device loans.
+- NJ0163 · Milford served an HTML document instead of usable robots rules. No content requested. Stopped on this host and deferred the record.
+- NJ0129. The West Orange site lists 10 Rooney Circle and omits Free from the name. The survey lists 46 Mt. Pleasant Avenue. Left this identity pending.
+- NJ0131, NJ0133, NJ0152, NJ0155 and NJ0161. Registered public name variants only after verifying the street address and ZIP against the original survey and saving both with the library name.
+- NJ0136. The municipal building address on the library page does not match the survey library street. Left the identity pending.
+- NJ0162. The library publishes 08350, while the survey gives 08530. The full name, city, state and 6 Lilly Street agree. Preserved the published ZIP in the snapshot. No name alias was used.

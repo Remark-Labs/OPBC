@@ -1,9 +1,19 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://chrismanpubliclibrary.com/",
-    "https://chrismanpubliclibrary.com/about/",
-    "https://chrismanpubliclibrary.com/services/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://chrismanpubliclibrary.com/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Chrisman Public Library",
+      "location": "Chrisman, IL",
+      "sources": [
+        "https://chrismanpubliclibrary.com/",
+        "https://chrismanpubliclibrary.com/services/",
+        "https://chrismanpubliclibrary.com/about/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

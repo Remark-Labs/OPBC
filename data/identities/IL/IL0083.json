@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.caryarealibrary.org/",
-    "https://www.caryarealibrary.org/borrowing/",
-    "https://www.caryarealibrary.org/databases/",
-    "https://www.caryarealibrary.org/getcard/",
-    "https://www.caryarealibrary.org/libraryofthings/",
-    "https://www.caryarealibrary.org/museumpasses/",
-    "https://www.caryarealibrary.org/seedlibrary/",
-    "https://www.caryarealibrary.org/technology/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.caryarealibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Cary Area Public Library",
+      "location": "Cary, Illinois",
+      "sources": [
+        "https://www.caryarealibrary.org/",
+        "https://www.caryarealibrary.org/getcard/",
+        "https://www.caryarealibrary.org/borrowing/",
+        "https://www.caryarealibrary.org/museumpasses/",
+        "https://www.caryarealibrary.org/libraryofthings/",
+        "https://www.caryarealibrary.org/databases/",
+        "https://www.caryarealibrary.org/technology/",
+        "https://www.caryarealibrary.org/seedlibrary/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

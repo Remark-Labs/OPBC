@@ -1,13 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://rockportlibrary.org/",
-    "https://rockportlibrary.org/how-do-i/",
-    "https://rockportlibrary.org/services/",
-    "https://rockportlibrary.org/services/circulation-services/",
-    "https://rockportlibrary.org/services/museum-passes/",
-    "https://rockportlibrary.org/services/research-services/",
-    "https://rockportlibrary.org/services/technology-services/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://rockportlibrary.org/about/the-library/contact/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Rockport Public Library",
+      "location": "Rockport, MA",
+      "sources": [
+        "https://rockportlibrary.org/",
+        "https://rockportlibrary.org/services/museum-passes/",
+        "https://rockportlibrary.org/services/",
+        "https://rockportlibrary.org/services/research-services/",
+        "https://rockportlibrary.org/how-do-i/",
+        "https://rockportlibrary.org/services/technology-services/",
+        "https://rockportlibrary.org/services/circulation-services/",
+        "https://rockportlibrary.org/about/the-library/contact/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

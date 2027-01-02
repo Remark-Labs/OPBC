@@ -1,9 +1,19 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://fairfieldlibrary.org/",
-    "https://fairfieldlibrary.org/about-us/",
-    "https://fairfieldlibrary.org/contact-us/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://fairfieldlibrary.org/contact-us/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Fairfield Public Library",
+      "location": "Fairfield, IL",
+      "sources": [
+        "https://fairfieldlibrary.org/",
+        "https://fairfieldlibrary.org/about-us/",
+        "https://fairfieldlibrary.org/contact-us/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

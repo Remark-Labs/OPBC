@@ -31,7 +31,8 @@ def identity_summary(root):
         else:
             results["verified"] += 1
     changes = load(root / "data/identity-corrections.json")
-    results["wrong"] = len({row["id"] for row in changes})
+    for kind in ("wrong_library", "location_evidence", "source_scope"):
+        results[kind] = len({row["id"] for row in changes if row["kind"] == kind})
     for field in ("removed", "recited"):
         results[field] = sum(row[field] for row in changes)
     return results
@@ -162,8 +163,9 @@ def render(root, day):
         f"{audit['no_page']:,} document an access or discovery attempt without content, and",
         f"{audit['flagged']:,} still need source verification. These flagged records contain {audit['flagged_perks']:,} perks.",
         f"Across library and host pairs, {audit['proven_sites']:,} have matching evidence and {audit['pending_sites']:,} remain unresolved.", "",
-        f"Confirmed wrong-library records: {audit['wrong']:,}. Perks removed for identity errors: {audit['removed']:,}.",
-        f"Perks re-cited for identity errors: {audit['recited']:,}. These counts cover confirmed corrections only.",
+        f"Confirmed wrong-library records: {audit['wrong_library']:,}. Incorrect location proofs withdrawn: {audit['location_evidence']:,} systems.",
+        f"Systems with out-of-scope citations corrected: {audit['source_scope']:,}. Perks removed for identity errors: {audit['removed']:,}.",
+        f"Perks re-cited for identity errors: {audit['recited']:,}. See the [correction log](../data/identity-corrections.json).",
         "The number of additional errors among unresolved records is unknown. No accuracy sample has been drawn.",
         "See [the per-library files](../data/identities) for exact URLs and [the rules](SCHEMA.md#source-identity) for proof requirements.",
         "Records with unresolved sources are excluded from local reads. Their archived claims remain under review.", "",

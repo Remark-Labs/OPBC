@@ -1,12 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://sites.google.com/view/casey-township-library",
-    "https://sites.google.com/view/casey-township-library/about-us",
-    "https://sites.google.com/view/casey-township-library/about-us/services",
-    "https://sites.google.com/view/casey-township-library/about-us/services/fines-and-fees",
-    "https://sites.google.com/view/casey-township-library/about-us/services/library-card",
-    "https://sites.google.com/view/casey-township-library/online-catalog-resources"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://sites.google.com/view/casey-township-library",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Casey Township Library",
+      "location": "Casey, IL",
+      "sources": [
+        "https://sites.google.com/view/casey-township-library",
+        "https://sites.google.com/view/casey-township-library/about-us/services/library-card",
+        "https://sites.google.com/view/casey-township-library/about-us/services",
+        "https://sites.google.com/view/casey-township-library/about-us/services/fines-and-fees",
+        "https://sites.google.com/view/casey-township-library/online-catalog-resources",
+        "https://sites.google.com/view/casey-township-library/about-us"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

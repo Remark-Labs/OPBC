@@ -126,6 +126,10 @@ def partner_registry(root):
     for url, rule in partners.items():
         program = rule.get("match") == "program"
         required = {"role", "state", "heading", "match"}
+        if "county_suffix" in rule:
+            required.add("county_suffix")
+            require(rule["role"] == "vendor" and rule["match"] == "name"
+                    and rule["county_suffix"] is True, "invalid county suffix rule")
         if "directory_prefix" in rule:
             required |= {"directory_prefix", "entry_type"}
             prefix = rule["directory_prefix"]
@@ -174,6 +178,10 @@ def check_link(proof, lib, lines, rules, anchors, names):
     if rule["match"] == "name":
         require(names.get(name_key(lib)) == 1, "ambiguous member name within this state")
     for i, line in enumerate(lines):
+        if rule.get("county_suffix") and lib.get("county"):
+            suffix = " (" + lib["county"] + " Co.)"
+            if line.casefold().endswith(suffix.casefold()):
+                line = line[:-len(suffix)]
         if name_re(lib).fullmatch(plain(line)):
             if rule["match"] == "name":
                 return
@@ -263,7 +271,8 @@ def digest(record):
                                      separators=(",", ":")).encode()).hexdigest()
 
 
-def check_identity(lib, record, identity, folder, legacy=None, rules=None, names=None, aliases=None):
+def check_identity(lib, record, identity, folder, legacy=None, rules=None, names=None, aliases=None,
+                   *, withdrawn=(), permitted=()):
     fields(identity, {"proofs", "unresolved", "attempted"})
     require(isinstance(identity["proofs"], list), "expected identity proofs")
     expected = {p["url"] for p in record["pages_read"]}
@@ -290,7 +299,11 @@ def check_identity(lib, record, identity, folder, legacy=None, rules=None, names
         require(attempted[day] <= datetime.now(timezone.utc).date().isoformat(), "future access evidence")
         text(attempted["details"], "discovery or access evidence")
     if pending or (not expected and attempted is None):
-        require(legacy is not None and legacy == digest(record),
+        original = digest(record)
+        key = lib["id"]
+        removed = sorted(url for system, url in withdrawn if system == key and url in pending)
+        withdrawal = removed and digest([key, original, removed, sorted(pending)]) in permitted
+        require(legacy == original or withdrawal,
                 "unverified source identity on new or changed record")
         return False
     if not expected:
@@ -313,3 +326,14 @@ def baseline(root):
 
 def identity_path(root, lib):
     return root / "data/identities" / lib["state"] / (lib["id"] + ".json")
+
+# PR #302, a780fbe0. These hashes only allow a logged withdrawal of a
+# previously merged proof and its dependents, with the entire record frozen.
+WITHDRAWALS_SHA256 = "c0469b0da91bb1ea972f4ada810c5d24abe8cc95813baab308aae0d8b7bf6d80"
+
+
+def withdrawal_index(root):
+    path = root / "data/identity-withdrawals.json"
+    require(hashlib.sha256(path.read_bytes()).hexdigest() == WITHDRAWALS_SHA256,
+            "withdrawal index must stay frozen at the location review")
+    return load(path)

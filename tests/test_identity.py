@@ -121,6 +121,22 @@ class IdentityTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "jurisdiction"):
             self.linked()
 
+    def test_member_county_must_match_survey_and_page_rule(self):
+        url = "https://consortium.example/borrow"
+        self.lib["county"] = "SANGAMON"
+        self.add_link(url, "name", "Illinois Consortium\nSpringfield Public Library (Sangamon Co.)")
+        with self.assertRaisesRegex(ValueError, "exact member"):
+            self.linked()
+        self.registry[url]["county_suffix"] = True
+        self.assertTrue(self.linked())
+        for field, value in (("county", "ADAMS"), ("name", "SPRINGFIELD LIBRARY")):
+            with self.subTest(field=field):
+                old = self.lib[field]
+                self.lib[field] = value
+                with self.assertRaises(ValueError):
+                    self.linked()
+                self.lib[field] = old
+
     def test_program_needs_the_right_membership(self):
         url = "https://state.example/collection"
         member = "https://consortium.example/members"
@@ -201,3 +217,38 @@ class IdentityTests(unittest.TestCase):
         self.proof["role"] = "vendor"
         with self.assertRaisesRegex(ValueError, "approved state directory"):
             self.linked()
+
+    def test_only_exact_logged_withdrawal_can_reopen_a_verified_record(self):
+        url = "https://vendor.example/members"
+        self.add_link(url, "name", "Illinois Consortium\nSpringfield Public Library")
+        self.assertTrue(self.linked())
+        pending = [self.url, url]
+        self.meta.update(proofs=[], unresolved=pending)
+        key = self.lib["id"]
+        permit = digest([key, digest(self.record), [self.url], sorted(pending)])
+
+        def reopen(withdrawn, permitted=(permit,)):
+            return check_identity(self.lib, self.record, self.meta, self.folder,
+                                  withdrawn=withdrawn, permitted=permitted)
+
+        logged = {(key, self.url)}
+        self.assertFalse(reopen(logged))
+        for wrong in (set(), {("IL0002", self.url)}, {(key, url)}):
+            with self.assertRaisesRegex(ValueError, "unverified"):
+                reopen(wrong)
+        with self.assertRaisesRegex(ValueError, "unverified"):
+            reopen(logged, ())
+        self.record["perks"][0]["name"] = "Other pass"
+        with self.assertRaisesRegex(ValueError, "unverified"):
+            reopen(logged)
+
+    def test_corrections_separate_location_and_library_errors(self):
+        from scripts.validate import check_corrections
+        change = dict(id=self.lib["id"], kind="location_evidence", source=self.url,
+                      reason="Place name appears in a title.", removed=0, recited=0)
+        result = check_corrections([change], {self.lib["id"]})
+        self.assertEqual(result, {(self.lib["id"], self.url)})
+        for rows in ([change, change], [dict(change, removed=-1)], [dict(change, recited=True)],
+                     [dict(change, kind="guess")], [dict(change, id="ZZ0000")]):
+            with self.assertRaises(ValueError):
+                check_corrections(rows, {self.lib["id"]})

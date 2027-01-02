@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.collingswoodlib.org/",
-    "https://www.collingswoodlib.org/about/how-to-get-a-library-card/",
-    "https://www.collingswoodlib.org/about/library-services/",
-    "https://www.collingswoodlib.org/all-downloadable-collections/",
-    "https://www.collingswoodlib.org/meeting-room/",
-    "https://www.collingswoodlib.org/museum-passes/",
-    "https://www.collingswoodlib.org/seed-library-test/",
-    "https://www.collingswoodlib.org/spice-library/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.collingswoodlib.org/about/how-to-get-a-library-card/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Collingswood Public Library",
+      "location": "Collingswood, NJ",
+      "sources": [
+        "https://www.collingswoodlib.org/",
+        "https://www.collingswoodlib.org/about/how-to-get-a-library-card/",
+        "https://www.collingswoodlib.org/about/library-services/",
+        "https://www.collingswoodlib.org/museum-passes/",
+        "https://www.collingswoodlib.org/seed-library-test/",
+        "https://www.collingswoodlib.org/spice-library/",
+        "https://www.collingswoodlib.org/all-downloadable-collections/",
+        "https://www.collingswoodlib.org/meeting-room/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

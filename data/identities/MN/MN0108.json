@@ -3,8 +3,8 @@
     {
       "role": "library",
       "url": "https://www.watonwancountylibrary.com/computer-access/",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-3.txt.gz",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn0108-2027-01-02.txt.gz",
       "name": "Watonwan County Library",
       "location": "St. James, MN",
       "sources": [
@@ -15,11 +15,18 @@
         "https://www.watonwancountylibrary.com/policies/",
         "https://www.watonwancountylibrary.com/resources/"
       ]
+    },
+    {
+      "url": "https://tds.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn-tds-2027-01-02.txt.gz",
+      "role": "vendor",
+      "linked_to": "https://www.watonwancountylibrary.com/computer-access/",
+      "sources": [
+        "https://tds.overdrive.com/support/card"
+      ]
     }
   ],
-  "unresolved": [
-    "https://tds.overdrive.com/support/card",
-    "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/"
-  ],
+  "unresolved": [],
   "attempted": null
 }
