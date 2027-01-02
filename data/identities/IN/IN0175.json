@@ -1,13 +1,24 @@
 {
-  "proofs": [],
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.in.gov/lintonpubliclibrary/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Linton Public Library",
+      "location": "Linton, IN",
+      "sources": [
+        "https://www.in.gov/lintonpubliclibrary/",
+        "https://www.in.gov/lintonpubliclibrary/genealogy/databases",
+        "https://www.in.gov/lintonpubliclibrary/services/",
+        "https://www.in.gov/lintonpubliclibrary/about/policies",
+        "https://www.in.gov/lintonpubliclibrary/services/pony-express",
+        "https://www.in.gov/lintonpubliclibrary/services/program-room",
+        "https://www.in.gov/lintonpubliclibrary/services/materials-available"
+      ]
+    }
+  ],
   "unresolved": [
-    "https://www.in.gov/lintonpubliclibrary/",
-    "https://www.in.gov/lintonpubliclibrary/about/policies",
-    "https://www.in.gov/lintonpubliclibrary/genealogy/databases",
-    "https://www.in.gov/lintonpubliclibrary/services/",
-    "https://www.in.gov/lintonpubliclibrary/services/materials-available",
-    "https://www.in.gov/lintonpubliclibrary/services/pony-express",
-    "https://www.in.gov/lintonpubliclibrary/services/program-room",
     "https://idl.overdrive.com/support/card"
   ],
   "attempted": null

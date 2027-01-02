@@ -1,11 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://mcpl.info/",
-    "https://mcpl.info/elibrary",
-    "https://mcpl.info/geninfo/reservable-spaces",
-    "https://mcpl.info/services",
-    "https://mcpl.info/stacks/books-media-more"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://mcpl.info/geninfo/hours-and-locations",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Monroe County Public Library",
+      "location": "Bloomington, Indiana",
+      "sources": [
+        "https://mcpl.info/",
+        "https://mcpl.info/elibrary",
+        "https://mcpl.info/services",
+        "https://mcpl.info/stacks/books-media-more",
+        "https://mcpl.info/geninfo/reservable-spaces",
+        "https://mcpl.info/geninfo/hours-and-locations"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
