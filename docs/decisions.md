@@ -4938,6 +4938,15 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, source review IL0035–IL0072
+
+- Verified four systems. The Bertolet contact page and Blandinsville-Hire homepage match the original survey streets and ZIP codes. Bunker Hill names the district and lists its Warren Street address on the services page.
+- IL0068. The archived First Judicial Circuit legal help center listing explicitly names Cairo Public Library at 1609 Washington Avenue, Cairo, IL 62914. Used the existing dated snapshot for the supervising agency. The robots endpoint redirected on review and no new court content was requested.
+- IL0070. Verified the library site. The village page names Calumet Park without the state beside it.
+- IL0054. The address on the library homepage belongs to Barnes & Noble. Excluded this event venue. IL0072 puts a post office box between the street and city. Left the name variant pending.
+- IL0035, IL0037, IL0042, IL0043, IL0046, IL0047, IL0050, IL0052, IL0060, IL0065 and IL0066 lack independent local proof for the partner listings. Existing access restrictions remain in place.
+- IL0049, IL0055, IL0056, IL0058, IL0061, IL0067 and IL0071 lack the required name and location together within eight pages.
+
 ## Worker 2, 2027-01-02, source review FL0258–IL0034
 
 - Verified six Illinois systems. IL0023, IL0028 and IL0032 match the survey street and ZIP under the local names Assumption Public Library, Auburn Public Library and Barrington Area Library.
