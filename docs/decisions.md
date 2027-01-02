@@ -5040,6 +5040,7 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - AL0073 · [Red Bay](https://northwestregional.net/weatherford-public-library/) lists 307 4th Ave SE. The survey gives South. No aliases added for these three cases.
 - AL0092 · [O’Neal Library](https://www.oneallibrary.org/temporary-location) gives 56 Church Street as its temporary location. The mention of 50 Oak Street describes a closed book return. Kept the two addresses separate.
 - AL0095 and AL0107 · [JCLC](https://www.jclc.org/info/libraries.aspx) gives 995 Rocket Way for Gardendale and 300 Montgomery Street for Warrior. Survey addresses are 995 Mt. Olive Road and 101 First Street, respectively. No alternate names registered against either address.
+- 2027-01-02 · [Worker 4’s Alabama review](workers/4.md#2027-01-02--alabama-phone-and-address-review) found survey phone matches for 22 of 25 open identities. Kept all open. A matching phone cannot establish a different street address or extend proof to a separate host. AL0001 lists a branch number, AL0031 lists a different local number and AL0073 has a different area code. None alone establishes a wrong assignment.
 
 ## 2027-01-02 · Worker 1 · Connecticut identity audit
 
