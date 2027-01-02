@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://ppld.org/",
-    "https://ppld.org/Things-to-Borrow",
-    "https://ppld.org/computers",
-    "https://ppld.org/culturepass",
-    "https://ppld.org/library-card",
-    "https://ppld.org/makerspaces",
-    "https://ppld.org/print-copy-fax",
-    "https://ppld.org/reserve-room"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://ppld.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Pikes Peak Library District",
+      "location": "Colorado Springs, CO",
+      "sources": [
+        "https://ppld.org/",
+        "https://ppld.org/library-card",
+        "https://ppld.org/culturepass",
+        "https://ppld.org/reserve-room",
+        "https://ppld.org/computers",
+        "https://ppld.org/print-copy-fax",
+        "https://ppld.org/makerspaces",
+        "https://ppld.org/Things-to-Borrow"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

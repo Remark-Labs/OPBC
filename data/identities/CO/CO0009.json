@@ -1,12 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://basaltlibrary.org/",
-    "https://basaltlibrary.org/books-and-more/library-of-things/",
-    "https://basaltlibrary.org/services/book-a-librarian/",
-    "https://basaltlibrary.org/services/book-a-room/",
-    "https://basaltlibrary.org/services/library-cards/",
-    "https://basaltlibrary.org/services/remote-wireless-printing/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://basaltlibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Basalt Regional Library District",
+      "location": "Basalt CO",
+      "sources": [
+        "https://basaltlibrary.org/",
+        "https://basaltlibrary.org/services/library-cards/",
+        "https://basaltlibrary.org/books-and-more/library-of-things/",
+        "https://basaltlibrary.org/services/book-a-librarian/",
+        "https://basaltlibrary.org/services/book-a-room/",
+        "https://basaltlibrary.org/services/remote-wireless-printing/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

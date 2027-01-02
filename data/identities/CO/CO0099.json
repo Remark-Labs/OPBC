@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.pueblolibrary.org/",
-    "https://www.pueblolibrary.org/DigitalMemoryLab",
-    "https://www.pueblolibrary.org/LibraryServices",
-    "https://www.pueblolibrary.org/Makerspaces",
-    "https://www.pueblolibrary.org/about/borrowingrules",
-    "https://www.pueblolibrary.org/digitallibrary",
-    "https://www.pueblolibrary.org/services/interlibraryloan",
-    "https://www.pueblolibrary.org/services/librarycard"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.pueblolibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Pueblo City-County Library District",
+      "location": "Pueblo, CO",
+      "sources": [
+        "https://www.pueblolibrary.org/services/librarycard",
+        "https://www.pueblolibrary.org/about/borrowingrules",
+        "https://www.pueblolibrary.org/services/interlibraryloan",
+        "https://www.pueblolibrary.org/digitallibrary",
+        "https://www.pueblolibrary.org/LibraryServices",
+        "https://www.pueblolibrary.org/Makerspaces",
+        "https://www.pueblolibrary.org/DigitalMemoryLab",
+        "https://www.pueblolibrary.org/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

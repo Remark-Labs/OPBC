@@ -4831,6 +4831,16 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, source review AK0069–CA0005
+
+- Checked 25 flagged systems. Verified six in Alaska and three in California, including distinct tribal government and library proofs for AK0137. No confirmed wrong assignments, removals or re-citations.
+- AK0069. The Soldotna robots redirect points to a path excluded by the destination host. Stopped before following the redirect.
+- AK0070, AK0072, AK0080 and AK0103. The borough pages returned titles without addresses. AK0142 identifies the school district without the required library name.
+- AK0085. Kenny Lake lists a Copper Center postal address. AK0094 shows the city as Utqiaġvik. Kept the exact spelling locally for review.
+- AK0116, AK0117, AK0139 and AK0140. The Nome service description does not name these consortium members. Left unresolved.
+- AK0134 uses Whale Pass Community Library. AK0141 says the City of Adak hosts the Adak Public Library. Both differ from the survey names.
+- CA0003. The eight archived Alhambra pages did not establish the full Civic Center name. CA0004 uses Alpine County Library System and labels the department Library & Archives. Left both unresolved.
+
 ## Worker 2, 2027-01-02, Alaska source review AK0002–AK0067
 
 - Checked 25 flagged systems in roster order. Verified 18 from same-host public text. Confirmed wrong assignments 0, perks removed 0, perks re-cited 0. Seven remain open.
@@ -4913,6 +4923,22 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - AL0064 · [Sheffield](https://sheffieldalabama.gov/government/departments/library/) names Sheffield Library. The phone number matches both library catalog hosts. Verified those hosts separately and left the city page open.
 - AL0076 · The [library resource list](https://www.alcpl.org/online-resources/) includes a description of the City of Athens. A city description and a separate reference to a historical figure from Athens do not establish the library address.
 - AL0099 · The cooperative directory identifies Hueytown and links to its site. The eight pages in the record do not include this directory. Kept the supporting text locally for review.
+
+## 2027-01-02 · Worker 1 · Connecticut identity audit
+
+- CT0007. The [robots check](https://berlinpeck.org/robots.txt) explicitly excluded GPTBot from all six previously saved URLs. No new content request. Replaced 17 perks with blocked_by_robots, removed four snapshots and cleared the card fields. This is an access correction, not a wrong-library attribution.
+- CT0002–CT0128. Reviewed the first 25 identity flags in order. Verified CT0002, CT0003, CT0004, CT0009, CT0011, CT0052, CT0054, CT0066 and CT0080. CT0007 is blocked by robots. No confirmed wrong-library assignments. Removed 17 perks for access restrictions. No perks re-cited.
+- CT0005, CT0010, CT0022 and CT0107. Shared eGO source still needs library-specific proof. CT0005 has local geographic evidence held separately.
+- CT0030, CT0033, CT0038, CT0044, CT0094, CT0101, CT0109 and CT0128. No verified same-page match for the full name and location. Middle Haddam and Pomfret Center differ from the roster localities. No location inferred from unrelated addresses.
+- CT0073, CT0095 and CT0115. Eight pages already recorded, no exact match in saved source text. Kept pending.
+
+### Worker 3 · First identity review after PR #251
+
+- AS0001 and CO0006. The contact and location pages confirm the roster names in Pago Pago and Pagosa Springs. Added dated identity evidence while keeping earlier benefit sources intact.
+- CO0001 and CO0011. The official pages separately show the district name and location. Left unresolved because neither pair appeared together on a reviewed page.
+- CO0017. The municipal page identifies Cañon City Public Library. The roster spelling lacks the tilde. Kept unresolved under the exact name check.
+- CO0147. The district identifies Sunnyside Library as its Durango branch. Preserved that branch label with the location.
+- For previously reviewed pages at the eight-page limit, refreshed the date only after comparing every cited sentence and retained excerpt to the new text. Kept earlier dates for other sources. No change to perk claims.
 - Shard 6 · AZ0112–AZ0116 · The [Culture Pass list](https://www.bensonaz.gov/202/Culture-Passes) names the libraries and the [Kanopy notice](https://www.bensonaz.gov/270/Kanopy-and-Kanopy-Kids) describes district support for independent city libraries. Benson’s address cannot establish the locations of the five other libraries. Retained their separate evidence pending verification.
 - Shard 6 · AZ0177 · [La Paz County](https://www.lapaz.gov/197/Libraries) lists Centennial in Salome and Bouse in Bouse. Neither branch address confirms the roster name La Paz County Services. Kept the system unresolved.
 - Shard 6 · KY0042 · The apparent Greenup geographic match spans unrelated text. Neither resource list identifies a Greenup, Kentucky library address. Kept the identity unresolved.

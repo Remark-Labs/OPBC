@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://kiowacounty.colibraries.org/",
-    "https://kiowacounty.colibraries.org/about-us/",
-    "https://kiowacounty.colibraries.org/library-services/",
-    "https://kiowacounty.colibraries.org/online-resources/",
-    "https://kiowacounty.colibraries.org/online-resources/databases-a-z/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://kiowacounty.colibraries.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Kiowa County Public Library District",
+      "location": "Eads, CO",
+      "sources": [
+        "https://kiowacounty.colibraries.org/",
+        "https://kiowacounty.colibraries.org/library-services/",
+        "https://kiowacounty.colibraries.org/online-resources/",
+        "https://kiowacounty.colibraries.org/online-resources/databases-a-z/",
+        "https://kiowacounty.colibraries.org/about-us/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

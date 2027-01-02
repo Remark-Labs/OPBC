@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.avonctlibrary.info/",
-    "https://www.avonctlibrary.info/books-media-new/stream-download-new/ebooks-new/",
-    "https://www.avonctlibrary.info/borrowing/",
-    "https://www.avonctlibrary.info/museum-passes/"
+  "proofs": [
+    {
+      "url": "https://www.avonctlibrary.info/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-2027-01-02.txt.gz",
+      "role": "library",
+      "name": "Avon Free Public Library",
+      "location": "Avon, CT",
+      "sources": [
+        "https://www.avonctlibrary.info/",
+        "https://www.avonctlibrary.info/books-media-new/stream-download-new/ebooks-new/",
+        "https://www.avonctlibrary.info/borrowing/",
+        "https://www.avonctlibrary.info/museum-passes/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
