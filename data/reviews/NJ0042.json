@@ -3,6 +3,12 @@
   "url": "https://newmilford.bccls.org/robots.txt",
   "date_read": "2027-01-01",
   "details": "Shard 3 confirmed New Milford Public Library in Bergen County via LibraryLinkNJ. Two connection timeouts occurred at the robots endpoint on January 1 without a content request. BCCLS names New Milford in its collection. Partner evidence only. Two later retry days remain required.",
-  "retries": [],
+  "retries": [
+    {
+      "url": "https://newmilford.bccls.org/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:19:21 UTC. Connection timed out while checking robots.txt. No content requested."
+    }
+  ],
   "local_status": "site_unreachable"
 }

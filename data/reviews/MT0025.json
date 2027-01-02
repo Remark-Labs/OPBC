@@ -3,6 +3,12 @@
   "url": "https://www.duttonlibrary.com/robots.txt",
   "date_read": "2027-01-01",
   "details": "The Montana State Library directory identifies www.duttonlibrary.com. Two separated attempts on January 1 failed TLS verification because the certificate expired. No local content requested. Two later UTC retry days required. Only MontanaLibrary2Go benefits are verified.",
-  "retries": [],
+  "retries": [
+    {
+      "url": "https://www.duttonlibrary.com/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:17:36 UTC. TLS certificate had expired while checking robots.txt. No content requested."
+    }
+  ],
   "local_status": "site_unreachable"
 }

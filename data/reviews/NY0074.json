@@ -3,5 +3,11 @@
   "url": "https://friendshipfreelibrary.org/robots.txt",
   "date_read": "2027-01-01",
   "details": "A 15-second timeout followed by HTTP 502 after backoff. No content requested. Log two retries on separate later UTC days.",
-  "retries": []
+  "retries": [
+    {
+      "url": "https://friendshipfreelibrary.org/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:19:39 UTC. HTTP 502 while checking robots.txt. No content requested."
+    }
+  ]
 }

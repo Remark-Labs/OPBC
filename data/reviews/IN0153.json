@@ -2,7 +2,13 @@
   "status": "done",
   "url": "https://www.dunkirk.lib.in.us/robots.txt",
   "date_read": "2027-01-01",
-  "retries": [],
+  "retries": [
+    {
+      "url": "https://www.dunkirk.lib.in.us/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:04:34 UTC. TLS certificate hostname mismatch while checking robots.txt. No content requested."
+    }
+  ],
   "local_status": "site_unreachable",
   "details": "Worker 5 documented two TLS certificate failures on January 1 at the host confirmed by Jay County. Two later retry days required with verification enabled. The Indiana Digital Library member list names Dunkirk Public Library. Keep the local review open."
 }

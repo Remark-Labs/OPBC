@@ -3,6 +3,12 @@
   "url": "https://ithacalibrary.michlibrary.org/robots.txt",
   "date_read": "2027-01-01",
   "details": "The White Pine collection names Thompson Home Public Library. Shard 6 reported failed TLS hostname verification on the separate library host listed by Ploud and White Pine. Do not retry the city host that returned 403. Partner evidence only.",
-  "retries": [],
+  "retries": [
+    {
+      "url": "https://ithacalibrary.michlibrary.org/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:07:45 UTC. TLS certificate hostname mismatch while checking robots.txt. No content requested."
+    }
+  ],
   "local_status": "site_unreachable"
 }

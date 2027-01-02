@@ -3,5 +3,11 @@
   "url": "https://www.beltlibrary.org/robots.txt",
   "date_read": "2027-01-01",
   "details": "The Montana State Library directory identifies www.beltlibrary.org for Belt. Two separate HTTPS robots attempts failed certificate hostname validation. No library content fetched. Neither same-day failure is a later retry.",
-  "retries": []
+  "retries": [
+    {
+      "url": "https://www.beltlibrary.org/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:17:42 UTC. TLS certificate hostname mismatch while checking robots.txt. No content requested."
+    }
+  ]
 }

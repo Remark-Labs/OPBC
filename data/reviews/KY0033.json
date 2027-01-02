@@ -3,6 +3,12 @@
   "url": "https://www.fclib.org/robots.txt",
   "date_read": "2027-01-01",
   "details": "Worker 6 recorded two attempts to read robots.txt on January 1 UTC. Both failed before any HTTP response with no route to the host identified by the Kentucky directory. Neither attempt counts as a later retry. The Kentucky Libraries Unbound directory identifies Floyd County Public Library as a participant. The local site still needs later-day verification.",
-  "retries": [],
+  "retries": [
+    {
+      "url": "https://www.fclib.org/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:04:46 UTC. No route to host while checking robots.txt. No content requested."
+    }
+  ],
   "local_status": "site_unreachable"
 }

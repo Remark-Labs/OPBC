@@ -1,5 +1,11 @@
 # Decisions
 
+## 2027-01-02 · January 1 outage cohort and New Hampshire recoveries
+
+- Compared all provisional outages at ca38efcf with completed request logs by library ID. All 103 have a January 2 outcome. Three recovered, including Calumet City in PR #231. Of the 100 failed retries, 95 failed on robots.txt and five on the requested page after a permitted robots check. These include 73 libraries with separate partner benefits and 27 without. Each needs a second retry no earlier than January 3 UTC. No blocked or rate-limited request counted.
+- Added 66 failure entries to the earlier 34. Peoria’s interrupted attempt had no result. Only the later connection timeout counted. Park Ridge and Philo were included after confirming their January 1 observations. Philo’s HTTP 500 came after the required ten-second delay.
+- Cleared Fuller Public Library and Tracy Memorial Library after substantive reads. Checked 82 excerpts against twelve snapshots, retaining Tracy’s two previously supported OverDrive benefits. A later Fuller video page and Tracy computing page timed out. No inference from either link. [Fuller](https://www.fullerlibrary.info/services/museum-passes/) limits reimbursement to Hillsborough residents or taxpayers in good standing even though Windsor residents qualify for library cards. [Tracy](https://tracylibrary.org/home/museum-passes/) distinguishes dated paper passes and returnable passes. Billings Farm does not specify admission for age three, so left that age unclassified.
+
 ## 2027-01-02 · Retired digital platforms and PR #235
 
 - [Texas State Library](https://www.tsl.texas.gov/node/70472) confirms Boundless shut down. [San José](https://www.sjpl.org/faq/boundless/) dates the vendor closure to December 2025. [Princeton](https://princetonpl.org/e-books/) confirms the eRead Illinois transition. The archived [Long Beach page](https://www.longbeach.lib.ms.us/library-links/about/services-offered/) identifies Axis360 as the earlier name. Some local resource pages still advertise the retired app.

@@ -3,5 +3,11 @@
   "url": "https://www.kensingtonpubliclibrary.org/",
   "date_read": "2027-01-01",
   "details": "Worker 3 obtained readable robots rules, then the Kensington Public Library homepage timed out twice. No local content read. These attempts establish the first failure day only.",
-  "retries": []
+  "retries": [
+    {
+      "url": "https://www.kensingtonpubliclibrary.org/",
+      "date_read": "2027-01-02",
+      "details": "01:18:49 UTC. Read timed out at the listed page after a robots check (HTTP 200)."
+    }
+  ]
 }

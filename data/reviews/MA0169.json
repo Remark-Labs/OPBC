@@ -2,7 +2,13 @@
   "status": "done",
   "url": "https://marlboroughpubliclibrary.org/robots.txt",
   "date_read": "2027-01-01",
-  "retries": [],
+  "retries": [
+    {
+      "url": "https://marlboroughpubliclibrary.org/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:06:00 UTC. Connection reset by peer while checking robots.txt. No content requested."
+    }
+  ],
   "details": "Shard 5 matched the host in the Massachusetts library directory. Two connections reset before an HTTP response. No local page read. Two later retry days required. CW MARS lists Marlborough Public Library. Massachusetts DCR lists the library by name and town. Partner evidence only. Keep the local review open.",
   "local_status": "site_unreachable"
 }
