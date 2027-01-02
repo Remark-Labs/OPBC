@@ -14,10 +14,18 @@
         "https://alansonlibrary.org/our-service-area/",
         "https://alansonlibrary.org/payment/"
       ]
+    },
+    {
+      "url": "https://gldl.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://gldl.overdrive.com/support/card"
+      ],
+      "linked_to": "https://alansonlibrary.org/"
     }
   ],
-  "unresolved": [
-    "https://gldl.overdrive.com/support/card"
-  ],
+  "unresolved": [],
   "attempted": null
 }
