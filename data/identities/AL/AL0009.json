@@ -1,13 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www2.youseemore.com/cerl/contentpages.asp?loc=54",
-    "https://www2.youseemore.com/cerl/contentpages.asp?loc=55",
-    "https://www2.youseemore.com/cerl/contentpages.asp?loc=57",
-    "https://www2.youseemore.com/cerl/contentpages.asp?loc=58",
-    "https://www2.youseemore.com/cerl/contentpages.asp?loc=68",
-    "https://www2.youseemore.com/cerl/contentpages.asp?loc=69",
-    "https://www2.youseemore.com/cerl/default.asp"
+  "proofs": [
+    {
+      "role": "parent",
+      "url": "https://www2.youseemore.com/cerl/contentpages.asp?loc=68",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Sumiton Public Library",
+      "location": "Sumiton, AL",
+      "sources": [
+        "https://www2.youseemore.com/cerl/default.asp",
+        "https://www2.youseemore.com/cerl/contentpages.asp?loc=68",
+        "https://www2.youseemore.com/cerl/contentpages.asp?loc=57",
+        "https://www2.youseemore.com/cerl/contentpages.asp?loc=69",
+        "https://www2.youseemore.com/cerl/contentpages.asp?loc=58",
+        "https://www2.youseemore.com/cerl/contentpages.asp?loc=55",
+        "https://www2.youseemore.com/cerl/contentpages.asp?loc=54"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.troycitylibrary.org/",
-    "https://www.troycitylibrary.org/about",
-    "https://www.troycitylibrary.org/children-s",
-    "https://www.troycitylibrary.org/genealogy",
-    "https://www.troycitylibrary.org/how-to-get-a-library-card",
-    "https://www.troycitylibrary.org/inter-library-loan",
-    "https://www.troycitylibrary.org/policies",
-    "https://www.troycitylibrary.org/teens"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.troycitylibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Troy Public Library",
+      "location": "Troy, Alabama",
+      "sources": [
+        "https://www.troycitylibrary.org/",
+        "https://www.troycitylibrary.org/how-to-get-a-library-card",
+        "https://www.troycitylibrary.org/policies",
+        "https://www.troycitylibrary.org/inter-library-loan",
+        "https://www.troycitylibrary.org/genealogy",
+        "https://www.troycitylibrary.org/about",
+        "https://www.troycitylibrary.org/children-s",
+        "https://www.troycitylibrary.org/teens"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
