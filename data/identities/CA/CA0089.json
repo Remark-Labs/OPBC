@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.cityofpalmdaleca.gov/1551/Digital-Access",
-    "https://www.cityofpalmdaleca.gov/318/Palmdale-City-Library",
-    "https://www.cityofpalmdaleca.gov/321/Library-Resources",
-    "https://www.cityofpalmdaleca.gov/524/Palmdale-City-Library"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.cityofpalmdaleca.gov/524/Palmdale-City-Library",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Palmdale City Library",
+      "location": "Palmdale, CA",
+      "sources": [
+        "https://www.cityofpalmdaleca.gov/524/Palmdale-City-Library",
+        "https://www.cityofpalmdaleca.gov/318/Palmdale-City-Library",
+        "https://www.cityofpalmdaleca.gov/321/Library-Resources",
+        "https://www.cityofpalmdaleca.gov/1551/Digital-Access"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
