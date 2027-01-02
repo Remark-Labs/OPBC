@@ -6464,3 +6464,14 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - TX0068 remains pending. The [city page](https://www.arlingtontx.gov/City-Services/Library) lists a municipal address, insufficient to match a library name variant. The linked library host disallows GPTBot.
 - TX0072 and TX0079 remain pending. Grand Saline’s website returned 404 on both the home and About Us paths. No verified current site was found for Gruver. Neither was classified as having no website.
 - TX0071’s interlibrary loan page announces a break through January 4, 2027. The citation and service name preserve the temporary suspension.
+
+### Shard 3 · Texas · 2027-01-02
+
+- TX0062’s [card page](https://www.georgetowntexas.gov/library/library_card.php) both excludes and lists Kanopy for nonresidents. The dedicated [digital resources page](https://www.georgetowntexas.gov/library/books_music_and_movies/digital_resources.php) specifies cardholders inside city limits only. No nonresident Kanopy access was inferred.
+- TX0090’s [county library page](https://www.co.waller.tx.us/page/Libraries) supplies branch locations and contact details. The linked Hempstead library site excludes GPTBot. The county page yielded no benefit sentence, and no library-host content was requested.
+- TX0098 remains pending. The [library’s interlibrary loan page](https://honeygrovelibrary.org/interlibrary-loans) uses Honey Grove Library and 500 N 6th St. The survey lists Honey Grove Library & Learning Center at 500 6th St. An alias cannot resolve the extra directional.
+- TX0085’s [catalog](https://harlingen.biblionix.com/catalog/) confirms the library name and address but carries an electronic resources suspension notice. No active subscriptions were inferred. The directory host failed certificate verification and the city site’s robots redirect targets an excluded path on cms3.revize.com.
+- TX0091’s two Rusk County pages give the system, branches, address and hours. No benefit sentence was found. The Book Systems catalog excludes the research agent and was not opened.
+- TX0100’s old atlantalib.com address failed DNS. The current Atlanta library robots request redirected to a path excluded by cms3.revize.com. No content was requested.
+- TX0105’s county directory redirected its robots request to a WordPress cron query. The separately identified Imperial Public Library site prohibits GPTBot. No library content was requested.
+- TX0102 remains pending. Both school district URLs label the service Howe ISD / Community Library and show district offices at 105 W. Tutt Street. The library survey address is 315 S Collins Fwy.
