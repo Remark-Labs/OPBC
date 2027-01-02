@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.pineforest.lib.ms.us/",
-    "https://www.pineforest.lib.ms.us/about-us/",
-    "https://www.pineforest.lib.ms.us/library-card-2/",
-    "https://www.pineforest.lib.ms.us/technical-services/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.pineforest.lib.ms.us/about-us/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Pine Forest Regional Library",
+      "location": "Richton, MS",
+      "sources": [
+        "https://www.pineforest.lib.ms.us/",
+        "https://www.pineforest.lib.ms.us/library-card-2/",
+        "https://www.pineforest.lib.ms.us/technical-services/",
+        "https://www.pineforest.lib.ms.us/about-us/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

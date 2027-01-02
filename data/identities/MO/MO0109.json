@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.nplmo.org/",
-    "https://www.nplmo.org/community-room",
-    "https://www.nplmo.org/copy-of-use-a-library-computer-or-fre",
-    "https://www.nplmo.org/ebooks-info",
-    "https://www.nplmo.org/librarycard",
-    "https://www.nplmo.org/online-resources",
-    "https://www.nplmo.org/renew-reserve",
-    "https://www.nplmo.org/services"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.nplmo.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Nevada Public Library",
+      "location": "Nevada, MO",
+      "sources": [
+        "https://www.nplmo.org/",
+        "https://www.nplmo.org/librarycard",
+        "https://www.nplmo.org/renew-reserve",
+        "https://www.nplmo.org/services",
+        "https://www.nplmo.org/online-resources",
+        "https://www.nplmo.org/ebooks-info",
+        "https://www.nplmo.org/community-room",
+        "https://www.nplmo.org/copy-of-use-a-library-computer-or-fre"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

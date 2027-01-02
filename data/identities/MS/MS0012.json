@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.glpls.org/",
-    "https://www.glpls.org/faqs/",
-    "https://www.glpls.org/policies/",
-    "https://www.glpls.org/services-category/Exam-Proctoring/1",
-    "https://www.glpls.org/services-detail/Digital-Services/51",
-    "https://www.glpls.org/services-detail/Library-Computers/53",
-    "https://www.glpls.org/services-detail/Meeting-Rooms-Available/47",
-    "https://www.glpls.org/services-detail/Printing-Services/50"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.glpls.org/faqs/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Greenwood-Leflore Public Library",
+      "location": "Greenwood, MS",
+      "sources": [
+        "https://www.glpls.org/",
+        "https://www.glpls.org/faqs/",
+        "https://www.glpls.org/policies/",
+        "https://www.glpls.org/services-detail/Digital-Services/51",
+        "https://www.glpls.org/services-detail/Library-Computers/53",
+        "https://www.glpls.org/services-detail/Printing-Services/50",
+        "https://www.glpls.org/services-detail/Meeting-Rooms-Available/47",
+        "https://www.glpls.org/services-category/Exam-Proctoring/1"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

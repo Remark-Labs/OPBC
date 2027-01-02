@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.caldwellcountylibrary.com/",
-    "https://www.caldwellcountylibrary.com/about-us",
-    "https://www.caldwellcountylibrary.com/educational-links",
-    "https://www.caldwellcountylibrary.com/resources",
-    "https://www.caldwellcountylibrary.com/virtual-library"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.caldwellcountylibrary.com/about-us",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "CALDWELL COUNTY LIBRARY",
+      "location": "Kingston, Missouri",
+      "sources": [
+        "https://www.caldwellcountylibrary.com/",
+        "https://www.caldwellcountylibrary.com/virtual-library",
+        "https://www.caldwellcountylibrary.com/resources",
+        "https://www.caldwellcountylibrary.com/educational-links",
+        "https://www.caldwellcountylibrary.com/about-us"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

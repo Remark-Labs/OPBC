@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.emrl.lib.ms.us/",
-    "https://www.emrl.lib.ms.us/ebooks",
-    "https://www.emrl.lib.ms.us/resources",
-    "https://www.emrl.lib.ms.us/using-the-library/borrowing-information",
-    "https://www.emrl.lib.ms.us/using-the-library/library-cards",
-    "https://www.emrl.lib.ms.us/using-the-library/library-databases",
-    "https://www.emrl.lib.ms.us/using-the-library/library-policies",
-    "https://www.emrl.lib.ms.us/using-the-library/technical-services"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.emrl.lib.ms.us/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "East Mississippi Regional Library",
+      "location": "Quitman, MS",
+      "sources": [
+        "https://www.emrl.lib.ms.us/using-the-library/library-cards",
+        "https://www.emrl.lib.ms.us/using-the-library/borrowing-information",
+        "https://www.emrl.lib.ms.us/using-the-library/technical-services",
+        "https://www.emrl.lib.ms.us/using-the-library/library-databases",
+        "https://www.emrl.lib.ms.us/ebooks",
+        "https://www.emrl.lib.ms.us/resources",
+        "https://www.emrl.lib.ms.us/using-the-library/library-policies",
+        "https://www.emrl.lib.ms.us/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
