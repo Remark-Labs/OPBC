@@ -1,0 +1,634 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Online registration gives immediate temporary Libby access. Visit within 60 days with ID and proof of local address to keep the account active.",
+      "quote": "Don't have a Library Account? You can sign up for a library card online! When you sign up you will receive a temporary number that will allow you to access Libby the library's digital and audiobook service immediately! To keep your account active, you must come to the library within 60 days of registering online. Please remember to bring your ID. Proof of local address required.",
+      "url": "https://www.amandcl.org/get-a-library-card",
+      "date_read": "2027-01-02"
+    }
+  },
+  "perks": [
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Read e-books and listen to audiobooks across four listed library systems with an MVLS card. Temporary numbers work immediately.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Libby by Overdrive​. Meet Libby! A fresh and easy way to borrow and read from your Library. Access ebooks, audiobooks, and digital magazines from the Library on your device! All you need is a Library card! With an MVLS Library Card you can access content from the Mohawk Valley Library System, Southern Adirondack Library System, Mid-Hudson Library System, and Upper Hudson Library system.",
+      "url": "https://www.amandcl.org/digital-library",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "You can sign up for a library card online! When you sign up you will receive a temporary number that will allow you to access Libby the library's digital and audiobook service immediately! To keep your account active, you must come to the library within 60 days of registering online. Please remember to bring your ID. Proof of local address required.",
+          "url": "https://www.amandcl.org/get-a-library-card",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby magazines",
+      "details": "Borrow digital magazines with a library card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Libby by Overdrive​. Meet Libby! A fresh and easy way to borrow and read from your Library. Access ebooks, audiobooks, and digital magazines from the Library on your device! All you need is a Library card! With an MVLS Library Card you can access content from the Mohawk Valley Library System, Southern Adirondack Library System, Mid-Hudson Library System, and Upper Hudson Library system.",
+      "url": "https://www.amandcl.org/digital-library",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Libby hold suspension",
+      "details": "Keep moving up the waiting list during a hold suspension.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "6) Place & Manage Hold To manage holds, tap Shelf, then tap Holds. Tap Manage Hold. Suspended holds will make progress on the waiting list, but the title will not become available for you to borrow until the suspension period is over.",
+      "url": "https://www.amandcl.org/digital-library",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free loans",
+      "details": "Borrow most materials without overdue fines.",
+      "limits": "Books 28 days, new books and audiobooks 14 days, magazines and DVDs seven days. Ten DVDs at a time. Kits and equipment incur late fees. Lost or damaged items incur replacement costs.",
+      "restrictions": "unknown",
+      "quote": "We are a fine-free library with the exception of equipment and kits. Patrons are responsible for all materials on their card and replacement costs will be charged for lost or damaged materials. Books may be kept for 28 days. New Books may be kept for 14 days. Magazines may be kept for 7 days. Audio Books may be kept for 14 days. DVDs (limit of 10 at a time) may be kept for 7 days. Kits may be kept for 28 days. An overdue fee of $.20/day is applied to items returned late. Equipment may be kept for 7 days. An overdue fee of $1.00/day is applied to items returned late.",
+      "url": "https://www.amandcl.org/frequently-asked-questions",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "details": "Renew materials in person, by phone or online.",
+      "limits": "unknown",
+      "restrictions": "Excludes new items and those with a waiting list.",
+      "quote": "How do I renew items I have out? All materials may be renewed with the exception of New Items and items with a waiting list. Renewals may be made in person, by telephone (have your library card number ready) or from your home computer by accessing your record through the library catalog.",
+      "url": "https://www.amandcl.org/frequently-asked-questions",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Request items in person or through the online catalog.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Can I get an item from another Library sent to Canajoharie? Inter-library loan requests may be placed in person at the library, or from home through our online catalog.",
+      "url": "https://www.amandcl.org/frequently-asked-questions",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Cross-system returns",
+      "details": "Return items to Mohawk Valley and Southern Adirondack libraries.",
+      "limits": "unknown",
+      "restrictions": "Return things in person at Canajoharie, never in the book drop.",
+      "quote": "Do I have to return my items to the Canajoharie Library? No! You can return items* to any library within the Mohawk Valley Library System and the Southern Adirondack Library System. *Library of Things items must be checked out/ returned in person to the Arkell Museum and Canajoharie Library. (Please do not leave LOT items in the book drop!)",
+      "url": "https://www.amandcl.org/frequently-asked-questions",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Portable DVD player",
+      "details": "Take home with a green sticker. Portable DVD player.",
+      "limits": "Two things at a time and one hold. One week with up to three renewals if nobody is waiting. Overdue fee $1 per day or partial day up to $5. Possible $5 cleaning fee.",
+      "restrictions": "18 or older. Sign the agreement. Valid MVLS or SALS card with current address and no fines over $5. In-person checkout and return at Canajoharie.",
+      "quote": "The library of things is a collection of “things” you can try for yourself! From puzzles to a telescope, they are here for you to use and borrow! If you see some “thing” you want to use or borrow: Come check it out in person! Can Leave Library Collection Any “thing” with a Green sticker next to its barcode you can take home with you to borrow!",
+      "url": "https://www.amandcl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "portable DVD player Included in this kit: Includes the portable DVD player Headphones Remote control 6-ft AC power adapter 6-ft car charger 5-ft AV cable Car headrest mount pouch User manual",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• Objects lent out by the Library through its Library of Things program (“Things”), may only be checked out from the Front Desk. Borrowers MUST return items to the Canajoharie Library. • A valid library card from an MVLS or SALS library with current address and no outstanding fines above $5.00 is required to borrow a Thing. • Borrowers must be 18 years old or older. • Borrowers must read, understand, and sign this Agreement at the Service Desk before borrowing any materials from the Library of Things. • This agreement shall apply to initial Thing borrowing and all subsequent borrowings Time Limits and Availability A Thing may be borrowed for 1 week intervals, and may be renewed up to 3 times unless another borrower is waiting. Patrons may borrow 2 Things at a time and put 1 item at a time on hold. Fines and Liability • The overdue fine is $ 1 per day or portion thereof to a maximum of $5. • The borrower is solely responsible for the Thing and will be billed for reasonable repair or replacement costs associated with damage or loss of Things and/or peripherals due to neglect or abuse.",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• If item is not returned clean, borrowers may be charged a reasonable cleaning fee ($5).",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "*Library of Things items must be checked out/ returned in person to the Arkell Museum and Canajoharie Library. (Please do not leave LOT items in the book drop!)",
+          "url": "https://www.amandcl.org/frequently-asked-questions",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "park_passes",
+      "name": "Empire Pass",
+      "details": "Take home with a green sticker. Empire Pass.",
+      "limits": "Two things at a time and one hold. One week with up to three renewals if nobody is waiting. Overdue fee $1 per day or partial day up to $5. Possible $5 cleaning fee.",
+      "restrictions": "18 or older. Sign the agreement. Valid MVLS or SALS card with current address and no fines over $5. In-person checkout and return at Canajoharie.",
+      "quote": "The library of things is a collection of “things” you can try for yourself! From puzzles to a telescope, they are here for you to use and borrow! If you see some “thing” you want to use or borrow: Come check it out in person! Can Leave Library Collection Any “thing” with a Green sticker next to its barcode you can take home with you to borrow!",
+      "url": "https://www.amandcl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "NYS Empire pass The Empire Pass is accepted at most New York State Parks and New York State Department of Environmental Conservation (DEC) facilities. For a listing of NY State Park facilities, see the Empire Pass Guideline for Use. For DEC facilities, visit their day-use website.",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• Objects lent out by the Library through its Library of Things program (“Things”), may only be checked out from the Front Desk. Borrowers MUST return items to the Canajoharie Library. • A valid library card from an MVLS or SALS library with current address and no outstanding fines above $5.00 is required to borrow a Thing. • Borrowers must be 18 years old or older. • Borrowers must read, understand, and sign this Agreement at the Service Desk before borrowing any materials from the Library of Things. • This agreement shall apply to initial Thing borrowing and all subsequent borrowings Time Limits and Availability A Thing may be borrowed for 1 week intervals, and may be renewed up to 3 times unless another borrower is waiting. Patrons may borrow 2 Things at a time and put 1 item at a time on hold. Fines and Liability • The overdue fine is $ 1 per day or portion thereof to a maximum of $5. • The borrower is solely responsible for the Thing and will be billed for reasonable repair or replacement costs associated with damage or loss of Things and/or peripherals due to neglect or abuse.",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• If item is not returned clean, borrowers may be charged a reasonable cleaning fee ($5).",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "*Library of Things items must be checked out/ returned in person to the Arkell Museum and Canajoharie Library. (Please do not leave LOT items in the book drop!)",
+          "url": "https://www.amandcl.org/frequently-asked-questions",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Canning kit",
+      "details": "Take home with a green sticker. Canning kit.",
+      "limits": "Two things at a time and one hold. One week with up to three renewals if nobody is waiting. Overdue fee $1 per day or partial day up to $5. Possible $5 cleaning fee.",
+      "restrictions": "18 or older. Sign the agreement. Valid MVLS or SALS card with current address and no fines over $5. In-person checkout and return at Canajoharie.",
+      "quote": "The library of things is a collection of “things” you can try for yourself! From puzzles to a telescope, they are here for you to use and borrow! If you see some “thing” you want to use or borrow: Come check it out in person! Can Leave Library Collection Any “thing” with a Green sticker next to its barcode you can take home with you to borrow!",
+      "url": "https://www.amandcl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Canning kit Included in this Kit: A copy of The All-new Ball book of Canning and Preserving A Funnel Bubble Popper Measuring Stick Lid Remover Wrench Magnetic Lid Lifter Jar Lifter Tongs This Kit is easy to clean and dishwasher safe!",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• Objects lent out by the Library through its Library of Things program (“Things”), may only be checked out from the Front Desk. Borrowers MUST return items to the Canajoharie Library. • A valid library card from an MVLS or SALS library with current address and no outstanding fines above $5.00 is required to borrow a Thing. • Borrowers must be 18 years old or older. • Borrowers must read, understand, and sign this Agreement at the Service Desk before borrowing any materials from the Library of Things. • This agreement shall apply to initial Thing borrowing and all subsequent borrowings Time Limits and Availability A Thing may be borrowed for 1 week intervals, and may be renewed up to 3 times unless another borrower is waiting. Patrons may borrow 2 Things at a time and put 1 item at a time on hold. Fines and Liability • The overdue fine is $ 1 per day or portion thereof to a maximum of $5. • The borrower is solely responsible for the Thing and will be billed for reasonable repair or replacement costs associated with damage or loss of Things and/or peripherals due to neglect or abuse.",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• If item is not returned clean, borrowers may be charged a reasonable cleaning fee ($5).",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "*Library of Things items must be checked out/ returned in person to the Arkell Museum and Canajoharie Library. (Please do not leave LOT items in the book drop!)",
+          "url": "https://www.amandcl.org/frequently-asked-questions",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Hanford Mills Pass",
+      "details": "Take home with a green sticker. Hanford Mills Pass.",
+      "limits": "Two things at a time and one hold. One week with up to three renewals if nobody is waiting. Overdue fee $1 per day or partial day up to $5. Possible $5 cleaning fee.",
+      "restrictions": "18 or older. Sign the agreement. Valid MVLS or SALS card with current address and no fines over $5. In-person checkout and return at Canajoharie.",
+      "quote": "The library of things is a collection of “things” you can try for yourself! From puzzles to a telescope, they are here for you to use and borrow! If you see some “thing” you want to use or borrow: Come check it out in person! Can Leave Library Collection Any “thing” with a Green sticker next to its barcode you can take home with you to borrow!",
+      "url": "https://www.amandcl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Hanford Mills Pass Experience a story of innovation, ingenuity and entrepreneurship at a historic working mill site. Sheltered in a valley in the northwestern Catskills of New York, Hanford Mills Museum offers insights into the past and lessons about the relationships between people, the things they make, and the places they live.",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• Objects lent out by the Library through its Library of Things program (“Things”), may only be checked out from the Front Desk. Borrowers MUST return items to the Canajoharie Library. • A valid library card from an MVLS or SALS library with current address and no outstanding fines above $5.00 is required to borrow a Thing. • Borrowers must be 18 years old or older. • Borrowers must read, understand, and sign this Agreement at the Service Desk before borrowing any materials from the Library of Things. • This agreement shall apply to initial Thing borrowing and all subsequent borrowings Time Limits and Availability A Thing may be borrowed for 1 week intervals, and may be renewed up to 3 times unless another borrower is waiting. Patrons may borrow 2 Things at a time and put 1 item at a time on hold. Fines and Liability • The overdue fine is $ 1 per day or portion thereof to a maximum of $5. • The borrower is solely responsible for the Thing and will be billed for reasonable repair or replacement costs associated with damage or loss of Things and/or peripherals due to neglect or abuse.",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• If item is not returned clean, borrowers may be charged a reasonable cleaning fee ($5).",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "*Library of Things items must be checked out/ returned in person to the Arkell Museum and Canajoharie Library. (Please do not leave LOT items in the book drop!)",
+          "url": "https://www.amandcl.org/frequently-asked-questions",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Telescope",
+      "details": "Take home with a green sticker. Telescope.",
+      "limits": "Two things at a time and one hold. One week with up to three renewals if nobody is waiting. Overdue fee $1 per day or partial day up to $5. Possible $5 cleaning fee.",
+      "restrictions": "18 or older. Sign the agreement. Valid MVLS or SALS card with current address and no fines over $5. In-person checkout and return at Canajoharie.",
+      "quote": "The library of things is a collection of “things” you can try for yourself! From puzzles to a telescope, they are here for you to use and borrow! If you see some “thing” you want to use or borrow: Come check it out in person! Can Leave Library Collection Any “thing” with a Green sticker next to its barcode you can take home with you to borrow!",
+      "url": "https://www.amandcl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Telescope Included in this Kit: Refractor Telescope F400X70 A copy of 50 Things to See with a Small Telescope by John A Read Eye piece: 1.25\" H6mm, h12.5MM & H20 mm 1.25\" Moon Filter 1.5X Erecting Eye Piece 3X Barlow Lens Table-top Aluminum Tripod",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• Objects lent out by the Library through its Library of Things program (“Things”), may only be checked out from the Front Desk. Borrowers MUST return items to the Canajoharie Library. • A valid library card from an MVLS or SALS library with current address and no outstanding fines above $5.00 is required to borrow a Thing. • Borrowers must be 18 years old or older. • Borrowers must read, understand, and sign this Agreement at the Service Desk before borrowing any materials from the Library of Things. • This agreement shall apply to initial Thing borrowing and all subsequent borrowings Time Limits and Availability A Thing may be borrowed for 1 week intervals, and may be renewed up to 3 times unless another borrower is waiting. Patrons may borrow 2 Things at a time and put 1 item at a time on hold. Fines and Liability • The overdue fine is $ 1 per day or portion thereof to a maximum of $5. • The borrower is solely responsible for the Thing and will be billed for reasonable repair or replacement costs associated with damage or loss of Things and/or peripherals due to neglect or abuse.",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• If item is not returned clean, borrowers may be charged a reasonable cleaning fee ($5).",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "*Library of Things items must be checked out/ returned in person to the Arkell Museum and Canajoharie Library. (Please do not leave LOT items in the book drop!)",
+          "url": "https://www.amandcl.org/frequently-asked-questions",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Board games",
+      "details": "Take home with a green sticker. Board games.",
+      "limits": "Two things at a time and one hold. One week with up to three renewals if nobody is waiting. Overdue fee $1 per day or partial day up to $5. Possible $5 cleaning fee.",
+      "restrictions": "18 or older. Sign the agreement. Valid MVLS or SALS card with current address and no fines over $5. In-person checkout and return at Canajoharie.",
+      "quote": "The library of things is a collection of “things” you can try for yourself! From puzzles to a telescope, they are here for you to use and borrow! If you see some “thing” you want to use or borrow: Come check it out in person! Can Leave Library Collection Any “thing” with a Green sticker next to its barcode you can take home with you to borrow!",
+      "url": "https://www.amandcl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Board Games Available Games: Big Brain Academy Catan Connect Four Mind's I Junior Ed. Uno Deluxe Wordle Fact or Crap CSI: The Board Game Star Wars Trivia Game Monopoly Scattergories HedBanz Balderdash Trouble Hues and Cues The LOGO Board Game I Know New York Monopoly Bid Card Game Taboo Deck of Cards",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• Objects lent out by the Library through its Library of Things program (“Things”), may only be checked out from the Front Desk. Borrowers MUST return items to the Canajoharie Library. • A valid library card from an MVLS or SALS library with current address and no outstanding fines above $5.00 is required to borrow a Thing. • Borrowers must be 18 years old or older. • Borrowers must read, understand, and sign this Agreement at the Service Desk before borrowing any materials from the Library of Things. • This agreement shall apply to initial Thing borrowing and all subsequent borrowings Time Limits and Availability A Thing may be borrowed for 1 week intervals, and may be renewed up to 3 times unless another borrower is waiting. Patrons may borrow 2 Things at a time and put 1 item at a time on hold. Fines and Liability • The overdue fine is $ 1 per day or portion thereof to a maximum of $5. • The borrower is solely responsible for the Thing and will be billed for reasonable repair or replacement costs associated with damage or loss of Things and/or peripherals due to neglect or abuse.",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• If item is not returned clean, borrowers may be charged a reasonable cleaning fee ($5).",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "*Library of Things items must be checked out/ returned in person to the Arkell Museum and Canajoharie Library. (Please do not leave LOT items in the book drop!)",
+          "url": "https://www.amandcl.org/frequently-asked-questions",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Puzzles",
+      "details": "Take home with a green sticker. Puzzles.",
+      "limits": "Two things at a time and one hold. One week with up to three renewals if nobody is waiting. Overdue fee $1 per day or partial day up to $5. Possible $5 cleaning fee.",
+      "restrictions": "18 or older. Sign the agreement. Valid MVLS or SALS card with current address and no fines over $5. In-person checkout and return at Canajoharie.",
+      "quote": "The library of things is a collection of “things” you can try for yourself! From puzzles to a telescope, they are here for you to use and borrow! If you see some “thing” you want to use or borrow: Come check it out in person! Can Leave Library Collection Any “thing” with a Green sticker next to its barcode you can take home with you to borrow!",
+      "url": "https://www.amandcl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Puzzles The Redecorators Botanical Zodiac Kodak Premium Puzzles Pit Bull Puzzle Cats Beachcombers Sunflower Blooms Collecting Nature Round Puzzle International Women's Day Round Puzzle Haunted House What's on TV? Country Doctor Available Puzzles: Black Cat Puzzle Birds and Flowers Puzzle Tea Party Puzzle Space Floor Puzzle ABC Train Floor Puzzle 123 Train Floor Puzzle Art of the Table Home Country Horse Lovers Paradise Home Country Pleasant Day on the Farm",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• Objects lent out by the Library through its Library of Things program (“Things”), may only be checked out from the Front Desk. Borrowers MUST return items to the Canajoharie Library. • A valid library card from an MVLS or SALS library with current address and no outstanding fines above $5.00 is required to borrow a Thing. • Borrowers must be 18 years old or older. • Borrowers must read, understand, and sign this Agreement at the Service Desk before borrowing any materials from the Library of Things. • This agreement shall apply to initial Thing borrowing and all subsequent borrowings Time Limits and Availability A Thing may be borrowed for 1 week intervals, and may be renewed up to 3 times unless another borrower is waiting. Patrons may borrow 2 Things at a time and put 1 item at a time on hold. Fines and Liability • The overdue fine is $ 1 per day or portion thereof to a maximum of $5. • The borrower is solely responsible for the Thing and will be billed for reasonable repair or replacement costs associated with damage or loss of Things and/or peripherals due to neglect or abuse.",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• If item is not returned clean, borrowers may be charged a reasonable cleaning fee ($5).",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "*Library of Things items must be checked out/ returned in person to the Arkell Museum and Canajoharie Library. (Please do not leave LOT items in the book drop!)",
+          "url": "https://www.amandcl.org/frequently-asked-questions",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Portable CD player",
+      "details": "Take home with a green sticker. Portable CD player.",
+      "limits": "Two things at a time and one hold. One week with up to three renewals if nobody is waiting. Overdue fee $1 per day or partial day up to $5. Possible $5 cleaning fee.",
+      "restrictions": "18 or older. Sign the agreement. Valid MVLS or SALS card with current address and no fines over $5. In-person checkout and return at Canajoharie.",
+      "quote": "The library of things is a collection of “things” you can try for yourself! From puzzles to a telescope, they are here for you to use and borrow! If you see some “thing” you want to use or borrow: Come check it out in person! Can Leave Library Collection Any “thing” with a Green sticker next to its barcode you can take home with you to borrow!",
+      "url": "https://www.amandcl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Portable CD Player The portable CD player can be used with our auxiliary cable or speakers to listen to audiobooks and music CDs in the car and at your house!",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• Objects lent out by the Library through its Library of Things program (“Things”), may only be checked out from the Front Desk. Borrowers MUST return items to the Canajoharie Library. • A valid library card from an MVLS or SALS library with current address and no outstanding fines above $5.00 is required to borrow a Thing. • Borrowers must be 18 years old or older. • Borrowers must read, understand, and sign this Agreement at the Service Desk before borrowing any materials from the Library of Things. • This agreement shall apply to initial Thing borrowing and all subsequent borrowings Time Limits and Availability A Thing may be borrowed for 1 week intervals, and may be renewed up to 3 times unless another borrower is waiting. Patrons may borrow 2 Things at a time and put 1 item at a time on hold. Fines and Liability • The overdue fine is $ 1 per day or portion thereof to a maximum of $5. • The borrower is solely responsible for the Thing and will be billed for reasonable repair or replacement costs associated with damage or loss of Things and/or peripherals due to neglect or abuse.",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• If item is not returned clean, borrowers may be charged a reasonable cleaning fee ($5).",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "*Library of Things items must be checked out/ returned in person to the Arkell Museum and Canajoharie Library. (Please do not leave LOT items in the book drop!)",
+          "url": "https://www.amandcl.org/frequently-asked-questions",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Health self-management kits",
+      "details": "Take home with a green sticker. Health self-management kits.",
+      "limits": "Two things at a time and one hold. One week with up to three renewals if nobody is waiting. Overdue fee $1 per day or partial day up to $5. Possible $5 cleaning fee.",
+      "restrictions": "18 or older. Sign the agreement. Valid MVLS or SALS card with current address and no fines over $5. In-person checkout and return at Canajoharie.",
+      "quote": "The library of things is a collection of “things” you can try for yourself! From puzzles to a telescope, they are here for you to use and borrow! If you see some “thing” you want to use or borrow: Come check it out in person! Can Leave Library Collection Any “thing” with a Green sticker next to its barcode you can take home with you to borrow!",
+      "url": "https://www.amandcl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Health Self-Management Kits ​Learn how to better care for yourself or a loved one. Available Kits: Chronic Disease Self-Management Kit Chronic Pain Self-Management Kit Diabetes Self-Management Kit Thriving and Surviving with ​Cancer Self Management Kit These kits are made possible by the Bassett Living Well Program.",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• Objects lent out by the Library through its Library of Things program (“Things”), may only be checked out from the Front Desk. Borrowers MUST return items to the Canajoharie Library. • A valid library card from an MVLS or SALS library with current address and no outstanding fines above $5.00 is required to borrow a Thing. • Borrowers must be 18 years old or older. • Borrowers must read, understand, and sign this Agreement at the Service Desk before borrowing any materials from the Library of Things. • This agreement shall apply to initial Thing borrowing and all subsequent borrowings Time Limits and Availability A Thing may be borrowed for 1 week intervals, and may be renewed up to 3 times unless another borrower is waiting. Patrons may borrow 2 Things at a time and put 1 item at a time on hold. Fines and Liability • The overdue fine is $ 1 per day or portion thereof to a maximum of $5. • The borrower is solely responsible for the Thing and will be billed for reasonable repair or replacement costs associated with damage or loss of Things and/or peripherals due to neglect or abuse.",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• If item is not returned clean, borrowers may be charged a reasonable cleaning fee ($5).",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "*Library of Things items must be checked out/ returned in person to the Arkell Museum and Canajoharie Library. (Please do not leave LOT items in the book drop!)",
+          "url": "https://www.amandcl.org/frequently-asked-questions",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Giant chess",
+      "details": "Use at the library only. Giant chess.",
+      "limits": "Two things at a time and one hold.",
+      "restrictions": "18 or older. Sign the agreement. Valid MVLS or SALS card with current address and no fines over $5. In-person checkout and return at Canajoharie.",
+      "quote": "Stay at the Library Collection Any “thing” with a red sticker next to its barcode is a thing that must stay at the library while it is being borrowed!",
+      "url": "https://www.amandcl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "MegaChess Giant Chess Set Game Included in this kit: 32 large plastic chess pieces Matching chess mat Storage Bags",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• Objects lent out by the Library through its Library of Things program (“Things”), may only be checked out from the Front Desk. Borrowers MUST return items to the Canajoharie Library. • A valid library card from an MVLS or SALS library with current address and no outstanding fines above $5.00 is required to borrow a Thing. • Borrowers must be 18 years old or older. • Borrowers must read, understand, and sign this Agreement at the Service Desk before borrowing any materials from the Library of Things. • This agreement shall apply to initial Thing borrowing and all subsequent borrowings Time Limits and Availability A Thing may be borrowed for 1 week intervals, and may be renewed up to 3 times unless another borrower is waiting. Patrons may borrow 2 Things at a time and put 1 item at a time on hold. Fines and Liability • The overdue fine is $ 1 per day or portion thereof to a maximum of $5. • The borrower is solely responsible for the Thing and will be billed for reasonable repair or replacement costs associated with damage or loss of Things and/or peripherals due to neglect or abuse.",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• If item is not returned clean, borrowers may be charged a reasonable cleaning fee ($5).",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "*Library of Things items must be checked out/ returned in person to the Arkell Museum and Canajoharie Library. (Please do not leave LOT items in the book drop!)",
+          "url": "https://www.amandcl.org/frequently-asked-questions",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Cornhole",
+      "details": "Use at the library only. Cornhole.",
+      "limits": "Two things at a time and one hold.",
+      "restrictions": "18 or older. Sign the agreement. Valid MVLS or SALS card with current address and no fines over $5. In-person checkout and return at Canajoharie.",
+      "quote": "Stay at the Library Collection Any “thing” with a red sticker next to its barcode is a thing that must stay at the library while it is being borrowed!",
+      "url": "https://www.amandcl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "GoSports 4 ft x 2 ft Regulation Size Wooden Cornhole Boards Set Included in this kit: Wooden Cornhole Boards Set Carrying Case Cornhole Bags (4 Black/ 4 White)",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• Objects lent out by the Library through its Library of Things program (“Things”), may only be checked out from the Front Desk. Borrowers MUST return items to the Canajoharie Library. • A valid library card from an MVLS or SALS library with current address and no outstanding fines above $5.00 is required to borrow a Thing. • Borrowers must be 18 years old or older. • Borrowers must read, understand, and sign this Agreement at the Service Desk before borrowing any materials from the Library of Things. • This agreement shall apply to initial Thing borrowing and all subsequent borrowings Time Limits and Availability A Thing may be borrowed for 1 week intervals, and may be renewed up to 3 times unless another borrower is waiting. Patrons may borrow 2 Things at a time and put 1 item at a time on hold. Fines and Liability • The overdue fine is $ 1 per day or portion thereof to a maximum of $5. • The borrower is solely responsible for the Thing and will be billed for reasonable repair or replacement costs associated with damage or loss of Things and/or peripherals due to neglect or abuse.",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• If item is not returned clean, borrowers may be charged a reasonable cleaning fee ($5).",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "*Library of Things items must be checked out/ returned in person to the Arkell Museum and Canajoharie Library. (Please do not leave LOT items in the book drop!)",
+          "url": "https://www.amandcl.org/frequently-asked-questions",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Arkell Museum pass",
+      "details": "Use at the library only. Arkell Museum pass.",
+      "limits": "Two things at a time and one hold.",
+      "restrictions": "18 or older. Sign the agreement. Valid MVLS or SALS card with current address and no fines over $5. In-person checkout and return at Canajoharie.",
+      "quote": "Stay at the Library Collection Any “thing” with a red sticker next to its barcode is a thing that must stay at the library while it is being borrowed!",
+      "url": "https://www.amandcl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Arkell Museum pass The Arkell Museum at Canajoharie has reopened in a new building, with exhibitions on American art and Mohawk Valley history. Visitors to the museum will discover paintings by American artists such as Winslow Homer, Childe Hassam, Robert Henri, Maurice Prendergast, and Georgia O'Keeffe on display in the galleries. Examples of Beech-Nut advertising are also featured in new exhibitions, and we have scheduled a variety of exciting programs and events that are open to the public.",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• Objects lent out by the Library through its Library of Things program (“Things”), may only be checked out from the Front Desk. Borrowers MUST return items to the Canajoharie Library. • A valid library card from an MVLS or SALS library with current address and no outstanding fines above $5.00 is required to borrow a Thing. • Borrowers must be 18 years old or older. • Borrowers must read, understand, and sign this Agreement at the Service Desk before borrowing any materials from the Library of Things. • This agreement shall apply to initial Thing borrowing and all subsequent borrowings Time Limits and Availability A Thing may be borrowed for 1 week intervals, and may be renewed up to 3 times unless another borrower is waiting. Patrons may borrow 2 Things at a time and put 1 item at a time on hold. Fines and Liability • The overdue fine is $ 1 per day or portion thereof to a maximum of $5. • The borrower is solely responsible for the Thing and will be billed for reasonable repair or replacement costs associated with damage or loss of Things and/or peripherals due to neglect or abuse.",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• If item is not returned clean, borrowers may be charged a reasonable cleaning fee ($5).",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "*Library of Things items must be checked out/ returned in person to the Arkell Museum and Canajoharie Library. (Please do not leave LOT items in the book drop!)",
+          "url": "https://www.amandcl.org/frequently-asked-questions",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Giant checkers",
+      "details": "Use at the library only. Giant checkers.",
+      "limits": "Two things at a time and one hold.",
+      "restrictions": "18 or older. Sign the agreement. Valid MVLS or SALS card with current address and no fines over $5. In-person checkout and return at Canajoharie.",
+      "quote": "Stay at the Library Collection Any “thing” with a red sticker next to its barcode is a thing that must stay at the library while it is being borrowed!",
+      "url": "https://www.amandcl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Matty's Toy Stop Deluxe Giant Checkers Included in this kit: 24 - 6\" heavy duty foam discs 4 foot by 4 foot play mat Heavy duty storage bag",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• Objects lent out by the Library through its Library of Things program (“Things”), may only be checked out from the Front Desk. Borrowers MUST return items to the Canajoharie Library. • A valid library card from an MVLS or SALS library with current address and no outstanding fines above $5.00 is required to borrow a Thing. • Borrowers must be 18 years old or older. • Borrowers must read, understand, and sign this Agreement at the Service Desk before borrowing any materials from the Library of Things. • This agreement shall apply to initial Thing borrowing and all subsequent borrowings Time Limits and Availability A Thing may be borrowed for 1 week intervals, and may be renewed up to 3 times unless another borrower is waiting. Patrons may borrow 2 Things at a time and put 1 item at a time on hold. Fines and Liability • The overdue fine is $ 1 per day or portion thereof to a maximum of $5. • The borrower is solely responsible for the Thing and will be billed for reasonable repair or replacement costs associated with damage or loss of Things and/or peripherals due to neglect or abuse.",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• If item is not returned clean, borrowers may be charged a reasonable cleaning fee ($5).",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "*Library of Things items must be checked out/ returned in person to the Arkell Museum and Canajoharie Library. (Please do not leave LOT items in the book drop!)",
+          "url": "https://www.amandcl.org/frequently-asked-questions",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Giant tumble tower",
+      "details": "Use at the library only. Giant tumble tower.",
+      "limits": "Two things at a time and one hold.",
+      "restrictions": "18 or older. Sign the agreement. Valid MVLS or SALS card with current address and no fines over $5. In-person checkout and return at Canajoharie.",
+      "quote": "Stay at the Library Collection Any “thing” with a red sticker next to its barcode is a thing that must stay at the library while it is being borrowed!",
+      "url": "https://www.amandcl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Megwoz Giant Tumble Tower Included in this kit: 60 pieces Tumble Blocks 1 scoreboard One high-quality handy zippered bag",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• Objects lent out by the Library through its Library of Things program (“Things”), may only be checked out from the Front Desk. Borrowers MUST return items to the Canajoharie Library. • A valid library card from an MVLS or SALS library with current address and no outstanding fines above $5.00 is required to borrow a Thing. • Borrowers must be 18 years old or older. • Borrowers must read, understand, and sign this Agreement at the Service Desk before borrowing any materials from the Library of Things. • This agreement shall apply to initial Thing borrowing and all subsequent borrowings Time Limits and Availability A Thing may be borrowed for 1 week intervals, and may be renewed up to 3 times unless another borrower is waiting. Patrons may borrow 2 Things at a time and put 1 item at a time on hold. Fines and Liability • The overdue fine is $ 1 per day or portion thereof to a maximum of $5. • The borrower is solely responsible for the Thing and will be billed for reasonable repair or replacement costs associated with damage or loss of Things and/or peripherals due to neglect or abuse.",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• If item is not returned clean, borrowers may be charged a reasonable cleaning fee ($5).",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "*Library of Things items must be checked out/ returned in person to the Arkell Museum and Canajoharie Library. (Please do not leave LOT items in the book drop!)",
+          "url": "https://www.amandcl.org/frequently-asked-questions",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Giant Monopoly",
+      "details": "Use at the library only. Giant Monopoly.",
+      "limits": "Two things at a time and one hold.",
+      "restrictions": "18 or older. Sign the agreement. Valid MVLS or SALS card with current address and no fines over $5. In-person checkout and return at Canajoharie.",
+      "quote": "Stay at the Library Collection Any “thing” with a red sticker next to its barcode is a thing that must stay at the library while it is being borrowed!",
+      "url": "https://www.amandcl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Spin Master Games Monopoly Giant Edition Included in this kit: 1 Giant Gameboard 4 Giant Tokens 1 Giant Die 15 Chance Cards 32 Property Cards 4 Million Money Meter Cards 4 Million Money Meter Dials 4 Counter Clips (2 parts) Game Instructions",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• Objects lent out by the Library through its Library of Things program (“Things”), may only be checked out from the Front Desk. Borrowers MUST return items to the Canajoharie Library. • A valid library card from an MVLS or SALS library with current address and no outstanding fines above $5.00 is required to borrow a Thing. • Borrowers must be 18 years old or older. • Borrowers must read, understand, and sign this Agreement at the Service Desk before borrowing any materials from the Library of Things. • This agreement shall apply to initial Thing borrowing and all subsequent borrowings Time Limits and Availability A Thing may be borrowed for 1 week intervals, and may be renewed up to 3 times unless another borrower is waiting. Patrons may borrow 2 Things at a time and put 1 item at a time on hold. Fines and Liability • The overdue fine is $ 1 per day or portion thereof to a maximum of $5. • The borrower is solely responsible for the Thing and will be billed for reasonable repair or replacement costs associated with damage or loss of Things and/or peripherals due to neglect or abuse.",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• If item is not returned clean, borrowers may be charged a reasonable cleaning fee ($5).",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "*Library of Things items must be checked out/ returned in person to the Arkell Museum and Canajoharie Library. (Please do not leave LOT items in the book drop!)",
+          "url": "https://www.amandcl.org/frequently-asked-questions",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Page magnifier",
+      "details": "Use at the library only. Page magnifier.",
+      "limits": "Two things at a time and one hold.",
+      "restrictions": "18 or older. Sign the agreement. Valid MVLS or SALS card with current address and no fines over $5. In-person checkout and return at Canajoharie.",
+      "quote": "Stay at the Library Collection Any “thing” with a red sticker next to its barcode is a thing that must stay at the library while it is being borrowed!",
+      "url": "https://www.amandcl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Page Magnifier A lightweight and flexible lens to provide clear, distortion-free magnification for books, newspapers, and maps. Its thin design slides easily between pages and can be carried anywhere, making reading more comfortable and less straining on the eyes.",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• Objects lent out by the Library through its Library of Things program (“Things”), may only be checked out from the Front Desk. Borrowers MUST return items to the Canajoharie Library. • A valid library card from an MVLS or SALS library with current address and no outstanding fines above $5.00 is required to borrow a Thing. • Borrowers must be 18 years old or older. • Borrowers must read, understand, and sign this Agreement at the Service Desk before borrowing any materials from the Library of Things. • This agreement shall apply to initial Thing borrowing and all subsequent borrowings Time Limits and Availability A Thing may be borrowed for 1 week intervals, and may be renewed up to 3 times unless another borrower is waiting. Patrons may borrow 2 Things at a time and put 1 item at a time on hold. Fines and Liability • The overdue fine is $ 1 per day or portion thereof to a maximum of $5. • The borrower is solely responsible for the Thing and will be billed for reasonable repair or replacement costs associated with damage or loss of Things and/or peripherals due to neglect or abuse.",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "• If item is not returned clean, borrowers may be charged a reasonable cleaning fee ($5).",
+          "url": "https://www.amandcl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "*Library of Things items must be checked out/ returned in person to the Arkell Museum and Canajoharie Library. (Please do not leave LOT items in the book drop!)",
+          "url": "https://www.amandcl.org/frequently-asked-questions",
+          "date_read": "2027-01-02"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.amandcl.org/",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.amandcl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-02.txt.gz"
+    },
+    {
+      "url": "https://www.amandcl.org/get-a-library-card",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-03.txt.gz"
+    },
+    {
+      "url": "https://www.amandcl.org/digital-library",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-04.txt.gz"
+    },
+    {
+      "url": "https://www.amandcl.org/frequently-asked-questions",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-05.txt.gz"
+    }
+  ]
+}

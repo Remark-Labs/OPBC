@@ -6101,6 +6101,38 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NY0299. Camden Public Library matches the Camden Library Association survey street 57 Second Street and ZIP 13316 on the local page linked by MidYork. Saved its public name as an alias. The FAQ explicitly says no fax.
 - NY0300. The pass overview names Ft. Rickey but provides no loan duration or specific admission terms for it. The other six pass descriptions state one week. Onondaga terms vary by location.
 
+## 2027-01-02 · Worker 1 · Twentieth collection batch
+
+- NY0301. Kirkland welcomes nonresidents for cards but limits hotspots to local patrons living in Clinton. Applied the pass rules to all eleven named destinations. Kept individual fees and ID conditions specific to each pass.
+- NY0302. The e-book page confirms catalog ordering. No vendor inferred from icon links. The programs link is a separate calendar. Used the local home page for the recurring preschool program.
+- NY0303. New Hartford excludes OPBCResearch at the root.
+- NY0304 pending. The robots request for New York Mills redirected to an HTML home page at https://www.newyorkmillslibrary.org. Stopped without additional requests.
+- NY0305. The copier rates combine decimal fractions and the word cents. Left prices unknown and preserved the original wording. AARP pricing is for a specific recurring course, not for library membership.
+- NY0306. C W Clark’s local text names Comics Plus three times. Counted it once. Omitted the generic description of statewide NOVELny availability.
+- NY0307. The library and directory use 116 State Street, whereas the survey has 116 Upper State Street. The full roster name and city/state match. The telescope question alone gives no loan conditions. The Library Card link goes to a comics platform.
+- NY0308. The About Us page contains both Didymus Thomas Memorial Library and the exact roster name in the weather closure notice. Preserved both with the address. The Resources menu points outside the library and was not used.
+- NY0309. Jervis Public Library uses the exact survey address and ZIP. Registered that public name. Medical items have their own agreement. Hotspot borrowing and reservations have a 14-day wait after card issue, update or renewal.
+- NY0310. The FAQ and footer explicitly identify VVS Corner Library as Sherrill-Kenwood Free Library. A temporary online number cannot borrow. Did not equate that number with the separate temporary-account checkout category. The fine-free policy excludes passes and things.
+- NY0311. Utica lists separate lost-pass fees and venue restrictions. Retained each fee alongside the general lending rules. Did not extend the limited-services card policy to unconfirmed residency groups.
+- NY0312. The resources page lists 2024 links and promotional materials. No current access sentence found. The children’s page contains patron testimonials and past event photos. Did not infer services from these.
+- NY0313 through NY0315. Waterville, Western Town and Dunham independently exclude OPBCResearch at the root.
+- NY0316 pending. Eight pages did not show the full roster name. Woodgate Library lists 11051 Woodgate Drive rather than the survey’s 11051 Woodgate Road. No alias registered.
+- NY0318. Gloversville excludes GPTBot at the root.
+- NY0319. The state link to www.johnstown.com/city/library.html led to a domain-for-sale notice. Discarded the unrelated page and counted it toward the eight-page limit. The HFM BOCES directory gives the survey address and johnstownpubliclibrary.info. The MVLS directory itself excluded access and was not read.
+- NY0319. The dedicated print and copy page states 20 free pages but Books & More says 49. Left limits unknown on both services and retained both sources. Gloversville cardholders are directed to use their existing cards.
+- NY0320. Northville’s site listed by HFM BOCES excludes GPTBot. No content requested.
+- NY0321 pending. Amsterdam Free Library returned HTML or a challenge at https://www.amsterdamlibrary.com/robots.txt. No further requests.
+- NY0322. The old Canajoharie Library site announced a move. Counted its home and hours pages toward the reading limit and reserved one further slot for a possible interrupted request. Kept those discovery pages locally. The current site identifies Arkell Museum and Canajoharie Library at the exact survey street and ZIP. Applied the collection-specific borrowing policy to green-sticker items. Red-sticker items stay on site.
+- NY0323 pending. The HFM BOCES address https://frothinghamlibrary.org/ yielded only the title. The state-listed https://fonlib.blogspot.com/ returned 404. No local city and state proof.
+- NY0324 pending. Fort Hunter Free Library names the greater Amsterdam school district. None of six local pages, including the contact page, confirmed Amsterdam with the state. Did not infer location from the district.
+- NY0325. Used Fort Plain’s own Educate Station statement. Online registration gives immediate digital access but the library desk verifies ID and address for full access. The music lessons page says January is full.
+- NY0326. The Margaret Reaney site linked by HFM BOCES excludes GPTBot at the root.
+- NY0327. Counted duplicate subject-index entries once. Kept on-site Ancestry and ProQuest restrictions, separate-card rules for added Libby catalogs and different Value Line access options. The museum catalog points off site. Used the local family-program statement only.
+- NY0328. The Community Library excludes GPTBot.
+- NY0329. The FAQ states there is no charge for a card. Voluntary support from nonresidents does not establish a fee. Two local collection processes overlapped while finishing the policies and borrowing FAQ pages. Both applied the 10-second delay individually, but spacing between these last two requests cannot be confirmed. The FAQ replaced the local policy cache entry. Restored the FAQ to its recorded URL and retained only the URL and read date for the policy page, with no findings attributed to it. Added a shared request lock before any further reads.
+- NY0330. Schoharie spells out Association where the survey abbreviates it. Verified 103 Knower Avenue and 12157 on the home page. No bulk printing. The linked card application was not opened.
+- NY0331. Used the undated About the Library description of services on the state-listed blog. Excluded old meeting announcements and board minutes. No specific digital provider inferred.
+
 ### Worker 3 · Third identity review, after PR #264
 
 - CO0017. The municipal page names Cañon City Public Library and gives its location as Canon City, CO. Kept each spelling as published.
