@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.lplibrary.org/",
-    "https://www.lplibrary.org/accessibility/",
-    "https://www.lplibrary.org/adults/",
-    "https://www.lplibrary.org/downloads/",
-    "https://www.lplibrary.org/kids/",
-    "https://www.lplibrary.org/meeting-room-policy/",
-    "https://www.lplibrary.org/research/",
-    "https://www.lplibrary.org/services/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.lplibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "La Grange Park Public Library",
+      "location": "La Grange Park, IL",
+      "sources": [
+        "https://www.lplibrary.org/",
+        "https://www.lplibrary.org/services/",
+        "https://www.lplibrary.org/downloads/",
+        "https://www.lplibrary.org/research/",
+        "https://www.lplibrary.org/accessibility/",
+        "https://www.lplibrary.org/meeting-room-policy/",
+        "https://www.lplibrary.org/adults/",
+        "https://www.lplibrary.org/kids/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

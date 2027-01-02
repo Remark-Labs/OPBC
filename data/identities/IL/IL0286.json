@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.lemontlibrary.org/",
-    "https://www.lemontlibrary.org/3d-printing",
-    "https://www.lemontlibrary.org/library-databases",
-    "https://www.lemontlibrary.org/libraryofthings",
-    "https://www.lemontlibrary.org/museums",
-    "https://www.lemontlibrary.org/other-services-0",
-    "https://www.lemontlibrary.org/printing-copying-scanning-faxing",
-    "https://www.lemontlibrary.org/services/get-library-card"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.lemontlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "LEMONT PUBLIC LIBRARY DISTRICT",
+      "location": "Lemont, IL",
+      "sources": [
+        "https://www.lemontlibrary.org/",
+        "https://www.lemontlibrary.org/services/get-library-card",
+        "https://www.lemontlibrary.org/libraryofthings",
+        "https://www.lemontlibrary.org/museums",
+        "https://www.lemontlibrary.org/library-databases",
+        "https://www.lemontlibrary.org/other-services-0",
+        "https://www.lemontlibrary.org/printing-copying-scanning-faxing",
+        "https://www.lemontlibrary.org/3d-printing"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

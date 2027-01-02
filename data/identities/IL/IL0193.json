@@ -1,13 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.franklingrovelibrary.org/",
-    "https://www.franklingrovelibrary.org/about",
-    "https://www.franklingrovelibrary.org/copy-of-about-us",
-    "https://www.franklingrovelibrary.org/general-6",
-    "https://www.franklingrovelibrary.org/services-3",
-    "https://www.franklingrovelibrary.org/services-3-1",
-    "https://www.franklingrovelibrary.org/services-7"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.franklingrovelibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Franklin Grove Public Library",
+      "location": "Franklin Grove, IL",
+      "sources": [
+        "https://www.franklingrovelibrary.org/",
+        "https://www.franklingrovelibrary.org/services-3",
+        "https://www.franklingrovelibrary.org/services-7",
+        "https://www.franklingrovelibrary.org/services-3-1",
+        "https://www.franklingrovelibrary.org/general-6",
+        "https://www.franklingrovelibrary.org/about",
+        "https://www.franklingrovelibrary.org/copy-of-about-us"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

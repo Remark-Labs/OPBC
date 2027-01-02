@@ -86,6 +86,60 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Replace six withdrawn locations with library contact details
+
+Reviewed the 12 unresolved systems with prior location withdrawals. Re-read
+eight previously visited public pages, preserving the contact blocks omitted
+by earlier extraction. Six now have independent same-site matches to the
+roster name, city and state and the survey street address and ZIP.
+
+- ID0105 uses the library contact at 201 Fourth Avenue East. Exclude art tour locations.
+- IN0029 uses 564 State Street. IN0215 uses 536 Fifth Street in Columbus.
+- MA0002 uses Acton Memorial at 486 Main St. The same page also lists West Acton.
+- MA0128 uses 99 Main Street on the homepage. The FAQ remains withdrawn.
+- MA0136 uses 250 Chestnut Street from the library homepage.
+
+The six original errors stay in the log. All 221 perks and all card fields
+are unchanged. Zero confirmed wrong-library assignments, removals or
+re-citations in this review. GA0038’s about page lacks a location. MA0117
+has a valid address but the vendor uses a different name. Those two reviews
+remain open along with FL0025, AL0106, ID0009 and ID0092.
+
+## 2027-01-02 · Minnesota exchange, 18 further member checks
+
+Checked 18 systems with unique matching member rows. Re-read 15 local
+sites. Winona, Elmore and Spring Grove prohibit access and received no
+requests. Lake City’s pages did not establish the city and state together.
+Brownsdale’s public name differs and the street direction follows the
+street type on the page. Leave these five unresolved.
+
+Verified 13 systems with 179 perks. Saint Peter spells out St. and Gaylord
+omits Public. Both match the survey address and ZIP. West Concord’s official
+city page names the public library and explicitly confirms SELCO membership.
+Use its municipal contact for jurisdiction only. Do not infer a branch
+address. These records now cite the named member and digital exchange
+terms. Drop the visiting restriction from Rochester’s January 1 reference.
+
+Zero confirmed wrong-library assignments, zero perks removed and 13 re-cited.
+Fourteen of 53 other-system Rochester cases remain. These 13 verified systems
+still have 21 generic OverDrive primary quotes due for benefit review.
+The progress count includes the 13 additional location withdrawals in #309.
+
+## 2027-01-02 · Equivalent survey addresses
+
+Checked the original survey address fields for AL0129, CA0196, CO0050,
+CO0078, CO0087, FL8002 and NJ0025. Workers reported ordinal, compass,
+Highway and Drive variants, an adjoining PO box and a highway note. Accept
+these forms only when the full street matches and the city, state and
+survey ZIP follow. Preserve hyphenated house numbers. A PO box or a nearby
+highway alone proves nothing. Keep the exact survey values in the alias
+registry and archive the original site wording.
+
+Tested the seven address pairs and two additional controls. A different
+number, street type, route, direction or ZIP fails. This change does not
+assign any of the seven records automatically. Zero wrong-library
+assignments identified here, zero perks removed and zero re-cited.
+
 ## 2027-01-02 · Allow withdrawal of incorrect location evidence
 
 The first audit manifest omitted records considered verified at that time.
@@ -4993,6 +5047,40 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, source review IL0347–IL0421
+
+- Verified Kitchell Memorial Library and Pecatonica. The [Nippersink homepage](https://nippersinklibrary.org/) and [North Suburban homepage](https://www.northsuburbanlibrary.org/) match the survey streets and ZIPs under shorter names. Used the Loves Park branch for North Suburban.
+- IL0352. Excluded an artist’s birthplace and the Morton Community Foundation donation address. IL0383. The library is at 603 South Division but the village footer gives 406 South Division. Did not combine those lines.
+- IL0358, IL0359 and IL0363 use Mt. in place of Mount or lack a complete city match. Kept Brehm offline after the prior rate limit. IL0367 prints Jeffery where the survey spells Jeffrey. IL0376 adds East to Main Street. IL0393 omits the street type. Left these differences unresolved.
+- IL0412. The two contact links lead to separate pages, neither with a confirmed library location. IL0347, IL0349, IL0361, IL0362, IL0364, IL0368, IL0379, IL0388, IL0394, IL0397, IL0411 and IL0413 lack a complete match within the eight pages already read.
+
+## Worker 2, 2027-01-02, source review IL0309–IL0346
+
+- Confirmed Malta using the full name and footer address on its homepage, Marquette Heights and Millstadt. The [Maple Park homepage](https://sites.google.com/site/mapleparklibrary/) omits District but matches the survey street and ZIP, with a PO box between street and city.
+- IL0343. Linked the exact Filger Public Library entry on the [Alliance list](https://alliance.overdrive.com/support/card) to the existing Minonk proof. Kept the local benefit review open.
+- IL0312 returned no readable text. IL0316 reverses the order of District and Public Library and lacks a ZIP. IL0320 omits South from the survey street. IL0324 lacks a local match on the homepage, contact and history pages. IL0346 uses “Momence Il” in a mailing instruction. Kept all five unresolved.
+- IL0311, IL0313, IL0317, IL0326, IL0328, IL0329, IL0333 and IL0334 retain existing partner or access reviews. IL0309, IL0314, IL0319, IL0327, IL0331, IL0335 and IL0345 lack a complete match within eight pages.
+
+## Worker 2, 2027-01-02, source review IL0275–IL0307
+
+- Verified Lansing, Lemont and Lexington. The [Lovington homepage](https://www.lovingtonpld.us/) confirms the district and street address. Ignored place names in book titles on the About page.
+- IL0275 and IL0294. The [La Harpe contact page](https://www.laharpelibrary.com/contact-us--hours.html) spaces the name differently and includes a mailing box. [Loda Township Library](https://lodatownshiplibrary.com/) uses a short name. Both give the survey street and ZIP.
+- IL0279 adds North to the survey street. IL0288 adds St to “1126 NORTH MAIN”. IL0305 prints “McLeansboro, Il.” on its homepage and “MC Leansboro, Il.” on the contact page. Left all three unresolved without changing source text. IL0304 lacks a ZIP beside the street.
+- IL0284, IL0287, IL0295, IL0299, IL0301 and IL0306 retain existing partner and access reviews. IL0276, IL0277, IL0278, IL0283, IL0290, IL0293, IL0300, IL0302 and IL0307 lack a complete local match within eight pages.
+
+## Worker 2, 2027-01-02, source review IL0237–IL0274 and two address rechecks
+
+- CA0196 and FL8002. Rechecked the survey against the [Rancho Mirage FAQ](https://www.ranchomiragelibrary.org/explore/faqs.php) and [Apalachicola homepage](https://www.apalachicolalibrary.com/). Kept “71-100 HWY111” and “80 12th Street (on Hwy 98)” verbatim. The registry retains the full survey streets and ZIP codes. Neither site changes street type, number or direction.
+- IL0241 and IL0263. The Highland and Justice homepages give the service location and spell out the full library name in the body. IL0274 uses a shorter public name at the exact survey address.
+- IL0238. SHARE abbreviates Township as Twp. Kept this and the other 12 partner-only cases open without sufficient local evidence. IL0242, IL0245, IL0251, IL0252, IL0257, IL0259, IL0261, IL0265 and IL0273 lack a confirmed name and location together within the eight pages already read.
+
+## Worker 2, 2027-01-02, source review IL0190–IL0234
+
+- Verified Franklin Grove, Gillespie, Greenfield and Hartford. The [Gillespie contact page](https://www.gillespiepubliclibrary.org/contact.html) supplies the library address. Excluded a separate research question about a manufacturer. Greenfield’s homepage and SHARE agree on 515 Chestnut Street. Linked the unique [Digital Library of Illinois member entry](https://dlil.overdrive.com/support/card) to the local page and kept the separate review open.
+- IL0200 and IL0220. Excluded a senior center address and a place name in the title of a historical map collection.
+- IL0190, IL0194, IL0199, IL0210, IL0213, IL0216, IL0217, IL0221, IL0223 and IL0231. Kept partner reviews and access restrictions. The SHARE listings use a branch name for Six Mile and abbreviate Township for Greenup.
+- IL0191, IL0195, IL0196, IL0202, IL0203, IL0211, IL0212, IL0219 and IL0234 lack a full match on each source host within eight pages.
+
 ## Worker 2, 2027-01-02, source review IL0154–IL0189
 
 - Verified seven systems. The archived First Judicial Circuit entry identifies Rick Warren Memorial Public Library District in Elkville. The [Alliance member list](https://alliance.overdrive.com/support/card) names Morrison and Mary Wiley Library, unique in Illinois. Linked this entry to the existing Elmwood proof. Forrest’s shorter public name matches the survey street and ZIP.
@@ -5321,3 +5409,8 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NJ0131, NJ0133, NJ0152, NJ0155 and NJ0161. Registered public name variants only after verifying the street address and ZIP against the original survey and saving both with the library name.
 - NJ0136. The municipal building address on the library page does not match the survey library street. Left the identity pending.
 - NJ0162. The library publishes 08350, while the survey gives 08530. The full name, city, state and 6 Lilly Street agree. Preserved the published ZIP in the snapshot. No name alias was used.
+
+### Shard 3 · Street address recheck · 2027-01-02
+
+- Compared the original survey and saved public pages after PR #310. CO0050 uses Hwy for Highway, CO0078 uses 1st for First and NJ0025 uses DR for Drive. The house numbers, street types, directions and ZIP codes agree.
+- CO0087 prints the complete street before a PO box. Kept both in the snapshot and the full survey street in the registry. CO9025 prints 200 Hwy 72 N for 200 HIGHWAY 72 NORTH. Preserved the north direction.

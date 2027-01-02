@@ -6,24 +6,24 @@ The coordinator uses `--write` to refresh this report and the README together.
 
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
-| 1. Final library statuses | 3,596 | 5,653 | Missing files: 5,547. Provisional outages: 106. |
-| 2. Site coverage | 1,856 | 7,393 | 5,547 missing and 1,846 access or identity reviews open. Outstanding retry days: 111. |
-| 3. Perk evidence | 67,487 perks checked | 5,547 systems and 52 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
-| 4. Card fields | 3,702 systems | 5,547 systems | 5,816 quoted answers, 5,816 checked against archived text. 1,696 records have all six answers unknown. |
+| 1. Final library statuses | 3,618 | 5,631 | Missing files: 5,525. Provisional outages: 106. |
+| 2. Site coverage | 1,917 | 7,332 | 5,525 missing and 1,807 access or identity reviews open. Outstanding retry days: 111. |
+| 3. Perk evidence | 67,691 perks checked | 5,525 systems and 52 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
+| 4. Card fields | 3,724 systems | 5,525 systems | 5,829 quoted answers, 5,829 checked against archived text. 1,712 records have all six answers unknown. |
 | 5. State and DC records | 38 | 13 | Files: 38. Topics reviewed: 152/204. Supported benefits: 1376. |
 | 6. Accuracy audits | 0 precision, 0 recall | 100 precision, 30 recall | Awaiting a complete sampling frame and independent reviews. |
 | 7. README | 2 fields | 2 fields | Counts and as-of date computed. Both measured figures pending. |
 
 ## Source identity audit
 
-Checked 3,702 records. 1,896 have identity evidence for all content sources,
+Checked 3,724 records. 1,960 have identity evidence for all content sources,
 257 document an access or discovery attempt without content, and
-1,549 still need source verification. These flagged records contain 26,779 perks.
-Across library and host pairs, 2,399 have matching evidence and 2,066 remain unresolved.
+1,507 still need source verification. These flagged records contain 26,148 perks.
+Across library and host pairs, 2,491 have matching evidence and 1,998 remain unresolved.
 
-Confirmed wrong-library records: 0. Incorrect location proofs withdrawn: 5 systems.
-Systems with out-of-scope citations corrected: 26. Perks removed for identity errors: 0.
-Perks re-cited for identity errors: 27. See the [correction log](../data/identity-corrections.json).
+Confirmed wrong-library records: 0. Incorrect location proofs withdrawn: 18 systems.
+Systems with out-of-scope citations corrected: 39. Perks removed for identity errors: 0.
+Perks re-cited for identity errors: 40. See the [correction log](../data/identity-corrections.json).
 The number of additional errors among unresolved records is unknown. No accuracy sample has been drawn.
 See [the per-library files](../data/identities) for exact URLs and [the rules](SCHEMA.md#source-identity) for proof requirements.
 Records with unresolved sources are excluded from local reads. Their archived claims remain under review.
@@ -33,14 +33,14 @@ Records with unresolved sources are excluded from local reads. Their archived cl
 | Shard | Assigned | Files | Read | Missing files | Identity pending |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 1 | 1,548 | 375 | 272 | 1,173 | 84 |
-| 2 | 1,536 | 799 | 322 | 737 | 356 |
-| 3 | 1,536 | 658 | 354 | 878 | 269 |
-| 4 | 1,549 | 469 | 160 | 1,080 | 267 |
-| 5 | 1,537 | 690 | 380 | 847 | 223 |
-| 6 | 1,543 | 711 | 325 | 832 | 350 |
-| **All** | 9,249 | 3,702 | 1,813 | 5,547 | 1,549 |
+| 2 | 1,536 | 799 | 342 | 737 | 334 |
+| 3 | 1,536 | 658 | 359 | 878 | 264 |
+| 4 | 1,549 | 469 | 173 | 1,080 | 254 |
+| 5 | 1,537 | 690 | 380 | 847 | 222 |
+| 6 | 1,543 | 733 | 348 | 810 | 349 |
+| **All** | 9,249 | 3,724 | 1,874 | 5,525 | 1,507 |
 
-`blocked_by_robots` 185 · `done` 3,357 · `no_website` 45 · `nothing_found` 82 · `site_unreachable` 33
+`blocked_by_robots` 185 · `done` 3,374 · `no_website` 45 · `nothing_found` 87 · `site_unreachable` 33
 
 ## Evidence checks
 

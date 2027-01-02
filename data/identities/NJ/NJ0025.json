@@ -1,12 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://franklinlakeslibrary.org/",
-    "https://franklinlakeslibrary.org/copy-print-scan",
-    "https://franklinlakeslibrary.org/databases",
-    "https://franklinlakeslibrary.org/lots",
-    "https://franklinlakeslibrary.org/policies",
-    "https://franklinlakeslibrary.org/room-bookings"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://franklinlakeslibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Franklin Lakes Public Library",
+      "location": "FRANKLIN LAKES, NJ",
+      "sources": [
+        "https://franklinlakeslibrary.org/lots",
+        "https://franklinlakeslibrary.org/databases",
+        "https://franklinlakeslibrary.org/room-bookings",
+        "https://franklinlakeslibrary.org/copy-print-scan",
+        "https://franklinlakeslibrary.org/policies",
+        "https://franklinlakeslibrary.org/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

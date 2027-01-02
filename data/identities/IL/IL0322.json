@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.mhlibrary.com/",
-    "https://www.mhlibrary.com/helpful-links",
-    "https://www.mhlibrary.com/library-policies",
-    "https://www.mhlibrary.com/little-free-library-program",
-    "https://www.mhlibrary.com/newspapers"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.mhlibrary.com/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Marquette Heights Public Library",
+      "location": "Marquette Heights, IL",
+      "sources": [
+        "https://www.mhlibrary.com/",
+        "https://www.mhlibrary.com/library-policies",
+        "https://www.mhlibrary.com/newspapers",
+        "https://www.mhlibrary.com/helpful-links",
+        "https://www.mhlibrary.com/little-free-library-program"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

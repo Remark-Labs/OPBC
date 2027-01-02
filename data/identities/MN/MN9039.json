@@ -1,13 +1,31 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.gaylordmnlibrary.org/",
-    "https://www.gaylordmnlibrary.org/faq",
-    "https://www.gaylordmnlibrary.org/internetcomputer-use",
-    "https://www.gaylordmnlibrary.org/library-card-privileges",
-    "https://www.gaylordmnlibrary.org/services",
-    "https://tds.overdrive.com/support/card",
-    "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/"
+  "proofs": [
+    {
+      "url": "https://www.gaylordmnlibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn9039-2027-01-02.txt.gz",
+      "role": "library",
+      "name": "Gaylord Library",
+      "location": "Gaylord, MN",
+      "sources": [
+        "https://www.gaylordmnlibrary.org/",
+        "https://www.gaylordmnlibrary.org/faq",
+        "https://www.gaylordmnlibrary.org/internetcomputer-use",
+        "https://www.gaylordmnlibrary.org/library-card-privileges",
+        "https://www.gaylordmnlibrary.org/services"
+      ]
+    },
+    {
+      "url": "https://tds.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn-tds-2027-01-02.txt.gz",
+      "role": "vendor",
+      "linked_to": "https://www.gaylordmnlibrary.org/",
+      "sources": [
+        "https://tds.overdrive.com/support/card"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

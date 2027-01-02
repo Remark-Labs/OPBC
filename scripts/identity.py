@@ -198,15 +198,27 @@ def check_alias(proof, lib, raw, aliases):
     # Accept common written variants of the same street type, never a
     # different street number or a switch from Street to Avenue.
     forms = {"street": "st", "avenue": "ave", "road": "rd", "boulevard": "blvd",
-             "north": "n", "south": "s", "east": "e", "west": "w"}
+             "drive": "dr", "highway": "hwy", "north": "n", "south": "s",
+             "east": "e", "west": "w", "northeast": "ne", "northwest": "nw",
+             "southeast": "se", "southwest": "sw", "first": "1st", "second": "2nd",
+             "third": "3rd", "fourth": "4th", "fifth": "5th", "sixth": "6th",
+             "seventh": "7th", "eighth": "8th", "ninth": "9th", "tenth": "10th"}
 
     def street(value):
-        return " ".join(forms.get(w, w) for w in words(value))
+        value = re.sub(r"\bhwy(?=\d)", "hwy ", value, flags=re.I)
+        # Preserve hyphenated house numbers as a single token.
+        value = plain(value.casefold().replace("&", " and ").replace("–", "-"))
+        tokens = re.findall(r"[a-z0-9]+(?:-\d+)*", value)
+        normalized = " ".join(forms.get(w, w) for w in tokens)
+        return re.sub(r"\b([ns]) ([ew])\b", r"\1\2", normalized)
 
     expected = street(alias["address"])
     actual = street(raw)
-    pattern = (r"(?<!\w)" + re.escape(expected) + r"(?: (?:suite|ste) [a-z0-9]+)? " +
-               re.escape(street(proof["location"])) + " " + re.escape(alias["zip"]) + r"(?!\d)")
+    # Only well-defined additions after the complete survey street are allowed.
+    extra = (r"(?: (?:suite|ste) [a-z0-9]+| (?:po|p o) box [a-z0-9]+"
+             r"| on hwy [0-9]+)? ")
+    pattern = (r"(?<![\w-])" + re.escape(expected) + extra +
+               re.escape(street(proof["location"])) + " " + re.escape(alias["zip"]) + r"(?:-\d{4})?(?![\w-])")
     require(re.search(pattern, actual) and proof["name"] in raw and proof["location"] in raw
             and abs(raw.index(proof["name"]) - raw.index(proof["location"])) < 650,
             "alternate library name needs the matching survey address and ZIP")

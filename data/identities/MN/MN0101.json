@@ -1,14 +1,32 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://tds.overdrive.com/support/card",
-    "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/",
-    "https://newulmmn.gov/371/Digital-Resources",
-    "https://newulmmn.gov/373/Services-Collections-Policies",
-    "https://newulmmn.gov/374/Library-Cards",
-    "https://newulmmn.gov/375/Loan-Periods-Overdue-Fines",
-    "https://newulmmn.gov/549/Request-a-3D-Print",
-    "https://newulmmn.gov/616/Tech-Help"
+  "proofs": [
+    {
+      "url": "https://newulmmn.gov/374/Library-Cards",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn0101-2027-01-02.txt.gz",
+      "role": "library",
+      "name": "New Ulm Public Library",
+      "location": "New Ulm, MN",
+      "sources": [
+        "https://newulmmn.gov/371/Digital-Resources",
+        "https://newulmmn.gov/373/Services-Collections-Policies",
+        "https://newulmmn.gov/374/Library-Cards",
+        "https://newulmmn.gov/375/Loan-Periods-Overdue-Fines",
+        "https://newulmmn.gov/549/Request-a-3D-Print",
+        "https://newulmmn.gov/616/Tech-Help"
+      ]
+    },
+    {
+      "url": "https://tds.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn-tds-2027-01-02.txt.gz",
+      "role": "vendor",
+      "linked_to": "https://newulmmn.gov/374/Library-Cards",
+      "sources": [
+        "https://tds.overdrive.com/support/card"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

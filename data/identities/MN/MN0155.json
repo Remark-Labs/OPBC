@@ -1,14 +1,33 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://lonsdale.lib.mn.us/",
-    "https://lonsdale.lib.mn.us/about-us/meeting-rooms/",
-    "https://lonsdale.lib.mn.us/computer-use-policy/",
-    "https://lonsdale.lib.mn.us/how-do-i-get-a-library-card/",
-    "https://lonsdale.lib.mn.us/special-collections/",
-    "https://lonsdale.lib.mn.us/tonieboxes-and-tonies/",
-    "https://selco.overdrive.com/support/card",
-    "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/"
+  "proofs": [
+    {
+      "url": "https://lonsdale.lib.mn.us/about-us/contact-us/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn0155contact-2027-01-02.txt.gz",
+      "role": "library",
+      "name": "Lonsdale Public Library",
+      "location": "Lonsdale, MN",
+      "sources": [
+        "https://lonsdale.lib.mn.us/",
+        "https://lonsdale.lib.mn.us/about-us/contact-us/",
+        "https://lonsdale.lib.mn.us/about-us/meeting-rooms/",
+        "https://lonsdale.lib.mn.us/computer-use-policy/",
+        "https://lonsdale.lib.mn.us/how-do-i-get-a-library-card/",
+        "https://lonsdale.lib.mn.us/special-collections/",
+        "https://lonsdale.lib.mn.us/tonieboxes-and-tonies/"
+      ]
+    },
+    {
+      "url": "https://selco.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn-selco-2027-01-02.txt.gz",
+      "role": "vendor",
+      "linked_to": "https://lonsdale.lib.mn.us/about-us/contact-us/",
+      "sources": [
+        "https://selco.overdrive.com/support/card"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

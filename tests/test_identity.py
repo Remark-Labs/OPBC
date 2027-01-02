@@ -176,6 +176,32 @@ class IdentityTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "name differs"):
             check_identity(self.lib, self.record, self.meta, self.folder, aliases=aliases)
 
+    def test_survey_address_variants(self):
+        from scripts.identity import check_alias
+        self.proof["name"] = "Springfield Central Library"
+        samples = [
+            ("15131 HIGHWAY 119", "15131 Hwy 119", "15131 Hwy 118"),
+            ("71-100 HIGHWAY 111", "71-100 HWY111", "100 HWY111"),
+            ("211 W. FIRST ST.", "211 W 1st Street", "211 E 1st Street"),
+            ("1455 PINION ST", "1455 Pinion St /PO Box 127", "PO Box 127"),
+            ("470 DEKORTE DRIVE", "470 Dekorte Dr", "470 Dekorte Road"),
+            ("100 9TH STREET N.W.", "100 Ninth Street NW", "100 Ninth Street NE"),
+            ("80 12TH STREET", "80 12th Street (on Hwy 98)", "80 12th Street Annex"),
+            ("100 MAIN ST", "100 Main St", "71-100 Main St"),
+            ("100 MAIN ST", "100 Main St", "100 Main St S"),
+        ]
+        for survey, good, bad in samples:
+            alias = dict(name=self.proof["name"], url=self.url, address=survey, zip="62701")
+            for street, zipcode in [(good, "62701-1234"), (bad, "62701"), (good, "62702")]:
+                with self.subTest(survey=survey, street=street, zipcode=zipcode):
+                    body = f"Springfield Central Library\n{street}\nSpringfield, IL {zipcode}"
+                    args = (self.proof, self.lib, body, {"IL0001": alias})
+                    if street == good and zipcode.startswith("62701"):
+                        check_alias(*args)
+                    else:
+                        with self.assertRaisesRegex(ValueError, "address and ZIP"):
+                            check_alias(*args)
+
     def test_cross_library_queries_on_shared_host(self):
         url = "https://libs.ne.gov/?LibID=IL0001"
         self.proof["url"] = self.record["pages_read"][0]["url"] = url

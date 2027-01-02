@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://pecatonicalibrary.org/",
-    "https://pecatonicalibrary.org/catalog/",
-    "https://pecatonicalibrary.org/history-room/",
-    "https://pecatonicalibrary.org/meeting-room-policy/",
-    "https://pecatonicalibrary.org/services/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://pecatonicalibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Pecatonica Public Library District",
+      "location": "Pecatonica, IL",
+      "sources": [
+        "https://pecatonicalibrary.org/",
+        "https://pecatonicalibrary.org/services/",
+        "https://pecatonicalibrary.org/catalog/",
+        "https://pecatonicalibrary.org/history-room/",
+        "https://pecatonicalibrary.org/meeting-room-policy/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
