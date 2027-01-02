@@ -1,7 +1,17 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://brawley.biblionix.com/catalog/"
+  "proofs": [
+    {
+      "role": "vendor",
+      "url": "https://brawley.biblionix.com/catalog/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Brawley Public Library",
+      "location": "Brawley, CA",
+      "sources": [
+        "https://brawley.biblionix.com/catalog/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

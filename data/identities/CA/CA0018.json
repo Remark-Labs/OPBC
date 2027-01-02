@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.calaverascounty.gov/library/",
-    "https://www.calaverascounty.gov/library/Library/Library-Cards",
-    "https://www.calaverascounty.gov/library/Literacy-Program",
-    "https://www.calaverascounty.gov/library/Requests/ZIP-Program",
-    "https://www.calaverascounty.gov/library/Resources"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.calaverascounty.gov/library/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Calaveras County Library",
+      "location": "San Andreas, CA",
+      "sources": [
+        "https://www.calaverascounty.gov/library/",
+        "https://www.calaverascounty.gov/library/Library/Library-Cards",
+        "https://www.calaverascounty.gov/library/Requests/ZIP-Program",
+        "https://www.calaverascounty.gov/library/Resources",
+        "https://www.calaverascounty.gov/library/Literacy-Program"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
