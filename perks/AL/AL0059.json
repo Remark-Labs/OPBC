@@ -1,0 +1,217 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Greater Shoals area patrons qualify for standard cards. Photo ID required and a parent or guardian must attend for under-18s.",
+      "quote": "Bring your photo ID to the Circulation desk and fill out a quick form. If you are under 18, a parent/guardian must be present. Patrons from the greater Shoals area are eligible for standard cards.",
+      "url": "https://www.flpl.org/how-do-i/",
+      "date_read": "2027-01-02"
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Online fine payment",
+      "details": "Pay by credit or debit card",
+      "limits": "unknown",
+      "restrictions": "Minimum $1",
+      "quote": "Click here to pay fines online. All you need is the library card number that has fines, and your credit or debit card information. (Please note: fines less than $1.00 cannot be paid online.)",
+      "url": "https://www.flpl.org/how-do-i/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Book loans",
+      "details": "Borrow with a library card",
+      "limits": "30 books per card. Five total items on first checkout.",
+      "restrictions": "unknown",
+      "quote": "Use your library card to check out materials at the Circulation desk on the first floor. Standard checkout limits are up to 30 books per card and up to 5 DVDs per household. The first time you use your card, you may check out up to 5 items total; the DVD checkout limit still applies. After you return your first set of checked-out items, the standard checkout limit applies.",
+      "url": "https://www.flpl.org/how-do-i/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "DVD loans",
+      "details": "Borrow DVDs",
+      "limits": "Five per household. Five total items on first checkout.",
+      "restrictions": "unknown",
+      "quote": "Standard checkout limits are up to 30 books per card and up to 5 DVDs per household. The first time you use your card, you may check out up to 5 items total; the DVD checkout limit still applies. After you return your first set of checked-out items, the standard checkout limit applies.",
+      "url": "https://www.flpl.org/how-do-i/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Book renewals",
+      "details": "Renew books online or by phone",
+      "limits": "One extra two-week period",
+      "restrictions": "Excludes DVDs",
+      "quote": "Books can be renewed one time, for an additional two weeks. To renew online, click here to log into your FLPL account on our catalog website. Once you're logged in, choose My Account in the menu, then Items Out. You can renew items from this page if they have renewals remaining. Some items, including DVDs, cannot be renewed. If the Renewals Left column shows 0/1 or 0/0, the item cannot be renewed. To renew items over the phone, call FLPL at 256-764-6564 and dial extension 117.",
+      "url": "https://www.flpl.org/how-do-i/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds",
+      "details": "Waitlist notifications for checked-out books",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "If you find a book in our catalog but it's checked out, you can join the waiting list for the book and be notified when it comes in.",
+      "url": "https://www.flpl.org/how-do-i/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "To place a hold request over the phone, call FLPL at 256-764-6564 and dial extension 117. If a book is currently in, you cannot place it on hold.",
+          "url": "https://www.flpl.org/how-do-i/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Borrow through another library for $5. Online requests require advance payment.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "ILLs: Inter-Library Loans (ILLs) are a way to borrow a book from another library through FLPL. ILLs are $5. You can fill out an ILL request form at the FLPL Reference desk, then pay for the item when you pick it up. Alternatively, you can submit an ILL request using our online ILL form. ILL requests submitted from the online form must be paid for at the time of the request, and the payment will be processed by PayPal. In the event FLPL is unable to fulfill an online ILL request, we will refund your payment. Visit our ILL page here.",
+      "url": "https://www.flpl.org/how-do-i/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Purchase requests",
+      "details": "Free requests for additions to the collection",
+      "limits": "unknown",
+      "restrictions": "Purchase not guaranteed",
+      "quote": "Patron requests: If you would like FLPL to add a book to our collection, you can submit a patron request. There is no charge to request a book this way, but there is also no guarantee the book will be added to the collection. You can fill out a request card at one of the library's service desks.",
+      "url": "https://www.flpl.org/how-do-i/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive",
+      "details": "Ebooks and digital audiobooks via Libby",
+      "limits": "unknown",
+      "restrictions": "Library card required",
+      "quote": "The library offers e-book and e-audiobook checkout through Overdrive. On your mobile device, download the Libby app through the App Store (for iOS) or the Google Play Store (for Android), or download the Overdrive app for Kindle. Follow the prompts to choose your library and enter your library card information. If you experience problems logging in please check your account and settle any fines or renew books that are overdue.",
+      "url": "https://www.flpl.org/how-do-i/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Guest passes",
+      "details": "Visitor computer or Wi-Fi access",
+      "limits": "One day",
+      "restrictions": "Photo ID required. Local residents excluded.",
+      "quote": "We have free Wifi at the library, accessible by logging in with your library card. There are public computers available for children (10 and under), teens (11–18), and adults (18 and over), as well as Local History & Genealogy workstations. Patrons must use their library cards to access the computers. Those from out of town may obtain a one-day guest pass for the computers or Wifi by showing photo ID at the desk. (Local residents, including those with valid library cards, are ineligible for guest passes.)",
+      "url": "https://www.flpl.org/how-do-i/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Free wireless internet on campus",
+      "limits": "unknown",
+      "restrictions": "Library card sign-in",
+      "quote": "FLPL also offers free wireless internet, which can be accessed from anywhere on the library campus when you sign in with your library card. The library's various tables and workstations are ideal for laptop use.",
+      "url": "https://www.flpl.org/how-do-i/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Computers for children, teens, adults and genealogy research",
+      "limits": "45 minutes for teens and one hour for adults, extendable without a waitlist",
+      "restrictions": "Library card or visitor pass",
+      "quote": "We have free Wifi at the library, accessible by logging in with your library card. There are public computers available for children (10 and under), teens (11–18), and adults (18 and over), as well as Local History & Genealogy workstations. Patrons must use their library cards to access the computers. Those from out of town may obtain a one-day guest pass for the computers or Wifi by showing photo ID at the desk. (Local residents, including those with valid library cards, are ineligible for guest passes.) The Youth Computers (age 10 and under) are located in the Youth Services area on the first floor. These computers are not ment for adults, and are designed for use for educational/development purposes. The Teen Computers (11–18) are located in the Young Adult area on the first floor. Teen computer session are limited to 45 minutes in length and can be extended if there is not a waitlist. The Reference Computers (age 18 and over) are located in the Reference Department on the second floor. Each session is limited to 1 hour but can be extended if there is not a waitlist from other patrons.",
+      "url": "https://www.flpl.org/how-do-i/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Local history index",
+      "details": "Search historical records",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "FLPL has an extensive collection of historical records. Search our index or contact our department.",
+      "url": "https://www.flpl.org/local-history/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "details": "Family tree research",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Access more information to build your family tree with Ancestry Library Edition.",
+      "url": "https://www.flpl.org/local-history/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting rooms",
+      "details": "Three public rooms with teleconferencing capabilities",
+      "limits": "unknown",
+      "restrictions": "Submit a reservation application",
+      "quote": "There are three meeting rooms available for public use within the library. If you wish to reserve one of the meeting rooms, please click here to fill out an online request, or print and return a completed application (PDF) to the library. This year the FLPL, through a LSTA grant from the Institute of Museum and Library Services, has completed an upgrade to the audio and video technology in the Conference and Board rooms. All meeting rooms now have the capability to host teleconferencing meetings. Special thank you to IMLS for their support of our Library.",
+      "url": "https://www.flpl.org/services/meeting-rooms.php",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study rooms",
+      "details": "Two rooms available for advance reservation through Reference",
+      "limits": "Two-hour blocks",
+      "restrictions": "unknown",
+      "quote": "FLPL has two small study rooms located on the second floor in the Reference department. These rooms are available in two hour blocks, and sign up sheets are available at the Reference desk. The rooms may also be reserved ahead of time by contacting the Reference department staff. They are perfect for drowning out distraction to study or focus on a task.",
+      "url": "https://www.flpl.org/services/study-rooms.php",
+      "date_read": "2027-01-02"
+    }
+  ],
+  "pages_read": [
+    {
+      "snapshot": null,
+      "url": "https://www.flpl.org/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": "2027-01-02-02.txt.gz",
+      "url": "https://www.flpl.org/how-do-i/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": null,
+      "url": "https://www.flpl.org/services/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": null,
+      "url": "https://www.flpl.org/collaboratory/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": "2027-01-02-05.txt.gz",
+      "url": "https://www.flpl.org/local-history/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": "2027-01-02-06.txt.gz",
+      "url": "https://www.flpl.org/services/meeting-rooms.php",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": "2027-01-02-07.txt.gz",
+      "url": "https://www.flpl.org/services/study-rooms.php",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": null,
+      "url": "https://www.flpl.org/services/front-desk.php",
+      "date_read": "2027-01-02"
+    }
+  ]
+}
