@@ -1,12 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.lclibrary.org/131/Get-a-Library-Card",
-    "https://www.lclibrary.org/236/Download-eBooks-Audiobooks-Movies",
-    "https://www.lclibrary.org/384/Library-of-Things",
-    "https://www.lclibrary.org/457/Remote-Printing",
-    "https://www.lclibrary.org/512/Interlibrary-Loan",
-    "https://www.lclibrary.org/9/Services"
+  "proofs": [
+    {
+      "url": "https://www.lclibrary.org/131/Get-a-Library-Card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mta-mt39a-office-2027-01-02.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://www.lclibrary.org/131/Get-a-Library-Card",
+        "https://www.lclibrary.org/9/Services",
+        "https://www.lclibrary.org/236/Download-eBooks-Audiobooks-Movies",
+        "https://www.lclibrary.org/384/Library-of-Things",
+        "https://www.lclibrary.org/512/Interlibrary-Loan",
+        "https://www.lclibrary.org/457/Remote-Printing"
+      ],
+      "name": "Lewis & Clark Library",
+      "location": "Helena, MT"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

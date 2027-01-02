@@ -1,9 +1,31 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://prestonhotspringslibrary.org/",
-    "https://prestonhotspringslibrary.org/archives",
-    "https://prestonhotspringslibrary.org/services"
+  "proofs": [
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1229",
+      "date_read": "2027-01-02",
+      "snapshot": "id-aspen-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1229"
+      ],
+      "name": "Preston Hot Springs Town-County Library",
+      "location": "Hot Springs, MT 59845-0850",
+      "website": "https://prestonhotspringslibrary.org/"
+    },
+    {
+      "url": "https://prestonhotspringslibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-mt40b-office-2027-01-01.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://prestonhotspringslibrary.org/services",
+        "https://prestonhotspringslibrary.org/",
+        "https://prestonhotspringslibrary.org/archives"
+      ],
+      "name": "Preston Hot Springs Town-County Library",
+      "listed_by": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1229"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

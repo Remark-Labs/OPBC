@@ -127,6 +127,29 @@ and location both match. A county system proof on its government page
 must also name the local library and give the listed host. Keep a local
 access review whenever the state profile is the only identity anchor.
 
+For a county library page with sibling URLs, register a `department_menu`
+in [partners.json](../data/partners.json) under the exact state-listed
+URL. Include the `system` ID, county role `parent`, state, menu heading
+and a `links` map of reviewed URLs to their visible labels. The local
+proof must carry the full library name and matching survey phone. In the
+excerpt keep the menu heading at the start of its own block and put each
+link target immediately before its label. Separate blocks with blank
+lines. Only the named department can use these links. See
+[Sidney-Richland](../data/identities/MT/MT0064.json).
+
+Montana directory comparisons allow three narrow variations.
+
+- If a 20-character survey town loses its final “s”, keep the full
+  spelling in the state profile and local contact evidence. Require
+  the exact system name, same full location, ZIP and phone locally.
+- For a recorded www redirect with a mixed-case postal abbreviation,
+  the local line must include the name, street, town, state, ZIP and
+  survey phone. A final cardinal direction in the survey address may
+  precede the street name on that line.
+- Keep a trailing encoded space in the state listing. A municipal
+  `.gov` page without that one space needs the matching street and
+  phone on the page and can cover only its own URL.
+
 A member list can establish participation alongside a separate local proof.
 See [Centerville](../data/identities/SD/SD0006.json). Check the program and
 the jurisdiction before registering its exact page in

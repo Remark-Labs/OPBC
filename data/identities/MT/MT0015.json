@@ -1,10 +1,33 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://choteau-tetonpubliclibrary.com/",
-    "https://choteau-tetonpubliclibrary.com/black-bear-trunk",
-    "https://choteau-tetonpubliclibrary.com/policies-1",
-    "https://choteau-tetonpubliclibrary.com/services-1"
+  "proofs": [
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=933",
+      "date_read": "2027-01-02",
+      "snapshot": "id-aspen-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=933"
+      ],
+      "name": "Choteau/Teton Public Library",
+      "location": "Choteau, MT 59422-0876",
+      "website": "http://www.choteau-tetonpubliclibrary.com/"
+    },
+    {
+      "url": "https://choteau-tetonpubliclibrary.com/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mta-mt15-office-2027-01-02.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://choteau-tetonpubliclibrary.com/",
+        "https://choteau-tetonpubliclibrary.com/policies-1",
+        "https://choteau-tetonpubliclibrary.com/services-1",
+        "https://choteau-tetonpubliclibrary.com/black-bear-trunk"
+      ],
+      "name": "Choteau/Teton Public Library",
+      "redirect_from": "https://www.choteau-tetonpubliclibrary.com/",
+      "listed_by": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=933"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

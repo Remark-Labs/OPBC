@@ -130,6 +130,15 @@ def partner_registry(root):
     for url, rule in partners.items():
         program = rule.get("match") == "program"
         required = {"role", "state", "heading", "match"}
+        if rule["match"] == "department_menu":
+            required |= {"system", "links"}
+            require(rule["role"] == "parent" and re.fullmatch(r"MT\d{4}", rule["system"])
+                    and rule["state"] == "MT" and url.startswith("https://")
+                    and isinstance(rule["links"], dict) and rule["links"], "expected a library department menu")
+            for link, label in rule["links"].items():
+                text(label, "library menu item")
+                require(link.startswith("https://") and host(link) == host(url) and link != url,
+                        "department menu must stay on the county website")
         if rule["match"] == "county_offices":
             required.add("vendor_urls")
             require(rule["role"] == "directory" and host(url).endswith(".gov"),
@@ -216,7 +225,7 @@ def partner_registry(root):
                 "expected partner role and jurisdiction")
         text(rule["heading"], "specific partner page heading")
         require(rule["match"] in {"name", "name_city", "joined_name_city", "program", "statewide", "state_members",
-                                  "survey_directory", "card_acceptance", *DIRECTORIES},
+                                  "survey_directory", "card_acceptance", "department_menu", *DIRECTORIES},
                 "unknown partner match")
         if program:
             member = partners.get(rule["membership_url"], {})
@@ -427,6 +436,14 @@ def check_county(proof, lib, raw, rule, office):
 ASPEN = "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID="
 
 
+def profile_city(lib, location):
+    # FY 2024 CITY is 20 characters wide. Accept a clipped final plural
+    # only in a complete state profile matched to the survey office.
+    if len(lib["city"]) == 20 and location_re(dict(lib, city=lib["city"] + "S")).fullmatch(plain(location)):
+        return True
+    return bool(location_re(lib).fullmatch(plain(location)))
+
+
 def check_aspen(proof, lib, raw, office, aliases, record):
     """Validate a complete state profile independently of the linked library site."""
     require(proof["role"] == "state_library" and proof["sources"] == [proof["url"]]
@@ -438,7 +455,7 @@ def check_aspen(proof, lib, raw, office, aliases, record):
             and lines[7] == proof["location"] and lines[8:] == ["Visit Website", proof["website"]],
             "expected a single ASPeN profile with website")
     place = re.fullmatch(r"(.+) (\d{5})(?:-\d{4})?", lines[7])
-    require(place and location_re(lib).fullmatch(plain(place[1])) and place[2] == office["zip"]
+    require(place and profile_city(lib, place[1]) and place[2] == office["zip"]
             and street(lines[6]) == street(office["address"]) and street(lines[6])
             and re.sub(r"\D", "", lines[4]) == office["phone"] and len(office["phone"]) == 10,
             "ASPeN address or phone differs from survey")
@@ -457,7 +474,7 @@ def check_aspen(proof, lib, raw, office, aliases, record):
                 "academic profile alone cannot establish public benefits")
 
 
-def check_listed_site(proof, lib, raw, profiles, office):
+def check_listed_site(proof, lib, raw, profiles, office, rule):
     """An official website link must reach the exact tenant or government department."""
     profile = profiles.get(proof["listed_by"])
     require(profile and lib["state"] == "MT" and office and profile["url"] == ASPEN + office["libid"],
@@ -485,6 +502,17 @@ def check_listed_site(proof, lib, raw, profiles, office):
             "listed site does not corroborate the system")
     actual = urlsplit(proof["url"])
     if "redirect_from" in proof:
+        # A mixed-case state needs the full locality and the matching phone
+        # on that same line, alongside the exact system name.
+        if not place:
+            address = street(office["address"]).split()
+            forms = [address]
+            if len(address) >= 4 and address[-1] in {"n", "s", "e", "w"}:
+                forms.append([address[0], address[-1], *address[1:-1]])
+            place = any(name_re(lib).search(plain(line)) and phone and phone.group() in line
+                        and any(" " + " ".join(form + words(lib["city"]) + ["mt", office["zip"]]) + " "
+                                in " " + street(line) + " " for form in forms)
+                        for line in raw.splitlines())
         # The only accepted host change is the recorded www-to-apex redirect,
         # with a matching local phone and location, never across tenants.
         require(site.hostname.startswith("www.") and actual.netloc == site.netloc[4:]
@@ -493,14 +521,35 @@ def check_listed_site(proof, lib, raw, profiles, office):
     else:
         require(actual.netloc == site.netloc, "host differs from official website")
     base = site.path.rstrip("/")
+    if base.endswith("%20"):
+        # The Moore municipal link has one trailing encoded space.
+        require(site.hostname.endswith(".gov") and phone and len(base) > 4
+                and proof["sources"] == [proof["url"]]
+                and street(office["address"]) in [street(line) for line in raw.splitlines()],
+                "website needs the government office address")
+        base = base[:-3]
     require(actual.path.rstrip("/") == base and not actual.query and not actual.fragment,
             "listed website path differs")
+    menu = set()
+    if rule.get("match") == "department_menu":
+        # On a county host only the reviewed links within the library
+        # section can establish sibling pages. Preserve each href and title.
+        require(rule["system"] == lib["id"] and phone and name_re(lib).fullmatch(plain(name))
+                and name in raw.splitlines() and "redirect_from" not in proof,
+                "department needs its exact name, survey phone and listed site")
+        blocks = [block.splitlines() for block in raw.split("\n\n") if block.strip()]
+        for source in set(proof["sources"]) - {proof["url"]}:
+            label = rule["links"].get(source)
+            require(label and any(lines[0].removesuffix(" >") == rule["heading"]
+                                  and any(pair == (source, label) for pair in zip(lines, lines[1:]))
+                                  for lines in blocks), "missing registered library menu link")
+            menu.add(source)
     for source in proof["sources"]:
         page = urlsplit(source)
         require(page.scheme == "https" and page.netloc == actual.netloc
                 and not page.query and not page.fragment and "%" not in page.path
                 and not set(page.path.split("/")) & {".", ".."} and "\\" not in page.path
-                and (page.path.rstrip("/") == base or page.path.startswith(base + "/")),
+                and (page.path.rstrip("/") == base or page.path.startswith(base + "/") or source in menu),
                 "source outside the listed site or department")
 
 
@@ -561,6 +610,8 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, offi
     with gzip.open(file, "rt", encoding="utf-8") as f:
         raw = f.read()
     rule = rules.get(proof["url"], {})
+    if rule.get("match") == "department_menu":
+        require("listed_by" in proof and proof["role"] == "library", "department needs a listed library site")
     if proof["url"].startswith(ASPEN):
         claims = [c for c in record["card"].values() if isinstance(c, dict)]
         for perk in record["perks"]:
@@ -570,7 +621,7 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, offi
         check_aspen(proof, lib, raw, office, aliases, record)
         return urls
     if "listed_by" in proof:
-        check_listed_site(proof, lib, raw, profiles, office)
+        check_listed_site(proof, lib, raw, profiles, office, rule)
         return urls
     if rule.get("match") in {"state_counties", "county_offices"}:
         check_county(proof, lib, raw, rule, office)
@@ -624,6 +675,15 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, offi
     if not name_re(lib).fullmatch(plain(space(proof["name"]))):
         check_alias(proof, lib, raw, aliases)
     location = plain(space(proof["location"]))
+    if (lib["state"] == "MT" and len(lib["city"]) == 20 and office and
+            location_re(dict(lib, city=lib["city"] + "S")).fullmatch(location)):
+        profile = profiles.get(ASPEN + office["libid"])
+        require(profile and proof["role"] == "library" and name_re(lib).fullmatch(plain(proof["name"]))
+                and profile["location"] == proof["location"] + " " + office["zip"]
+                and profile["location"] in raw and re.search(
+                    r"(?<!\d)" + r"\D{0,4}".join(office["phone"]) + r"(?!\d)", raw),
+                "clipped survey town needs the state profile, office ZIP and phone")
+        return urls
     if not location_re(lib).fullmatch(location):
         # A lowercase postal code can be a preposition. Only accept it in
         # an uninterrupted office address with the survey street and ZIP.
