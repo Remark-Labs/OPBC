@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.rivervalelibrary.org/",
-    "https://www.rivervalelibrary.org/databases",
-    "https://www.rivervalelibrary.org/ebooks",
-    "https://www.rivervalelibrary.org/library-of-things",
-    "https://www.rivervalelibrary.org/libraryservices",
-    "https://www.rivervalelibrary.org/museum-pass",
-    "https://www.rivervalelibrary.org/policies",
-    "https://www.rivervalelibrary.org/seed-library"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.rivervalelibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "River Vale Public Library",
+      "location": "River Vale, NJ",
+      "sources": [
+        "https://www.rivervalelibrary.org/",
+        "https://www.rivervalelibrary.org/libraryservices",
+        "https://www.rivervalelibrary.org/policies",
+        "https://www.rivervalelibrary.org/museum-pass",
+        "https://www.rivervalelibrary.org/library-of-things",
+        "https://www.rivervalelibrary.org/seed-library",
+        "https://www.rivervalelibrary.org/databases",
+        "https://www.rivervalelibrary.org/ebooks"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

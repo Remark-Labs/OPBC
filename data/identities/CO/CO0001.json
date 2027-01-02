@@ -1,9 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.anythinklibraries.org/",
-    "https://www.anythinklibraries.org/digital-library/",
-    "https://www.anythinklibraries.org/get-a-library-card/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.anythinklibraries.org/anythink-locations/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Anythink Libraries",
+      "location": "Thornton, CO",
+      "sources": [
+        "https://www.anythinklibraries.org/",
+        "https://www.anythinklibraries.org/get-a-library-card/",
+        "https://www.anythinklibraries.org/digital-library/",
+        "https://www.anythinklibraries.org/anythink-locations/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

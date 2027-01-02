@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.oceancitylibrary.org/",
-    "https://www.oceancitylibrary.org/ebooks-eaudiobooks/",
-    "https://www.oceancitylibrary.org/faqs/",
-    "https://www.oceancitylibrary.org/get-a-card/",
-    "https://www.oceancitylibrary.org/museum-passes/",
-    "https://www.oceancitylibrary.org/remote-printing/",
-    "https://www.oceancitylibrary.org/resource/",
-    "https://www.oceancitylibrary.org/technology-loans/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.oceancitylibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Ocean City Free Public Library",
+      "location": "Ocean City, NJ",
+      "sources": [
+        "https://www.oceancitylibrary.org/",
+        "https://www.oceancitylibrary.org/get-a-card/",
+        "https://www.oceancitylibrary.org/faqs/",
+        "https://www.oceancitylibrary.org/technology-loans/",
+        "https://www.oceancitylibrary.org/ebooks-eaudiobooks/",
+        "https://www.oceancitylibrary.org/remote-printing/",
+        "https://www.oceancitylibrary.org/museum-passes/",
+        "https://www.oceancitylibrary.org/resource/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

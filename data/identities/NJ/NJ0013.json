@@ -1,13 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.closterpubliclibrary.org/",
-    "https://www.closterpubliclibrary.org/generalpolicies",
-    "https://www.closterpubliclibrary.org/generalservices",
-    "https://www.closterpubliclibrary.org/mobile-printing",
-    "https://www.closterpubliclibrary.org/museumpassinfo",
-    "https://www.closterpubliclibrary.org/puzzles",
-    "https://www.closterpubliclibrary.org/resources"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.closterpubliclibrary.org/contact-us",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Closter Public Library",
+      "location": "Closter NJ",
+      "sources": [
+        "https://www.closterpubliclibrary.org/",
+        "https://www.closterpubliclibrary.org/generalservices",
+        "https://www.closterpubliclibrary.org/generalpolicies",
+        "https://www.closterpubliclibrary.org/museumpassinfo",
+        "https://www.closterpubliclibrary.org/resources",
+        "https://www.closterpubliclibrary.org/mobile-printing",
+        "https://www.closterpubliclibrary.org/puzzles",
+        "https://www.closterpubliclibrary.org/contact-us"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.haddonfieldlibrary.org/",
-    "https://www.haddonfieldlibrary.org/digitalresources",
-    "https://www.haddonfieldlibrary.org/interlibrary-loan",
-    "https://www.haddonfieldlibrary.org/librarycard",
-    "https://www.haddonfieldlibrary.org/museumpass",
-    "https://www.haddonfieldlibrary.org/research",
-    "https://www.haddonfieldlibrary.org/services",
-    "https://www.haddonfieldlibrary.org/techcenter"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.haddonfieldlibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Haddonfield Public Library",
+      "location": "Haddonfield NJ",
+      "sources": [
+        "https://www.haddonfieldlibrary.org/librarycard",
+        "https://www.haddonfieldlibrary.org/museumpass",
+        "https://www.haddonfieldlibrary.org/services",
+        "https://www.haddonfieldlibrary.org/digitalresources",
+        "https://www.haddonfieldlibrary.org/techcenter",
+        "https://www.haddonfieldlibrary.org/interlibrary-loan",
+        "https://www.haddonfieldlibrary.org/research",
+        "https://www.haddonfieldlibrary.org/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

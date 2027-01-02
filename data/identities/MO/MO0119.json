@@ -1,9 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.laplatapubliclibrary.com/",
-    "https://www.laplatapubliclibrary.com/policies",
-    "https://www.laplatapubliclibrary.com/services"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.laplatapubliclibrary.com/about",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "LA PLATA PUBLIC LIBRARY",
+      "location": "La Plata, MO",
+      "sources": [
+        "https://www.laplatapubliclibrary.com/",
+        "https://www.laplatapubliclibrary.com/services",
+        "https://www.laplatapubliclibrary.com/policies",
+        "https://www.laplatapubliclibrary.com/about"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
