@@ -127,11 +127,16 @@ def partner_registry(root):
         program = rule.get("match") == "program"
         required = {"role", "state", "heading", "match"}
         if rule["role"] == "directory" or rule["match"] == "survey_directory":
-            required |= {"state_url", "vendor_url"}
+            required |= {"state_url", "vendor_urls"}
             require(rule["role"] == "directory" and rule["match"] == "survey_directory",
                     "directory must be identity-only")
-            for key, role in (("state_url", "state_library"), ("vendor_url", "vendor")):
-                named = partners.get(rule[key], {})
+            vendors = rule.get("vendor_urls")
+            require(isinstance(vendors, list) and vendors and all(isinstance(v, str) for v in vendors)
+                    and len(set(vendors)) == len(vendors), "expected distinct vendor URLs")
+            require(rule["state_url"] not in vendors, "state cannot corroborate itself")
+            for target in [rule["state_url"], *vendors]:
+                role = "state_library" if target == rule["state_url"] else "vendor"
+                named = partners.get(target, {})
                 require(named.get("role") == role and named.get("state") == rule["state"]
                         and named.get("match") == "name", "directory needs state and vendor name lists")
         if rule["match"] == "state_members":
@@ -206,7 +211,8 @@ def check_link(proof, lib, lines, rules, anchors, names):
                       and target.startswith(prefix) and target[len(prefix):].isdecimal())
     directory = rules.get(target, {})
     listed = (anchors.get(target) == "directory" and directory.get("match") == "survey_directory"
-              and url in {directory["state_url"], directory["vendor_url"]} and rule["match"] == "name")
+              and (url == directory["state_url"] or url in directory["vendor_urls"])
+              and rule["match"] == "name")
     require(anchors.get(target) == "library" or from_directory or listed,
             "partner lacks a direct local identity or approved state directory entry")
     if rule["match"] == "statewide":
@@ -393,8 +399,9 @@ def check_identity(lib, record, identity, folder, legacy=None, rules=None, names
         if proof["role"] == "directory":
             url = proof["url"]
             rule = rules[url]
-            for key in ("state_url", "vendor_url"):
-                require((rule[key], url) in member_links, "missing corroborating state or vendor entry")
+            require((rule["state_url"], url) in member_links
+                    and any((vendor, url) in member_links for vendor in rule["vendor_urls"]),
+                    "missing corroborating state or vendor entry")
             identity_only = {url, rule["state_url"]}
             claims = [v for v in record["card"].values() if isinstance(v, dict)]
             for perk in record["perks"]:

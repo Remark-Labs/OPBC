@@ -128,8 +128,10 @@ line in the dated snapshot, plus the evidence below.
   Keep the original ZIP in `location`. The roster builder compares the street
   and ZIP with the original survey. The directory can reproduce survey data,
   so it cannot independently establish participation. Require the unique
-  system name on both the registered official state list and the registered
-  vendor page. Both proofs use `linked_to` with the directory URL.
+  system name on the official state list (`state_url`) and on the specific
+  provider page used for each offer. Register these pages in `vendor_urls`.
+  Each proof uses `linked_to` with the directory URL. One provider’s list
+  cannot establish membership in another provider’s program.
   Cite the vendor’s actual offer. Neither directory can support card terms
   or benefits. Keep the local access review open for partner-only records.
 - `state_members` is a state library’s public membership list with the

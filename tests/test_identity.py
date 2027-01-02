@@ -195,13 +195,20 @@ class IdentityTests(unittest.TestCase):
         self.meta["proofs"][1]["snapshot"] = "state.txt.gz"
         (self.folder / "state.txt.gz").write_bytes(gzip.compress(listing.encode()))
         self.registry[self.url] = dict(role="directory", state="IL", match="survey_directory",
-                                       heading="Illinois systems", state_url=state, vendor_url=vendor)
+                                       heading="Illinois systems", state_url=state, vendor_urls=[vendor])
         self.proof.update(role="directory", location="Springfield IL 62701")
         body = ("Illinois systems\nLIBRARY SYSTEM · IL0001\nSpringfield Public Library\n"
                 "Central library · IL\nSpringfield Public Library\n12 Main St\nSpringfield IL 62701")
         self.write(body)
         self.record.update(card={}, perks=[dict(url=vendor)])
         self.assertTrue(self.linked())
+        vendors = self.registry[self.url]["vendor_urls"]
+        vendors.insert(0, "https://other.example/members")
+        self.assertTrue(self.linked())
+        vendors.remove(vendor)
+        with self.assertRaisesRegex(ValueError, "missing corroborating"):
+            self.linked()
+        vendors.append(vendor)
         for before, replacement in (("IL0001", "IL0002"), ("Springfield IL", "Decatur IL"),
                                     ("Central library", "Branch"), ("Public Library", "District")):
             self.write(body.replace(before, replacement))

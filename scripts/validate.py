@@ -218,6 +218,12 @@ def validate(root):
     libraries = load(root / "data/libraries.json")
     roster = {lib["id"]: lib for lib in libraries}
     withdrawn = check_corrections(load(root / "data/identity-corrections.json"), roster)
+    state_changes = load(root / "data/state-corrections.json")
+    check_corrections(state_changes, JURISDICTIONS)
+    for change in state_changes:
+        require(change["kind"] == "source_scope" and
+                (root / "perks/_state" / (change["id"] + ".json")).is_file(),
+                "expected a source correction for a recorded jurisdiction")
     rules, names = partner_registry(root), name_counts(libraries)
     aliases = load(root / "data/identity-aliases.json")
     for key, alias in aliases.items():
