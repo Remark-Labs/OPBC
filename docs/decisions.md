@@ -86,6 +86,84 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Illinois partner evidence and format limits
+
+- Reviewed 41 library records and the Illinois state record for eMediaLibrary, Arlington Heights, Rolling Prairie, Media On Demand, Online Media of Northern Illinois Libraries and North Suburban Digital Consortium. Checked saved support pages and the six collection homepages. The sign-in prompt, member menu and format headings did not establish each member’s access. Removed 40 local digital book claims and 41 local magazine claims, plus five state claims in each category. Re-cited zero. No confirmed wrong-library assignments. Retained 56 independently supported local benefits and the Algonquin-only digital book example.
+- Cleared 40 open source reviews. Assumption had already satisfied the identity check. Nine shortened or variant partner listings matched the FY2024 system office and an independent Illinois directory row. Kept the matching phone and address together. The Matteson district and the pass list share the phone and ZIP for 801 South School Avenue. The Illinois directory gives the missing South. For Fox River Valley, the separate listing gives East Dundee at the same 555 Barrington Avenue address and phone. Six Mile’s SHARE row at 2001 Delmar Avenue matches its system office. The Johnson Road location does not.
+- Kept original local access findings and retry histories. Bedford Park’s title-only visit remains in [its review](../data/reviews/IL0037.json). Ladd lost both claims and returns to the [documented discovery finding](../data/reviews/IL0271.json). The correction logs preserve each retired vendor URL. No library card answer changed. No requests to excluded local sites.
+
+## 2027-01-02 · Alliance Digital Media Library
+
+Checked all 16 Illinois records citing the Alliance OverDrive card
+prompt. Resolved 14 outstanding identities. Filger and Morrison & Mary
+Wiley already had local proofs. Confirmed wrong assignments 0. Of 58
+local perks, removed 16 and re-cited 16, leaving 42. Removed one state
+perk and re-cited one. Kept all 15 local access reviews, including the
+January 2 Henry retry. Card answers and local read counts did not change.
+
+- [Resource Sharing Alliance](https://support.librariesofrsa.org/project/adml/)
+  holds the OverDrive contract. Its [Libby guidance](https://support.librariesofrsa.org/project/ebooks-overview/)
+  names both e-books and audiobooks and requires a participating public
+  library card and PIN. Paired that statement with the exact
+  [member names](https://alliance.overdrive.com/support/card) for 15
+  libraries. At Elmwood, retained the two local Libby citations and
+  the named membership row. Removed the generic support instructions.
+- The collection site’s magazine menu does not establish eligibility.
+  [Eureka](https://www.eurekapl.org/digital-resources.html) specifically
+  confirms magazines for its patrons. That record stands independently.
+  Neither the operator guidance nor the public membership list extended
+  that offer to the 16 systems reviewed here.
+- Matched the 14 offices in the archived [Illinois directory](https://publiclibraries.com/state/illinois/)
+  by name, street, town, state, county, ZIP and phone. For Farmer City,
+  the survey has “DE WITT” and the row has “Dewitt”. Allow differences
+  in county spacing and case while requiring the same letters in order.
+- Retired three January 1 discovery visits from the active evidence.
+  The [Bushnell municipal list](https://bushnell.illinois.gov/living-in-bushnell.html)
+  gives a street and phone but no borrowing terms. The [Forman Valley
+  home page](https://formanvalleylibrary.com/) and [about page](https://formanvalleylibrary.com/about-us/)
+  returned no readable body text. The local review remains open.
+  Preserved all prior exclusions. No requests went to excluded hosts.
+
+## 2027-01-02 · Digital Library of Illinois
+
+Checked all 22 systems with Digital Library of Illinois claims, including
+Greenfield, whose source identity was already verified. Resolved the
+other 21. Confirmed wrong assignments 0. Of 65 local perks, removed 0
+and re-cited 44. Re-cited two state entries and removed none. Preserved
+all 22 local access reviews, retries and card answers. None of these
+partner corrections establishes a new local read.
+
+- The [Electronic Content Consortium](https://www.ecclibraries.info/)
+  explicitly provides digital books, audiobooks and magazines to members.
+  Its [member list](https://www.ecclibraries.info/members) gives the
+  matching names for 18 systems. [OverDrive](https://dlil.overdrive.com/support/card)
+  supplies 21 exact names. Seventeen appear on both lists with the
+  matched spelling. The operator establishes the formats and the named
+  roster establishes participation. Removed the generic card sentence,
+  navigation labels and unverified claims about holds and eligibility.
+- Arcola uses the operator’s district entry. Retired the January 1
+  OverDrive excerpt with the shortened name. For Bartlett, Bethalto
+  and Kansas used the provider’s full names rather than matching on
+  abbreviated labels. Greenfield appears on the provider’s list but
+  was absent from the operator’s list. Kept the direct provider entry
+  with the previously verified local site. The list discrepancy remains.
+- For the other 21, matched the archived [Illinois directory](https://publiclibraries.com/state/illinois/)
+  to the survey street, city, ZIP, county and phone. Antioch’s museum
+  partner includes North on Main Street. The directory and survey both
+  omit North. The [SHARE list](https://share.illinoisheartland.org/connect/member-libraries)
+  independently places Goose Creek District Library at the same address
+  and phone as Goose Creek Township Carnegie Library in the directory.
+  Both digital rosters use that alternate name. SHARE separates Du Quoin
+  and shortens Township to Twp for Blue Ridge. Each row independently
+  matches the survey office and phone.
+- An Illinois Heartland robots connection failed certificate verification.
+  No pages were requested on that host. The separately hosted SHARE
+  evidence was already archived. No excluded library sites were visited.
+- Count the known generic card prompt separately as primary and additional
+  evidence in the progress report. A perk with both counts once, under
+  primary. The original recount and this live inventory cover different
+  repository snapshots. Other Illinois collections still need review.
+
 ## 2027-01-02 · Remaining Montana local sites
 
 Checked 12 flagged systems with 176 perks. Resolved the 12 source
@@ -5548,6 +5626,15 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, Maine ME0036 through ME0066
+
+- Checked 26 systems using the [Maine directory](https://publiclibraries.com/state/maine/) and independent discovery. Verified 20 library identities. No confirmed wrong assignments, removals or re-citations.
+- ME0036, ME0044 and ME0053 municipal hosts exclude GPTBot. No content requested. ME0037 uses the full Association name in its own footer. ME0038’s city page describes Calais computer access without stating registration rules. ME0039’s free public computers and laptops have separate requirements. ME0040 limits teen Kindle use to one hour in the building.
+- ME0041’s statewide Libby transition is prospective. ME0042’s 2025 activities are excluded. ME0043 describes free membership without requiring residency. ME0046’s visitor deposit is refundable subject to the September 30 deadline. ME0049’s [homepage](https://www.cherryfieldlibrary.com/) says interlibrary loan is free but the [policy](https://www.cherryfieldlibrary.com/policies.html) specifies $3 per request. Retained both excerpts and omitted a price from the description.
+- ME0055’s Portland card is separate from Bonney membership. Its Libby announcement is dated for February 2. ME0057 lists services without a supporting sentence. ME0058’s card link redirected to an application, so used its public borrowing page for fees and eligibility. ME0059’s private workspaces have age, time and card requirements distinct from the shared room.
+- ME0060’s [robots URL](https://www.skidompha.org/robots.txt) timed out on two distinct HTTPS connections on January 2, each after 18 seconds. ME0061’s Ancestry access is on site. ME0062’s genealogy access requires library Wi-Fi. ME0063’s unlabeled dollar price was omitted. ME0064’s museum pass label had no service sentence. ME0065 searches by library, municipality, street and telephone found listings, town reports and regional history only. ME0066’s seasonal deposit is refundable. The local newspaper archives have differing end years, so only the start is stated.
+- ME0045 pending. [Maine directory](https://publiclibraries.com/state/maine/) and [Casco Public Library](https://www.cascopubliclibrary.org/). No complete town and state in public HTML on six pages including contact and policies. No linked files opened.
+
 ## Worker 2, 2027-01-02, Maine ME0006 through ME0035
 
 - Checked 27 systems against the [Maine directory](https://publiclibraries.com/state/maine/). Verified 22 sites. No confirmed wrong assignments, removals or re-citations. CA0196 and FL8002 still match the full survey streets and ZIPs in the alias registry.
@@ -6197,3 +6284,13 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NJ0302 returned HTTP 421 twice at the [directory-listed homepage](https://www.springfieldpubliclibrary.com/) on January 2 after the robots check allowed access. The outage is provisional.
 - NJ0299 refers to an EPL card in its [RBDigital description](https://rosellelibrary.org/research-resources/). That wording does not establish a Roselle entitlement. That entry and the retired Boundless service were omitted.
 - NJ0301 explicitly dates the end of LearningExpress Library access to June 30, 2026. NJ0306 still mentions Axis360. Neither service was included.
+
+### Shard 3 · New Jersey and Texas · 2027-01-02
+
+- NJ0307 and NJ9009 each timed out twice at the directory-listed robots endpoint. The records are provisional and include no page claims.
+- NJ0312 remains pending. No page among the eight reviewed at [Phillipsburg Free Public Library](https://www.pburglib.org/) established the city and state together with the name, including the contact and directions pages.
+- NJ9010 remains pending. The survey lists Wallington, while [Monmouth County Library](https://monmouthcountylib.org/member-libraries/sea-bright/) lists Sea Bright at 1097 Ocean Avenue, NJ 07760. The same street and ZIP do not resolve the city discrepancy.
+- Excluded Washington’s discontinued proctoring and Riverdale’s announced fax service because neither page confirmed current access.
+- TX0002, TX0005, TX0006, TX0020, TX0023 and TX0026 excluded automated readers. Only robots files were read.
+- TX0009 lists a suspension ending June 14, 2024 on its [interlibrary loan page](https://www.valverdecounty.texas.gov/507/Inter-Library-Loans-ILLs). Retained the dated notice alongside the posted loan limits and charges.
+- TX0014’s [Denver City catalog](https://yoakumcountylibrarydenvercity.biblionix.com/catalog/) displays both electronic services and a suspension notice. Whether the notice applies to a particular account is unclear. No active benefit was inferred from the catalog or its controls.

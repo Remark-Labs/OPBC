@@ -122,7 +122,7 @@ def tenant(url):
 
 
 # These identity-only lists require a separate, named program member.
-DIRECTORIES = {"state_offices", "state_counties", "county_offices"}
+DIRECTORIES = {"state_offices", "state_counties", "county_offices", "office_row"}
 
 
 def partner_registry(root):
@@ -130,6 +130,15 @@ def partner_registry(root):
     for url, rule in partners.items():
         program = rule.get("match") == "program"
         required = {"role", "state", "heading", "match"}
+        if rule["match"] == "member_office":
+            required |= {"labels", "sources"}
+            require(rule["state"] == "IL" and rule["role"] in {"parent", "vendor"}
+                    and isinstance(rule["labels"], dict) and rule["labels"]
+                    and isinstance(rule["sources"], list) and url in rule["sources"]
+                    and all(host(u) == host(url) for u in rule["sources"]), "invalid member office registry")
+            for key, label in rule["labels"].items():
+                require(re.fullmatch(r"IL[0-9]{4}", key), "expected Illinois system")
+                text(label, "reviewed partner label")
         if rule["match"] == "department_menu":
             required |= {"system", "links"}
             require(rule["role"] == "parent" and re.fullmatch(r"MT\d{4}", rule["system"])
@@ -139,7 +148,25 @@ def partner_registry(root):
                 text(label, "library menu item")
                 require(link.startswith("https://") and host(link) == host(url) and link != url,
                         "department menu must stay on the county website")
-        if rule["match"] == "county_offices":
+        if rule["match"] == "collection":
+            required |= {"membership_urls", "quote", "service", "types"}
+            members = rule["membership_urls"]
+            require(rule["role"] == "vendor" and isinstance(members, list) and members
+                    and all(partners.get(u, {}).get("match") == "name"
+                            and partners[u]["role"] == "vendor" and partners[u]["state"] == rule["state"]
+                            for u in members), "collection needs named participant lists")
+            require(rule["state"] in STATE_NAMES and isinstance(rule["types"], list) and rule["types"],
+                    "expected collection state and types")
+            state = load(root / "perks/_state" / (rule["state"] + ".json"))
+            require(set(rule["types"]) == {p["type"] for p in state["perks"] if p["url"] == url
+                    and p["quote"] == rule["quote"] and p["name"] == rule["service"]},
+                    "collection statement differs from the state record")
+        if rule["match"] == "office_row":
+            required.add("vendor_urls")
+            require(rule["role"] == "directory" and rule["state"] in STATE_NAMES
+                    and rule["heading"] == STATE_NAMES[rule["state"]] + " Public Libraries",
+                    "office row needs its state directory heading")
+        elif rule["match"] == "county_offices":
             required.add("vendor_urls")
             require(rule["role"] == "directory" and host(url).endswith(".gov"),
                     "county directory needs a government source")
@@ -173,8 +200,10 @@ def partner_registry(root):
                     and len(set(vendors)) == len(vendors), "expected distinct vendor URLs")
             for target in vendors:
                 named = partners.get(target, {})
-                require(named.get("role") == "vendor" and named.get("state") == rule["state"]
-                        and named.get("match") == "name", "expected vendor name list for the same state")
+                require(named.get("state") == rule["state"] and (
+                        (named.get("role") == "vendor" and named.get("match") == "name") or
+                        (rule["match"] == "office_row" and named.get("match") == "member_office")),
+                        "expected named participants for the same state")
         if rule["match"] == "state_members":
             required.add("section")
             require(rule["role"] == "state_library" and rule["state"] in STATE_NAMES
@@ -225,7 +254,7 @@ def partner_registry(root):
                 "expected partner role and jurisdiction")
         text(rule["heading"], "specific partner page heading")
         require(rule["match"] in {"name", "name_city", "joined_name_city", "program", "statewide", "state_members",
-                                  "survey_directory", "card_acceptance", "department_menu", *DIRECTORIES},
+                                  "survey_directory", "card_acceptance", "department_menu", "collection", "member_office", *DIRECTORIES},
                 "unknown partner match")
         if program:
             member = partners.get(rule["membership_url"], {})
@@ -258,6 +287,10 @@ def check_link(proof, lib, lines, rules, anchors, names, aliases):
     require(proof["sources"] == [url], "linked proof covers only the registered page")
     require(rule["heading"] in lines, "partner heading missing")
     target = proof["linked_to"]
+    if rule["match"] == "collection":
+        require(target in rule["membership_urls"] and rule["quote"] in lines,
+                "collection needs the registered membership list and exact statement")
+        return
     if "member_name" in proof:
         # An alternate label must appear in the local proof too. Check
         # that snapshot only after its path and host have been validated.
@@ -312,6 +345,12 @@ def check_link(proof, lib, lines, rules, anchors, names, aliases):
     if rule["match"] == "name":
         require(names.get(name_key(lib)) == 1, "ambiguous member name within this state")
         alias = aliases.get(lib["id"], {})
+        if directory.get("match") == "office_row" and alias.get("url") == target:
+            label = alias["name"]
+            require(label in lines and name_key(dict(lib, name=label)) not in names
+                    and sum(words(a["name"]) == words(label) for a in aliases.values()
+                            if a["url"] == target) == 1, "office alias missing or ambiguous on provider list")
+            return
         if directory.get("match") == "state_offices" and alias.get("url") == target:
             label = alias["name"].removesuffix(" - Main Library")
             same_name = sum(words(a["name"].removesuffix(" - Main Library")) == words(label)
@@ -356,7 +395,7 @@ def street(value):
     # Accept common written variants of the same street type, never a
     # different street number or a switch from Street to Avenue.
     forms = {"street": "st", "avenue": "ave", "road": "rd", "boulevard": "blvd",
-             "drive": "dr", "highway": "hwy", "north": "n", "south": "s",
+             "place": "pl", "drive": "dr", "highway": "hwy", "north": "n", "south": "s",
              "east": "e", "west": "w", "northeast": "ne", "northwest": "nw",
              "southeast": "se", "southwest": "sw", "first": "1st", "second": "2nd",
              "third": "3rd", "fourth": "4th", "fifth": "5th", "sixth": "6th",
@@ -370,6 +409,65 @@ def street(value):
     tokens = re.findall(r"[a-z0-9]+(?:-\d+)*", value)
     normalized = " ".join(forms.get(w, w) for w in tokens)
     return re.sub(r"\b([ns]) ([ew])\b", r"\1\2", normalized)
+
+
+def check_office_row(proof, lib, lines, rule, office, aliases):
+    """One flattened row. Reject branches, partial street matches and cross-row joins."""
+    name, city = proof["name"], proof["location"]
+    alias = aliases.get(lib["id"], {})
+    require(office and proof["role"] == "directory" and rule["state"] == lib["state"]
+            and proof["sources"] == [proof["url"]] and len(lines) == 3
+            and lines[:2] == [rule["heading"], "LibraryAddressZIPCountyPhone"]
+            and words(city) == words(lib["city"]), "expected one state directory row")
+    require(name_re(lib).fullmatch(plain(name)) or (alias.get("url") == proof["url"]
+            and alias["name"] == name and all(alias[k] == office[k] for k in ("address", "zip"))),
+            "office row name differs from roster")
+    row = re.fullmatch(re.escape(name) + r"([^,]+), " + re.escape(city + office["zip"])
+                       + r"([^()]+)(\(\d{3}\) \d{3}-\d{4})", lines[2])
+    # The Illinois directory joins De Witt as Dewitt. Preserve every
+    # letter of the county and the full street, ZIP and office phone.
+    require(row and street(row[1]) == street(office["address"]) and street(row[1])
+            and "".join(row[2].casefold().split()) == "".join(lib["county"].casefold().split())
+            and re.sub(r"\D", "", row[3]) == office["phone"],
+            "office row must match survey street, county, ZIP and phone")
+
+
+def check_member_office(proof, lib, raw, rule, office, rules, anchors):
+    """Match a reviewed partner label and one uninterrupted office block."""
+    url, target = proof["url"], proof["linked_to"]
+    directory = rules.get(target, {})
+    name = rule["labels"].get(lib["id"])
+    require(office and name and rule["role"] == proof["role"] and lib["state"] == rule["state"]
+            and anchors.get(target) == "directory" and directory.get("match") == "office_row"
+            and url in directory["vendor_urls"] and sorted(proof["sources"]) == sorted(rule["sources"])
+            and "member_name" not in proof, "unregistered partner office or missing directory")
+    lines = raw.strip().splitlines()
+    require(lines and lines[0] == rule["heading"], "expected partner directory heading")
+    if url == "https://www.museumadventure.org/libraries/":
+        require(len(lines) >= 5 and lines[-4] == name, "expected one pass participant")
+        address, place = lines[-3:-1]
+        phone = lines[-1].removeprefix("Phone: ").split(" | ")[0]
+    elif url == "https://firstcircuitil.org/court-community-directory/legal-help-centers/":
+        require(len(lines) >= 5 and lines[-4] == name, "expected one legal help center")
+        phone, address, place = lines[-3:]
+    elif url == "https://share.illinoisheartland.org/connect/member-libraries":
+        row = re.fullmatch(r"SMRP " + re.escape(name) + r" ZED ([^,]+), (.+) ([0-9-]+)", lines[-1])
+        require(row, "expected complete SHARE member row")
+        address, place, phone = row.groups()
+    else:
+        raise ValueError("unrecognized member office layout")
+    # Two reviewed abbreviations apply only to these museum listings.
+    # The independent directory must still give the full survey town and street.
+    if url == "https://www.museumadventure.org/libraries/":
+        if lib["id"] == "IL0329" and address == "801 School Avenue":
+            address = "801 S School Avenue"
+        if lib["id"] == "IL0146" and place == "Dundee IL, 60118":
+            place = "East Dundee IL, 60118"
+    match = re.fullmatch(r"(.+?),? ([0-9]{5})", place)
+    require(match and match[2] == office["zip"] and location_re(lib).fullmatch(plain(match[1]))
+            and street(address) == street(office["address"]) and street(address)
+            and re.fullmatch(r"[0-9(). -]+", phone) and len(office["phone"]) == 10
+            and re.sub(r"\D", "", phone) == office["phone"], "partner office differs from survey")
 
 
 def check_alias(proof, lib, raw, aliases):
@@ -623,6 +721,9 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, offi
     if "listed_by" in proof:
         check_listed_site(proof, lib, raw, profiles, office, rule)
         return urls
+    if rule.get("match") == "office_row":
+        check_office_row(proof, lib, [x.strip() for x in raw.splitlines() if x.strip()], rule, office, aliases)
+        return urls
     if rule.get("match") in {"state_counties", "county_offices"}:
         check_county(proof, lib, raw, rule, office)
         return urls
@@ -641,6 +742,11 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, offi
         require(office and street(office["address"]) and street(lines[5]) == street(office["address"])
                 and lines[6].split()[-1] == office["zip"], "directory must match the survey office address and ZIP")
         return urls
+    if linked and rule.get("match") == "member_office":
+        check_member_office(proof, lib, raw, rule, office, rules, anchors)
+        return urls
+    if rule.get("match") == "collection":
+        require(linked, "collection statement needs membership proof")
     if linked:
         lines = [space(line) for line in raw.splitlines() if line.strip()]
         check_link(proof, lib, lines, rules, anchors, names, aliases)
@@ -673,6 +779,19 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, offi
         text(proof[field], field)
         require(space(proof[field]) in body, f"identity {field} absent from snapshot")
     if not name_re(lib).fullmatch(plain(space(proof["name"]))):
+        if proof["role"] == "parent" and proof["url"] == "https://share.illinoisheartland.org/connect/member-libraries":
+            # SHARE writes Township as Twp and separates Du Quoin.
+            label = re.sub(r"\bTwp\b", "Township", proof["name"]).replace("Du Quoin", "Duquoin")
+            require(lib["state"] == "IL" and office and name_re(lib).fullmatch(plain(label))
+                    and location_re(lib).fullmatch(plain(proof["location"])), "unrelated SHARE participant")
+            row = next((x for x in raw.splitlines() if proof["name"] in x), "")
+            require(proof["location"] in row and len(office["phone"]) == 10 and re.search(
+                    r"(?<![\w-])" + re.escape(street(office["address"])) + r"(?: po box [0-9]+)? "
+                    + re.escape(street(proof["location"])) + " " + office["zip"] + r"\b", street(row))
+                    and re.search(re.escape(office["zip"]) + r"\s+" +
+                                  r"\D{0,3}".join(office["phone"]) + r"(?!\d)", row),
+                    "SHARE spelling needs the survey address and phone in one row")
+            return urls
         check_alias(proof, lib, raw, aliases)
     location = plain(space(proof["location"]))
     if (lib["state"] == "MT" and len(lib["city"]) == 20 and office and
@@ -705,6 +824,29 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, offi
 def digest(record):
     return hashlib.sha256(json.dumps(record, sort_keys=True, ensure_ascii=False,
                                      separators=(",", ":")).encode()).hexdigest()
+
+
+def check_collection(record, proof, rule, proofs, lib, aliases):
+    """A statement about member benefits must be paired with the named member."""
+    url, member = proof["url"], proof["linked_to"]
+    listing = next((p for p in proofs if p["url"] == member and "linked_to" in p), None)
+    require(listing and listing["role"] == "vendor", "missing collection participant proof")
+    alias = aliases.get(lib["id"], {})
+    name = alias["name"] if alias.get("url") == listing["linked_to"] else lib["name"]
+    used = False
+    for perk in record["perks"]:
+        extra = perk.get("additional_sources", [])
+        if perk["url"] != url and not any(c["url"] == url for c in extra):
+            continue
+        require(perk["url"] == url and perk["type"] in rule["types"] and perk["name"] == rule["service"]
+                and perk["quote"] == rule["quote"] and perk["date_read"] == proof["date_read"],
+                "different collection statement")
+        require(any(c["url"] == member and c["date_read"] == listing["date_read"]
+                    and name_re(dict(lib, name=name)).fullmatch(plain(c["quote"])) for c in extra),
+                "collection perk needs a citation naming the member")
+        used = True
+    require(used and not any(isinstance(c, dict) and c["url"] == url for c in record["card"].values()),
+            "collection statement is for member benefits only")
 
 
 def check_statewide_use(record, proof, anchors, rule):
@@ -743,6 +885,15 @@ def check_identity(lib, record, identity, folder, legacy=None, rules=None, names
         rule = rules.get(url, {})
         if proof["role"] == "directory" or rule.get("match") in DIRECTORIES:
             identity_only = {url}
+            if rule.get("match") == "office_row" and not name_re(lib).fullmatch(plain(proof["name"])):
+                # Matteson uses the same shorter name in both independent directories.
+                paired = lib["id"] == "IL0329" and any(
+                    (u, url) in member_links and rules[u].get("match") == "member_office"
+                    and rules[u]["labels"].get(lib["id"]) == proof["name"] for u in rule["vendor_urls"])
+                require(paired or any(p["role"] in {"library", "parent"} and "linked_to" not in p
+                            and name_re(lib).fullmatch(plain(p["name"]))
+                            and location_re(lib).fullmatch(plain(p.get("location", "")))
+                            for p in identity["proofs"]), "office alias lacks an independent roster-name proof")
             if rule.get("match") == "survey_directory":
                 require((rule["state_url"], url) in member_links, "missing corroborating state entry")
                 identity_only.add(rule["state_url"])
@@ -753,6 +904,8 @@ def check_identity(lib, record, identity, folder, legacy=None, rules=None, names
                 claims.extend([perk, *perk.get("additional_sources", [])])
             require(not any(c["url"] in identity_only for c in claims),
                     "identity directories cannot substantiate a benefit")
+        if rule.get("match") == "collection":
+            check_collection(record, proof, rule, identity["proofs"], lib, aliases or {})
         if "linked_to" in proof and rule.get("match") == "card_acceptance":
             answer = record["card"]["reciprocal"]
             require(isinstance(answer, dict) and answer["url"] == url and answer["quote"] == rule["quote"]

@@ -1,7 +1,37 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://alliance.overdrive.com/support/card"
+  "proofs": [
+    {
+      "url": "https://publiclibraries.com/state/illinois/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-il-office-2027-01-01.txt.gz",
+      "role": "directory",
+      "sources": [
+        "https://publiclibraries.com/state/illinois/"
+      ],
+      "name": "M-C River Valley Public Library District",
+      "location": "Meredosia"
+    },
+    {
+      "url": "https://alliance.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-alliance.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://alliance.overdrive.com/support/card"
+      ],
+      "linked_to": "https://publiclibraries.com/state/illinois/"
+    },
+    {
+      "url": "https://support.librariesofrsa.org/project/ebooks-overview/",
+      "date_read": "2027-01-02",
+      "snapshot": "rsa-adml-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://support.librariesofrsa.org/project/ebooks-overview/"
+      ],
+      "linked_to": "https://alliance.overdrive.com/support/card"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

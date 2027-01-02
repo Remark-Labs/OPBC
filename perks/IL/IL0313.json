@@ -11,69 +11,44 @@
   "perks": [
     {
       "type": "ebooks_and_audiobooks",
-      "name": "OverDrive",
-      "details": "Borrow e-books and audiobooks and place holds through Digital Library of Illinois.",
+      "name": "Digital Library of Illinois",
+      "details": "Access digital books and audiobooks through the Digital Library of Illinois OverDrive collection.",
       "limits": "unknown",
-      "restrictions": "Participating library card required.",
-      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
-      "url": "https://dlil.overdrive.com/support/card",
-      "date_read": "2027-01-01",
+      "restrictions": "Available through member libraries.",
+      "quote": "The ECC currently manages the Digital Library of Illinois, an OverDrive consortium that provides digital books, audiobooks, and magazines to the member libraries.",
+      "url": "https://www.ecclibraries.info/",
+      "date_read": "2027-01-02",
       "additional_sources": [
         {
-          "quote": "Support - Digital Library of Illinois - OverDrive",
-          "url": "https://dlil.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "EBOOKS",
-          "url": "https://dlil.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "AUDIOBOOKS",
-          "url": "https://dlil.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
-          "url": "https://dlil.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
+          "url": "https://www.ecclibraries.info/members",
           "quote": "Blue Ridge Township Public Library",
+          "date_read": "2027-01-02"
+        },
+        {
           "url": "https://dlil.overdrive.com/support/card",
+          "quote": "Blue Ridge Township Public Library",
           "date_read": "2027-01-01"
         }
       ]
     },
     {
       "type": "newspapers_and_magazines",
-      "name": "OverDrive",
-      "details": "Read digital magazines through Digital Library of Illinois.",
+      "name": "Digital Library of Illinois",
+      "details": "Access digital magazines through the Digital Library of Illinois OverDrive collection.",
       "limits": "unknown",
-      "restrictions": "Participating library card required.",
-      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
-      "url": "https://dlil.overdrive.com/support/card",
-      "date_read": "2027-01-01",
+      "restrictions": "Available through member libraries.",
+      "quote": "The ECC currently manages the Digital Library of Illinois, an OverDrive consortium that provides digital books, audiobooks, and magazines to the member libraries.",
+      "url": "https://www.ecclibraries.info/",
+      "date_read": "2027-01-02",
       "additional_sources": [
         {
-          "quote": "Support - Digital Library of Illinois - OverDrive",
-          "url": "https://dlil.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Magazines",
-          "url": "https://dlil.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
-          "url": "https://dlil.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
+          "url": "https://www.ecclibraries.info/members",
           "quote": "Blue Ridge Township Public Library",
+          "date_read": "2027-01-02"
+        },
+        {
           "url": "https://dlil.overdrive.com/support/card",
+          "quote": "Blue Ridge Township Public Library",
           "date_read": "2027-01-01"
         }
       ]
@@ -121,6 +96,21 @@
       "url": "https://share.illinoisheartland.org/about",
       "date_read": "2027-01-01",
       "snapshot": "2027-01-01-il-shareabout.txt.gz"
+    },
+    {
+      "url": "https://publiclibraries.com/state/illinois/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-il-office-2027-01-01.txt.gz"
+    },
+    {
+      "url": "https://www.ecclibraries.info/members",
+      "date_read": "2027-01-02",
+      "snapshot": "id-ecc-member-2027-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.ecclibraries.info/",
+      "date_read": "2027-01-02",
+      "snapshot": "ecc-collection-2027-01-02.txt.gz"
     }
   ]
 }
