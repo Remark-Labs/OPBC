@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://auroraco.libnet.info/",
-    "https://auroraco.libnet.info/makerspace",
-    "https://auroraco.libnet.info/meetingrooms",
-    "https://auroraco.libnet.info/museum"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://auroraco.libnet.info/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Aurora Public Library",
+      "location": "Aurora, Colorado",
+      "sources": [
+        "https://auroraco.libnet.info/",
+        "https://auroraco.libnet.info/makerspace",
+        "https://auroraco.libnet.info/museum",
+        "https://auroraco.libnet.info/meetingrooms"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

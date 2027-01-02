@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.thelibrary.org/",
-    "https://www.thelibrary.org/databases",
-    "https://www.thelibrary.org/left-sidebar/stream-%26-download",
-    "https://www.thelibrary.org/maker-space",
-    "https://www.thelibrary.org/right-sidebar/check-out-family-passes",
-    "https://www.thelibrary.org/right-sidebar/library-cards",
-    "https://www.thelibrary.org/standard-pages/hot-spots",
-    "https://www.thelibrary.org/standard-pages/interlibrary-loan"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.thelibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Springfield-Greene County Library District",
+      "location": "Springfield, Missouri",
+      "sources": [
+        "https://www.thelibrary.org/right-sidebar/library-cards",
+        "https://www.thelibrary.org/right-sidebar/check-out-family-passes",
+        "https://www.thelibrary.org/left-sidebar/stream-%26-download",
+        "https://www.thelibrary.org/standard-pages/hot-spots",
+        "https://www.thelibrary.org/standard-pages/interlibrary-loan",
+        "https://www.thelibrary.org/maker-space",
+        "https://www.thelibrary.org/databases",
+        "https://www.thelibrary.org/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

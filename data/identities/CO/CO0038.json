@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.durangoco.gov/1114/Reserve-a-Community-Room",
-    "https://www.durangoco.gov/1124/Print-From-Anywhere",
-    "https://www.durangoco.gov/1605/Digital-Materials-Library-App",
-    "https://www.durangoco.gov/401/Digital-Resources-Services",
-    "https://www.durangoco.gov/Library"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.durangoco.gov/Library",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Durango Public Library",
+      "location": "Durango, CO",
+      "sources": [
+        "https://www.durangoco.gov/Library",
+        "https://www.durangoco.gov/1114/Reserve-a-Community-Room",
+        "https://www.durangoco.gov/1124/Print-From-Anywhere",
+        "https://www.durangoco.gov/401/Digital-Resources-Services",
+        "https://www.durangoco.gov/1605/Digital-Materials-Library-App"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

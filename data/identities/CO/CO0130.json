@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.westminsterco.gov/166/Libraries",
-    "https://www.westminsterco.gov/171/Services",
-    "https://www.westminsterco.gov/495/Meeting-Study-Room-Reservations",
-    "https://www.westminsterco.gov/507/Library-of-Things",
-    "https://www.westminsterco.gov/527/Adventure-Pass",
-    "https://www.westminsterco.gov/535/WPL-at-Home",
-    "https://www.westminsterco.gov/536/Digital-Media",
-    "https://www.westminsterco.gov/537/Research-Learning"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.westminsterco.gov/171/Services",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Westminster Public Library",
+      "location": "Westminster, CO",
+      "sources": [
+        "https://www.westminsterco.gov/166/Libraries",
+        "https://www.westminsterco.gov/171/Services",
+        "https://www.westminsterco.gov/536/Digital-Media",
+        "https://www.westminsterco.gov/527/Adventure-Pass",
+        "https://www.westminsterco.gov/537/Research-Learning",
+        "https://www.westminsterco.gov/495/Meeting-Study-Room-Reservations",
+        "https://www.westminsterco.gov/535/WPL-at-Home",
+        "https://www.westminsterco.gov/507/Library-of-Things"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

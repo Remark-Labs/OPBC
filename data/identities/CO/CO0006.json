@@ -1,12 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.pagosalibrary.org/",
-    "https://www.pagosalibrary.org/e-books-resources",
-    "https://www.pagosalibrary.org/library-cards",
-    "https://www.pagosalibrary.org/makerspace",
-    "https://www.pagosalibrary.org/notary-public",
-    "https://www.pagosalibrary.org/tech-time"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.pagosalibrary.org/hours-location",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Upper San Juan Library District",
+      "location": "Pagosa Springs, CO",
+      "sources": [
+        "https://www.pagosalibrary.org/",
+        "https://www.pagosalibrary.org/library-cards",
+        "https://www.pagosalibrary.org/notary-public",
+        "https://www.pagosalibrary.org/tech-time",
+        "https://www.pagosalibrary.org/makerspace",
+        "https://www.pagosalibrary.org/e-books-resources",
+        "https://www.pagosalibrary.org/hours-location"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

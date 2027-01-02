@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.meekerlibrary.org/",
-    "https://www.meekerlibrary.org/computer-internet-printing",
-    "https://www.meekerlibrary.org/digital-resources",
-    "https://www.meekerlibrary.org/download-stream",
-    "https://www.meekerlibrary.org/faqs",
-    "https://www.meekerlibrary.org/library-policies",
-    "https://www.meekerlibrary.org/read-together-kits",
-    "https://www.meekerlibrary.org/seed-library"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.meekerlibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Meeker Regional Library District",
+      "location": "Meeker CO",
+      "sources": [
+        "https://www.meekerlibrary.org/",
+        "https://www.meekerlibrary.org/faqs",
+        "https://www.meekerlibrary.org/computer-internet-printing",
+        "https://www.meekerlibrary.org/digital-resources",
+        "https://www.meekerlibrary.org/seed-library",
+        "https://www.meekerlibrary.org/download-stream",
+        "https://www.meekerlibrary.org/read-together-kits",
+        "https://www.meekerlibrary.org/library-policies"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.lovelandpubliclibrary.org/",
-    "https://www.lovelandpubliclibrary.org/information/library-basics/borrowing-information",
-    "https://www.lovelandpubliclibrary.org/information/library-basics/get-a-library-card",
-    "https://www.lovelandpubliclibrary.org/research-download/download-stream",
-    "https://www.lovelandpubliclibrary.org/services/adults/outreach-homebound",
-    "https://www.lovelandpubliclibrary.org/services/adults/seed-library",
-    "https://www.lovelandpubliclibrary.org/services/technology/computer-lab",
-    "https://www.lovelandpubliclibrary.org/services/technology/makerspace-lab"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.lovelandpubliclibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Loveland Public Library",
+      "location": "Loveland, CO",
+      "sources": [
+        "https://www.lovelandpubliclibrary.org/",
+        "https://www.lovelandpubliclibrary.org/information/library-basics/get-a-library-card",
+        "https://www.lovelandpubliclibrary.org/information/library-basics/borrowing-information",
+        "https://www.lovelandpubliclibrary.org/services/adults/seed-library",
+        "https://www.lovelandpubliclibrary.org/research-download/download-stream",
+        "https://www.lovelandpubliclibrary.org/services/technology/makerspace-lab",
+        "https://www.lovelandpubliclibrary.org/services/technology/computer-lab",
+        "https://www.lovelandpubliclibrary.org/services/adults/outreach-homebound"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
