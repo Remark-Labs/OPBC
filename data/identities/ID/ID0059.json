@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://mccall.id.us/162/McCall-Public-Library",
-    "https://mccall.id.us/177/Use-the-Library",
-    "https://mccall.id.us/457/Read-Listen-Watch",
-    "https://mccall.id.us/458/Research-Learn-Create",
-    "https://mccall.id.us/461/E-Books-Tech",
-    "https://mccall.id.us/464/Beyond-the-Books",
-    "https://mccall.id.us/466/Idaho-Room-Digital-History-Collection",
-    "https://mccall.id.us/467/Library-Resources"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://mccall.id.us/162/McCall-Public-Library",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "McCall Public",
+      "location": "McCall, ID",
+      "sources": [
+        "https://mccall.id.us/162/McCall-Public-Library",
+        "https://mccall.id.us/177/Use-the-Library",
+        "https://mccall.id.us/464/Beyond-the-Books",
+        "https://mccall.id.us/461/E-Books-Tech",
+        "https://mccall.id.us/467/Library-Resources",
+        "https://mccall.id.us/457/Read-Listen-Watch",
+        "https://mccall.id.us/458/Research-Learn-Create",
+        "https://mccall.id.us/466/Idaho-Room-Digital-History-Collection"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

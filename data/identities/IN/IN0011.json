@@ -10,16 +10,25 @@
       "sources": [
         "https://loogootee.in.gov/library"
       ]
+    },
+    {
+      "role": "library",
+      "url": "https://loogootee.lib.in.us/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-2.txt.gz",
+      "name": "Loogootee Public Library",
+      "location": "Loogootee, Indiana",
+      "sources": [
+        "https://loogootee.lib.in.us/",
+        "https://loogootee.lib.in.us/services-we-provide/",
+        "https://loogootee.lib.in.us/policies-2/",
+        "https://loogootee.lib.in.us/libby-app/",
+        "https://loogootee.lib.in.us/pure-flix/",
+        "https://loogootee.lib.in.us/evergreen-2/",
+        "https://loogootee.lib.in.us/local-yearbooks/"
+      ]
     }
   ],
-  "unresolved": [
-    "https://loogootee.lib.in.us/",
-    "https://loogootee.lib.in.us/evergreen-2/",
-    "https://loogootee.lib.in.us/libby-app/",
-    "https://loogootee.lib.in.us/local-yearbooks/",
-    "https://loogootee.lib.in.us/policies-2/",
-    "https://loogootee.lib.in.us/pure-flix/",
-    "https://loogootee.lib.in.us/services-we-provide/"
-  ],
+  "unresolved": [],
   "attempted": null
 }

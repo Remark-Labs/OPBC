@@ -1,5 +1,11 @@
 # Decisions
 
+## 2027-01-02 · Worker 5 · Identity review 3
+
+- ID0035’s city site hosts both the library and municipal pool. Only the library and library policy pages support claims. The pool’s season pass is unrelated and contributes no claims.
+- ID0024, ID0062 and ID0099 lacked a full match even on the linked hours or contact pages. ID0040 yielded a title only. The remaining unresolved Idaho systems in this group reached eight pages without a single-page name and location match.
+- IN0001 and IN0005 lack library-specific evidence on shared Indiana sources. IN0002 remains pending because Odon’s municipal spelling differs from the survey and the original site has no corroborating library text. IN0003 and IN0009 reached eight pages without a match. IN0011’s own homepage confirms the same library as the city page.
+
 ## 2027-01-02 · Worker 5 · Identity review 2
 
 - AR0083’s vendor page identifies the Hazen branch of the Prairie County system and gives the Hazen address. All four URLs are under the same library profile. It remains a vendor-only record for read counting.

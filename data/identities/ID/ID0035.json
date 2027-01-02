@@ -1,9 +1,19 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://grangeville.us/grangeville-centennial-library/",
-    "https://grangeville.us/grangeville-centennial-library/library-programs-policies/",
-    "https://grangeville.us/swimming-pool/city-pool-4/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://grangeville.us/grangeville-centennial-library/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Grangeville Centennial",
+      "location": "Grangeville Idaho",
+      "sources": [
+        "https://grangeville.us/grangeville-centennial-library/",
+        "https://grangeville.us/swimming-pool/city-pool-4/",
+        "https://grangeville.us/grangeville-centennial-library/library-programs-policies/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
