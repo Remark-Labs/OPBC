@@ -1,5 +1,10 @@
 # Decisions
 
+## 2027-01-02 · Worker 5 · Identity review 5
+
+- IN0064, IN0110 and IN0119 identify the library and location together on their contact pages. IN0115’s room list gives the Wyandotte and Wea Prairie branches in Lafayette. Excluded the West Lafayette entry from the identity excerpt.
+- IN0066, IN0083 and IN0129 use local name variants. Matched the public street, city, state and ZIP against the original FY 2024 administrative entity rows and saved each local name at its exact URL. IN0109 has a survey city spelling discrepancy. IN0131 lists a PO box between the street and city, so it remains pending. IN0094 lacks independent proof for the shared pages. IN0113 did not provide a linked location page. Other unresolved entries lack complete evidence within the reviewed pages.
+
 ## 2027-01-02 · Worker 5 · Identity review 4
 
 - AR0078 follow-up from review 2. Decatur’s official page names Iva Jane Peek Public Library. Its 121 N. Main St., Decatur, AR 72722 matches the coordinator’s original survey row at 121 N. MAIN STREET, ZIP 72722. Registered only that URL and retained both city name forms. AR0080 and IN0002 remain unresolved.
