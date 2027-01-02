@@ -1,10 +1,49 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.townofbroadus.com/library",
-    "https://prco.mt.gov/Library",
-    "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
-    "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+  "proofs": [
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=855",
+      "date_read": "2027-01-02",
+      "snapshot": "id-aspen-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=855"
+      ],
+      "name": "Henry A Malley Memorial Library",
+      "location": "Broadus, MT 59317-0345",
+      "website": "http://prco.mt.gov/Library"
+    },
+    {
+      "url": "https://prco.mt.gov/Library",
+      "date_read": "2027-01-01",
+      "snapshot": "id-mt10-listed-2027-01-01.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://prco.mt.gov/Library"
+      ],
+      "listed_by": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=855",
+      "name": "Henry Malley Memorial Library"
+    },
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-members-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29"
+      ],
+      "linked_to": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=855"
+    },
+    {
+      "url": "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-program-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+      ],
+      "linked_to": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=855"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

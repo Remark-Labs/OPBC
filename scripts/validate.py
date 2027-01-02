@@ -232,6 +232,14 @@ def validate(root):
             "administrative addresses must match the FY2024 survey extract")
     offices = load(office_file)
     require(offices.keys() == roster.keys(), "survey address IDs differ from roster")
+    montana = root / "data/montana-survey.json"
+    require(hashlib.sha256(montana.read_bytes()).hexdigest() ==
+            "eb48fec61e5662c6289808ff5d7e3cfeb00374a7e801153debc989a5bc010e7f",
+            "Montana IDs and phones must match the FY2024 survey")
+    contacts = load(montana)
+    require(contacts.keys() == {k for k in roster if roster[k]["state"] == "MT"}, "Montana survey keys differ")
+    for key, row in contacts.items():
+        offices[key].update(row)
     aliases = load(root / "data/identity-aliases.json")
     for key, alias in aliases.items():
         require(key in roster, "unknown library alias")
@@ -280,12 +288,12 @@ def validate(root):
                 review_path = root / "data/reviews" / path.name
                 require(review_path.is_file() and "local_status" in load(review_path),
                         "partner membership alone requires a local access review")
-            if (any(("table_section" in rules.get(p["url"], {}) or
+            if (any(("website" in p or "table_section" in rules.get(p["url"], {}) or
                      rules.get(p["url"], {}).get("match") in {"state_offices", "state_counties", "county_offices"}) and "linked_to" not in p
                     for p in identity["proofs"]) and not any(
                         p["role"] == "library" for p in identity["proofs"])):
                 require((root / "data/reviews" / path.name).is_file(),
-                        "state table alone requires a local access review")
+                        "state listing alone requires a local access review")
             require(all((path.stem, p["url"]) not in withdrawn for p in identity["proofs"]),
                     "withdrawn location proof reused as identity evidence")
             count += 1

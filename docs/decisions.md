@@ -86,6 +86,46 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Montana directory links and public access
+
+Checked 12 flagged Montana systems against the Montana
+State Library’s ASPeN profiles and the original FY 2024 survey. All 12
+matched by state-assigned ID, name or documented alias, street, town,
+state, ZIP and telephone. Confirmed wrong assignments 0. Of 134 perks,
+removed two and re-cited four, leaving 132. Narrowed one card answer.
+Ten have local evidence. The other two still need local review.
+Across all 84 systems, 70 have verified sources, two have access attempts
+only and 12 others still have unresolved sources.
+
+- For Butte and North Jefferson, the [provider](https://montana.overdrive.com/support/card)
+  gives the roster names. The [public member list](https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29)
+  uses the corresponding profile names and towns. Kept both citations
+  with the service terms. North Jefferson’s robots timeout on January 2
+  was the first later-day retry. The next is due January 3.
+- Removed a courier claim for Lincoln County. The January 1
+  [Plains policy](https://plainslibrary.org/partner-libraries/) describes
+  service to its own patrons. For Harlem, the [lender’s own policy](https://havrehilllibrary.org/about/)
+  establishes only that Havre-Hill accepts Harlem cards. Kept that direction.
+- The [Rocky Boy profile](https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1000)
+  and January 1 member list describe academic participation. Removed the
+  digital claim. The January 1 [grant](https://www.imls.gov/grants/awarded/nae-250426-ols-21)
+  and [earlier award](https://www.imls.gov/grants/awarded/ng-03-18-0164-18)
+  cannot establish public borrowing terms. Retired these discovery pages
+  and the academic member entry. Preserved the local Retry-After finding.
+  The state profile alone leaves the record provisional. Count all open
+  negative findings separately from final statuses for the same reason.
+- For eight local sites, saved the state directory’s exact website link
+  target alongside the listing. Limited shared sites to the listed path.
+  For Plains the listed www address returned a 301 to the bare domain
+  on January 2. The local phone and town also match. For Boulder, the
+  county page identifies the system, library, location, phone and site.
+- Retired two unused January 1 discovery visits. The [Broadus town page](https://www.townofbroadus.com/library)
+  gives 101 South Lincoln, while the survey and profile give 102. Used
+  the listed county library page without inferring an address from the
+  county header. For Petroleum County, the profile links directly to
+  the library’s Wix page. The [county department](https://petroleumcountymt.org/departments/library-department/)
+  supplied no claims.
+
 ## 2027-01-02 · Montana shared collections and local borrowing
 
 Checked 33 flagged systems with state or Plains sources. Resolved 21

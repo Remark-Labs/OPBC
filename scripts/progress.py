@@ -121,7 +121,8 @@ def render(root, day):
     missing = size - records
     reviewed = records - len(pending)
     outages = [key for key, status in pending if status == "site_unreachable"]
-    final = records - len(outages)
+    provisional_empty = sum(status == "nothing_found" for _, status in pending)
+    final = records - len(outages) - provisional_empty
     attempts_due = 0
     for key in outages:
         path = root / f"data/reviews/{key}.json"
@@ -143,7 +144,8 @@ def render(root, day):
                       (root / "data/reviews" / (k + ".json")).exists()}
     rows = [
         ("1. Final library statuses", f"{final:,}", f"{size-final:,}",
-         f"Missing files: {missing:,}. Provisional outages: {len(outages):,}."),
+         f"Missing files: {missing:,}. Provisional outages: {len(outages):,}. "
+         f"Incomplete negative findings: {provisional_empty:,}."),
         ("2. Site coverage", f"{reviewed:,}", f"{size-reviewed:,}",
          f"{missing:,} missing and {len(pending):,} access or identity reviews open. Outstanding retry days: {attempts_due}."),
         ("3. Perk evidence", f"{perks+benefits:,} perks checked", f"{missing:,} systems and {204-topics} state topics to review",
@@ -197,6 +199,7 @@ def render(root, day):
         f"{partner_only['site_unreachable']} remained unreachable after retries and",
         f"{partner_only['pending']} still need local review. These systems stay outside the read count.",
         f"Of the {len(outages)} provisional outages, {partner_outages} have partner evidence.",
+        "A `nothing_found` record with an open access or identity review remains provisional.",
         "A missing website, blocked visit or outage",
         "requires individual site review. Outages also remain provisional for condition 1 until",
         "two later, distinct UTC retry days are documented.", "",

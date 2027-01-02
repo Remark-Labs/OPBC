@@ -13,12 +13,50 @@
         "https://www.harlempubliclibrary.org/resources",
         "https://www.harlempubliclibrary.org/services"
       ]
+    },
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1009",
+      "date_read": "2027-01-02",
+      "snapshot": "id-aspen-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1009"
+      ],
+      "name": "Harlem Public Library",
+      "location": "Harlem, MT 59526",
+      "website": "http://harlempubliclibrary.org"
+    },
+    {
+      "url": "https://havrehilllibrary.org/about/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-honored-2027-01-01.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://havrehilllibrary.org/about/"
+      ],
+      "linked_to": "https://www.harlempubliclibrary.org/about"
+    },
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-members-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29"
+      ],
+      "linked_to": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1009"
+    },
+    {
+      "url": "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-program-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+      ],
+      "linked_to": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1009"
     }
   ],
-  "unresolved": [
-    "https://havrehilllibrary.org/about/",
-    "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
-    "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
-  ],
+  "unresolved": [],
   "attempted": null
 }
