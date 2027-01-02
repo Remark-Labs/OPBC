@@ -86,6 +86,13 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · New Hampshire digital collection
+
+- Checked 18 flagged systems. All have verified source links. Confirmed wrong assignments 0. Removed 0 perks and re-cited 36 local perks. Re-cited the state book entry and added a separate state magazine entry. The state reader guide explicitly names all three formats, eligibility, book loan limits and magazine availability. The earlier collection policy described possible formats.
+- Matched the provider’s exact library entry to eight local sites and ten independent directory rows. Each row agrees with the survey name, street, municipality, county, ZIP and phone. The only New Hampshire survey name containing Patten is Patten-North Haverhill Library. Accepted “Patten Library” only with that office match and a check that dropping the exact town accounts for the entire difference. Kept Hill Library in Strafford separate from Hill Public Library in Hill.
+- Chichester’s town page labels its address “Town Library” and gives the survey street, town, state, ZIP and phone together. Troy’s About page joins the library name and address without spaces. Tarbell’s title-only homepage remains an access finding in the review. Its benefit evidence comes from the member list and guide. Used Gilsum’s verified municipal library page because a directory phone differed from the survey.
+- Retained every local review, including the access exclusions. None of these partner sources establishes local sign-up or card fees.
+
 ## 2027-01-02 · Finger Lakes member links and lending partners
 
 - Checked 19 New York records containing 385 perks. All 19 now have complete source attribution. Confirmed wrong-library assignments 0. Removed 0 perks and re-cited 6. Local access reviews and retry history are unchanged.
