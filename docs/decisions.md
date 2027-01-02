@@ -1,5 +1,11 @@
 # Decisions
 
+## 2027-01-02 · Retired digital platforms and PR #235
+
+- [Texas State Library](https://www.tsl.texas.gov/node/70472) confirms Boundless shut down. [San José](https://www.sjpl.org/faq/boundless/) dates the vendor closure to December 2025. [Princeton](https://princetonpl.org/e-books/) confirms the eRead Illinois transition. The archived [Long Beach page](https://www.longbeach.lib.ms.us/library-links/about/services-offered/) identifies Axis360 as the earlier name. Some local resource pages still advertise the retired app.
+- Reviewed references across local and state records. Removed ten unsupported offers from nine systems, retained all original snapshots and added validation for both retired names on digital books and streaming records. Kept separately supported services, including the South Jersey subscription, Libby and Reading Arizona. Removed the old app directions and associated loan limits from the Peru eRead Illinois claim. No replacement app inferred.
+- Reconciled the 25 records from PR #235. IL0363 and IL0447 had substantive local pages before later rate limits. IL0462 remains missing after an access refusal. No rate limit or access refusal counted as an outage.
+
 ## 2027-01-02 · Washington and local review reconciliation through PR #233
 
 - Reviewed all four Washington topics across 17 public pages. Matched 76 excerpts to 14 archived texts for 20 benefits. The [State Library](https://washstatelib.libguides.com/DigitalResourcesHub/NeedAssistance) requires its own current card for subscription databases. Kept the nine named newspaper resources distinct. The [former statewide Gale project](https://washstatelib.libguides.com/Statewide_Database_Licensing_SDL_Project/SDL_News) anticipated closure in June 2025. The [Palace guide](https://washstatelib.libguides.com/Palace_Project) confirms a contract only through 2026. Neither is counted as current. The independent BiblioBoard web option uses location.
