@@ -1,12 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://ocpl.lib.in.us/",
-    "https://ocpl.lib.in.us/policies/circulation-policy/",
-    "https://ocpl.lib.in.us/policies/evergreen-indiana-shared-circulation-policy/",
-    "https://ocpl.lib.in.us/policies/internet-access-policy/",
-    "https://ocpl.lib.in.us/policies/libby/",
-    "https://ocpl.lib.in.us/policies/meeting-room-policy/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://ocpl.lib.in.us/contact/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Ohio County Public Library",
+      "location": "Rising Sun, IN",
+      "sources": [
+        "https://ocpl.lib.in.us/",
+        "https://ocpl.lib.in.us/policies/circulation-policy/",
+        "https://ocpl.lib.in.us/policies/meeting-room-policy/",
+        "https://ocpl.lib.in.us/policies/evergreen-indiana-shared-circulation-policy/",
+        "https://ocpl.lib.in.us/policies/libby/",
+        "https://ocpl.lib.in.us/policies/internet-access-policy/",
+        "https://ocpl.lib.in.us/contact/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

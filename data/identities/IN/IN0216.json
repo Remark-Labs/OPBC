@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://browncountylibrary.info/",
-    "https://browncountylibrary.info/e-resources/",
-    "https://browncountylibrary.info/faq/",
-    "https://browncountylibrary.info/ill/",
-    "https://browncountylibrary.info/library-cards/",
-    "https://browncountylibrary.info/meeting-rooms-2020/",
-    "https://browncountylibrary.info/policies/",
-    "https://browncountylibrary.info/print/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://browncountylibrary.info/faq/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Brown County Public Library",
+      "location": "Nashville, Indiana",
+      "sources": [
+        "https://browncountylibrary.info/",
+        "https://browncountylibrary.info/library-cards/",
+        "https://browncountylibrary.info/e-resources/",
+        "https://browncountylibrary.info/faq/",
+        "https://browncountylibrary.info/policies/",
+        "https://browncountylibrary.info/ill/",
+        "https://browncountylibrary.info/meeting-rooms-2020/",
+        "https://browncountylibrary.info/print/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

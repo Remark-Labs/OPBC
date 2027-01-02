@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.bburglibrary.net/",
-    "https://www.bburglibrary.net/ebooks",
-    "https://www.bburglibrary.net/faq",
-    "https://www.bburglibrary.net/learning-research",
-    "https://www.bburglibrary.net/my-library-card",
-    "https://www.bburglibrary.net/remoteprinting",
-    "https://www.bburglibrary.net/servicesnumbered",
-    "https://www.bburglibrary.net/yourbplcard"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.bburglibrary.net/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Brownsburg Library",
+      "location": "Brownsburg, IN",
+      "sources": [
+        "https://www.bburglibrary.net/",
+        "https://www.bburglibrary.net/yourbplcard",
+        "https://www.bburglibrary.net/ebooks",
+        "https://www.bburglibrary.net/faq",
+        "https://www.bburglibrary.net/my-library-card",
+        "https://www.bburglibrary.net/learning-research",
+        "https://www.bburglibrary.net/remoteprinting",
+        "https://www.bburglibrary.net/servicesnumbered"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
