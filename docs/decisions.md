@@ -66,6 +66,23 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Check what each location actually describes
+
+The Florida review withdrew FL0025’s Museum of Miami address. I screened
+1,707 local proofs for nearby survey street numbers and possible venue or
+listing references in the cached text and URL. Reviewing the 12 leads
+identified two more false location matches in my earlier work. NH0064 used
+Fuller Gardens and MI0056 used a local history book title. I re-read the
+library directions in North Hampton (239 Atlantic Avenue) and the library
+contact page in Cedar Springs (107 N. Main Street) and saved replacement
+proofs. FL0025 still needs verification.
+
+Count these three incorrect proofs separately from confirmed wrong-library
+assignments (zero identified here). The two new fixes leave all 60 perks
+unchanged, with zero removals and zero re-citations. The screening rules
+can miss other errors. Reject these pages as identity evidence for these
+IDs in validation and inspect the subject of each future location match.
+
 ## 2027-01-02 · Montana identity review and worker updates through PR #276
 
 - Resolved 29 flagged systems with 87 dated page entries. Re-read 20 local sites and nine public Montana State Library directory profiles. Read the [participant list](https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29) and [program description](https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/) once each, then retained the applicable excerpts for each system. Compared the 192 existing perks and every card claim against the prior records. No confirmed wrong assignments, removals or re-citations.
