@@ -126,6 +126,12 @@ def partner_registry(root):
     for url, rule in partners.items():
         program = rule.get("match") == "program"
         required = {"role", "state", "heading", "match"}
+        if rule["match"] == "state_members":
+            required.add("section")
+            require(rule["role"] == "state_library" and rule["state"] in STATE_NAMES
+                    and STATE_NAMES[rule["state"]] in rule["heading"],
+                    "state membership heading must identify the state")
+            text(rule["section"], "public library section")
         if rule["match"] == "statewide":
             required |= {"service", "type", "quote"}
             require(rule["role"] == "state_library" and rule["state"] in STATE_NAMES,
@@ -156,12 +162,12 @@ def partner_registry(root):
         require(rule["role"] in {"state_library", "vendor", "parent"} and rule["state"] in STATE_NAMES,
                 "expected partner role and jurisdiction")
         text(rule["heading"], "specific partner page heading")
-        require(rule["match"] in {"name", "name_city", "joined_name_city", "program", "statewide"},
+        require(rule["match"] in {"name", "name_city", "joined_name_city", "program", "statewide", "state_members"},
                 "unknown partner match")
         if program:
             member = partners.get(rule["membership_url"], {})
             require(rule["role"] == "state_library" and member.get("state") == rule["state"]
-                    and member.get("match") in {"name", "name_city"}, "missing named membership list")
+                    and member.get("match") in {"name", "name_city", "state_members"}, "missing named membership list")
     return partners
 
 
@@ -182,6 +188,10 @@ def check_link(proof, lib, lines, rules, anchors, names):
     require(rule["heading"] in lines, "partner heading missing")
     target = proof["linked_to"]
     member = rules.get(rule["membership_url"], {}) if rule["match"] == "program" else rule
+    if member.get("match") == "state_members":
+        require(rule["match"] == "program" and target == rule["membership_url"]
+                and anchors.get(target) == "state_library", "missing direct state membership row")
+        return
     prefix = member.get("directory_prefix")
     from_directory = (prefix and anchors.get(target) == "state_library"
                       and target.startswith(prefix) and target[len(prefix):].isdecimal())
@@ -291,6 +301,18 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases):
         lines = [space(line) for line in raw.splitlines() if line.strip()]
         check_link(proof, lib, lines, rules, anchors, names)
         return urls
+    rule = rules.get(proof["url"], {})
+    if rule.get("match") == "state_members":
+        require(proof["role"] == rule["role"] == "state_library"
+                and lib["state"] == rule["state"] and urls == [proof["url"]],
+                "state membership only proves its own directory entry")
+        name, city = proof["name"], proof["location"]
+        require(name_re(lib).fullmatch(plain(name)) and words(city) == words(lib["city"]),
+                "state membership differs from roster")
+        lines = [line.strip() for line in raw.splitlines() if line.strip()]
+        require(lines == [rule["heading"], rule["section"], name + ", " + city],
+                "expected state heading, public section and one complete member row")
+        return urls
     body = space(raw)
     for field in ("name", "location"):
         text(proof[field], field)
@@ -347,7 +369,8 @@ def check_identity(lib, record, identity, folder, legacy=None, rules=None, names
             check_statewide_use(record, proof, local, rules[proof["url"]])
         if "linked_to" in proof and rules[proof["url"]]["match"] == "program":
             required = (rules[proof["url"]]["membership_url"], proof["linked_to"])
-            require(required in member_links, "no matching program membership proof")
+            if rules.get(required[0], {}).get("match") != "state_members":
+                require(required in member_links, "no matching program membership proof")
         require(proven.isdisjoint(urls), "duplicate identity proof")
         proven.update(urls)
     pending = identity["unresolved"]
