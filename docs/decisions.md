@@ -5028,6 +5028,13 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, source review IL0309–IL0346
+
+- Confirmed Malta using the full name and footer address on its homepage, Marquette Heights and Millstadt. The [Maple Park homepage](https://sites.google.com/site/mapleparklibrary/) omits District but matches the survey street and ZIP, with a PO box between street and city.
+- IL0343. Linked the exact Filger Public Library entry on the [Alliance list](https://alliance.overdrive.com/support/card) to the existing Minonk proof. Kept the local benefit review open.
+- IL0312 returned no readable text. IL0316 reverses the order of District and Public Library and lacks a ZIP. IL0320 omits South from the survey street. IL0324 lacks a local match on the homepage, contact and history pages. IL0346 uses “Momence Il” in a mailing instruction. Kept all five unresolved.
+- IL0311, IL0313, IL0317, IL0326, IL0328, IL0329, IL0333 and IL0334 retain existing partner or access reviews. IL0309, IL0314, IL0319, IL0327, IL0331, IL0335 and IL0345 lack a complete match within eight pages.
+
 ## Worker 2, 2027-01-02, source review IL0275–IL0307
 
 - Verified Lansing, Lemont and Lexington. The [Lovington homepage](https://www.lovingtonpld.us/) confirms the district and street address. Ignored place names in book titles on the About page.

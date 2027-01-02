@@ -1,12 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.maltalibrary.org/",
-    "https://www.maltalibrary.org/dolly-parton-s-imagination-library",
-    "https://www.maltalibrary.org/ebooks",
-    "https://www.maltalibrary.org/get-a-library-card",
-    "https://www.maltalibrary.org/policies",
-    "https://www.maltalibrary.org/resources"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.maltalibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Malta Township Public Library",
+      "location": "Malta IL",
+      "sources": [
+        "https://www.maltalibrary.org/",
+        "https://www.maltalibrary.org/get-a-library-card",
+        "https://www.maltalibrary.org/resources",
+        "https://www.maltalibrary.org/ebooks",
+        "https://www.maltalibrary.org/policies",
+        "https://www.maltalibrary.org/dolly-parton-s-imagination-library"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
