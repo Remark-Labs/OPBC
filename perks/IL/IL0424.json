@@ -1,0 +1,390 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Books, audiobooks and magazines",
+      "details": "One week for magazines and new fiction, three weeks for other titles in this group",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/materials",
+      "date_read": "2027-01-01",
+      "quote": "Books, Audiobooks, & Magazines Magazines and new fiction check out for 1 week. Everything else checks out for 3 weeks"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Games",
+      "details": "Game loans",
+      "limits": "Seven days with one renewal",
+      "restrictions": "Adult cards. Return games to the local circulation desk.",
+      "url": "https://www.peoriaheightslibrary.com/materials",
+      "date_read": "2027-01-01",
+      "quote": "Games & Learning Toys 7 day checkout, one renewal on adult library cards Games must be returned to the Peoria Heights Public Library circulation desk. Games cannot be returned in the book drop or other libraries."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "eBooks and digital audiobooks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/materials",
+      "date_read": "2027-01-01",
+      "quote": "e-Books and e-Audiobooks are both available on Libby and the Palace Project App, downloadable from Google Play or the App Store.​​"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Palace Project",
+      "details": "eBooks and digital audiobooks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/materials",
+      "date_read": "2027-01-01",
+      "quote": "e-Books and e-Audiobooks are both available on Libby and the Palace Project App, downloadable from Google Play or the App Store.​​"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Energy meters",
+      "details": "Two meters available to measure appliance power use",
+      "limits": "Three weeks",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/materials",
+      "date_read": "2027-01-01",
+      "quote": "Two energy meters are available to borrow for 3 weeks and learn how much power your appliances are using."
+    },
+    {
+      "type": "seed_library",
+      "name": "Community Seed Library",
+      "details": "Borrow seed packets and optionally return harvested seeds",
+      "limits": "Five packets at a time",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/materials",
+      "date_read": "2027-01-01",
+      "quote": "Patrons can checkout 5 seed packets at a time, and are encouraged to \"return\" seeds by saving from their harvest. Donations of seed packets, both new and opened, are also welcomed.​"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Heights Herald",
+      "details": "Digitized newspaper archive from 1941 to 1998",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/materials",
+      "date_read": "2027-01-01",
+      "quote": "The Heights Herald Newspaper Archive Dive into 19,878 digitized pages of Peoria Heights history, from 1941-1998."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "AGRICOLA",
+      "details": "Agricultural citations",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/materials",
+      "date_read": "2027-01-01",
+      "quote": "AGRICOLA Containing bibliographic records from the U.S. Department of Agriculture's National Agricultural Library, AGRICOLA provides millions of citations relating to the field of agriculture."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Auto Repair Source",
+      "details": "Vehicle service and repair instructions",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/materials",
+      "date_read": "2027-01-01",
+      "quote": "Auto Repair Source Powered by MOTOR, Auto Repair Source provides library users with “do-it-yourself” service and repair information for thousands of domestic and imported cars, SUVs, vans and light trucks."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Biography Reference Source",
+      "details": "Searchable full-text biographies",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/materials",
+      "date_read": "2027-01-01",
+      "quote": "Biography Reference Source Thousands of full-text biographies, including the complete full text of Biography and Biography Today. In addition to keyword search, users can locate biographies by subject occupation, activity, nationality, gender, birthplace and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business Source Elite",
+      "details": "Business research",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/materials",
+      "date_read": "2027-01-01",
+      "quote": "Business Source Elite Business Source Elite encompasses a selection of business disciplines, offering access to 492 active full-text journals, along with abstracted and indexed journals."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eBook Subscription: Public Library Collection",
+      "details": "General reference eBooks for adults and children",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/materials",
+      "date_read": "2027-01-01",
+      "quote": "eBook Subscription: Public Library Collection E-books covering a wide range of topics such as self-help, fitness, games, hobbies and cooking. This general reference e-book collection features titles for both adults and juveniles, as well as best-selling and recommended titles from selected publishers."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ethnic Diversity Source",
+      "details": "Research on ethnic groups and cultures",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/materials",
+      "date_read": "2027-01-01",
+      "quote": "Ethnic Diversity Source This full-text database covers the culture, traditions, social treatment and lived experiences of different ethnic groups in America."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Explore More Illinois",
+      "details": "Free and discounted admission to museums and attractions statewide",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/materials",
+      "date_read": "2027-01-01",
+      "quote": "Explore More Ilinois Make reservations for free and discounted passes to attractions and museums all over the state."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Source: Consumer Edition",
+      "details": "Consumer health publications",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/materials",
+      "date_read": "2027-01-01",
+      "quote": "Health Source: Consumer Edition This collection of consumer health information provides access to full-text consumer health magazines and pamphlets."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Learning Express",
+      "details": "Interactive learning tutorials and practice tests",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/materials",
+      "date_read": "2027-01-01",
+      "quote": "Learning Express The LearningExpress suite of eLearning solutions provides interactive tutorials, practice tests, e-books, flashcards and articles for academic skill-building, standardized test preparation, and career development."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Literary Reference Source",
+      "details": "Literary research and synopses",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/materials",
+      "date_read": "2027-01-01",
+      "quote": "Literary Reference Source A full-text literary database covering all genres and time periods, it includes thousands of synopses, critical essays, book reviews, literary journals and author biographies, plus full-text classic novels, short stories and poems."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MAS Complete",
+      "details": "High school research database",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/materials",
+      "date_read": "2027-01-01",
+      "quote": "MAS Complete Designed for high school libraries, MAS Complete is a research database that contains full text for hundreds of magazines and e-books covering news, politics, science, sports, culture and more. It also includes thousands of full-text primary source documents and videos from the Associated Press."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Middle Search Plus",
+      "details": "Middle school magazines, reference books and primary sources",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/materials",
+      "date_read": "2027-01-01",
+      "quote": "Middle Search Plus Middle school magazines, reference e-books, and thousands of primary source documents and videos. Subjects include history, current events, science and sports."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList",
+      "details": "Personalized book recommendations",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/materials",
+      "date_read": "2027-01-01",
+      "quote": "NoveList NoveList helps readers find books that perfectly match their reading preferences and moods. The NoveList Plus database identifies unique story elements that make results relevant and exciting to the reader."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Points of View Reference Center",
+      "details": "Research on different sides of issues",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/materials",
+      "date_read": "2027-01-01",
+      "quote": "Points of View Reference Center Containing resources that present multiple sides of an issue, Points of View Reference Source provides content that can help students assess and develop persuasive arguments and essays, better understand controversial issues and develop analytical thinking skills."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Primary Search",
+      "details": "Elementary school research",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/materials",
+      "date_read": "2027-01-01",
+      "quote": "Primary Search Primary Search is a full-text database of curated content for elementary school libraries. It includes full text for many children's magazines, e-books, and easy-to-read encyclopedic entries written specifically for kids."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Primary Search Reference eBook Subscription",
+      "details": "Elementary reference eBooks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/materials",
+      "date_read": "2027-01-01",
+      "quote": "Primary Search Reference eBook Subscription The Primary Search Reference eBook Collection is offered as a companion to Primary Search, containing reference books from educational publishers and presses."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Science Reference Source",
+      "details": "Science magazines, experiments and lesson plans",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/materials",
+      "date_read": "2027-01-01",
+      "quote": "Science Reference Source Full text for hundreds of science magazines, journals, reference books and videos. The database also contains science experiments, curriculum-aligned lesson plans, and image collection."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Small Engine Repair Source",
+      "details": "Small engine repair guides",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/materials",
+      "date_read": "2027-01-01",
+      "quote": "Small Engine Repair Source This reference database provides detailed guides for small engines, from motorcycles and ATVs to generators and outdoor power equipment."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Wireless access for personal devices",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/about",
+      "date_read": "2027-01-01",
+      "quote": "Patrons are welcome to bring their own device and use our WIFI while abiding by the library's policy on acceptable use. USB-enabled outlets are available around the perimeter of the library near the quiet study nooks."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "12 stations available without appointment",
+      "limits": "Two hours. Stations close 15 minutes before the library.",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/about",
+      "date_read": "2027-01-01",
+      "quote": "All 12 computer stations are open and no appointment is required. Sessions last 2 hours. Stations shut down 15 minutes before closing."
+    },
+    {
+      "type": "document_services",
+      "name": "Printing and copying",
+      "details": "Letter and legal sheets cost $0.10 in black and white or $0.25 in color. For 11×17 the rates are $0.20 and $0.50 respectively.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/about",
+      "date_read": "2027-01-01",
+      "quote": "Prints/Copies are: 10¢ for black and white letter and legal size 25¢ for color letter and legal 20¢ for black and white 11×17 50¢ for color 11×17 All paper is standard weight. We do not offer specialty paper/cardstock compatibility."
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Free scanning at the copier",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/about",
+      "date_read": "2027-01-01",
+      "quote": "Our copier also has scanning capabilities, which are free."
+    },
+    {
+      "type": "document_services",
+      "name": "Princh",
+      "details": "Print from a mobile device",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/about",
+      "date_read": "2027-01-01",
+      "quote": "Printing from a mobile device is available through the app Princh. Instructions can be found at the front desk."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Notary",
+      "details": "Notary appointments",
+      "limits": "unknown",
+      "restrictions": "Bring completed unsigned documents, any required witnesses and current government photo ID with signature. Document restrictions apply.",
+      "url": "https://www.peoriaheightslibrary.com/about",
+      "date_read": "2027-01-01",
+      "quote": "NOTARY Please make sure your documents are fully filled out but NOT signed prior to arrival. If witnesses are needed, patrons are to bring their own. Library staff or patrons will not be solicited to act as witnesses. Please bring your current, government-issued photo ID that includes your signature to your appointment. NOTE! The notary will NOT sign or witness any documents associated with the \"sovereign citizenship\" movement, and can decline to sign any documents without further explanation."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Tax forms",
+      "details": "Paper IRS forms usually available during tax season. Additional printing costs extra.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/about",
+      "date_read": "2027-01-01",
+      "quote": "During tax season, paper forms are usually available in the library, and are limited to what is provided by the IRS. Additional forms can be printed by patrons at the computer stations. Printing fees apply."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Large meeting room",
+      "details": "Reserve through the library director",
+      "limits": "Up to 100 people",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/about",
+      "date_read": "2027-01-01",
+      "quote": "​The large meeting room will accommodate up to 100 people. Users will be subject to meeting room policy. To reserve the room please contact the Library Director."
+    },
+    {
+      "type": "other",
+      "name": "Walker",
+      "details": "Available on request for use in the library",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.peoriaheightslibrary.com/about",
+      "date_read": "2027-01-01",
+      "quote": "A walker is available for use in the library upon request."
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Illinois Talking Book Center",
+      "details": "Free books, playback equipment and mailing both ways",
+      "limits": "unknown",
+      "restrictions": "People unable to read regular print due to a print disability",
+      "url": "https://www.peoriaheightslibrary.com/about",
+      "date_read": "2027-01-01",
+      "quote": "The Illinois Talking Book Center provides free library service for anyone unable to read regular print because of low vision, blindness, or another type of print handicap. They provide books and playback equipment. Books are mailed free to and from library patrons, wherever they reside. There is no charge, whatsoever, to the patron."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.peoriaheightslibrary.com/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.peoriaheightslibrary.com/services-1",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.peoriaheightslibrary.com/materials",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.peoriaheightslibrary.com/about",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.peoriaheightslibrary.com/children-and-young-adults",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    }
+  ]
+}
