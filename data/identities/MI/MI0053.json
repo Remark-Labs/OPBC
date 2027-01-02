@@ -1,8 +1,27 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.carplaketwp.org/general-resources",
-    "https://gldl.overdrive.com/support/card"
+  "proofs": [
+    {
+      "url": "https://publiclibraries.com/state/michigan/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-mi-office-2027-01-01.txt.gz",
+      "role": "directory",
+      "sources": [
+        "https://publiclibraries.com/state/michigan/"
+      ],
+      "name": "Carp Lake Township Library",
+      "location": "White Pine"
+    },
+    {
+      "url": "https://gldl.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mi-gl.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://gldl.overdrive.com/support/card"
+      ],
+      "linked_to": "https://publiclibraries.com/state/michigan/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

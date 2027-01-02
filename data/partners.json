@@ -423,5 +423,78 @@
     "labels": {
       "IL0121": "Crab Orchard Public Library"
     }
+  },
+  "https://slc.overdrive.com/support/card": {
+    "state": "MI",
+    "role": "vendor",
+    "heading": "Support - Suburban Library Cooperative - OverDrive",
+    "match": "name"
+  },
+  "https://mmlc.overdrive.com/support/card": {
+    "state": "MI",
+    "role": "vendor",
+    "heading": "Support - Mideastern Michigan Library Cooperative - OverDrive",
+    "match": "name"
+  },
+  "https://tadl.overdrive.com/support/card": {
+    "state": "MI",
+    "role": "vendor",
+    "heading": "Support - Traverse Area District Library - OverDrive",
+    "match": "name"
+  },
+  "https://mlc.overdrive.com/support/card": {
+    "state": "MI",
+    "role": "vendor",
+    "heading": "Support - Midwest Collaborative for Library Services - OverDrive",
+    "match": "name"
+  },
+  "https://publiclibraries.com/state/michigan/": {
+    "state": "MI",
+    "role": "directory",
+    "match": "office_row",
+    "heading": "Michigan Public Libraries",
+    "vendor_urls": [
+      "https://lakeland.overdrive.com/support/card",
+      "https://slc.overdrive.com/support/card",
+      "https://fuelyourmind.overdrive.com/support/card",
+      "https://upnorth.overdrive.com/support/card",
+      "https://gldl.overdrive.com/support/card",
+      "https://tln.overdrive.com/support/card",
+      "https://woodlands.overdrive.com/support/card",
+      "https://mmlc.overdrive.com/support/card",
+      "https://tadl.overdrive.com/support/card",
+      "https://mlc.overdrive.com/support/card",
+      "https://smdl.overdrive.com/support/card"
+    ]
+  },
+  "https://mcls.org/eresources/vendors/overdrive/": {
+    "state": "MI",
+    "role": "vendor",
+    "match": "collection",
+    "heading": "OverDrive, Inc. - MCLS",
+    "service": "MCLS Digital Libraries",
+    "quote": "MCLS Digital Libraries is a shared, growing collection of digital materials including downloadable eBooks and audiobooks. All content is available to patrons of our 24 participating libraries at mlc.overdrive.com as well as a growing number of reciprocal lending libraries across Michigan. Registered card holders may browse, borrow, and download OverDrive content including eBooks, Audiobooks, and magazines.",
+    "types": [
+      "ebooks_and_audiobooks",
+      "newspapers_and_magazines"
+    ],
+    "membership_urls": [
+      "https://mlc.overdrive.com/support/card"
+    ]
+  },
+  "https://libcoop.net/slc-subscriptions/": {
+    "state": "MI",
+    "role": "vendor",
+    "match": "collection",
+    "heading": "SLC Subscriptions | Suburban Library Cooperative",
+    "service": "Suburban Library Cooperative OverDrive",
+    "quote": "The Suburban Library Cooperative provides subscriptions to the following\ndigital resources for all SLC member library patrons. These\nsubscriptions are recommended by the Advisory Council each spring for\nthe following year, based on the availability of funds in the SLC budget.\nAncestry Library Edition\nAncestry Library Edition is available in the U.S., the UK, Australia, Canada, New Zealand, Denmark, Ireland and Norway, and provides access to billions of historical documents, millions of historical photos, plus local narratives, oral histories, indexes and other resources in over 30,000 databases that span from the 1500s to the 2000s.\nLearn More\nOverDrive eBooks & Magazines",
+    "types": [
+      "ebooks_and_audiobooks",
+      "newspapers_and_magazines"
+    ],
+    "membership_urls": [
+      "https://slc.overdrive.com/support/card"
+    ]
   }
 }

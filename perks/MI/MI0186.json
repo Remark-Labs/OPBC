@@ -11,61 +11,14 @@
   "perks": [
     {
       "type": "ebooks_and_audiobooks",
-      "name": "OverDrive",
-      "details": "Borrow e-books and audiobooks and place holds through Mideastern Michigan Library Cooperative.",
-      "limits": "unknown",
-      "restrictions": "Participating library card required.",
-      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
-      "url": "https://mmlc.overdrive.com/support/card",
-      "date_read": "2027-01-01",
-      "additional_sources": [
-        {
-          "quote": "Support - Mideastern Michigan Library Cooperative - OverDrive",
-          "url": "https://mmlc.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "EBOOKS",
-          "url": "https://mmlc.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "AUDIOBOOKS",
-          "url": "https://mmlc.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
-          "url": "https://mmlc.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Laingsburg Public Library",
-          "url": "https://mmlc.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "type": "ebooks_and_audiobooks",
       "name": "OverDrive partner borrowing",
-      "details": "Borrow titles from the 16 listed partner collections.",
+      "details": "Borrow titles from the 16 partner collections named by Mideastern Michigan Library Cooperative.",
       "limits": "unknown",
-      "restrictions": "Mideastern Michigan Library Cooperative card.",
+      "restrictions": "Requires a Mideastern Michigan Library Cooperative card.",
       "quote": "You can use your Mideastern Michigan Library Cooperative card to borrow titles from these partner libraries:\nBay County Library System\nClinton-Macomb Public Library\nDownload Destination\nGenesee District Library\nGreat Lakes Digital Libraries\nJackson District Library\nLakeland Digital Library\nMetro Net Library Consortium\nMidwest Collaborative for Library Services\nSouthwest Michigan Digital Library\nSt. Clair County Library System\nSuburban Library Cooperative\nTraverse Area District Library\nUp North Digital Collection\nWhite Pine Library Cooperative\nWoodlands Downloadable Library",
       "url": "https://mmlc.overdrive.com/support/card",
       "date_read": "2027-01-01",
       "additional_sources": [
-        {
-          "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
-          "url": "https://mmlc.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
-          "url": "https://mmlc.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
         {
           "quote": "Laingsburg Public Library",
           "url": "https://mmlc.overdrive.com/support/card",
@@ -79,6 +32,11 @@
       "url": "https://mmlc.overdrive.com/support/card",
       "date_read": "2027-01-01",
       "snapshot": "2027-01-01-mi-mmlc.txt.gz"
+    },
+    {
+      "url": "https://publiclibraries.com/state/michigan/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-mi-office-2027-01-01.txt.gz"
     }
   ]
 }

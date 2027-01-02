@@ -1,7 +1,27 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://fuelyourmind.overdrive.com/support/card"
+  "proofs": [
+    {
+      "url": "https://publiclibraries.com/state/michigan/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-mi-office-2027-01-01.txt.gz",
+      "role": "directory",
+      "sources": [
+        "https://publiclibraries.com/state/michigan/"
+      ],
+      "name": "Taymouth Township Library",
+      "location": "Burt"
+    },
+    {
+      "url": "https://fuelyourmind.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mi-fuel.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://fuelyourmind.overdrive.com/support/card"
+      ],
+      "linked_to": "https://publiclibraries.com/state/michigan/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
