@@ -4863,6 +4863,15 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, source review CA0145–CA0241
+
+- Verified 10 systems. CA0147, CA0206, CA0212 and CA0230 use alternate names backed by the original survey street and ZIP. CA0159 lists its current contact at 915 8th Street in Marysville. The survey gives 303 Second Street in the same city. The full system name matches.
+- CA0208. Verified the library on www.moorparkca.gov. The separate online resources host lists City Hall without the full library name. Left that URL open.
+- CA0216. County Counsel gives the law library location as 1299 Gold Hunter Road, San Andreas. The complete city and state at 891 Mountain Ranch Road belong to the clerk. Kept the law library unresolved.
+- CA0224 and CA0240. Court pages name the law libraries separately from the courthouse addresses. The first address adds West and the second omits the survey suite. Neither established the exact name and location together.
+- CA0196. The local address uses HWY111 where the survey gives HIGHWAY 111. Preserved that difference for review.
+- CA0145, CA0148, CA0157, CA0163, CA0165, CA0167, CA0168, CA0197, CA0221 and CA0241. Available pages lacked the required name and location together for every host.
+
 ## Worker 2, 2027-01-02, source review CA0094–CA0141 and earlier aliases
 
 - Verified 15 of the next 25 systems and four earlier records. Matched the street and ZIP from the original FY 2024 administrative entity file to the local name and address on a single page for CA0003, CA0004, CA0019, CA0022 and CA0135. Preserved the local names and exact URLs in the alias registry.

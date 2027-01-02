@@ -1,13 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://library.santaclarita.gov/",
-    "https://library.santaclarita.gov/elibrary/articles-databases/",
-    "https://library.santaclarita.gov/elibrary/audiobooks/",
-    "https://library.santaclarita.gov/elibrary/digital-magazines/",
-    "https://library.santaclarita.gov/elibrary/music/",
-    "https://library.santaclarita.gov/elibrary/streaming-video/",
-    "https://library.santaclarita.gov/services/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://library.santaclarita.gov/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Santa Clarita Public Library",
+      "location": "Santa Clarita, CA",
+      "sources": [
+        "https://library.santaclarita.gov/",
+        "https://library.santaclarita.gov/services/",
+        "https://library.santaclarita.gov/elibrary/articles-databases/",
+        "https://library.santaclarita.gov/elibrary/audiobooks/",
+        "https://library.santaclarita.gov/elibrary/streaming-video/",
+        "https://library.santaclarita.gov/elibrary/music/",
+        "https://library.santaclarita.gov/elibrary/digital-magazines/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
