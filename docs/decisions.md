@@ -5032,6 +5032,14 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NY0069, NY0072 and NY0082. Matched the public names at Belmont, Cuba and Watkins Glen to street and ZIP in the checksum-verified FY 2024 administrative entity survey. The names differ by word order, legal suffix or district wording. Kept the public names verbatim and used only the local URLs with matching addresses.
 - NY0023. The county system page has the matching street and ZIP but is a parent profile. Left it unresolved because the alternate name rule requires a local library proof. NY0041 uses Broad St. where the survey has Broad Street Extension. Did not treat these addresses as identical.
 
+## 2027-01-02 · Worker 1 · New York identity review through Moravia
+
+- NY0104, NY0126 and NY0132. Confirmed Champlain’s own Google Sites pages and the Clinton-Essex-Franklin profiles for Paine Memorial in Willsboro and Tupper Lake Public Library. Checked the system pages against their corresponding member profiles.
+- NY0095, NY0115, NY0129, NY0137 and NY0138. The public names at Savona, Essex, Akwesasne, Fair Haven and Moravia differ from survey names. Checked each street and ZIP against the original FY 2024 administrative entity file. In Savona and Essex, the mailing boxes between street and locality are omitted with a blank line separating the excerpts. Only Fair Haven has complete coverage across all sources.
+- NY0112, NY0117, NY0127 and NY0134. Left Au Sable Forks versus Ausable Forks, NY-73 versus Main Street, State Route 86 versus Route 86 and 176 versus 176–178 Genesee Street pending. [Seymour’s About page](https://seymourlibrary.org/about/) again lists 176 on January 2. This was the eighth page checked.
+- NY0113 and NY0122. The parent directory uses shorter names for Hammond and Black Watch. The Ticonderoga municipal footer lists 132 Montcalm Street, while the library listing and survey use 99. The municipal footer cannot establish the library address.
+- NY0138. The former directory domain hosts an independent guide. No citation uses that page. Preserved the visit as unresolved. The address at [Powers Library](https://powerslibraryny.org/) matches the survey. This proof covers only that host.
+
 ### Worker 3 · Third identity review, after PR #264
 
 - CO0017. The municipal page names Cañon City Public Library and gives its location as Canon City, CO. Kept each spelling as published.
