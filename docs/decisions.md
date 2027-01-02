@@ -3212,6 +3212,21 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-02 · Worker 5 · Batch 35
+- PA0059 includes the Orion Starblast under three-week materials on its general borrowing list. Used the dedicated telescope page’s more specific one-week loan and excluded navigation-only electronic resources.
+- PA0080 held. Eight pages reviewed, including directions and history. North East is named but no matching city and state appear together in accessible library text. No identity proof recorded.
+- PA0048 announces Biblio+ and Comics Plus for early January without a confirmed start date. Kept the current Hoopla terms and January 31 end date. No replacements inferred.
+- PA0082 provisional outage after two TLS failures at the borough-listed domain. The borough’s outbound link targets a shared catalog. No TLS bypass or catalog content used.
+- PA0053 states free statewide registration. Its $1 charge to switch another Allegheny County library card to Sewickley is described under Kanopy and is not treated as a general registration fee.
+- PA0083 held. Seneca district lists the matching address and website, but local pages omit the library location. The city and state on the history page label an 1895 map, not the library. Held for linked directory proof.
+- PA0085 uses Tidioute Public Library at the survey address and ZIP. Its About page also describes the founding of the Tidioute Library Association.
+- PA0086 identifies its governing Warren Library Association in the policy statement and gives the matching Warren address. The borrowing rules exclude paid and ACCESS PA cards from online resources.
+- PA0089 uses Foxburg Free Library without Association. The contact page matches the original survey street and ZIP.
+- PA0090 lists categories of things and gives no names in its digital resources text. Recorded the collection with borrowing terms and omitted unnamed digital products.
+- PA0104 held. Eight pages, including history and parking, did not establish the library location with city and state together. No record submitted.
+- PA0096 lists four desktops on Resources & Services and six on What’s Available. Recorded access without a desktop count.
+- PA0092 explicitly exempts valid out-of-county Access PA cards from its $25 fee. Retained that exception alongside the broader online registration wording.
+
 ## 2027-01-02 · Worker 5 · Batch 34
 - PA0039 advertises rooms but reports a lower-level closure without identifying the affected rooms. Cited both pages and left current availability unknown. The card policy link targets an admin editor, so only public service text was used.
 - PA0040 explicitly limits faxing to the Sharpsburg branch. The Library of Things page has an inventory without a borrowing sentence, so only its purchase suggestion service was recorded from that page.
