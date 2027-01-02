@@ -28,9 +28,9 @@ def build(archive):
         if alias["address"] != by_id[key]["ADDRESS"] or alias["zip"] != by_id[key]["ZIP"]:
             raise ValueError(f"Identity alias address differs from the survey for {key}")
     if __package__:
-        from .identity import words
+        from .identity import street
     else:
-        from identity import words
+        from identity import street
     for path in (ROOT / "data/identities").glob("??/*.json"):
         for proof in json.loads(path.read_text())["proofs"]:
             if proof["role"] != "directory":
@@ -39,7 +39,7 @@ def build(archive):
             snapshot = ROOT / "pages" / row["STABR"] / path.stem / proof["snapshot"]
             with gzip.open(snapshot, "rt", encoding="utf-8") as stream:
                 lines = [line.strip() for line in stream if line.strip()]
-            if (len(lines) != 7 or words(lines[5]) != words(row["ADDRESS"]) or
+            if (len(lines) != 7 or street(lines[5]) != street(row["ADDRESS"]) or
                     lines[6].split()[-1] != row["ZIP"]):
                 raise ValueError(f"Directory address differs from the survey for {path.stem}")
     libraries = [
@@ -53,6 +53,12 @@ def build(archive):
         raise ValueError("Unexpected row count or duplicate library key")
     lines = (json.dumps(lib, ensure_ascii=False) for lib in libraries)
     (ROOT / "data/libraries.json").write_text("[\n" + ",\n".join(lines) + "\n]\n", encoding="utf-8")
+
+    # Retain the administrative office address only for identity checks.
+    offices = {k: dict(address=by_id[k]["ADDRESS"], zip=by_id[k]["ZIP"]) for k in sorted(by_id)}
+    (ROOT / "data/survey-addresses.json").write_text(
+        "{\n" + ",\n".join(f'{json.dumps(k)}: {json.dumps(v, ensure_ascii=False)}'
+                          for k, v in offices.items()) + "\n}\n", encoding="utf-8")
 
     counts = Counter(lib["state"] for lib in libraries)
     groups = [[] for _ in range(6)]

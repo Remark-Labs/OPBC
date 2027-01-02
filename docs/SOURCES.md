@@ -17,6 +17,12 @@ for counts, imputation and definitions.
 | population_served | POPU_LSA | Legal service area population, including survey imputations |
 | branches | BRANLIB | Branches only, excluding central libraries and bookmobiles |
 
+[Survey addresses](../data/survey-addresses.json) keeps the same file’s
+physical office `ADDRESS` and five-character `ZIP` fields by `FSCSKEY`.
+These fields support identity verification only. The build regenerates
+the extract alongside the roster. Validation checks its SHA-256 digest,
+all roster IDs, each alias address and each survey directory match offline.
+
 Negative survey codes become JSON null (40 populations, 5 branch counts).
 Zero remains zero. Source SHA-256 is
 `73910b723f23d5ab6a45d472195621d5733a26c79e089494ae1e45f908bbbb8c`.
