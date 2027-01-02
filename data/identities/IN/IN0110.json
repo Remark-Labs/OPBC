@@ -1,11 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://waveland.lib.in.us/",
-    "https://waveland.lib.in.us/extras/",
-    "https://waveland.lib.in.us/policies/",
-    "https://waveland.lib.in.us/research/",
-    "https://waveland.lib.in.us/services/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://waveland.lib.in.us/contacts/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Waveland-Brown Township Public Library",
+      "location": "Waveland, IN",
+      "sources": [
+        "https://waveland.lib.in.us/",
+        "https://waveland.lib.in.us/services/",
+        "https://waveland.lib.in.us/research/",
+        "https://waveland.lib.in.us/policies/",
+        "https://waveland.lib.in.us/extras/",
+        "https://waveland.lib.in.us/contacts/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,10 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://argospubliclibrary.com/",
-    "https://argospubliclibrary.com/about/about-apl/",
-    "https://argospubliclibrary.com/about/policies/",
-    "https://argospubliclibrary.com/services/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://argospubliclibrary.com/contact/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Argos Public Library",
+      "location": "Argos, IN",
+      "sources": [
+        "https://argospubliclibrary.com/",
+        "https://argospubliclibrary.com/services/",
+        "https://argospubliclibrary.com/about/policies/",
+        "https://argospubliclibrary.com/about/about-apl/",
+        "https://argospubliclibrary.com/contact/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

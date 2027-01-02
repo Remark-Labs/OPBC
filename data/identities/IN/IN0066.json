@@ -1,12 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://ncpl.lib.in.us/",
-    "https://ncpl.lib.in.us/book-a-room/",
-    "https://ncpl.lib.in.us/policies/",
-    "https://ncpl.lib.in.us/services/",
-    "https://ncpl.lib.in.us/virtual-library/",
-    "https://ncpl.lib.in.us/visit/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://ncpl.lib.in.us/contact-us/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "New Carlisle-Olive Township Public Library",
+      "location": "New Carlisle, IN",
+      "sources": [
+        "https://ncpl.lib.in.us/",
+        "https://ncpl.lib.in.us/policies/",
+        "https://ncpl.lib.in.us/services/",
+        "https://ncpl.lib.in.us/virtual-library/",
+        "https://ncpl.lib.in.us/visit/",
+        "https://ncpl.lib.in.us/book-a-room/",
+        "https://ncpl.lib.in.us/contact-us/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
