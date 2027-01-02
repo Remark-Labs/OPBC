@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.scottsdalelibrary.org/",
-    "https://www.scottsdalelibrary.org/borrow/culture-pass",
-    "https://www.scottsdalelibrary.org/borrow/digital-collection",
-    "https://www.scottsdalelibrary.org/online-resources/databases",
-    "https://www.scottsdalelibrary.org/using-the-library/library-cards"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.scottsdalelibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Scottsdale Public Library",
+      "location": "Scottsdale, AZ",
+      "sources": [
+        "https://www.scottsdalelibrary.org/",
+        "https://www.scottsdalelibrary.org/borrow/culture-pass",
+        "https://www.scottsdalelibrary.org/borrow/digital-collection",
+        "https://www.scottsdalelibrary.org/online-resources/databases",
+        "https://www.scottsdalelibrary.org/using-the-library/library-cards"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

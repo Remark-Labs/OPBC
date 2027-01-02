@@ -1,0 +1,30 @@
+{
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://libs.ne.gov/?LibID=NE0027",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Karlen Memorial Library",
+      "location": "Beemer, Nebraska",
+      "sources": [
+        "https://libs.ne.gov/?LibID=NE0027",
+        "https://libs.ne.gov/services.asp?LibID=NE0027",
+        "https://libs.ne.gov/Policies.asp?City=Beemer"
+      ]
+    },
+    {
+      "role": "vendor",
+      "url": "https://karlen.biblionix.com/catalog/?public=1",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-2.txt.gz",
+      "name": "Karlen Memorial Library",
+      "location": "Beemer, NE",
+      "sources": [
+        "https://karlen.biblionix.com/catalog/?public=1"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "attempted": null
+}

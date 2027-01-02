@@ -4886,3 +4886,17 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - AL0001 · The Alabama directory places the regional system and Jasper Public Library at the same address. The [regional homepage](https://www2.youseemore.com/cerl/default.asp) labels the address as Jasper Public. Left the regional headquarters unresolved.
 - AL0017 · [Cheaha](https://www.cheaharegionallibrary.org/lineville-city-library.html) uses “Lineville Al” for the location. Preserved that spelling locally. No state abbreviation was rewritten to satisfy validation.
 - AL0031 · The [Midland City departments page](https://cityofmidlandcity.org/departments/) lists the matching library telephone but omits the memorial name. Kept unresolved.
+- Shard 6 · ND0101 and ND0104 · No public website identified for Rolette City or Glen Ullin after checking the state public library directory, the digital consortium membership list and separate name and city searches. Morton Mandan outreach stops in Glen Ullin are not the Glen Ullin Public Library.
+- Shard 6 · ND0099 · The membership policy is an upload. Used the homepage’s Libby instructions and left detailed eligibility unknown.
+- Shard 6 · NE0008 · The village’s library page has contact information, hours and a 1919 history. No current perk sentence found.
+- Shard 6 · ND0103 and ND0107 · Elgin mentions a meeting room only as the board meeting location. Sherwood links to Mango without an access statement. No supported perks on either homepage.
+- Shard 6 · ND0108 · McVille’s puzzle text has an unfilled loan duration. Recorded the lending sentence and left the duration unknown.
+- Shard 6 · NE0015 · An Atkinson site explicitly identifies Illinois. Rejected that match and retained no Illinois record or snapshot.
+- Shard 6 · ND0109 · The site and contact page identify Northwood City Library in Northwood, ND. The roster includes “Center” in the name. Held the record for review.
+- Shard 6 · ND0110 · The city names Tioga Community Library, gives its North Dakota address and links directly to the library blog. The blog itself has no matching city and state text on its homepage. Its local identity remains pending.
+- Shard 6 · NE0014, NE0019 and NE0027 · The official pages link their named catalogs. Each catalog repeats the library name and location. Karlen’s public catalog link redirects on the same host. Ignored generic account interface messages and restricted database entries to descriptions with supporting sentences.
+- Shard 6 · NE0020, NE0023, NE0032 and NE0035 · No supported service sentence on the pages inspected. Skipped policy attachments and did not infer benefits from labels. Bayard’s catalog excludes automated access.
+- Shard 6 · NE0033 · The catalog excludes ChatGPT-User. Used only the local policy page and retained its explicit “less that 3 months” renewal condition as published.
+- Shard 6 · ND0092 · The directory spelling failed DNS. Williston’s consortium-listed site excluded automated reading. No content requested there. A vendor’s general card instructions did not substantiate a benefit.
+- Shard 6 · NE0046 · The services list contains labels without supporting sentences. No benefits recorded.
+- Shard 6 · AZ0036, AZ0048, AZ0110, AZ0161, AZ0163, AZ0164 · Matched the municipal sites and district entries against roster names and locations. Re-read Scottsdale’s uncited homepage for its address. Winslow’s district member page verifies the county sources only. The municipal sources remain unresolved.
