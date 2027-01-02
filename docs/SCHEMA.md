@@ -158,6 +158,13 @@ later UTC retry days are documented. It never counts as a local read from
 partner evidence alone. If the site recovers, review it and retain the
 supported partner benefits when replacing the record and clearing the flag.
 
+## Retired services
+
+Boundless (formerly Axis 360) closed in December 2025. Exclude it as a current
+digital service even when an older library page still promotes it. Preserve
+verbatim references in evidence for another supported service. Record a
+replacement only when a source establishes access for the library in question.
+
 ## Common service boundaries
 
 Use the following keys when a record documents these services, even if its

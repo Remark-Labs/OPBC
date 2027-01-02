@@ -104,6 +104,10 @@ def check_record(record, directory):
         require(perk["type"] in TYPES, "unknown perk type")
         for key in ("name", "details", "limits", "restrictions", "quote"):
             text(perk[key], key)
+        if perk["type"] in {"ebooks_and_audiobooks", "streaming_video_and_music"}:
+            service = "".join(perk["name"].casefold().split())
+            require(service not in {"boundless", "axis360"},
+                    "retired digital service (Boundless / Axis 360)")
         extra = perk.get("additional_sources", [])
         require(isinstance(extra, list) and ("additional_sources" not in perk or extra),
                 "additional_sources must be a nonempty list when supplied")

@@ -6,10 +6,10 @@ The coordinator uses `--write` to refresh this report and the README together.
 
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
-| 1. Final library statuses | 3,280 | 5,969 | Missing files: 5,867. Provisional outages: 102. |
-| 2. Site coverage | 2,601 | 6,648 | 5,867 missing and 781 access reviews open. Outstanding retry days: 170. |
-| 3. Perk evidence | 60,590 perks checked | 5,867 systems and 64 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
-| 4. Card fields | 3,382 systems | 5,867 systems | 5,331 quoted answers, 5,331 checked against archived text. 1,537 records have all six answers unknown. |
+| 1. Final library statuses | 3,305 | 5,944 | Missing files: 5,842. Provisional outages: 102. |
+| 2. Site coverage | 2,616 | 6,633 | 5,842 missing and 791 access reviews open. Outstanding retry days: 170. |
+| 3. Perk evidence | 61,199 perks checked | 5,842 systems and 64 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
+| 4. Card fields | 3,407 systems | 5,842 systems | 5,369 quoted answers, 5,369 checked against archived text. 1,550 records have all six answers unknown. |
 | 5. State and DC records | 35 | 16 | Files: 35. Topics reviewed: 140/204. Supported benefits: 1281. |
 | 6. Accuracy audits | 0 precision, 0 recall | 100 precision, 30 recall | Awaiting a complete sampling frame and independent reviews. |
 | 7. README | 2 fields | 2 fields | Counts and as-of date computed. Both measured figures pending. |
@@ -19,14 +19,14 @@ The coordinator uses `--write` to refresh this report and the README together.
 | Shard | Assigned | Files | Read | Missing files |
 | --- | ---: | ---: | ---: | ---: |
 | 1 | 1,548 | 350 | 315 | 1,198 |
-| 2 | 1,536 | 724 | 512 | 812 |
+| 2 | 1,536 | 749 | 527 | 787 |
 | 3 | 1,536 | 608 | 446 | 928 |
 | 4 | 1,549 | 419 | 312 | 1,130 |
 | 5 | 1,537 | 640 | 519 | 897 |
 | 6 | 1,543 | 641 | 441 | 902 |
-| **All** | 9,249 | 3,382 | 2,545 | 5,867 |
+| **All** | 9,249 | 3,407 | 2,560 | 5,842 |
 
-`blocked_by_robots` 144 · `done` 3,108 · `no_website` 39 · `nothing_found` 63 · `site_unreachable` 28
+`blocked_by_robots` 154 · `done` 3,123 · `no_website` 39 · `nothing_found` 63 · `site_unreachable` 28
 
 ## Evidence checks
 
@@ -340,6 +340,16 @@ two later, distinct UTC retry days are documented.
 - IL0430 — `blocked_by_robots`
 - IL0432 — `blocked_by_robots`
 - IL0434 — `blocked_by_robots`
+- IL0439 — `blocked_by_robots`
+- IL0443 — `blocked_by_robots`
+- IL0445 — `blocked_by_robots`
+- IL0446 — `blocked_by_robots`
+- IL0448 — `blocked_by_robots`
+- IL0451 — `blocked_by_robots`
+- IL0454 — `blocked_by_robots`
+- IL0457 — `blocked_by_robots`
+- IL0459 — `blocked_by_robots`
+- IL0461 — `blocked_by_robots`
 - IN0001 — `done` — local site blocked by robots ([review](../data/reviews/IN0001.json))
 - IN0005 — `done` — local site blocked by robots ([review](../data/reviews/IN0005.json))
 - IN0015 — `done` — local site blocked by robots ([review](../data/reviews/IN0015.json))

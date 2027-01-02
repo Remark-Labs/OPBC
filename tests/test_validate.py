@@ -26,6 +26,19 @@ class RecordTests(unittest.TestCase):
         self.record.update(status="no_website", pages_read=[])
         check_record(self.record, self.folder)
 
+    def test_retired_service_name_but_not_historical_mention(self):
+        quote = "Libby replaced Boundless for digital books."
+        (self.folder / "things.txt.gz").write_bytes(gzip.compress(quote.encode()))
+        self.perk.update(name="Libby", type="ebooks_and_audiobooks", quote=quote)
+        check_record(self.record, self.folder)
+        for name in ["Boundless", "AXIS 360", "Axis360"]:
+            with self.subTest(name=name), self.assertRaisesRegex(ValueError, "retired digital service"):
+                self.perk["name"] = name
+                check_record(self.record, self.folder)
+        self.perk.update(type="streaming_video_and_music", name=" boundless ")
+        with self.assertRaisesRegex(ValueError, "retired digital service"):
+            check_record(self.record, self.folder)
+
     def test_card_quotes_match_when_archived(self):
         claim = dict(details="Free for residents", quote="Town residents pay no fee.",
                      url=self.perk["url"], date_read=self.perk["date_read"])
