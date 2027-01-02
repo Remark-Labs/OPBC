@@ -1,12 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://atkinson-library.com/",
-    "https://atkinson-library.com/about.php",
-    "https://atkinson-library.com/general-services.php",
-    "https://atkinson-library.com/policies.php",
-    "https://atkinson-library.com/resources.php",
-    "https://atkinson-library.com/services-available.php"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://atkinson-library.com/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Atkinson Public Library District",
+      "location": "Atkinson, IL",
+      "sources": [
+        "https://atkinson-library.com/",
+        "https://atkinson-library.com/services-available.php",
+        "https://atkinson-library.com/general-services.php",
+        "https://atkinson-library.com/policies.php",
+        "https://atkinson-library.com/resources.php",
+        "https://atkinson-library.com/about.php"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

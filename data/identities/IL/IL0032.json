@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.balibrary.org/",
-    "https://www.balibrary.org/borrowing",
-    "https://www.balibrary.org/computers",
-    "https://www.balibrary.org/downloads",
-    "https://www.balibrary.org/library-cards",
-    "https://www.balibrary.org/library-information/news/2157-enjoy-illinois-cultural-attractions-with-your-balibrary-card",
-    "https://www.balibrary.org/makerlab",
-    "https://www.balibrary.org/online-databases"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.balibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Barrington Area Library",
+      "location": "Barrington, IL",
+      "sources": [
+        "https://www.balibrary.org/",
+        "https://www.balibrary.org/library-cards",
+        "https://www.balibrary.org/borrowing",
+        "https://www.balibrary.org/library-information/news/2157-enjoy-illinois-cultural-attractions-with-your-balibrary-card",
+        "https://www.balibrary.org/downloads",
+        "https://www.balibrary.org/online-databases",
+        "https://www.balibrary.org/makerlab",
+        "https://www.balibrary.org/computers"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
