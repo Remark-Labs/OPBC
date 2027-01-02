@@ -2880,6 +2880,26 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-02 · Worker 5 · Batch 30
+- NC0007 held. Dare County reported East Albemarle Regional Library would dissolve at the end of June 2026. Pasquotank County’s NC Kids instructions still mention the old system, but do not establish current regional eligibility.
+- NC0008 kept the Marianna Black Library service list specific to Bryson City. Left nonresident fees unknown because the fee table has no accompanying eligibility sentence.
+- NC0014 service FAQ and registration policy disagree on whether 17-year-olds need a guardian. Left the exact cutoff unconfirmed. Used the registration policy for the nonresident fee waiver.
+- NC0016 explicitly denies a direct Hoopla subscription. The NC LIVE mention alone does not specify what cardholders can borrow, so Hoopla was omitted.
+- NC0017 held. The Recovery Bladen directory links to bladenco.libguides.com/home. Both that page and the host root returned 404. A missing page does not establish system downtime or a missing website.
+- NC0019 held. County robots request returned HTTP 403. Access rules could not be verified. No content requested.
+- NC0020 lists different juvenile age thresholds on the FAQ and registration policy pages. Left the cutoff unconfirmed.
+- NC0023 held. The county library, locations and card pages returned county headings only in extracted text. No library address proof within eight page reads.
+- NC0029 uses Duplin County Public Libraries. The county identifies Kenansville as headquarters at 107 Bowden Drive, ZIP 28349, matching the survey street and ZIP.
+- NC0036 lists equipment, hotspots and subscriptions as inventory bullets. Only the NC Cardinal catalog has a full supporting service sentence.
+- NC0024 county site names Eugenia H. Young Memorial Library at the survey central library address, 104 Howie Dr, Shelby 28150. Its seed page also identifies Spangler, the second survey location. Interlibrary loan page lacked a service sentence.
+- NC0027 county and survey directory agree on the central branch name and 602 S Main Street, Lexington 27292. The fee table merges adjacent numbers in text, so only the separate sentence about the usual maximum fine was used.
+- NC0035 Central Library lists 219 N. Church St. in Greensboro with a mailing ZIP differing from the survey. Same street, city, state and exact library name on the city library site. No alternate-name match used.
+- NC0033 held. The county robots request returned HTTP 403. No page content requested without confirmed rules.
+- NC0034 held. The county robots request returned HTTP 403. No content requested without verified rules.
+- NC0031 card pricing appears under Homebound Outreach. Left general eligibility and prices unknown.
+- NC0032 matched the county’s Central Library contact address to the survey at 660 West Fifth Street. MUSE Winston-Salem is the attraction, not the library location. The Udemy label appeared next to a literary criticism description, so no Udemy benefit was inferred.
+- NC0039 county uses Henderson County Main Library for the central location at the survey address, 301 N Washington Street, Hendersonville 28739. Kept Main-specific room and computer details separate from countywide services.
+
 ## 2027-01-02 · Worker 5 · Batch 29
 - MA0344 returned identical pass information at two differently capitalized URLs. Counted the program once. Combined repeated Things categories across branches and used the specific policy on certified communities.
 - MA0350 applied the specific hotspot fee to hotspots only. Excluded truncated database descriptions and service price rows without a benefit sentence.
