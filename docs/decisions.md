@@ -4563,3 +4563,27 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - Shard 6 · MI0436 · Goodland’s fee and loan schedule consists of labels and prices. Omitted unsupported card and charge claims.
 - Shard 6 · MI9007 · The old Ploud link returned 404. The current catalog includes account-specific warnings and mutually exclusive access labels. Used the resource descriptions, omitted the offer naming MPL cardholders, and confirmed partner borrowing with White Pine.
 - Shard 6 · MI0425 · Caroline Kennedy Library’s patron services page lists 24 seats for the youth room. Its policies page lists 10 to 20. Kept the booking terms and marked capacity unknown.
+
+## 2027-01-01 · Worker 3 · Batch 24
+
+- NJ0071–NJ0072 · Burlington explicitly grants system borrowing privileges with its BLINC card. Crosswicks directs applicants to the BCLS card and identifies its county services. Reused same-day BCLS pages for supporting terms, counting each against the local page limit. Did not treat the unpriced paid membership as a known fee.
+- NJ0073–NJ0075 · The BCLS location pages for [Delanco](https://bcls.lib.nj.us/locations/17/), [Beverly](https://bcls.lib.nj.us/locations/14/) and [Florence](https://bcls.lib.nj.us/locations/18/) link the system’s card and borrowing pages. Reused six same-day pages for BCLS benefits only. Facility labels alone did not establish local services.
+- NJ0076 · Moorestown’s general room page excludes political groups, while the detailed policy permits public meetings with campaigning restrictions. Kept both statements. Included the longer MoMA pickup loan alongside the standard pass terms.
+- NJ0078 · Mount Laurel returned HTTP 429 on the children’s page. Stopped all requests, retaining the five successful pages for offline review after restarting at NJ0077. This is not an outage.
+- NJ0077 · [Mount Holly Township](https://twp.mountholly.nj.us/community/) identifies the former library as the [county Lyceum](https://www.burlingtoncountynj.gov/1036/BC-Lyceum-of-History-Natural-Sciences). Its museum exhibits and event space do not establish a current library benefit.
+- NJ0078 · Resumed using only the five cached pages. No follow-up to the rate-limited host, including the two redirected URLs. The card page lists separate worker and general nonresident rates.
+- NJ0079 and NJ0081 · Riverside confirms county ordering and Vincentown confirms BCLS membership. Used the county’s same-day loan and card terms for shared benefits.
+- NJ0082 · Willingboro’s membership URL refers to 2010 while its on-page policy is labeled 2022. Kept the posted fee table, including its senior, special and trial rates. The database link returned 404. Did not open policy attachments.
+- NJ0083 · The museum page lists admissions separately from the general checkout terms. Paired the sentence authorizing checkout with each attraction’s exact admission row and retained the in-library restrictions for the marked databases.
+- NJ0085 · Berlin returned HTTP 429 on its collection page after six successful pages. Stopped all requests. Retained the successful pages for offline review, with no further requests to this host.
+- NJ0085 · Finished Berlin from its six cached pages. The internet and interlibrary loan policy pages linked documents but supplied no service sentences, so omitted those claims.
+- NJ0087 · Cherry Hill states the seed library is closed for the season. Preserved that restriction with the request limits. Retained both free and paid nonresident categories.
+- NJ0088 · The [Borough of Clementon](https://clementon-nj.com/) disallows GPTBot. Read only the robots file.
+- NJ0089 · The services page ties a small fee to starred items but gives no amount. The seed and spice pages had no readable service sentences. The museum list shares one family-pass lending rule.
+- NJ0090 · Gibbsboro’s municipal robots policy explicitly disallows GPTBot. No content requested.
+- NJ0091 · Gloucester City returned HTTP 429 on the museum passes page. The queue stopped. Retained the homepage, library card and borrowing pages for offline review.
+- NJ0091 · Used only the three cached pages for Gloucester City. The card page and loan table confirm the pass and hotspot terms.
+- NJ0093 · Haddon Heights lists $50 and $30 senior card prices without a period. Classified beach tags as park passes.
+- NJ0094 · The borough homepage supplied no local service statement. The [county membership page](https://www.camdencountylibrary.org/member-communities) specifically lists Oaklyn. Recorded county borrowing only.
+- NJ0095 · Pennsauken lists separate annual rates for full and online-only memberships. The museum program requires a full-service card.
+- NJ0096 · Runnemede disallows GPTBot. No content requested.
