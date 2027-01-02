@@ -6268,3 +6268,13 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NJ0302 returned HTTP 421 twice at the [directory-listed homepage](https://www.springfieldpubliclibrary.com/) on January 2 after the robots check allowed access. The outage is provisional.
 - NJ0299 refers to an EPL card in its [RBDigital description](https://rosellelibrary.org/research-resources/). That wording does not establish a Roselle entitlement. That entry and the retired Boundless service were omitted.
 - NJ0301 explicitly dates the end of LearningExpress Library access to June 30, 2026. NJ0306 still mentions Axis360. Neither service was included.
+
+### Shard 3 · New Jersey and Texas · 2027-01-02
+
+- NJ0307 and NJ9009 each timed out twice at the directory-listed robots endpoint. The records are provisional and include no page claims.
+- NJ0312 remains pending. No page among the eight reviewed at [Phillipsburg Free Public Library](https://www.pburglib.org/) established the city and state together with the name, including the contact and directions pages.
+- NJ9010 remains pending. The survey lists Wallington, while [Monmouth County Library](https://monmouthcountylib.org/member-libraries/sea-bright/) lists Sea Bright at 1097 Ocean Avenue, NJ 07760. The same street and ZIP do not resolve the city discrepancy.
+- Excluded Washington’s discontinued proctoring and Riverdale’s announced fax service because neither page confirmed current access.
+- TX0002, TX0005, TX0006, TX0020, TX0023 and TX0026 excluded automated readers. Only robots files were read.
+- TX0009 lists a suspension ending June 14, 2024 on its [interlibrary loan page](https://www.valverdecounty.texas.gov/507/Inter-Library-Loans-ILLs). Retained the dated notice alongside the posted loan limits and charges.
+- TX0014’s [Denver City catalog](https://yoakumcountylibrarydenvercity.biblionix.com/catalog/) displays both electronic services and a suspension notice. Whether the notice applies to a particular account is unclear. No active benefit was inferred from the catalog or its controls.
