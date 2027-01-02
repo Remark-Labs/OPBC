@@ -4777,3 +4777,15 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NJ0125. Kept both the 24-hour code terms and the New York Times on-site access exclusions. The policy distinguishes basic and upgraded annual memberships.
 - NJ0127. Omitted 3D printing because the library marked its printer out of order.
 - NJ0120. The two pay-card prices are explicitly labeled 2026. Kept those labels and left the current rate unknown.
+- Shard 6 · ND0040 · The directory host www.hazendndlibrary.com failed DNS. The North Dakota Digital Consortium lists hazenndlibrary.com as the Hazen library website. The local page directs readers from the old OverDrive app to Libby. Recorded Libby using the consortium’s lending sentence and membership.
+- Shard 6 · ND0046 and ND0056 · Killdeer’s policy and about pages contain no policy text. Max links policy and account documents. Left attachments unopened and used confirmed digital consortium membership.
+- Shard 6 · ND0048 · All three LaMoure library pages returned the school navigation and page title only. Recorded nothing_found pending coordinator review and excluded it from local read counts.
+- Shard 6 · ND0057 · The local catalog only asks a question about borrowing equipment and lists a future Cricut. Omitted these items. The separate named consortium membership supports Libby.
+- Shard 6 · ND0059 · McLean-Mercer explicitly offers each book club kit by request. Paired individual titles with the common request sentence and retained the December bookmobile cancellation notice alongside the January schedule.
+- Shard 6 · MI0377 · Read eight pages with the 600-second delay. The catalog marks items requiring a waiver with two asterisks. Retained the marked titles and waiver text. The New York Times page describes obtaining a code, with no code value published in the record.
+- Shard 6 · ND0058 · The old state directory host refused connections twice. The named consortium entry links to the current county government card page, which links to the Watford City library homepage. Used the accessible county pages.
+- Shard 6 · ND0064 · The local site excludes GPTBot. Used only the consortium’s explicit Morton Mandan listing and borrowing conditions. Left the local review open.
+- Shard 6 · AZ0135 · The independent Pinal County Libnet landing page gave no local benefit sentence. Its main resource links refer back to the old county web domain. The local TLS review remains open.
+- Shard 6 · ND0062 · Minot lists research fees separately from the labels. Preserved the schedule without assuming which price applies to a particular search.
+- Shard 6 · ND0082 · Turtle Lake publishes regional rules on its policy page. Kept the temporary and permanent non-county fees separate and retained the discretionary hardship waiver.
+- Shard 6 · ND0085 · The directory link opened a city error page with a link to the named library. The city calls it Velva Library in its digital lending instructions. Used the consortium’s Velva Public Library listing and omitted video access mentioned only in the old app description.
