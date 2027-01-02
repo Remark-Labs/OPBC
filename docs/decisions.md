@@ -86,6 +86,23 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · St. Louis County consortium and Missouri regional claims
+
+Reviewed seven local records and the Missouri record against saved source text.
+Six unique system names matched the state and provider lists, with the central
+street and ZIP checked against FY2024. MO0073 stays open because both lists omit
+“District” from the survey name. A directory can now link to multiple registered
+provider lists. Each offer needs its own provider match. Four local outages and
+two robots exclusions remain open independently of the six matches.
+
+No confirmed wrong library assignments. Removed 12 local claims supported only
+by general card instructions and format headings. Re-cited six Scenic Regional
+Library partner loans with the actual borrowing sentence and named member.
+The separate state log counts two removals and three re-citations. Restricted
+Nevada Public Library’s Libby terms to its patrons, used the consortium’s
+magazine checkout invitation and retained the explicit Scenic borrowing offer.
+Historical page visits remain in the records. No accuracy sample drawn.
+
 ## 2027-01-02 · Missouri Libraries 2Go source correction
 
 Checked all 73 library records using Nevada Public Library’s explanation
