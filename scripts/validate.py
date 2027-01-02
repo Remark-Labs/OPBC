@@ -1,5 +1,6 @@
 """Offline census checks. Run from any directory with Python 3.11+."""
 import gzip
+import hashlib
 import json
 import sys
 from collections import Counter
@@ -218,11 +219,25 @@ def validate(root):
     libraries = load(root / "data/libraries.json")
     roster = {lib["id"]: lib for lib in libraries}
     withdrawn = check_corrections(load(root / "data/identity-corrections.json"), roster)
+    state_changes = load(root / "data/state-corrections.json")
+    check_corrections(state_changes, JURISDICTIONS)
+    for change in state_changes:
+        require(change["kind"] == "source_scope" and
+                (root / "perks/_state" / (change["id"] + ".json")).is_file(),
+                "expected a source correction for a recorded jurisdiction")
     rules, names = partner_registry(root), name_counts(libraries)
+    office_file = root / "data/survey-addresses.json"
+    require(hashlib.sha256(office_file.read_bytes()).hexdigest() ==
+            "b17ce095f00031256f72dbd7676f435746f1f0ce4925798a93b4473b68e45abe",
+            "administrative addresses must match the FY2024 survey extract")
+    offices = load(office_file)
+    require(offices.keys() == roster.keys(), "survey address IDs differ from roster")
     aliases = load(root / "data/identity-aliases.json")
     for key, alias in aliases.items():
         require(key in roster, "unknown library alias")
         fields(alias, {"name", "url", "address", "zip"})
+        require(all(alias[field] == offices[key][field] for field in ("address", "zip")),
+                f"{key} alias must use the survey address and ZIP")
         for field in alias:
             text(alias[field], field)
     states = {lib["id"]: lib["state"] for lib in libraries}
@@ -258,7 +273,7 @@ def validate(root):
                     "missing source identity file")
             identity = load(identity_file)
             check_identity(lib, record, identity, folder, legacy.get(path.stem), rules, names, aliases,
-                           withdrawn=withdrawn, permitted=withdrawals.get(path.stem, ()))
+                           withdrawn=withdrawn, permitted=withdrawals.get(path.stem, ()), office=offices[path.stem])
             if (any(rules.get(p["url"], {}).get("match") in {"state_members", "survey_directory"}
                     for p in identity["proofs"]) and
                     not any(p["role"] == "library" for p in identity["proofs"])):

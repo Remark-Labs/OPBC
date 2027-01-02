@@ -185,7 +185,10 @@
     "match": "survey_directory",
     "heading": "All library systems / Missouri",
     "state_url": "https://s1.sos.mo.gov/library/LibraryDirectory",
-    "vendor_url": "https://molib2go.overdrive.com/support/card"
+    "vendor_urls": [
+      "https://molib2go.overdrive.com/support/card",
+      "https://mlcstl.overdrive.com/support/card"
+    ]
   },
   "https://s1.sos.mo.gov/library/LibraryDirectory": {
     "state": "MO",
@@ -198,5 +201,11 @@
     "role": "vendor",
     "match": "name",
     "heading": "Support - Missouri Libraries 2Go - OverDrive"
+  },
+  "https://mlcstl.overdrive.com/support/card": {
+    "state": "MO",
+    "role": "vendor",
+    "match": "name",
+    "heading": "Support - Municipal Library Consortium of St. Louis County - OverDrive"
   }
 }

@@ -1,7 +1,37 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://mlcstl.overdrive.com/support/card"
+  "proofs": [
+    {
+      "url": "https://librarycardcatalog.com/systems/mo/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mo-city-catalog-2027-01-02.txt.gz",
+      "role": "directory",
+      "sources": [
+        "https://librarycardcatalog.com/systems/mo/"
+      ],
+      "name": "Webster Groves Public Library",
+      "location": "Webster Groves MO 63119"
+    },
+    {
+      "url": "https://s1.sos.mo.gov/library/LibraryDirectory",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mo-roster-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://s1.sos.mo.gov/library/LibraryDirectory"
+      ],
+      "linked_to": "https://librarycardcatalog.com/systems/mo/"
+    },
+    {
+      "url": "https://mlcstl.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mo-mlc-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://mlcstl.overdrive.com/support/card"
+      ],
+      "linked_to": "https://librarycardcatalog.com/systems/mo/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

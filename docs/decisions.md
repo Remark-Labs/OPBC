@@ -86,6 +86,54 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Missouri exceptions and survey office checks
+
+Checked all 23 remaining Missouri Libraries 2Go cases plus Ferguson in
+the St. Louis County consortium. Zero confirmed wrong-library assignments.
+Removed 38 unsupported perks and re-cited 11 magazine offers. No other
+perks or card answers changed. No accuracy sample drawn.
+
+Use the checked FY2024 administrative entity extract for all 9,249 office
+addresses. Compare every alias and directory address in CI. Allow an
+initial “St.” in the two unique Saint names and count spelling collisions.
+Ten matches have the same system ID, administrative street, city, state
+and ZIP plus the system name on both the state and vendor pages. Six
+directories label the office location a branch. That row identifies the
+office only. No branch benefits are inferred. West Plains’ separate
+[municipal library contact page](https://westplains.gov/departments/community-services/west-plains-public-library/contact-the-west-plains-library/)
+lists 750 W Broadway St, matching the survey. The general footer gives
+City Hall’s address. Retain the municipal reference service. No requests
+were made to its excluded catalog.
+
+For the other 13 cases, restore the recorded access results and keep the
+failed match reasons in the identity files. Eight exclusions remain in force.
+All five outages retain the original failure date and January 2 retry.
+These are still unread. The January 1 partner visits were to the
+[St. Louis County list](https://mlcstl.overdrive.com/support/card) for MO0073
+and to [Missouri Libraries 2Go](https://molib2go.overdrive.com/support/card)
+and [Nevada Public Library](https://www.nplmo.org/ebooks-info) for MO0007,
+MO0024, MO0043, MO0048, MO0062, MO0102, MO0110, MO0175, MO0178, MO0199,
+MO0205 and MO0233. The entries differ in name, office address or scope.
+Reconsider those offers only with additional evidence. See the
+[correction log](../data/identity-corrections.json) for individual reasons.
+
+## 2027-01-02 · St. Louis County consortium and Missouri regional claims
+
+Reviewed seven local records and the Missouri record against saved source text.
+Six unique system names matched the state and provider lists, with the central
+street and ZIP checked against FY2024. MO0073 stays open because both lists omit
+“District” from the survey name. A directory can now link to multiple registered
+provider lists. Each offer needs its own provider match. Four local outages and
+two robots exclusions remain open independently of the six matches.
+
+No confirmed wrong library assignments. Removed 12 local claims supported only
+by general card instructions and format headings. Re-cited six Scenic Regional
+Library partner loans with the actual borrowing sentence and named member.
+The separate state log counts two removals and three re-citations. Restricted
+Nevada Public Library’s Libby terms to its patrons, used the consortium’s
+magazine checkout invitation and retained the explicit Scenic borrowing offer.
+Historical page visits remain in the records. No accuracy sample drawn.
+
 ## 2027-01-02 · Missouri Libraries 2Go source correction
 
 Checked all 73 library records using Nevada Public Library’s explanation
@@ -2773,6 +2821,40 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-02 · Worker 5 · Batch 29
+- MA0344 returned identical pass information at two differently capitalized URLs. Counted the program once. Combined repeated Things categories across branches and used the specific policy on certified communities.
+- MA0350 applied the specific hotspot fee to hotspots only. Excluded truncated database descriptions and service price rows without a benefit sentence.
+- MA0345 verified the destination domain against the Worthington address. Omitted published access credentials, a museum listing without a borrowing sentence and unrelated portfolio text in the catalog page.
+- MA0346 used the town’s Fiske Public Library pages. Excluded the separate Boston eCard and a reading challenge with inconsistent years.
+- MA0351 excluded book club schedule fragments and an external read-aloud resource with no stated local benefit.
+- MA0348 held. The MBLC record 646 names Grace Hall Memorial Library. The municipal library page lacks that name and the CW MARS catalog disallows reading. No catalog content requested.
+- MA0352 public name Hyannis Public Library matches 401 MAIN ST. and ZIP 02601 on the contact page. The policy page also spells out Association. Excluded suspended exam proctoring.
+- MA0355 used the card policy’s individual registration terms for workers and out-of-state borrowers. Recorded hold instructions for Tonie toys and backpack kits separately from the no-holds tool inventory.
+- MA0353 matched the redirected website to 2160 Main Street. Excluded open web resources and policy downloads.
+- MA0354 museum pass page lists $5 per day late and the policy table lists $10 per day. Left the fee unconfirmed. Preserved the game spelling Crocket from the loan list.
+- MA0356 has no identified public site. The separate Eldredge library in Chatham has a different street address.
+- MA0358 recorded the CLAMS registration sentence. Omitted the computer, Wi-Fi, copying, fax and space list because it gives labels and rates without supporting sentences.
+- MA0359 omitted scanning because the services page both lists it and says it is unavailable. Separated the billed-item return terms from ordinary overdue fines.
+- MA0364 excluded the unrelated robots redirect and the municipal building address on Hardwick’s library directory. No content requested from the redirected host.
+- MA0365 held. Harwich Port Library lists 49 Bank Street. Survey street is 49 LOWER BANK ST. The history page spells out Association but does not show the city and state.
+- MA0366 held. Chase Library gives 7 Route 28, West Harwich MA 02671. Original street 7 MAIN ST. differs. The association name alone cannot confirm this alias.
+- MA0360 excluded inconsistent Register start dates, the archive access code and downloadable policies. Museum and park passes have individual admission terms.
+- MA0361 held. West Falmouth Library omits Inc. The street uses Hwy rather than the survey spelling HGHWY. The 02540 ZIP accompanies Falmouth while West Falmouth is paired with mailing ZIP 02574.
+- MA0363 held. James White Memorial Library matches 5 Washburn Road, but East Freetown, MA02717 has the state joined to the ZIP. No independent state token in that address. Kept the original text unchanged.
+- MA0368 paired the borrowing sentence with the currently available inventory only. Omitted database labels, discontinued products and Boston resources.
+- MA0370 TLS certificate verification failed twice for the directory host. Kept certificate checks in place and recorded site_unreachable.
+- NC0001 used the Winton branch’s NNLM listing and the municipal membership statement. The listed homepage is disallowed. No content retrieved.
+- MA0375 access denied after robots allowed the municipal page. This is neither a robots exclusion nor evidence of an outage.
+- MA0362 is independent of Falmouth Public Library. Used Woods Hole’s own borrowing terms and museum passes.
+- NC0003 held. Avery-Mitchell-Yancey Regional Library. Yancey County reports becoming independent in 2025. Former regional domain redirected to a parking-style host, which was not followed.
+- MA0371 used the library’s own Google Sites pages. Excluded bare database names, public computer and wireless labels, and outside community services.
+- MA0376 pass terms on the physical pass take priority according to the library. Omitted database labels without supporting sentences.
+- NC0002 matched the state library listing for Ashe County Public Library within Appalachian Regional Library to 148 Library Drive. Kanopy and Kanopy Kids are Ashe County only. Registration policy is a PDF.
+- NC0004 card requirements mention employment, school and property but separately specify a $10 annual nonresident fee. Did not infer a waiver. Book van devices were described for use during visits only.
+- NC0006 separated virtual student entitlements from regular Libby limits. The $10 and $50 amounts are annual renewal tiers. Excluded account setup examples and fee rows without service sentences.
+- MA0377 omitted linked museum names without explicit admission details and outside notary referrals. Fax pricing does not specify exactly ten pages.
+- MA9024 preserved the Library of Things titles without assuming kit contents. Omitted ambiguous fax rates after the first page and the independent Boston eCard. Used the museum reservation terms without inferring specific venues.
+
 ## 2027-01-02 · Worker 5 · Batch 28
 - MA0311 applied the more specific Library of Things rules to the examples on the borrowing page. Omitted directory fragments that lack an offer sentence and retained the recipe search sentence only.
 - MA0312 technology and printing pages disagree on printing, copying and scanning rates. Retained both sources and left prices unknown. The card policy specifies documented student and taxpayer waivers for out-of-state cards.
@@ -5145,6 +5227,28 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, Illinois collection from IL0550
+
+- IL0550. The district’s own Explore More Illinois page specifies discounts and provides a Viola ticket link. The catalog states a two-item OverDrive limit. Excluded generic third-party links and contests.
+- IL0551. The [City of Virden](https://virden.municipalimpact.com/library-grand-prairie-of-the-west) uses Library-Grand Prairie of the West. Its address matches 142 WEST JACKSON STREET, ZIP 62690, and the directory phone agrees. The city describes the location without a specific card benefit.
+- IL0552. The library directs ebook readers to Libby. Excluded retired Boundless and the pass heading without an admission sentence.
+- IL0553. The household price is explicitly for FY 2023–24. Preserved the year and left the current rate unknown. Omitted link-only resources.
+- IL0554. Used the FAQ for current borrowing and technology services and the loan table as additional evidence. The homepage retires the older catalog interface, so excluded its navigation instructions.
+- IL0555. The [Warren County website](https://wcplibrary.org/) uses Warren County Public Library at 62 Public Square, Monmouth IL, 61462. Verified the full survey street and ZIP. Excluded convenience links and a fee table without service sentences.
+- IL0556. Connection to [Warren-Newport robots](https://www.wnpl.info/robots.txt) timed out twice. No content requested.
+- IL0557. Skipped a flattened two-column loan chart and hidden notification table. Kept explicit renewal and hold terms.
+- IL0558 and IL0559. Omitted heading-only archive links and an incomplete renewal term. Used Washington’s named Friends page with the directory street and ZIP for identity.
+- IL0560. Linked the FAQ’s named equipment to the specific Library of Things inventory and recorded the return restrictions. Left the current nonresident fee amount unknown.
+- IL0561. Excluded general web recommendations and retired Axis360. The services and resources pages both identify Explore More Illinois, despite a different label in the FAQ.
+- IL0562. Watseka lists free cards for city property owners but describes a payment for anyone outside the city. The fee’s application to nonresident owners is unclear.
+- IL0563, IL0564 and IL0571. Honored the OPBCResearch, ChatGPT-User and GPTBot exclusions respectively without opening content pages.
+- IL0565 and IL0566. Recorded same-day card issuance without inferring residency rules. Waverly’s history spells Pearl as Peral, but the official city, exact library name, number, ZIP and telephone match. Excluded past programming and slide labels.
+- IL0567. Verified the library and [village listing](https://waynesvillevillage.com/library) independently. The library site omits the east direction but uses the exact roster name and town. The village lists the complete address and same phone as the library directory.
+- IL0568. Left ambiguous fractional-cent incoming fax and small lamination prices unknown. The full-page lamination and sending prices are explicit.
+- IL0569 and IL0572. Municipal pages identify both libraries but contain no qualifying service sentences. Wenona’s Wi-Fi heading alone is insufficient.
+- IL0570. Used the in-library-only restriction for the ASUS CS15 despite a general 21-day Chromebook rule. Omitted items listed only by name. The resources directory spans seven pages, so the eight-page review covers its first page alongside borrowing, pass and service information.
+- IL0573 and IL0574. Skipped program-only cameras and an unloaded database widget. Orion’s printing and fax list lacks clear currency units. Recorded its self-paced reading rewards and excluded scheduled events.
+
 ## Worker 2, 2027-01-02, Illinois collection from IL0520
 
 - IL0520. The [Talcott contact page](https://www.talcottfreelibrary.com/contact/) uses the short name Talcott Library. Verified the survey street and ZIP in Rockton and preserved the name in the alias registry.
@@ -5499,6 +5603,29 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NY0177. Guernsey Memorial Library at 3 Court Street, Norwich, NY 13815 matches the survey address and ZIP for Guernsey Memorial Library of Norwich.
 - NY0190. The library card page gives 42 member libraries. Applied that count only to Sidney. The room fee schedule distinguishes verified local groups, other nonprofits and private bookings. Omitted general web links and the dated Coursera announcement.
 - CT0179 and DE0022. Verified the public names of Guilford Smith Memorial Library and Wilmington Library against the original survey street and ZIP. Wilmington’s downtown location gives 10 E 10th Street. Its mailing box and other branch addresses were excluded from the match.
+
+## 2027-01-02 · Worker 1 · Sixteenth collection batch
+
+- NY0191. The directory’s expired domain provided no library content. Verified the replacement against the survey street, ZIP and public library name. The resources page gives a color copying price but explicitly limits current copying to black and white. Recorded only black and white copying. Association dues are separate from card registration.
+- NY0192. Walton confirms five hoopla checkouts per month without identifying the media formats. Used other. The bookmobile is a Four County service for unserved residents. Kept that limitation.
+- NY0193. The Research Center page limits access to subscribing libraries. The library’s own available services list explicitly includes Research Center access. Paired that listing with the explanatory sentences. Omitted standalone inventory labels without supporting sentences and outside pandemic resource links.
+- NY0194. Kept the exact spacing from the language learning page, including the joined words in its introductory sentence. The local research page describes databases without stating fees. The Kanopy and OverDrive links alone do not establish card access. The library policy index links to documents. No documents opened.
+- NY0196. The state directory links the Edmeston Free Library tenant. Its public heading lists 26 East St, Edmeston, NY 13335, while the survey lists 6 West Street. The building timeline describes renovations without a confirmed move date. The library name, city and state match exactly. Recorded the published researcher services, omitting links to policy forms and titles without service sentences.
+- NY0197. The historical records page confirms collection access during opening hours. The library separately states the archivist service is unavailable. Omitted staff research assistance while retaining collection access. The scanning fee remains unknown.
+- NY0198. Recorded the complete statement on wireless access even though it has no terminal punctuation. The fee list alone does not explicitly state printing is offered. No linked policy files requested.
+- NY0199. The library states that New York residents need no card for the listed research resources. This is not a statewide library card rule. Omitted annual report fragments without a service sentence. Used only the local description of each digital newspaper archive, without extending coverage dates from other libraries.
+- NY0200. The public name Village Library of Morris matches the survey’s Morris Library at 152 Main Street, Morris, NY 13808. The About page confirms Research Center participation and explains that patrons keep items from the free book room. Recorded those gifts separately from circulation.
+- NY0201. Oneonta separates temporary, college and online-only cards. The take-home collection permits same-day set-asides by phone but prohibits holds. The 3D printing page describes fees above the request form. Read the public terms only.
+- NY0202. Otego lists hours, contact details, governance, reports and events. Its unlabeled catalog link points to an excluded host. No statement of a cardholder benefit found.
+- NY0203. The site header says 102 Main St while About says 102 W Main Street. The header matches the survey and identifies the library, city and state. The Memorial Room requires free public meetings. No rental rate was inferred.
+- NY0206. The directory’s Worcester Free Library site is headed Worcester-Schenevus Library at the exact survey address and ZIP. The policy page itself names Worcester Free Library and states the city and state. No alias needed. The catalog selector shows Vestal, so no catalog benefit was attributed from that selector.
+- NY0205. The old directory route returned HTTP 404. The library publication identifies the library at 193 Main Street and links to www.unadillalibrary.org. Both About pages independently confirm the name, city, state and street. Saved two separate proofs. Preserved the Comics Plus spelling discrepancy between the heading and the paragraph. Downloadable forms do not establish online registration.
+- NY0208. The robots file for chatham.lib.ny.us excludes GPTBot from the root. No content requested.
+- NY0210. The library explicitly offers online signup. Its redirect led to an excluded Mid-Hudson host, where only robots was requested. No forms opened. Left eligibility unknown. The museum pass link alone does not establish a specific benefit.
+- NY0211. The pass page and lending policy describe different physical pickup windows. Preserved both sources. Recorded the day of reservation and the explicit return cutoff. Counted the Empire Pass once. The family pass cap takes precedence over the general unlimited item rule. Omitted standalone museum names without service sentences.
+- NY0212. The state directory matches Hudson Area Association Library to Hudson Area Library at the survey address 51 N. 5th ST, Hudson, NY 12534. Used the library’s own hostname and excluded the unrelated college. Recorded digital signup eligibility separately from in-person county coverage. Omitted standalone online resource labels without a service sentence.
+- NY0213 and NY0214. GPTBot excluded from both sites. Livingston’s robots URL redirected to http://livingstonfreelibrary.org/robots.txt. No library content requested.
+- NY0215 through NY0219. Each site independently returned a robots file with a root exclusion for GPTBot. Recorded each exclusion without requesting library content.
 
 ### Worker 3 · Third identity review, after PR #264
 

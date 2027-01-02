@@ -1,8 +1,9 @@
 {
   "proofs": [],
-  "unresolved": [
-    "https://molib2go.overdrive.com/support/card",
-    "https://www.nplmo.org/ebooks-info"
-  ],
-  "attempted": null
+  "unresolved": [],
+  "attempted": {
+    "url": "https://raycountylibrary.missouri.org/robots.txt",
+    "date_checked": "2027-01-02",
+    "details": "Worker 3 recorded two connection timeouts at the robots endpoint on January 1. Neither attempt reached an HTTP response. No local content page was read. Both attempts belong to the initial observation day. The state adds “Public” to Ray County Library. No verified system-level partner evidence. Retain the local access finding."
+  }
 }

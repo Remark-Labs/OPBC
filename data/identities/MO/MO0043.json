@@ -1,8 +1,9 @@
 {
   "proofs": [],
-  "unresolved": [
-    "https://molib2go.overdrive.com/support/card",
-    "https://www.nplmo.org/ebooks-info"
-  ],
-  "attempted": null
+  "unresolved": [],
+  "attempted": {
+    "url": "https://www.stonecountylibrary.org/robots.txt",
+    "date_checked": "2027-01-02",
+    "details": "Worker 3 recorded two attempts to read robots.txt on January 1 UTC. Both connections timed out before any HTTP response. No content page was read. Neither attempt counts as a later retry. The provider lists three individual locations with no separate system entry. No verified system-level partner evidence. Retain the local access finding."
+  }
 }

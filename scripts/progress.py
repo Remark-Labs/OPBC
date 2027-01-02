@@ -33,8 +33,15 @@ def identity_summary(root):
     changes = load(root / "data/identity-corrections.json")
     for kind in ("wrong_library", "location_evidence", "source_scope"):
         results[kind] = len({row["id"] for row in changes if row["kind"] == kind})
+    for key in {row["id"] for row in changes if row["kind"] == "source_scope"}:
+        identity = load(root / "data/identities" / key[:2] / f"{key}.json")
+        results["withdrawn_all"] += int(identity["attempted"] is not None)
     for field in ("removed", "recited"):
         results[field] = sum(row[field] for row in changes)
+    state_changes = load(root / "data/state-corrections.json")
+    results["states_corrected"] = len({row["id"] for row in state_changes})
+    for field in ("removed", "recited"):
+        results["state_" + field] = sum(row[field] for row in state_changes)
     return results
 
 
@@ -166,6 +173,10 @@ def render(root, day):
         f"Confirmed wrong-library records: {audit['wrong_library']:,}. Incorrect location proofs withdrawn: {audit['location_evidence']:,} systems.",
         f"Systems with out-of-scope citations corrected: {audit['source_scope']:,}. Perks removed for identity errors: {audit['removed']:,}.",
         f"Perks re-cited for identity errors: {audit['recited']:,}. See the [correction log](../data/identity-corrections.json).",
+        f"Of the corrected systems, {audit['withdrawn_all']:,} now have only an access finding. "
+        "They remain outside verified reads.",
+        f"Separate [state corrections](../data/state-corrections.json) affected {audit['states_corrected']:,} "
+        f"of 51 jurisdictions. State perks removed: {audit['state_removed']:,}. Re-cited: {audit['state_recited']:,}.",
         "The number of additional errors among unresolved records is unknown. No accuracy sample has been drawn.",
         "See [the per-library files](../data/identities) for exact URLs and [the rules](SCHEMA.md#source-identity) for proof requirements.",
         "Records with unresolved sources are excluded from local reads. Their archived claims remain under review.", "",

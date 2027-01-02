@@ -107,7 +107,8 @@ class IdentityTests(unittest.TestCase):
 
     def linked(self):
         return check_identity(self.lib, self.record, self.meta, self.folder,
-                              rules=self.registry, names=self.names)
+                              rules=self.registry, names=self.names,
+                              office=dict(address="12 MAIN STREET", zip="62701"))
 
     def test_member_is_named_and_state_specific(self):
         from scripts.identity import name_counts
@@ -119,6 +120,18 @@ class IdentityTests(unittest.TestCase):
             self.linked()
         self.registry[url]["state"] = "MA"
         with self.assertRaisesRegex(ValueError, "jurisdiction"):
+            self.linked()
+
+    def test_initial_saint_abbreviation_checks_name_collisions(self):
+        from scripts.identity import name_counts
+        url = "https://consortium.example/members"
+        self.lib["name"] = "SAINT CLAIR COUNTY LIBRARY"
+        self.write("Saint Clair County Library, Springfield, IL")
+        self.proof["name"] = "Saint Clair County Library"
+        self.add_link(url, "name", "Illinois Consortium\nSt. Clair County Library")
+        self.assertTrue(self.linked())
+        self.names = name_counts([self.lib, dict(self.lib, name="ST. CLAIR COUNTY LIBRARY")])
+        with self.assertRaisesRegex(ValueError, "ambiguous"):
             self.linked()
 
     def test_member_county_must_match_survey_and_page_rule(self):
@@ -195,13 +208,33 @@ class IdentityTests(unittest.TestCase):
         self.meta["proofs"][1]["snapshot"] = "state.txt.gz"
         (self.folder / "state.txt.gz").write_bytes(gzip.compress(listing.encode()))
         self.registry[self.url] = dict(role="directory", state="IL", match="survey_directory",
-                                       heading="Illinois systems", state_url=state, vendor_url=vendor)
+                                       heading="Illinois systems", state_url=state, vendor_urls=[vendor])
         self.proof.update(role="directory", location="Springfield IL 62701")
         body = ("Illinois systems\nLIBRARY SYSTEM · IL0001\nSpringfield Public Library\n"
                 "Central library · IL\nSpringfield Public Library\n12 Main St\nSpringfield IL 62701")
         self.write(body)
         self.record.update(card={}, perks=[dict(url=vendor)])
         self.assertTrue(self.linked())
+        branch = body.replace("Central library", "Branch library")
+        self.write(branch)
+        self.assertTrue(self.linked())
+        for label in (branch, body):
+            for before, after in (("12 Main St", "13 Main St"), ("12 Main St", "12 Main Ave"),
+                                  ("62701", "62702")):
+                self.write(label.replace(before, after))
+                if before == "62701":
+                    self.proof["location"] = "Springfield IL 62702"
+                with self.assertRaisesRegex(ValueError, "office address"):
+                    self.linked()
+                self.proof["location"] = "Springfield IL 62701"
+        self.write(body)
+        vendors = self.registry[self.url]["vendor_urls"]
+        vendors.insert(0, "https://other.example/members")
+        self.assertTrue(self.linked())
+        vendors.remove(vendor)
+        with self.assertRaisesRegex(ValueError, "missing corroborating"):
+            self.linked()
+        vendors.append(vendor)
         for before, replacement in (("IL0001", "IL0002"), ("Springfield IL", "Decatur IL"),
                                     ("Central library", "Branch"), ("Public Library", "District")):
             self.write(body.replace(before, replacement))
