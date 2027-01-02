@@ -6294,3 +6294,17 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - TX0002, TX0005, TX0006, TX0020, TX0023 and TX0026 excluded automated readers. Only robots files were read.
 - TX0009 lists a suspension ending June 14, 2024 on its [interlibrary loan page](https://www.valverdecounty.texas.gov/507/Inter-Library-Loans-ILLs). Retained the dated notice alongside the posted loan limits and charges.
 - TX0014’s [Denver City catalog](https://yoakumcountylibrarydenvercity.biblionix.com/catalog/) displays both electronic services and a suspension notice. Whether the notice applies to a particular account is unclear. No active benefit was inferred from the catalog or its controls.
+
+### Shard 3 · Texas · 2027-01-02
+
+- TX0012 redirected from [Denton’s directory URL](https://www.dentonlibrary.com/) to the [city library host](https://library.cityofdenton.com/robots.txt), which excludes ChatGPT-User. No destination page was requested.
+- TX0018 and TX0021 both linked to a shared database directory. Only local statements were used. Killgore’s service record excludes offers limited to the Cactus and Sunray locations.
+- TX0022 distinguishes the libraries whose cards are accepted from the groups eligible for Kanopy. The [circulation page](https://www.duncanvilletx.gov/551/Circulation-Information) and [online resources](https://www.duncanvilletx.gov/557/Online-Resources) have separate citations.
+- TX0025’s [municipal page](https://www.eaglepasstx.gov/467/Library) identified the library but offered no service sentence. The catalog host excludes all automated access. No service was inferred from the upload link or the catalog link.
+- TX0031 explicitly introduces a list of services. Each listed benefit retains that introduction and the complete service list. No off-site loan was inferred for the tablets or wireless connection.
+- TX0043’s robots endpoint returned HTTP 403. No content was requested and the library remains pending.
+- TX0017 and TX0040 display a suspension notice in their catalogs. Dickinson’s card application and legal forms evidence comes from the city, independent of that catalog. Brooks County lists its catalog and location without a confirmed active perk.
+- TX0028 currently lists GED and ESL as unavailable, so those classes were excluded.
+- TX0030 remains pending after eight pages. The main branch address lacks city and state together on the same page.
+- TX0048’s [county page](https://www.jeffdaviscounty.texas.gov/page/CountyLibrary) identifies Jeff Davis County Library and gives its hours. The separate library site excludes automated access. No service was inferred from the contact information.
+- TX0042’s [contact page](https://www.farmersvilletx.com/library/page/contact-us) says 203 Orange Street. The survey says 203 Orange Ave. That discrepancy remains unresolved. No alias was approved. The city’s [Libby page](https://www.farmersvilletx.com/library/page/e-books-libby-app) separately pairs the full roster name with Farmersville, TX.
