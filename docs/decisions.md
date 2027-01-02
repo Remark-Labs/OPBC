@@ -5766,6 +5766,29 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NY0240. The location page gives a service and price list with no sentence stating a specific benefit. The mission alone does not establish a free service. The online resources redirect reached a system catalog without the library’s identity, counted against the visit cap and excluded from the verified source set. No vendor citation.
 - NY0241 through NY0244. Each library’s robots file excluded GPTBot at the root. No library content requested.
 
+## 2027-01-02 · Worker 1 · Eighteenth collection batch
+
+- NY0245 through NY0248. The four directory-listed hosts independently excluded GPTBot at the root. No content requested.
+- NY0249. The state directory lists Reed Memorial Library under Literary Union Library of Carmel, with carmellibrary.org as the website.
+- NY0250. Digital cards require Cold Spring residence. Museum pass rules specify Philipstown residents. The collection note says over 18, whereas the borrowing page says 18 or older or a parental agreement. Saved both statements and left the exception unconfirmed. The hoopla limit lacks a time period.
+- NY0251. The state directory lists Desmond-Fish Public Library in Garrison under its full survey name. The website explicitly excludes ChatGPT-User at the root.
+- NY0252. The state directory has no site link. The county historian lists www.kentlibrary.org. Its redirected robots file disallows GPTBot at the root.
+- NY0254 and NY0255. Both websites disallow GPTBot at the root.
+- NY0256. Highland distinguishes physical passes for residents from print-at-home passes for Ulster County cardholders. Kept library-only chargers out of the take-home inventory. Preserved the ambiguous fractional-cent fee text without interpreting it as dollars.
+- NY0257. Hurley disallows GPTBot at the root.
+- NY0258. Kingston’s 61 Crown Street location matches the survey. Kept Kingston Library separate from the Town of Ulster Public Library in the same city. Excluded digital cards from museum passes. The FDR pass appears on both lists and is counted once. The FAQ uses different counts for system members and request partners, so no count was inferred.
+- NY0259. The Town of Ulster website disallows GPTBot. NY0260 remains pending after eight pages without a complete location. The name and state directory alone were insufficient.
+- NY0261. Milton disallows GPTBot at the root.
+- NY0262. Plattekill distinguishes Ulster County print-at-home passes from district-only passes for pickup. The sensory box and birding backpack homepage excerpts end mid-sentence. Omitted those items. The first complete sentence in the HomeBoost announcement confirms checkout.
+- NY0263. Mid-Hudson Discovery Museum explicitly allows Ulster County residents with Mid-Hudson cards despite the general Elting-only rule. Preserved both statements. The pool has a separate New Paltz residency rule. Omitted Historic Huguenot Street because the page still describes a seasonal closure. A catalog redirect was excluded by robots.
+- NY0264 and NY0265. Both websites exclude GPTBot. The state directory pairs Morton Memorial Library with Pine Hill Library at pinehilllibrary.org.
+- NY0266. The Esopus site’s About page uses the full Town of Esopus Library name and the Port Ewen survey address. The Mid-Hudson Discovery Museum pass has an Ulster County residency exception to the general Mid-Hudson cardholder rule. Library of Things pickup and return are local only.
+- NY0267. Rosendale excludes GPTBot at the root.
+- NY0268. Physical passes are restricted to Saugerties residents. Online county passes are different and cannot be collected locally. Used the published three-week Kindle and two-week general equipment limits. Omitted the Wi-Fi line containing connection details.
+- NY0269. The state listing links only to social media. The Ulster County directory identifies stoneridgelibrary.org at the survey street and ZIP. Robots excludes GPTBot.
+- NY0270. West Hurley excludes GPTBot at the root.
+- NY0271. The local Mohonk and Discovery passes have separate rules from the county program. Kept the Memory Lab’s Mid-Hudson eligibility separate from MakerSpace costs. Omitted a digital listing next to an ambiguous Kingston-only label. The tech survey describes proposed classes only. No survey submitted.
+
 ### Worker 3 · Third identity review, after PR #264
 
 - CO0017. The municipal page names Cañon City Public Library and gives its location as Canon City, CO. Kept each spelling as published.
