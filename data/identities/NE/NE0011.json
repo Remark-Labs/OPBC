@@ -1,0 +1,40 @@
+{
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://libs.ne.gov/?LibID=NE0011",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Arlington Public Library",
+      "location": "Arlington, Nebraska",
+      "sources": [
+        "https://libs.ne.gov/?LibID=NE0011",
+        "https://libs.ne.gov/services.asp?LibID=NE0011",
+        "https://libs.ne.gov/Policies.asp?City=Arlington"
+      ]
+    },
+    {
+      "role": "vendor",
+      "url": "https://arlingtonlibrary.biblionix.com/catalog/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-2.txt.gz",
+      "name": "Arlington Public Library",
+      "location": "Arlington, NE",
+      "sources": [
+        "https://arlingtonlibrary.biblionix.com/catalog/"
+      ]
+    },
+    {
+      "role": "vendor",
+      "url": "https://nebraska.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-member.txt.gz",
+      "linked_to": "https://libs.ne.gov/?LibID=NE0011",
+      "sources": [
+        "https://nebraska.overdrive.com/support/card"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "attempted": null
+}

@@ -1,5 +1,11 @@
 # Decisions
 
+## 2027-01-02 · Worker 5 · Location corrections
+
+- Checked the context of survey addresses and location excerpts. Logged 13 withdrawals in the [correction log](../data/identity-corrections.json). Three have independent replacement pages. Ten retain unresolved URLs, including MA0117 which already had an open partner URL. No library assignment, perk, card claim or page list changed.
+- IN0073’s Audio Reading Service is operated by the library and has a Fort Wayne address. MA0071’s homepage gives the Danvers street address. MA0091’s town services page identifies the Erving library directly. MA0103’s prior policy page also contains a valid library address but the new homepage excerpt makes its context explicit.
+- MA0128’s FAQ covers two locations. The original excerpt was the motor vehicle office. The library’s own 99 Main Street sentence is retained locally, and the FAQ remains withdrawn under the single-URL rule. MA0117’s history room describes the collection’s coverage. Its original service snapshot remains in place.
+
 ## 2027-01-02 · Worker 5 · Identity review 13
 
 - MA0269’s former site gives the Shutesbury address and telephone number for the library and its Friends group. Both match the original survey. Retained the blocked status for the separate current site and made no requests there.
@@ -79,6 +85,21 @@
 - AR0004 and AR0007 remain open for coordinator review of regional headquarters and member locations. AR0062 uses Mount Ida instead of the roster’s Mt. Ida and cites two separate member libraries.
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
+
+## 2027-01-02 · Equivalent survey addresses
+
+Checked the original survey address fields for AL0129, CA0196, CO0050,
+CO0078, CO0087, FL8002 and NJ0025. Workers reported ordinal, compass,
+Highway and Drive variants, an adjoining PO box and a highway note. Accept
+these forms only when the full street matches and the city, state and
+survey ZIP follow. Preserve hyphenated house numbers. A PO box or a nearby
+highway alone proves nothing. Keep the exact survey values in the alias
+registry and archive the original site wording.
+
+Tested the seven address pairs and two additional controls. A different
+number, street type, route, direction or ZIP fails. This change does not
+assign any of the seven records automatically. Zero wrong-library
+assignments identified here, zero perks removed and zero re-cited.
 
 ## 2027-01-02 · Allow withdrawal of incorrect location evidence
 
@@ -5161,6 +5182,7 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - Shard 6 · ND0092 · The directory spelling failed DNS. Williston’s consortium-listed site excluded automated reading. No content requested there. A vendor’s general card instructions did not substantiate a benefit.
 - Shard 6 · NE0046 · The services list contains labels without supporting sentences. No benefits recorded.
 - Shard 6 · AZ0036, AZ0048, AZ0110, AZ0161, AZ0163, AZ0164 · Matched the municipal sites and district entries against roster names and locations. Re-read Scottsdale’s uncited homepage for its address. Winslow’s district member page verifies the county sources only. The municipal sources remain unresolved.
+- Shard 6 · ND0076 names Satre Memorial Library and ND0085 names Velva Public Library. Neither establishes the full survey identity. ND0082’s vendor page proves membership only, so two unsupported format claims were removed. Eight Ward County database labels were excluded before publication. NE0055, NE0066 and NE0067 list services without qualifying sentences. No policy files were downloaded.
 - Shard 6 · ND0057, ND0068, ND0070 and ND0071 · Mayville’s joint municipal title pairs Mayville and Portland. The library itself gives a Mayville address. New Town’s contact page gives 307 S Main Street in its address block while the survey omits South. Oakes and Park River match survey streets and ZIPs under alternate local names. Only Park River has an exact roster entry in the vendor list.
 - Shard 6 · ND0006, ND0018 and ND0021 · [Beulah Public Library](https://beulahndlibrary.com/contact/) matches the name and city but lists 120 Central Ave N where the survey has 116. Saved the current text and used no alias. Dickinson Public Library and South Central Area Library are not exact roster names for Dickinson Area Public Library and Edgeley Public Library. Kept both partner sources pending.
 - Shard 6 · MI0402 and MI0417 · The Redford database guide gives the Historical Commission’s address. Rejected that match. The [Alcona County branch page](https://alconalibrary.com/branches/library-branches/curtis-township-branch/) explicitly names Curtis Township Library, describes the branch relationship and gives the Glennie address. Restricted the proof to that page.

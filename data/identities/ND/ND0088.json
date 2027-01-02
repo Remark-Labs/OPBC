@@ -1,0 +1,27 @@
+{
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://washburnndlibrary.com/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Washburn Public Library",
+      "location": "Washburn, ND",
+      "sources": [
+        "https://washburnndlibrary.com/"
+      ]
+    },
+    {
+      "role": "vendor",
+      "url": "https://ndlibrary2go.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-member.txt.gz",
+      "linked_to": "https://washburnndlibrary.com/",
+      "sources": [
+        "https://ndlibrary2go.overdrive.com/support/card"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "attempted": null
+}
