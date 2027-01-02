@@ -186,7 +186,10 @@ def partner_registry(root):
 
 
 def name_key(lib):
-    return lib["state"], tuple(words(lib["name"]))
+    tokens = words(lib["name"])
+    if tokens and tokens[0] == "saint":
+        tokens[0] = "st"
+    return lib["state"], tuple(tokens)
 
 
 def name_counts(libraries):
@@ -238,6 +241,8 @@ def check_link(proof, lib, lines, rules, anchors, names):
             suffix = " (" + lib["county"] + " Co.)"
             if line.casefold().endswith(suffix.casefold()):
                 line = line[:-len(suffix)]
+        if rule["match"] == "name" and words(lib["name"])[:1] == ["saint"]:
+            line = re.sub(r"^St\.\s+", "Saint ", line, flags=re.I)
         if name_re(lib).fullmatch(plain(line)):
             if rule["match"] == "name":
                 return
@@ -247,10 +252,7 @@ def check_link(proof, lib, lines, rules, anchors, names):
     raise ValueError("no exact member entry for this library")
 
 
-def check_alias(proof, lib, raw, aliases):
-    alias = aliases.get(lib["id"])
-    require(alias and proof["role"] == "library" and alias["url"] == proof["url"]
-            and alias["name"] == proof["name"], "library name differs from roster")
+def street(value):
     # Accept common written variants of the same street type, never a
     # different street number or a switch from Street to Avenue.
     forms = {"street": "st", "avenue": "ave", "road": "rd", "boulevard": "blvd",
@@ -260,14 +262,18 @@ def check_alias(proof, lib, raw, aliases):
              "third": "3rd", "fourth": "4th", "fifth": "5th", "sixth": "6th",
              "seventh": "7th", "eighth": "8th", "ninth": "9th", "tenth": "10th"}
 
-    def street(value):
-        value = re.sub(r"\bhwy(?=\d)", "hwy ", value, flags=re.I)
-        # Preserve hyphenated house numbers as a single token.
-        value = plain(value.casefold().replace("&", " and ").replace("–", "-"))
-        tokens = re.findall(r"[a-z0-9]+(?:-\d+)*", value)
-        normalized = " ".join(forms.get(w, w) for w in tokens)
-        return re.sub(r"\b([ns]) ([ew])\b", r"\1\2", normalized)
+    value = re.sub(r"\bhwy(?=\d)", "hwy ", value, flags=re.I)
+    # Preserve hyphenated house numbers as a single token.
+    value = plain(value.casefold().replace("&", " and ").replace("–", "-"))
+    tokens = re.findall(r"[a-z0-9]+(?:-\d+)*", value)
+    normalized = " ".join(forms.get(w, w) for w in tokens)
+    return re.sub(r"\b([ns]) ([ew])\b", r"\1\2", normalized)
 
+
+def check_alias(proof, lib, raw, aliases):
+    alias = aliases.get(lib["id"])
+    require(alias and proof["role"] == "library" and alias["url"] == proof["url"]
+            and alias["name"] == proof["name"], "library name differs from roster")
     expected = street(alias["address"])
     actual = street(raw)
     # Only well-defined additions after the complete survey street are allowed.
@@ -280,7 +286,7 @@ def check_alias(proof, lib, raw, aliases):
             "alternate library name needs the matching survey address and ZIP")
 
 
-def check_proof(proof, lib, record, folder, rules, anchors, names, aliases):
+def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, office):
     linked = "linked_to" in proof
     required = {"role", "url", "date_read", "snapshot", "sources"}
     fields(proof, required | ({"linked_to"} if linked else {"name", "location"}))
@@ -324,10 +330,12 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases):
         require(len(lines) == 7 and lines[0] == rule["heading"]
                 and lines[1] == "LIBRARY SYSTEM · " + lib["id"]
                 and lines[2] == proof["name"] and name_re(lib).fullmatch(plain(lines[2]))
-                and lines[3] == "Central library · " + lib["state"]
+                and lines[3] in {"Central library · " + lib["state"], "Branch library · " + lib["state"]}
                 and lines[6] == proof["location"] and location_re(lib).fullmatch(
                     plain(re.sub(r" [0-9]{5}$", "", lines[6]))) and re.search(r" [0-9]{5}$", lines[6]),
                 "expected one matching system ID, name, city, state and ZIP")
+        require(office and street(office["address"]) and street(lines[5]) == street(office["address"])
+                and lines[6].split()[-1] == office["zip"], "directory must match the survey office address and ZIP")
         return urls
     if linked:
         lines = [space(line) for line in raw.splitlines() if line.strip()]
@@ -386,7 +394,7 @@ def check_statewide_use(record, proof, anchors, rule):
 
 
 def check_identity(lib, record, identity, folder, legacy=None, rules=None, names=None, aliases=None,
-                   *, withdrawn=(), permitted=()):
+                   *, withdrawn=(), permitted=(), office=None):
     fields(identity, {"proofs", "unresolved", "attempted"})
     require(isinstance(identity["proofs"], list), "expected identity proofs")
     expected = {p["url"] for p in record["pages_read"]}
@@ -395,7 +403,7 @@ def check_identity(lib, record, identity, folder, legacy=None, rules=None, names
     anchors = {p["url"]: p["role"] for p in identity["proofs"] if "linked_to" not in p}
     member_links = {(p["url"], p["linked_to"]) for p in identity["proofs"] if "linked_to" in p}
     for proof in identity["proofs"]:
-        urls = check_proof(proof, lib, record, folder, rules, anchors, names or {}, aliases or {})
+        urls = check_proof(proof, lib, record, folder, rules, anchors, names or {}, aliases or {}, office)
         if proof["role"] == "directory":
             url = proof["url"]
             rule = rules[url]

@@ -123,15 +123,21 @@ line in the dated snapshot, plus the evidence below.
   naming the service. Never use a statewide benefit to infer local card rules.
 - `survey_directory` is for an identity-only `directory` entry. See
   [Adair County](../data/identities/MO/MO0015.json). Keep the state heading,
-  FSCSKEY line, full system name, central library label, central name, street
-  and city/state/ZIP on seven nonempty lines from the same system entry.
-  Keep the original ZIP in `location`. The roster builder compares the street
-  and ZIP with the original survey. The directory can reproduce survey data,
+  FSCSKEY line, full system name, location label, location name, street and
+  city/state/ZIP on seven nonempty lines from the same system entry.
+  Use only a central or branch location at the administrative office’s
+  survey street, city, state and ZIP. Never infer a system benefit from a
+  branch. Keep the original ZIP in `location`. Both the build and offline
+  validation compare the address to the administrative entity, allowing
+  common written forms such as East and E. Directions must agree.
+  The directory can reproduce survey data,
   so it cannot independently establish participation. Require the unique
   system name on the official state list (`state_url`) and on the specific
   provider page used for each offer. Register these pages in `vendor_urls`.
   Each proof uses `linked_to` with the directory URL. One provider’s list
   cannot establish membership in another provider’s program.
+  For name lists, an initial “St.” may stand for “Saint” in the survey
+  name. The uniqueness check counts both forms together within the state.
   Cite the vendor’s actual offer. Neither directory can support card terms
   or benefits. Keep the local access review open for partner-only records.
 - `state_members` is a state library’s public membership list with the
