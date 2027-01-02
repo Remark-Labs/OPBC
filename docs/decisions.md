@@ -86,6 +86,13 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Clinton-Essex-Franklin Library System
+
+- Checked all 12 flagged records and their 145 perks. Resolved 12 source identities, with 0 confirmed wrong-library assignments, 0 removals and 32 re-citations. Preserved every card answer and access review. Crown Point, Schroon Lake and Malone still have partner-only evidence. No requests went to the two excluded local sites.
+- Used five archived and seven newly read member profiles. All 12 match the survey phone and ZIP. Retained the member name, street and locality with the system heading. Restricted each profile to its own member and reviewed shared pages. For Ticonderoga the town’s main office has a different address and phone. Used only the named library page, which gives the library’s survey phone and regional system.
+- Keene Valley’s regional profile lists 1796 Route 73, its linked site gives 1796 NY-73 and the survey gives 1796 Main Street. Accepted the match because the directory has the full roster name, links to the local site and both pages agree on the house number, town, ZIP and survey phone. Kept these street names distinct. The Akwesasne profile uses Hogansburg. Required the local page naming Akwesasne, New York at the same survey street and ZIP.
+- Replaced four generic OverDrive citations at Schroon Lake and Malone with the archived CEFLS statement that explicitly offers ebooks, downloadable audiobooks and digital magazines through Libby. Retained the named provider entries for membership only. For the other 28 re-citations, added the named profile in place of indirect participation evidence or included the saved service heading and context for Comics Plus, NoveList and the lending kits.
+
 ## 2027-01-02 · Southern Tier Library System
 
 - Checked 12 flagged New York systems with 178 original perks. Resolved all 12 source identities. Confirmed wrong assignments 0. Removed two duplicate format entries and re-cited 123 perks, including 121 regional claims. Preserved the original card answers.
@@ -3212,6 +3219,22 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-02 · Worker 5 · Batch 36
+- PA0106 uses Norwin Public Library without Association. Its Irwin street address and ZIP match the survey.
+- PA0108 describes meeting room reservations in its overview but explicitly suspends them further down the same page. Omitted room reservations.
+- PA0114 names North Belle Vernon as the physical borough. The library’s own mailing address at 505 Speer St., Belle Vernon, PA 15012 matches the complete survey address. Saved both statements.
+- PA0111 lists Fort Ligonier in its overview but explicitly dates that pass through December 31, 2026. Omitted the expired pass. Kept the seasonal restrictions for other venues.
+- PA0112 held. No matching city and state in the eight reviewed pages, including About Us.
+- PA0116 held. The library home page returned only Home. The borough names the library and street but does not pair Scottdale with a state in its location text.
+- PA0118 identifies the original Trafford Community Public Library and its 2024 transition to a Penn Area branch. Its stated goals are aspirational. Did not import services from the parent.
+- PA0122 names an Everett Free Library card in the Comics Plus description. Omitted Comics Plus from Saxton. Its Hoopla description explicitly includes all Bedford County system patrons.
+- PA0131 and other Cambria members link to the same system card, digital and lending pages. Reused dated text from the identical URLs. Kept system benefits distinct from equipment limited to the Johnstown building or unspecified branches.
+- PA0133 uses Ebensburg Cambria Public Library instead of Ebensburg Free Public Library. The 225 W. Highland Ave. address and 15931 ZIP agree with the original survey.
+- PA0120 held. The Bedford system directory gives 240 South Wood St. as a member library address. It does not identify this as the administrative office. No member-only services attributed to the system.
+- PA0136 uses Cambria County Library System without the survey administrative suffix. The system explicitly places headquarters in Johnstown and its own contact block matches the 248 Main Street address and ZIP. Used system pages only.
+- PA0138 states that it is fine free and specifies 90 days for lost-item billing. Kept the 90-day rule and did not infer a borrowing block from neighboring libraries.
+- PA0119 held. Survey street number 128C appears on the library site as 128 Washington Ave C or 128 Washington Avenue. The site omits Association. Alias remains unverified.
+
 ## 2027-01-02 · Worker 5 · Batch 35
 - PA0059 includes the Orion Starblast under three-week materials on its general borrowing list. Used the dedicated telescope page’s more specific one-week loan and excluded navigation-only electronic resources.
 - PA0080 held. Eight pages reviewed, including directions and history. North East is named but no matching city and state appear together in accessible library text. No identity proof recorded.
@@ -5725,6 +5748,23 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, Maine ME0173 through ME0206
+
+- Checked 28 systems. Saved 19 verified library identities and six access or discovery outcomes. Three remain pending. No confirmed wrong assignments, removals or re-citations.
+
+- ME0179 pending. [Maine directory](https://publiclibraries.com/state/maine/) and [Readfield Community Library](https://www.readfieldmaine.gov/readfield-community-library). The older [library site](https://readfieldlibrary.wordpress.com/) announced a move to the town website in July 2025. The town page returned HTTP 403. Current services remain unverified.
+- ME0182 pending. [Maine directory](https://publiclibraries.com/state/maine/) and [Rockport Public Library](https://www.rockportlibrary.net/robots.txt). Robots returned HTTP 403. No content request.
+- ME0173 has temporary town hall service. Omitted the closed room and ambiguous copy prices.
+- ME0183 lists two renewals on the [card page](https://rumfordpubliclibrary.org/how-to-get-a-library-card/) and three in the [FAQ](https://rumfordpubliclibrary.org/faqs/). The renewal count remains unknown.
+- ME0184 limits its [Maine Wildlife Park discount](https://dyerlibrarysacomuseum.org/park-museum-passes/) to 2026. Omitted it.
+- ME0196 has a [town page](https://solon.maine.gov/pages/library) naming Coolidge Public Library at 17 S Main St. The linked catalog disallows access. The survey lists 17 SOUTH MAIN STREET, ZIP 04979. Verified the abbreviation and registered the local name.
+- ME0197 redirected robots to an excluded path on cms6.revize.com. No library content requested.
+
+- ME0198 pending. [Maine directory](https://publiclibraries.com/state/maine/) and [Rutherford Library](https://www.librarycat.org/lib/RutherfordLibrary). The catalog returned HTTP 429 on January 2 at 06:31:04 UTC. Retry after January 3 at 06:31:05 UTC.
+- ME0174 and ME0199 prohibit GPTBot. ME0193 redirected robots to an excluded path on webgen1files1.revize.com. ME0194 gives contact details and resource links without a service statement. ME0195’s summer pass dates support only two attractions at the time of reading.
+- ME0201’s [services](https://swhplibrary.org/libraryservices/) describe both donations and per-sheet charges for printing. Left the rate unknown. The pass listings include past opening dates, so only the undated admission terms were used. ME0202 has an empty website field in the [state directory](https://www.maine.gov/msl/mainelibs/displaypub.shtml?id=41069) and no independently verified site.
+- ME0206’s directory domain returned an unrelated maintenance page. The [current library website](https://www.stonington.lib.me.us/) identifies Stonington Public Library at 64 Main Street in Stonington, ME 04681. Only that host supplied evidence.
+
 ## Worker 2, 2027-01-02, Maine ME0139 through ME0172
 
 - Checked 28 systems against the [Maine directory](https://publiclibraries.com/state/maine/). Verified 20 content identities, recorded five access or discovery outcomes and left three pending. No confirmed wrong assignments, removals or re-citations. Separately corrected ME0138’s Imagination Library type to other because the mailed books are gifts.
@@ -6370,6 +6410,34 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NY0409 quotes both the FAQ and computer policy. Parental consent procedures conflict for ages 13–17. The FAQ describes nearby cards with fines over $5 and the local block starts at $5. No inference about reciprocal eligibility at exactly $5.
 - NY0412 has placeholder text for registration and several bare service labels. Omitted unsupported details and cited the FAQ for pass loans without inferring admission coverage.
 
+## 2027-01-02 · Worker 1 · Twenty-third collection batch
+
+- NY0413 excludes expired promotions. The Wi-Fi excerpt stops before network configuration details.
+- NY0414 lists services after “Here at the Macsherry Library we offer” and the full statement is retained. Books by Mail links to a form without explanatory text and is omitted.
+- NY0415 confirms Crosby Public Library at 59 Main St in Antwerp. Eight pages provided service links and titles without supporting sentences, so nothing_found records the evidence gap.
+- NY0416 had two 15-second home page timeouts after the robots check. No page text retrieved.
+- NY0417 had two home page timeouts at https://www.sallyploofhunterlibrary.org/ after robots permitted access.
+- NY0418 had two home page timeouts at https://www.brownvillelibrary.org/ after robots permitted access.
+- NY0419 had two home page timeouts at https://www.capevincentlibrary.org/ after robots permitted access.
+- NY0420 had two home page timeouts at https://www.carthagefreelibrary.org/ after robots permitted access.
+- NY0421 had two home page timeouts at https://www.lymefreelibrary.org/ after robots permitted access.
+- NY0422 had two home page timeouts at https://www.hawnmemoriallibrary.org/ after robots permitted access.
+- NY0423 had two home page timeouts at https://www.depauvillefreelibrary.org/ after robots permitted access.
+- NY0424 had two home page timeouts at https://www.dexterfreelibrary.org/ after robots permitted access.
+- NY0425 had two home page timeouts at https://www.easthounsfieldlibrary.org/ after robots permitted access.
+- NY0426 had two home page timeouts at https://www.ellisburglibrary.org/ after robots permitted access.
+- NY0427 had two home page timeouts at https://www.evansmillspubliclibrary.org/ after robots permitted access.
+- NY0428 had two home page timeouts at https://www.hendersonfreelibrary.org/ after robots permitted access.
+- NY0429 had two timeouts at https://www.lafargevillelibrary.org/ourlibrary/ after robots permitted access.
+- NY0430 had two timeouts at https://www.mannsvillelibrary.org/ after robots permitted access.
+- NY0431 had two timeouts at https://www.bodmanmemoriallibrary.org/ after robots permitted access.
+- NY0432 timed out once at https://www.rodmanpubliclibrary.org/ and the connection was reset by the peer on retry. No page retrieved.
+- NY0416–NY0432 failed twice in sequence despite readable robots files. The timeout increased from 15 to 35 seconds starting with NY0418. These are observations during collection, not confirmation of persistent outages.
+- NY0433 recovered on retry. Excluded the 2020 reopening plan and past craft examples. NY0434 explicitly reports the museum closed and Imagination Library participation still in progress. Omitted both.
+- NY0435 recovered on retry. The seasonal schedule is retained. No printing or laminating offer inferred from price rows alone.
+- NY0436 says the makerspace is in planning. The genealogy department lists 11 to 3 and the page footer lists noon to 4. Omitted hours and retained the service and charges.
+- NY0437 listed copy prices without a supporting sentence. Seven pages confirmed identity but yielded no supported benefits.
+
 ### Worker 3 · Third identity review, after PR #264
 
 - CO0017. The municipal page names Cañon City Public Library and gives its location as Canon City, CO. Kept each spelling as published.
@@ -6537,3 +6605,26 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - TX0144’s digital resources page repeats unrelated film, tutoring and e-book descriptions under other product names. Only services with matching descriptions were included. Notary service is explicitly unavailable.
 - TX0141 remains pending after eight pages without combined city and state proof. TX0142 used the full eight requests including municipal redirects.
 - TX0133’s city page advertises Libby and subject databases. The linked catalog displays an electronic-resource suspension notice. The records retain both sources without assuming a cause or scope for the suspension.
+
+### Shard 3 · Texas · 2027-01-02
+
+- TX0145’s catalog confirms the library’s physical address, in-person borrowing and computer use. An electronic-resource suspension notice prevents confirming its digital listings.
+- TX0147 returned HTTP 403 at the city library page and TX0155 at the robots endpoint. Both remain pending without retry or an outage classification.
+- TX0149’s named Livingston catalog lists a suspension of electronic resources. Its generic account and catalog instructions do not confirm card benefits.
+- TX0170 and TX0171 returned HTTP 403 for robots. Neither was treated as a library outage.
+- TX0160 and TX0162 returned HTTP 403 on the city library pages. No retry or alternate host was used.
+- TX0163 remains pending because only a vendor page uses the shortened Marlin Public Library name with the full matching survey street and ZIP. Electronic resources are marked suspended on the catalog.
+- TX0166’s county site identifies Mason County M. Beven Eckert Memorial Library by its full roster name and city but gives Post Hill Street where the survey gives Post Hill Road. No address-based alias was used.
+- TX0174’s named Menard catalog lists 100 E. Mission St. where the survey lists 105. No address match or alias was claimed. The name, city and state match. No benefit was attributed to the generic catalog interface.
+- TX0148’s Littlefield Library name is supported by the full Lamb County survey address. The linked site excludes the research agent. TX0150’s separate Llano catalog confirms the system and location but reports electronic access suspended.
+- TX0156’s robots request redirects to an excluded path on cms7files.revize.com. Neither the excluded path nor the library homepage was requested.
+- TX0176’s city page gives 434 South Ohio Avenue, where the roster survey uses Street. The full name and city with state match independently. No address alias was used.
+- TX0152’s [service overview](https://www.longviewtexas.gov/2366/Services) states 120 occupants for the Moeschle Room. Its [room page](https://www.longviewtexas.gov/3339/Moeschle-Room) gives 125. Both statements and the specific rates are retained.
+- TX0175’s city site uses Teinert Memorial Library at 337 SH-95 at Dalton Street. No address alias was added for 337 N Dalton St.
+- TX0177’s card rules use “12 years or older” and “18 years or older” where the resources page says “over 12” and “over the age of 18”. Both accounts are preserved without interpreting the age boundaries.
+- TX0157’s municipal page describes Libby while the linked catalog displays a suspension notice. Both excerpts are included. The city’s punctuated name appears with the full survey address, and the catalog gives the exact roster name.
+- TX0159’s Madison County page lists the library and links to an excluded site. No benefit could be documented from that county page alone.
+- TX0161 offers free nonresident cards with restricted consortium access. The neighboring Arlington and Kennedale annual fees are not Mansfield fees. Two same-host redirects preceded the Mansfield homepage, leaving five further reads.
+- TX0172 remains pending after four pages at the redirected library host. Its name differs and 302 Main Street lacks the direction in the survey’s 302 N MAIN.
+- TX0184’s robots endpoint redirects to an error URL. The redirect does not confirm a missing policy, so the library page was not requested.
+- TX0166’s separate library site timed out twice at the robots endpoint. The accessible county page directly confirms curbside pickup, so the record retains that service.

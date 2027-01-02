@@ -16,10 +16,20 @@
         "https://chazypubliclibrary.org/print-fax-scan/",
         "https://chazypubliclibrary.org/services/"
       ]
+    },
+    {
+      "url": "https://cefls.org/libraries/chazy/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-cefls-2027-01-02.txt.gz",
+      "role": "parent",
+      "sources": [
+        "https://cefls.org/libraries/chazy/",
+        "https://cefls.org/library-patrons/overdrive/"
+      ],
+      "name": "Chazy Public Library",
+      "location": "Chazy, New York"
     }
   ],
-  "unresolved": [
-    "https://cefls.org/library-patrons/overdrive/"
-  ],
+  "unresolved": [],
   "attempted": null
 }

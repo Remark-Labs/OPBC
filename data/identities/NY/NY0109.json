@@ -16,10 +16,20 @@
         "https://www.plattsburghlib.org/room-reservations/",
         "https://www.plattsburghlib.org/tutorials/"
       ]
+    },
+    {
+      "url": "https://cefls.org/libraries/plattsburgh-2/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-cefls-2027-01-02.txt.gz",
+      "role": "parent",
+      "sources": [
+        "https://cefls.org/libraries/plattsburgh-2/",
+        "https://cefls.org/library-patrons/overdrive/"
+      ],
+      "name": "Plattsburgh Public Library",
+      "location": "Plattsburgh, New York"
     }
   ],
-  "unresolved": [
-    "https://cefls.org/library-patrons/overdrive/"
-  ],
+  "unresolved": [],
   "attempted": null
 }

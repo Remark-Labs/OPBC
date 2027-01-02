@@ -1,14 +1,34 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.keenevalleylibrary.org/",
-    "https://www.keenevalleylibrary.org/about",
-    "https://www.keenevalleylibrary.org/services",
-    "https://www.keenevalleylibrary.org/services/alpine-room",
-    "https://www.keenevalleylibrary.org/services/archives",
-    "https://www.keenevalleylibrary.org/services/catalog",
-    "https://www.keenevalleylibrary.org/services/community-room",
-    "https://cefls.org/library-patrons/overdrive/"
+  "proofs": [
+    {
+      "url": "https://cefls.org/libraries/keene-valley/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-cefls-2027-01-02.txt.gz",
+      "role": "parent",
+      "sources": [
+        "https://cefls.org/libraries/keene-valley/",
+        "https://cefls.org/library-patrons/overdrive/"
+      ],
+      "name": "Keene Valley Library Association",
+      "location": "Keene Valley, New York"
+    },
+    {
+      "url": "https://www.keenevalleylibrary.org/",
+      "role": "library",
+      "snapshot": "id-cefls-local-2027-01-01.txt.gz",
+      "date_read": "2027-01-01",
+      "sources": [
+        "https://www.keenevalleylibrary.org/",
+        "https://www.keenevalleylibrary.org/about",
+        "https://www.keenevalleylibrary.org/services",
+        "https://www.keenevalleylibrary.org/services/alpine-room",
+        "https://www.keenevalleylibrary.org/services/archives",
+        "https://www.keenevalleylibrary.org/services/catalog",
+        "https://www.keenevalleylibrary.org/services/community-room"
+      ],
+      "linked_to": "https://cefls.org/libraries/keene-valley/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

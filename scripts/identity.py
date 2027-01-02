@@ -932,6 +932,111 @@ def check_listed_site(proof, lib, raw, profiles, office, rule):
                 "source outside the listed site or department")
 
 
+# Reviewed labels from regional profiles. The profile path, office contact
+# and locality must agree too, including when the survey name is abbreviated.
+CEF_BASE = "https://cefls.org/libraries/"
+CEF_PROVIDER = "https://cefls.overdrive.com/support/card"
+CEF_SHARED = {"https://cefls.org/" + path for path in (
+    "digital-accessibility-resources/", "how-do-i/", "library-of-things/",
+    "library-patrons/new-catalog-help/", "library-patrons/overdrive/",
+    "library-patrons/reader-services/", "library-patrons/research-learning-tools/special-collections/",
+)}
+CEF_MEMBERS = {
+    "NY0105": ("chazy", "Chazy Public Library"),
+    "NY0109": ("plattsburgh-2", "Plattsburgh Public Library"),
+    "NY0112": ("au-sable-forks", "Au Sable Forks Free Library"),
+    "NY0113": ("crown-point", "Hammond Library in Crown Point"),
+    "NY0115": ("essex", "Belden Noble Memorial Library in Essex"),
+    "NY0117": ("keene-valley", "Keene Valley Library Association"),
+    "NY0121": ("schroon-lake", "Schroon Lake Public Library"),
+    "NY0122": ("ticonderoga", "Black Watch Memorial Library in Ticonderoga"),
+    "NY0127": ("wilmington", "Wilmington E.M. Cooper Memorial Public Library"),
+    "NY0129": ("akwesasne", "Akwesasne Library and Cultural Center"),
+    "NY0130": ("malone", "Wead Library in Malone"),
+    "NY0131": ("saranac-lake", "Saranac Lake Free Library"),
+}
+CEF_SITES = {
+    "NY0112": ("ausableforksfreelibrary.com", "Au Sable Forks Free Library"),
+    "NY0117": ("www.keenevalleylibrary.org", "Keene Valley Library"),
+    "NY0122": ("townofticonderoga.gov/black-watch-memorial-library", "Black Watch Memorial Library"),
+    "NY0127": ("wilmingtoncooperlibrary.org", "Wilmington E. M. Cooper Memorial Public Library"),
+}
+
+
+def check_cef(proof, lib, raw, office, anchors, record):
+    key = lib["id"]
+    slug, name = CEF_MEMBERS[key]
+    profile = CEF_BASE + slug + "/"
+    url = proof["url"]
+    lines = [s for s in raw.splitlines() if s]
+    require(office and len(office["phone"]) == 10 and lib["state"] == "NY"
+            and "member_name" not in proof, "missing CEFLS office")
+    if url != profile:
+        require(proof.get("linked_to") == profile and anchors.get(profile) == "parent",
+                "missing named CEFLS profile")
+        if url == CEF_PROVIDER:
+            label = {"NY0121": "Schroon Lake Public Library", "NY0130": "Malone Wead Library"}.get(key)
+            require(label and proof["role"] == "vendor" and proof["sources"] == [url]
+                    and lines == ["Support - Clinton Essex Franklin Library System - OverDrive", label]
+                    and all(p["url"] != url for p in record["perks"])
+                    and all(c["url"] != url for c in record["card"].values() if isinstance(c, dict)),
+                    "CEFLS provider list only establishes membership")
+            return
+        require(key in CEF_SITES and proof["role"] == "library", "unexpected CEFLS site")
+        site, local_name = CEF_SITES[key]
+        require(url == "https://" + site + "/" and local_name in lines
+                and any(re.sub(r"\D", "", line) == office["phone"] for line in lines),
+                "CEFLS local name, website or phone mismatch")
+        if key == "NY0117":
+            require("1796 NY-73, Keene Valley, NY 12943" in lines, "Keene Valley local address")
+        if key == "NY0122":
+            require(proof["sources"] == [url] and "Black Watch Memorial Library - Town of Ticonderoga" in raw
+                    and "Clinton, Essex, Franklin County Library System – Black Watch Memorial Library" in lines,
+                    "only the named town library page is verified")
+        else:
+            require(any(line.endswith(office["zip"]) and cef_city(lib, line) for line in lines),
+                    "local CEFLS city or ZIP mismatch")
+        return
+
+    require(proof["role"] == "parent" and "linked_to" not in proof and proof.get("name") == name
+            and len(lines) >= 8 and lines[0].endswith(" : Clinton-Essex-Franklin Library System ↓")
+            and lines[1:4] == [name, "Contact", "Address:"], "wrong CEFLS member profile")
+    address = office["address"]
+    if key == "NY0117":
+        # The library calls this NY-73, the region Route 73, and PLS Main Street.
+        require(address == "1796 MAIN STREET" and lines[4] == "1796 Route 73"
+                and "https://www.keenevalleylibrary.org/" in sites(record).get("www.keenevalleylibrary.org", []),
+                "Keene Valley needs both address forms")
+    else:
+        require(street(lines[4]) == street(address), "CEFLS office street mismatch")
+    city = proof["location"]
+    if key == "NY0129":
+        require(city == "Hogansburg, New York" and lib["city"] == "AKWESASNE"
+                and anchors.get("https://akwesasneculturalcenter.org/") == "library",
+                "Akwesasne needs independent local confirmation")
+    else:
+        require(cef_city(lib, city, exact=True), "CEFLS city differs from roster")
+    i = 6 if re.fullmatch(r"P\.O\. Box \d+", lines[5]) else 5
+    require(re.fullmatch(re.escape(city + " " + office["zip"]) + r"(?:-\d{4})?", lines[i])
+            and lines[i+1:i+2] == ["Phone:"] and len(lines) > i+2
+            and re.sub(r"\D", "", lines[i+2].split(",")[0]) == office["phone"],
+            "CEFLS contact block needs survey ZIP and phone")
+    if key in CEF_SITES:
+        require(lines[i+3:] == ["Website:", CEF_SITES[key][0]], "CEFLS site not listed")
+    for perk in record["perks"]:
+        if host(perk["url"]) == "cefls.org" and perk["url"] != profile:
+            require(any(a["url"] == profile and a["date_read"] == proof["date_read"]
+                        and (a["quote"] == name or a["quote"].startswith(name + " Contact Address: "))
+                        for a in perk.get("additional_sources", [])), "missing dated CEFLS participant")
+
+
+def cef_city(lib, line, *, exact=False):
+    # The regional profile and the library both separate Au Sable.
+    city = "Au Sable Forks" if lib["id"] == "NY0112" else lib["city"]
+    pattern = location_re(dict(lib, city=city))
+    return pattern.fullmatch(line) if exact else pattern.search(line)
+
+
 def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, office, profiles):
     linked = "linked_to" in proof
     required = {"role", "url", "date_read", "snapshot", "sources"}
@@ -998,6 +1103,15 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, offi
         for perk in record["perks"]:
             claims.extend([perk, *perk.get("additional_sources", [])])
         require(all(c["url"] != proof["url"] for c in claims), "ASPeN profile is identity only")
+    if host(proof["url"]) == "cefls.org":
+        require(proof["role"] == "parent" and proof["url"].startswith(CEF_BASE)
+                and all(u == proof["url"] or u in CEF_SHARED for u in urls),
+                "another CEFLS library profile or unreviewed regional page")
+    if (lib["id"] in CEF_MEMBERS and
+            (host(proof["url"]) == "cefls.org" or proof["url"] == CEF_PROVIDER
+             or proof.get("linked_to", "").startswith(CEF_BASE))):
+        check_cef(proof, lib, raw, office, anchors, record)
+        return urls
     if linked and proof["url"] == WAYLAND:
         # The provider lists an old domain. Verify the current site's title,
         # survey phone and regional guide link against a separate office row.

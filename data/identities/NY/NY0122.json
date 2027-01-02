@@ -1,14 +1,33 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://cefls.org/how-do-i/",
-    "https://cefls.org/libraries/ticonderoga/",
-    "https://cefls.org/library-of-things/",
-    "https://cefls.org/library-patrons/new-catalog-help/",
-    "https://cefls.org/library-patrons/overdrive/",
-    "https://cefls.org/library-patrons/reader-services/",
-    "https://cefls.org/library-patrons/research-learning-tools/special-collections/",
-    "https://townofticonderoga.gov/black-watch-memorial-library/"
+  "proofs": [
+    {
+      "url": "https://cefls.org/libraries/ticonderoga/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-cefls-2027-01-01.txt.gz",
+      "role": "parent",
+      "sources": [
+        "https://cefls.org/how-do-i/",
+        "https://cefls.org/libraries/ticonderoga/",
+        "https://cefls.org/library-of-things/",
+        "https://cefls.org/library-patrons/new-catalog-help/",
+        "https://cefls.org/library-patrons/overdrive/",
+        "https://cefls.org/library-patrons/reader-services/",
+        "https://cefls.org/library-patrons/research-learning-tools/special-collections/"
+      ],
+      "name": "Black Watch Memorial Library in Ticonderoga",
+      "location": "Ticonderoga, New York"
+    },
+    {
+      "url": "https://townofticonderoga.gov/black-watch-memorial-library/",
+      "role": "library",
+      "snapshot": "id-cefls-local-2027-01-01.txt.gz",
+      "date_read": "2027-01-01",
+      "sources": [
+        "https://townofticonderoga.gov/black-watch-memorial-library/"
+      ],
+      "linked_to": "https://cefls.org/libraries/ticonderoga/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

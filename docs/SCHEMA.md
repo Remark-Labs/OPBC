@@ -107,6 +107,17 @@ and library classification checks. Only the words “public”, “free”,
 at the end. Other words must match in order. The roster name must be unique
 in its state and the alternate cannot match another system there.
 
+The Clinton-Essex-Franklin Library System (CEFLS) publishes a separate
+profile for each member. A parent proof covers its own profile and reviewed
+shared pages only. For the [reviewed names](../scripts/identity.py) in
+`CEF_MEMBERS`, retain the profile title, member label, contact address, ZIP
+and phone. Cite the dated profile alongside each regional benefit. For
+[Keene Valley](../data/identities/NY/NY0117.json) and the three other linked
+local sites, keep the website label from the profile and the local name and
+library phone. The Ticonderoga proof covers only the town’s Black Watch
+library page. The provider list for Schroon Lake and Malone confirms
+membership. The regional guide must substantiate the actual formats.
+
 For Southern Tier, register each digital guide as a `parent` program with
 the exact guide heading and named provider list. The guide and provider
 proofs use `linked_to` for the same independent library or office proof.
