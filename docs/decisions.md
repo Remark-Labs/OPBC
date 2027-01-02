@@ -6604,3 +6604,26 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - TX0144’s digital resources page repeats unrelated film, tutoring and e-book descriptions under other product names. Only services with matching descriptions were included. Notary service is explicitly unavailable.
 - TX0141 remains pending after eight pages without combined city and state proof. TX0142 used the full eight requests including municipal redirects.
 - TX0133’s city page advertises Libby and subject databases. The linked catalog displays an electronic-resource suspension notice. The records retain both sources without assuming a cause or scope for the suspension.
+
+### Shard 3 · Texas · 2027-01-02
+
+- TX0145’s catalog confirms the library’s physical address, in-person borrowing and computer use. An electronic-resource suspension notice prevents confirming its digital listings.
+- TX0147 returned HTTP 403 at the city library page and TX0155 at the robots endpoint. Both remain pending without retry or an outage classification.
+- TX0149’s named Livingston catalog lists a suspension of electronic resources. Its generic account and catalog instructions do not confirm card benefits.
+- TX0170 and TX0171 returned HTTP 403 for robots. Neither was treated as a library outage.
+- TX0160 and TX0162 returned HTTP 403 on the city library pages. No retry or alternate host was used.
+- TX0163 remains pending because only a vendor page uses the shortened Marlin Public Library name with the full matching survey street and ZIP. Electronic resources are marked suspended on the catalog.
+- TX0166’s county site identifies Mason County M. Beven Eckert Memorial Library by its full roster name and city but gives Post Hill Street where the survey gives Post Hill Road. No address-based alias was used.
+- TX0174’s named Menard catalog lists 100 E. Mission St. where the survey lists 105. No address match or alias was claimed. The name, city and state match. No benefit was attributed to the generic catalog interface.
+- TX0148’s Littlefield Library name is supported by the full Lamb County survey address. The linked site excludes the research agent. TX0150’s separate Llano catalog confirms the system and location but reports electronic access suspended.
+- TX0156’s robots request redirects to an excluded path on cms7files.revize.com. Neither the excluded path nor the library homepage was requested.
+- TX0176’s city page gives 434 South Ohio Avenue, where the roster survey uses Street. The full name and city with state match independently. No address alias was used.
+- TX0152’s [service overview](https://www.longviewtexas.gov/2366/Services) states 120 occupants for the Moeschle Room. Its [room page](https://www.longviewtexas.gov/3339/Moeschle-Room) gives 125. Both statements and the specific rates are retained.
+- TX0175’s city site uses Teinert Memorial Library at 337 SH-95 at Dalton Street. No address alias was added for 337 N Dalton St.
+- TX0177’s card rules use “12 years or older” and “18 years or older” where the resources page says “over 12” and “over the age of 18”. Both accounts are preserved without interpreting the age boundaries.
+- TX0157’s municipal page describes Libby while the linked catalog displays a suspension notice. Both excerpts are included. The city’s punctuated name appears with the full survey address, and the catalog gives the exact roster name.
+- TX0159’s Madison County page lists the library and links to an excluded site. No benefit could be documented from that county page alone.
+- TX0161 offers free nonresident cards with restricted consortium access. The neighboring Arlington and Kennedale annual fees are not Mansfield fees. Two same-host redirects preceded the Mansfield homepage, leaving five further reads.
+- TX0172 remains pending after four pages at the redirected library host. Its name differs and 302 Main Street lacks the direction in the survey’s 302 N MAIN.
+- TX0184’s robots endpoint redirects to an error URL. The redirect does not confirm a missing policy, so the library page was not requested.
+- TX0166’s separate library site timed out twice at the robots endpoint. The accessible county page directly confirms curbside pickup, so the record retains that service.
