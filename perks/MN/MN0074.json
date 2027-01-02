@@ -77,26 +77,16 @@
       "type": "ebooks_and_audiobooks",
       "name": "OverDrive partner borrowing",
       "details": "Borrow digital titles from Rochester Public Library and Traverse des Sioux Library Cooperative.",
-      "limits": "Rochester describes visiting access as available titles only, without holds.",
+      "limits": "unknown",
       "restrictions": "Southeastern Libraries Cooperating card.",
       "quote": "You can use your Southeastern Libraries Cooperating card to borrow titles from these partner libraries:\nRochester Public Library\nTraverse des Sioux Library Cooperative",
       "url": "https://selco.overdrive.com/support/card",
-      "date_read": "2027-01-01",
+      "date_read": "2027-01-02",
       "additional_sources": [
-        {
-          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
-          "url": "https://selco.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
         {
           "quote": "Dodge Center Public Library",
           "url": "https://selco.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "The Rochester Public Library has a sharing relationship with the digital collections of SELCO and Traverse Des Sioux Libraries. Visiting users are only able to see and check-out available titles. Holds are not able to be placed on shared collections.",
-          "url": "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/",
-          "date_read": "2027-01-01"
+          "date_read": "2027-01-02"
         }
       ]
     },
@@ -698,11 +688,6 @@
       "snapshot": "2027-01-01-mn-selco.txt.gz"
     },
     {
-      "url": "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/",
-      "date_read": "2027-01-01",
-      "snapshot": "2027-01-01-mn-roch.txt.gz"
-    },
-    {
       "url": "https://dodgecenter.lib.mn.us/",
       "date_read": "2027-01-01",
       "snapshot": null
@@ -731,6 +716,16 @@
       "url": "https://dodgecenter.lib.mn.us/library-of-things/",
       "date_read": "2027-01-01",
       "snapshot": "2027-01-01-mn074l.txt.gz"
+    },
+    {
+      "url": "https://dodgecenter.lib.mn.us/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn0074-2027-01-02.txt.gz"
+    },
+    {
+      "url": "https://selco.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn-selco-2027-01-02.txt.gz"
     }
   ]
 }

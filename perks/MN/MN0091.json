@@ -12,44 +12,12 @@
     {
       "type": "ebooks_and_audiobooks",
       "name": "OverDrive",
-      "details": "Borrow digital books and audiobooks and place holds through Southeastern Libraries Cooperating.",
+      "details": "Borrow free e-books and downloadable audiobooks through OverDrive and request titles that are checked out.",
       "limits": "Up to five items at a time. E-books expire automatically after up to 21 days without late fees.",
-      "restrictions": "The local page accepts a valid Rushford or Rochester card. Rochester describes visiting access as available titles only, without holds.",
-      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
-      "url": "https://selco.overdrive.com/support/card",
-      "date_read": "2027-01-01",
-      "additional_sources": [
-        {
-          "quote": "eBooks",
-          "url": "https://selco.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Audiobooks",
-          "url": "https://selco.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
-          "url": "https://selco.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Rushford Public Library",
-          "url": "https://selco.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Any patron with a valid Rushford Public Library or Rochester Public Library card is able to borrow eBooks and downloadable audiobooks free from your library through OverDrive at https://southeasternmn.overdrive.com. eBooks are checked out through the OverDrive website with your library card and may be borrowed for up to 21 days. Titles automatically expire at the end of the loan period. There are no late fees. You can check out up to five items at a time and place requests on titles that are currently checked out.\nThe OverDrive collection is made available by SELCO and is shared by participating libraries in the SELCO region. Through contributions of SELCO and member libraries, the collection continues to grow each day.",
-          "url": "https://rushford.lib.mn.us/downloadables/overdrive/",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "The Rochester Public Library has a sharing relationship with the digital collections of SELCO and Traverse Des Sioux Libraries. Visiting users are only able to see and check-out available titles. Holds are not able to be placed on shared collections.",
-          "url": "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/",
-          "date_read": "2027-01-01"
-        }
-      ]
+      "restrictions": "A valid Rushford Public Library or Rochester Public Library card.",
+      "quote": "Any patron with a valid Rushford Public Library or Rochester Public Library card is able to borrow eBooks and downloadable audiobooks free from your library through OverDrive at https://southeasternmn.overdrive.com. eBooks are checked out through the OverDrive website with your library card and may be borrowed for up to 21 days. Titles automatically expire at the end of the loan period. There are no late fees. You can check out up to five items at a time and place requests on titles that are currently checked out.\nThe OverDrive collection is made available by SELCO and is shared by participating libraries in the SELCO region. Through contributions of SELCO and member libraries, the collection continues to grow each day.",
+      "url": "https://rushford.lib.mn.us/downloadables/overdrive/",
+      "date_read": "2027-01-01"
     },
     {
       "type": "newspapers_and_magazines",
@@ -82,26 +50,16 @@
       "type": "ebooks_and_audiobooks",
       "name": "OverDrive partner borrowing",
       "details": "Borrow digital titles from Rochester Public Library and Traverse des Sioux Library Cooperative.",
-      "limits": "Rochester describes visiting access as available titles only, without holds.",
+      "limits": "unknown",
       "restrictions": "Southeastern Libraries Cooperating card.",
       "quote": "You can use your Southeastern Libraries Cooperating card to borrow titles from these partner libraries:\nRochester Public Library\nTraverse des Sioux Library Cooperative",
       "url": "https://selco.overdrive.com/support/card",
-      "date_read": "2027-01-01",
+      "date_read": "2027-01-02",
       "additional_sources": [
-        {
-          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
-          "url": "https://selco.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
         {
           "quote": "Rushford Public Library",
           "url": "https://selco.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "The Rochester Public Library has a sharing relationship with the digital collections of SELCO and Traverse Des Sioux Libraries. Visiting users are only able to see and check-out available titles. Holds are not able to be placed on shared collections.",
-          "url": "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/",
-          "date_read": "2027-01-01"
+          "date_read": "2027-01-02"
         }
       ]
     },
@@ -143,11 +101,6 @@
       "snapshot": "2027-01-01-mn-selco.txt.gz"
     },
     {
-      "url": "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/",
-      "date_read": "2027-01-01",
-      "snapshot": "2027-01-01-mn-roch.txt.gz"
-    },
-    {
       "url": "https://rushford.lib.mn.us/",
       "date_read": "2027-01-01",
       "snapshot": null
@@ -176,6 +129,16 @@
       "url": "https://rushford.lib.mn.us/library-info/services/",
       "date_read": "2027-01-01",
       "snapshot": "2027-01-01-mn091s.txt.gz"
+    },
+    {
+      "url": "https://rushford.lib.mn.us/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn0091-2027-01-02.txt.gz"
+    },
+    {
+      "url": "https://selco.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn-selco-2027-01-02.txt.gz"
     }
   ]
 }

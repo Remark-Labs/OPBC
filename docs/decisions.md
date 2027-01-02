@@ -66,6 +66,23 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Minnesota digital borrowing and visitor terms
+
+Re-read 21 official library pages and three provider membership pages.
+Each match uses an exact member name unique in Minnesota plus local library
+name, city and state. These 21 systems have 290 perks. Zero confirmed
+wrong-library assignments, zero perks removed, 19 re-cited across 18 systems.
+
+Rochester describes guest borrowing for two consortia. Its page does not
+identify the participating local systems. For 18 partner borrowing claims,
+keep the exchange named on the provider page with that member’s entry and
+mark the holds limit unknown. Replace the separate Rushford loan citation
+with the archived local loan terms. The retired Rochester reference was
+read January 1 and is logged for each affected system. Of the original 53
+other-system records citing Rochester, 35 still need review. The 36 remaining
+generic OverDrive primary quotes in these 21 records still need the separate
+benefit evidence review. Identity alone does not substantiate a benefit.
+
 ## 2027-01-02 · Check what each location actually describes
 
 The Florida review withdrew FL0025’s Museum of Miami address. I screened

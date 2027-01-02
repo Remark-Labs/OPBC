@@ -3,8 +3,8 @@
     {
       "role": "library",
       "url": "https://harmony.lib.mn.us/",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-3.txt.gz",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn0076-2027-01-02.txt.gz",
       "name": "Harmony Public Library",
       "location": "Harmony, MN",
       "sources": [
@@ -15,11 +15,18 @@
         "https://harmony.lib.mn.us/about-us/library-policies/library-service-policy/",
         "https://harmony.lib.mn.us/digital-services/"
       ]
+    },
+    {
+      "url": "https://selco.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn-selco-2027-01-02.txt.gz",
+      "role": "vendor",
+      "linked_to": "https://harmony.lib.mn.us/",
+      "sources": [
+        "https://selco.overdrive.com/support/card"
+      ]
     }
   ],
-  "unresolved": [
-    "https://selco.overdrive.com/support/card",
-    "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/"
-  ],
+  "unresolved": [],
   "attempted": null
 }

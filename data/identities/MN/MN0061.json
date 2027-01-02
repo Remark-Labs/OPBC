@@ -3,8 +3,8 @@
     {
       "role": "library",
       "url": "https://redwoodfallslibrary.org/morethanbooksrfpl/",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-2.txt.gz",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn0061-2027-01-02.txt.gz",
       "name": "Redwood Falls Public Library",
       "location": "Redwood Falls, MN",
       "sources": [
@@ -16,10 +16,18 @@
         "https://redwoodfallslibrary.org/how-do-i/",
         "https://redwoodfallslibrary.org/morethanbooksrfpl/"
       ]
+    },
+    {
+      "url": "https://plumcreeklibrary.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn-plum-2027-01-02.txt.gz",
+      "role": "vendor",
+      "linked_to": "https://redwoodfallslibrary.org/morethanbooksrfpl/",
+      "sources": [
+        "https://plumcreeklibrary.overdrive.com/support/card"
+      ]
     }
   ],
-  "unresolved": [
-    "https://plumcreeklibrary.overdrive.com/support/card"
-  ],
+  "unresolved": [],
   "attempted": null
 }
