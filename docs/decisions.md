@@ -5178,3 +5178,11 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NJ0074, NJ0075 and NJ0079. Burlington County Library System publishes individual location profiles naming Beverly Free Library, Florence Township Library and Riverside Public Library with their local addresses. Used those profiles for the county host and retained the separate municipal evidence where present.
 - MO0030. The contact address is 1301 Olive Street. The survey lists 1415 Olive Street. Left the alias unresolved. CO9025 also remains open because the published address uses Hwy for Highway.
 - MS0052. The contact page gives Woodville Public Library at the survey address. Left the system name pending because the same page lists two locations and does not spell out the system name.
+
+### Shard 3 · Sixth identity review · 2027-01-02
+
+- NJ0073. Delanco Public Library and Burlington County’s location page both name the library at 1303 Burlington Avenue in Delanco. Kept a separate proof for each host.
+- NJ0126. South Orange Village’s department page describes the library’s service to the village and identifies South Orange, NJ. Retained the municipal office label with the geographic excerpt so that address cannot be mistaken for the library’s address.
+- NJ0041, NJ0065 and NJ0112. Montvale, Wallington and Caldwell publish street addresses different from the survey. Did not register alternate names based on municipality alone.
+- NJ0127. The library and township both publish Verona Public Library at 17 Gould Street. The roster includes Free in its name. Left both URLs pending because a single URL alias cannot establish both hosts.
+- MO0232. The library site gives Adrian, MO and the matching street but a different ZIP. The separate domain supplies no identifying text. Kept the record unresolved.

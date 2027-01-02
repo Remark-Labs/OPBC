@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://audubonlibrary.org/",
-    "https://audubonlibrary.org/book-concierge-service/",
-    "https://audubonlibrary.org/collections/",
-    "https://audubonlibrary.org/e-resources/",
-    "https://audubonlibrary.org/ebooks-audiobooks-video-more/",
-    "https://audubonlibrary.org/language-learning-resources/",
-    "https://audubonlibrary.org/membership-amp-services/",
-    "https://audubonlibrary.org/museum-passes/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://audubonlibrary.org/membership-amp-services/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Free Public Library of Audubon",
+      "location": "Audubon, NJ",
+      "sources": [
+        "https://audubonlibrary.org/",
+        "https://audubonlibrary.org/membership-amp-services/",
+        "https://audubonlibrary.org/museum-passes/",
+        "https://audubonlibrary.org/collections/",
+        "https://audubonlibrary.org/ebooks-audiobooks-video-more/",
+        "https://audubonlibrary.org/e-resources/",
+        "https://audubonlibrary.org/language-learning-resources/",
+        "https://audubonlibrary.org/book-concierge-service/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.bplnj.org/",
-    "https://www.bplnj.org/digital-library",
-    "https://www.bplnj.org/digitization-station",
-    "https://www.bplnj.org/internet-business-services",
-    "https://www.bplnj.org/library-cards",
-    "https://www.bplnj.org/library-of-things",
-    "https://www.bplnj.org/museum-passes",
-    "https://www.bplnj.org/research-databases"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.bplnj.org/library-cards",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Bloomfield Public Library",
+      "location": "Bloomfield, NJ",
+      "sources": [
+        "https://www.bplnj.org/",
+        "https://www.bplnj.org/library-cards",
+        "https://www.bplnj.org/library-of-things",
+        "https://www.bplnj.org/museum-passes",
+        "https://www.bplnj.org/digitization-station",
+        "https://www.bplnj.org/internet-business-services",
+        "https://www.bplnj.org/digital-library",
+        "https://www.bplnj.org/research-databases"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
