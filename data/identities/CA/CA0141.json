@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.shpl.org/",
-    "https://www.shpl.org/about-library",
-    "https://www.shpl.org/about/about-your-library-card",
-    "https://www.shpl.org/about/internet-electronic-information-use-policy",
-    "https://www.shpl.org/about/meeting-room",
-    "https://www.shpl.org/databases",
-    "https://www.shpl.org/kids-and-teens",
-    "https://www.shpl.org/services-spanish"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.shpl.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "St. Helena Public Library",
+      "location": "St. Helena, CA",
+      "sources": [
+        "https://www.shpl.org/",
+        "https://www.shpl.org/about/about-your-library-card",
+        "https://www.shpl.org/databases",
+        "https://www.shpl.org/about/meeting-room",
+        "https://www.shpl.org/about/internet-electronic-information-use-policy",
+        "https://www.shpl.org/kids-and-teens",
+        "https://www.shpl.org/services-spanish",
+        "https://www.shpl.org/about-library"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

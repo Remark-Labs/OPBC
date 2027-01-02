@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.alpinecountyca.gov/107/Library-Archives",
-    "https://www.alpinecountyca.gov/370/Apply-for-a-Library-Card",
-    "https://www.alpinecountyca.gov/517/LIBRARY-OF-THINGS",
-    "https://www.alpinecountyca.gov/554/Digital-Resources"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.alpinecountyca.gov/107/Library-Archives",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Alpine County Library System",
+      "location": "Markleeville, CA",
+      "sources": [
+        "https://www.alpinecountyca.gov/107/Library-Archives",
+        "https://www.alpinecountyca.gov/370/Apply-for-a-Library-Card",
+        "https://www.alpinecountyca.gov/517/LIBRARY-OF-THINGS",
+        "https://www.alpinecountyca.gov/554/Digital-Resources"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

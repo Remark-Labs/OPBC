@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://santa-ana.gov/california-state-library-park-pass/",
-    "https://santa-ana.gov/departments/library/",
-    "https://santa-ana.gov/elibrary/",
-    "https://santa-ana.gov/library-book-services/",
-    "https://santa-ana.gov/library-card/",
-    "https://santa-ana.gov/library-educational-services/",
-    "https://santa-ana.gov/library-technology-services/",
-    "https://santa-ana.gov/mobile-printing-service/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://santa-ana.gov/departments/library/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Santa Ana Public Library",
+      "location": "Santa Ana, CA",
+      "sources": [
+        "https://santa-ana.gov/departments/library/",
+        "https://santa-ana.gov/library-card/",
+        "https://santa-ana.gov/elibrary/",
+        "https://santa-ana.gov/library-book-services/",
+        "https://santa-ana.gov/library-technology-services/",
+        "https://santa-ana.gov/california-state-library-park-pass/",
+        "https://santa-ana.gov/library-educational-services/",
+        "https://santa-ana.gov/mobile-printing-service/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
