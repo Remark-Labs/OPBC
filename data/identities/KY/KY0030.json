@@ -1,12 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://estillpublib.org/",
-    "https://estillpublib.org/about/",
-    "https://estillpublib.org/book-a-librarian/",
-    "https://estillpublib.org/bookmobile/",
-    "https://estillpublib.org/reserve-a-room/",
-    "https://estillpublib.org/resources/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://estillpublib.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Estill County Public Library",
+      "location": "Irvine, KY",
+      "sources": [
+        "https://estillpublib.org/",
+        "https://estillpublib.org/about/",
+        "https://estillpublib.org/book-a-librarian/",
+        "https://estillpublib.org/bookmobile/",
+        "https://estillpublib.org/reserve-a-room/",
+        "https://estillpublib.org/resources/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
