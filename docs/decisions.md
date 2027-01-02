@@ -86,6 +86,44 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Remaining Montana local sites
+
+Checked 12 flagged systems with 176 perks. Resolved the 12 source
+identities. Confirmed wrong assignments 0, perks removed 0, perks
+re-cited 0. Card answers are unchanged. Of Montana’s 84 systems, 82 now
+have evidence for every content source. MT0022 has a robots exclusion
+and MT0083 has an outage. Only 64 systems count as local reads.
+
+- For Billings, Helena, Plentywood, Twin Bridges and West Yellowstone,
+  used the library’s contact block. The town in the Montana Room’s
+  subject description and the event venue in Plentywood were unsuitable.
+  Helena’s state directory phone differs from the survey. The library’s
+  own card page gives the exact system, street, town, state and ZIP.
+- Flathead County’s card page gives the Kalispell address under its
+  library locations. The site phone ends in 5820 and the survey and
+  directory give 5821. Matched the alias by physical address and ZIP.
+  In Winifred the town’s library contact block and the state listing both
+  give PO Box 181 and the survey phone. The [state profile](https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1591)
+  explicitly locates the library at the town’s 210 Main Street address.
+  Both addresses agree with the survey. Retained the nickname in the
+  municipal spelling and both addresses in the state excerpt.
+- The [Meagher County profile](https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1075)
+  gives White Sulphur Springs. The survey’s 20-character CITY field stops
+  at “Spring”. The library and county independently give the full town,
+  ZIP and survey phone. Used the state listing for the exact street.
+  The county omits SW, and the library adds St.
+- The listed Choteau www host returned a 301 to the bare domain on
+  January 2. The local line gives the exact name, town, ZIP and phone
+  and places North before Main Avenue. The state listing places North
+  last, as in the survey. For Moore, the state link ends in an encoded
+  space. Matched the municipal library page by its own 403 Fergus
+  Avenue and phone. Excluded the town hall footer at 201 W Fergus.
+- Preston Hot Springs uses the exact listed website and library name.
+  For Sidney-Richland, the state links directly to the county library
+  department. Saved six exact links and labels from “My Library” along
+  with the local system name and phone. Other county departments remain
+  outside this proof.
+
 ## 2027-01-02 · Montana directory links and public access
 
 Checked 12 flagged Montana systems against the Montana

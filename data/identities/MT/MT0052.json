@@ -1,19 +1,29 @@
 {
   "proofs": [
     {
-      "role": "state_library",
       "url": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=969",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-1.txt.gz",
-      "name": "Moore Memorial Public Library",
-      "location": "Moore, MT",
+      "date_read": "2027-01-02",
+      "snapshot": "id-aspen-2027-01-02.txt.gz",
+      "role": "state_library",
       "sources": [
         "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=969"
-      ]
+      ],
+      "name": "Moore Memorial Public Library",
+      "location": "Moore, MT 59464-1250",
+      "website": "https://mooremt.gov/moore-memorial-library%20"
+    },
+    {
+      "url": "https://mooremt.gov/moore-memorial-library",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mta-mt52a-office-2027-01-02.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://mooremt.gov/moore-memorial-library"
+      ],
+      "name": "Moore Memorial Library",
+      "listed_by": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=969"
     }
   ],
-  "unresolved": [
-    "https://mooremt.gov/moore-memorial-library"
-  ],
+  "unresolved": [],
   "attempted": null
 }

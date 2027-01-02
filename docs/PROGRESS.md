@@ -7,7 +7,7 @@ The coordinator uses `--write` to refresh this report and the README together.
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
 | 1. Final library statuses | 4,153 | 5,096 | Missing files: 4,925. Provisional outages: 115. Incomplete negative findings: 56. |
-| 2. Site coverage | 2,446 | 6,803 | 4,925 missing and 1,878 access or identity reviews open. Outstanding retry days: 129. |
+| 2. Site coverage | 2,458 | 6,791 | 4,925 missing and 1,866 access or identity reviews open. Outstanding retry days: 129. |
 | 3. Perk evidence | 78,792 perks checked | 4,925 systems and 52 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
 | 4. Card fields | 4,324 systems | 4,925 systems | 6,661 quoted answers, 6,661 checked against archived text. 2,038 records have all six answers unknown. |
 | 5. State and DC records | 38 | 13 | Files: 38. Topics reviewed: 152/204. Supported benefits: 1374. |
@@ -16,10 +16,10 @@ The coordinator uses `--write` to refresh this report and the README together.
 
 ## Source identity audit
 
-Checked 4,324 records. 2,663 have identity evidence for all content sources,
+Checked 4,324 records. 2,675 have identity evidence for all content sources,
 382 document an access or discovery attempt without content, and
-1,279 still need source verification. These flagged records contain 24,969 perks.
-Across library and host pairs, 3,507 have matching evidence and 1,538 remain unresolved.
+1,267 still need source verification. These flagged records contain 24,793 perks.
+Across library and host pairs, 3,524 have matching evidence and 1,525 remain unresolved.
 
 Confirmed wrong-library records: 0. Incorrect location proofs withdrawn: 18 systems.
 Systems with out-of-scope citations corrected: 185. Perks removed for identity errors: 138.
@@ -37,10 +37,10 @@ Records with unresolved sources are excluded from local reads. Their archived cl
 | 1 | 1,548 | 475 | 319 | 1,073 | 84 |
 | 2 | 1,536 | 924 | 454 | 612 | 313 |
 | 3 | 1,536 | 758 | 448 | 778 | 170 |
-| 4 | 1,549 | 469 | 212 | 1,080 | 194 |
+| 4 | 1,549 | 469 | 224 | 1,080 | 182 |
 | 5 | 1,537 | 790 | 470 | 747 | 194 |
 | 6 | 1,543 | 908 | 499 | 635 | 324 |
-| **All** | 9,249 | 4,324 | 2,402 | 4,925 | 1,279 |
+| **All** | 9,249 | 4,324 | 2,414 | 4,925 | 1,267 |
 
 `blocked_by_robots` 289 · `done` 3,799 · `no_website` 57 · `nothing_found` 132 · `site_unreachable` 47
 

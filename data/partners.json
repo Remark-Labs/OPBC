@@ -313,5 +313,20 @@
     "role": "vendor",
     "heading": "Support - MontanaLibrary2Go - OverDrive",
     "match": "name"
+  },
+  "https://www.richland.org/library.html": {
+    "role": "parent",
+    "state": "MT",
+    "match": "department_menu",
+    "system": "MT0064",
+    "heading": "My Library",
+    "links": {
+      "https://www.richland.org/concierge.html": "Concierge",
+      "https://www.richland.org/lets-go-digital.html": "Let's Go Digital",
+      "https://www.richland.org/print-from-anywhere.html": "Print from Anywhere",
+      "https://www.richland.org/library-of-thiings.html": "library of things",
+      "https://www.richland.org/fax--scan-services.html": "fax & scan services",
+      "https://www.richland.org/our-policies.html": "Policies"
+    }
   }
 }

@@ -1,10 +1,42 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://meagherco.com/city-county-library",
-    "https://www.meaghercountycitylibrary.org/",
-    "https://www.meaghercountycitylibrary.org/board-minutes-and-policies.html",
-    "https://www.meaghercountycitylibrary.org/online-library-resources.html"
+  "proofs": [
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1075",
+      "date_read": "2027-01-02",
+      "snapshot": "id-aspen-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1075"
+      ],
+      "name": "Meagher County/City Library",
+      "location": "White Sulphur Springs, MT 59645",
+      "website": "http://www.meaghercountycitylibrary.org/"
+    },
+    {
+      "url": "https://www.meaghercountycitylibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-mt77a-office-2027-01-01.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://www.meaghercountycitylibrary.org/",
+        "https://www.meaghercountycitylibrary.org/online-library-resources.html",
+        "https://www.meaghercountycitylibrary.org/board-minutes-and-policies.html"
+      ],
+      "name": "Meagher County City Library",
+      "location": "White Sulphur Springs, MT"
+    },
+    {
+      "url": "https://meagherco.com/city-county-library",
+      "date_read": "2027-01-01",
+      "snapshot": "id-mt77dir-office-2027-01-01.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://meagherco.com/city-county-library"
+      ],
+      "name": "Meagher County/City Library",
+      "location": "White Sulphur Springs, MT"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

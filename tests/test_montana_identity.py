@@ -125,3 +125,73 @@ class MontanaIdentityTests(unittest.TestCase):
         self.write(lender, "Borrowing\n" + answer["quote"])
         with self.assertRaisesRegex(ValueError, "must name"):
             self.check()
+
+    def set_site(self, listed, actual):
+        self.body = self.body.replace(self.profile["website"], listed)
+        self.profile["website"] = listed
+        self.write(self.profile, self.body)
+        self.site = actual
+        return self.local()
+
+    def test_department_menu_requires_the_label_and_heading(self):
+        self.site = "https://county.example/library.html"
+        local = self.set_site(self.site, self.site)
+        url = "https://county.example/print.html"
+        self.rules[self.site] = dict(role="parent", match="department_menu", state="MT", system="MT0001",
+                                     heading="My Library", links={url: "Remote printing"})
+        self.record["pages_read"].append(dict(url=url, date_read="2025-01-01", snapshot=None))
+        local["sources"].append(url)
+        body = "Example Public Library\n406-555-1234\n\nMy Library >\n" + url + "\nRemote printing"
+        self.write(local, body)
+        self.assertTrue(self.check())
+        for incorrect in (body.replace("My Library", "Public Works"), body.replace("Remote", "Office"),
+                          body.replace("print.html", "county.html"), body.replace("1234", "1235")):
+            self.write(local, incorrect)
+            with self.assertRaises(ValueError):
+                self.check()
+        self.write(local, body)
+        self.rules[self.site]["system"] = "MT0002"
+        with self.assertRaises(ValueError):
+            self.check()
+
+    def test_trailing_space_needs_the_government_address(self):
+        self.site = "https://example.gov/library"
+        local = self.set_site(self.site + "%20", self.site)
+        body = "Example Public Library\n12 Main St\n406-555-1234"
+        self.write(local, body)
+        self.assertTrue(self.check())
+        for wrong in (body.replace("12 Main", "13 Main"), body.replace("1234", "1235")):
+            self.write(local, wrong)
+            with self.assertRaisesRegex(ValueError, "government office"):
+                self.check()
+
+    def test_redirect_with_mixed_case_state_requires_the_whole_contact_line(self):
+        self.office["address"] += " NORTH"
+        self.body = self.body.replace("12 Main St", "12 Main St North")
+        local = self.set_site("https://www.library.example/", "https://library.example/")
+        local["redirect_from"] = self.profile["website"]
+        body = "Example Public Library, 12 N Main St, Example, Mt, 59800 (406) 555-1234"
+        self.write(local, body)
+        self.assertTrue(self.check())
+        for wrong in (body.replace(" N ", " S "), body.replace("59800", "59801"),
+                      body.replace("1234", "1235"), body.replace("12 N", "\n12 N")):
+            self.write(local, wrong)
+            with self.assertRaisesRegex(ValueError, "unverified website redirect"):
+                self.check()
+
+    def test_clipped_town_needs_full_state_profile_and_local_phone(self):
+        self.lib["city"] = "WHITE SULPHUR SPRING"
+        place = "White Sulphur Springs, MT"
+        self.profile["location"] = place + " 59800"
+        self.write(self.profile, self.body.replace("Example, MT", place))
+        body = "Example Public Library\n" + place + " 59800\n406-555-1234"
+        local = self.add(self.site, "library", body, name="Example Public Library", location=place)
+        self.assertTrue(self.check())
+        for wrong in (body.replace("1234", "1235"), body.replace("59800", "59801")):
+            self.write(local, wrong)
+            with self.assertRaisesRegex(ValueError, "clipped survey town"):
+                self.check()
+        self.write(local, body)
+        self.lib["city"] = "WHITE SULPHUR SPRIN"
+        with self.assertRaises(ValueError):
+            self.check()

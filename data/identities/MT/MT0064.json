@@ -1,13 +1,35 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.richland.org/concierge.html",
-    "https://www.richland.org/fax--scan-services.html",
-    "https://www.richland.org/lets-go-digital.html",
-    "https://www.richland.org/library-of-thiings.html",
-    "https://www.richland.org/library.html",
-    "https://www.richland.org/our-policies.html",
-    "https://www.richland.org/print-from-anywhere.html"
+  "proofs": [
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=837",
+      "date_read": "2027-01-02",
+      "snapshot": "id-aspen-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=837"
+      ],
+      "name": "Sidney-Richland County Library",
+      "location": "Sidney, MT 59270-4098",
+      "website": "https://www.richland.org/library.html"
+    },
+    {
+      "url": "https://www.richland.org/library.html",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt64links-office-2027-01-02.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://www.richland.org/library.html",
+        "https://www.richland.org/fax--scan-services.html",
+        "https://www.richland.org/our-policies.html",
+        "https://www.richland.org/library-of-thiings.html",
+        "https://www.richland.org/concierge.html",
+        "https://www.richland.org/lets-go-digital.html",
+        "https://www.richland.org/print-from-anywhere.html"
+      ],
+      "name": "Sidney - Richland County Library",
+      "listed_by": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=837"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
