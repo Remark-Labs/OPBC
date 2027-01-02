@@ -1,13 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://library.sbcounty.gov/",
-    "https://library.sbcounty.gov/account-services/",
-    "https://library.sbcounty.gov/california-state-library-parks-pass/",
-    "https://library.sbcounty.gov/digital-library/",
-    "https://library.sbcounty.gov/online-databases/",
-    "https://library.sbcounty.gov/san-bernardino-county-museum-pass/",
-    "https://library.sbcounty.gov/veteran-resources/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://library.sbcounty.gov/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "San Bernardino County Library",
+      "location": "San Bernardino, CA",
+      "sources": [
+        "https://library.sbcounty.gov/",
+        "https://library.sbcounty.gov/account-services/",
+        "https://library.sbcounty.gov/digital-library/",
+        "https://library.sbcounty.gov/online-databases/",
+        "https://library.sbcounty.gov/san-bernardino-county-museum-pass/",
+        "https://library.sbcounty.gov/california-state-library-parks-pass/",
+        "https://library.sbcounty.gov/veteran-resources/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

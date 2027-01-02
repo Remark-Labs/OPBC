@@ -1,13 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.sananselmo.gov/1547/Library-of-Things",
-    "https://www.sananselmo.gov/1578/Museum-and-Park-Passes",
-    "https://www.sananselmo.gov/1662/Library",
-    "https://www.sananselmo.gov/1673/Seed-Library",
-    "https://www.sananselmo.gov/1679/Browse-and-Borrow",
-    "https://www.sananselmo.gov/1680/Loan-Periods-and-Limits",
-    "https://www.sananselmo.gov/642/E-Library"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.sananselmo.gov/642/E-Library",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "San Anselmo Public Library",
+      "location": "San Anselmo, CA",
+      "sources": [
+        "https://www.sananselmo.gov/1679/Browse-and-Borrow",
+        "https://www.sananselmo.gov/1662/Library",
+        "https://www.sananselmo.gov/1547/Library-of-Things",
+        "https://www.sananselmo.gov/1578/Museum-and-Park-Passes",
+        "https://www.sananselmo.gov/1673/Seed-Library",
+        "https://www.sananselmo.gov/642/E-Library",
+        "https://www.sananselmo.gov/1680/Loan-Periods-and-Limits"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

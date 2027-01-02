@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://library.cerritos.gov/",
-    "https://library.cerritos.gov/about-the-library/accessibility/",
-    "https://library.cerritos.gov/about-the-library/policies/",
-    "https://library.cerritos.gov/books-media/books-and-ebooks/",
-    "https://library.cerritos.gov/books-media/borrowing/",
-    "https://library.cerritos.gov/research-learn/articles-and-databases/",
-    "https://library.cerritos.gov/research-learn/business-and-finance-resources/",
-    "https://library.cerritos.gov/research-learn/jobs-and-career-resources/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://library.cerritos.gov/books-media/borrowing/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Cerritos Library",
+      "location": "Cerritos, CA",
+      "sources": [
+        "https://library.cerritos.gov/",
+        "https://library.cerritos.gov/books-media/borrowing/",
+        "https://library.cerritos.gov/books-media/books-and-ebooks/",
+        "https://library.cerritos.gov/research-learn/articles-and-databases/",
+        "https://library.cerritos.gov/about-the-library/accessibility/",
+        "https://library.cerritos.gov/research-learn/jobs-and-career-resources/",
+        "https://library.cerritos.gov/research-learn/business-and-finance-resources/",
+        "https://library.cerritos.gov/about-the-library/policies/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

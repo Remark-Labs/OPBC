@@ -4858,6 +4858,12 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, source review CA0094–CA0141 and earlier aliases
+
+- Verified 15 of the next 25 systems and four earlier records. Matched the street and ZIP from the original FY 2024 administrative entity file to the local name and address on a single page for CA0003, CA0004, CA0019, CA0022 and CA0135. Preserved the local names and exact URLs in the alias registry.
+- CA0109 and CA0110 are separate county and municipal systems. Used each library’s own site. The county site shows a Hospitality Lane contact address in the roster city. It differs from the survey’s Rialto Avenue address. The system name matches exactly.
+- CA0099, CA0100, CA0104, CA0113, CA0115, CA0118, CA0120, CA0126, CA0131 and CA0137 remain open. The available text did not establish both the required name and location for each host within eight pages. San Diego’s city locations page did not supply the city and state together. The separate county library address applies only to CA0112.
+
 ## Worker 2, 2027-01-02, source review CA0043–CA0093
 
 - Verified 13 systems. Used the library’s own Huntington Beach digital guide for CA0046 and the main Lakeport branch for CA0054. CA0079 lists Madelyn Helling in Nevada City. CA0081 names Oakland Public Library on the Oakland Tool Lending Library page with its Telegraph Avenue address.
