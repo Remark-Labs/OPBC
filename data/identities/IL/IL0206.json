@@ -1,11 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.gillespiepubliclibrary.org/",
-    "https://www.gillespiepubliclibrary.org/about-us.html",
-    "https://www.gillespiepubliclibrary.org/librarian.html",
-    "https://www.gillespiepubliclibrary.org/library-card.html",
-    "https://www.gillespiepubliclibrary.org/our-books.html"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.gillespiepubliclibrary.org/contact.html",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Gillespie Public Library",
+      "location": "Gillespie, IL",
+      "sources": [
+        "https://www.gillespiepubliclibrary.org/",
+        "https://www.gillespiepubliclibrary.org/library-card.html",
+        "https://www.gillespiepubliclibrary.org/our-books.html",
+        "https://www.gillespiepubliclibrary.org/about-us.html",
+        "https://www.gillespiepubliclibrary.org/librarian.html",
+        "https://www.gillespiepubliclibrary.org/contact.html"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

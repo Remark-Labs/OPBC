@@ -5008,6 +5008,13 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, source review IL0190–IL0234
+
+- Verified Franklin Grove, Gillespie, Greenfield and Hartford. The [Gillespie contact page](https://www.gillespiepubliclibrary.org/contact.html) supplies the library address. Excluded a separate research question about a manufacturer. Greenfield’s homepage and SHARE agree on 515 Chestnut Street. Linked the unique [Digital Library of Illinois member entry](https://dlil.overdrive.com/support/card) to the local page and kept the separate review open.
+- IL0200 and IL0220. Excluded a senior center address and a place name in the title of a historical map collection.
+- IL0190, IL0194, IL0199, IL0210, IL0213, IL0216, IL0217, IL0221, IL0223 and IL0231. Kept partner reviews and access restrictions. The SHARE listings use a branch name for Six Mile and abbreviate Township for Greenup.
+- IL0191, IL0195, IL0196, IL0202, IL0203, IL0211, IL0212, IL0219 and IL0234 lack a full match on each source host within eight pages.
+
 ## Worker 2, 2027-01-02, source review IL0154–IL0189
 
 - Verified seven systems. The archived First Judicial Circuit entry identifies Rick Warren Memorial Public Library District in Elkville. The [Alliance member list](https://alliance.overdrive.com/support/card) names Morrison and Mary Wiley Library, unique in Illinois. Linked this entry to the existing Elmwood proof. Forrest’s shorter public name matches the survey street and ZIP.
