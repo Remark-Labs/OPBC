@@ -86,6 +86,34 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Missouri Libraries 2Go source correction
+
+Checked all 73 library records using Nevada Public Library’s explanation
+of Missouri Libraries 2Go. Nevada’s terms cannot establish another member’s
+benefits. The provider names 64 systems exactly. Fifty also have a unique
+name on the [Missouri State Library list](https://s1.sos.mo.gov/library/LibraryDirectory)
+and a matching system ID, name, street, city, state and ZIP on the
+[public survey directory](https://librarycardcatalog.com/systems/mo/).
+The directory republishes survey data. Use it only to identify the system,
+and check the address against the original administrative entity file.
+No forms were submitted. No local sites were requested.
+
+The [provider page](https://molib2go.overdrive.com/support/card) names each
+of those members and explicitly invites patrons to check out magazines.
+The invitation appeared on two of 94 cached card pages in the coordinator
+cache, including South Jersey. It describes the specific format offered
+within this collection. A sign-in prompt, format tab or browsing link
+does not establish e-book and audiobook loans. Restore those claims only
+when a qualifying sentence is available. Removing a claim does not prove
+that the service is unavailable.
+
+Zero confirmed wrong-library assignments. Corrected 50 systems, removed
+50 unsupported combined e-book and audiobook claims and re-cited 50
+magazine claims. Preserve all 33 local robots exclusions and 17 outage
+histories. The other 23 records remain flagged for further review, including
+name differences, missing central address matches and West Plains’ local
+sources. The separate state summary still needs review.
+
 ## 2027-01-02 · Colorado Libraries Collaborate membership
 
 Reviewed 24 flagged systems against the Colorado Virtual Library’s public
@@ -5117,6 +5145,27 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, Illinois collection from IL0520
+
+- IL0520. The [Talcott contact page](https://www.talcottfreelibrary.com/contact/) uses the short name Talcott Library. Verified the survey street and ZIP in Rockton and preserved the name in the alias registry.
+- IL0523. Used Thornton’s public service page for the DVD limit because its policy separately describes adult and children’s categories. Excluded professional training for staff and a regional news link whose description instead covers educators.
+- IL0526. The [card policy](https://www.tisklib.org/policies) quotes $60 per year and [About](https://www.tisklib.org/about) lists $75 per family annually. Fee unknown pending clarification.
+- IL0524 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Three Rivers Public Library District](https://www.trpld.org/). Eight cached pages lack the complete city and state with the roster name.
+- IL0525 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Tinley Park Public Library](https://www.tplibrary.org/). [Illinois L2](https://librarylearning.org/tinley-park-public-library) confirms this domain but the eight retained pages lack an exact city and state match.
+- IL0526 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Tiskilwa Public Library](https://www.tisklib.org/). [Illinois L2](https://librarylearning.org/tiskilwa-public-library) confirms this domain. No same-page location match in the cached text.
+- IL0529 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Toluca Public Library District](https://tolucapld.agverso.com/). [Illinois L2](https://librarylearning.org/toluca-public-library-district-toluca-public-library-district) lists this catalog, which returns HTML for robots.txt. The city directory uses a different library name.
+- IL0527. [Illinois L2](https://librarylearning.org/sumpter-township-library-sumpter-township-library) has no library URL. The [library contact directory](https://hillsidelibrary.org/wp-content/uploads/Illinois-Courthouses-and-Public-Libraries-Contacts-Tech-Resources_Updated.pdf#page=21) gives the same L2 profile. L2 lists eRead Illinois cloudLibrary participation without a service sentence. Flagged for partner review.
+- IL0544 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Vermont Public Library](https://www.vermontpubliclibrary.net/). The [contact page](https://www.vermontpubliclibrary.net/contact) and [Illinois L2](https://librarylearning.org/vermont-public-library) show 101 N Main Street. The survey lists EAST 4TH AND MAIN STREETS, ZIP 61484. Name and town agree, but street evidence differs.
+- IL0530. Kept EBSCO as one collection because the access sentence covers the collection and the individual listings are names.
+- IL0534. The printing material rate is written as “.15 cents” per gram. Left the amount unknown.
+- IL0537 and IL0538. Excluded headings and fragments without service sentences, conflicting VHS renewal rules and unclear signup wording. Preserved the reciprocal borrowing exclusion for Urbana’s Library of Things.
+- IL0539. Confirmed computer use but omitted the count because the homepage says nine and the service page says four.
+- IL0540. The [L2 profile](https://librarylearning.org/valley-district-library) gives a www address with a TLS failure. The independently checked bare host identifies the library at 515 Carter Street but supplies no service sentences.
+- IL0541 and IL0542. Omitted an overdue fee placeholder at Valmeyer and honored the crawler exclusion at Evans.
+- IL0545. Excluded the disallowed borrowing path before requesting it. Used only allowed pages.
+- IL0547 and IL0548. Preserved the dated $40 fee without inferring a term. Excluded retired RBdigital services, conflicting reservation information and price lists without service sentences.
+- IL0549. Preserved the different terms for unincorporated households and Oakbrook Terrace. Omitted the standalone statewide accessible reading description pending named participation evidence.
+
 ## Worker 2, 2027-01-02, final initial review and Camp Point recheck
 
 - IL0511, IL0512 and IL0519 lack a full local match in the eight available pages. The [Stockton contact page](https://stocktonlibrary.org/contact) gives “140 W. Benton St.” while the survey gives “140 WEST BENTON AVENUE”. Kept IL0513 unresolved despite the name and city match.
@@ -5507,3 +5556,11 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NJ0169 says the American Museum of Natural History pass ended December 31, 2026. Excluded it. NJ0171 lists resources without a sentence establishing access. NJ0177 gives conflicting one-year and three-year nonresident terms, so the record covers only the agreed eligibility. NJ0178 puts 3D printing on hold and closes meeting rooms to outside reservations beginning January 2027.
 - NJ0181 uses Monroe Twp. in place of Monroe Township. NJ0187 uses 9 Van Doren Street in its directions, while the survey gives 9 Van Doren Drive. Kept both pending without altering the public wording.
 - NJ0185 names Princeton cardholders on its interlibrary loan page. Used the separate Perth Amboy card page for book requests and omitted the conflicting eligibility and loan terms.
+
+### Shard 3 · NJ0192 through NJ0219 · 2027-01-02
+
+- NJ0193 lists the library at 548 Main Street. The borough footer gives a separate municipal address. Used the library’s dated January 1 color rate. NJ0195 excludes digital items and passes from paid membership.
+- NJ0196 gives conflicting monthly Hoopla limits of four and five. Left the limit unknown. NJ0199’s robots redirect led to a path excluded by the destination host. Stopped before requesting that path or any content.
+- NJ0200 timed out on two service pages. Retained the four successful reads and identity evidence with site_unreachable and no claims. NJ0201 reported an internet outage, so omitted printing. NJ0204 identifies a temporary location during renovations.
+- NJ0209 gives conflicting general and format-specific renewal rules. Used the DVD policy and omitted disputed magazine terms.
+- NJ0210 and NJ0219 have named Monmouth County Library member profiles. Neither profile establishes access to all county services. NJ0210 lists services without supporting sentences. NJ0219’s municipal page confirms services at 810 Union Avenue. Its footer gives the separate borough office address.

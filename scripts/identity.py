@@ -126,6 +126,14 @@ def partner_registry(root):
     for url, rule in partners.items():
         program = rule.get("match") == "program"
         required = {"role", "state", "heading", "match"}
+        if rule["role"] == "directory" or rule["match"] == "survey_directory":
+            required |= {"state_url", "vendor_url"}
+            require(rule["role"] == "directory" and rule["match"] == "survey_directory",
+                    "directory must be identity-only")
+            for key, role in (("state_url", "state_library"), ("vendor_url", "vendor")):
+                named = partners.get(rule[key], {})
+                require(named.get("role") == role and named.get("state") == rule["state"]
+                        and named.get("match") == "name", "directory needs state and vendor name lists")
         if rule["match"] == "state_members":
             required.add("section")
             require(rule["role"] == "state_library" and rule["state"] in STATE_NAMES
@@ -159,10 +167,11 @@ def partner_registry(root):
                     and prefix.endswith("="), "invalid official directory prefix")
             text(rule["entry_type"], "directory membership type")
         fields(rule, required | ({"membership_url"} if program else set()))
-        require(rule["role"] in {"state_library", "vendor", "parent"} and rule["state"] in STATE_NAMES,
+        require(rule["role"] in {"state_library", "vendor", "parent", "directory"} and rule["state"] in STATE_NAMES,
                 "expected partner role and jurisdiction")
         text(rule["heading"], "specific partner page heading")
-        require(rule["match"] in {"name", "name_city", "joined_name_city", "program", "statewide", "state_members"},
+        require(rule["match"] in {"name", "name_city", "joined_name_city", "program", "statewide", "state_members",
+                                  "survey_directory"},
                 "unknown partner match")
         if program:
             member = partners.get(rule["membership_url"], {})
@@ -195,7 +204,10 @@ def check_link(proof, lib, lines, rules, anchors, names):
     prefix = member.get("directory_prefix")
     from_directory = (prefix and anchors.get(target) == "state_library"
                       and target.startswith(prefix) and target[len(prefix):].isdecimal())
-    require(anchors.get(target) == "library" or from_directory,
+    directory = rules.get(target, {})
+    listed = (anchors.get(target) == "directory" and directory.get("match") == "survey_directory"
+              and url in {directory["state_url"], directory["vendor_url"]} and rule["match"] == "name")
+    require(anchors.get(target) == "library" or from_directory or listed,
             "partner lacks a direct local identity or approved state directory entry")
     if rule["match"] == "statewide":
         require(rule["quote"] in lines, "statewide service quote missing")
@@ -266,7 +278,7 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases):
     linked = "linked_to" in proof
     required = {"role", "url", "date_read", "snapshot", "sources"}
     fields(proof, required | ({"linked_to"} if linked else {"name", "location"}))
-    require(proof["role"] in {"library", "parent", "state_library", "vendor"}, "invalid site role")
+    require(proof["role"] in {"library", "parent", "state_library", "vendor", "directory"}, "invalid site role")
     key = page_key(proof)
     if host(proof["url"]).endswith(".overdrive.com"):
         require(proof["role"] == "vendor", "OverDrive is a vendor")
@@ -297,6 +309,20 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases):
             "unsafe identity snapshot")
     with gzip.open(file, "rt", encoding="utf-8") as f:
         raw = f.read()
+    if proof["role"] == "directory":
+        rule = rules.get(proof["url"], {})
+        require(not linked and rule.get("match") == "survey_directory"
+                and rule["state"] == lib["state"] and urls == [proof["url"]],
+                "unregistered or unrelated directory entry")
+        lines = [line.strip() for line in raw.splitlines() if line.strip()]
+        require(len(lines) == 7 and lines[0] == rule["heading"]
+                and lines[1] == "LIBRARY SYSTEM · " + lib["id"]
+                and lines[2] == proof["name"] and name_re(lib).fullmatch(plain(lines[2]))
+                and lines[3] == "Central library · " + lib["state"]
+                and lines[6] == proof["location"] and location_re(lib).fullmatch(
+                    plain(re.sub(r" [0-9]{5}$", "", lines[6]))) and re.search(r" [0-9]{5}$", lines[6]),
+                "expected one matching system ID, name, city, state and ZIP")
+        return urls
     if linked:
         lines = [space(line) for line in raw.splitlines() if line.strip()]
         check_link(proof, lib, lines, rules, anchors, names)
@@ -364,6 +390,17 @@ def check_identity(lib, record, identity, folder, legacy=None, rules=None, names
     member_links = {(p["url"], p["linked_to"]) for p in identity["proofs"] if "linked_to" in p}
     for proof in identity["proofs"]:
         urls = check_proof(proof, lib, record, folder, rules, anchors, names or {}, aliases or {})
+        if proof["role"] == "directory":
+            url = proof["url"]
+            rule = rules[url]
+            for key in ("state_url", "vendor_url"):
+                require((rule[key], url) in member_links, "missing corroborating state or vendor entry")
+            identity_only = {url, rule["state_url"]}
+            claims = [v for v in record["card"].values() if isinstance(v, dict)]
+            for perk in record["perks"]:
+                claims.extend([perk, *perk.get("additional_sources", [])])
+            require(not any(c["url"] in identity_only for c in claims),
+                    "identity directories cannot substantiate a benefit")
         if "linked_to" in proof and rules[proof["url"]]["match"] == "statewide":
             local = {p["url"]: p["sources"] for p in identity["proofs"] if p["role"] == "library"}
             check_statewide_use(record, proof, local, rules[proof["url"]])
