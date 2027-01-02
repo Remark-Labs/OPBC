@@ -5117,6 +5117,7 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - AL0095 and AL0107 · [JCLC](https://www.jclc.org/info/libraries.aspx) gives 995 Rocket Way for Gardendale and 300 Montgomery Street for Warrior. Survey addresses are 995 Mt. Olive Road and 101 First Street, respectively. No alternate names registered against either address.
 - 2027-01-02 · [Worker 4’s Alabama review](workers/4.md#2027-01-02--alabama-phone-and-address-review) found survey phone matches for 22 of 25 open identities. Kept all open. A matching phone cannot establish a different street address or extend proof to a separate host. AL0001 lists a branch number, AL0031 lists a different local number and AL0073 has a different area code. None alone establishes a wrong assignment.
 - 2027-01-02 · AL0106 · The [Vestavia Hills FAQ](https://vestavialibrary.org/faqs/) locates a remote book drop at 3241 Cahaba Heights Road. Withdrew that location proof and reopened the eight library URLs. For AL0054 the [Millbrook page](https://cityofmillbrook.org/millbrook-public-library/) separately identifies the library’s physical address, so replaced the municipal header excerpt with that text. Neither case establishes a wrong-library perk.
+- 2027-01-02 · AL0001 · The [Carl Elliott directory](https://www2.youseemore.com/cerl/directory.asp) uses the regional system as the page heading. The Jasper Public branch is the first of six entries. Its address and phone belong to that entry. Kept the system pending at eight pages.
 
 ## 2027-01-02 · Worker 1 · Connecticut identity audit
 
