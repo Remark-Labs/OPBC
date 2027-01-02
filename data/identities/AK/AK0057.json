@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://psglib.org/",
-    "https://psglib.org/about",
-    "https://psglib.org/discovery-kits",
-    "https://psglib.org/games",
-    "https://psglib.org/meeting-rooms",
-    "https://psglib.org/my-account",
-    "https://psglib.org/newsbank",
-    "https://psglib.org/proctor"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://psglib.org/proctor",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Petersburg Public Library",
+      "location": "Petersburg, AK",
+      "sources": [
+        "https://psglib.org/",
+        "https://psglib.org/my-account",
+        "https://psglib.org/newsbank",
+        "https://psglib.org/about",
+        "https://psglib.org/discovery-kits",
+        "https://psglib.org/games",
+        "https://psglib.org/meeting-rooms",
+        "https://psglib.org/proctor"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

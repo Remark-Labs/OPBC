@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.uaf.edu/bethellibrary/",
-    "https://www.uaf.edu/bethellibrary/about/index.php",
-    "https://www.uaf.edu/bethellibrary/ebooks/index.php",
-    "https://www.uaf.edu/bethellibrary/policies/index.php"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.uaf.edu/bethellibrary/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Kuskokwim Consortium Library",
+      "location": "Bethel, AK",
+      "sources": [
+        "https://www.uaf.edu/bethellibrary/",
+        "https://www.uaf.edu/bethellibrary/ebooks/index.php",
+        "https://www.uaf.edu/bethellibrary/policies/index.php",
+        "https://www.uaf.edu/bethellibrary/about/index.php"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

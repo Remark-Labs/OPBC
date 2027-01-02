@@ -1,9 +1,19 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.cityofsitka.com/Government/City-Departments/Sitka-Public-Library",
-    "https://www.cityofsitka.com/Government/City-Departments/Sitka-Public-Library/About-The-Library/Library-Services",
-    "https://www.cityofsitka.com/Government/City-Departments/Sitka-Public-Library/Online-Links"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.cityofsitka.com/Government/City-Departments/Sitka-Public-Library",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Sitka Public Library",
+      "location": "Sitka, AK",
+      "sources": [
+        "https://www.cityofsitka.com/Government/City-Departments/Sitka-Public-Library",
+        "https://www.cityofsitka.com/Government/City-Departments/Sitka-Public-Library/About-The-Library/Library-Services",
+        "https://www.cityofsitka.com/Government/City-Departments/Sitka-Public-Library/Online-Links"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

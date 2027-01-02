@@ -4824,6 +4824,18 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, Alaska source review AK0002–AK0067
+
+- Checked 25 flagged systems in roster order. Verified 18 from same-host public text. Confirmed wrong assignments 0, perks removed 0, perks re-cited 0. Seven remain open.
+- AK0002. The database page lists an unrelated family history center in Anchorage. Used the [library homepage](https://www.anchoragelibrary.org/) for the library’s own name and address.
+- AK0007. The borough’s [Big Lake page](https://libraries.matsugov.us/pages/big-lake-public-library) still supplies only a title. The roster city is Wasilla.
+- AK0008, AK0021 and AK0046. Consortium member lists alone do not establish each local address. The separate description on Nome’s website does not identify the three libraries. Preserved the original flagged records pending linked evidence.
+- AK0030. The [contact page](https://www.tvclibrary.org/contact-the-library) gives both the library name and Healy mailing address.
+- AK0041. The [university’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) names Kotzebue without a state beside it. Left unresolved.
+- AK0044. The [city page](https://www.cityofmcgrath.org/community/library/) confirms McGrath Community Library. The separate library homepage lacks the required city and state. Retained both sources locally for linked review.
+- AK0047. The Biblionix catalog names Martin Monsen Regional Library alongside its Naknek mailing address. Classified the source as a vendor.
+- AK0052. [Nome](https://www.nomealaska.org/1317/Kegoayah-Kozga-Public-Library) calls its library Kegoayah Kozga Public Library. The roster omits “Public”. Left the name discrepancy open.
+
 ## 2027-01-02 · Worker 3 · Batch 25
 
 - NJ0099. Counted both township pages toward the eight-page limit. The township board listing linked directly to Waterford Township Public Library, where the card terms, passes and hotspot policy were documented.
@@ -4874,6 +4886,20 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - AL0001 · The Alabama directory places the regional system and Jasper Public Library at the same address. The [regional homepage](https://www2.youseemore.com/cerl/default.asp) labels the address as Jasper Public. Left the regional headquarters unresolved.
 - AL0017 · [Cheaha](https://www.cheaharegionallibrary.org/lineville-city-library.html) uses “Lineville Al” for the location. Preserved that spelling locally. No state abbreviation was rewritten to satisfy validation.
 - AL0031 · The [Midland City departments page](https://cityofmidlandcity.org/departments/) lists the matching library telephone but omits the memorial name. Kept unresolved.
+- Shard 6 · ND0101 and ND0104 · No public website identified for Rolette City or Glen Ullin after checking the state public library directory, the digital consortium membership list and separate name and city searches. Morton Mandan outreach stops in Glen Ullin are not the Glen Ullin Public Library.
+- Shard 6 · ND0099 · The membership policy is an upload. Used the homepage’s Libby instructions and left detailed eligibility unknown.
+- Shard 6 · NE0008 · The village’s library page has contact information, hours and a 1919 history. No current perk sentence found.
+- Shard 6 · ND0103 and ND0107 · Elgin mentions a meeting room only as the board meeting location. Sherwood links to Mango without an access statement. No supported perks on either homepage.
+- Shard 6 · ND0108 · McVille’s puzzle text has an unfilled loan duration. Recorded the lending sentence and left the duration unknown.
+- Shard 6 · NE0015 · An Atkinson site explicitly identifies Illinois. Rejected that match and retained no Illinois record or snapshot.
+- Shard 6 · ND0109 · The site and contact page identify Northwood City Library in Northwood, ND. The roster includes “Center” in the name. Held the record for review.
+- Shard 6 · ND0110 · The city names Tioga Community Library, gives its North Dakota address and links directly to the library blog. The blog itself has no matching city and state text on its homepage. Its local identity remains pending.
+- Shard 6 · NE0014, NE0019 and NE0027 · The official pages link their named catalogs. Each catalog repeats the library name and location. Karlen’s public catalog link redirects on the same host. Ignored generic account interface messages and restricted database entries to descriptions with supporting sentences.
+- Shard 6 · NE0020, NE0023, NE0032 and NE0035 · No supported service sentence on the pages inspected. Skipped policy attachments and did not infer benefits from labels. Bayard’s catalog excludes automated access.
+- Shard 6 · NE0033 · The catalog excludes ChatGPT-User. Used only the local policy page and retained its explicit “less that 3 months” renewal condition as published.
+- Shard 6 · ND0092 · The directory spelling failed DNS. Williston’s consortium-listed site excluded automated reading. No content requested there. A vendor’s general card instructions did not substantiate a benefit.
+- Shard 6 · NE0046 · The services list contains labels without supporting sentences. No benefits recorded.
+- Shard 6 · AZ0036, AZ0048, AZ0110, AZ0161, AZ0163, AZ0164 · Matched the municipal sites and district entries against roster names and locations. Re-read Scottsdale’s uncited homepage for its address. Winslow’s district member page verifies the county sources only. The municipal sources remain unresolved.
 
 ### Shard 4 · Alabama identity review AL0047–AL0107 · 2027-01-02
 

@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.coppervalleylibrary.org/",
-    "https://www.coppervalleylibrary.org/using_computers.html",
-    "https://www.coppervalleylibrary.org/using_interloan.html",
-    "https://www.coppervalleylibrary.org/using_resources.html",
-    "https://www.coppervalleylibrary.org/using_the_library.html"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.coppervalleylibrary.org/using_interloan.html",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Copper Valley Community Library",
+      "location": "Glennallen, AK",
+      "sources": [
+        "https://www.coppervalleylibrary.org/",
+        "https://www.coppervalleylibrary.org/using_the_library.html",
+        "https://www.coppervalleylibrary.org/using_resources.html",
+        "https://www.coppervalleylibrary.org/using_computers.html",
+        "https://www.coppervalleylibrary.org/using_interloan.html"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
