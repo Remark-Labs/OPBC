@@ -12,12 +12,39 @@
         "https://www.whitepinecounty.net/421/Whats-Available",
         "https://www.whitepinecounty.net/423/Search-the-Catalog"
       ]
+    },
+    {
+      "url": "https://silverstarcoop.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-nvs-star.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://silverstarcoop.overdrive.com/support/card"
+      ],
+      "linked_to": "https://www.whitepinecounty.net/284/Library"
+    },
+    {
+      "url": "https://nsla.nv.gov/c.php?g=1483467&p=11161924",
+      "date_read": "2027-01-02",
+      "snapshot": "silver-star-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://nsla.nv.gov/c.php?g=1483467&p=11161924"
+      ],
+      "linked_to": "https://www.whitepinecounty.net/284/Library"
+    },
+    {
+      "url": "https://nsla.nv.gov/c.php?g=1324954&p=11302847",
+      "date_read": "2027-01-01",
+      "snapshot": "id-nevada-borrowing-2027-01-01.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://nsla.nv.gov/c.php?g=1324954&p=11302847",
+        "https://nsla.nv.gov/library-cards-and-policies/library-card-application"
+      ],
+      "linked_to": "https://www.whitepinecounty.net/284/Library"
     }
   ],
-  "unresolved": [
-    "https://silverstarcoop.overdrive.com/support/card",
-    "https://nsla.nv.gov/c.php?g=1324954&p=11302847",
-    "https://nsla.nv.gov/library-cards-and-policies/library-card-application"
-  ],
+  "unresolved": [],
   "attempted": null
 }

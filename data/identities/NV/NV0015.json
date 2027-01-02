@@ -1,11 +1,50 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.lyon-county.org/238/Library",
-    "https://www.lyon-county.org/248/Yerington",
-    "https://www.lyon-county.org/620/Online-Resources",
-    "https://www.lyon-county.org/m/faq?cat=23",
-    "https://silverstarcoop.overdrive.com/support/card"
+  "proofs": [
+    {
+      "url": "https://nsla.nv.gov/find-a-library-directory",
+      "date_read": "2027-01-02",
+      "snapshot": "id-nevada-directory-2027-01-02.txt.gz",
+      "role": "state_library",
+      "name": "Lyon County Library",
+      "location": "Yerington, NV",
+      "sources": [
+        "https://nsla.nv.gov/find-a-library-directory"
+      ]
+    },
+    {
+      "url": "https://www.lyon-county.org/248/Yerington",
+      "date_read": "2027-01-01",
+      "snapshot": "id-local-2027-01-01.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://www.lyon-county.org/238/Library",
+        "https://www.lyon-county.org/248/Yerington",
+        "https://www.lyon-county.org/620/Online-Resources",
+        "https://www.lyon-county.org/m/faq?cat=23"
+      ],
+      "linked_to": "https://nsla.nv.gov/find-a-library-directory"
+    },
+    {
+      "url": "https://silverstarcoop.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-nvs-star.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://silverstarcoop.overdrive.com/support/card"
+      ],
+      "linked_to": "https://nsla.nv.gov/find-a-library-directory"
+    },
+    {
+      "url": "https://nsla.nv.gov/c.php?g=1483467&p=11161924",
+      "date_read": "2027-01-02",
+      "snapshot": "silver-star-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://nsla.nv.gov/c.php?g=1483467&p=11161924"
+      ],
+      "linked_to": "https://nsla.nv.gov/find-a-library-directory"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

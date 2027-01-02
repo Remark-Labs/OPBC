@@ -1,14 +1,33 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://thelibrarydistrict.org/faq/borrowing/",
-    "https://thelibrarydistrict.org/getcarded/",
-    "https://thelibrarydistrict.org/homebound/",
-    "https://thelibrarydistrict.org/maker/",
-    "https://thelibrarydistrict.org/passes/",
-    "https://thelibrarydistrict.org/resource/",
-    "https://thelibrarydistrict.org/technology-services/",
-    "https://lasvegas.overdrive.com/support/members"
+  "proofs": [
+    {
+      "url": "https://thelibrarydistrict.org/homebound/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-local-2027-01-01.txt.gz",
+      "role": "library",
+      "name": "Las Vegas-Clark County Library District",
+      "location": "Las Vegas, NV",
+      "sources": [
+        "https://thelibrarydistrict.org/faq/borrowing/",
+        "https://thelibrarydistrict.org/getcarded/",
+        "https://thelibrarydistrict.org/homebound/",
+        "https://thelibrarydistrict.org/maker/",
+        "https://thelibrarydistrict.org/passes/",
+        "https://thelibrarydistrict.org/resource/",
+        "https://thelibrarydistrict.org/technology-services/"
+      ]
+    },
+    {
+      "url": "https://lasvegas.overdrive.com/support/members",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-nvl-lvcoop.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://lasvegas.overdrive.com/support/members"
+      ],
+      "linked_to": "https://thelibrarydistrict.org/homebound/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

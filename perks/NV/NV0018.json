@@ -30,28 +30,6 @@
           "date_read": "2027-01-01"
         }
       ]
-    },
-    {
-      "type": "borrowing_holds_and_fines",
-      "name": "Las Vegas-Clark County Library District borrowing",
-      "details": "The neighboring district lists books, audiobooks, toys and museum passes among eligible physical items for North Las Vegas cardholders.",
-      "limits": "Up to 35 items. No iPads or interlibrary loan items under this arrangement.",
-      "restrictions": "North Las Vegas library cards in the district’s resident category.",
-      "quote": "Physical Items\nWhat can I check out with my library card?\nResidents of the LVCCLD Taxing District\nAudiobooks\nBooks\nCDs\nDolls & Toys\nDVDs\nInterlibrary loan items\nLaunchpads\niPads\nMagazines\nMuseum passes\nNew books\nPaperbacks\nVideogames\nWonderbooks\nResidents of Boulder City, Henderson, North Las Vegas, and Visitor library cards\nYou can check out all of the above except:\niPads\nInterlibrary loan items",
-      "url": "https://thelibrarydistrict.org/getcarded/",
-      "date_read": "2027-01-01",
-      "additional_sources": [
-        {
-          "quote": "How many physical items can I check out?\nResidents of the LVCCLD taxing district, Boulder City, Henderson, and Visitor library cards\n50 items at any one time\nResidents of North Las Vegas library cards\n35 items at any one time",
-          "url": "https://thelibrarydistrict.org/getcarded/",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "You may borrow up to 50 circulating items on a library card at any one time. Non-traditional library materials and eMedia have varying borrowing limits. Please note that residents of North Las Vegas and Boulder City are subject to the policies and procedures of their library districts.",
-          "url": "https://thelibrarydistrict.org/faq/borrowing/",
-          "date_read": "2027-01-01"
-        }
-      ]
     }
   ],
   "pages_read": [
@@ -66,14 +44,9 @@
       "snapshot": "2027-01-01-nvs-dbhome.txt.gz"
     },
     {
-      "url": "https://thelibrarydistrict.org/getcarded/",
-      "date_read": "2027-01-01",
-      "snapshot": "2027-01-01-nvl-lvcard.txt.gz"
-    },
-    {
-      "url": "https://thelibrarydistrict.org/faq/borrowing/",
-      "date_read": "2027-01-01",
-      "snapshot": "2027-01-01-nvl-lvborrow.txt.gz"
+      "url": "https://nsla.nv.gov/find-a-library-directory",
+      "date_read": "2027-01-02",
+      "snapshot": "id-nevada-directory-2027-01-02.txt.gz"
     }
   ]
 }

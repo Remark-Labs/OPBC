@@ -1154,25 +1154,30 @@
       "type": "ebooks_and_audiobooks",
       "name": "Silver Star eLibrary (OverDrive)",
       "scope": "Libraries named in the Nevada Library Cooperative OverDrive directory.",
-      "details": "Borrow digital titles, place holds and save titles to a wish list in the shared e-book and audiobook collection.",
-      "limits": "unknown",
+      "details": "Borrow ebooks and audiobooks for free through Libby. Holds are available.",
+      "limits": "Each library sets its loan length. Items return automatically without late fees.",
       "restrictions": "Participating library card. Nevada State Library cards do not work here.",
-      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
-      "url": "https://silverstarcoop.overdrive.com/support/card",
-      "date_read": "2027-01-01",
+      "quote": "Get access to free eBooks and eAudiobooks with any Nevada Library Cooperative library card with the Libby app.",
+      "url": "https://nsla.nv.gov/c.php?g=1483467&p=11161924",
+      "date_read": "2027-01-02",
       "additional_sources": [
         {
+          "url": "https://nsla.nv.gov/c.php?g=1483467&p=11161924",
+          "date_read": "2027-01-02",
+          "quote": "Browse the Nevada Library Cooperative's Silver Star eLibrary for your next new read or listen!"
+        },
+        {
+          "url": "https://nsla.nv.gov/c.php?g=1483467&p=11161924",
+          "date_read": "2027-01-02",
+          "quote": "Borrow or place a hold: tap Borrow or Place Hold next to the title you would like to choose, the title is added to your loans or to your Holds list."
+        },
+        {
+          "url": "https://nsla.nv.gov/c.php?g=1483467&p=11161924",
+          "date_read": "2027-01-02",
+          "quote": "Loan length: set by your library, the item will return automatically (with notices as the due date approaches for you to decide to renew or place on hold again if you have not finished the book) - no late fees."
+        },
+        {
           "quote": "Support - Nevada Library Cooperative - OverDrive",
-          "url": "https://silverstarcoop.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "EBOOKS",
-          "url": "https://silverstarcoop.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "AUDIOBOOKS",
           "url": "https://silverstarcoop.overdrive.com/support/card",
           "date_read": "2027-01-01"
         },
@@ -1198,14 +1203,7 @@
       "restrictions": "Must live, work or be enrolled in school in Carson City.",
       "quote": "Libby provides downloadable eBooks, eAudiobooks, digital magazines, and streaming video. Accessible 24/7 with your Carson City Library card barcode number. Access to Libby is limited to Carson City Library card-holders who live, work, or are enrolled in school within Carson City.",
       "url": "https://carsoncitylibrary.org/digital-resources/",
-      "date_read": "2027-01-01",
-      "additional_sources": [
-        {
-          "quote": "Select a library Amargosa Valley Library District Beatty Library District Carson City Library Churchill County Library Esmeralda County Libraries - Fish Lake Valley Library Esmeralda County Libraries - Goldfield Public Library Esmeralda County Libraries- Silver Peak Library Humboldt County Library Humboldt County Library - Denio Branch Library Humboldt County Library - Mcdermitt Branch Library Lincoln County Library Lincoln County Library - Alamo Branch Library Lincoln County Library - Caliente Branch Library Lyon County Library System Lyon County Library System - Dayton Valley Branch Library Lyon County Library System - Fernley Branch Library Lyon County Library System - Silver Stage Branch Library Lyon County Library System - Smith Valley Library Mineral County Library Mineral County Library - Mina-Lunig Community Library Mybrary - Carlin Mybrary - Crescent Valley Mybrary - Elko Mybrary - Eureka Mybrary - Jackpot Mybrary - Tuscarora Mybrary - Wells Mybrary - West Wendover Pahrump Community Library Pershing County Library Storey County Community Library Tonopah Library District White Pine County Library",
-          "url": "https://silverstarcoop.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        }
-      ]
+      "date_read": "2027-01-01"
     },
     {
       "topic": "shared_ebooks",
@@ -1217,14 +1215,7 @@
       "restrictions": "Must live, work or be enrolled in school in Carson City.",
       "quote": "Libby provides downloadable eBooks, eAudiobooks, digital magazines, and streaming video. Accessible 24/7 with your Carson City Library card barcode number. Access to Libby is limited to Carson City Library card-holders who live, work, or are enrolled in school within Carson City.",
       "url": "https://carsoncitylibrary.org/digital-resources/",
-      "date_read": "2027-01-01",
-      "additional_sources": [
-        {
-          "quote": "Select a library Amargosa Valley Library District Beatty Library District Carson City Library Churchill County Library Esmeralda County Libraries - Fish Lake Valley Library Esmeralda County Libraries - Goldfield Public Library Esmeralda County Libraries- Silver Peak Library Humboldt County Library Humboldt County Library - Denio Branch Library Humboldt County Library - Mcdermitt Branch Library Lincoln County Library Lincoln County Library - Alamo Branch Library Lincoln County Library - Caliente Branch Library Lyon County Library System Lyon County Library System - Dayton Valley Branch Library Lyon County Library System - Fernley Branch Library Lyon County Library System - Silver Stage Branch Library Lyon County Library System - Smith Valley Library Mineral County Library Mineral County Library - Mina-Lunig Community Library Mybrary - Carlin Mybrary - Crescent Valley Mybrary - Elko Mybrary - Eureka Mybrary - Jackpot Mybrary - Tuscarora Mybrary - Wells Mybrary - West Wendover Pahrump Community Library Pershing County Library Storey County Community Library Tonopah Library District White Pine County Library",
-          "url": "https://silverstarcoop.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        }
-      ]
+      "date_read": "2027-01-01"
     },
     {
       "topic": "databases",
@@ -1599,6 +1590,11 @@
       "url": "https://www.exploremybrary.org/257/Get-a-Library-Card",
       "date_read": "2027-01-01",
       "snapshot": "nvl-mycard.txt.gz"
+    },
+    {
+      "url": "https://nsla.nv.gov/c.php?g=1483467&p=11161924",
+      "date_read": "2027-01-02",
+      "snapshot": "silver-star-2027-01-02.txt.gz"
     }
   ]
 }

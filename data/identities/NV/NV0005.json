@@ -1,14 +1,34 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.pahrumplibrary.org/about-us",
-    "https://www.pahrumplibrary.org/adults",
-    "https://www.pahrumplibrary.org/apply-card",
-    "https://www.pahrumplibrary.org/computers-internet",
-    "https://www.pahrumplibrary.org/databases",
-    "https://www.pahrumplibrary.org/downloadables",
-    "https://www.pahrumplibrary.org/help-guide",
-    "https://www.pahrumplibrary.org/how-do-i"
+  "proofs": [
+    {
+      "url": "https://nsla.nv.gov/find-a-library-directory",
+      "date_read": "2027-01-02",
+      "snapshot": "id-nevada-directory-2027-01-02.txt.gz",
+      "role": "state_library",
+      "name": "Pahrump Community Library",
+      "location": "Pahrump, NV",
+      "sources": [
+        "https://nsla.nv.gov/find-a-library-directory"
+      ]
+    },
+    {
+      "url": "https://www.pahrumplibrary.org/apply-card",
+      "date_read": "2027-01-01",
+      "snapshot": "id-local-2027-01-01.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://www.pahrumplibrary.org/about-us",
+        "https://www.pahrumplibrary.org/adults",
+        "https://www.pahrumplibrary.org/apply-card",
+        "https://www.pahrumplibrary.org/computers-internet",
+        "https://www.pahrumplibrary.org/databases",
+        "https://www.pahrumplibrary.org/downloadables",
+        "https://www.pahrumplibrary.org/help-guide",
+        "https://www.pahrumplibrary.org/how-do-i"
+      ],
+      "linked_to": "https://nsla.nv.gov/find-a-library-directory"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

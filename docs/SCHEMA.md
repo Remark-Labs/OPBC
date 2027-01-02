@@ -107,6 +107,18 @@ and library classification checks. Only the words “public”, “free”,
 at the end. Other words must match in order. The roster name must be unique
 in its state and the alternate cannot match another system there.
 
+For Nevada, use a direct library proof or a `state_library` proof from
+the public library directory. Keep the named entry, town, state, street,
+ZIP and phone together. For a linked local page include the directory’s
+website field and verify the local title or phone. See [Lyon County](../data/identities/NV/NV0015.json).
+Preserve conflicting addresses as printed and document the evidence for a
+match in [decisions](decisions.md). The [Nevada checks](../scripts/nevada.py)
+require the named OverDrive entry plus the Libby guide for Silver Star.
+State library borrowing needs the separate physical participant list and
+card policy. Use `linked_to` for the verified library or state directory.
+A directory alone cannot supply a benefit or card rule. Keep an access
+review when only partner pages are available.
+
 The Clinton-Essex-Franklin Library System (CEFLS) publishes a separate
 profile for each member. A parent proof covers its own profile and reviewed
 shared pages only. For the [reviewed names](../scripts/identity.py) in

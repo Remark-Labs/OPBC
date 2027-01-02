@@ -237,6 +237,7 @@ def validate(root):
         "MI": ("michigan-phones.json", "50f6799443f6e35f6a789da39f6347fab35a820c797ef51942139829274f2be5"),
         "MN": ("minnesota-phones.json", "752e0a242ce849f06152b38c13a85adedc22201f00e029cc5ec2b69d536e2e47"),
         "NH": ("new-hampshire-phones.json", "7626a918519365d3e31eba9e6a9489d1364bfc78287ff00c96143b53da4775cf"),
+        "NV": ("nevada-phones.json", "d9728059f3f06a4b09ca982555a5d6245af98dd9f79d70a99a66ce2ed775babf"),
         "NY": ("new-york-phones.json", "04c0c096d2fcea01218b854d77904818014570781f5cd5aed699214e33311146"),
     }
     for state, (filename, expected) in phone_sources.items():
@@ -304,7 +305,8 @@ def validate(root):
                 review_path = root / "data/reviews" / path.name
                 require(review_path.is_file() and "local_status" in load(review_path),
                         "partner membership alone requires a local access review")
-            if (any(("website" in p or "table_section" in rules.get(p["url"], {}) or
+            if (any(("website" in p or p["url"] == "https://nsla.nv.gov/find-a-library-directory"
+                     or "table_section" in rules.get(p["url"], {}) or
                      rules.get(p["url"], {}).get("match") == "office_row" or
                      rules.get(p["url"], {}).get("match") in {"state_offices", "state_counties", "county_offices"}) and "linked_to" not in p
                     for p in identity["proofs"]) and not any(

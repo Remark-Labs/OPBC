@@ -1,10 +1,28 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://nsla.nv.gov/databases-librarystaff/LinkedInLearning",
-    "https://nsla.nv.gov/databases-librarystaff/home",
-    "https://thelibrarydistrict.org/faq/borrowing/",
-    "https://thelibrarydistrict.org/getcarded/"
+  "proofs": [
+    {
+      "url": "https://nsla.nv.gov/find-a-library-directory",
+      "date_read": "2027-01-02",
+      "snapshot": "id-nevada-directory-2027-01-02.txt.gz",
+      "role": "state_library",
+      "name": "North Las Vegas Library District",
+      "location": "North Las Vegas, NV",
+      "sources": [
+        "https://nsla.nv.gov/find-a-library-directory"
+      ]
+    },
+    {
+      "url": "https://nsla.nv.gov/databases-librarystaff/LinkedInLearning",
+      "date_read": "2027-01-01",
+      "snapshot": "id-learning-2027-01-01.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://nsla.nv.gov/databases-librarystaff/LinkedInLearning",
+        "https://nsla.nv.gov/databases-librarystaff/home"
+      ],
+      "linked_to": "https://nsla.nv.gov/find-a-library-directory"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
