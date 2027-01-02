@@ -1,0 +1,731 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "rooms_and_spaces",
+      "name": "Day-of meeting rooms",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Helen Hall Library has meeting rooms available on a first-come, first-served basis for day-of needs.",
+      "quote": "Helen Hall Library has meeting rooms available on a first-come, first-served basis for day-of needs.",
+      "url": "https://www.leaguecitytx.gov/2719/Meeting-Rooms",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Board room",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "A board room is available for small groups next to the library's administrative offices.",
+      "quote": "A board room is available for small groups next to the library's administrative offices.",
+      "url": "https://www.leaguecitytx.gov/2719/Meeting-Rooms",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Susan Mathews Memorial Theater",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The Susan Mathews Memorial Theater located off the Children's Services area is available for larger groups.",
+      "quote": "The Susan Mathews Memorial Theater located off the Children's Services area is available for larger groups.",
+      "url": "https://www.leaguecitytx.gov/2719/Meeting-Rooms",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Academic, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Academic, OneFile - Access articles from a database of scholarly journals and other periodicals.",
+      "quote": "Academic, OneFile - Access articles from a database of scholarly journals and other periodicals.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Agriculture, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Agriculture, OneFile - Access current and authoritative periodical content covering agriculture and its related fields.",
+      "quote": "Agriculture, OneFile - Access current and authoritative periodical content covering agriculture and its related fields.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "AtoZdatabases",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "AtoZdatabases - A job search, reference and mailing list database.",
+      "quote": "AtoZdatabases - A job search, reference and mailing list database.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "The database includes 2.3 million job listings, 30 million business profiles, 1.1 million healthcare professionals and more.",
+          "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Biblioboard",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Biblioboard - In this digital eBook collection, you can enjoy great reads from local authors.",
+      "quote": "Biblioboard - In this digital eBook collection, you can enjoy great reads from local authors.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Check out mysteries, alluring romances, reflective memoirs, local histories, fun children's books and so much more in \"Indie Texas.\" Start reading today to find your next favorite book.",
+          "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Books and Authors",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Books and Authors - Answer the age-old question, \"what do I read next?\" Search and match reading interests to books, authors, genres, or topics.",
+      "quote": "Books and Authors - Answer the age-old question, \"what do I read next?\" Search and match reading interests to books, authors, genres, or topics.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business: Entrepreneurship",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Business: Entrepreneurship - Learn how to start, finance, or manage your small business.",
+      "quote": "Business: Entrepreneurship - Learn how to start, finance, or manage your small business.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Includes sample business plans, how-to guides, articles, and more.",
+          "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business: Insights",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Business: Insights - Compare global economies, countries, and industries with in-depth analysis on over 400,000 companies.",
+      "quote": "Business: Insights - Compare global economies, countries, and industries with in-depth analysis on over 400,000 companies.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Business, OneFile - Understand the activities of companies and industries worldwide through leading business and trade publications.",
+      "quote": "Business, OneFile - Understand the activities of companies and industries worldwide through leading business and trade publications.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Communications and Mass Media, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Communications and Mass Media, OneFile - Search millions of articles covering all aspects of communications, including advertising, public relations, and more.",
+      "quote": "Communications and Mass Media, OneFile - Search millions of articles covering all aspects of communications, including advertising, public relations, and more.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Computer Science, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Computer Science, OneFile - Access leading business and technical publications in the computer, telecommunications, and electronics industries.",
+      "quote": "Computer Science, OneFile - Access leading business and technical publications in the computer, telecommunications, and electronics industries.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Contemporary Women's Issues, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Contemporary Women's Issues, OneFile - Find timely and historically relevant content on issues that influence women’s lives across the globe.",
+      "quote": "Contemporary Women's Issues, OneFile - Find timely and historically relevant content on issues that influence women’s lives across the globe.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Culinary Arts, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Culinary Arts, OneFile - Find a variety of information from major cooking and nutrition magazines as well as key reference titles.",
+      "quote": "Culinary Arts, OneFile - Find a variety of information from major cooking and nutrition magazines as well as key reference titles.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Diversity Studies, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Diversity Studies, OneFile - Access a range of periodical content to explore cultural differences, contributions, and influences in the global community.",
+      "quote": "Diversity Studies, OneFile - Access a range of periodical content to explore cultural differences, contributions, and influences in the global community.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "eBook General Reference, Gale",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "eBook General Reference, Gale - Explore the database of encyclopedias and reference sources on the topics of history, religion, science, and literature.",
+      "quote": "eBook General Reference, Gale - Explore the database of encyclopedias and reference sources on the topics of history, religion, science, and literature.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Economics and Theory, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Economics and Theory, OneFile - Discover content useful for starting a business, marketing a product, developing policy, analyzing trends, and more.",
+      "quote": "Economics and Theory, OneFile - Discover content useful for starting a business, marketing a product, developing policy, analyzing trends, and more.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Educator's Reference Complete, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Educator's Reference Complete, OneFile - Gain insight on issues in administration, funding, and policy.",
+      "quote": "Educator's Reference Complete, OneFile - Gain insight on issues in administration, funding, and policy.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Entrepreneurship, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Entrepreneurship, OneFile - Analyze business insights, tips, strategies, and success stories.",
+      "quote": "Entrepreneurship, OneFile - Analyze business insights, tips, strategies, and success stories.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Environmental Studies, In Context",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Environmental Studies, In Context - Understand environmental issues that affect people globally through topic overviews, journals, news, and multimedia content.",
+      "quote": "Environmental Studies, In Context - Understand environmental issues that affect people globally through topic overviews, journals, news, and multimedia content.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Environmental Studies and Policy, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Environmental Studies and Policy, OneFile - Investigate environmental issues with diverse perspectives from the scientific community, policymakers, and corporate interests.",
+      "quote": "Environmental Studies and Policy, OneFile - Investigate environmental issues with diverse perspectives from the scientific community, policymakers, and corporate interests.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Federal Digital System",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Federal Digital System - Access official information from all three branches of the United States government.",
+      "quote": "Federal Digital System - Access official information from all three branches of the United States government.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Fine Arts, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Fine Arts, OneFile - Search millions of articles about drama, music, art history, and filmmaking.",
+      "quote": "Fine Arts, OneFile - Search millions of articles about drama, music, art history, and filmmaking.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "General OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "General OneFile - Access general interest magazines and key serials in a single resource.",
+      "quote": "General OneFile - Access general interest magazines and key serials in a single resource.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "OneFile: High School Edition",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Best for general research.OneFile: High School Edition - Search magazines, journals, newspapers, and reference on a range of topics.",
+      "quote": "Best for general research.OneFile: High School Edition - Search magazines, journals, newspapers, and reference on a range of topics.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Student research databases",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "For Elementary School Students - Introduce elementary students to database searching with resources featuring age-appropriate, curriculum-related content.For Middle School Students - Explore the most-studied topics including cultures, government, people, history, literature, and more.For High School Students - Explore thousands of topics across subjects including literature, science, history, and social issues using different sources.For College Students - Access a wide arrange of multidisciplinary content by searching scholarly journals, newspapers, periodicals, images, and videos.",
+      "quote": "For Elementary School Students - Introduce elementary students to database searching with resources featuring age-appropriate, curriculum-related content.For Middle School Students - Explore the most-studied topics including cultures, government, people, history, literature, and more.For High School Students - Explore thousands of topics across subjects including literature, science, history, and social issues using different sources.For College Students - Access a wide arrange of multidisciplinary content by searching scholarly journals, newspapers, periodicals, images, and videos.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gardening and Horticulture, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Gardening and Horticulture, OneFile - Find millions of articles on the practical and scientific aspects of horticulture studies.",
+      "quote": "Gardening and Horticulture, OneFile - Find millions of articles on the practical and scientific aspects of horticulture studies.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gender Studies, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Gender Studies, OneFile - Discover balanced coverage of topics related to gender studies, family and marital issues, and more.",
+      "quote": "Gender Studies, OneFile - Discover balanced coverage of topics related to gender studies, family and marital issues, and more.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Handbook of Texas Online",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Handbook of Texas Online - Explore Texas with articles on people, places and events.",
+      "quote": "Handbook of Texas Online - Explore Texas with articles on people, places and events.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health and Wellness",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Health and Wellness - Search a full range of health-related issues, from current disease and disorder information to alternative medical practices.",
+      "quote": "Health and Wellness - Search a full range of health-related issues, from current disease and disorder information to alternative medical practices.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health and Medicine",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Health and Medicine - Find up-to-date information on a range of health care topics.",
+      "quote": "Health and Medicine - Find up-to-date information on a range of health care topics.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Hospitality and Tourism, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Hospitality and Tourism, OneFile - Discover well-rounded coverage of both the historical and current state of affairs in the hospitality and tourism industries.",
+      "quote": "Hospitality and Tourism, OneFile - Discover well-rounded coverage of both the historical and current state of affairs in the hospitality and tourism industries.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Information Science, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Information Science, OneFile - Access articles covering all aspects of managing and maintaining information and technology.",
+      "quote": "Information Science, OneFile - Access articles covering all aspects of managing and maintaining information and technology.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Informe Académico, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Informe Académico, OneFile - Search across full-text Spanish- and Portuguese-language scholarly journals and magazines from and about Latin America.",
+      "quote": "Informe Académico, OneFile - Search across full-text Spanish- and Portuguese-language scholarly journals and magazines from and about Latin America.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Insurance and Liability, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Insurance and Liability, OneFile - Discover information about physical and intellectual asset protection, from individuals to multinational corporations.",
+      "quote": "Insurance and Liability, OneFile - Discover information about physical and intellectual asset protection, from individuals to multinational corporations.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Job & Career Accelerator",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Job & Career Accelerator - Guides any job seeker through the most effective career selection and job search possible.",
+      "quote": "Job & Career Accelerator - Guides any job seeker through the most effective career selection and job search possible.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Leadership and Management, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Leadership and Management, OneFile - Search authoritative periodical content covering topics like organizational dynamics, adult learning, and more.",
+      "quote": "Leadership and Management, OneFile - Search authoritative periodical content covering topics like organizational dynamics, adult learning, and more.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Legal Forms",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Legal Forms - Access a wide selection of state-specific (and multi-state) legal forms and resources across the most popular legal areas.",
+      "quote": "Legal Forms - Access a wide selection of state-specific (and multi-state) legal forms and resources across the most popular legal areas.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Literary Index",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Literary Index - Search this digital master index to find coverage of authors and works in products published by Gale.Literature Resource Center - Find up-to-date biographies, overviews, full-text criticisms, audio interviews, and reviews on writers from all eras.Literature: LitFinder - Access literary works and authors throughout history, including full-text poems, plays, short stories, speeches, and more.Literature: Scribner Writer Series - Browse original scholarly essays on authors from around the world.",
+      "quote": "Literary Index - Search this digital master index to find coverage of authors and works in products published by Gale.Literature Resource Center - Find up-to-date biographies, overviews, full-text criticisms, audio interviews, and reviews on writers from all eras.Literature: LitFinder - Access literary works and authors throughout history, including full-text poems, plays, short stories, speeches, and more.Literature: Scribner Writer Series - Browse original scholarly essays on authors from around the world.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Places authors and their works in personal and historical context.Literature: Twayne's Author Series - Find in-depth critical introductions to the lives and works of major writers.",
+          "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Includes influences of literary movements.",
+          "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Military and Intelligence, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Military and Intelligence, OneFile - Search scholarly journals, magazines, and reports covering all aspects of past and present military affairs.",
+      "quote": "Military and Intelligence, OneFile - Search scholarly journals, magazines, and reports covering all aspects of past and present military affairs.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "National Geographic Kids",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "National Geographic Kids - Explore amazing adventures in science, nature, culture, archaeology, and space.",
+      "quote": "National Geographic Kids - Explore amazing adventures in science, nature, culture, archaeology, and space.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Novelist Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Novelist Plus - Find the perfect book to read.",
+      "quote": "Novelist Plus - Find the perfect book to read.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Novelist K-8 Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Novelist K-8 Plus - Find the perfect book to read for younger readers.",
+      "quote": "Novelist K-8 Plus - Find the perfect book to read for younger readers.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Opposing Viewpoints, In Context",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Opposing Viewpoints, In Context - Find overviews, news, and opinions on hundreds of today's important social issues.",
+      "quote": "Opposing Viewpoints, In Context - Find overviews, news, and opinions on hundreds of today's important social issues.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Pop Culture Studies, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Pop Culture Studies, OneFile - Access scholarly journals and magazines that both analyze and contribute to popular culture.",
+      "quote": "Pop Culture Studies, OneFile - Access scholarly journals and magazines that both analyze and contribute to popular culture.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Popular Magazines, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Popular Magazines, OneFile - Access the most searched magazines across Gale OneFile focusing on current events, sports, science, and health issues.",
+      "quote": "Popular Magazines, OneFile - Access the most searched magazines across Gale OneFile focusing on current events, sports, science, and health issues.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ProQuest Database Search",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "ProQuest Database Search - Search across all ProQuest Databases that the library subscribes to (Access from inside the library only).",
+      "quote": "ProQuest Database Search - Search across all ProQuest Databases that the library subscribes to (Access from inside the library only).",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "ProQuest Historical Newspapers: The Austin American-Statesman (1871-1980)",
+      "limits": "unknown",
+      "restrictions": "(Access from inside the library only).",
+      "details": "ProQuest Historical Newspapers: The Austin American-Statesman (1871-1980) - This archive includes back issues of the Austin American Statesman from 1871-1980.",
+      "quote": "ProQuest Historical Newspapers: The Austin American-Statesman (1871-1980) - This archive includes back issues of the Austin American Statesman from 1871-1980.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "It provides genealogists, researchers and scholars with online, easily-searchable first-hand accounts and unparalleled coverage of the politics, society and events of the time.",
+          "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "(Access from inside the library only).",
+          "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Religion and Philosophy, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Religion and Philosophy, OneFile - Research the impact of religion on culture throughout history, including literature, arts, and language.",
+      "quote": "Religion and Philosophy, OneFile - Research the impact of religion on culture throughout history, including literature, arts, and language.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Science, In Context",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Science, In Context - Understand context for hundreds of science topics through overviews, journals, news, interactive experiments, and more.",
+      "quote": "Science, In Context - Understand context for hundreds of science topics through overviews, journals, news, interactive experiments, and more.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Science, Interactive",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Science, Interactive - Manipulate 3D interactive models to visualize and understand concepts in biology, chemistry, earth, and space science.",
+      "quote": "Science, Interactive - Manipulate 3D interactive models to visualize and understand concepts in biology, chemistry, earth, and space science.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Science, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Science, OneFile - Access information on the latest developments across a range of scientific disciplines.",
+      "quote": "Science, OneFile - Access information on the latest developments across a range of scientific disciplines.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "SciTech Premium Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "SciTech Premium Collection - Includes the Natural Science Collection and the Technology Collection and provides full-text titles from around the world, including scholarly journals, trade and industry journals, magazines, technical reports, conference proceedings, government publications, and more.",
+      "quote": "SciTech Premium Collection - Includes the Natural Science Collection and the Technology Collection and provides full-text titles from around the world, including scholarly journals, trade and industry journals, magazines, technical reports, conference proceedings, government publications, and more.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Teaching Books",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Teaching Books - An easy-to-use website that adds a multimedia dimension to the reading experiences of children's and young adult books.",
+      "quote": "Teaching Books - An easy-to-use website that adds a multimedia dimension to the reading experiences of children's and young adult books.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "It includes thousands of resources about fiction and nonfiction books used in the K-12 environment, with every resource selected to encourage the integration of multimedia author and book materials into reading and library activities.",
+          "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Transparent Language",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Transparent Language - Unlimited access to more than 100 online language courses, including ESL, packed with pronunciation, speech, grammar, writing and vocabulary-building lessons.",
+      "quote": "Transparent Language - Unlimited access to more than 100 online language courses, including ESL, packed with pronunciation, speech, grammar, writing and vocabulary-building lessons.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Udemy, Presented by Gale",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Udemy, Presented by Gale - Learn and improve skills across business, tech, design, and more.",
+      "quote": "Udemy, Presented by Gale - Learn and improve skills across business, tech, design, and more.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Includes 10,000+ on-demand video courses in multiple languages.",
+          "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Value Line",
+      "limits": "(Limited to five simultaneous users).",
+      "restrictions": "unknown",
+      "details": "Value Line - authority in reliable, unbiased information for investment research on companies, industries, markets and economies.",
+      "quote": "Value Line - authority in reliable, unbiased information for investment research on companies, industries, markets and economies.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "From the latest data, sophisticated tools and proven ranks to expert analysis and guidance, Value Line gives you the power to evaluate investments with confidence.",
+          "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "(Limited to five simultaneous users).",
+          "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Vocations and Careers, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Vocations and Careers, OneFile - Research a vocation, find an appropriate institution of learning, and get assistance on job searches and maintaining a career.",
+      "quote": "Vocations and Careers, OneFile - Research a vocation, find an appropriate institution of learning, and get assistance on job searches and maintaining a career.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "War and Terrorism, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "War and Terrorism, OneFile - Gain valuable insight into conflicts and their causes, impact, and perception on a global scale.",
+      "quote": "War and Terrorism, OneFile - Gain valuable insight into conflicts and their causes, impact, and perception on a global scale.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "World Book Advanced",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "World Book Advanced - Powerful reference tool that includes full encyclopedic and multimedia databases for high school students and adults.",
+      "quote": "World Book Advanced - Powerful reference tool that includes full encyclopedic and multimedia databases for high school students and adults.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "World History, OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "World History, OneFile - Access balanced coverage of events in world history and scholarly work being established in the field.",
+      "quote": "World History, OneFile - Access balanced coverage of events in world history and scholarly work being established in the field.",
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.leaguecitytx.gov/library",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.leaguecitytx.gov/1294/About-Us",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.leaguecitytx.gov/2719/Meeting-Rooms",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-03.txt.gz"
+    },
+    {
+      "url": "https://www.leaguecitytx.gov/1313/Databases-A-Z",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-04.txt.gz"
+    },
+    {
+      "url": "https://www.leaguecitytx.gov/1371/Databases-by-Subject",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    }
+  ]
+}

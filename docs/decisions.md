@@ -6518,3 +6518,20 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - TX0100’s old atlantalib.com address failed DNS. The current Atlanta library robots request redirected to a path excluded by cms3.revize.com. No content was requested.
 - TX0105’s county directory redirected its robots request to a WordPress cron query. The separately identified Imperial Public Library site prohibits GPTBot. No library content was requested.
 - TX0102 remains pending. Both school district URLs label the service Howe ISD / Community Library and show district offices at 105 W. Tutt Street. The library survey address is 315 S Collins Fwy.
+
+### Shard 3 · Texas · 2027-01-02
+
+- TX0107 remains pending. The Iowa Park library pages omit the full roster name and the linked catalog excludes the research agent.
+- TX0111’s [digital resources page](https://library.austintexas.gov/digital/streaming-movies-and-music) distinguishes a seven-day Libby magazine loan from a 21-day OverDrive website loan. The card overview gives only the 21-day figure. The more specific page supplies both periods.
+- TX0112 remains pending. Jacksboro lists Gladys Johnson Ritchie Library at 626 W College without the street type. The catalog lists Gladys J. Ritchie Public Library at 626 West College St. Neither variant was applied to both pages.
+- TX0116’s local site and catalog each name Johnson City Library in Johnson City, Texas. The site uses 501 N Nugent Ave where the survey gives 501 Nugent St. No name variant was needed. The catalog displays a suspension notice, so no electronic benefits were inferred from its listings.
+- TX0114 remains pending. Jasper redirected its robots request to an HTML error page. There was no confirmed HTTP 404 or readable robots policy.
+- TX0124’s county page describes the Kermit branch and its history. The linked library site excludes GPTBot. No benefit was inferred from the homepage link.
+- TX0134’s city robots request redirects to a path excluded by cms4files1.revize.com. No request went to that path or to the library page.
+- TX0125’s services page offers wireless printing via Princh. The internet policy states that printing is unavailable via library Wi-Fi. Both are preserved without assuming direct printing on that network. The nonresident membership fee amount remains unknown.
+- TX0131’s [makerspace page](https://www.cityofkyle.gov/living-here/library/books-and-services/makerspace/) gives supervision instructions for children under 12. The [formal policy](https://www.cityofkyle.gov/living-here/library/about-the-library/library-policies/) specifies age 12 and up. Both excerpts are retained without asserting access for younger children.
+- TX0127’s city page identifies Killeen Libraries at the exact survey address. The linked catalog names Killeen Public Library at the same address. No electronic subscriptions were inferred from suspended catalog access.
+- TX0137 and TX0139 remain pending because of a different street type and an omitted street type respectively. TX0143’s city text lacks geographic proof and the Ploud site excludes the agent.
+- TX0144’s digital resources page repeats unrelated film, tutoring and e-book descriptions under other product names. Only services with matching descriptions were included. Notary service is explicitly unavailable.
+- TX0141 remains pending after eight pages without combined city and state proof. TX0142 used the full eight requests including municipal redirects.
+- TX0133’s city page advertises Libby and subject databases. The linked catalog displays an electronic-resource suspension notice. The records retain both sources without assuming a cause or scope for the suspension.
