@@ -157,5 +157,26 @@
     "service": "Libby",
     "quote": "Borrow eBooks and audiobooks instantly using your local library card – and now with LEA (Library eBooks and Audiobooks), Massachusetts library users can borrow from a statewide collection of more than 1.6 million items, thanks to an innovative collaboration from eight participating library networks.",
     "type": "ebooks_and_audiobooks"
+  },
+  "https://www.coloradovirtuallibrary.org/resource-sharing/clc-member-libraries/": {
+    "role": "state_library",
+    "state": "CO",
+    "heading": "CLC Member Libraries – Colorado Virtual Library Skip to content",
+    "match": "state_members",
+    "section": "Public Libraries+"
+  },
+  "https://www.coloradovirtuallibrary.org/csl-news/colorado-libraries-collaborate-faqs/": {
+    "role": "state_library",
+    "state": "CO",
+    "heading": "Colorado Libraries Collaborate FAQs",
+    "match": "program",
+    "membership_url": "https://www.coloradovirtuallibrary.org/resource-sharing/clc-member-libraries/"
+  },
+  "https://www.coloradovirtuallibrary.org/resource-sharing/clc/": {
+    "role": "state_library",
+    "state": "CO",
+    "heading": "Colorado Libraries Collaborate",
+    "match": "program",
+    "membership_url": "https://www.coloradovirtuallibrary.org/resource-sharing/clc-member-libraries/"
   }
 }

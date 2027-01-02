@@ -184,6 +184,35 @@ class IdentityTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "different state program"):
             self.linked()
 
+    def test_state_member_row_is_limited_to_one_named_program(self):
+        directory = "https://state.example/members"
+        program = "https://state.example/loans"
+        self.add_link(program, "program", "Illinois Consortium", "state_library")
+        self.registry[program]["membership_url"] = directory
+        self.registry[directory] = dict(state="IL", role="state_library", match="state_members",
+                                        heading="Illinois Library", section="Public Libraries")
+        self.record["pages_read"][0]["url"] = directory
+        self.proof.update(role="state_library", url=directory, location="Springfield", sources=[directory])
+        self.meta["proofs"][1]["linked_to"] = directory
+        body = "Illinois Library\nPublic Libraries\nSpringfield Public Library, Springfield"
+        self.write(body)
+        self.assertTrue(self.linked())
+        for bad in ("Indiana Library", "Other Libraries", "Springfield Public Library, Other",
+                    "West Springfield Public Library, Springfield"):
+            lines = body.splitlines()
+            lines[0 if bad == "Indiana Library" else 1 if bad == "Other Libraries" else 2] = bad
+            self.write("\n".join(lines))
+            with self.assertRaisesRegex(ValueError, "complete member row"):
+                self.linked()
+        self.write(body)
+        self.meta["proofs"][1]["linked_to"] = self.url
+        with self.assertRaisesRegex(ValueError, "direct state membership"):
+            self.linked()
+        self.meta["proofs"][1]["linked_to"] = directory
+        self.proof["sources"].append("https://state.example/other")
+        with self.assertRaisesRegex(ValueError, "only proves"):
+            self.linked()
+
     def test_program_needs_the_right_membership(self):
         url = "https://state.example/collection"
         member = "https://consortium.example/members"

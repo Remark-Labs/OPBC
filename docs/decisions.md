@@ -86,6 +86,25 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Colorado Libraries Collaborate membership
+
+Reviewed 24 flagged systems against the Colorado Virtual Library’s public
+library list. Re-read the list, program page and FAQ once each, with the
+site’s ten-second delay. Confirmed 16 complete name-and-town rows and
+checked the 112 associated citations for 32 perks and 16 reciprocal card
+answers. The directory heading establishes Colorado. Only the public
+library section and the exact program pages qualify. Preserve all local
+reviews and robots exclusions.
+
+Fourteen systems now have every source attributed. Julesburg uses its
+January 2 municipal page from the worker cache. Hugo and Wetmore have
+confirmed membership but their local pages remain unresolved. Their
+proofs use January 1 snapshots so their original records stay frozen.
+Leave CO0012, CO0015, CO0056, CO0107, CO0109, CO0112, CO0141 and CO0144
+open because a name or town is missing or differs. No confirmed wrong
+assignments, no perks removed and no perks re-cited. No additional local
+reads credited from membership.
+
 ## 2027-01-02 · Massachusetts network and ParksPass attribution
 
 Reviewed five systems with 51 perks. CW MARS explicitly lists Cushman and

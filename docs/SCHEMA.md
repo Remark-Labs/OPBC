@@ -120,6 +120,15 @@ line in the dated snapshot, plus the evidence below.
   statewide access. The URL, type, service and quote must match the
   state record. Include a separate citation from the linked local library
   naming the service. Never use a statewide benefit to infer local card rules.
+- `state_members` is a state library’s public membership list with the
+  state in its heading. Save exactly the heading, the public library
+  section heading and a single complete “Library Name, Town” row. Use
+  the verbatim town in `location`. Check the row in its original section.
+  Both fields must match the roster. This establishes only the registered
+  directory URL and can anchor the specific `program` pages that reference
+  it in `membership_url`. Point their `linked_to` directly at the directory.
+  Keep a separate local access review when a local source is unavailable.
+  A confirmed member can still have an unread local website.
 - `program` is for a state library's explanation of a specific shared
   program. It also requires the registered membership page for that program
   to name the same local library. A program description cannot be its own
