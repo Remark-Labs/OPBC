@@ -1,0 +1,50 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Obtain additional materials through interlibrary loan",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.warsawlib.org/",
+      "date_read": "2027-01-02",
+      "quote": "The library shall provide organized collections of print and non-print materials and offer services and programs, which may be of benefit to the community and to provide access to other materials through inter library loan."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Outdoor Wi-Fi",
+      "details": "Access the wireless network from the sidewalk and parking areas",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.warsawlib.org/about.php",
+      "date_read": "2027-01-02",
+      "quote": "The Library's wi-fi signal is accessible from the sidewalk and parking areas outside our building."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.warsawlib.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-01.txt.gz"
+    },
+    {
+      "url": "https://www.warsawlib.org/about.php",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-02.txt.gz"
+    },
+    {
+      "url": "https://www.warsawlib.org/new-books.php",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    }
+  ]
+}
