@@ -86,6 +86,13 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Plum Creek e-books and CareerForce offices
+
+- Checked 21 Minnesota systems against the saved sources. Closed 19 outstanding identity reviews and rechecked the two previously verified records. Confirmed wrong-library assignments 0. Re-cited 21 local perks, removed two and added one regional e-book entry. Local access exclusions remain open.
+- Wabasso explicitly describes e-books available to patrons throughout Plum Creek. Paired this sentence with the exact digital member entry and an independent library or survey office match. Applied it to Wabasso and 16 other systems. No regional claim for audio, holds, borrowing periods or specific apps. Used local statements instead for Nobles County, Redwood Falls, Windom and Meinders.
+- Verified the Jackson and Marshall headquarters using the entire office row, including the named system after “Part of”, street, city, county, ZIP and phone. The provider prints Luverne after Rock County Community Library and omits the Hendricks prefix for Siverson. Both have independent office matches. Meinders prints its full street, town and state with the library name and supplies its survey phone on the same FAQ.
+- Six state CareerForce location pages match the named locality, street, ZIP and telephone. The survey abbreviates Avenue as AV in Edgerton, omits St after Harold in Ivanhoe and puts N last in Tyler. Withdrew Lake Benton (507-368-5647 on the listing, 507-368-4641 in the survey) and Morgan (56226 versus 56266). Neither discrepancy establishes a wrong assignment. Preserved robots findings and made no further requests to those sites.
+
 ## 2027-01-02 · Arrowhead member and collection evidence
 
 - Checked 15 Minnesota records. All 15 now have evidence tying their content sources to the library. Confirmed wrong assignments 0. Removed 14 local perks and re-cited 16. Removed one state perk and re-cited one.

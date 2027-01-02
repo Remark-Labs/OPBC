@@ -229,6 +229,20 @@ line in the dated snapshot, plus the evidence below.
   against the survey. A different spelling on the local page still needs
   its own proof. Collection citations must reproduce the provider’s exact
   entry and date. See [Owatonna](../data/identities/MN/MN0085.json).
+- Plum Creek’s shared e-book statement comes from the verified Wabasso
+  city page. Its use for other libraries requires the exact member entry
+  and an independent office or library proof. On the Plum Creek list,
+  Luverne follows the Rock County name and Hendricks is omitted before
+  Siverson. Match the remaining words exactly and verify the town in the
+  office row. For Jackson and Marshall retain the complete headquarters
+  label including “Part of” and the system name. Meinders requires the
+  city shown in the roster prefix, the street and state in its location
+  line, and the ten-digit survey phone on the same FAQ.
+- For Minnesota CareerForce, save one location heading and the office
+  block from “Location Details” through the telephone. Match the library
+  town or county, street, ZIP and phone to the survey. The location
+  citation must include the heading and street. It supports only that
+  office’s job-search assistance. Keep the library access finding separate.
 - `member_office` links a partner’s shortened participant name to an
   independent `office_row` using `linked_to`. Register the exact label by
   survey ID, the heading, and the allowed URLs in `data/partners.json`.

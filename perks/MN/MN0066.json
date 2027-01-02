@@ -10,39 +10,19 @@
   },
   "perks": [
     {
+      "name": "Plum Creek Library System e-books",
       "type": "ebooks_and_audiobooks",
-      "name": "OverDrive",
-      "details": "Borrow e-books and audiobooks and place holds through Plum Creek Library System.",
+      "details": "Access thousands of e-books through the Plum Creek Library System.",
       "limits": "unknown",
-      "restrictions": "Participating library card required.",
-      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
-      "url": "https://plumcreeklibrary.overdrive.com/support/card",
+      "restrictions": "unknown",
+      "quote": "The Plum Creek Library System now has 26 member libraries, giving the average library patron access to over 650,000 items, not to mention thousands of eBooks, and scores of digital resources ranging from historical records to instructional videos on oil painting.",
+      "url": "https://wabasso.org/library/",
       "date_read": "2027-01-01",
       "additional_sources": [
         {
-          "quote": "Support - Plum Creek Library System - OverDrive",
           "url": "https://plumcreeklibrary.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "EBOOKS",
-          "url": "https://plumcreeklibrary.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "AUDIOBOOKS",
-          "url": "https://plumcreeklibrary.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
-          "url": "https://plumcreeklibrary.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Westbrook Public Library",
-          "url": "https://plumcreeklibrary.overdrive.com/support/card",
-          "date_read": "2027-01-01"
+          "date_read": "2027-01-02",
+          "quote": "Westbrook Public Library"
         }
       ]
     },
@@ -59,11 +39,6 @@
   ],
   "pages_read": [
     {
-      "url": "https://plumcreeklibrary.overdrive.com/support/card",
-      "date_read": "2027-01-01",
-      "snapshot": "2027-01-01-mn-plum.txt.gz"
-    },
-    {
       "url": "https://cityofwestbrookmn.com/public-library/",
       "date_read": "2027-01-01",
       "snapshot": "2027-01-01-mn066m.txt.gz"
@@ -76,7 +51,12 @@
     {
       "url": "https://plumcreeklibrary.overdrive.com/support/card",
       "date_read": "2027-01-02",
-      "snapshot": "id-mn-plum-2027-01-02.txt.gz"
+      "snapshot": "id-plum-creek-2027-01-02.txt.gz"
+    },
+    {
+      "url": "https://wabasso.org/library/",
+      "date_read": "2027-01-01",
+      "snapshot": "plum-creek-ebooks-2027-01-01.txt.gz"
     }
   ]
 }
