@@ -1,9 +1,19 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.sandwichmass.org/101/Services",
-    "https://www.sandwichmass.org/1515/Online-Services",
-    "https://www.sandwichmass.org/240/Library-and-Archives"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.sandwichmass.org/240/Library-and-Archives",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Sandwich Public Library",
+      "location": "Sandwich, MA",
+      "sources": [
+        "https://www.sandwichmass.org/240/Library-and-Archives",
+        "https://www.sandwichmass.org/1515/Online-Services",
+        "https://www.sandwichmass.org/101/Services"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

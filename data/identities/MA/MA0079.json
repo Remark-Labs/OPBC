@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.dracutlibrary.org/",
-    "https://www.dracutlibrary.org/about/policies/",
-    "https://www.dracutlibrary.org/e-resources/",
-    "https://www.dracutlibrary.org/services/e-resources-a-z/",
-    "https://www.dracutlibrary.org/services/get-a-library-card/",
-    "https://www.dracutlibrary.org/services/home-delivery/",
-    "https://www.dracutlibrary.org/services/interlibrary-loan/",
-    "https://www.dracutlibrary.org/services/library-of-things/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.dracutlibrary.org/services/home-delivery/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Parker Memorial Library",
+      "location": "Dracut, MA",
+      "sources": [
+        "https://www.dracutlibrary.org/",
+        "https://www.dracutlibrary.org/services/get-a-library-card/",
+        "https://www.dracutlibrary.org/services/library-of-things/",
+        "https://www.dracutlibrary.org/e-resources/",
+        "https://www.dracutlibrary.org/services/interlibrary-loan/",
+        "https://www.dracutlibrary.org/about/policies/",
+        "https://www.dracutlibrary.org/services/e-resources-a-z/",
+        "https://www.dracutlibrary.org/services/home-delivery/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

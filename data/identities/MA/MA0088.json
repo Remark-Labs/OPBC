@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://amesfreelibrary.org/",
-    "https://amesfreelibrary.org/databases",
-    "https://amesfreelibrary.org/digital-media-lab",
-    "https://amesfreelibrary.org/faqs",
-    "https://amesfreelibrary.org/library-things",
-    "https://amesfreelibrary.org/museum-passes",
-    "https://amesfreelibrary.org/policies",
-    "https://amesfreelibrary.org/research"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://amesfreelibrary.org/policies",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Ames Free Library",
+      "location": "North Easton, MA",
+      "sources": [
+        "https://amesfreelibrary.org/",
+        "https://amesfreelibrary.org/library-things",
+        "https://amesfreelibrary.org/databases",
+        "https://amesfreelibrary.org/faqs",
+        "https://amesfreelibrary.org/research",
+        "https://amesfreelibrary.org/policies",
+        "https://amesfreelibrary.org/museum-passes",
+        "https://amesfreelibrary.org/digital-media-lab"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

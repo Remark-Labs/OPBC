@@ -1,11 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.newmarlboroughlibrary.org/",
-    "https://www.newmarlboroughlibrary.org/museum-passes",
-    "https://www.newmarlboroughlibrary.org/newspapers",
-    "https://www.newmarlboroughlibrary.org/online-databases",
-    "https://www.newmarlboroughlibrary.org/policies"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.newmarlboroughlibrary.org/contact",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "New Marlborough Town Library",
+      "location": "Mill River, MA",
+      "sources": [
+        "https://www.newmarlboroughlibrary.org/",
+        "https://www.newmarlboroughlibrary.org/museum-passes",
+        "https://www.newmarlboroughlibrary.org/online-databases",
+        "https://www.newmarlboroughlibrary.org/policies",
+        "https://www.newmarlboroughlibrary.org/newspapers",
+        "https://www.newmarlboroughlibrary.org/contact"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
