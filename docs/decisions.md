@@ -4594,3 +4594,14 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - NJ0094 · The borough homepage supplied no local service statement. The [county membership page](https://www.camdencountylibrary.org/member-communities) specifically lists Oaklyn. Recorded county borrowing only.
 - NJ0095 · Pennsauken lists separate annual rates for full and online-only memberships. The museum program requires a full-service card.
 - NJ0096 · Runnemede disallows GPTBot. No content requested.
+- Shard 6 · MI9010 · White Pine explicitly lists Ashley District Library. The service page describes interlibrary loans and reading rewards independently of events. Excluded account setup instructions.
+- Shard 6 · MI9012 · The BiblioCommons list returned HTTP 403. Kept the local museum offer and the named Lakeland membership only.
+- Shard 6 · MI9019 · River Rouge circulation, computer and fee policies linked to PDFs. Used only the public HTML description and its named Download Destination membership.
+- Shard 6 · MI9020, MI9022, MI9024 and MI9026 · Local robots rules exclude collection. The permitted partner pages for Download Destination, Lakeland and Woodlands name the systems. These four records remain outside the local read count.
+- Shard 6 · MI9023 · The [IMLS-based directory](https://www.smartlibrarysearch.com/libraries/system/marenisco-township-library-mi) confirms Marenisco Township Library at 321 Fair Ave, phone 906-787-2501, matching the public directory’s variant “Marinesco” for the same town.
+- Shard 6 · MI9023 · The directory points to the township. Four public township pages provided no library service sentence. Recorded nothing_found and left the local review open.
+- Shard 6 · ND0002 · The Library of Things lending sentence covers the named inventory. Retained the title and reservation label as supporting evidence and counted identical listings once.
+- Shard 6 · ND0005 · The old Ashley municipal robots URL redirected to a homepage. Checked the new city domain’s robots file separately before reading its library page. Public admission without a card does not establish card eligibility.
+- Shard 6 · ND0012 · Carnegie Regional Library gives explicit card requirements, but its service list and genealogy inventory, including the Ancestry entry, are fragments. Kept the card facts only.
+- Shard 6 · ND0013 · The same page gives conflicting fine thresholds for suspending borrowing at exactly $5. Omitted the threshold from the summary and retained both passages.
+- Shard 6 · ND0014 · The services page explicitly offers its listed services to patrons. Paired that offer with each named entry and limited equipment access to programming as stated. Left the separate Word inventory unopened.
