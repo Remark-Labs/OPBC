@@ -1,5 +1,13 @@
 # Decisions
 
+## 2027-01-02 · Worker 5 · Identity review 12
+
+- MA0218’s contact page matches the Oak Bluffs survey address and ZIP. Observed its ten-minute crawl delay. MA0248 and MA0249 list the Rockland and Rockport library addresses on their own pages.
+
+- MA0200 lists the New Marlborough Town Library in Mill River. MA0206’s genealogy page supplies the full North Adams name and address. MA0258’s municipal page lists both town hall and the library. Used the library address at 142 Main Street.
+- Rechecked earlier names using the original survey and the full saved text. AR0015’s [library homepage](https://www.phillipscountylibrary.com/) says it houses the regional office. AR0040’s [state directory entry](https://library.arkansas.gov/facilities/blytheville-public-library-mississippi-county-hq/) identifies the Blytheville headquarters. Their local street, ZIP and phone numbers match the survey. Retained the existing scope of each claim.
+- ID0097’s [about page](https://salmonlibrary.org/about-us/) explains that Salmon Public Library operates under contract with Lemhi County Library District. IN0223’s New Albany Central address matches the survey. MA0079, MA0088 and MA0145 use shorter names at the survey street and ZIP. The MBLC directory also matches Dracut’s name, address and domain, although its phone differs from the survey. Phone numbers alone did not establish any identity.
+
 ## 2027-01-02 · Worker 5 · Identity review 11
 
 - MA0144 and MA0154 use the full library name on municipal borrowing and policy pages. MA0149’s contact page lists the association and Lee address together. MA0182’s contact page pairs the town and state in the title with the full public library name in the footer.

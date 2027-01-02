@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://floydlibrary.org/",
-    "https://floydlibrary.org/galena/",
-    "https://floydlibrary.org/library-card/",
-    "https://floydlibrary.org/lot/",
-    "https://floydlibrary.org/policies/",
-    "https://floydlibrary.org/reciprocal-borrowing/",
-    "https://floydlibrary.org/reference-resources/research-and-databases/",
-    "https://floydlibrary.org/resources-2/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://floydlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "The Floyd County Library",
+      "location": "New Albany, IN",
+      "sources": [
+        "https://floydlibrary.org/",
+        "https://floydlibrary.org/library-card/",
+        "https://floydlibrary.org/lot/",
+        "https://floydlibrary.org/galena/",
+        "https://floydlibrary.org/resources-2/",
+        "https://floydlibrary.org/policies/",
+        "https://floydlibrary.org/reference-resources/research-and-databases/",
+        "https://floydlibrary.org/reciprocal-borrowing/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

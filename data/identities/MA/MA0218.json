@@ -1,13 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://oakbluffslibrary.org/",
-    "https://oakbluffslibrary.org/eresources/",
-    "https://oakbluffslibrary.org/services/",
-    "https://oakbluffslibrary.org/services/library-cards/",
-    "https://oakbluffslibrary.org/services/library-of-things/",
-    "https://oakbluffslibrary.org/services/museum-passes-2/",
-    "https://oakbluffslibrary.org/teens/homework-help-research-for-students/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://oakbluffslibrary.org/about/contact/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Oak Bluffs Library",
+      "location": "Oak Bluffs, MA",
+      "sources": [
+        "https://oakbluffslibrary.org/",
+        "https://oakbluffslibrary.org/services/library-cards/",
+        "https://oakbluffslibrary.org/services/library-of-things/",
+        "https://oakbluffslibrary.org/eresources/",
+        "https://oakbluffslibrary.org/services/",
+        "https://oakbluffslibrary.org/teens/homework-help-research-for-students/",
+        "https://oakbluffslibrary.org/services/museum-passes-2/",
+        "https://oakbluffslibrary.org/about/contact/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
