@@ -1,8 +1,18 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.salinas.gov/City-Hall/Departments/Library-and-Community-Services",
-    "https://www.salinas.gov/City-Hall/Departments/Library-and-Community-Services/Library"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.salinas.gov/City-Hall/Departments/Library-and-Community-Services/Library",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Salinas Public Library",
+      "location": "Salinas, CA",
+      "sources": [
+        "https://www.salinas.gov/City-Hall/Departments/Library-and-Community-Services",
+        "https://www.salinas.gov/City-Hall/Departments/Library-and-Community-Services/Library"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

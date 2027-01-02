@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.prcity.com/1032/eBooks-Audiobooks",
-    "https://www.prcity.com/1037/Resources-for-Children-Caregivers-and-Ed",
-    "https://www.prcity.com/1040/Black-Gold-Library-System",
-    "https://www.prcity.com/1051/Parks-Pass-Program",
-    "https://www.prcity.com/228/Library-Services",
-    "https://www.prcity.com/233/Using-the-Library",
-    "https://www.prcity.com/234/Getting-a-Library-Card",
-    "https://www.prcity.com/248/eLibrary"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.prcity.com/234/Getting-a-Library-Card",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Paso Robles City Library",
+      "location": "Paso Robles, CA",
+      "sources": [
+        "https://www.prcity.com/228/Library-Services",
+        "https://www.prcity.com/234/Getting-a-Library-Card",
+        "https://www.prcity.com/1051/Parks-Pass-Program",
+        "https://www.prcity.com/233/Using-the-Library",
+        "https://www.prcity.com/248/eLibrary",
+        "https://www.prcity.com/1032/eBooks-Audiobooks",
+        "https://www.prcity.com/1040/Black-Gold-Library-System",
+        "https://www.prcity.com/1037/Resources-for-Children-Caregivers-and-Ed"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

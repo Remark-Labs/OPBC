@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.siskiyoucounty.gov/",
-    "https://www.siskiyoucounty.gov/192/Library",
-    "https://www.siskiyoucounty.gov/529/Get-A-New-Library-Card",
-    "https://www.siskiyoucounty.gov/533/Library-Account-Guides",
-    "https://www.siskiyoucounty.gov/sitemap"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.siskiyoucounty.gov/192/Library",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Siskiyou County Library",
+      "location": "Yreka, CA",
+      "sources": [
+        "https://www.siskiyoucounty.gov/",
+        "https://www.siskiyoucounty.gov/sitemap",
+        "https://www.siskiyoucounty.gov/192/Library",
+        "https://www.siskiyoucounty.gov/529/Get-A-New-Library-Card",
+        "https://www.siskiyoucounty.gov/533/Library-Account-Guides"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

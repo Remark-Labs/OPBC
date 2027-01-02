@@ -1,13 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.sdcl.org/",
-    "https://www.sdcl.org/card/",
-    "https://www.sdcl.org/elibrary/",
-    "https://www.sdcl.org/libraryhighschool/",
-    "https://www.sdcl.org/resources/languages/",
-    "https://www.sdcl.org/services/",
-    "https://www.sdcl.org/veterans-resources/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.sdcl.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "San Diego County Library",
+      "location": "San Diego, CA",
+      "sources": [
+        "https://www.sdcl.org/",
+        "https://www.sdcl.org/card/",
+        "https://www.sdcl.org/services/",
+        "https://www.sdcl.org/elibrary/",
+        "https://www.sdcl.org/libraryhighschool/",
+        "https://www.sdcl.org/veterans-resources/",
+        "https://www.sdcl.org/resources/languages/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

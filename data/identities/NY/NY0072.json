@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://cubalibrary.org/",
-    "https://cubalibrary.org/about-us/",
-    "https://cubalibrary.org/about-us/databases/",
-    "https://cubalibrary.org/about-us/library-cards/",
-    "https://cubalibrary.org/our-collection/digital-collections/",
-    "https://cubalibrary.org/our-collection/library-of-things/",
-    "https://cubalibrary.org/our-collection/seed-library/",
-    "https://cubalibrary.org/services/"
+  "proofs": [
+    {
+      "url": "https://cubalibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-local-1.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://cubalibrary.org/",
+        "https://cubalibrary.org/about-us/",
+        "https://cubalibrary.org/about-us/databases/",
+        "https://cubalibrary.org/about-us/library-cards/",
+        "https://cubalibrary.org/our-collection/digital-collections/",
+        "https://cubalibrary.org/our-collection/library-of-things/",
+        "https://cubalibrary.org/our-collection/seed-library/",
+        "https://cubalibrary.org/services/"
+      ],
+      "name": "Cuba Circulating Library",
+      "location": "Cuba, NY"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
