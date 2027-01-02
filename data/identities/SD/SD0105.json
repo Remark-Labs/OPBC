@@ -3,8 +3,8 @@
     {
       "role": "library",
       "url": "https://trippcounty.yoursdlibrary.org/",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-1.txt.gz",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd0105-2027-01-02.txt.gz",
       "name": "Tripp County Library Grossenburg Memorial",
       "location": "Winner, SD",
       "sources": [
@@ -12,10 +12,18 @@
         "https://trippcounty.yoursdlibrary.org/about-us/",
         "https://trippcounty.yoursdlibrary.org/library-information/"
       ]
+    },
+    {
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd-parks-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/sdstateparks/participating.aspx"
+      ],
+      "linked_to": "https://trippcounty.yoursdlibrary.org/"
     }
   ],
-  "unresolved": [
-    "https://library.sd.gov/sdstateparks/participating.aspx"
-  ],
+  "unresolved": [],
   "attempted": null
 }

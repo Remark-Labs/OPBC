@@ -3,8 +3,8 @@
     {
       "role": "library",
       "url": "https://sullyarealibrary.weebly.com/",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-1.txt.gz",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd0101-2027-01-02.txt.gz",
       "name": "Sully Area Library",
       "location": "Onida, SD",
       "sources": [
@@ -12,10 +12,18 @@
         "https://sullyarealibrary.weebly.com/resources.html",
         "https://sullyarealibrary.weebly.com/sully-area-library-policy.html"
       ]
+    },
+    {
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd-od-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://southdakota.overdrive.com/support/card"
+      ],
+      "linked_to": "https://sullyarealibrary.weebly.com/"
     }
   ],
-  "unresolved": [
-    "https://southdakota.overdrive.com/support/card"
-  ],
+  "unresolved": [],
   "attempted": null
 }

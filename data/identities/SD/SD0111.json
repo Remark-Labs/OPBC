@@ -3,17 +3,25 @@
     {
       "role": "library",
       "url": "https://deweycounty.yoursdlibrary.org/",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-1.txt.gz",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd0111-2027-01-02.txt.gz",
       "name": "Dewey County Library",
       "location": "Timber Lake, SD",
       "sources": [
         "https://deweycounty.yoursdlibrary.org/"
       ]
+    },
+    {
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd-parks-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/sdstateparks/participating.aspx"
+      ],
+      "linked_to": "https://deweycounty.yoursdlibrary.org/"
     }
   ],
-  "unresolved": [
-    "https://library.sd.gov/sdstateparks/participating.aspx"
-  ],
+  "unresolved": [],
   "attempted": null
 }

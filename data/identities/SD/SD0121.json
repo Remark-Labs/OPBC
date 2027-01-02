@@ -3,8 +3,8 @@
     {
       "role": "library",
       "url": "https://hotspringspubliclibrary.com/faq/",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-1.txt.gz",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd0121-2027-01-02.txt.gz",
       "name": "Hot Springs Public Library",
       "location": "Hot Springs, SD",
       "sources": [
@@ -13,10 +13,18 @@
         "https://hotspringspubliclibrary.com/library-policy/",
         "https://hotspringspubliclibrary.com/overdrive/"
       ]
+    },
+    {
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd-parks-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/sdstateparks/participating.aspx"
+      ],
+      "linked_to": "https://hotspringspubliclibrary.com/faq/"
     }
   ],
-  "unresolved": [
-    "https://library.sd.gov/sdstateparks/participating.aspx"
-  ],
+  "unresolved": [],
   "attempted": null
 }

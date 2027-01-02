@@ -2,20 +2,37 @@
   "proofs": [
     {
       "role": "library",
-      "url": "https://www.beresfordlibrary.com/resources-services",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-1.txt.gz",
+      "url": "https://www.beresfordlibrary.com/about",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd3-2027-01-02.txt.gz",
       "name": "Beresford Public Library",
       "location": "Beresford SD",
       "sources": [
         "https://www.beresfordlibrary.com/about",
         "https://www.beresfordlibrary.com/resources-services"
       ]
+    },
+    {
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd-od-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://southdakota.overdrive.com/support/card"
+      ],
+      "linked_to": "https://www.beresfordlibrary.com/about"
+    },
+    {
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd-parks-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/sdstateparks/participating.aspx"
+      ],
+      "linked_to": "https://www.beresfordlibrary.com/about"
     }
   ],
-  "unresolved": [
-    "https://southdakota.overdrive.com/support/card",
-    "https://library.sd.gov/sdstateparks/participating.aspx"
-  ],
+  "unresolved": [],
   "attempted": null
 }

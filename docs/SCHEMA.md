@@ -56,6 +56,38 @@ a familiar domain, an area code or a matching library name alone cannot do this.
   add its `id`, reason, evidence and counts `removed` and `recited`
   to [the correction log](../data/identity-corrections.json).
 
+### Name differences and shared programs
+
+Keep diacritics in the quoted name and location. The spelling comparison
+allows the survey to omit an accent. A different name requires a reviewed
+entry in [identity-aliases.json](../data/identity-aliases.json) keyed by
+FSCSKEY. Verify its official URL, exact public name, survey street address
+and ZIP against the original administrative entity file. Keep the name,
+street, city, state and ZIP on the same public page. Abbreviating Street
+as St. is allowed. Changing the street type or number is not. The roster
+builder checks each registered address and ZIP against the original survey.
+
+A member list can establish participation alongside a separate local proof.
+See [Centerville](../data/identities/SD/SD0006.json). Check the program and
+the jurisdiction before registering its exact page in
+[partners.json](../data/partners.json). For that page alone, use `linked_to`
+in place of `name` and `location`. Point it at an independently verified
+local proof in the same record. Keep the official program heading on its own
+line in the dated snapshot, plus the evidence below.
+
+- `name_city` requires the full member name followed by its city on the next
+  line of the member list. Do not join unrelated rows.
+- `name` requires the full name on its own line. It must be unique in the
+  state's roster. Use a list whose jurisdiction and membership are clear.
+- `program` is for a state library's explanation of a specific shared
+  program. It also requires the registered membership page for that program
+  to name the same local library. A program description cannot be its own
+  membership evidence.
+
+The source link establishes attribution only. Each card or perk claim
+still requires its own supporting sentence. A library describing another
+library's program or a vendor's general instructions cannot establish a perk.
+
 ## Example
 
 This fictional example shows the complete structure. It is not census data.

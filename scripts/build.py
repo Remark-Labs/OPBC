@@ -21,7 +21,11 @@ def build(archive):
         raise ValueError("IMLS archive changed. Review source and field mapping before updating.")
     with ZipFile(archive) as source:
         raw = source.read("CSV/PLS_FY24_AE_pud24i.csv")
-    rows = csv.DictReader(io.StringIO(raw.decode("cp1252"), newline=""))
+    rows = list(csv.DictReader(io.StringIO(raw.decode("cp1252"), newline="")))
+    by_id = {row["FSCSKEY"]: row for row in rows}
+    for key, alias in json.loads((ROOT / "data/identity-aliases.json").read_text()).items():
+        if alias["address"] != by_id[key]["ADDRESS"] or alias["zip"] != by_id[key]["ZIP"]:
+            raise ValueError(f"Identity alias address differs from the survey for {key}")
     libraries = [
         dict(id=r["FSCSKEY"], name=r["LIBNAME"], state=r["STABR"],
              city=r["CITY"], county=r["CNTY"], website=None,
