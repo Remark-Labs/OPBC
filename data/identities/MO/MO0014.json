@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://kclibrary.org/",
-    "https://kclibrary.org/digital",
-    "https://kclibrary.org/locations/ruiz/seed-library",
-    "https://kclibrary.org/services",
-    "https://kclibrary.org/services/borrowing",
-    "https://kclibrary.org/services/library-cards",
-    "https://kclibrary.org/services/technology",
-    "https://kclibrary.org/techtogo"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://kclibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Kansas City Public Library",
+      "location": "Kansas City, MO",
+      "sources": [
+        "https://kclibrary.org/services/library-cards",
+        "https://kclibrary.org/services/borrowing",
+        "https://kclibrary.org/services",
+        "https://kclibrary.org/digital",
+        "https://kclibrary.org/services/technology",
+        "https://kclibrary.org/techtogo",
+        "https://kclibrary.org/locations/ruiz/seed-library",
+        "https://kclibrary.org/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

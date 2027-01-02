@@ -4921,3 +4921,11 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - CT0005, CT0010, CT0022 and CT0107. Shared eGO source still needs library-specific proof. CT0005 has local geographic evidence held separately.
 - CT0030, CT0033, CT0038, CT0044, CT0094, CT0101, CT0109 and CT0128. No verified same-page match for the full name and location. Middle Haddam and Pomfret Center differ from the roster localities. No location inferred from unrelated addresses.
 - CT0073, CT0095 and CT0115. Eight pages already recorded, no exact match in saved source text. Kept pending.
+
+### Worker 3 · First identity review after PR #251
+
+- AS0001 and CO0006. The contact and location pages confirm the roster names in Pago Pago and Pagosa Springs. Added dated identity evidence while keeping earlier benefit sources intact.
+- CO0001 and CO0011. The official pages separately show the district name and location. Left unresolved because neither pair appeared together on a reviewed page.
+- CO0017. The municipal page identifies Cañon City Public Library. The roster spelling lacks the tilde. Kept unresolved under the exact name check.
+- CO0147. The district identifies Sunnyside Library as its Durango branch. Preserved that branch label with the location.
+- For previously reviewed pages at the eight-page limit, refreshed the date only after comparing every cited sentence and retained excerpt to the new text. Kept earlier dates for other sources. No change to perk claims.

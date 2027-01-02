@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://akron.colibraries.org/",
-    "https://akron.colibraries.org/about-your-library/applying-for-a-library-card/",
-    "https://akron.colibraries.org/about-your-library/library-policies/library-loan-policies/",
-    "https://akron.colibraries.org/about-your-library/library-services/",
-    "https://akron.colibraries.org/online-resources/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://akron.colibraries.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Akron Public Library",
+      "location": "Akron, CO",
+      "sources": [
+        "https://akron.colibraries.org/",
+        "https://akron.colibraries.org/about-your-library/applying-for-a-library-card/",
+        "https://akron.colibraries.org/about-your-library/library-services/",
+        "https://akron.colibraries.org/about-your-library/library-policies/library-loan-policies/",
+        "https://akron.colibraries.org/online-resources/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

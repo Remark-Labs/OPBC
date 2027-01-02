@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.louisvilleco.gov/library/",
-    "https://www.louisvilleco.gov/library/explore/databases-and-online-services/",
-    "https://www.louisvilleco.gov/library/explore/digital-library/",
-    "https://www.louisvilleco.gov/library/explore/services-a-z/",
-    "https://www.louisvilleco.gov/library/explore/special-collections-resources/",
-    "https://www.louisvilleco.gov/library/kids-teens-adults/adults/room-reservations/",
-    "https://www.louisvilleco.gov/library/my-library-account/borrowing-items-check-out-limits/",
-    "https://www.louisvilleco.gov/library/my-library-account/get-a-library-card/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.louisvilleco.gov/library/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Louisville Public Library",
+      "location": "Louisville, CO",
+      "sources": [
+        "https://www.louisvilleco.gov/library/",
+        "https://www.louisvilleco.gov/library/my-library-account/get-a-library-card/",
+        "https://www.louisvilleco.gov/library/my-library-account/borrowing-items-check-out-limits/",
+        "https://www.louisvilleco.gov/library/explore/special-collections-resources/",
+        "https://www.louisvilleco.gov/library/explore/digital-library/",
+        "https://www.louisvilleco.gov/library/explore/databases-and-online-services/",
+        "https://www.louisvilleco.gov/library/explore/services-a-z/",
+        "https://www.louisvilleco.gov/library/kids-teens-adults/adults/room-reservations/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

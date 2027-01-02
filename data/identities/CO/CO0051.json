@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.gcld.org/",
-    "https://www.gcld.org/get-or-renew-a-library-card",
-    "https://www.gcld.org/office-services",
-    "https://www.gcld.org/online-resources"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.gcld.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Grand County Library District",
+      "location": "Granby, CO",
+      "sources": [
+        "https://www.gcld.org/",
+        "https://www.gcld.org/get-or-renew-a-library-card",
+        "https://www.gcld.org/online-resources",
+        "https://www.gcld.org/office-services"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

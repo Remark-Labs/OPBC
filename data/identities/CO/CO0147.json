@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://swlplibrarydistrict.org/",
-    "https://swlplibrarydistrict.org/about-the-library-district/",
-    "https://swlplibrarydistrict.org/fort-lewis-mesa-library/",
-    "https://swlplibrarydistrict.org/information/",
-    "https://swlplibrarydistrict.org/newcard/",
-    "https://swlplibrarydistrict.org/resources/",
-    "https://swlplibrarydistrict.org/services/",
-    "https://swlplibrarydistrict.org/sunnyside-library/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://swlplibrarydistrict.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Southwest La Plata Library District",
+      "location": "Durango, CO",
+      "sources": [
+        "https://swlplibrarydistrict.org/information/",
+        "https://swlplibrarydistrict.org/newcard/",
+        "https://swlplibrarydistrict.org/services/",
+        "https://swlplibrarydistrict.org/resources/",
+        "https://swlplibrarydistrict.org/fort-lewis-mesa-library/",
+        "https://swlplibrarydistrict.org/sunnyside-library/",
+        "https://swlplibrarydistrict.org/about-the-library-district/",
+        "https://swlplibrarydistrict.org/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
