@@ -126,6 +126,21 @@ def partner_registry(root):
     for url, rule in partners.items():
         program = rule.get("match") == "program"
         required = {"role", "state", "heading", "match"}
+        if rule["match"] == "statewide":
+            required |= {"service", "type", "quote"}
+            require(rule["role"] == "state_library" and rule["state"] in STATE_NAMES,
+                    "expected state library program")
+            text(rule["service"], "state program service")
+            text(rule["quote"], "state program quote")
+            state = load(root / "perks" / "_state" / (rule["state"] + ".json"))
+            require("statewide" in words(rule["quote"]) and any(
+                p["url"] == url and p["name"] == rule["service"]
+                and p["type"] == rule["type"] and p["quote"] == rule["quote"]
+                for p in state["perks"]), "state program missing from state record")
+        if "city_prefix" in rule:
+            required.add("city_prefix")
+            require(rule["role"] == "vendor" and rule["match"] == "name"
+                    and rule["city_prefix"] is True, "invalid city prefix rule")
         if "county_suffix" in rule:
             required.add("county_suffix")
             require(rule["role"] == "vendor" and rule["match"] == "name"
@@ -141,7 +156,8 @@ def partner_registry(root):
         require(rule["role"] in {"state_library", "vendor", "parent"} and rule["state"] in STATE_NAMES,
                 "expected partner role and jurisdiction")
         text(rule["heading"], "specific partner page heading")
-        require(rule["match"] in {"name", "name_city", "program"}, "unknown partner match")
+        require(rule["match"] in {"name", "name_city", "joined_name_city", "program", "statewide"},
+                "unknown partner match")
         if program:
             member = partners.get(rule["membership_url"], {})
             require(rule["role"] == "state_library" and member.get("state") == rule["state"]
@@ -171,13 +187,25 @@ def check_link(proof, lib, lines, rules, anchors, names):
                       and target.startswith(prefix) and target[len(prefix):].isdecimal())
     require(anchors.get(target) == "library" or from_directory,
             "partner lacks a direct local identity or approved state directory entry")
+    if rule["match"] == "statewide":
+        require(rule["quote"] in lines, "statewide service quote missing")
+        return
     if rule["match"] == "program":
         # This page explains the program. The separately validated directory
         # entry establishes participation in that particular program.
         return
     if rule["match"] == "name":
         require(names.get(name_key(lib)) == 1, "ambiguous member name within this state")
+    if rule["match"] == "joined_name_city":
+        # A flattened two-column table can have no whitespace at the cell boundary.
+        row = (lib["name"] + lib["city"]).casefold()
+        require(any(line.casefold() == row for line in lines), "no exact library and town row")
+        return
     for i, line in enumerate(lines):
+        if rule.get("city_prefix"):
+            prefix = lib["city"] + " - "
+            if line.casefold().startswith(prefix.casefold()):
+                line = line[len(prefix):]
         if rule.get("county_suffix") and lib.get("county"):
             suffix = " (" + lib["county"] + " Co.)"
             if line.casefold().endswith(suffix.casefold()):
@@ -283,6 +311,26 @@ def digest(record):
                                      separators=(",", ":")).encode()).hexdigest()
 
 
+def check_statewide_use(record, proof, anchors, rule):
+    """The state's general statement needs separate local service evidence."""
+    url = proof["url"]
+    service = re.compile(r"(?<!\w)" + re.escape(rule["service"]) + r"(?!\w)", re.I)
+    require(not any(isinstance(c, dict) and c["url"] == url for c in record["card"].values()),
+            "statewide service cannot establish local card rules")
+    used = False
+    for perk in record["perks"]:
+        extra = perk.get("additional_sources", [])
+        if perk["url"] != url and not any(c["url"] == url for c in extra):
+            continue
+        require(perk["url"] == url and perk["type"] == rule["type"] and
+                perk["quote"] == rule["quote"] and
+                perk["date_read"] == proof["date_read"], "different state program citation")
+        require(any(c["url"] in anchors[proof["linked_to"]] and service.search(c["quote"])
+                    for c in extra), "statewide program lacks local service citation")
+        used = True
+    require(used, "unused state program proof")
+
+
 def check_identity(lib, record, identity, folder, legacy=None, rules=None, names=None, aliases=None,
                    *, withdrawn=(), permitted=()):
     fields(identity, {"proofs", "unresolved", "attempted"})
@@ -294,6 +342,9 @@ def check_identity(lib, record, identity, folder, legacy=None, rules=None, names
     member_links = {(p["url"], p["linked_to"]) for p in identity["proofs"] if "linked_to" in p}
     for proof in identity["proofs"]:
         urls = check_proof(proof, lib, record, folder, rules, anchors, names or {}, aliases or {})
+        if "linked_to" in proof and rules[proof["url"]]["match"] == "statewide":
+            local = {p["url"]: p["sources"] for p in identity["proofs"] if p["role"] == "library"}
+            check_statewide_use(record, proof, local, rules[proof["url"]])
         if "linked_to" in proof and rules[proof["url"]]["match"] == "program":
             required = (rules[proof["url"]]["membership_url"], proof["linked_to"])
             require(required in member_links, "no matching program membership proof")

@@ -102,46 +102,24 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "newspapers_and_magazines",
-      "name": "OverDrive",
-      "details": "Read CW MARS digital magazines.",
-      "limits": "unknown",
-      "restrictions": "CW MARS library card.",
-      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
-      "url": "https://cwmars.overdrive.com/support/card",
-      "date_read": "2027-01-01",
-      "additional_sources": [
-        {
-          "quote": "Support - CW MARS - OverDrive",
-          "url": "https://cwmars.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Magazines",
-          "url": "https://cwmars.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Yes! HPL is a CWMARS member library, which means that you can borrow our materials with a library card from another member library, return most materials borrowed from other member libraries in Hadley (and vice versa), and make requests for materials from other libraries for pick-up in Hadley. There are many other benefits of being a CWMARS member library!",
-          "url": "https://www.hadleypubliclibrary.org/faq",
-          "date_read": "2027-01-01"
-        }
-      ]
-    },
-    {
       "type": "ebooks_and_audiobooks",
-      "name": "OverDrive partner borrowing",
-      "details": "Borrow titles from seven partner collections.",
+      "name": "Libby statewide borrowing",
+      "details": "Borrow e-books and audiobooks from other participating Massachusetts library networks through Libby.",
       "limits": "unknown",
-      "restrictions": "CW MARS card.",
-      "quote": "You can use your CW MARS card to borrow titles from these partner libraries:\nBoston Public Library\nCLAMS\nMerrimack Valley Library Consortium\nMinuteman Library Network\nNOBLE: North of Boston Library Exchange\nOld Colony Library Network\nSAILS Library Network",
-      "url": "https://cwmars.overdrive.com/support/card",
-      "date_read": "2027-01-01",
+      "restrictions": "Use a valid local library card.",
+      "quote": "Borrow eBooks and audiobooks instantly using your local library card – and now with LEA (Library eBooks and Audiobooks), Massachusetts library users can borrow from a statewide collection of more than 1.6 million items, thanks to an innovative collaboration from eight participating library networks.",
+      "url": "https://libraries.state.ma.us/libby",
+      "date_read": "2027-01-02",
       "additional_sources": [
         {
-          "quote": "Yes! HPL is a CWMARS member library, which means that you can borrow our materials with a library card from another member library, return most materials borrowed from other member libraries in Hadley (and vice versa), and make requests for materials from other libraries for pick-up in Hadley. There are many other benefits of being a CWMARS member library!",
-          "url": "https://www.hadleypubliclibrary.org/faq",
-          "date_read": "2027-01-01"
+          "quote": "But – if you don’t see the title you’re looking for, you can use your library card to sign in to another Library Network and find it there.",
+          "url": "https://libraries.state.ma.us/libby",
+          "date_read": "2027-01-02"
+        },
+        {
+          "date_read": "2027-01-01",
+          "quote": "The best way to access eBooks and eAudio is by downloading the Libby app by Overdrive. Libby has many great features and is very easy to use! Learn more about Libby (and where to get it!) here. Don’t forget, you’ll need your library card and PIN to access Libby!",
+          "url": "https://www.hadleypubliclibrary.org/faq"
         }
       ]
     },
@@ -678,11 +656,6 @@
       "snapshot": "2027-01-01-ma-had.txt.gz"
     },
     {
-      "url": "https://cwmars.overdrive.com/support/card",
-      "date_read": "2027-01-01",
-      "snapshot": "2027-01-01-ma-cwmars.txt.gz"
-    },
-    {
       "url": "https://www.hadleypubliclibrary.org/museum-passes",
       "date_read": "2027-01-01",
       "snapshot": "2027-01-01-ma-hadm.txt.gz"
@@ -701,6 +674,16 @@
       "url": "https://www.hadleypubliclibrary.org/margaret-noble-freeman-local-history-room",
       "date_read": "2027-01-01",
       "snapshot": "2027-01-01-ma-hadl.txt.gz"
+    },
+    {
+      "url": "https://www.hadleypubliclibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-recheck-MA0117-2027-01-02.txt.gz"
+    },
+    {
+      "url": "https://libraries.state.ma.us/libby",
+      "date_read": "2027-01-02",
+      "snapshot": "id-malibby-2027-01-02.txt.gz"
     }
   ]
 }
