@@ -5913,6 +5913,33 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NY0270. West Hurley excludes GPTBot at the root.
 - NY0271. The local Mohonk and Discovery passes have separate rules from the county program. Kept the Memory Lab’s Mid-Hudson eligibility separate from MakerSpace costs. Omitted a digital listing next to an ambiguous Kingston-only label. The tech survey describes proposed classes only. No survey submitted.
 
+## 2027-01-02 · Worker 1 · Nineteenth collection batch
+
+- NY0272. Woodstock excludes OPBCResearch from the site. No content requested.
+- NY0274. The state directory’s Dolgeville path on www.midyorklib.org returned 404. The [MidYork directory](https://www.midyork.org/dolgeville-manheim-public-library) links to https://dolgevillelibrary.org/. The replacement site confirms the full name, street and Dolgeville, NY on its About Us page. Its FAQ says anyone can apply and the card is free. Omitted subject labels without a service statement.
+- NY0275 and NY0276. The root exclusions for OPBCResearch apply to both Frankfort and Herkimer.
+- NY0277. The Ilion robots URL redirected to an HTML home page. No usable rules or evidence. Deferred without further requests.
+- NY0278. Jordanville excludes OPBCResearch at the root.
+- NY0279. The one-week park pass loan applies to the Empire Pass. Museum loan periods and Chittenango admission prices remain unknown. The FAQ names Chromebooks but the loan table says laptop, so the Chromebook loan period is unconfirmed.
+- NY0280. The local site offers hours, cover images and catalog links. Neither local page describes a cardholder benefit. The [MidYork directory](https://www.midyork.org/middleville-free-library) confirms the site but its navigation establishes no entitlement.
+- NY0281. The Weller Library About Us page confirms the survey address. The separate Columbia Street address is the village clerk’s office for board applications. The residency condition concerns board service only.
+- NY0282 and NY0283. Newport and Old Forge exclude OPBCResearch at the root.
+- NY0284. The MidYork listing uses a shorter name. The local site confirms the roster name in full. Preserved the published 24/7 curbside statement separately from building hours. The tutoring description does not name a vendor.
+- NY0285 pending. Kirby Free Library omits “of Salisbury” from the roster name and gives P.O. Box 322 instead of the survey street, 105 State Route 29A. Home, History and Photos cannot support an alias.
+- NY0286. Kept only library content. Unrelated gambling text appended to the pages was ignored. A printable application does not confirm online signup. The library posts a copying rate on site but specifies four free homework copies.
+- NY0287 through NY0289. Each site separately excludes OPBCResearch from the root.
+- NY0290. The policy list links to external documents. No documents opened. The local online resources page describes Libby and Comics Plus, but no card fees or residency terms.
+- NY0291. Earlville disallows OPBCResearch at the root.
+- NY0292. Preserved both the one-pass household limit and Stone Quarry Hill’s four-pass statement. Omitted Consumer Reports and Mometrix because the intervening 2027 discontinuation label could apply to either. No forms, downloads or sign-ins used.
+- NY0293. The MidYork directory identifies the current Morrisville site at the survey street. Its e-resources page explicitly offers the listed resources with a card number and PIN. Paired the access sentence with each local heading. Kept charged fax, copy and printing services separate from free membership.
+- NY0294. The local page explicitly distinguishes take-home items from on-site games and craft tools. Kept the latter separate. No admission amount inferred from inclusion in the pass list.
+- NY0295. Oneida disallows OPBCResearch at the root.
+- NY0296 pending. The robots request redirected to https://www.barneveldlibrary.org and returned HTML. No further requests made.
+- NY0297. The Erwin card page confirms application requirements by age without a residence rule. The local history books do not circulate. Excluded the equipment price list where no service sentence was available.
+- NY0298. Both the MidYork profile and Bridgewater’s own page say 408 State Route 8. The survey says 408 Pritchard Avenue. Exact name and city/state match, with no alias needed. The only local page has hours and a catalog link, without a service statement.
+- NY0299. Camden Public Library matches the Camden Library Association survey street 57 Second Street and ZIP 13316 on the local page linked by MidYork. Saved its public name as an alias. The FAQ explicitly says no fax.
+- NY0300. The pass overview names Ft. Rickey but provides no loan duration or specific admission terms for it. The other six pass descriptions state one week. Onondaga terms vary by location.
+
 ### Worker 3 · Third identity review, after PR #264
 
 - CO0017. The municipal page names Cañon City Public Library and gives its location as Canon City, CO. Kept each spelling as published.
