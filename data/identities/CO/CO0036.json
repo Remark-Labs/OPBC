@@ -1,12 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.doloreslibrary.org/",
-    "https://www.doloreslibrary.org/community-room",
-    "https://www.doloreslibrary.org/eresources",
-    "https://www.doloreslibrary.org/faqs-baa0974",
-    "https://www.doloreslibrary.org/interlibrary-loan",
-    "https://www.doloreslibrary.org/services"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.doloreslibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Dolores Public Library",
+      "location": "Dolores CO",
+      "sources": [
+        "https://www.doloreslibrary.org/services",
+        "https://www.doloreslibrary.org/faqs-baa0974",
+        "https://www.doloreslibrary.org/eresources",
+        "https://www.doloreslibrary.org/interlibrary-loan",
+        "https://www.doloreslibrary.org/community-room",
+        "https://www.doloreslibrary.org/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

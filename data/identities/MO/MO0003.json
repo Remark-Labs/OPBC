@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://lcozarks.org/",
-    "https://lcozarks.org/book-librarian/",
-    "https://lcozarks.org/digital-services/",
-    "https://lcozarks.org/ebooks-more/",
-    "https://lcozarks.org/kids/",
-    "https://lcozarks.org/library-card/",
-    "https://lcozarks.org/rooms/",
-    "https://lcozarks.org/services/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://lcozarks.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Library Center of the Ozarks",
+      "location": "Branson, MO",
+      "sources": [
+        "https://lcozarks.org/library-card/",
+        "https://lcozarks.org/services/",
+        "https://lcozarks.org/digital-services/",
+        "https://lcozarks.org/ebooks-more/",
+        "https://lcozarks.org/book-librarian/",
+        "https://lcozarks.org/rooms/",
+        "https://lcozarks.org/kids/",
+        "https://lcozarks.org/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
