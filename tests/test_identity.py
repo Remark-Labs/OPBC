@@ -218,6 +218,30 @@ class IdentityTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "approved state directory"):
             self.linked()
 
+    def test_only_exact_logged_withdrawal_can_reopen_a_verified_record(self):
+        url = "https://vendor.example/members"
+        self.add_link(url, "name", "Illinois Consortium\nSpringfield Public Library")
+        self.assertTrue(self.linked())
+        pending = [self.url, url]
+        self.meta.update(proofs=[], unresolved=pending)
+        key = self.lib["id"]
+        permit = digest([key, digest(self.record), [self.url], sorted(pending)])
+
+        def reopen(withdrawn, permitted=(permit,)):
+            return check_identity(self.lib, self.record, self.meta, self.folder,
+                                  withdrawn=withdrawn, permitted=permitted)
+
+        logged = {(key, self.url)}
+        self.assertFalse(reopen(logged))
+        for wrong in (set(), {("IL0002", self.url)}, {(key, url)}):
+            with self.assertRaisesRegex(ValueError, "unverified"):
+                reopen(wrong)
+        with self.assertRaisesRegex(ValueError, "unverified"):
+            reopen(logged, ())
+        self.record["perks"][0]["name"] = "Other pass"
+        with self.assertRaisesRegex(ValueError, "unverified"):
+            reopen(logged)
+
     def test_corrections_separate_location_and_library_errors(self):
         from scripts.validate import check_corrections
         change = dict(id=self.lib["id"], kind="location_evidence", source=self.url,

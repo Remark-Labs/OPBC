@@ -74,6 +74,23 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Allow withdrawal of incorrect location evidence
+
+The first audit manifest omitted records considered verified at that time.
+A contributor who later identified a bad location could not withdraw it
+without finding a replacement immediately. Freeze the 1,582 additional
+verified records at a780fbe0 (PR #302) that lack a matching original
+manifest digest. Keep the first manifest unchanged.
+
+For each system and each nonempty subset of direct proof URLs, store the
+SHA-256 digest of the JSON array containing the ID, the whole record digest,
+the sorted subset and the sorted source URLs it covered, including linked
+partner proofs. Use the canonical encoding in scripts/identity.py. The
+1,708 digests allow only logged withdrawals and never count as verification.
+Tested the withdrawal in memory on IN0215, MA0128 and MA0136. Their worker
+will log findings with the actual changes. This validator update changes
+zero library assignments, removes zero perks and re-cites zero perks.
+
 ## 2027-01-02 · Traverse des Sioux county labels and LeRoy
 
 Checked 15 county-labelled member rows against the roster. All 15 county
