@@ -4852,6 +4852,13 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, source review CA0043–CA0093
+
+- Verified 13 systems. Used the library’s own Huntington Beach digital guide for CA0046 and the main Lakeport branch for CA0054. CA0079 lists Madelyn Helling in Nevada City. CA0081 names Oakland Public Library on the Oakland Tool Lending Library page with its Telegraph Avenue address.
+- CA0057. Verified the library host using its Twelve Bridges address. The separate city homepage still lacks the required location in its archived text. Kept the system unresolved.
+- CA0043. The city calls the institution Glendora Public Library. CA0093 uses Palo Verde Valley District Library. The survey word order appears in a sentence about an association formed in 1959. Verified both local names against the original survey street addresses and ZIP codes, using the Glendora library page and the Blythe contact page.
+- CA0062, CA0065, CA0066, CA0067, CA0069, CA0071, CA0077, CA0084, CA0086, CA0088 and CA0091. Available text within eight pages did not establish the full name and location for every host. Retained the unresolved URLs.
+
 ## Worker 2, 2027-01-02, source review CA0008–CA0041
 
 - Verified 16 of 25 flagged systems. CA0013 has a Brawley catalog address and remains vendor-only. CA0039 identifies the Eureka main branch of the county system. Used the street address under Fullerton Public Library for CA0041.

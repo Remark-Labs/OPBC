@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://kerncountylibrary.org/",
-    "https://kerncountylibrary.org/an-easier-way-to-access-your-library/",
-    "https://kerncountylibrary.org/california-state-parks-pass/",
-    "https://kerncountylibrary.org/elibrary/",
-    "https://kerncountylibrary.org/get-a-library-card/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://kerncountylibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Kern County Library",
+      "location": "Bakersfield, CA",
+      "sources": [
+        "https://kerncountylibrary.org/",
+        "https://kerncountylibrary.org/get-a-library-card/",
+        "https://kerncountylibrary.org/california-state-parks-pass/",
+        "https://kerncountylibrary.org/elibrary/",
+        "https://kerncountylibrary.org/an-easier-way-to-access-your-library/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

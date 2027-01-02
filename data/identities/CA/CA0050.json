@@ -1,9 +1,19 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.inyocounty.us/services/library",
-    "https://www.inyocounty.us/services/library/library-branches",
-    "https://www.inyocounty.us/services/library/library-catalog"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.inyocounty.us/services/library",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Inyo County Free Library",
+      "location": "Independence, California",
+      "sources": [
+        "https://www.inyocounty.us/services/library",
+        "https://www.inyocounty.us/services/library/library-catalog",
+        "https://www.inyocounty.us/services/library/library-branches"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
