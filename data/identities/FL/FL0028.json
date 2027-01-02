@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.cityofflaglerbeach.com/125/Library",
-    "https://www.cityofflaglerbeach.com/147/Card-Catalog",
-    "https://www.cityofflaglerbeach.com/317/Florida-Electronic-Library",
-    "https://www.cityofflaglerbeach.com/320/Library-Rules-and-Regulations"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.cityofflaglerbeach.com/125/Library",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Flagler Beach Library",
+      "location": "Flagler Beach, FL",
+      "sources": [
+        "https://www.cityofflaglerbeach.com/125/Library",
+        "https://www.cityofflaglerbeach.com/320/Library-Rules-and-Regulations",
+        "https://www.cityofflaglerbeach.com/317/Florida-Electronic-Library",
+        "https://www.cityofflaglerbeach.com/147/Card-Catalog"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
