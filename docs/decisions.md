@@ -4968,6 +4968,12 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - AL0076 · The [library resource list](https://www.alcpl.org/online-resources/) includes a description of the City of Athens. A city description and a separate reference to a historical figure from Athens do not establish the library address.
 - AL0099 · The cooperative directory identifies Hueytown and links to its site. The eight pages in the record do not include this directory. Kept the supporting text locally for review.
 
+### Shard 4 · Regional library address differences · 2027-01-02
+
+- AL0066 · [Hamilton](https://northwestregional.net/clyde-nix-public-library/) lists 350 Bexar Ave without the survey’s West.
+- AL0072 · [Vernon](https://northwestregional.net/mary-wallace-cobb-memorial-library/) lists 44425 Hwy 17. The survey gives 110 First Avenue West.
+- AL0073 · [Red Bay](https://northwestregional.net/weatherford-public-library/) lists 307 4th Ave SE. The survey gives South. No aliases added for these three cases.
+
 ## 2027-01-02 · Worker 1 · Connecticut identity audit
 
 - CT0007. The [robots check](https://berlinpeck.org/robots.txt) explicitly excluded GPTBot from all six previously saved URLs. No new content request. Replaced 17 perks with blocked_by_robots, removed four snapshots and cleared the card fields. This is an access correction, not a wrong-library attribution.
@@ -4998,8 +5004,8 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - MS0012. Used the Greenwood library address in the FAQ. The parade notice on the homepage was insufficient evidence for the library location.
 - MS0017. The roster name ends in “FORREST C” while the library uses “Forrest County”. Left unresolved instead of truncating the published name.
 
-### Shard 4 · Regional library address differences · 2027-01-02
+### Worker 3 · Third identity review, after PR #264
 
-- AL0066 · [Hamilton](https://northwestregional.net/clyde-nix-public-library/) lists 350 Bexar Ave without the survey’s West.
-- AL0072 · [Vernon](https://northwestregional.net/mary-wallace-cobb-memorial-library/) lists 44425 Hwy 17. The survey gives 110 First Avenue West.
-- AL0073 · [Red Bay](https://northwestregional.net/weatherford-public-library/) lists 307 4th Ave SE. The survey gives South. No aliases added for these three cases.
+- CO0017. The municipal page names Cañon City Public Library and gives its location as Canon City, CO. Kept each spelling as published.
+- CO0011 and MS0017. The original survey street and ZIP match the local contact details for Berthoud Library and The Library of Hattiesburg Petal & Forrest County. Registered the exact public names and URLs, resolving the earlier discrepancies.
+- CO0050 and CO0078. Kept the highway abbreviation and numbered street discrepancy pending. CO0087 includes an intervening postal box in the street address. Left that proof unresolved as well.

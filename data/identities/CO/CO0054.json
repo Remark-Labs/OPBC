@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://haydenpubliclibrary.org/",
-    "https://haydenpubliclibrary.org/book-club/",
-    "https://haydenpubliclibrary.org/childrens-programs/",
-    "https://haydenpubliclibrary.org/services/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://haydenpubliclibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Hayden Public Library",
+      "location": "Hayden, Colorado",
+      "sources": [
+        "https://haydenpubliclibrary.org/",
+        "https://haydenpubliclibrary.org/services/",
+        "https://haydenpubliclibrary.org/book-club/",
+        "https://haydenpubliclibrary.org/childrens-programs/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.lakecitypubliclibrary.com/",
-    "https://www.lakecitypubliclibrary.com/about",
-    "https://www.lakecitypubliclibrary.com/public-access-database",
-    "https://www.lakecitypubliclibrary.com/we-now-have-hoopla-digital"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.lakecitypubliclibrary.com/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Lake City Public Library",
+      "location": "Lake City CO",
+      "sources": [
+        "https://www.lakecitypubliclibrary.com/about",
+        "https://www.lakecitypubliclibrary.com/public-access-database",
+        "https://www.lakecitypubliclibrary.com/we-now-have-hoopla-digital",
+        "https://www.lakecitypubliclibrary.com/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

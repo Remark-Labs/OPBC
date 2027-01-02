@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://armstronglibrary.com/",
-    "https://armstronglibrary.com/adults",
-    "https://armstronglibrary.com/children",
-    "https://armstronglibrary.com/history",
-    "https://armstronglibrary.com/teen-zone"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://armstronglibrary.com/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Judge George W Armstrong Library",
+      "location": "Natchez, Mississippi",
+      "sources": [
+        "https://armstronglibrary.com/adults",
+        "https://armstronglibrary.com/teen-zone",
+        "https://armstronglibrary.com/children",
+        "https://armstronglibrary.com/history",
+        "https://armstronglibrary.com/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,10 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://thewashingtoncountylibrary.com/",
-    "https://thewashingtoncountylibrary.com/about/",
-    "https://thewashingtoncountylibrary.com/for-adults/",
-    "https://thewashingtoncountylibrary.com/for-kids/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://thewashingtoncountylibrary.com/contact/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Washington County Library",
+      "location": "Potosi, MO",
+      "sources": [
+        "https://thewashingtoncountylibrary.com/",
+        "https://thewashingtoncountylibrary.com/for-adults/",
+        "https://thewashingtoncountylibrary.com/for-kids/",
+        "https://thewashingtoncountylibrary.com/about/",
+        "https://thewashingtoncountylibrary.com/contact/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

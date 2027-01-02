@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.broomfield.org/281/Adult-Library-Services",
-    "https://www.broomfield.org/4234/Adult-Reader-Resources",
-    "https://www.broomfield.org/4488/Library-Card-Registration",
-    "https://www.broomfield.org/library"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.broomfield.org/library",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Broomfield Library",
+      "location": "Broomfield CO",
+      "sources": [
+        "https://www.broomfield.org/4488/Library-Card-Registration",
+        "https://www.broomfield.org/281/Adult-Library-Services",
+        "https://www.broomfield.org/4234/Adult-Reader-Resources",
+        "https://www.broomfield.org/library"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

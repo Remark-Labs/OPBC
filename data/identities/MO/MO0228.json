@@ -1,11 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.advancecommunitylibrary.com/",
-    "https://www.advancecommunitylibrary.com/aboutus.aspx",
-    "https://www.advancecommunitylibrary.com/policies.aspx",
-    "https://www.advancecommunitylibrary.com/resources.aspx",
-    "https://www.advancecommunitylibrary.com/services.aspx"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.advancecommunitylibrary.com/contact.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Advance Community Library",
+      "location": "Advance, MO",
+      "sources": [
+        "https://www.advancecommunitylibrary.com/",
+        "https://www.advancecommunitylibrary.com/services.aspx",
+        "https://www.advancecommunitylibrary.com/policies.aspx",
+        "https://www.advancecommunitylibrary.com/resources.aspx",
+        "https://www.advancecommunitylibrary.com/aboutus.aspx",
+        "https://www.advancecommunitylibrary.com/contact.aspx"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.noxubee.lib.ms.us/",
-    "https://www.noxubee.lib.ms.us/bicycles/",
-    "https://www.noxubee.lib.ms.us/ebooks-audiobooks/",
-    "https://www.noxubee.lib.ms.us/faxing/",
-    "https://www.noxubee.lib.ms.us/interlibrary-loan/",
-    "https://www.noxubee.lib.ms.us/library-resources/",
-    "https://www.noxubee.lib.ms.us/printing-and-wireless-printing/",
-    "https://www.noxubee.lib.ms.us/scanning/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.noxubee.lib.ms.us/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Noxubee County Library",
+      "location": "Macon, Mississippi",
+      "sources": [
+        "https://www.noxubee.lib.ms.us/",
+        "https://www.noxubee.lib.ms.us/library-resources/",
+        "https://www.noxubee.lib.ms.us/bicycles/",
+        "https://www.noxubee.lib.ms.us/ebooks-audiobooks/",
+        "https://www.noxubee.lib.ms.us/interlibrary-loan/",
+        "https://www.noxubee.lib.ms.us/printing-and-wireless-printing/",
+        "https://www.noxubee.lib.ms.us/faxing/",
+        "https://www.noxubee.lib.ms.us/scanning/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
