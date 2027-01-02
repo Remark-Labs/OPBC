@@ -4939,3 +4939,10 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - CO0017. The municipal page identifies Cañon City Public Library. The roster spelling lacks the tilde. Kept unresolved under the exact name check.
 - CO0147. The district identifies Sunnyside Library as its Durango branch. Preserved that branch label with the location.
 - For previously reviewed pages at the eight-page limit, refreshed the date only after comparing every cited sentence and retained excerpt to the new text. Kept earlier dates for other sources. No change to perk claims.
+
+## 2027-01-02 · Worker 1 · Second identity audit
+
+- CT0134, CT0149 and CT0187. The Ridgefield library guides, Sprague’s own Google Sites pages and North Woodstock’s municipal library page identify the corresponding library and location. The proofs cover only the reviewed library pages.
+- CT0171. The West Hartford location on the museum pass page describes an attraction. It cannot establish the library address.
+- CT0188–CT0190. The municipal listings use shorter names for Bracken and West Woodstock. May Memorial’s address says East Woodstock without a state on that line. The town’s own Woodstock, CT footer does not establish the roster locality of East Woodstock, CT.
+- DE0005. The Delaware government homepage is an unrelated landing page in the read history. No perk cites it. Retained the history and flagged URL. DE0015’s statewide pages do not identify New Castle, so its separate local proof remains insufficient for those pages.
