@@ -1,10 +1,38 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://brownsdale.lib.mn.us/",
-    "https://brownsdale.lib.mn.us/about/",
-    "https://selco.overdrive.com/support/card",
-    "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://brownsdale.lib.mn.us/about/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-regional-2027-01-01.txt.gz",
+      "name": "Brownsdale Grace Gillette Public Library",
+      "location": "Brownsdale, MN",
+      "sources": [
+        "https://brownsdale.lib.mn.us/",
+        "https://brownsdale.lib.mn.us/about/"
+      ]
+    },
+    {
+      "url": "https://selco.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn-selco-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://selco.overdrive.com/support/card"
+      ],
+      "linked_to": "https://brownsdale.lib.mn.us/about/"
+    },
+    {
+      "url": "https://sels.selco.info/public-library-resources/overdrive",
+      "date_read": "2027-01-02",
+      "snapshot": "selco-collection-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://sels.selco.info/public-library-resources/overdrive"
+      ],
+      "linked_to": "https://selco.overdrive.com/support/card"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

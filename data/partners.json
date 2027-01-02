@@ -107,14 +107,50 @@
     "state": "MN",
     "role": "vendor",
     "heading": "Support - Southeastern Libraries Cooperating - OverDrive",
-    "match": "name"
+    "match": "name",
+    "member_labels": {
+      "MN0075": {
+        "name": "Faribault-Buckham Memorial",
+        "local_url": "https://www.faribaultmn.gov/248/Library"
+      },
+      "MN0080": {
+        "name": "LaCrescent Public Library",
+        "local_url": "https://lacrescent.lib.mn.us/"
+      },
+      "MN0085": {
+        "name": "Owatonna Public Library/Owatonna Blooming Prairie Public Library",
+        "local_url": "https://www.owatonna.gov/190/Public-Library"
+      },
+      "MN0086": {
+        "name": "Pine Island Public Library",
+        "local_url": "https://pineisland.lib.mn.us/"
+      }
+    }
   },
   "https://tds.overdrive.com/support/card": {
     "state": "MN",
     "role": "vendor",
     "heading": "Support - Traverse des Sioux Library Cooperative - OverDrive",
     "match": "name",
-    "county_suffix": true
+    "county_suffix": true,
+    "member_labels": {
+      "MN0102": {
+        "name": "Dyckman Library (Brown Co.)",
+        "local_url": "https://www.sleepyeyemn.gov/dyckman-library.html"
+      },
+      "MN0107": {
+        "name": "Waseca-LeSueur Regional Library",
+        "local_url": "https://wasecalesueurlibraries.com/locations/"
+      },
+      "MN9010": {
+        "name": "Muir Library Winnebago (Faribault Co.)",
+        "local_url": "https://winnebago.tdslib.org/about-us"
+      },
+      "MN0099": {
+        "name": "Comfrey Public Library (Brown Co.)",
+        "local_url": "https://comfreymn.com/library"
+      }
+    }
   },
   "https://plumcreeklibrary.overdrive.com/support/card": {
     "state": "MN",
@@ -495,6 +531,31 @@
     ],
     "membership_urls": [
       "https://slc.overdrive.com/support/card"
+    ]
+  },
+  "https://publiclibraries.com/state/minnesota/": {
+    "state": "MN",
+    "role": "directory",
+    "heading": "Minnesota Public Libraries",
+    "match": "office_row",
+    "vendor_urls": [
+      "https://selco.overdrive.com/support/card",
+      "https://tds.overdrive.com/support/card"
+    ]
+  },
+  "https://sels.selco.info/public-library-resources/overdrive": {
+    "state": "MN",
+    "role": "vendor",
+    "match": "collection",
+    "heading": "SELS - Overdrive",
+    "service": "SELCO OverDrive Digital Collection",
+    "quote": "Established in 2012, the SELCO OverDrive Digital Collection is a regional collection of ebooks, audiobooks and digital magazines.",
+    "types": [
+      "ebooks_and_audiobooks",
+      "newspapers_and_magazines"
+    ],
+    "membership_urls": [
+      "https://selco.overdrive.com/support/card"
     ]
   }
 }

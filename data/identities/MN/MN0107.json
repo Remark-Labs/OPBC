@@ -1,14 +1,33 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://tds.overdrive.com/support/card",
-    "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/",
-    "https://wasecalesueurlibraries.com/",
-    "https://wasecalesueurlibraries.com/about/",
-    "https://wasecalesueurlibraries.com/bookclubbags/",
-    "https://wasecalesueurlibraries.com/books-movies-more-2/",
-    "https://wasecalesueurlibraries.com/locations/reservations/",
-    "https://wasecalesueurlibraries.com/research/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://wasecalesueurlibraries.com/locations/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-regional-2027-01-02.txt.gz",
+      "name": "Waseca-Le Sueur Regional Library",
+      "location": "Waseca, MN",
+      "sources": [
+        "https://wasecalesueurlibraries.com/",
+        "https://wasecalesueurlibraries.com/about/",
+        "https://wasecalesueurlibraries.com/bookclubbags/",
+        "https://wasecalesueurlibraries.com/books-movies-more-2/",
+        "https://wasecalesueurlibraries.com/locations/",
+        "https://wasecalesueurlibraries.com/locations/reservations/",
+        "https://wasecalesueurlibraries.com/research/"
+      ]
+    },
+    {
+      "url": "https://tds.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn-tds-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://tds.overdrive.com/support/card"
+      ],
+      "linked_to": "https://wasecalesueurlibraries.com/locations/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,14 +1,42 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://selco.overdrive.com/support/card",
-    "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/",
-    "https://www.faribaultmn.gov/248/Library",
-    "https://www.faribaultmn.gov/261/Databases-Websites",
-    "https://www.faribaultmn.gov/274/Getting-Started",
-    "https://www.faribaultmn.gov/283/Borrowing-Information",
-    "https://www.faribaultmn.gov/286/Computers-Wireless-Other-Equipment",
-    "https://www.faribaultmn.gov/513/3D-Printing"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.faribaultmn.gov/248/Library",
+      "date_read": "2027-01-01",
+      "snapshot": "id-regional-2027-01-01.txt.gz",
+      "name": "Buckham Memorial Library",
+      "location": "Faribault, MN",
+      "sources": [
+        "https://www.faribaultmn.gov/248/Library",
+        "https://www.faribaultmn.gov/261/Databases-Websites",
+        "https://www.faribaultmn.gov/274/Getting-Started",
+        "https://www.faribaultmn.gov/283/Borrowing-Information",
+        "https://www.faribaultmn.gov/286/Computers-Wireless-Other-Equipment",
+        "https://www.faribaultmn.gov/513/3D-Printing"
+      ]
+    },
+    {
+      "url": "https://selco.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn-selco-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://selco.overdrive.com/support/card"
+      ],
+      "linked_to": "https://www.faribaultmn.gov/248/Library"
+    },
+    {
+      "url": "https://sels.selco.info/public-library-resources/overdrive",
+      "date_read": "2027-01-02",
+      "snapshot": "selco-collection-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://sels.selco.info/public-library-resources/overdrive"
+      ],
+      "linked_to": "https://selco.overdrive.com/support/card"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

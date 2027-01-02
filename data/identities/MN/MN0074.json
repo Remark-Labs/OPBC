@@ -21,10 +21,20 @@
       "date_read": "2027-01-02",
       "snapshot": "id-mn-selco-2027-01-02.txt.gz",
       "role": "vendor",
-      "linked_to": "https://dodgecenter.lib.mn.us/",
       "sources": [
         "https://selco.overdrive.com/support/card"
-      ]
+      ],
+      "linked_to": "https://dodgecenter.lib.mn.us/"
+    },
+    {
+      "url": "https://sels.selco.info/public-library-resources/overdrive",
+      "date_read": "2027-01-02",
+      "snapshot": "selco-collection-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://sels.selco.info/public-library-resources/overdrive"
+      ],
+      "linked_to": "https://selco.overdrive.com/support/card"
     }
   ],
   "unresolved": [],
