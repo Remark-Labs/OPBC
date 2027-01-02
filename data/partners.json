@@ -645,5 +645,76 @@
     "membership_urls": [
       "https://nh.overdrive.com/support/card"
     ]
+  },
+  "https://stls.overdrive.com/support/card": {
+    "state": "NY",
+    "role": "vendor",
+    "match": "name",
+    "heading": "Support - Southern Tier Library System - OverDrive"
+  },
+  "https://publiclibraries.com/state/new-york/": {
+    "state": "NY",
+    "role": "directory",
+    "match": "office_row",
+    "heading": "New York Public Libraries",
+    "vendor_urls": [
+      "https://stls.overdrive.com/support/card"
+    ]
+  },
+  "https://stls.libguides.com/digitalresources": {
+    "state": "NY",
+    "role": "parent",
+    "match": "program",
+    "heading": "Home - Digital Resources - LibGuides at Southern Tier Library System Skip to Main Content",
+    "membership_url": "https://stls.overdrive.com/support/card"
+  },
+  "https://stls.libguides.com/digitalresources/DigitalLibraryCard": {
+    "state": "NY",
+    "role": "parent",
+    "match": "program",
+    "heading": "Digital Library Card - Digital Resources - LibGuides at Southern Tier Library System Skip to Main Content",
+    "membership_url": "https://stls.overdrive.com/support/card"
+  },
+  "https://stls.libguides.com/digitalresources/kanopy": {
+    "state": "NY",
+    "role": "parent",
+    "match": "program",
+    "heading": "Kanopy - Digital Resources - LibGuides at Southern Tier Library System Skip to Main Content",
+    "membership_url": "https://stls.overdrive.com/support/card"
+  },
+  "https://stls.libguides.com/digitalresources/Libby": {
+    "state": "NY",
+    "role": "parent",
+    "match": "program",
+    "heading": "Libby App - Digital Resources - LibGuides at Southern Tier Library System Skip to Main Content",
+    "membership_url": "https://stls.overdrive.com/support/card"
+  },
+  "https://stls.libguides.com/digitalresources/mangolanguages": {
+    "state": "NY",
+    "role": "parent",
+    "match": "program",
+    "heading": "Mango Languages + ASL Inside - Digital Resources - LibGuides at Southern Tier Library System Skip to Main Content",
+    "membership_url": "https://stls.overdrive.com/support/card"
+  },
+  "https://stls.libguides.com/digitalresources/petersons": {
+    "state": "NY",
+    "role": "parent",
+    "match": "program",
+    "heading": "Peterson's Test and Career Prep - Digital Resources - LibGuides at Southern Tier Library System Skip to Main Content",
+    "membership_url": "https://stls.overdrive.com/support/card"
+  },
+  "https://stls.libguides.com/c.php?g=1443924&p=10759265": {
+    "state": "NY",
+    "role": "parent",
+    "match": "program",
+    "heading": "Peterson's Test and Career Prep - Digital Resources - LibGuides at Southern Tier Library System Skip to Main Content",
+    "membership_url": "https://stls.overdrive.com/support/card"
+  },
+  "https://stls.libguides.com/c.php?g=1443924&p=10726464": {
+    "state": "NY",
+    "role": "parent",
+    "match": "program",
+    "heading": "Home - Digital Resources - LibGuides at Southern Tier Library System Skip to Main Content",
+    "membership_url": "https://stls.overdrive.com/support/card"
   }
 }

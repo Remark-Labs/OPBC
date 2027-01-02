@@ -237,6 +237,7 @@ def validate(root):
         "MI": ("michigan-phones.json", "50f6799443f6e35f6a789da39f6347fab35a820c797ef51942139829274f2be5"),
         "MN": ("minnesota-phones.json", "752e0a242ce849f06152b38c13a85adedc22201f00e029cc5ec2b69d536e2e47"),
         "NH": ("new-hampshire-phones.json", "7626a918519365d3e31eba9e6a9489d1364bfc78287ff00c96143b53da4775cf"),
+        "NY": ("new-york-phones.json", "04c0c096d2fcea01218b854d77904818014570781f5cd5aed699214e33311146"),
     }
     for state, (filename, expected) in phone_sources.items():
         phone_file = root / "data" / filename
