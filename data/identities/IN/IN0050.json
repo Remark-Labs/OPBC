@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.myepl.org/",
-    "https://www.myepl.org/assistance/",
-    "https://www.myepl.org/delivery/",
-    "https://www.myepl.org/experience-passes/",
-    "https://www.myepl.org/info247/",
-    "https://www.myepl.org/interlibrary-loan/",
-    "https://www.myepl.org/library-card/",
-    "https://www.myepl.org/personal-and-business-services/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.myepl.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Elkhart Public Library",
+      "location": "Elkhart, IN",
+      "sources": [
+        "https://www.myepl.org/",
+        "https://www.myepl.org/library-card/",
+        "https://www.myepl.org/experience-passes/",
+        "https://www.myepl.org/info247/",
+        "https://www.myepl.org/interlibrary-loan/",
+        "https://www.myepl.org/assistance/",
+        "https://www.myepl.org/personal-and-business-services/",
+        "https://www.myepl.org/delivery/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.ridgwaycolibrary.org/",
-    "https://www.ridgwaycolibrary.org/get-a-library-card",
-    "https://www.ridgwaycolibrary.org/library-of-things",
-    "https://www.ridgwaycolibrary.org/meeting-rooms",
-    "https://www.ridgwaycolibrary.org/printing-scanning",
-    "https://www.ridgwaycolibrary.org/prospector-loans",
-    "https://www.ridgwaycolibrary.org/seed-library",
-    "https://www.ridgwaycolibrary.org/services"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.ridgwaycolibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Ridgway Library District",
+      "location": "RIDGWAY CO",
+      "sources": [
+        "https://www.ridgwaycolibrary.org/get-a-library-card",
+        "https://www.ridgwaycolibrary.org/library-of-things",
+        "https://www.ridgwaycolibrary.org/services",
+        "https://www.ridgwaycolibrary.org/prospector-loans",
+        "https://www.ridgwaycolibrary.org/seed-library",
+        "https://www.ridgwaycolibrary.org/meeting-rooms",
+        "https://www.ridgwaycolibrary.org/printing-scanning",
+        "https://www.ridgwaycolibrary.org/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,13 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://pearlriver.lib.ms.us/",
-    "https://pearlriver.lib.ms.us/exam-proctoring/",
-    "https://pearlriver.lib.ms.us/hoopla/",
-    "https://pearlriver.lib.ms.us/magnolia/",
-    "https://pearlriver.lib.ms.us/prcls-policies/",
-    "https://pearlriver.lib.ms.us/request-a-room/",
-    "https://pearlriver.lib.ms.us/wireless-printing/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://pearlriver.lib.ms.us/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Pearl River County Library System",
+      "location": "Picayune, MS",
+      "sources": [
+        "https://pearlriver.lib.ms.us/hoopla/",
+        "https://pearlriver.lib.ms.us/wireless-printing/",
+        "https://pearlriver.lib.ms.us/request-a-room/",
+        "https://pearlriver.lib.ms.us/exam-proctoring/",
+        "https://pearlriver.lib.ms.us/magnolia/",
+        "https://pearlriver.lib.ms.us/prcls-policies/",
+        "https://pearlriver.lib.ms.us/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://library.imperialcounty.org/",
-    "https://library.imperialcounty.org/eresources/",
-    "https://library.imperialcounty.org/programs/",
-    "https://library.imperialcounty.org/services/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://library.imperialcounty.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Imperial County Library",
+      "location": "El Centro, CA",
+      "sources": [
+        "https://library.imperialcounty.org/",
+        "https://library.imperialcounty.org/services/",
+        "https://library.imperialcounty.org/eresources/",
+        "https://library.imperialcounty.org/programs/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

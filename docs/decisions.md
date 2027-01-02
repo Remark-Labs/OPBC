@@ -1,5 +1,17 @@
 # Decisions
 
+## 2027-01-02 · Worker 5 · Identity review 4
+
+- AR0078 follow-up from review 2. Decatur’s official page names Iva Jane Peek Public Library. Its 121 N. Main St., Decatur, AR 72722 matches the coordinator’s original survey row at 121 N. MAIN STREET, ZIP 72722. Registered only that URL and retained both city name forms. AR0080 and IN0002 remain unresolved.
+- IN0023’s locations page pairs the system name with the Boonville address. IN0047’s former site links directly to the library’s Indiana government profile, which repeats the full name and Monterey address. IN0050 lists the Downtown Library in Elkhart.
+- IN0015, IN0039, IN0046 and IN0054 have shared pages without independent local proof. IN0017, IN0031, IN0036, IN0051 and IN0055 show different name forms. IN0021 separates the roster name and location. IN0052 mentions Nappanee, Indiana as the setting of a walking tour. That alone does not establish the library location. Left these and the other incomplete matches unresolved.
+
+## 2027-01-02 · Worker 5 · Identity review 3
+
+- ID0035’s city site hosts both the library and municipal pool. Only the library and library policy pages support claims. The pool’s season pass is unrelated and contributes no claims.
+- ID0024, ID0062 and ID0099 lacked a full match even on the linked hours or contact pages. ID0040 yielded a title only. The remaining unresolved Idaho systems in this group reached eight pages without a single-page name and location match.
+- IN0001 and IN0005 lack library-specific evidence on shared Indiana sources. IN0002 remains pending because Odon’s municipal spelling differs from the survey and the original site has no corroborating library text. IN0003 and IN0009 reached eight pages without a match. IN0011’s own homepage confirms the same library as the city page.
+
 ## 2027-01-02 · Worker 5 · Identity review 2
 
 - AR0083’s vendor page identifies the Hazen branch of the Prairie County system and gives the Hazen address. All four URLs are under the same library profile. It remains a vendor-only record for read counting.
@@ -4846,6 +4858,13 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, source review CA0043–CA0093
+
+- Verified 13 systems. Used the library’s own Huntington Beach digital guide for CA0046 and the main Lakeport branch for CA0054. CA0079 lists Madelyn Helling in Nevada City. CA0081 names Oakland Public Library on the Oakland Tool Lending Library page with its Telegraph Avenue address.
+- CA0057. Verified the library host using its Twelve Bridges address. The separate city homepage still lacks the required location in its archived text. Kept the system unresolved.
+- CA0043. The city calls the institution Glendora Public Library. CA0093 uses Palo Verde Valley District Library. The survey word order appears in a sentence about an association formed in 1959. Verified both local names against the original survey street addresses and ZIP codes, using the Glendora library page and the Blythe contact page.
+- CA0062, CA0065, CA0066, CA0067, CA0069, CA0071, CA0077, CA0084, CA0086, CA0088 and CA0091. Available text within eight pages did not establish the full name and location for every host. Retained the unresolved URLs.
+
 ## Worker 2, 2027-01-02, source review CA0008–CA0041
 
 - Verified 16 of 25 flagged systems. CA0013 has a Brawley catalog address and remains vendor-only. CA0039 identifies the Eureka main branch of the county system. Used the street address under Fullerton Public Library for CA0041.
@@ -4982,3 +5001,20 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - MS0002, MS0025, MS0041 and MS8001. The system pages name local branches in Coffeeville, Tupelo, Richton and Purvis. Used the branch locations for the corresponding system and retained the branch labels in the identity evidence.
 - MS0012. Used the Greenwood library address in the FAQ. The parade notice on the homepage was insufficient evidence for the library location.
 - MS0017. The roster name ends in “FORREST C” while the library uses “Forrest County”. Left unresolved instead of truncating the published name.
+
+## 2027-01-02 · Worker 1 · Western New York identity review
+
+- NY0010, NY0019 and NY0027. Matched the county directory’s branch groupings to individual [Julia Boyer Reinstein](https://www.buffalolib.org/locations-hours/julia-boyer-reinstein-library), [Kenmore](https://www.buffalolib.org/locations-hours/kenmore-branch) and [Honorable Shirley Chisholm](https://www.buffalolib.org/locations-hours/audubon-branch) pages. Each page identifies the governing library in its own board or policy section and provides the local branch address. The saved excerpts preserve each branch name and separate noncontiguous passages. Used only the text of the pages, without opening linked documents.
+- NY0025. The county’s [Concord profile](https://www.buffalolib.org/locations-hours/concord-public-library) identifies the Hulbert Library of the Town of Concord and gives its Springville, NY address.
+- NY0007 and NY0023. The Alden association homepage lacks a geographic match. North Collins identifies the correct system membership but omits “Town of” from its library name. Left both pending.
+- NY0040, NY0049, NY0052 and NY0053. The vendor’s card directory names libraries without locations. Kept separate local proof where available. NY0052 remains blocked locally and the vendor omits “Association.” No new vendor citations added.
+- NY0041 and NY0046. The Nation’s site labels the local branch Allegany Library. Smith Memorial’s institution uses “Chautauqua, N.Y.” in the address. Neither page supplies both required excerpts in the accepted form.
+- NY0040, NY0049 and NY0053. Linked the exact Chautauqua-Cattaraugus OverDrive membership page to independently verified local pages after checking unique statewide names. This confirms membership only. The older generic borrowing citations still need separate benefit review.
+- NY0069, NY0072 and NY0082. Matched the public names at Belmont, Cuba and Watkins Glen to street and ZIP in the checksum-verified FY 2024 administrative entity survey. The names differ by word order, legal suffix or district wording. Kept the public names verbatim and used only the local URLs with matching addresses.
+- NY0023. The county system page has the matching street and ZIP but is a parent profile. Left it unresolved because the alternate name rule requires a local library proof. NY0041 uses Broad St. where the survey has Broad Street Extension. Did not treat these addresses as identical.
+
+### Worker 3 · Third identity review, after PR #264
+
+- CO0017. The municipal page names Cañon City Public Library and gives its location as Canon City, CO. Kept each spelling as published.
+- CO0011 and MS0017. The original survey street and ZIP match the local contact details for Berthoud Library and The Library of Hattiesburg Petal & Forrest County. Registered the exact public names and URLs, resolving the earlier discrepancies.
+- CO0050 and CO0078. Kept the highway abbreviation and numbered street discrepancy pending. CO0087 includes an intervening postal box in the street address. Left that proof unresolved as well.

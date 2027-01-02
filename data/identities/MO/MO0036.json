@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.slcl.org/",
-    "https://www.slcl.org/books-emedia-more",
-    "https://www.slcl.org/books-emedia-more/emedia",
-    "https://www.slcl.org/books-emedia-more/library-of-things",
-    "https://www.slcl.org/library-services",
-    "https://www.slcl.org/library-services/borrowing-materials",
-    "https://www.slcl.org/library-services/library-cards",
-    "https://www.slcl.org/research-learn"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.slcl.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "St. Louis County Library",
+      "location": "St. Louis, MO",
+      "sources": [
+        "https://www.slcl.org/library-services",
+        "https://www.slcl.org/books-emedia-more",
+        "https://www.slcl.org/research-learn",
+        "https://www.slcl.org/library-services/library-cards",
+        "https://www.slcl.org/books-emedia-more/library-of-things",
+        "https://www.slcl.org/library-services/borrowing-materials",
+        "https://www.slcl.org/books-emedia-more/emedia",
+        "https://www.slcl.org/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

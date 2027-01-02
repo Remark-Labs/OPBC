@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.buffalolib.org/borrower-information",
-    "https://www.buffalolib.org/borrower-information/fine-free",
-    "https://www.buffalolib.org/downloads",
-    "https://www.buffalolib.org/library-cards",
-    "https://www.buffalolib.org/locations-and-hours",
-    "https://www.buffalolib.org/locations-hours/kenilworth-branch",
-    "https://www.buffalolib.org/locations-hours/kenmore-branch",
-    "https://www.buffalolib.org/services/interlibrary-loan"
+  "proofs": [
+    {
+      "url": "https://www.buffalolib.org/locations-hours/kenmore-branch",
+      "date_read": "2027-01-01",
+      "name": "Town of Tonawanda Public Library",
+      "location": "Kenmore, NY",
+      "role": "parent",
+      "sources": [
+        "https://www.buffalolib.org/borrower-information",
+        "https://www.buffalolib.org/borrower-information/fine-free",
+        "https://www.buffalolib.org/downloads",
+        "https://www.buffalolib.org/library-cards",
+        "https://www.buffalolib.org/locations-and-hours",
+        "https://www.buffalolib.org/locations-hours/kenilworth-branch",
+        "https://www.buffalolib.org/locations-hours/kenmore-branch",
+        "https://www.buffalolib.org/services/interlibrary-loan"
+      ],
+      "snapshot": "identity-cache-1.txt.gz"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

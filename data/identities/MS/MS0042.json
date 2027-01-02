@@ -1,13 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://yazoolibraryassociation.org/",
-    "https://yazoolibraryassociation.org/ebooks/",
-    "https://yazoolibraryassociation.org/tools/",
-    "https://yazoolibraryassociation.org/welcome/computers/",
-    "https://yazoolibraryassociation.org/welcome/history/research-resources/",
-    "https://yazoolibraryassociation.org/welcome/history/research/",
-    "https://yazoolibraryassociation.org/welcome/meetingrooms/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://yazoolibraryassociation.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Yazoo Library Association",
+      "location": "Yazoo City, MS",
+      "sources": [
+        "https://yazoolibraryassociation.org/",
+        "https://yazoolibraryassociation.org/tools/",
+        "https://yazoolibraryassociation.org/ebooks/",
+        "https://yazoolibraryassociation.org/welcome/computers/",
+        "https://yazoolibraryassociation.org/welcome/meetingrooms/",
+        "https://yazoolibraryassociation.org/welcome/history/research/",
+        "https://yazoolibraryassociation.org/welcome/history/research-resources/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

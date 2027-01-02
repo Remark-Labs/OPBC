@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://watkinsglenlibrary.org/",
-    "https://watkinsglenlibrary.org/about-2/",
-    "https://watkinsglenlibrary.org/card-application/",
-    "https://watkinsglenlibrary.org/library-of-things/",
-    "https://watkinsglenlibrary.org/mobile-wi-fi-hotspots/",
-    "https://watkinsglenlibrary.org/policies/",
-    "https://watkinsglenlibrary.org/resources/",
-    "https://watkinsglenlibrary.org/services-new/"
+  "proofs": [
+    {
+      "url": "https://watkinsglenlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-local-1.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://watkinsglenlibrary.org/",
+        "https://watkinsglenlibrary.org/about-2/",
+        "https://watkinsglenlibrary.org/card-application/",
+        "https://watkinsglenlibrary.org/library-of-things/",
+        "https://watkinsglenlibrary.org/mobile-wi-fi-hotspots/",
+        "https://watkinsglenlibrary.org/policies/",
+        "https://watkinsglenlibrary.org/resources/",
+        "https://watkinsglenlibrary.org/services-new/"
+      ],
+      "name": "Watkins Glen Public Library",
+      "location": "Watkins Glen, NY"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

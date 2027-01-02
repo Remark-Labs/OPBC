@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.buffalolib.org/borrower-information",
-    "https://www.buffalolib.org/borrower-information/fine-free",
-    "https://www.buffalolib.org/downloads",
-    "https://www.buffalolib.org/library-cards",
-    "https://www.buffalolib.org/locations-and-hours",
-    "https://www.buffalolib.org/locations-hours/anna-reinstein-memorial-library",
-    "https://www.buffalolib.org/locations-hours/julia-boyer-reinstein-library",
-    "https://www.buffalolib.org/services/interlibrary-loan"
+  "proofs": [
+    {
+      "url": "https://www.buffalolib.org/locations-hours/julia-boyer-reinstein-library",
+      "date_read": "2027-01-01",
+      "name": "Cheektowaga Public Library",
+      "location": "Cheektowaga, NY",
+      "role": "parent",
+      "sources": [
+        "https://www.buffalolib.org/borrower-information",
+        "https://www.buffalolib.org/borrower-information/fine-free",
+        "https://www.buffalolib.org/downloads",
+        "https://www.buffalolib.org/library-cards",
+        "https://www.buffalolib.org/locations-and-hours",
+        "https://www.buffalolib.org/locations-hours/anna-reinstein-memorial-library",
+        "https://www.buffalolib.org/locations-hours/julia-boyer-reinstein-library",
+        "https://www.buffalolib.org/services/interlibrary-loan"
+      ],
+      "snapshot": "identity-cache-1.txt.gz"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.wwcls.lib.ms.us/",
-    "https://www.wwcls.lib.ms.us/adult-services/",
-    "https://www.wwcls.lib.ms.us/circulation-services/",
-    "https://www.wwcls.lib.ms.us/genealogy/",
-    "https://www.wwcls.lib.ms.us/job-services/",
-    "https://www.wwcls.lib.ms.us/library-services/",
-    "https://www.wwcls.lib.ms.us/student-services/",
-    "https://www.wwcls.lib.ms.us/technical-services/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.wwcls.lib.ms.us/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Waynesboro Wayne County Library",
+      "location": "Waynesboro, MS",
+      "sources": [
+        "https://www.wwcls.lib.ms.us/",
+        "https://www.wwcls.lib.ms.us/library-services/",
+        "https://www.wwcls.lib.ms.us/circulation-services/",
+        "https://www.wwcls.lib.ms.us/adult-services/",
+        "https://www.wwcls.lib.ms.us/job-services/",
+        "https://www.wwcls.lib.ms.us/technical-services/",
+        "https://www.wwcls.lib.ms.us/student-services/",
+        "https://www.wwcls.lib.ms.us/genealogy/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
