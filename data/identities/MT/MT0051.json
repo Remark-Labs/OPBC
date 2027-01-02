@@ -1,11 +1,37 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
-    "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
-    "https://plainslibrary.org/partner-libraries/",
-    "https://greatfallslibrary.org/library-partner-sharing-and-interlibrary-loans/",
-    "https://www.pburglibrary.org/find-anything-partners-sharing-grou"
+  "proofs": [
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1185",
+      "date_read": "2027-01-02",
+      "snapshot": "id-missoula-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1185"
+      ],
+      "name": "Missoula Public Library",
+      "location": "Missoula, MT"
+    },
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-members-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29"
+      ],
+      "linked_to": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1185"
+    },
+    {
+      "url": "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-program-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+      ],
+      "linked_to": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1185"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

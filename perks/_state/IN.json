@@ -113,21 +113,14 @@
     {
       "topic": "shared_ebooks",
       "type": "ebooks_and_audiobooks",
-      "name": "Indiana Digital Library (OverDrive / Libby)",
+      "name": "Indiana Digital Library (OverDrive)",
       "scope": "Patrons of Indiana Digital Library member libraries.",
-      "details": "More than 200 Indiana public libraries share an OverDrive collection of e-books, audiobooks and magazines through Libby and the consortium website.",
+      "details": "Access the shared digital OverDrive collection through Indiana Digital Library.",
       "limits": "unknown",
       "restrictions": "unknown",
-      "quote": "Indiana Digital Library (IDL) is a consortium of over 200 Indiana public libraries sharing their digital OverDrive collections. For more information on IDL, including how to join, membership dues, governance information, and training materials, please visit https://indianadigitallibrary.org/.",
+      "quote": "Indiana Digital Library (IDL) is a consortium of over 200 Indiana public libraries sharing their digital OverDrive collections.",
       "url": "https://www.in.gov/library/services-for-libraries/indiana-digital-library/",
-      "date_read": "2027-01-01",
-      "additional_sources": [
-        {
-          "quote": "Libby is a free app used to access the following e-content. You may download it from the Google Play Store, Apple App Store, or Amazon Appstore. You may also access these items via the Indiana Digital Library website.\nLibby\nAs part of the Indiana Digital Library, our library joined forces with over 200 other libraries to give patrons have access to hundreds of thousands of e-books and audiobooks. There is something for everyone on Libby! In addition to e-books and audios the collection houses thousands of magazines covering a wide variety of interests and access to the following databases:",
-          "url": "https://www.in.gov/occtplibrary/e-resources",
-          "date_read": "2027-01-01"
-        }
-      ]
+      "date_read": "2027-01-02"
     },
     {
       "topic": "databases",
@@ -1374,11 +1367,6 @@
       "snapshot": "in-idl.txt.gz"
     },
     {
-      "url": "https://www.in.gov/occtplibrary/e-resources",
-      "date_read": "2027-01-01",
-      "snapshot": "libby.txt.gz"
-    },
-    {
       "url": "https://www.inspire.in.gov/about-inspire",
       "date_read": "2027-01-01",
       "snapshot": "in-inspire.txt.gz"
@@ -1392,6 +1380,11 @@
       "url": "https://www.inspire.in.gov/databases-z",
       "date_read": "2027-01-01",
       "snapshot": "in-db.txt.gz"
+    },
+    {
+      "url": "https://www.in.gov/library/services-for-libraries/indiana-digital-library/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-in-state-2027-01-02.txt.gz"
     }
   ]
 }

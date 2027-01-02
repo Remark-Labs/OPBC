@@ -16,10 +16,28 @@
         "https://www.in.gov/lintonpubliclibrary/services/program-room",
         "https://www.in.gov/lintonpubliclibrary/services/materials-available"
       ]
+    },
+    {
+      "url": "https://idl.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-in-provider-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://idl.overdrive.com/support/card"
+      ],
+      "linked_to": "https://www.in.gov/lintonpubliclibrary/"
+    },
+    {
+      "url": "https://www.in.gov/library/services-for-libraries/indiana-digital-library/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-in-state-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://www.in.gov/library/services-for-libraries/indiana-digital-library/"
+      ],
+      "linked_to": "https://www.in.gov/lintonpubliclibrary/"
     }
   ],
-  "unresolved": [
-    "https://idl.overdrive.com/support/card"
-  ],
+  "unresolved": [],
   "attempted": null
 }

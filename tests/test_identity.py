@@ -270,6 +270,59 @@ class IdentityTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "different state program"):
             self.linked()
 
+    def test_county_list_requires_an_intact_entry_and_named_provider(self):
+        vendor = "https://consortium.example/member"
+        self.lib.update(county="SANGAMON", name="SPRINGFIELD TOWNSHIP PUBLIC LIBRARY")
+        self.add_link(vendor, "name", "Illinois Consortium\nSpringfield Township Public Library")
+        self.registry[self.url] = dict(role="state_library", state="IL", match="state_counties",
+                                       heading="Illinois libraries", vendor_urls=[vendor])
+        self.proof.update(role="state_library", name="Springfield Twp Public Library", location="Springfield")
+        self.record.update(card={}, perks=[dict(url=vendor)])
+        body = ("Illinois libraries\nPublic Libraries in Sangamon County\n"
+                "Springfield Twp Public Library, Springfield")
+        self.write(body)
+        self.assertTrue(self.linked())
+        for old, new in [("Sangamon", "Other"), ("Illinois", "Indiana"), (", Springfield", ", Other"),
+                         (", Springfield", "\nOther Library, Springfield"), ("Twp ", "")]:
+            self.write(body.replace(old, new))
+            with self.assertRaises(ValueError):
+                self.linked()
+        self.write(body)
+        self.record["perks"][0]["url"] = self.url
+        with self.assertRaisesRegex(ValueError, "cannot substantiate"):
+            self.linked()
+        self.record["perks"][0]["url"] = vendor
+        (self.folder / "partner-name.txt.gz").write_bytes(gzip.compress(
+            b"Illinois Consortium\nSpringfield Public Library"))
+        with self.assertRaisesRegex(ValueError, "exact member"):
+            self.linked()
+
+    def test_government_office_needs_correct_county_address_and_vendor(self):
+        vendor = "https://consortium.example/member"
+        self.lib["county"] = "SANGAMON"
+        self.add_link(vendor, "name", "Illinois Consortium\nSpringfield Public Library")
+        self.registry[self.url] = dict(role="directory", state="IL", match="county_offices",
+                                       heading="Libraries | Sangamon County", vendor_urls=[vendor])
+        self.proof.update(role="directory", location="Springfield, IL. 62701")
+        self.record.update(card={}, perks=[dict(url=vendor)])
+        body = ("Libraries | Sangamon County\nSpringfield Public Library\n"
+                "12 Main Street\nSpringfield, IL. 62701")
+        self.write(body)
+        self.assertTrue(self.linked())
+        for old, new in [("12 Main", "112 Main"), ("Street", "Lane"), ("62701", "62702"),
+                         ("Springfield, IL", "Springfield, MA"), ("Public Library", "Branch")]:
+            self.write(body.replace(old, new))
+            with self.assertRaises(ValueError):
+                self.linked()
+        self.write(body)
+        self.lib["county"] = "CLARK"
+        with self.assertRaisesRegex(ValueError, "county office"):
+            self.linked()
+        self.lib["county"] = "SANGAMON"
+        self.meta["proofs"].pop()
+        with self.assertRaisesRegex(ValueError, "missing corroborating vendor"):
+            self.linked()
+
     def test_main_office_needs_matching_address_and_provider(self):
         vendor = "https://consortium.example/members"
         program = "https://state.example/collection"
@@ -299,6 +352,24 @@ class IdentityTests(unittest.TestCase):
         self.meta["proofs"].pop(1)
         with self.assertRaisesRegex(ValueError, "missing corroborating vendor"):
             self.linked()
+
+    def test_delivery_directory_requires_its_section_and_the_survey_office(self):
+        self.lib["county"] = "SANGAMON"
+        vendor = "https://consortium.example/list"
+        self.add_link(vendor, "name", "Illinois Consortium\nSpringfield Public Library")
+        self.registry[self.url] = dict(role="state_library", state="IL", match="state_offices",
+                                       heading="Illinois delivery", office_section="Participating Libraries",
+                                       vendor_urls=[vendor])
+        self.proof.update(role="state_library", location="Springfield, IL 62701")
+        self.record.update(card={}, perks=[dict(url=vendor)])
+        body = ("Illinois delivery\nParticipating Libraries\nSpringfield Public Library\n"
+                "12 Main St\nSpringfield, IL 62701")
+        self.write(body)
+        self.assertTrue(self.linked())
+        for old, new in [("Participating Libraries", "Former Participants"), ("12 Main", "13 Main")]:
+            self.write(body.replace(old, new))
+            with self.assertRaises(ValueError):
+                self.linked()
 
     def test_office_alias_must_be_the_same_member(self):
         vendor = "https://consortium.example/list"
@@ -462,6 +533,8 @@ class IdentityTests(unittest.TestCase):
             ("15131 HIGHWAY 119", "15131 Hwy 119", "15131 Hwy 118"),
             ("71-100 HIGHWAY 111", "71-100 HWY111", "100 HWY111"),
             ("211 W. FIRST ST.", "211 W 1st Street", "211 E 1st Street"),
+            ("200 W FULTON AVE", "200 W. Fulton Ave. POB 8", "200 E Fulton Avenue POB 8"),
+            ("ONE SOUTH TENTH STREET", "1 S. 10th St", "11 S. 10th St"),
             ("1455 PINION ST", "1455 Pinion St /PO Box 127", "PO Box 127"),
             ("470 DEKORTE DRIVE", "470 Dekorte Dr", "470 Dekorte Road"),
             ("100 9TH STREET N.W.", "100 Ninth Street NW", "100 Ninth Street NE"),

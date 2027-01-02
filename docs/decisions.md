@@ -86,6 +86,100 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Montana shared collections and local borrowing
+
+Checked 33 flagged systems with state or Plains sources. Resolved 21
+and left 12 open. No confirmed wrong-library assignments. The 21 records
+contained 222 perks before review and 212 after. Removed ten and re-cited
+two. Changed one card answer to unknown. Re-cited three state benefits
+without removing any. Kept all four access reviews and their histories.
+None of the four counts as a local read.
+
+Twenty systems match a public-library row in the [state participation
+list](https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29).
+Kept the [MontanaLibrary2Go terms](https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/)
+with the corresponding name, city and classification. The Woodenlegs
+entry is academic. Its public services remain, but a link and academic
+membership do not establish public e-book or magazine eligibility.
+Removed those two claims. For Joliet, removed the community guide from
+the collection evidence. Retired the January 1 discovery visits to the
+[town](https://www.townofjolietmt.net/) and [empty local page](https://jolietlib.org/)
+from the evidence file. The state directory and member list identify
+the public library. Joliet still needs a readable local site.
+
+The [state catalog](https://www.msl.mt.gov/libraries/statewide_projects/montana_shared_catalog/)
+says participation in its resource sharing groups is optional. Its linked
+policy host excluded the crawler. No policy page was requested.
+The January 1 [Plains list](https://plainslibrary.org/partner-libraries/)
+and [Great Falls terms](https://greatfallslibrary.org/library-partner-sharing-and-interlibrary-loans/)
+cannot establish individual card privileges elsewhere. Removed one claim
+each for MT0003, MT0024, MT0029, MT0032, MT0047, MT0050, MT0051 and MT0802.
+Retained the independently documented Miles City holds and Hearst sharing
+services. Narrowed MT0034 to [Bitterroot’s own free collection sharing](https://bitterrootpubliclibrary.org/).
+The January 1 [Philipsburg page](https://www.pburglibrary.org/find-anything-partners-sharing-grou)
+describes travel with a Philipsburg card and names Missoula as a place.
+Missoula’s reciprocal answer is now unknown. The state record keeps the
+explicit regional terms, drops the Plains-specific example and removes
+generic sign-in instructions from both digital entries.
+
+Hardin and Manhattan use shorter names at the survey street and ZIP.
+Manhattan’s physical address precedes a separate “POB 8” line. Miles City
+prints “1 s. 10th street” in its footer where the survey spells out
+“ONE SOUTH TENTH STREET”. The ZIP and phone also match. Kept the full
+dated excerpts and tested mismatched street numbers and directions.
+
+All 21 previously recorded Montana state profile numbers matched the
+original survey LIBID. This provides an independent check on directory
+URLs. Programs and addresses require separate evidence. Remaining cases are
+MT0007, MT0010, MT0011, MT0027, MT0036, MT0042, MT0046, MT0054, MT0075,
+MT0080, MT0804 and MT0806. These still need location, website or benefit
+evidence. No accuracy sample drawn.
+
+## 2027-01-02 · Indiana Digital Library membership and collection scope
+
+Checked 26 flagged systems and the Indiana shared collection entry.
+Verified 23 systems. Three remain flagged. Zero wrong-library assignments
+confirmed. Removed 23 magazine perks and re-cited 22 local collection
+perks and one state perk. No card answers changed.
+
+Of the 26, 23 used [Oakland City’s local page](https://www.in.gov/occtplibrary/e-resources)
+and three relied on vendor sign-in text and headings. The local page
+describes one member’s access. It cannot establish the formats, app or
+card conditions at another system. Removed that January 1 page from
+21 corrected systems and the state entry. Retained the original provider
+visits. The [state library](https://www.in.gov/library/services-for-libraries/indiana-digital-library/)
+confirms a shared OverDrive collection. The [provider](https://idl.overdrive.com/support/card)
+lists each verified system. No qualifying sentence established shared
+magazine access. Parke County already had its own e-book and audio
+evidence. Re-read its [homepage](https://www.parkecountypl.lib.in.us/)
+to match the system and street in Rockville. Kept the existing local
+benefit without adding a duplicate.
+
+Four systems have local proofs. Sixteen match [state library county
+entries](https://www.in.gov/library/collections-and-services/by-county/by-county/)
+by county, system name and town. Check each section heading in context.
+The Benton section says “Public Libraries in Adams County” and the Jay
+County entry omits Portland. Used the full [Benton](https://www.bentoncounty.in.gov/libraries)
+and [Jay](https://www.in.gov/counties/jay/contact-us/our-community/libraries)
+county listings instead. Both agree with survey streets, towns, ZIPs and
+phones. For IN0198 the [state delivery directory](https://digital.statelib.lib.in.us/infoexpress/participants.aspx)
+uses Vernon Township Public Library at the Fortville survey address with
+the same phone. The vendor names that system. Recorded the name as an
+alias. Delivery participation alone establishes no digital benefit.
+
+All 19 partner-only reviews stay open. Preserved 12 robots exclusions,
+two outage histories and five other access reviews. The January 2 Jay
+County library robots check returned 503 with Retry-After. Stopped before
+content. The alternate mis.isl.lib.in.us robots endpoint returned 403.
+No request to a previously excluded library.
+
+Three unchanged records need more evidence. IN0039 lacks “Township” on
+both the provider and county list, while the delivery directory and
+survey include it. IN0247 lacks “Public” on the provider list. IN0200
+matches the state directory and provider. Its local homepage confirms
+the name and phone but omits the city and state even with the footer.
+Those six partner claims remain unverified. No accuracy sample drawn.
+
 ## 2027-01-02 · Kentucky Libraries Unbound membership and terms
 
 Checked 25 flagged library records and the two Unbound entries in the
@@ -2910,6 +3004,26 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-02 · Worker 5 · Batch 31
+- NC0040 official name adds Public. The library and administrative survey agree on 201 N Tradd Street, Statesville 28677 despite the secondary outlet directory listing 28687. The printing rate says “.30 cents” so the amount remains unknown.
+- NC0041 lists both 1–2 and 3–5 business days for virtual card processing. Omitted the turnaround estimate.
+- NC0043 uses the plural Madison County Public Libraries. The county links the site, whose Marshall address matches 1335 N Main Street and ZIP 28753 in the survey.
+- NC0042 documents the closure of Hawkins Avenue and identifies the new main library at 1740 Bragg Street in Sanford. Its card page gives conflicting $5 account block thresholds, so no exact threshold was asserted.
+- NC0048 held. Onslow County returned HTTP 403 for robots.txt. No library pages requested without verified rules.
+- NC0046 held. The Braswell site names the library and mentions Rocky Mount events, but the eight pages do not confirm the library location with state.
+- NC0047 county services page identifies the main library at 230 Grace Street in Wilmington instead of the survey address on Chestnut Street. The full roster name and city and state match.
+- NC0051 describes a paid annual nonresident card but provides no price in the eligibility text. Amount left unknown.
+- NC0053 reports printing rates as “.20 cents” and “.50 cents” per page. Kept the original wording in the source and omitted amounts from the summary because the units are ambiguous.
+- NC0055 uses RPL Headquarters on the library branch page with the exact survey address and ZIP. The card page explicitly pairs Rowan Public Library with RPL. No amount given for the nonresident fee.
+- NC0056 held. The site places the main location in Rutherfordton. Its references to Spindale describe a separate municipal library, not the roster headquarters.
+- NC0050 references a bookmobile schedule ending June 2026 and conflicting read-along quantities. No specific schedule or read-along maximum recorded.
+- NC0060 directs readers to a notice about changes to hoopla without confirming current access. Omitted hoopla and retained the named film and concert services.
+- NC0057 county branch directory names the Sampson-Clinton Public Library catalog and places both library services and the J.C. Holliday branch at the survey address in Clinton.
+- NC0052 card page identifies Randolph County Public Library headquarters at the survey street and ZIP. Used only its public student benefit sentence and excluded account instructions.
+- NC0075 official town page confirms the library department and street. Its linked domain redirects to an HTTP address. Used the town’s explicit services only and omitted the unclear phrase “wireless hotpots”.
+- NC0061 Union County library locations page labels the Monroe facility Main Library and gives the exact survey street and ZIP. The card page identifies Union County Library. Pass eligibility is quoted by card type without inferring that other cards qualify.
+- NC0062 omits H. Leslie from the displayed name but matches the survey address and ZIP. The printing page says PrinterOn is unavailable. Recorded computer printing only.
+
 ## 2027-01-02 · Worker 5 · Batch 30
 - NC0007 held. Dare County reported East Albemarle Regional Library would dissolve at the end of June 2026. Pasquotank County’s NC Kids instructions still mention the old system, but do not establish current regional eligibility.
 - NC0008 kept the Marianna Black Library service list specific to Bryson City. Left nonresident fees unknown because the fee table has no accompanying eligibility sentence.
@@ -5336,6 +5450,16 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, Illinois collection from IL0603
+
+- Checked 27 systems in the [Illinois directory](https://publiclibraries.com/state/illinois/). Filed 25 through IL0667 with 19 verified library sites. No confirmed wrong assignments, removals or re-citations.
+- IL0603 omitted the unavailable board room and conflicting overdue threshold. [West Union’s L2 profile](https://librarylearning.org/west-union-district-library) points to wudp.illshareit.com, which excludes ChatGPT-User. IL0608 excludes OPBCResearch. IL0637 and IL0667 exclude GPTBot.
+- Illinois L2 and searches by name and phone found no separate library website for Farmersville or Ramsey. Ramsey’s municipal site excludes OPBCResearch.
+- IL0610 has conflicting guardian rules for ages 16 and 17. IL0612 omitted the forthcoming student card and left age 18 unresolved. IL0614 has explicit curbside instructions. IL0634 omitted generic hoopla text. IL0636 left the DVD renewal count unknown. IL0641 confirms the district name on About. IL0644 omitted unsupported museum logos.
+- IL0614, IL0640, IL0662 and IL0666 match the full survey street and ZIP. Postal boxes are separate from the matching street addresses. IL0662 gives no numeric monthly hoopla cap. IL0664’s public Wi-Fi sentence was saved without the network credentials. IL0666 excludes student cards from digital borrowing.
+- IL0638 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Glen Carbon Centennial Library District](https://glencarbonlibrary.org/). Eight local pages show Glen Carbon Centennial Library and 198 S. Main, Glen Carbon, IL 62034. The roster includes District and the survey lists 198 SOUTH MAIN STREET. The site omits the street type, so the alias remains unverified.
+- IL0645 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Creston-Dement Public Library District](https://www.crestonlib.org/). Local name omits District. The site lists 201 N Main St, Creston IL 60113, while the survey has 107 SOUTH MAIN STREET. Number and direction differ. No alias approved.
+
 ## Worker 2, 2027-01-02, Illinois collection from IL0575
 
 - Checked 26 systems in the [Illinois directory](https://publiclibraries.com/state/illinois/). Filed 25 through IL0602. Thirteen local sites confirmed their identities. No wrong assignments, removals or re-citations.
@@ -5768,6 +5892,56 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NY0240. The location page gives a service and price list with no sentence stating a specific benefit. The mission alone does not establish a free service. The online resources redirect reached a system catalog without the library’s identity, counted against the visit cap and excluded from the verified source set. No vendor citation.
 - NY0241 through NY0244. Each library’s robots file excluded GPTBot at the root. No library content requested.
 
+## 2027-01-02 · Worker 1 · Eighteenth collection batch
+
+- NY0245 through NY0248. The four directory-listed hosts independently excluded GPTBot at the root. No content requested.
+- NY0249. The state directory lists Reed Memorial Library under Literary Union Library of Carmel, with carmellibrary.org as the website.
+- NY0250. Digital cards require Cold Spring residence. Museum pass rules specify Philipstown residents. The collection note says over 18, whereas the borrowing page says 18 or older or a parental agreement. Saved both statements and left the exception unconfirmed. The hoopla limit lacks a time period.
+- NY0251. The state directory lists Desmond-Fish Public Library in Garrison under its full survey name. The website explicitly excludes ChatGPT-User at the root.
+- NY0252. The state directory has no site link. The county historian lists www.kentlibrary.org. Its redirected robots file disallows GPTBot at the root.
+- NY0254 and NY0255. Both websites disallow GPTBot at the root.
+- NY0256. Highland distinguishes physical passes for residents from print-at-home passes for Ulster County cardholders. Kept library-only chargers out of the take-home inventory. Preserved the ambiguous fractional-cent fee text without interpreting it as dollars.
+- NY0257. Hurley disallows GPTBot at the root.
+- NY0258. Kingston’s 61 Crown Street location matches the survey. Kept Kingston Library separate from the Town of Ulster Public Library in the same city. Excluded digital cards from museum passes. The FDR pass appears on both lists and is counted once. The FAQ uses different counts for system members and request partners, so no count was inferred.
+- NY0259. The Town of Ulster website disallows GPTBot. NY0260 remains pending after eight pages without a complete location. The name and state directory alone were insufficient.
+- NY0261. Milton disallows GPTBot at the root.
+- NY0262. Plattekill distinguishes Ulster County print-at-home passes from district-only passes for pickup. The sensory box and birding backpack homepage excerpts end mid-sentence. Omitted those items. The first complete sentence in the HomeBoost announcement confirms checkout.
+- NY0263. Mid-Hudson Discovery Museum explicitly allows Ulster County residents with Mid-Hudson cards despite the general Elting-only rule. Preserved both statements. The pool has a separate New Paltz residency rule. Omitted Historic Huguenot Street because the page still describes a seasonal closure. A catalog redirect was excluded by robots.
+- NY0264 and NY0265. Both websites exclude GPTBot. The state directory pairs Morton Memorial Library with Pine Hill Library at pinehilllibrary.org.
+- NY0266. The Esopus site’s About page uses the full Town of Esopus Library name and the Port Ewen survey address. The Mid-Hudson Discovery Museum pass has an Ulster County residency exception to the general Mid-Hudson cardholder rule. Library of Things pickup and return are local only.
+- NY0267. Rosendale excludes GPTBot at the root.
+- NY0268. Physical passes are restricted to Saugerties residents. Online county passes are different and cannot be collected locally. Used the published three-week Kindle and two-week general equipment limits. Omitted the Wi-Fi line containing connection details.
+- NY0269. The state listing links only to social media. The Ulster County directory identifies stoneridgelibrary.org at the survey street and ZIP. Robots excludes GPTBot.
+- NY0270. West Hurley excludes GPTBot at the root.
+- NY0271. The local Mohonk and Discovery passes have separate rules from the county program. Kept the Memory Lab’s Mid-Hudson eligibility separate from MakerSpace costs. Omitted a digital listing next to an ambiguous Kingston-only label. The tech survey describes proposed classes only. No survey submitted.
+
+## 2027-01-02 · Worker 1 · Nineteenth collection batch
+
+- NY0272. Woodstock excludes OPBCResearch from the site. No content requested.
+- NY0274. The state directory’s Dolgeville path on www.midyorklib.org returned 404. The [MidYork directory](https://www.midyork.org/dolgeville-manheim-public-library) links to https://dolgevillelibrary.org/. The replacement site confirms the full name, street and Dolgeville, NY on its About Us page. Its FAQ says anyone can apply and the card is free. Omitted subject labels without a service statement.
+- NY0275 and NY0276. The root exclusions for OPBCResearch apply to both Frankfort and Herkimer.
+- NY0277. The Ilion robots URL redirected to an HTML home page. No usable rules or evidence. Deferred without further requests.
+- NY0278. Jordanville excludes OPBCResearch at the root.
+- NY0279. The one-week park pass loan applies to the Empire Pass. Museum loan periods and Chittenango admission prices remain unknown. The FAQ names Chromebooks but the loan table says laptop, so the Chromebook loan period is unconfirmed.
+- NY0280. The local site offers hours, cover images and catalog links. Neither local page describes a cardholder benefit. The [MidYork directory](https://www.midyork.org/middleville-free-library) confirms the site but its navigation establishes no entitlement.
+- NY0281. The Weller Library About Us page confirms the survey address. The separate Columbia Street address is the village clerk’s office for board applications. The residency condition concerns board service only.
+- NY0282 and NY0283. Newport and Old Forge exclude OPBCResearch at the root.
+- NY0284. The MidYork listing uses a shorter name. The local site confirms the roster name in full. Preserved the published 24/7 curbside statement separately from building hours. The tutoring description does not name a vendor.
+- NY0285 pending. Kirby Free Library omits “of Salisbury” from the roster name and gives P.O. Box 322 instead of the survey street, 105 State Route 29A. Home, History and Photos cannot support an alias.
+- NY0286. Kept only library content. Unrelated gambling text appended to the pages was ignored. A printable application does not confirm online signup. The library posts a copying rate on site but specifies four free homework copies.
+- NY0287 through NY0289. Each site separately excludes OPBCResearch from the root.
+- NY0290. The policy list links to external documents. No documents opened. The local online resources page describes Libby and Comics Plus, but no card fees or residency terms.
+- NY0291. Earlville disallows OPBCResearch at the root.
+- NY0292. Preserved both the one-pass household limit and Stone Quarry Hill’s four-pass statement. Omitted Consumer Reports and Mometrix because the intervening 2027 discontinuation label could apply to either. No forms, downloads or sign-ins used.
+- NY0293. The MidYork directory identifies the current Morrisville site at the survey street. Its e-resources page explicitly offers the listed resources with a card number and PIN. Paired the access sentence with each local heading. Kept charged fax, copy and printing services separate from free membership.
+- NY0294. The local page explicitly distinguishes take-home items from on-site games and craft tools. Kept the latter separate. No admission amount inferred from inclusion in the pass list.
+- NY0295. Oneida disallows OPBCResearch at the root.
+- NY0296 pending. The robots request redirected to https://www.barneveldlibrary.org and returned HTML. No further requests made.
+- NY0297. The Erwin card page confirms application requirements by age without a residence rule. The local history books do not circulate. Excluded the equipment price list where no service sentence was available.
+- NY0298. Both the MidYork profile and Bridgewater’s own page say 408 State Route 8. The survey says 408 Pritchard Avenue. Exact name and city/state match, with no alias needed. The only local page has hours and a catalog link, without a service statement.
+- NY0299. Camden Public Library matches the Camden Library Association survey street 57 Second Street and ZIP 13316 on the local page linked by MidYork. Saved its public name as an alias. The FAQ explicitly says no fax.
+- NY0300. The pass overview names Ft. Rickey but provides no loan duration or specific admission terms for it. The other six pass descriptions state one week. Onondaga terms vary by location.
+
 ### Worker 3 · Third identity review, after PR #264
 
 - CO0017. The municipal page names Cañon City Public Library and gives its location as Canon City, CO. Kept each spelling as published.
@@ -5846,3 +6020,15 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NJ0232’s museum program gives four days and its service summary gives three. Retained both with no single duration. NJ0236’s site confirms Brookside at the survey address. Its May 2025 pass page differs from the current service page on overdue and lost pass fees. Omitted those fees. NJ0238 gives different maximum capacities on its meeting and services pages. Kept both sources without selecting a capacity.
 - NJ0244 has an ambiguous “coming soon” label and a seasonal closing notice on its museum page. Omitted the adjacent uncertain entries and the paused Thursday Zoom group. NJ0245 restricts three historic-site offers to 2026. Excluded them.
 - NJ0246 gives different automatic renewal counts and different Liberty Science Center discount amounts. Retained both statements for each benefit and left the disputed values unknown. Its Things 2 Share descriptions do not establish borrowing. NJ0247 did not establish the library name and location together in eight pages and remains pending.
+
+### Shard 3 · New Jersey · 2027-01-02
+
+- NJ0249 returned HTTP 429 while opening the children’s page. Stopped collection. On restart, used the five successful pages already cached and made no more requests to Roxbury.
+- NJ0253 calls itself Beach Haven Public Library. Its history mentions the intersection on the survey, but its current address uses 219 N Beach Ave. NJ0269 gives 7 Brophy Lane instead of the surveyed 44 Rifle Camp Road. Neither site supplied the exact roster name or the complete matching survey address. Held both pending.
+- NJ0257 confirms Haledon Free Public Library in Haledon, New Jersey on the information page. It gives 510 Belmont Avenue, unlike the original survey. Used exact name and geography without registering a street alias.
+- NJ0265 lists tools and equipment without a lending sentence. Omitted them. NJ0267’s general FAQ and museum page disagree on days and fines. Preserved both sources with each active pass and used the museum program’s terms. Omitted passes marked unavailable.
+- NJ0274 has a blank website in LibraryLinkNJ. The Salem County community resource directory lists the Woodstown-Pilesgrove site and 14 School Lane. The local page confirms the name and complete address.
+- NJ0273’s membership form shows $15 a year for nonresident individuals or families. The services page lists $5 a year. Kept the annual membership requirement and student exemption, and left the conflicting fee unknown.
+- NJ0260’s services page lists labels without lending or access sentences. The event mailing list advertises updates only. Recorded nothing_found after six pages. NJ0270 publishes membership rates in a table, with no sentence confirming the card fees. Kept those fields unknown.
+- NJ0272’s original [directory site](https://www.pennsvillelibrary.org/robots.txt) failed TLS verification twice. The [municipal library page](https://www.pennsville.org/225/Public-Library) confirms the name, city and state but only describes books, technology and programming in general terms. No specific benefit was confirmed there.
+- NJ0274 mentions a $5 nonresident fee in its history of the 1954 opening. The current rules require paid nonresident membership without stating an amount. Left the amount unknown.

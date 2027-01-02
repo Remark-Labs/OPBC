@@ -1,9 +1,37 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.bighorncountymt.gov/173/Library",
-    "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
-    "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+  "proofs": [
+    {
+      "url": "https://www.bighorncountymt.gov/173/Library",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt35a-2027-01-02.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://www.bighorncountymt.gov/173/Library"
+      ],
+      "name": "Big Horn County Library",
+      "location": "Hardin, MT"
+    },
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-members-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29"
+      ],
+      "linked_to": "https://www.bighorncountymt.gov/173/Library"
+    },
+    {
+      "url": "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-program-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+      ],
+      "linked_to": "https://www.bighorncountymt.gov/173/Library"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
