@@ -2790,6 +2790,40 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-02 · Worker 5 · Batch 29
+- MA0344 returned identical pass information at two differently capitalized URLs. Counted the program once. Combined repeated Things categories across branches and used the specific policy on certified communities.
+- MA0350 applied the specific hotspot fee to hotspots only. Excluded truncated database descriptions and service price rows without a benefit sentence.
+- MA0345 verified the destination domain against the Worthington address. Omitted published access credentials, a museum listing without a borrowing sentence and unrelated portfolio text in the catalog page.
+- MA0346 used the town’s Fiske Public Library pages. Excluded the separate Boston eCard and a reading challenge with inconsistent years.
+- MA0351 excluded book club schedule fragments and an external read-aloud resource with no stated local benefit.
+- MA0348 held. The MBLC record 646 names Grace Hall Memorial Library. The municipal library page lacks that name and the CW MARS catalog disallows reading. No catalog content requested.
+- MA0352 public name Hyannis Public Library matches 401 MAIN ST. and ZIP 02601 on the contact page. The policy page also spells out Association. Excluded suspended exam proctoring.
+- MA0355 used the card policy’s individual registration terms for workers and out-of-state borrowers. Recorded hold instructions for Tonie toys and backpack kits separately from the no-holds tool inventory.
+- MA0353 matched the redirected website to 2160 Main Street. Excluded open web resources and policy downloads.
+- MA0354 museum pass page lists $5 per day late and the policy table lists $10 per day. Left the fee unconfirmed. Preserved the game spelling Crocket from the loan list.
+- MA0356 has no identified public site. The separate Eldredge library in Chatham has a different street address.
+- MA0358 recorded the CLAMS registration sentence. Omitted the computer, Wi-Fi, copying, fax and space list because it gives labels and rates without supporting sentences.
+- MA0359 omitted scanning because the services page both lists it and says it is unavailable. Separated the billed-item return terms from ordinary overdue fines.
+- MA0364 excluded the unrelated robots redirect and the municipal building address on Hardwick’s library directory. No content requested from the redirected host.
+- MA0365 held. Harwich Port Library lists 49 Bank Street. Survey street is 49 LOWER BANK ST. The history page spells out Association but does not show the city and state.
+- MA0366 held. Chase Library gives 7 Route 28, West Harwich MA 02671. Original street 7 MAIN ST. differs. The association name alone cannot confirm this alias.
+- MA0360 excluded inconsistent Register start dates, the archive access code and downloadable policies. Museum and park passes have individual admission terms.
+- MA0361 held. West Falmouth Library omits Inc. The street uses Hwy rather than the survey spelling HGHWY. The 02540 ZIP accompanies Falmouth while West Falmouth is paired with mailing ZIP 02574.
+- MA0363 held. James White Memorial Library matches 5 Washburn Road, but East Freetown, MA02717 has the state joined to the ZIP. No independent state token in that address. Kept the original text unchanged.
+- MA0368 paired the borrowing sentence with the currently available inventory only. Omitted database labels, discontinued products and Boston resources.
+- MA0370 TLS certificate verification failed twice for the directory host. Kept certificate checks in place and recorded site_unreachable.
+- NC0001 used the Winton branch’s NNLM listing and the municipal membership statement. The listed homepage is disallowed. No content retrieved.
+- MA0375 access denied after robots allowed the municipal page. This is neither a robots exclusion nor evidence of an outage.
+- MA0362 is independent of Falmouth Public Library. Used Woods Hole’s own borrowing terms and museum passes.
+- NC0003 held. Avery-Mitchell-Yancey Regional Library. Yancey County reports becoming independent in 2025. Former regional domain redirected to a parking-style host, which was not followed.
+- MA0371 used the library’s own Google Sites pages. Excluded bare database names, public computer and wireless labels, and outside community services.
+- MA0376 pass terms on the physical pass take priority according to the library. Omitted database labels without supporting sentences.
+- NC0002 matched the state library listing for Ashe County Public Library within Appalachian Regional Library to 148 Library Drive. Kanopy and Kanopy Kids are Ashe County only. Registration policy is a PDF.
+- NC0004 card requirements mention employment, school and property but separately specify a $10 annual nonresident fee. Did not infer a waiver. Book van devices were described for use during visits only.
+- NC0006 separated virtual student entitlements from regular Libby limits. The $10 and $50 amounts are annual renewal tiers. Excluded account setup examples and fee rows without service sentences.
+- MA0377 omitted linked museum names without explicit admission details and outside notary referrals. Fax pricing does not specify exactly ten pages.
+- MA9024 preserved the Library of Things titles without assuming kit contents. Omitted ambiguous fax rates after the first page and the independent Boston eCard. Used the museum reservation terms without inferring specific venues.
+
 ## 2027-01-02 · Worker 5 · Batch 28
 - MA0311 applied the more specific Library of Things rules to the examples on the borrowing page. Omitted directory fragments that lack an offer sentence and retained the recipe search sentence only.
 - MA0312 technology and printing pages disagree on printing, copying and scanning rates. Retained both sources and left prices unknown. The card policy specifies documented student and taxpayer waivers for out-of-state cards.
