@@ -1,8 +1,47 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://kyunbound.overdrive.com/support/card",
-    "https://kdla.ky.gov/Library-Support/directors-toolkit/Pages/StatewideConsortiums.aspx"
+  "proofs": [
+    {
+      "url": "https://librarycardcatalog.com/systems/ky/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-ky-system-2027-01-02.txt.gz",
+      "role": "directory",
+      "sources": [
+        "https://librarycardcatalog.com/systems/ky/"
+      ],
+      "name": "Pike County Public Library District",
+      "location": "Pikeville KY 41501"
+    },
+    {
+      "url": "https://kpla.org/public-library-directory/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-ky-kpla-2027-01-02.txt.gz",
+      "role": "association",
+      "sources": [
+        "https://kpla.org/public-library-directory/"
+      ],
+      "linked_to": "https://librarycardcatalog.com/systems/ky/"
+    },
+    {
+      "url": "https://kyunbound.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-ky-members-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://kyunbound.overdrive.com/support/card"
+      ],
+      "linked_to": "https://librarycardcatalog.com/systems/ky/"
+    },
+    {
+      "url": "https://kdla.ky.gov/Library-Support/directors-toolkit/Pages/StatewideConsortiums.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "id-ky-digital-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://kdla.ky.gov/Library-Support/directors-toolkit/Pages/StatewideConsortiums.aspx"
+      ],
+      "linked_to": "https://librarycardcatalog.com/systems/ky/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
