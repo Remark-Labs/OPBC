@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://nippersinklibrary.org/",
-    "https://nippersinklibrary.org/about-us/",
-    "https://nippersinklibrary.org/about-us/library-cards/",
-    "https://nippersinklibrary.org/about-us/meeting-rooms/",
-    "https://nippersinklibrary.org/about-us/mini-food-pantry/",
-    "https://nippersinklibrary.org/about-us/policies/",
-    "https://nippersinklibrary.org/about-us/printing/",
-    "https://nippersinklibrary.org/resources/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://nippersinklibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Nippersink Library",
+      "location": "Richmond, IL",
+      "sources": [
+        "https://nippersinklibrary.org/",
+        "https://nippersinklibrary.org/about-us/library-cards/",
+        "https://nippersinklibrary.org/resources/",
+        "https://nippersinklibrary.org/about-us/meeting-rooms/",
+        "https://nippersinklibrary.org/about-us/printing/",
+        "https://nippersinklibrary.org/about-us/mini-food-pantry/",
+        "https://nippersinklibrary.org/about-us/policies/",
+        "https://nippersinklibrary.org/about-us/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -5047,6 +5047,13 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, source review IL0347–IL0421
+
+- Verified Kitchell Memorial Library and Pecatonica. The [Nippersink homepage](https://nippersinklibrary.org/) and [North Suburban homepage](https://www.northsuburbanlibrary.org/) match the survey streets and ZIPs under shorter names. Used the Loves Park branch for North Suburban.
+- IL0352. Excluded an artist’s birthplace and the Morton Community Foundation donation address. IL0383. The library is at 603 South Division but the village footer gives 406 South Division. Did not combine those lines.
+- IL0358, IL0359 and IL0363 use Mt. in place of Mount or lack a complete city match. Kept Brehm offline after the prior rate limit. IL0367 prints Jeffery where the survey spells Jeffrey. IL0376 adds East to Main Street. IL0393 omits the street type. Left these differences unresolved.
+- IL0412. The two contact links lead to separate pages, neither with a confirmed library location. IL0347, IL0349, IL0361, IL0362, IL0364, IL0368, IL0379, IL0388, IL0394, IL0397, IL0411 and IL0413 lack a complete match within the eight pages already read.
+
 ## Worker 2, 2027-01-02, source review IL0309–IL0346
 
 - Confirmed Malta using the full name and footer address on its homepage, Marquette Heights and Millstadt. The [Maple Park homepage](https://sites.google.com/site/mapleparklibrary/) omits District but matches the survey street and ZIP, with a PO box between street and city.
