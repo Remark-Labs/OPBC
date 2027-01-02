@@ -1,0 +1,72 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Loans and renewals",
+      "details": "Books circulate for two weeks, periodicals for one week and movies for three days. Renew once in person or by phone.",
+      "limits": "Five books or videos without prior approval. Daily late fines capped at item cost. Books cost five cents per day. The policy prints the video rate as “0.25 cents” per day.",
+      "restrictions": "Borrowing stops when a book or video is two weeks overdue until materials are returned and fines paid.",
+      "url": "https://libs.ne.gov/Policies.asp?City=Pilger",
+      "date_read": "2027-01-02",
+      "quote": "Books may be borrowed for two weeks. Periodicals may be borrowed for one week. Movies, DVD and VHS, may be borrowed for three days with the option for renewal on all materials of one time. Renewals may be done by phone, or in person.\nNo more than five books/ videos may be checked out by any individual without prior approval of the librarian.",
+      "additional_sources": [
+        {
+          "url": "https://libs.ne.gov/Policies.asp?City=Pilger",
+          "date_read": "2027-01-02",
+          "quote": "Fines shall be charged on overdue books at the rate of five cents per calander day. The fine charged will not exceed the cost of the book."
+        },
+        {
+          "url": "https://libs.ne.gov/Policies.asp?City=Pilger",
+          "date_read": "2027-01-02",
+          "quote": "Videos will be loaned out for a period of 3 days. Fines shall be charged on overdue videos at the\nrate of 0.25 cents per calendar day. The fine charged will not exceed the cost of the video.\nAny patron who has a book or video that is two or more weeks overdue may not check out any additional materials until all fines are paid and materials are returned."
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary Loan",
+      "details": "Postage is the only current charge and may be passed to the patron.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://libs.ne.gov/Policies.asp?City=Pilger",
+      "date_read": "2027-01-02",
+      "quote": "Inter-library Loan\nThe charge for inter -library loan may be passed on to the patron. Currently, the only charge is to pay for the postage."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Use library computers.",
+      "limits": "unknown",
+      "restrictions": "Direct supervision by the librarian required.",
+      "url": "https://libs.ne.gov/Policies.asp?City=Pilger",
+      "date_read": "2027-01-02",
+      "quote": "Computers are available for use under the direct supervision of the librarian."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://libs.ne.gov/?LibID=NE0179",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://libs.ne.gov/services.asp?LibID=NE0179",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://libs.ne.gov/Policies.asp?City=Pilger",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-03.txt.gz"
+    }
+  ]
+}
