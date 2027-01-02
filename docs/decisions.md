@@ -5336,6 +5336,16 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, Illinois collection from IL0603
+
+- Checked 27 systems in the [Illinois directory](https://publiclibraries.com/state/illinois/). Filed 25 through IL0667 with 19 verified library sites. No confirmed wrong assignments, removals or re-citations.
+- IL0603 omitted the unavailable board room and conflicting overdue threshold. [West Union’s L2 profile](https://librarylearning.org/west-union-district-library) points to wudp.illshareit.com, which excludes ChatGPT-User. IL0608 excludes OPBCResearch. IL0637 and IL0667 exclude GPTBot.
+- Illinois L2 and searches by name and phone found no separate library website for Farmersville or Ramsey. Ramsey’s municipal site excludes OPBCResearch.
+- IL0610 has conflicting guardian rules for ages 16 and 17. IL0612 omitted the forthcoming student card and left age 18 unresolved. IL0614 has explicit curbside instructions. IL0634 omitted generic hoopla text. IL0636 left the DVD renewal count unknown. IL0641 confirms the district name on About. IL0644 omitted unsupported museum logos.
+- IL0614, IL0640, IL0662 and IL0666 match the full survey street and ZIP. Postal boxes are separate from the matching street addresses. IL0662 gives no numeric monthly hoopla cap. IL0664’s public Wi-Fi sentence was saved without the network credentials. IL0666 excludes student cards from digital borrowing.
+- IL0638 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Glen Carbon Centennial Library District](https://glencarbonlibrary.org/). Eight local pages show Glen Carbon Centennial Library and 198 S. Main, Glen Carbon, IL 62034. The roster includes District and the survey lists 198 SOUTH MAIN STREET. The site omits the street type, so the alias remains unverified.
+- IL0645 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Creston-Dement Public Library District](https://www.crestonlib.org/). Local name omits District. The site lists 201 N Main St, Creston IL 60113, while the survey has 107 SOUTH MAIN STREET. Number and direction differ. No alias approved.
+
 ## Worker 2, 2027-01-02, Illinois collection from IL0575
 
 - Checked 26 systems in the [Illinois directory](https://publiclibraries.com/state/illinois/). Filed 25 through IL0602. Thirteen local sites confirmed their identities. No wrong assignments, removals or re-citations.
