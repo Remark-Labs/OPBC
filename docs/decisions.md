@@ -5103,6 +5103,28 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NY0139–NY0161. The [Finger Lakes public page](https://www.flls.org/public/) lists towns and links to local sites. The town labels lack full roster names. The borrowing pages do not supply individual membership evidence. [Seneca Falls](https://senecafallslibrary.org/about-us/services/) names Candor, Spencer and Groton as members but is a peer library. Kept these links unresolved. The Waterloo site prints “waterloo, ny” on its history page, which lacks the required uppercase state code or full state name.
 - CT0030, CT0033, CT0101, CT0109, CT0143 and CT0162. Reviewed the public names against the original survey street and ZIP. North Branford Libraries lists Atwater Memorial Library at the survey address. Kept the branch label in the snapshot. Bakerville’s independent site is confirmed, but its separate catalog uses the shorter name and remains unresolved.
 
+## 2027-01-02 · Worker 1 · Fifteenth collection batch and two earlier identities
+
+- NY0164. The [robots file](https://www.thebcpl.org/robots.txt) explicitly disallowed / on 2027-01-01. Recorded blocked_by_robots without requesting content.
+- NY0165. The copy page says five computers and the computer page says three. Omitted the count. The first-come rule and session limits are on the dedicated computer page.
+- NY0166. The hotspot policy lists $3 per overdue day but the use guide says $5 per day capped at $15. Left the rate unconfirmed. Used the specific circulation policy for video games and pass terms, and limited the confirmed free hold to available local items requested by phone. The first five pages were read January 1, the final three January 2.
+- NY0167. On 2027-01-02 the town listing redirected to cms8.revize.com/revize/fentonny/Library/Fentonlibrary.htm. The [destination robots rules](https://cms8.revize.com/robots.txt) denied that path. No destination content requested.
+- NY0168. The one-week attraction pass loan is a complete sentence without terminal punctuation. No specific destination is identified. The truncated spice announcement was excluded.
+- NY0170. The linked Four County Research Center path was disallowed by its host. No catalog page requested. The library’s separate internet policies establish access, guest identification, wireless hours and print charges.
+- NY0171. The service pages explicitly withdraw notary service and interlibrary loan. The policy still allows holds on member items. The fine-free statement applies specifically to Vestal materials, while the renewal section mentions possible late charges. Preserved both passages.
+- NY0175. Accepted complete service descriptions lacking terminal punctuation. Wi-Fi mentions both 24/7 and open hours, so no availability schedule was inferred. The museum is on site, with no pass or admission terms stated.
+- NY0176. On 2027-01-02 the [New Berlin Library site](https://libraries.4cls.org/newberlin/wp/) returned HTTP 500 twice with backoff after the system robots check. Provisional site_unreachable for coordinator retry.
+- NY0179. The digital page attributes media collectively to Libby and hoopla, so the records do not assign movies or music to either app individually. Sensory kits appear only as a heading.
+- NY0180. State directory index.html returned 404. [New York 211](https://search.211newyork.org/search/350d1342-2e9f-5503-9f6e-90d3847d2f18) identifies the same 4CLS directory and 7 East Main Street address as the live WordPress site.
+- NY0181. State directory path ending in /wp/ returned 404. Confirmed name and South New Berlin street address on the Four County parent page.
+- NY0185. Identity pending. The state directory identifies Cannon Free Library in Delhi, NY but none of the eight cached pages on the library host contains Delhi together with the state. No extra page requested.
+- NY0188. The June fishing equipment promotion appears as a seasonal post title without current loan terms. Omitted it.
+- NY0189. The directory domain failed DNS resolution. New York 211 lists the Four County site at the matching address. Used that library site for evidence.
+- NY0170. The Nineveh homepage prints 3029 NY-7. The FY 2024 survey uses 3029 NY STATE HWY 7 and abbreviates the library name. Kept pending.
+- NY0177. Guernsey Memorial Library at 3 Court Street, Norwich, NY 13815 matches the survey address and ZIP for Guernsey Memorial Library of Norwich.
+- NY0190. The library card page gives 42 member libraries. Applied that count only to Sidney. The room fee schedule distinguishes verified local groups, other nonprofits and private bookings. Omitted general web links and the dated Coursera announcement.
+- CT0179 and DE0022. Verified the public names of Guilford Smith Memorial Library and Wilmington Library against the original survey street and ZIP. Wilmington’s downtown location gives 10 E 10th Street. Its mailing box and other branch addresses were excluded from the match.
+
 ### Worker 3 · Third identity review, after PR #264
 
 - CO0017. The municipal page names Cañon City Public Library and gives its location as Canon City, CO. Kept each spelling as published.

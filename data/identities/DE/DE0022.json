@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://wilmington.lib.de.us/",
-    "https://wilmington.lib.de.us/emedia-2/",
-    "https://wilmington.lib.de.us/meeting-rooms/",
-    "https://wilmington.lib.de.us/meeting-rooms/downtown-rooms/",
-    "https://wilmington.lib.de.us/meeting-rooms/nb-meeting-rooms/",
-    "https://wilmington.lib.de.us/meeting-rooms/noma-meeting-rooms/",
-    "https://wilmington.lib.de.us/wilmington/",
-    "https://wilmington.lib.de.us/wilmington/ask-a-reference-librarian/"
+  "proofs": [
+    {
+      "url": "https://wilmington.lib.de.us/meeting-rooms/downtown-rooms/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-local-1.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://wilmington.lib.de.us/",
+        "https://wilmington.lib.de.us/meeting-rooms/",
+        "https://wilmington.lib.de.us/meeting-rooms/noma-meeting-rooms/",
+        "https://wilmington.lib.de.us/meeting-rooms/nb-meeting-rooms/",
+        "https://wilmington.lib.de.us/emedia-2/",
+        "https://wilmington.lib.de.us/meeting-rooms/downtown-rooms/",
+        "https://wilmington.lib.de.us/wilmington/",
+        "https://wilmington.lib.de.us/wilmington/ask-a-reference-librarian/"
+      ],
+      "name": "Wilmington Library",
+      "location": "Wilmington, DE"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
