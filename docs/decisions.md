@@ -4638,6 +4638,28 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 
 Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lists $25 annually for eligible out-of-county residents. [About Us](https://www.headlandlibrary.org/about-us.html) lists $10 annually. Both passages are archived. Leave the fee unknown pending clarification.
 
+## Worker 2, 2027-01-02, twenty-ninth batch
+
+- IL0363 pending. After the earlier delay expired, the [homepage](https://mtvbrehm.org/) and [circulation page](https://mtvbrehm.org/departments/circulation-department/) succeeded. The [eBooks page](https://mtvbrehm.org/my-account/ebooks/) returned HTTP 429 at 00:58 UTC with a 3,600-second retry interval. Stopped collection until at least 01:58 UTC. Retain the two successful pages for resumption.
+- IL0363 resumed. Used only the two successful January 2 pages. The dated fine-free announcement governs late fees. Replacement charges still apply to lost materials. No further Brehm requests.
+- IL0437. The Library of Things checkout sentence and individual listings establish the loans. Applied the in-library exceptions for cables, headphones, laptop and Chromebook.
+- IL0438. Potomac's card page only documents Cards for Kids. Did not generalize online registration to other applicants. The request link redirected to a form, which was skipped.
+- IL0440. [Illinois L2](https://librarylearning.org/princeton-public-library) confirms the domain. Excluded VHS transfers because the December 15 notice says equipment is unavailable despite the price list.
+- IL0441. [Illinois L2](https://librarylearning.org/lillie-m-evans-library-district) confirms the Princeville site. Used its FAQ for circulation rules and fees.
+- IL0442. Included the separate request-based reading tutoring offer. Excluded scheduled Tuesday homework tutoring.
+- IL0444. The Library of Things lists Balloon Pump under both patrons-only and public equipment. Counted it once with unknown restrictions. Used the homepage lending sentence with individual catalog labels and eligibility sections.
+- IL0446. [Illinois L2](https://librarylearning.org/rantoul-public-library) lists the www HTTP address. Its robots endpoint redirects to the bare HTTPS origin where crawling is denied.
+- IL0447. The [L2-listed Red Bud site](https://redbudpubliclibrary.weebly.com/) identifies [its successor](https://redbudpubliclibrary.org/). Counted both homepages toward the page cap and checked both hosts.
+- IL0450. The Ridge Farm website names Elwood District Carnegie Library and matches 104 N State Street and 217-247-2820. Excluded scheduled and seasonal activities.
+- IL0447 pending. The services page returned HTTP 429 at 01:07:08 UTC on January 2 with a 3,600-second retry interval. Stopped collection. Preserve the two successful homepages for resumption.
+- IL0447 resumed. The new homepage explicitly confirms outreach delivery by appointment, public computers and Wi-Fi. Used those cached sentences without retrying the limited host.
+- IL0462 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Rockford Public Library](https://www.rockfordpubliclibrary.org/). Robots allowed the homepage but it returned HTTP 403. Stopped without retrying or inferring a site outage.
+- IL0453. Used the published annual nonresident formula and the separate district-property exemption. The collections link redirected to a catalog. No catalog request was made.
+- IL0456. The [Coal Valley card page](https://www.robertrjoneslibrary.org/get-a-card) uses both Coal Valley and Robert R. Jones. The digital library explicitly describes the Boundless discontinuation and offers Palace Project. Omitted the older Boundless listing and counted the two Job and Career Accelerator listings once.
+- IL0458. Retained the separately described eRead Illinois service. The generic Boundless product description does not confirm current local access.
+- IL0460. Omitted the Brainfuse feature list and myLIBRO tagline as standalone evidence. The separate app instructions confirm holds and digital card storage.
+- IL0463. The Library of Things link redirected to a catalog search. Used the borrowing page for item limits. Combined duplicated alphabetical and subject listings and matched mobile apps with their database entries.
+
 ## 2027-01-02 · Worker 4 · AL0026–AL0048
 
 - AL0026 · The services page calls notarization free while the overview lists it among paid services. Retain both passages and omit a price.
