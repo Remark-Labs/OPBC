@@ -328,5 +328,37 @@
       "https://www.richland.org/fax--scan-services.html": "fax & scan services",
       "https://www.richland.org/our-policies.html": "Policies"
     }
+  },
+  "https://www.ecclibraries.info/members": {
+    "state": "IL",
+    "role": "vendor",
+    "heading": "Members — Electronic Content Consortium",
+    "match": "name"
+  },
+  "https://publiclibraries.com/state/illinois/": {
+    "state": "IL",
+    "role": "directory",
+    "heading": "Illinois Public Libraries",
+    "match": "office_row",
+    "vendor_urls": [
+      "https://www.ecclibraries.info/members",
+      "https://dlil.overdrive.com/support/card"
+    ]
+  },
+  "https://www.ecclibraries.info/": {
+    "state": "IL",
+    "role": "vendor",
+    "match": "collection",
+    "heading": "Electronic Content Consortium",
+    "service": "Digital Library of Illinois",
+    "quote": "The ECC currently manages the Digital Library of Illinois, an OverDrive consortium that provides digital books, audiobooks, and magazines to the member libraries.",
+    "types": [
+      "ebooks_and_audiobooks",
+      "newspapers_and_magazines"
+    ],
+    "membership_urls": [
+      "https://www.ecclibraries.info/members",
+      "https://dlil.overdrive.com/support/card"
+    ]
   }
 }

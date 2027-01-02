@@ -1,7 +1,47 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://dlil.overdrive.com/support/card"
+  "proofs": [
+    {
+      "url": "https://publiclibraries.com/state/illinois/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-il-office-2027-01-01.txt.gz",
+      "role": "directory",
+      "sources": [
+        "https://publiclibraries.com/state/illinois/"
+      ],
+      "name": "Bloomington Public Library",
+      "location": "Bloomington"
+    },
+    {
+      "url": "https://www.ecclibraries.info/members",
+      "date_read": "2027-01-02",
+      "snapshot": "id-ecc-member-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://www.ecclibraries.info/members"
+      ],
+      "linked_to": "https://publiclibraries.com/state/illinois/"
+    },
+    {
+      "url": "https://dlil.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-dlil.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://dlil.overdrive.com/support/card"
+      ],
+      "linked_to": "https://publiclibraries.com/state/illinois/"
+    },
+    {
+      "url": "https://www.ecclibraries.info/",
+      "date_read": "2027-01-02",
+      "snapshot": "ecc-collection-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://www.ecclibraries.info/"
+      ],
+      "linked_to": "https://www.ecclibraries.info/members"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

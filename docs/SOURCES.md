@@ -23,6 +23,13 @@ These fields support identity verification only. The build regenerates
 the extract alongside the roster. Validation checks its SHA-256 digest,
 all roster IDs, each alias address and each survey directory match offline.
 
+The [Illinois office phone extract](../data/illinois-phones.json)
+contains the administrative entity `PHONE` by `FSCSKEY` for 623 systems.
+It supports the state directory comparison together with the survey
+address, town, ZIP and county. The build regenerates the extract and
+validation checks its digest and IDs. Do not treat a phone as a website
+or as proof of access to any service.
+
 The [Montana extract](../data/montana-survey.json) keeps the same file’s
 state-assigned `LIBID` and `PHONE` for all 84 Montana systems. The builder
 regenerates it and validation checks its digest and IDs. Use the state ID

@@ -536,104 +536,25 @@
       "topic": "shared_ebooks",
       "type": "ebooks_and_audiobooks",
       "name": "Digital Library of Illinois",
-      "scope": "Libraries participating in Digital Library of Illinois, including Alsip-Merrionette Park Public Library District.",
-      "details": "Borrow e-books and audiobooks through OverDrive and place holds.",
+      "scope": "Libraries participating in the Electronic Content Consortium’s Digital Library of Illinois.",
+      "details": "Access digital books and audiobooks through the Digital Library of Illinois OverDrive collection.",
       "limits": "unknown",
-      "restrictions": "Participating library card.",
-      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
-      "url": "https://dlil.overdrive.com/support/card",
-      "date_read": "2027-01-01",
-      "additional_sources": [
-        {
-          "quote": "Support - Digital Library of Illinois - OverDrive",
-          "url": "https://dlil.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "EBOOKS",
-          "url": "https://dlil.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "AUDIOBOOKS",
-          "url": "https://dlil.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
-          "url": "https://dlil.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Alsip-Merrionette Park Public Library District",
-          "url": "https://dlil.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Antioch Public Library District",
-          "url": "https://dlil.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Arcola Public Library",
-          "url": "https://dlil.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Arthur Public Library District",
-          "url": "https://dlil.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        }
-      ]
+      "restrictions": "Available through member libraries.",
+      "quote": "The ECC currently manages the Digital Library of Illinois, an OverDrive consortium that provides digital books, audiobooks, and magazines to the member libraries.",
+      "url": "https://www.ecclibraries.info/",
+      "date_read": "2027-01-02"
     },
     {
       "topic": "shared_ebooks",
       "type": "newspapers_and_magazines",
       "name": "Digital Library of Illinois",
-      "scope": "Libraries participating in Digital Library of Illinois, including Alsip-Merrionette Park Public Library District.",
-      "details": "Access the digital magazine collection through OverDrive.",
+      "scope": "Libraries participating in the Electronic Content Consortium’s Digital Library of Illinois.",
+      "details": "Access digital magazines through the Digital Library of Illinois OverDrive collection.",
       "limits": "unknown",
-      "restrictions": "Participating library card.",
-      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
-      "url": "https://dlil.overdrive.com/support/card",
-      "date_read": "2027-01-01",
-      "additional_sources": [
-        {
-          "quote": "Support - Digital Library of Illinois - OverDrive",
-          "url": "https://dlil.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Magazines",
-          "url": "https://dlil.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
-          "url": "https://dlil.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Alsip-Merrionette Park Public Library District",
-          "url": "https://dlil.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Antioch Public Library District",
-          "url": "https://dlil.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Arcola Public Library",
-          "url": "https://dlil.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Arthur Public Library District",
-          "url": "https://dlil.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        }
-      ]
+      "restrictions": "Available through member libraries.",
+      "quote": "The ECC currently manages the Digital Library of Illinois, an OverDrive consortium that provides digital books, audiobooks, and magazines to the member libraries.",
+      "url": "https://www.ecclibraries.info/",
+      "date_read": "2027-01-02"
     },
     {
       "topic": "shared_ebooks",
@@ -1428,11 +1349,6 @@
       "snapshot": "il-media.txt.gz"
     },
     {
-      "url": "https://dlil.overdrive.com/support/card",
-      "date_read": "2027-01-01",
-      "snapshot": "il-dlil.txt.gz"
-    },
-    {
       "url": "https://alliance.overdrive.com/support/card",
       "date_read": "2027-01-01",
       "snapshot": "il-alliance.txt.gz"
@@ -1536,6 +1452,11 @@
       "url": "https://www.calumetcitypl.org/library-cards/",
       "date_read": "2027-01-02",
       "snapshot": "il069c.txt.gz"
+    },
+    {
+      "url": "https://www.ecclibraries.info/",
+      "date_read": "2027-01-02",
+      "snapshot": "ecc-collection-2027-01-02.txt.gz"
     }
   ]
 }

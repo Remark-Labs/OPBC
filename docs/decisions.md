@@ -86,6 +86,46 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Digital Library of Illinois
+
+Checked all 22 systems with Digital Library of Illinois claims, including
+Greenfield, whose source identity was already verified. Resolved the
+other 21. Confirmed wrong assignments 0. Of 65 local perks, removed 0
+and re-cited 44. Re-cited two state entries and removed none. Preserved
+all 22 local access reviews, retries and card answers. None of these
+partner corrections establishes a new local read.
+
+- The [Electronic Content Consortium](https://www.ecclibraries.info/)
+  explicitly provides digital books, audiobooks and magazines to members.
+  Its [member list](https://www.ecclibraries.info/members) gives the
+  matching names for 18 systems. [OverDrive](https://dlil.overdrive.com/support/card)
+  supplies 21 exact names. Seventeen appear on both lists with the
+  matched spelling. The operator establishes the formats and the named
+  roster establishes participation. Removed the generic card sentence,
+  navigation labels and unverified claims about holds and eligibility.
+- Arcola uses the operator’s district entry. Retired the January 1
+  OverDrive excerpt with the shortened name. For Bartlett, Bethalto
+  and Kansas used the provider’s full names rather than matching on
+  abbreviated labels. Greenfield appears on the provider’s list but
+  was absent from the operator’s list. Kept the direct provider entry
+  with the previously verified local site. The list discrepancy remains.
+- For the other 21, matched the archived [Illinois directory](https://publiclibraries.com/state/illinois/)
+  to the survey street, city, ZIP, county and phone. Antioch’s museum
+  partner includes North on Main Street. The directory and survey both
+  omit North. The [SHARE list](https://share.illinoisheartland.org/connect/member-libraries)
+  independently places Goose Creek District Library at the same address
+  and phone as Goose Creek Township Carnegie Library in the directory.
+  Both digital rosters use that alternate name. SHARE separates Du Quoin
+  and shortens Township to Twp for Blue Ridge. Each row independently
+  matches the survey office and phone.
+- An Illinois Heartland robots connection failed certificate verification.
+  No pages were requested on that host. The separately hosted SHARE
+  evidence was already archived. No excluded library sites were visited.
+- Count the known generic card prompt separately as primary and additional
+  evidence in the progress report. A perk with both counts once, under
+  primary. The original recount and this live inventory cover different
+  repository snapshots. Other Illinois collections still need review.
+
 ## 2027-01-02 · Remaining Montana local sites
 
 Checked 12 flagged systems with 176 perks. Resolved the 12 source
