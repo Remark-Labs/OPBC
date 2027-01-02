@@ -1,12 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://dightonlibrary.org/",
-    "https://dightonlibrary.org/frequently-asked-questions/",
-    "https://dightonlibrary.org/library-services/",
-    "https://dightonlibrary.org/librarycardapplication/",
-    "https://dightonlibrary.org/research/",
-    "https://dightonlibrary.org/trustees/policies/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://dightonlibrary.org/hours-directions/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Dighton Public Library",
+      "location": "Dighton, MA",
+      "sources": [
+        "https://dightonlibrary.org/",
+        "https://dightonlibrary.org/research/",
+        "https://dightonlibrary.org/library-services/",
+        "https://dightonlibrary.org/trustees/policies/",
+        "https://dightonlibrary.org/frequently-asked-questions/",
+        "https://dightonlibrary.org/librarycardapplication/",
+        "https://dightonlibrary.org/hours-directions/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
