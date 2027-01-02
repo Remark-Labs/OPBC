@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.wetumpkalibrary.com/",
-    "https://www.wetumpkalibrary.com/165/Services",
-    "https://www.wetumpkalibrary.com/206/Digital-Library",
-    "https://www.wetumpkalibrary.com/207/Genealogy-Reference",
-    "https://www.wetumpkalibrary.com/208/Interlibrary-Loan",
-    "https://www.wetumpkalibrary.com/213/Photo-Copying-Scanning-Faxing",
-    "https://www.wetumpkalibrary.com/233/Membership-Requirements",
-    "https://www.wetumpkalibrary.com/234/Library-Policies"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.wetumpkalibrary.com/207/Genealogy-Reference",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Wetumpka Public Library",
+      "location": "Wetumpka, AL",
+      "sources": [
+        "https://www.wetumpkalibrary.com/",
+        "https://www.wetumpkalibrary.com/165/Services",
+        "https://www.wetumpkalibrary.com/206/Digital-Library",
+        "https://www.wetumpkalibrary.com/207/Genealogy-Reference",
+        "https://www.wetumpkalibrary.com/233/Membership-Requirements",
+        "https://www.wetumpkalibrary.com/234/Library-Policies",
+        "https://www.wetumpkalibrary.com/208/Interlibrary-Loan",
+        "https://www.wetumpkalibrary.com/213/Photo-Copying-Scanning-Faxing"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

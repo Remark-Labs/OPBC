@@ -1,14 +1,35 @@
 {
-  "proofs": [],
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www1.youseemore.com/sheffieldpl/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Sheffield Public Library",
+      "location": "Sheffield, AL",
+      "sources": [
+        "https://www1.youseemore.com/sheffieldpl/",
+        "https://www1.youseemore.com/sheffieldpl/contentpages.asp?loc=63",
+        "https://www1.youseemore.com/sheffieldpl/contentpages.asp?loc=42",
+        "https://www1.youseemore.com/sheffieldpl/contentpages.asp?loc=35",
+        "https://www1.youseemore.com/sheffieldpl/contentpages.asp?loc=68",
+        "https://www1.youseemore.com/sheffieldpl/contentpages.asp?loc=82"
+      ]
+    },
+    {
+      "role": "library",
+      "url": "https://www.youseemore.com/sheffieldpl/contentpages.asp?loc=62",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-2.txt.gz",
+      "name": "Sheffield Public Library",
+      "location": "Sheffield, AL",
+      "sources": [
+        "https://www.youseemore.com/sheffieldpl/contentpages.asp?loc=62"
+      ]
+    }
+  ],
   "unresolved": [
-    "https://sheffieldalabama.gov/government/departments/library/",
-    "https://www1.youseemore.com/sheffieldpl/",
-    "https://www1.youseemore.com/sheffieldpl/contentpages.asp?loc=35",
-    "https://www1.youseemore.com/sheffieldpl/contentpages.asp?loc=42",
-    "https://www1.youseemore.com/sheffieldpl/contentpages.asp?loc=63",
-    "https://www1.youseemore.com/sheffieldpl/contentpages.asp?loc=68",
-    "https://www1.youseemore.com/sheffieldpl/contentpages.asp?loc=82",
-    "https://www.youseemore.com/sheffieldpl/contentpages.asp?loc=62"
+    "https://sheffieldalabama.gov/government/departments/library/"
   ],
   "attempted": null
 }

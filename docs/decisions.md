@@ -4900,3 +4900,9 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - Shard 6 · ND0092 · The directory spelling failed DNS. Williston’s consortium-listed site excluded automated reading. No content requested there. A vendor’s general card instructions did not substantiate a benefit.
 - Shard 6 · NE0046 · The services list contains labels without supporting sentences. No benefits recorded.
 - Shard 6 · AZ0036, AZ0048, AZ0110, AZ0161, AZ0163, AZ0164 · Matched the municipal sites and district entries against roster names and locations. Re-read Scottsdale’s uncited homepage for its address. Winslow’s district member page verifies the county sources only. The municipal sources remain unresolved.
+
+### Shard 4 · Alabama identity review AL0047–AL0107 · 2027-01-02
+
+- AL0064 · [Sheffield](https://sheffieldalabama.gov/government/departments/library/) names Sheffield Library. The phone number matches both library catalog hosts. Verified those hosts separately and left the city page open.
+- AL0076 · The [library resource list](https://www.alcpl.org/online-resources/) includes a description of the City of Athens. A city description and a separate reference to a historical figure from Athens do not establish the library address.
+- AL0099 · The cooperative directory identifies Hueytown and links to its site. The eight pages in the record do not include this directory. Kept the supporting text locally for review.
