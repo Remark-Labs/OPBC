@@ -5450,6 +5450,16 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, Illinois IL0668 through Maine ME0005
+
+- Checked 25 systems against the [Illinois](https://publiclibraries.com/state/illinois/) and [Maine](https://publiclibraries.com/state/maine/) directories. Verified 18 library sites. No confirmed wrong assignments, removals or re-citations.
+- [Pembroke](https://librarylearning.org/pembroke-public-library-district) lists Central Road while the survey uses Street. No alias. Neither L2 nor independent searches yielded a separate site for Pembroke or [Kinmundy](https://librarylearning.org/kinmundy-public-library). Phoenix searches by exact name, street and phone found directories only. The Phoenix L2 slug returned 404.
+- IL0669 quotes conflicting $155.60 and $149.60 household fees and inconsistent installment amounts. Left the amount unknown. FAQ and policy also disagree on renewal counts and computer reservations. IL0670’s weekday curbside times conflict. IL0687 omits future databases and IL0689 omits app labels without sentences.
+- IL0691 lists a sponsored Pierce card alongside its paid option. IL0692’s local site has catalog login labels only. The municipal page does not identify the full library name. IL0693 confirms District on About. IL0694’s 2003 disability policy names Newman Township Library, so no benefits were attributed from it.
+- [Carrier Mills-Stonefort](https://librarylearning.org/carrier-mills-stonefort-public-library-district) and [Charles B. Phillips](https://librarylearning.org/charles-b-phillips-public-library-district) failed both HTTPS and listed HTTP robots requests. IL0696 gives a guest computer fee alongside a valid-card requirement. IL0700 retains headings adjacent to digital service sentences. Galatia excludes GPTBot.
+- IL8005 omits differing ebook collection sizes. IL8032 matches the original survey address and ZIP including the street type. IL8033 specifies computer rules only above and below age twelve.
+- Maine’s state website returned HTTP 403 for robots.txt. No state pages requested. ME0002 yielded directory results only. ME0001 documents Portland card registration at Acton. ME0004 announces a February 2, 2027 switch, so Libby is excluded from current services. No forms or sign-ins used.
+
 ## Worker 2, 2027-01-02, Illinois collection from IL0603
 
 - Checked 27 systems in the [Illinois directory](https://publiclibraries.com/state/illinois/). Filed 25 through IL0667 with 19 verified library sites. No confirmed wrong assignments, removals or re-citations.
