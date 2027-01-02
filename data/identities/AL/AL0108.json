@@ -15,11 +15,20 @@
         "https://www.cobpl.org/services/ask/",
         "https://www.cobpl.org/virtual/databases/"
       ]
+    },
+    {
+      "role": "parent",
+      "url": "https://www.jclc.org/resources/booksbyma.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-2.txt.gz",
+      "name": "Birmingham Public Library",
+      "location": "Birmingham, AL",
+      "sources": [
+        "https://www.jclc.org/resources/booksbyma.aspx",
+        "https://www.jclc.org/resources/ill.aspx"
+      ]
     }
   ],
-  "unresolved": [
-    "https://www.jclc.org/resources/booksbyma.aspx",
-    "https://www.jclc.org/resources/ill.aspx"
-  ],
+  "unresolved": [],
   "attempted": null
 }
