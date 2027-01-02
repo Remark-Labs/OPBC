@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.gilpinlibrary.org/",
-    "https://www.gilpinlibrary.org/cultural-pass.html",
-    "https://www.gilpinlibrary.org/meeting--study-room-reservations.html",
-    "https://www.gilpinlibrary.org/movies.html",
-    "https://www.gilpinlibrary.org/our-services.html"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.gilpinlibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Gilpin County Public Library",
+      "location": "Black Hawk, CO",
+      "sources": [
+        "https://www.gilpinlibrary.org/our-services.html",
+        "https://www.gilpinlibrary.org/cultural-pass.html",
+        "https://www.gilpinlibrary.org/meeting--study-room-reservations.html",
+        "https://www.gilpinlibrary.org/movies.html",
+        "https://www.gilpinlibrary.org/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

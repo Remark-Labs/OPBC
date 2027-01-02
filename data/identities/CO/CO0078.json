@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.mancoslibrary.org/",
-    "https://www.mancoslibrary.org/3d-printer",
-    "https://www.mancoslibrary.org/ebsco-database-access",
-    "https://www.mancoslibrary.org/hoopla",
-    "https://www.mancoslibrary.org/kanopy-movie-streaming",
-    "https://www.mancoslibrary.org/library-of-things",
-    "https://www.mancoslibrary.org/new-york-times-online",
-    "https://www.mancoslibrary.org/technology"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.mancoslibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Mancos Public Library",
+      "location": "Mancos CO",
+      "sources": [
+        "https://www.mancoslibrary.org/",
+        "https://www.mancoslibrary.org/library-of-things",
+        "https://www.mancoslibrary.org/technology",
+        "https://www.mancoslibrary.org/kanopy-movie-streaming",
+        "https://www.mancoslibrary.org/hoopla",
+        "https://www.mancoslibrary.org/new-york-times-online",
+        "https://www.mancoslibrary.org/ebsco-database-access",
+        "https://www.mancoslibrary.org/3d-printer"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -5333,3 +5333,8 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NJ0131, NJ0133, NJ0152, NJ0155 and NJ0161. Registered public name variants only after verifying the street address and ZIP against the original survey and saving both with the library name.
 - NJ0136. The municipal building address on the library page does not match the survey library street. Left the identity pending.
 - NJ0162. The library publishes 08350, while the survey gives 08530. The full name, city, state and 6 Lilly Street agree. Preserved the published ZIP in the snapshot. No name alias was used.
+
+### Shard 3 · Street address recheck · 2027-01-02
+
+- Compared the original survey and saved public pages after PR #310. CO0050 uses Hwy for Highway, CO0078 uses 1st for First and NJ0025 uses DR for Drive. The house numbers, street types, directions and ZIP codes agree.
+- CO0087 prints the complete street before a PO box. Kept both in the snapshot and the full survey street in the registry. CO9025 prints 200 Hwy 72 N for 200 HIGHWAY 72 NORTH. Preserved the north direction.
