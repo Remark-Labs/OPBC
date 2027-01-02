@@ -4921,6 +4921,14 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, source review FL0258–IL0034
+
+- Verified six Illinois systems. IL0023, IL0028 and IL0032 match the survey street and ZIP under the local names Assumption Public Library, Auburn Public Library and Barrington Area Library.
+- IL0023. The [city page](https://www.cityofassumption.org/library) and the Illinois Heartland SHARE directory identify the same address. Linked the existing [Rolling Prairie](https://rpls.overdrive.com/support/card) member entry for Assumption Public Library District to the city proof. The district name is unique in Illinois. Kept the local benefit review open.
+- FL8002. The homepage inserts “(on Hwy 98)” between the survey street and city. Retained the exact text locally and reported it for review. FL0259 identifies Bronson as one community served. GU0001 uses Hagåtña where the survey uses Agana.
+- FL0258, FL8001, FL8003, IL0003, IL0015, IL0016, IL0018, IL0024 and IL0034 lack an independent local proof. Kept the partner reviews and access restrictions.
+- IL0006, IL0007, IL0008, IL0009, IL0011 and IL0013 lack the required name and location together. IL0029 mentions the district foundation on a page about Aurora residents. Kept the library identity open.
+
 ## Worker 2, 2027-01-02, source review FL0036–FL0255
 
 - Verified six systems. FL0047 names Martin County Library System on the card page and gives a Stuart contact at 2401 SE Monterey Road. The survey lists 2351 SE Monterey Road. FL0065 lists its administrative office at the survey address under Pasco County Libraries.
