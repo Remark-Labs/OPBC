@@ -1,13 +1,41 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://sites.google.com/site/ekalakapubliclibrary/",
-    "https://sites.google.com/site/ekalakapubliclibrary/beanstack",
-    "https://sites.google.com/site/ekalakapubliclibrary/catalog",
-    "https://sites.google.com/site/ekalakapubliclibrary/internet-usage-policy",
-    "https://sites.google.com/site/ekalakapubliclibrary/montana-library-2-go",
-    "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
-    "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+  "proofs": [
+    {
+      "url": "https://sites.google.com/site/ekalakapubliclibrary/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-mt26a-2027-01-01.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://sites.google.com/site/ekalakapubliclibrary/",
+        "https://sites.google.com/site/ekalakapubliclibrary/internet-usage-policy",
+        "https://sites.google.com/site/ekalakapubliclibrary/montana-library-2-go",
+        "https://sites.google.com/site/ekalakapubliclibrary/beanstack",
+        "https://sites.google.com/site/ekalakapubliclibrary/catalog"
+      ],
+      "name": "Ekalaka Public Library",
+      "location": "Ekalaka, Montana"
+    },
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-members-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29"
+      ],
+      "linked_to": "https://sites.google.com/site/ekalakapubliclibrary/"
+    },
+    {
+      "url": "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-program-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+      ],
+      "linked_to": "https://sites.google.com/site/ekalakapubliclibrary/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

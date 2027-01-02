@@ -5,12 +5,7 @@
     "non_residents": "unknown",
     "non_resident_fee": "unknown",
     "statewide": "unknown",
-    "reciprocal": {
-      "details": "Philipsburg cardholders may check out materials in Missoula and return them within the Partners network.",
-      "quote": "You may also visit any library within the Montana Partners Sharing Group (includes Drummond, Anaconda, and Missoula) and check-out materials with your Philipsburg Library card. These items may be returned at any library within the network.",
-      "url": "https://www.pburglibrary.org/find-anything-partners-sharing-grou",
-      "date_read": "2027-01-01"
-    },
+    "reciprocal": "unknown",
     "online_signup": "unknown"
   },
   "perks": [
@@ -67,43 +62,6 @@
           "date_read": "2027-01-01"
         }
       ]
-    },
-    {
-      "type": "borrowing_holds_and_fines",
-      "name": "Montana Shared Catalog Partners borrowing",
-      "details": "Use a Partner card at other libraries in the sharing group.",
-      "limits": "unknown",
-      "restrictions": "Partner library cardholders.",
-      "quote": "Patrons can use their Library cards at any Partner Library.",
-      "url": "https://greatfallslibrary.org/library-partner-sharing-and-interlibrary-loans/",
-      "date_read": "2027-01-01",
-      "additional_sources": [
-        {
-          "quote": "The MSC Partners Resource Sharing Group (Partners) is a consortium of libraries within the Montana Shared Catalog. Each Partner library opens its collections to the cardholders of all Partner libraries. Within the consortium, a Partner library cardholder in one community can reserve and check out items from a neighboring community or from a library several hundred miles away. Cardholders have access to many more materials, and to more diverse collections, than any one library could offer.",
-          "url": "https://greatfallslibrary.org/library-partner-sharing-and-interlibrary-loans/",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Missoula Public Library & Branches",
-          "url": "https://plainslibrary.org/partner-libraries/",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "The Libraries that have agreed to share books for the benefit of their patrons and ours:",
-          "url": "https://plainslibrary.org/partner-libraries/",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Plains public library is a member of Montana Shared Catalog, known as Partners. Your library card\nworks at over 130 member libraries in Montana. You can check out materials at any of those\nlibraries. You can also access statewide materials via the online catalog. The materials will be",
-          "url": "https://plainslibrary.org/partner-libraries/",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "You may also visit any library within the Montana Partners Sharing Group (includes Drummond, Anaconda, and Missoula) and check-out materials with your Philipsburg Library card. These items may be returned at any library within the network.",
-          "url": "https://www.pburglibrary.org/find-anything-partners-sharing-grou",
-          "date_read": "2027-01-01"
-        }
-      ]
     }
   ],
   "pages_read": [
@@ -118,19 +76,19 @@
       "snapshot": "2027-01-01-mts-2go.txt.gz"
     },
     {
-      "url": "https://plainslibrary.org/partner-libraries/",
-      "date_read": "2027-01-01",
-      "snapshot": "2027-01-01-mt54c.txt.gz"
+      "url": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1185",
+      "date_read": "2027-01-02",
+      "snapshot": "id-missoula-2027-01-02.txt.gz"
     },
     {
-      "url": "https://greatfallslibrary.org/library-partner-sharing-and-interlibrary-loans/",
-      "date_read": "2027-01-01",
-      "snapshot": "2027-01-01-mts-gf.txt.gz"
+      "url": "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-members-2027-01-02.txt.gz"
     },
     {
-      "url": "https://www.pburglibrary.org/find-anything-partners-sharing-grou",
-      "date_read": "2027-01-01",
-      "snapshot": "2027-01-01-mt53f.txt.gz"
+      "url": "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-program-2027-01-02.txt.gz"
     }
   ]
 }

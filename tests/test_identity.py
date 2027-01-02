@@ -533,6 +533,8 @@ class IdentityTests(unittest.TestCase):
             ("15131 HIGHWAY 119", "15131 Hwy 119", "15131 Hwy 118"),
             ("71-100 HIGHWAY 111", "71-100 HWY111", "100 HWY111"),
             ("211 W. FIRST ST.", "211 W 1st Street", "211 E 1st Street"),
+            ("200 W FULTON AVE", "200 W. Fulton Ave. POB 8", "200 E Fulton Avenue POB 8"),
+            ("ONE SOUTH TENTH STREET", "1 S. 10th St", "11 S. 10th St"),
             ("1455 PINION ST", "1455 Pinion St /PO Box 127", "PO Box 127"),
             ("470 DEKORTE DRIVE", "470 Dekorte Dr", "470 Dekorte Road"),
             ("100 9TH STREET N.W.", "100 Ninth Street NW", "100 Ninth Street NE"),

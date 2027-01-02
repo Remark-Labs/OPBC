@@ -8,26 +8,30 @@
       "name": "Joliet Public Library",
       "location": "Joliet, MT",
       "sources": [
-        "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=722",
-        "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29"
+        "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=722"
       ]
     },
     {
-      "role": "library",
-      "url": "https://www.carboncountyconnect.org/libraries",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-3.txt.gz",
-      "name": "Joliet Public Library",
-      "location": "Joliet, MT",
+      "url": "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-members-2027-01-02.txt.gz",
+      "role": "state_library",
       "sources": [
-        "https://www.carboncountyconnect.org/libraries"
-      ]
+        "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29"
+      ],
+      "linked_to": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=722"
+    },
+    {
+      "url": "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-program-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+      ],
+      "linked_to": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=722"
     }
   ],
-  "unresolved": [
-    "https://jolietlib.org/",
-    "https://www.townofjolietmt.net/",
-    "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
-  ],
+  "unresolved": [],
   "attempted": null
 }

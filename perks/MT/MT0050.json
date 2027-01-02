@@ -113,28 +113,6 @@
       "date_read": "2027-01-01"
     },
     {
-      "type": "borrowing_holds_and_fines",
-      "name": "Montana Shared Catalog Partners borrowing",
-      "details": "Use a Partner card at other libraries in the sharing group.",
-      "limits": "unknown",
-      "restrictions": "Partner library cardholders.",
-      "quote": "Patrons can use their Library cards at any Partner Library.",
-      "url": "https://greatfallslibrary.org/library-partner-sharing-and-interlibrary-loans/",
-      "date_read": "2027-01-01",
-      "additional_sources": [
-        {
-          "quote": "The MSC Partners Resource Sharing Group (Partners) is a consortium of libraries within the Montana Shared Catalog. Each Partner library opens its collections to the cardholders of all Partner libraries. Within the consortium, a Partner library cardholder in one community can reserve and check out items from a neighboring community or from a library several hundred miles away. Cardholders have access to many more materials, and to more diverse collections, than any one library could offer.",
-          "url": "https://greatfallslibrary.org/library-partner-sharing-and-interlibrary-loans/",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "The Miles City Public Library is included in the Montana State Library's Partner's Sharing Group. You can search this catalog of over 400,000 different titles from other Montana libraries. If you are still unable to find what you need, ask a librarian for assistance.",
-          "url": "https://www.milescitypubliclibrary.com/post/library-faqs",
-          "date_read": "2027-01-01"
-        }
-      ]
-    },
-    {
       "type": "document_services",
       "name": "Printing",
       "details": "Print unfilled court and tax documents for free.",
@@ -386,11 +364,6 @@
       "snapshot": "2027-01-01-mt50a.txt.gz"
     },
     {
-      "url": "https://greatfallslibrary.org/library-partner-sharing-and-interlibrary-loans/",
-      "date_read": "2027-01-01",
-      "snapshot": "2027-01-01-mts-gf.txt.gz"
-    },
-    {
       "url": "https://www.milescitypubliclibrary.com/post/our-services",
       "date_read": "2027-01-01",
       "snapshot": "2027-01-01-mt50b.txt.gz"
@@ -414,6 +387,21 @@
       "url": "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
       "date_read": "2027-01-01",
       "snapshot": "2027-01-01-mts-2go.txt.gz"
+    },
+    {
+      "url": "https://www.milescitypubliclibrary.com/post/library-faqs",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt50a-2027-01-02.txt.gz"
+    },
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-members-2027-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-program-2027-01-02.txt.gz"
     }
   ]
 }

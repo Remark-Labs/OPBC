@@ -1,12 +1,40 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://cascademtwedsworthlibrary.org/",
-    "https://cascademtwedsworthlibrary.org/about-us-policies/",
-    "https://cascademtwedsworthlibrary.org/resources/",
-    "https://cascademtwedsworthlibrary.org/services/",
-    "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
-    "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+  "proofs": [
+    {
+      "url": "https://cascademtwedsworthlibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt12-2027-01-02.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://cascademtwedsworthlibrary.org/",
+        "https://cascademtwedsworthlibrary.org/about-us-policies/",
+        "https://cascademtwedsworthlibrary.org/services/",
+        "https://cascademtwedsworthlibrary.org/resources/"
+      ],
+      "name": "Wedsworth Memorial Library",
+      "location": "Cascade, MT"
+    },
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-members-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29"
+      ],
+      "linked_to": "https://cascademtwedsworthlibrary.org/"
+    },
+    {
+      "url": "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-program-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+      ],
+      "linked_to": "https://cascademtwedsworthlibrary.org/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

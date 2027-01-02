@@ -1,13 +1,40 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.milescitypubliclibrary.com/post/library-faqs",
-    "https://www.milescitypubliclibrary.com/post/library-of-things",
-    "https://www.milescitypubliclibrary.com/post/miles-city-public-library-policies",
-    "https://www.milescitypubliclibrary.com/post/our-services",
-    "https://greatfallslibrary.org/library-partner-sharing-and-interlibrary-loans/",
-    "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
-    "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+  "proofs": [
+    {
+      "url": "https://www.milescitypubliclibrary.com/post/library-faqs",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt50a-2027-01-02.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://www.milescitypubliclibrary.com/post/library-faqs",
+        "https://www.milescitypubliclibrary.com/post/our-services",
+        "https://www.milescitypubliclibrary.com/post/library-of-things",
+        "https://www.milescitypubliclibrary.com/post/miles-city-public-library-policies"
+      ],
+      "name": "miles city public library",
+      "location": "miles city, mt"
+    },
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-members-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29"
+      ],
+      "linked_to": "https://www.milescitypubliclibrary.com/post/library-faqs"
+    },
+    {
+      "url": "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-program-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+      ],
+      "linked_to": "https://www.milescitypubliclibrary.com/post/library-faqs"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
