@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.millstadt-library.org/",
-    "https://www.millstadt-library.org/biblioplus",
-    "https://www.millstadt-library.org/check-out-items",
-    "https://www.millstadt-library.org/ebooks-cloudlibrary",
-    "https://www.millstadt-library.org/ebooks-libby",
-    "https://www.millstadt-library.org/online-resources-1",
-    "https://www.millstadt-library.org/policies-and-late-fees",
-    "https://www.millstadt-library.org/services-1"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.millstadt-library.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Millstadt Library District",
+      "location": "Millstadt, IL",
+      "sources": [
+        "https://www.millstadt-library.org/",
+        "https://www.millstadt-library.org/services-1",
+        "https://www.millstadt-library.org/check-out-items",
+        "https://www.millstadt-library.org/policies-and-late-fees",
+        "https://www.millstadt-library.org/ebooks-cloudlibrary",
+        "https://www.millstadt-library.org/ebooks-libby",
+        "https://www.millstadt-library.org/biblioplus",
+        "https://www.millstadt-library.org/online-resources-1"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
