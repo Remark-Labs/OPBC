@@ -1,0 +1,30 @@
+{
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://libs.ne.gov/?LibID=NE0139",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Mead Public Library",
+      "location": "Mead, Nebraska",
+      "sources": [
+        "https://libs.ne.gov/?LibID=NE0139",
+        "https://libs.ne.gov/services.asp?LibID=NE0139",
+        "https://libs.ne.gov/Policies.asp?City=Mead"
+      ]
+    },
+    {
+      "role": "vendor",
+      "url": "https://mead.biblionix.com/catalog/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-2.txt.gz",
+      "name": "Mead Public Library",
+      "location": "Mead, NE",
+      "sources": [
+        "https://mead.biblionix.com/catalog/"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "attempted": null
+}
