@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://oaklandlibrary.org/",
-    "https://oaklandlibrary.org/borrow-a-wifi-hotspot/",
-    "https://oaklandlibrary.org/borrow-from-another-library/",
-    "https://oaklandlibrary.org/get-a-library-card/",
-    "https://oaklandlibrary.org/museums-discover-go-passes/",
-    "https://oaklandlibrary.org/otll/",
-    "https://oaklandlibrary.org/seed-lending/",
-    "https://oaklandlibrary.org/what-can-i-borrow/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://oaklandlibrary.org/otll/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Oakland Public Library",
+      "location": "Oakland, California",
+      "sources": [
+        "https://oaklandlibrary.org/",
+        "https://oaklandlibrary.org/get-a-library-card/",
+        "https://oaklandlibrary.org/museums-discover-go-passes/",
+        "https://oaklandlibrary.org/what-can-i-borrow/",
+        "https://oaklandlibrary.org/borrow-a-wifi-hotspot/",
+        "https://oaklandlibrary.org/borrow-from-another-library/",
+        "https://oaklandlibrary.org/seed-lending/",
+        "https://oaklandlibrary.org/otll/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,14 +1,25 @@
 {
-  "proofs": [],
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.libraryatlincoln.org/services/prints-faxes-and-scans/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Lincoln Public Library",
+      "location": "Lincoln, CA",
+      "sources": [
+        "https://www.libraryatlincoln.org/library-cards-and-accounts/get-a-card/",
+        "https://www.libraryatlincoln.org/borrow/digital-library/",
+        "https://www.libraryatlincoln.org/borrow/loan-periods-and-limits/",
+        "https://www.libraryatlincoln.org/services/computers-and-technology/",
+        "https://www.libraryatlincoln.org/services/prints-faxes-and-scans/",
+        "https://www.libraryatlincoln.org/borrow/library-hold-lockers/",
+        "https://www.libraryatlincoln.org/borrow/research-and-education/"
+      ]
+    }
+  ],
   "unresolved": [
-    "https://www.lincolnca.gov/library",
-    "https://www.libraryatlincoln.org/borrow/digital-library/",
-    "https://www.libraryatlincoln.org/borrow/library-hold-lockers/",
-    "https://www.libraryatlincoln.org/borrow/loan-periods-and-limits/",
-    "https://www.libraryatlincoln.org/borrow/research-and-education/",
-    "https://www.libraryatlincoln.org/library-cards-and-accounts/get-a-card/",
-    "https://www.libraryatlincoln.org/services/computers-and-technology/",
-    "https://www.libraryatlincoln.org/services/prints-faxes-and-scans/"
+    "https://www.lincolnca.gov/library"
   ],
   "attempted": null
 }
