@@ -187,7 +187,9 @@ line in the dated snapshot, plus the evidence below.
 - `office_row` identifies a system in a state directory. Keep the state
   heading, table header and exactly one intact row from the page. Use the
   row’s library name and town in `name` and `location`. The office street,
-  town, ZIP, county and phone must all match the survey. A registered
+  town, ZIP, county and phone must all match the survey. County names
+  may differ in spacing or capitalization, as in De Witt and Dewitt.
+  A registered
   alternate name also needs an independent local or parent listing under
   the survey name. The directory cannot substantiate a perk or card rule.
   Require a separate named provider entry from `vendor_urls` and preserve

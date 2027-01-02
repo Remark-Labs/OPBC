@@ -11,66 +11,14 @@
   "perks": [
     {
       "type": "ebooks_and_audiobooks",
-      "name": "OverDrive",
-      "details": "Borrow e-books and audiobooks and place holds through Alliance Digital Media Library.",
+      "name": "Alliance Digital Media Library",
+      "details": "Download e-books and audiobooks from Alliance Digital Media Library through Libby.",
       "limits": "unknown",
-      "restrictions": "Participating library card.",
-      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
-      "url": "https://alliance.overdrive.com/support/card",
-      "date_read": "2027-01-01",
+      "restrictions": "Requires a valid card and PIN from a participating RSA public library.",
+      "quote": "Libby is the new app from Overdrive to download eBooks and audiobooks from ADML directly to your mobile device. Requires a valid library card and PIN from a participating RSA Public Library.",
+      "url": "https://support.librariesofrsa.org/project/ebooks-overview/",
+      "date_read": "2027-01-02",
       "additional_sources": [
-        {
-          "quote": "Support - Alliance Digital Media Library - OverDrive",
-          "url": "https://alliance.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "EBOOKS",
-          "url": "https://alliance.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "AUDIOBOOKS",
-          "url": "https://alliance.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
-          "url": "https://alliance.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Ayer Public Library District",
-          "url": "https://alliance.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "type": "newspapers_and_magazines",
-      "name": "OverDrive",
-      "details": "Access digital magazines through Alliance Digital Media Library.",
-      "limits": "unknown",
-      "restrictions": "Participating library card.",
-      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
-      "url": "https://alliance.overdrive.com/support/card",
-      "date_read": "2027-01-01",
-      "additional_sources": [
-        {
-          "quote": "Support - Alliance Digital Media Library - OverDrive",
-          "url": "https://alliance.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "MAGAZINES",
-          "url": "https://alliance.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
-          "url": "https://alliance.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
         {
           "quote": "Ayer Public Library District",
           "url": "https://alliance.overdrive.com/support/card",
@@ -84,6 +32,16 @@
       "url": "https://alliance.overdrive.com/support/card",
       "date_read": "2027-01-01",
       "snapshot": "2027-01-01-il-alliance.txt.gz"
+    },
+    {
+      "url": "https://publiclibraries.com/state/illinois/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-il-office-2027-01-01.txt.gz"
+    },
+    {
+      "url": "https://support.librariesofrsa.org/project/ebooks-overview/",
+      "date_read": "2027-01-02",
+      "snapshot": "rsa-adml-2027-01-02.txt.gz"
     }
   ]
 }

@@ -413,8 +413,11 @@ def check_office_row(proof, lib, lines, rule, office, aliases):
             "office row name differs from roster")
     row = re.fullmatch(re.escape(name) + r"([^,]+), " + re.escape(city + office["zip"])
                        + r"([^()]+)(\(\d{3}\) \d{3}-\d{4})", lines[2])
+    # The Illinois directory joins De Witt as Dewitt. Preserve every
+    # letter of the county and the full street, ZIP and office phone.
     require(row and street(row[1]) == street(office["address"]) and street(row[1])
-            and words(row[2]) == words(lib["county"]) and re.sub(r"\D", "", row[3]) == office["phone"],
+            and "".join(row[2].casefold().split()) == "".join(lib["county"].casefold().split())
+            and re.sub(r"\D", "", row[3]) == office["phone"],
             "office row must match survey street, county, ZIP and phone")
 
 

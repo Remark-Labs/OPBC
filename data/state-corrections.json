@@ -54,5 +54,13 @@
     "reason": "The operator explicitly names digital books, audiobooks and magazines for member libraries. Remove the generic card message and unsupported hold terms.",
     "removed": 0,
     "recited": 2
+  },
+  {
+    "id": "IL",
+    "kind": "source_scope",
+    "source": "https://alliance.overdrive.com/support/card",
+    "reason": "Use the RSA statement and its card and PIN restriction. No group-wide magazine sentence was found.",
+    "removed": 1,
+    "recited": 1
   }
 ]
