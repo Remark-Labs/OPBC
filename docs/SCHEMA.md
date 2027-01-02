@@ -63,6 +63,21 @@ a familiar domain, an area code or a matching library name alone cannot do this.
   Inspect the address in context. A museum, event venue or book title
   can share the library’s city, state and ZIP.
 
+### Withdrawing a false location
+
+Log the original proof URL as `location_evidence`. Remove the proof and
+any partner proofs linked to it. Put the exact set of URLs they covered
+in `unresolved`. Retain every other valid proof. Leave the entire library
+record unchanged, including visits and citations, until the sources are
+verified again. Keep snapshots referenced by the record. Use a separate,
+verified address page to restore the match.
+
+For records already verified at PR #302, the frozen withdrawal index
+recognizes only the previously merged record, the withdrawn proof URLs
+and their precise set of dependent URLs. It cannot authorize a new record
+or a change to a claim. Do not edit either frozen index. Reopened records
+stay out of verified counts.
+
 ### Name differences and shared programs
 
 Keep diacritics in the quoted name and location. The spelling comparison

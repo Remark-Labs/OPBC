@@ -201,10 +201,11 @@ def check_corrections(changes, roster):
 
 def validate(root):
     if __package__:
-        from .identity import baseline, check_identity, identity_path, name_counts, partner_registry
+        from .identity import baseline, check_identity, identity_path, name_counts, partner_registry, withdrawal_index
     else:
-        from identity import baseline, check_identity, identity_path, name_counts, partner_registry
+        from identity import baseline, check_identity, identity_path, name_counts, partner_registry, withdrawal_index
     legacy = baseline(root)
+    withdrawals = withdrawal_index(root)
     taxonomy = load(root / "data/taxonomy.json")
     fields(taxonomy, TYPES)
     for entry in taxonomy.values():
@@ -256,7 +257,8 @@ def validate(root):
             require(identity_file.is_file() and not identity_file.is_symlink(),
                     "missing source identity file")
             identity = load(identity_file)
-            check_identity(lib, record, identity, folder, legacy.get(path.stem), rules, names, aliases)
+            check_identity(lib, record, identity, folder, legacy.get(path.stem), rules, names, aliases,
+                           withdrawn=withdrawn, permitted=withdrawals.get(path.stem, ()))
             require(all((path.stem, p["url"]) not in withdrawn for p in identity["proofs"]),
                     "withdrawn location proof reused as identity evidence")
             count += 1
