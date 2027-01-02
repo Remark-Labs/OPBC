@@ -1,0 +1,996 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free to all Wisconsin residents. Show photo ID and current address proof. Ages 0–15 need a parent or guardian present to sign. Renew annually in person, by phone or by email.",
+      "url": "https://apl.org/library-cards/",
+      "date_read": "2027-01-02",
+      "quote": "Library cards are free for all Wisconsin residents. Bring a photo ID with your name and current Wisconsin address to any service desk. Residents ages 0-15 will need a parent or guardian present to sign for the card.\nIf you’re a new resident or your photo ID doesn’t include your current address, please bring additional proof of address such as a bank statement, checkbook, utility bill, or other official mail.\nLibrary cards need to be renewed every year. This can be done in-person, by phone, or by email."
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": {
+      "details": "Free to all Wisconsin residents. Show photo ID and current address proof. Ages 0–15 need a parent or guardian present to sign. Renew annually in person, by phone or by email.",
+      "url": "https://apl.org/library-cards/",
+      "date_read": "2027-01-02",
+      "quote": "Library cards are free for all Wisconsin residents. Bring a photo ID with your name and current Wisconsin address to any service desk. Residents ages 0-15 will need a parent or guardian present to sign for the card.\nIf you’re a new resident or your photo ID doesn’t include your current address, please bring additional proof of address such as a bank statement, checkbook, utility bill, or other official mail.\nLibrary cards need to be renewed every year. This can be done in-person, by phone, or by email."
+    },
+    "reciprocal": {
+      "details": "Valid at any InfoSoup library.",
+      "url": "https://apl.org/library-cards/",
+      "date_read": "2027-01-02",
+      "quote": "You can check your account online, including renewing and requesting materials, by visiting the catalog or through our app. Search “Appleton Public Library” in your app store to download the app. Your library card is valid at any InfoSoup library."
+    },
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Online account management",
+      "details": "Renew and request materials through the catalog or Appleton Public Library app.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/library-cards/",
+      "date_read": "2027-01-02",
+      "quote": "You can check your account online, including renewing and requesting materials, by visiting the catalog or through our app. Search “Appleton Public Library” in your app store to download the app. Your library card is valid at any InfoSoup library."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Account reminders",
+      "details": "Get text or email reminders about pickups, due dates and overdue items.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/library-cards/",
+      "date_read": "2027-01-02",
+      "quote": "Keep up to date with your library account with free text message notifications. You can also sign up for email reminders when you register for a card. We’ll notify you with items ready for pick up, due dates, and overdue notices."
+    },
+    {
+      "type": "other",
+      "name": "No Questions Asked Collection",
+      "details": "Access materials about addiction, recovery and mental health.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/",
+      "date_read": "2027-01-02",
+      "quote": "Late last year, we launched our No Questions Asked Collection, supporting and expanding health-related resources for the community. The collection includes an easily accessible set of materials focusing on addiction, recovery, and mental health and is made possible with funding from United Way Fox Cities."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Checkouts and returns",
+      "details": "Borrow books and audiobooks for 28 days, most videos and games for 14 days and short-loan videos and games for seven days. Return to any InfoSoup library.",
+      "limits": "150 items total, including at most 50 CDs, 50 videos, five games and five children’s kits.",
+      "restrictions": "unknown",
+      "url": "https://apl.org/checking-out-materials/",
+      "date_read": "2027-01-02",
+      "quote": "You may check out a total of 150 items with the following limits:\n50 CDs\n50 videos\n5 video games\n5 children’s kits\nMaterials are due on their due date before the library closes. You may return materials to any InfoSoup library. When you check out, you’ll receive a receipt listing when items are due. You may also check your account online, on our app, or call 920-832-6179.\nLoan Periods for Materials:\nShort loan videos and short loan video games: 7 days\nVideos, video games, magazines, CDs, children’s kits, and short loan books and audiobooks: 14 Days\nBooks and audiobooks: 28 Days\nAudiovisual equipment and interlibrary loan items: Varies"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "details": "Renew by phone, app or online. New loan periods start on the renewal date.",
+      "limits": "Three renewals.",
+      "restrictions": "Excludes Lucky Day items and waiting lists. For loans outside OWLSnet call at least three days ahead for permission.",
+      "url": "https://apl.org/checking-out-materials/",
+      "date_read": "2027-01-02",
+      "quote": "You may renew all materials, except Lucky Day items, three times unless there is a waiting list. Renewing an item will extend its checkout period from the date of renewal, not from the original due date. You can renew through your account online, our app, or by calling 920-832-6179.\nInterlibrary loan materials from outside the OWLSnet system can only be renewed with permission from the owning library. To request a renewal, call us at 920-832-6179 at least three days before the item is due. It may take several days to receive an answer from the owning library. Items that are overdue cannot be renewed and must be returned."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds",
+      "details": "Reserve items for pickup with the card used for the hold.",
+      "limits": "50 holds. Pickup within ten days.",
+      "restrictions": "unknown",
+      "url": "https://apl.org/checking-out-materials/",
+      "date_read": "2027-01-02",
+      "quote": "You may place up to 50 items on hold. Once they’re ready, your items will remain on our hold shelf in the library for 10 days.\nTo check out items you’ll need the library card you used to place the hold. You can also enter all the library cards in your household into our app on your mobile device."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Same-day set-asides",
+      "details": "Call to have staff check for available items and set them aside.",
+      "limits": "Five items at a time, held for ten days.",
+      "restrictions": "unknown",
+      "url": "https://apl.org/checking-out-materials/",
+      "date_read": "2027-01-02",
+      "quote": "If our catalog says an item is available at APL and you want to pick it up the same day, call us for a set-aside. We’ll go to the shelf to check for the item and place it on the hold shelf.\nDon’t worry if something comes up and you can’t make it in; it will stay on the hold shelf for 10 days. You may request up to five items at one time."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free borrowing",
+      "details": "No overdue fines. Replacement bills begin at 28 days overdue. Collection referrals carry a nonrefundable $10 fee.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/checking-out-materials/",
+      "date_read": "2027-01-02",
+      "quote": "We’re a fine-free library. We bill for replacement of items not returned 28+ days past their due date on the following schedule:\n1 day before due date: Courtesy notice emailed.\n4 days overdue: Overdue notice emailed or mailed.\n7 days overdue: Overdue notice emailed.\n28 days overdue: Unreturned item is billed so we can replace the missing item. The bill is mailed to you.\n45 days overdue: Unreturned items or unpaid bills totaling over $50 are referred to collection agency. This is not reported to credit agencies and does not affect your credit score. A non-refundable $10 collection agency fee is charged.\n46 days overdue: Collection agency sends letter.\n67 days overdue: Collection agency begins calling.\nIf you return billed items before they’re submitted to the collection agency, the bills will be removed from your account.\nIf you return billed items after they’ve been submitted to the collection agency, the bills for those items will be removed from your account. A $10 non-refundable collection agency fee must be paid to clear your account.\nWe also bill for items returned damaged. They follow the above schedule from 28 days overdue."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Online bill payment",
+      "details": "Pay online by credit card or at a service desk with cash or check.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/checking-out-materials/",
+      "date_read": "2027-01-02",
+      "quote": "Bills can be paid with cash or check at any service desk or by credit card online. If you have questions about your account, please call us at 920-832-6179."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Hoopla",
+      "details": "Borrow books, comics and audiobooks.",
+      "limits": "Seven items per calendar month without waiting lists. Bonus Borrows available the last seven days.",
+      "restrictions": "Library card required.",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Hoopla\nBorrow audiobooks, books, comics, movies, TV shows, magazines, and music. Download or stream 7 items each calendar month with no waiting lists. The last 7 days of each month you also have access to a Bonus Borrows collection, even if you’ve used all your borrows. Download the Hoopla app to use on your mobile device.",
+      "additional_sources": [
+        {
+          "url": "https://apl.org/digital-materials/",
+          "date_read": "2027-01-02",
+          "quote": "Borrow audiobooks, books, comics, movies, TV shows, magazines, and music. Your library card has you covered with free digital materials."
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla",
+      "details": "Stream or download movies, television and music.",
+      "limits": "Seven items per calendar month without waiting lists. Bonus Borrows available the last seven days.",
+      "restrictions": "Library card required.",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Hoopla\nBorrow audiobooks, books, comics, movies, TV shows, magazines, and music. Download or stream 7 items each calendar month with no waiting lists. The last 7 days of each month you also have access to a Bonus Borrows collection, even if you’ve used all your borrows. Download the Hoopla app to use on your mobile device.",
+      "additional_sources": [
+        {
+          "url": "https://apl.org/digital-materials/",
+          "date_read": "2027-01-02",
+          "quote": "Borrow audiobooks, books, comics, movies, TV shows, magazines, and music. Your library card has you covered with free digital materials."
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Hoopla",
+      "details": "Borrow digital magazines.",
+      "limits": "Seven items per calendar month without waiting lists. Bonus Borrows available the last seven days.",
+      "restrictions": "Library card required.",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Hoopla\nBorrow audiobooks, books, comics, movies, TV shows, magazines, and music. Download or stream 7 items each calendar month with no waiting lists. The last 7 days of each month you also have access to a Bonus Borrows collection, even if you’ve used all your borrows. Download the Hoopla app to use on your mobile device.",
+      "additional_sources": [
+        {
+          "url": "https://apl.org/digital-materials/",
+          "date_read": "2027-01-02",
+          "quote": "Borrow audiobooks, books, comics, movies, TV shows, magazines, and music. Your library card has you covered with free digital materials."
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive/Libby",
+      "details": "Borrow books and audiobooks, including Spanish titles.",
+      "limits": "Ten checkouts and ten holds at a time.",
+      "restrictions": "Library card required.",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "OverDrive/Libby\nBorrow audiobooks, books, and magazines. A total of 10 items may be checked out at one time with an additional 10 items on hold. Download the Libby app to use on your mobile device. Spanish titles are available. OverDrive is the name of the service, and Libby is the name of OverDrive’s app.",
+      "additional_sources": [
+        {
+          "url": "https://apl.org/digital-materials/",
+          "date_read": "2027-01-02",
+          "quote": "Borrow audiobooks, books, comics, movies, TV shows, magazines, and music. Your library card has you covered with free digital materials."
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "OverDrive/Libby",
+      "details": "Borrow digital magazines.",
+      "limits": "Ten checkouts and ten holds at a time.",
+      "restrictions": "Library card required.",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "OverDrive/Libby\nBorrow audiobooks, books, and magazines. A total of 10 items may be checked out at one time with an additional 10 items on hold. Download the Libby app to use on your mobile device. Spanish titles are available. OverDrive is the name of the service, and Libby is the name of OverDrive’s app.",
+      "additional_sources": [
+        {
+          "url": "https://apl.org/digital-materials/",
+          "date_read": "2027-01-02",
+          "quote": "Borrow audiobooks, books, comics, movies, TV shows, magazines, and music. Your library card has you covered with free digital materials."
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "TumbleBook Library",
+      "details": "Explore narrated and animated children’s books.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/digital-materials/",
+      "date_read": "2027-01-02",
+      "quote": "Find thousands of books or audiobooks through Hoopla and OverDrive. We even have animated and narrated books for kids with TumbleBook Library. Hoopla and OverDrive offer free apps.",
+      "additional_sources": [
+        {
+          "url": "https://apl.org/all-online-resources/",
+          "date_read": "2027-01-02",
+          "quote": "TumbleBooks\nA collection of animated, narrated picture and chapter books for children. Spanish titles are available."
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "details": "Stream films and documentaries on computers, mobile devices or TV.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Kanopy\nStream movies, documentaries, and foreign films on your computer, mobile device, or TV. Download the Kanopy app to use on your television or mobile device.",
+      "additional_sources": [
+        {
+          "url": "https://apl.org/digital-materials/",
+          "date_read": "2027-01-02",
+          "quote": "Instantly stream and download movies, television shows, documentaries, and instructional programs with Hoopla and Kanopy. Hoopla and Kanopy offer free apps."
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "FlipSide",
+      "details": "Stream or download local music.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "FlipSide\nStream or download local music from a variety of musical genres."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "details": "Search US and UK census, military, immigration, birth and death records.",
+      "limits": "unknown",
+      "restrictions": "In-library use only.",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Ancestry Library Edition\nIn Library Use Only – Search billions of genealogy documents from the United States and United Kingdom – including census, military, immigration, birth, and death records."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Archive of Wisconsin Newspapers",
+      "details": "Search historical Wisconsin newspapers and issues from 2005 through 60 days ago.",
+      "limits": "unknown",
+      "restrictions": "Excludes Gannett newspapers.",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Archive of Wisconsin Newspapers\nSearch hundreds Full-text daily and weekly Wisconsin newspapers from 2005 to 60 days ago, plus newspapers from the 1800s and 1900s. Does not include Gannett published newspapers."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "BadgerLink",
+      "details": "Access online resources through the Wisconsin Department of Public Instruction.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents. Library card verification may be needed.",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Badgerlink Login Page\nBadgerlink, a part of the Wisconsin Department of Public Instruction, provides Wisconsin residents with access to trusted online resources. Access is granted automatically based on your IP address. However, if your internet provider also serves neighboring states, you may be prompted to login by selecting your library and entering your library card number as a verification of your Wisconsin residency."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "New York Times Online",
+      "details": "Redeem a free, renewable pass to the newspaper website.",
+      "limits": "72 hours per pass.",
+      "restrictions": "New or existing free account required.",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "New York Times Online\nFree, unlimited 72-hour access to the New York Times website. To activate, click on “Redeem,” then register for a free NYTimes.com account or log into an existing account. Once your pass expires, return to this page to renew for another 72 hours."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Westlaw Legal Research",
+      "details": "Look up case law and legal forms.",
+      "limits": "150 documents daily and 20 per session.",
+      "restrictions": "In-library use only.",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Westlaw Legal Research\nIn Library Use Only – Legal research including forms, case law, and more. You must be in the library to use this resource. The daily document limit is 150. The session document limit is 20."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Wisconsin Historical Society Family History Records",
+      "details": "Search state census, vital, probate and other Wisconsin records.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents only.",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Wisconsin Historical Society Family History Records\nFind Wisconsin records including birth, marriage and death indexes, state censuses, wills and probate records, and more. Available only to Wisconsin residents."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Academic Search Premier",
+      "details": "Search scholarly journals and videos.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Academic Search Premier\nSearch thousands of academic journals and videos for scholarly research."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Alt HealthWatch",
+      "details": "Research complementary and holistic health.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Alt HealthWatch\nSearch in-depth coverage of complementary, holistic, and integrated approaches to health care and wellness."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Appleton Memory Project",
+      "details": "Explore historical photos, directories and events in Appleton.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Appleton Memory Project\nSearch digitized Appleton history resources – including photographs, key events, directories, and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "APS Physics",
+      "details": "Read American Physical Society journals.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "APS Physics\nView journals from the American Physical Society."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "AtoZdatabases",
+      "details": "Search business and residential listings for market research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "AtoZdatabases\nSearch millions of businesses and residential listings for sales leads, mailing lists, market research, and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Escolar",
+      "details": "Explore Spanish encyclopedias, maps and timelines for younger students.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Britannica Escolar\nExplore Spanish encyclopedia entries, maps, and timelines for elementary and middle school students."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Library",
+      "details": "Search encyclopedia entries and interactive atlases.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Britannica Library\nSearch encyclopedia articles, interactive atlases, games, and more for children, teens, families, and educators. Spanish information available."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica School",
+      "details": "Find encyclopedia articles, maps and educational games.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Britannica School\nSearch encyclopedia articles with images, maps, games, and other learning materials for children, teens, families, and educators. Spanish information available."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business Source Premier",
+      "details": "Research business topics in journals, reports and news.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Business Source Premier\nFind full-text journals, reports, and news related to marketing, management, accounting, finance, and economics."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Chronicling America",
+      "details": "View selected US newspaper pages from 1777 to 1963.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Chronicling America\nView select newspaper pages from 1777-1963 and find information about American newspapers published between 1690-present."
+    },
+    {
+      "type": "other",
+      "name": "City of Appleton Firsts",
+      "details": "View historic firsts in Appleton.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "City of Appleton Firsts\nView a list of historic firsts in the City of Appleton."
+    },
+    {
+      "type": "other",
+      "name": "City of Appleton Notable Events",
+      "details": "Browse a timeline of Appleton history.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "City of Appleton Notable Events\nView a timeline of important events in the City of Appleton’s history"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Computers & Applied Sciences Complete",
+      "details": "Search technology and engineering journals.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Computers & Applied Sciences Complete\nSearch full-text journals covering computing, technology, and engineering."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Health Complete",
+      "details": "Find consumer health articles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Consumer Health Complete\nSearch health content, from mainstream to holistic medicine including topics such as aging, cancer, fitness, and more. Spanish information available."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports",
+      "details": "Compare consumer products and services.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Consumer Reports\nFind reviews and comparisons of consumer products and services."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Core Collections Complete",
+      "details": "Search collection development and curriculum guides.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Core Collections Complete\nSearch reliable guides for collection development and maintenance, curriculum support, readers’ advisory, and more for educators."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Driving-Tests.org",
+      "details": "Take free Wisconsin driving practice tests, including motorcycle and commercial license tests.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Driving-Tests.org\nTake free online practice tests based on Wisconsin Department of Motor Vehicles standards, including motorcycle exams and a sample commercial driver license (CDL) test."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "EBSCO Open Dissertations",
+      "details": "Search electronic theses and dissertations.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "EBSCO Open Dissertations\nSearch over one million records for electronic theses and dissertations."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Educational Administration Abstracts",
+      "details": "Find educational leadership abstracts and citations.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Educational Administration Abstracts\nSearch educational leadership, educational management, and educational citations and abstracts."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ERIC",
+      "details": "Search education articles and research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "ERIC\nFind journal articles, resources, and research in the education field."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora for Elementary Schools",
+      "details": "Browse nonfiction and classroom resources.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Explora for Elementary Schools\nBrowse non-fiction book collections, newspaper and magazine articles, and resources to support social studies and science classes."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora for Everyone",
+      "details": "Find articles by grade level or Lexile range.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Explora for Everyone\nSearch for full-text articles, news, and current events using grade levels or Lexile ranges for grades K-8."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora for Middle and High Schools",
+      "details": "Find articles and current events for middle and high school.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Explora for Middle and High Schools\nSearch for full-text articles, news, and current events. Designed for middle and high school users."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Family Search",
+      "details": "Find family trees and genealogical records.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Family Search\nFind billions of genealogical records, plus family trees, and other genealogy resources."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Find Your Ancestors",
+      "details": "Watch videos from the genealogy series.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Find Your Ancestors\nView videos on a variety of genealogy topics from our monthly Find Your Ancestors genealogy series. Visit our online calendar for upcoming presentations."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Fox Valley Memory",
+      "details": "Explore local history texts and images.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Fox Valley Memory\nView digital library of local history including text, images, and links to other local history resources."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Funk and Wagnall’s New World Encyclopedia",
+      "details": "Find encyclopedia articles, images and maps.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Funk and Wagnall’s New World Encyclopedia\nFind images, maps, and full-text articles on a wide variety of subject areas."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Genealogy Jumpstart",
+      "details": "Join a monthly genealogy series.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Genealogy Jumpstart\nJoin Local History Librarian, Katie Stilp, for our monthly genealogy series. View our online calendar to see upcoming programs."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "GreenFILE",
+      "details": "Research environmental impacts of human activity.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "GreenFILE\nFind articles covering all aspects of human impact on the environment."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Source: Consumer Edition",
+      "details": "Find consumer health and nutrition information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Health Source: Consumer Edition\nFind consumer health information with topics such as medical, nutritional, childcare, sports, and general health."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Source: Nursing/Academic Edition",
+      "details": "Read scholarly medical journals.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Health Source: Nursing/Academic Edition\nView scholarly full text journals focusing on a variety of medical disciplines."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "History Reference Source",
+      "details": "Find historical reference books and biographies.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "History Reference Source\nFind full-text historical reference books, magazines, journals, biographies, and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Humanities International Complete",
+      "details": "Find humanities and arts information.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Humanities International Complete\nFind information on literature, philosophy, the arts, and history."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Library of Congress: Appleton Resources",
+      "details": "Find digitized local maps, photographs and interviews.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Library of Congress: Appleton Resources\nFind local digitized Sanborn maps, photos, interviews, and more."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "LIFE Magazine Archive",
+      "details": "Browse LIFE photographs from 1936 to 1972.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "LIFE Magazine Archive\nBrowse, search, and view photos of people and events from LIFE Magazine archive 1936-1972."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Literary Reference Source Plus",
+      "details": "Search poems, novels and short stories.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Literary Reference Source Plus\nSearch thousands of poems, short stories, novels, and more."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "details": "Study more than 70 languages through listening and reading.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Mango Languages\nChoose from over 70 languages to learn through listening and reading activities."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MEDLINE",
+      "details": "Research medicine, nursing and related fields.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "MEDLINE\nFind information on medicine, nursing, dentistry, veterinary medicine, the health care system, pre-clinical sciences, and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Middle Search Plus",
+      "details": "Find articles, biographies and maps.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Middle Search Plus\nFind thousands of articles, biographies, photos, maps, and flags."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Military & Government Collection",
+      "details": "Read military and government news.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Military & Government Collection\nView current news for all branches of the military and government."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newspaper Source Plus",
+      "details": "Search full-text articles from major newspapers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Newspaper Source Plus\nSearch millions of full-text articles from current major newspapers such as The Washington Post and USA Today."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList",
+      "details": "Find recommendations and reviews by title, author or genre.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "NoveList\nFind recommendations and reviews for materials based on your favorite titles, authors, and genres."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList K-8",
+      "details": "Find children’s books for kindergarten through grade eight.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "NoveList K-8\nFind books for children from kindergarten through grade 8. Browse lists of award-winning titles or search for books by grade level."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Poetry & Short Story Reference Source",
+      "details": "Search poems, stories, essays and learning guides.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Poetry & Short Story Reference Source\nSearch thousands of poems, short stories, biographies, essays, lesson plans, and learning guides."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Post-Crescent (Internet Archive)",
+      "details": "Search digitized issues of The Post-Crescent from 1860 to 1972.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Post-Crescent (Internet Archive)\nSearch within more than 9,000 digitized issues of The Post-Crescent between 1860-1972."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Post-Crescent Index",
+      "details": "Look up publication dates and pages of local newspaper articles.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Post-Crescent Index\nSearch for articles from The Post-Crescent on important events to get the date and page number. You can retrieve the article from microfilm in the library or request we email you the article for free."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Primary Search",
+      "details": "Search magazines for elementary research.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Primary Search\nSearch full-text for more than 70 popular magazines for elementary school research."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "PubMed",
+      "details": "Find biomedical literature citations.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "PubMed\nFind millions of citations for biomedical literature from MEDLINE, life science journals, and online books."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Recollection Wisconsin",
+      "details": "Find photographs, maps, diaries, oral histories and artifacts.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Recollection Wisconsin\nFind photographs, maps, letters, diaries, oral histories, artifacts, and other historical resources from more than 200 Wisconsin libraries and museums."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Regional Business News",
+      "details": "Read full-text business journals and newswires.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Regional Business News\nFind full text coverage from 75 business journals, newspapers, and newswires."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Time Archive",
+      "details": "Explore magazine covers and article openings dating to 1923.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Time Archive\nExplore the covers and the beginning of articles dating back to 1923."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "University of Wisconsin Digital Collections",
+      "details": "View plat maps, city directories and biographies.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "University of Wisconsin Digital Collections\nView local history resources including plat maps, city directories, historic building surveys, biographies, and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "WISCAT",
+      "details": "Search Wisconsin library collections.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "WISCAT\nDiscover books, music, movies, magazines, and more in Wisconsin libraries."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "WorldCat",
+      "details": "Search library collections worldwide.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "WorldCat\nSearch the catalog of books and other materials of libraries worldwide."
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Microsoft Creation Studios",
+      "details": "Book a digital creation studio up to seven days ahead.",
+      "limits": "Two people per studio. One booking per day up to two hours.",
+      "restrictions": "Nontransferable. A reservation is canceled after more than 15 minutes of vacancy.",
+      "url": "https://apl.org/creation-studios/",
+      "date_read": "2027-01-02",
+      "quote": "Our Microsoft Creation Studios are a place to explore and create with a wide variety of technologies. Keep reading to learn more about these unique spaces.\nBook a Microsoft Creation Studio\nWe have two creation studios located on our ground level. Each studio has a capacity for two people. You may have one booking per day for a maximum of two hours per day. Reservations may be made up to seven days in advance. Please read through our creation studio rules before booking a studio.",
+      "additional_sources": [
+        {
+          "url": "https://apl.org/creation-studios/",
+          "date_read": "2027-01-02",
+          "quote": "Users may not book multiple reservations under different names or email addresses to exceed the maximum allowed time for room use. Should this occur, reservations will be canceled and repeat offenders may have booking privileges suspended.\nStaff may extend sessions beyond time limits based on room availability and demand. Extensions are granted at the discretion of library staff to balance operational needs and to ensure equitable access for all users.\nThe individual or group making the reservation must be present in the room for the booking and cannot be transferred to another individual or group.\nIf a reserved room is left unoccupied for more than 15 minutes, including from the start time, the reservations will be canceled, and the space will become available for others.\nShould a space be vacant after the booking time, users may remain in the room until 15 minutes prior to the next booking.\nRoom capacities are limited to the amount of seating provided.\nUsers must adhere to all library policies, including the Space Use and Safety and Security policies. Users must clean up after themselves and return the room to the way it was found.\nUsers who fail to cancel reservations and do not show up three times within a 90-day period will have their room booking privileges suspended and existing bookings canceled."
+        }
+      ]
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Studio equipment checkout",
+      "details": "Request drawing tablets, microphones, studio headphones, a card reader or MIDI controller at the ground-level information desk.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/creation-studios/",
+      "date_read": "2027-01-02",
+      "quote": "Find your digital creative medium below and look at our software and equipment recommendations. An * indicates equipment is available for checkout at the ground level information desk near the red couch.\nGraphic Design\nAdobe Illustrator\nAdobe Photoshop\nDrawing Tablet*\nPodcast Recording & Editing\nAdobe Audition\nShure SM7B Microphone*\n2 Channel Audio Interface\nStudio Headphones*\nVideo & Photo Editing\nAdobe Lightroom\nAdobe Photoshop\nAdobe Premiere Pro\nAdobe After Effects\nMulti Card Reader*\nElectronic Instrument & Vocal Tracking\nPro Tools Intro\nShure SM7B Microphone*\n2 Channel Audio Interface\nMIDI Controller*\nStudio Headphones*\nMusic Mixing & Mastering\nPro Tools Intro\n2 Channel Audio Interface\nMIDI Controller*\nStudio Headphones*"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Explore Fox Cities",
+      "details": "Exchange a display card at the desk for a free admission voucher for attractions, cultural venues or performances.",
+      "limits": "One single-use pass per family per month.",
+      "restrictions": "InfoSoup card required. No reservations. Some venues require advance contact.",
+      "url": "https://apl.org/explore-fox-cities/",
+      "date_read": "2027-01-02",
+      "quote": "With Explore Fox Cities and your InfoSoup library card, you have the chance to visit area attractions, cultural institutions, and performances for free.\nHow Does Explore Fox Cities Work?\nSelect a pass from the Explore Fox Cities display in the library.\nBring the laminated display card to the service desk, along with your InfoSoup library card.\nA staff member will give you a voucher in exchange for the laminated card.\nThe venue you choose your offer from will collect the voucher in exchange for admission. Some venues may require you to contact them in advance to receive admission tickets. Contact information is available on your voucher.\nEnjoy!\nExplore Fox Cities Passes are available on a first-come, first-served basis and can’t be reserved. Visit the Explore Fox Cities board near our Information desk to see available offers. You may redeem one pass per family per month. Passes are available for one-time use and are only good for the stated offer."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Access free Wi-Fi throughout the library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/computers-printing-copying-and-faxing/",
+      "date_read": "2027-01-02",
+      "quote": "Free Wi-Fi is available throughout the library. We also offer computers throughout the library you can use for free."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Use computers free across multiple sessions.",
+      "limits": "Three hours per day.",
+      "restrictions": "Library card or guest pass with photo ID.",
+      "url": "https://apl.org/computers-printing-copying-and-faxing/",
+      "date_read": "2027-01-02",
+      "quote": "Free Wi-Fi is available throughout the library. We also offer computers throughout the library you can use for free.\nTo use the computers, login with your library card number and last name. If you don’t have a library card, you can sign up for a free one or show a photo ID to staff to receive a guest pass. Everyone has three hours per day to use the computers. You may split your time into multiple sessions if needed."
+    },
+    {
+      "type": "document_services",
+      "name": "Printing and copying",
+      "details": "Print locally or remotely. Letter and legal pages cost 15¢ per side for black and white or 35¢ for color. Tabloid costs 25¢ or 50¢ per side.",
+      "limits": "Remote jobs remain available two days.",
+      "restrictions": "Cash only.",
+      "url": "https://apl.org/computers-printing-copying-and-faxing/",
+      "date_read": "2027-01-02",
+      "quote": "Print from a computer or make copies using the multifunction printer. Free scan to email is also available. The printer only accepts cash.\nPrinting and Copying Cost:\n$0.15 per side for black and white printing (Letter & Legal)\n$0.35 per side for color printing (Letter & Legal)\n$0.25 per side for black and white printing (Tabloid)\n$0.50 per side for color printing (Tabloid)\nWi-Fi Printing\nVisit print.princh.com and use printer ID 108040 to send print jobs from your laptop, phone, or from a computer outside the building. Print jobs are available for two days after sending."
+    },
+    {
+      "type": "document_services",
+      "name": "Scan to email",
+      "details": "Scan to email for free.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://apl.org/computers-printing-copying-and-faxing/",
+      "date_read": "2027-01-02",
+      "quote": "Print from a computer or make copies using the multifunction printer. Free scan to email is also available. The printer only accepts cash."
+    },
+    {
+      "type": "document_services",
+      "name": "Self-service fax",
+      "details": "Send faxes to the US, Canada or Caribbean for $1.75 for the first page and $1 thereafter. Other destinations cost $3.95 then $3.45 per additional page.",
+      "limits": "20 letter-size pages at a time.",
+      "restrictions": "Credit or debit card only. No incoming faxes.",
+      "url": "https://apl.org/computers-printing-copying-and-faxing/",
+      "date_read": "2027-01-02",
+      "quote": "We offer self-serve access to faxing documents. You can scan up to 20 letter-size (8.5×11″) pages at a time. The fax machine cannot receive faxes. The machine only accepts credit or debit card payments (American Express, Discover, Mastercard, and Visa).\nFaxing Cost:\n$1.75 for the first page and $1 for each additional page within the United States, Canada, and the Caribbean.\n$3.95 for first page and $3.45 for each additional page outside the United States, Canada, and the Caribbean."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Fold3 Library Edition",
+      "details": "Search military records, census data, city directories and naturalization records.",
+      "limits": "unknown",
+      "restrictions": "Home access is limited to Appleton Public Library cardholders.",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Fold3 Library Edition\nAccess to military records, including the stories, photos and personal documents of those who served. The site also provides many non-military collections, including census, city directories, naturalization records, and more. Access to the site is available from home for Appleton Public Library cardholders only."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Historic Photos Index",
+      "details": "Locate photographs of Appleton history and request photocopies.",
+      "limits": "unknown",
+      "restrictions": "View photographs in the library. They are unavailable online.",
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Historic Photos Index\nPartial index to photos from books in the Don & Betty Jabas Appleton Collection, generally scenes from Appleton history. The photos may be viewed in the library or requested as photocopies. Photos are not available online."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://apl.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-01.txt.gz"
+    },
+    {
+      "url": "https://apl.org/library-cards/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-02.txt.gz"
+    },
+    {
+      "url": "https://apl.org/checking-out-materials/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-03.txt.gz"
+    },
+    {
+      "url": "https://apl.org/digital-materials/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-04.txt.gz"
+    },
+    {
+      "url": "https://apl.org/all-online-resources/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-05.txt.gz"
+    },
+    {
+      "url": "https://apl.org/creation-studios/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-06.txt.gz"
+    },
+    {
+      "url": "https://apl.org/explore-fox-cities/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-07.txt.gz"
+    },
+    {
+      "url": "https://apl.org/computers-printing-copying-and-faxing/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-08.txt.gz"
+    }
+  ]
+}
