@@ -14,12 +14,22 @@
     {
       "url": "https://plumcreeklibrary.overdrive.com/support/card",
       "date_read": "2027-01-02",
-      "snapshot": "id-mn-plum-2027-01-02.txt.gz",
+      "snapshot": "id-plum-creek-2027-01-02.txt.gz",
       "role": "vendor",
-      "linked_to": "https://cityofwestbrookmn.com/public-library/",
       "sources": [
         "https://plumcreeklibrary.overdrive.com/support/card"
-      ]
+      ],
+      "linked_to": "https://cityofwestbrookmn.com/public-library/"
+    },
+    {
+      "url": "https://wabasso.org/library/",
+      "date_read": "2027-01-01",
+      "snapshot": "plum-creek-ebooks-2027-01-01.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://wabasso.org/library/"
+      ],
+      "linked_to": "https://plumcreeklibrary.overdrive.com/support/card"
     }
   ],
   "unresolved": [],

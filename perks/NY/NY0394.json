@@ -1,0 +1,281 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Residents of Genesee, Orleans and Niagara counties can apply with picture ID showing name and current street address.",
+      "quote": "Library Card Library Cards are issued to residents of Genesee, Orleans, and Niagara counties. You must present a picture ID with name and current street address to apply for a card.",
+      "url": "https://www.haxtonlibrary.org/circulation",
+      "date_read": "2027-01-02"
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Valid Nioga cardholders can borrow from participating libraries.",
+      "quote": "Nioga Library System The Nioga Library System serves twenty-one public libraries in the following three counties: Niagara, Orleans and Genesee. A Nioga member with a valid library card can access their account online, place a hold on a certain title, and have access to borrow materials from the participating libraries in the Nioga System.",
+      "url": "https://www.haxtonlibrary.org/circulation",
+      "date_read": "2027-01-02"
+    },
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Genesee Country Village & Museum",
+      "details": "Free admission for two adults and children under 18.",
+      "limits": "One pass available. Three days without renewal.",
+      "restrictions": "unknown",
+      "quote": "Haxton Memorial Public Library offers several free museum and park passes to our patrons! For additional info on any of the passes listed below, please stop by the library or call 585-948-9900. Genesee Country Village & Museum Pass Haxton Memorial Public Library offers ONE GCV&M pass to our patrons. This pass grants admission for two adults plus any children under the age of 18 to Genesee Country Village & Museum. Passes may be checked out for 3 days and cannot be renewed.",
+      "url": "https://www.haxtonlibrary.org/copy-of-circulation",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Rochester Museum & Science Center",
+      "details": "Free admission to the museum and Cumming Nature Center plus free or discounted Strasenburgh Planetarium shows.",
+      "limits": "Two passes available. Three days without renewal.",
+      "restrictions": "Two adults and children under 18.",
+      "quote": "Rochester Museum & Science Center Pass Haxton Memorial Public Library offers TWO RMSC passes to our patrons. This pass grants free admission for two adults plus any children under the age of 18 to the RMSC in Rochester and the Cumming Nature Center in Naples, as well as free or discounted admission to shows at the Strasenburgh Planetarium. Passes may be checked out for 3 days and cannot be renewed.",
+      "url": "https://www.haxtonlibrary.org/copy-of-circulation",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "park_passes",
+      "name": "New York State Empire Pass",
+      "details": "Free vehicle admission at multiple state parks and conservation facilities.",
+      "limits": "One pass available. Seven days without renewal.",
+      "restrictions": "unknown",
+      "quote": "New York State Empire Pass Haxton Memorial Public Library offers ONE NYS Empire Pass to our patrons. This pass grants admission for your vehicle to multiple parks and Dept. of Environmental Conservation facilities throughout New York state. Passes may be checked out for 7 days and cannot be renewed.",
+      "url": "https://www.haxtonlibrary.org/copy-of-circulation",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Haxton Memorial Public Library offers several free museum and park passes to our patrons! For additional info on any of the passes listed below, please stop by the library or call 585-948-9900.",
+          "url": "https://www.haxtonlibrary.org/copy-of-circulation",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Library Visits",
+      "details": "Receive homebound library services.",
+      "limits": "unknown",
+      "restrictions": "Genesee County residents 60+ confined at home due to illness, disability or transportation barriers may qualify. Caregivers of any age also eligible.",
+      "quote": "Library Visits Program The Library Visits program provides library services to older adults in Genesee County who are unable to visit the library. Library Visits is part of the ask marshall family of programs, funded by a grant from the Muriel H. Marshall Fund for the Aging. Overseen by the Rochester Area Community Foundation, the fund is a bequest from the estate of Roxanne Marshall who named it in honor of her mother. Ms. Marshall, a former school librarian, wished to enhance the quality of life for older adults in Genesee County. Genesee County residents at least 60 years old who are confined to their homes due to a short term or extended illness, disability, or lack of transportation may be eligible for the services of this program. Caregivers of any age are also eligible to receive this service.",
+      "url": "https://www.haxtonlibrary.org/services",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Rotating collections",
+      "details": "Receive rotating mixed-media collections.",
+      "limits": "unknown",
+      "restrictions": "Genesee County senior housing, adult daycare, nursing homes and veterans’ facilities.",
+      "quote": "Library Visits also provides rotating mixed media collections to senior housing complexes, adult daycare facilities, nursing homes, and veterans' facilities in Genesee County.",
+      "url": "https://www.haxtonlibrary.org/services",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Hoopla",
+      "details": "Borrow ebooks, comics and audiobooks.",
+      "limits": "unknown",
+      "restrictions": "Valid library card.",
+      "quote": "Hoopla Hoopla is a digital media service that we offer with a valid library card that allows you to borrow movies, music audio books, e-books, comics and TV shows to enjoy on your computer, tablet and hand held device.",
+      "url": "https://www.haxtonlibrary.org/services",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla",
+      "details": "Borrow movies, music and TV shows.",
+      "limits": "unknown",
+      "restrictions": "Valid library card.",
+      "quote": "Hoopla Hoopla is a digital media service that we offer with a valid library card that allows you to borrow movies, music audio books, e-books, comics and TV shows to enjoy on your computer, tablet and hand held device.",
+      "url": "https://www.haxtonlibrary.org/services",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Download ebooks and audiobooks.",
+      "limits": "14 days without overdue fines.",
+      "restrictions": "Valid library card.",
+      "quote": "Libby Search for the titles you would like to read or hear and then download those eBooks and/or audio books onto your computer or hand held device. Magazines titles are available to download through Libby as well. There are more than a thousand titles that can be downloaded and checked out for a 14 day period with a valid library card. You will never have to return a title or have over due fines.",
+      "url": "https://www.haxtonlibrary.org/services",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "details": "Download magazines.",
+      "limits": "14 days without overdue fines.",
+      "restrictions": "Valid library card.",
+      "quote": "Libby Search for the titles you would like to read or hear and then download those eBooks and/or audio books onto your computer or hand held device. Magazines titles are available to download through Libby as well. There are more than a thousand titles that can be downloaded and checked out for a 14 day period with a valid library card. You will never have to return a title or have over due fines.",
+      "url": "https://www.haxtonlibrary.org/services",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Mobile hotspot",
+      "details": "Borrow a hotspot for home Wi-Fi.",
+      "limits": "14 days. Return to Haxton.",
+      "restrictions": "Valid library card.",
+      "quote": "Mobile Hot Spot Patrons with a valid library card can check out a Mobile Hot Spot at the Haxton Memorial Public Library to access WiFi at home! Hot Spots may be checked out for a 14 day period and must be returned at the Haxton Memorial Public Library.",
+      "url": "https://www.haxtonlibrary.org/services",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ChiltonLibrary",
+      "details": "Access Chilton Library online.",
+      "limits": "unknown",
+      "restrictions": "Valid library card.",
+      "quote": "Chilton Library Patrons with a valid library card can access the Chilton Library by clicking on the link below.",
+      "url": "https://www.haxtonlibrary.org/services",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Internet computers",
+      "details": "Use public computers in order of arrival.",
+      "limits": "One hour unless no reservations are pending.",
+      "restrictions": "Valid card and acceptance of computer policy required.",
+      "quote": "Computer Usage: Computers with Internet access are available on a first come, first serve basis with a valid library card. Computer usage is limited to one hour unless there are no computer reservations pending. Internet users must agree to the Computer/Internet Policy posted.",
+      "url": "https://www.haxtonlibrary.org/services",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Print in black and white or color.",
+      "limits": "$0.25 per black and white page or $0.50 per color page.",
+      "restrictions": "unknown",
+      "quote": "Black and white printing is 25 cents per page; color printing is 50 cents per page.",
+      "url": "https://www.haxtonlibrary.org/services",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "details": "Fax at the library.",
+      "limits": "$1 per fax.",
+      "restrictions": "unknown",
+      "quote": "Faxing and Copying: We offer faxing and copying services at the Haxton Memorial Public Library. Faxing is $1.00 per fax.",
+      "url": "https://www.haxtonlibrary.org/services",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "document_services",
+      "name": "Copying",
+      "details": "Make copies at the library.",
+      "limits": "$0.25 per black and white page or $0.50 per color page.",
+      "restrictions": "unknown",
+      "quote": "We offer faxing and copying services at the Haxton Memorial Public Library. Faxing is $1.00 per fax. Copying is 25 cents per page for black and white and 50 cents per page for color.",
+      "url": "https://www.haxtonlibrary.org/services",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "seed_library",
+      "name": "Seed Library",
+      "details": "Take home free vegetable, fruit and flower seeds.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Seed Library Come check out our Seed Library! Patrons can select and take home a variety of free vegetable, fruit, and flower seeds from our community Seed Library.",
+      "url": "https://www.haxtonlibrary.org/services",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Borrow from Nioga and other libraries.",
+      "limits": "unknown",
+      "restrictions": "Lending library rules apply.",
+      "quote": "Inter-Library Loan Policy As a member of the NIOGA System we will make every effort to fill requests from other members immediately unless there is a waiting list for the material. If we borrow a book or other materials from NIOGA or other libraries, we will honor the circulation rules of the lending library if they differ from our own.",
+      "url": "https://www.haxtonlibrary.org/circulation",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "The Nioga Library System serves twenty-one public libraries in the following three counties: Niagara, Orleans and Genesee. A Nioga member with a valid library card can access their account online, place a hold on a certain title, and have access to borrow materials from the participating libraries in the Nioga System.",
+          "url": "https://www.haxtonlibrary.org/circulation",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Loan periods and renewals",
+      "details": "Renew by phone, in person or online.",
+      "limits": "Standard three weeks, DVDs two weeks. Separate terms for passes and hotspots.",
+      "restrictions": "unknown",
+      "quote": "Loan Periods There is a three week loan period for all materials except DVDs. DVDs are loaned for two weeks. All items may be renewed by phone by calling 585-948-9900, in person, or through your online account. Please have your library card number and/or material barcode available when calling the library.",
+      "url": "https://www.haxtonlibrary.org/circulation",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Haxton Memorial Public Library offers ONE GCV&M pass to our patrons. This pass grants admission for two adults plus any children under the age of 18 to Genesee Country Village & Museum. Passes may be checked out for 3 days and cannot be renewed. Rochester Museum & Science Center Pass Haxton Memorial Public Library offers TWO RMSC passes to our patrons. This pass grants free admission for two adults plus any children under the age of 18 to the RMSC in Rochester and the Cumming Nature Center in Naples, as well as free or discounted admission to shows at the Strasenburgh Planetarium. Passes may be checked out for 3 days and cannot be renewed. New York State Empire Pass Haxton Memorial Public Library offers ONE NYS Empire Pass to our patrons. This pass grants admission for your vehicle to multiple parks and Dept. of Environmental Conservation facilities throughout New York state. Passes may be checked out for 7 days and cannot be renewed.",
+          "url": "https://www.haxtonlibrary.org/copy-of-circulation",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Patrons with a valid library card can check out a Mobile Hot Spot at the Haxton Memorial Public Library to access WiFi at home! Hot Spots may be checked out for a 14 day period and must be returned at the Haxton Memorial Public Library.",
+          "url": "https://www.haxtonlibrary.org/services",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds",
+      "details": "Request materials in person, by phone or online.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Holds Materials may be requested in person, by phone, or through your online account.",
+      "url": "https://www.haxtonlibrary.org/circulation",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Overdue policy",
+      "details": "No overdue fines for Haxton items. Use the drop box after hours.",
+      "limits": "Other Nioga items may accrue fines.",
+      "restrictions": "unknown",
+      "quote": "Overdue Fees Haxton Memorial Public Library is fine free for late items! However, other libraries in the Nioga system may not be, so materials borrowed from these libraries may accrue fines if late. Materials are discharged off patron library cards using last business day open. We have a drop box located in front of the library if the materials are dropped off after hours that evening, overdue fees will not apply.",
+      "url": "https://www.haxtonlibrary.org/circulation",
+      "date_read": "2027-01-02"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.haxtonlibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.haxtonlibrary.org/copy-of-circulation",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-02.txt.gz"
+    },
+    {
+      "url": "https://www.haxtonlibrary.org/services",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-03.txt.gz"
+    },
+    {
+      "url": "https://www.haxtonlibrary.org/about",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.haxtonlibrary.org/circulation",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-05.txt.gz"
+    },
+    {
+      "url": "https://www.haxtonlibrary.org/monday-morning",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    }
+  ]
+}
