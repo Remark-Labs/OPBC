@@ -5008,6 +5008,12 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, source review IL0237–IL0274 and two address rechecks
+
+- CA0196 and FL8002. Rechecked the survey against the [Rancho Mirage FAQ](https://www.ranchomiragelibrary.org/explore/faqs.php) and [Apalachicola homepage](https://www.apalachicolalibrary.com/). Kept “71-100 HWY111” and “80 12th Street (on Hwy 98)” verbatim. The registry retains the full survey streets and ZIP codes. Neither site changes street type, number or direction.
+- IL0241 and IL0263. The Highland and Justice homepages give the service location and spell out the full library name in the body. IL0274 uses a shorter public name at the exact survey address.
+- IL0238. SHARE abbreviates Township as Twp. Kept this and the other 12 partner-only cases open without sufficient local evidence. IL0242, IL0245, IL0251, IL0252, IL0257, IL0259, IL0261, IL0265 and IL0273 lack a confirmed name and location together within the eight pages already read.
+
 ## Worker 2, 2027-01-02, source review IL0190–IL0234
 
 - Verified Franklin Grove, Gillespie, Greenfield and Hartford. The [Gillespie contact page](https://www.gillespiepubliclibrary.org/contact.html) supplies the library address. Excluded a separate research question about a manufacturer. Greenfield’s homepage and SHARE agree on 515 Chestnut Street. Linked the unique [Digital Library of Illinois member entry](https://dlil.overdrive.com/support/card) to the local page and kept the separate review open.
