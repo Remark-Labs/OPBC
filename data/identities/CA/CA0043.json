@@ -1,9 +1,19 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.cityofglendora.gov/Explore/Public-Library",
-    "https://www.cityofglendora.gov/Explore/Public-Library/Using-the-Library",
-    "https://www.cityofglendora.gov/Explore/Public-Library/eLibrary"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.cityofglendora.gov/Explore/Public-Library",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Glendora Public Library",
+      "location": "Glendora, CA",
+      "sources": [
+        "https://www.cityofglendora.gov/Explore/Public-Library",
+        "https://www.cityofglendora.gov/Explore/Public-Library/Using-the-Library",
+        "https://www.cityofglendora.gov/Explore/Public-Library/eLibrary"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
