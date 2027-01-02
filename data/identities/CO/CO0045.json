@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.jcfld.org/",
-    "https://www.jcfld.org/services/computer-help/",
-    "https://www.jcfld.org/services/databases/",
-    "https://www.jcfld.org/services/ebooks-and-eaudiobooks/",
-    "https://www.jcfld.org/services/getting-a-library-card/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.jcfld.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "John C. Fremont Library District",
+      "location": "Florence, CO",
+      "sources": [
+        "https://www.jcfld.org/",
+        "https://www.jcfld.org/services/getting-a-library-card/",
+        "https://www.jcfld.org/services/ebooks-and-eaudiobooks/",
+        "https://www.jcfld.org/services/databases/",
+        "https://www.jcfld.org/services/computer-help/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

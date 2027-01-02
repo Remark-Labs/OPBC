@@ -1,5 +1,11 @@
 # Decisions
 
+## 2027-01-02 · Worker 5 · Identity review 4
+
+- AR0078 follow-up from review 2. Decatur’s official page names Iva Jane Peek Public Library. Its 121 N. Main St., Decatur, AR 72722 matches the coordinator’s original survey row at 121 N. MAIN STREET, ZIP 72722. Registered only that URL and retained both city name forms. AR0080 and IN0002 remain unresolved.
+- IN0023’s locations page pairs the system name with the Boonville address. IN0047’s former site links directly to the library’s Indiana government profile, which repeats the full name and Monterey address. IN0050 lists the Downtown Library in Elkhart.
+- IN0015, IN0039, IN0046 and IN0054 have shared pages without independent local proof. IN0017, IN0031, IN0036, IN0051 and IN0055 show different name forms. IN0021 separates the roster name and location. IN0052 mentions Nappanee, Indiana as the setting of a walking tour. That alone does not establish the library location. Left these and the other incomplete matches unresolved.
+
 ## 2027-01-02 · Worker 5 · Identity review 3
 
 - ID0035’s city site hosts both the library and municipal pool. Only the library and library policy pages support claims. The pool’s season pass is unrelated and contributes no claims.
@@ -5002,3 +5008,9 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NY0040, NY0049 and NY0053. Linked the exact Chautauqua-Cattaraugus OverDrive membership page to independently verified local pages after checking unique statewide names. This confirms membership only. The older generic borrowing citations still need separate benefit review.
 - NY0069, NY0072 and NY0082. Matched the public names at Belmont, Cuba and Watkins Glen to street and ZIP in the checksum-verified FY 2024 administrative entity survey. The names differ by word order, legal suffix or district wording. Kept the public names verbatim and used only the local URLs with matching addresses.
 - NY0023. The county system page has the matching street and ZIP but is a parent profile. Left it unresolved because the alternate name rule requires a local library proof. NY0041 uses Broad St. where the survey has Broad Street Extension. Did not treat these addresses as identical.
+
+### Worker 3 · Third identity review, after PR #264
+
+- CO0017. The municipal page names Cañon City Public Library and gives its location as Canon City, CO. Kept each spelling as published.
+- CO0011 and MS0017. The original survey street and ZIP match the local contact details for Berthoud Library and The Library of Hattiesburg Petal & Forrest County. Registered the exact public names and URLs, resolving the earlier discrepancies.
+- CO0050 and CO0078. Kept the highway abbreviation and numbered street discrepancy pending. CO0087 includes an intervening postal box in the street address. Left that proof unresolved as well.

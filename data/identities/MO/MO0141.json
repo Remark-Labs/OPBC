@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.jmpl.net/",
-    "https://www.jmpl.net/computers-wifi",
-    "https://www.jmpl.net/ebooks-audiobooks",
-    "https://www.jmpl.net/get-a-library-card",
-    "https://www.jmpl.net/interlibrary-loan",
-    "https://www.jmpl.net/online-resources-1",
-    "https://www.jmpl.net/printing-copying",
-    "https://www.jmpl.net/research-help"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.jmpl.net/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "James Memorial Public Library",
+      "location": "St. James, Missouri",
+      "sources": [
+        "https://www.jmpl.net/get-a-library-card",
+        "https://www.jmpl.net/ebooks-audiobooks",
+        "https://www.jmpl.net/online-resources-1",
+        "https://www.jmpl.net/computers-wifi",
+        "https://www.jmpl.net/printing-copying",
+        "https://www.jmpl.net/interlibrary-loan",
+        "https://www.jmpl.net/research-help",
+        "https://www.jmpl.net/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

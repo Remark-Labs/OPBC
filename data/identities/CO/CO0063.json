@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://lajunta.colibraries.org/",
-    "https://lajunta.colibraries.org/about/",
-    "https://lajunta.colibraries.org/about/book-a-librarian/",
-    "https://lajunta.colibraries.org/about/library-cards/",
-    "https://lajunta.colibraries.org/about/meeting-room-use/",
-    "https://lajunta.colibraries.org/kids/",
-    "https://lajunta.colibraries.org/online-resources-2/",
-    "https://lajunta.colibraries.org/teens/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://lajunta.colibraries.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Woodruff Memorial Library",
+      "location": "La Junta, CO",
+      "sources": [
+        "https://lajunta.colibraries.org/online-resources-2/",
+        "https://lajunta.colibraries.org/about/",
+        "https://lajunta.colibraries.org/kids/",
+        "https://lajunta.colibraries.org/teens/",
+        "https://lajunta.colibraries.org/about/library-cards/",
+        "https://lajunta.colibraries.org/about/book-a-librarian/",
+        "https://lajunta.colibraries.org/about/meeting-room-use/",
+        "https://lajunta.colibraries.org/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

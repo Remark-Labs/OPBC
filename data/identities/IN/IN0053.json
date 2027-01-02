@@ -1,9 +1,19 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.in.gov/bristolpubliclibrary/",
-    "https://www.in.gov/bristolpubliclibrary/Using-the-Library",
-    "https://www.in.gov/bristolpubliclibrary/about/policies"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.in.gov/bristolpubliclibrary/about/policies",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Bristol-Washington Township Public Library",
+      "location": "Bristol, IN",
+      "sources": [
+        "https://www.in.gov/bristolpubliclibrary/",
+        "https://www.in.gov/bristolpubliclibrary/Using-the-Library",
+        "https://www.in.gov/bristolpubliclibrary/about/policies"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

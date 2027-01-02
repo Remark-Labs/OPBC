@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://hattlibrary.org/",
-    "https://hattlibrary.org/digital-services/",
-    "https://hattlibrary.org/faq-2/",
-    "https://hattlibrary.org/free-resources/",
-    "https://hattlibrary.org/how2hoopla/",
-    "https://hattlibrary.org/ill-services/",
-    "https://hattlibrary.org/services/",
-    "https://hattlibrary.org/study-room/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://hattlibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "The Library of Hattiesburg Petal & Forrest County",
+      "location": "Hattiesburg, MS",
+      "sources": [
+        "https://hattlibrary.org/",
+        "https://hattlibrary.org/services/",
+        "https://hattlibrary.org/faq-2/",
+        "https://hattlibrary.org/digital-services/",
+        "https://hattlibrary.org/how2hoopla/",
+        "https://hattlibrary.org/ill-services/",
+        "https://hattlibrary.org/study-room/",
+        "https://hattlibrary.org/free-resources/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
