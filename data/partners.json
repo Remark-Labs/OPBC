@@ -343,7 +343,10 @@
     "vendor_urls": [
       "https://www.ecclibraries.info/members",
       "https://dlil.overdrive.com/support/card",
-      "https://alliance.overdrive.com/support/card"
+      "https://alliance.overdrive.com/support/card",
+      "https://www.museumadventure.org/libraries/",
+      "https://share.illinoisheartland.org/connect/member-libraries",
+      "https://firstcircuitil.org/court-community-directory/legal-help-centers/"
     ]
   },
   "https://www.ecclibraries.info/": {
@@ -375,5 +378,50 @@
     "membership_urls": [
       "https://alliance.overdrive.com/support/card"
     ]
+  },
+  "https://www.museumadventure.org/libraries/": {
+    "state": "IL",
+    "role": "vendor",
+    "heading": "Participating Libraries",
+    "match": "member_office",
+    "sources": [
+      "https://www.museumadventure.org/about/",
+      "https://www.museumadventure.org/libraries/"
+    ],
+    "labels": {
+      "IL0295": "Helen Plum Memorial Library",
+      "IL0037": "Bedford Park Public Library",
+      "IL0329": "Matteson Public Library",
+      "IL0188": "Fossil Ridge Public Library",
+      "IL0311": "Manhattan-Elwood Public Library",
+      "IL0317": "Marengo Union Library District",
+      "IL0146": "Fox River Valley Public Library District"
+    }
+  },
+  "https://share.illinoisheartland.org/connect/member-libraries": {
+    "state": "IL",
+    "role": "parent",
+    "heading": "Member Libraries | SHARE",
+    "match": "member_office",
+    "sources": [
+      "https://share.illinoisheartland.org/about",
+      "https://share.illinoisheartland.org/connect/member-libraries",
+      "https://share.illinoisheartland.org/join"
+    ],
+    "labels": {
+      "IL0217": "Six Mile Delmar Avenue Branch"
+    }
+  },
+  "https://firstcircuitil.org/court-community-directory/legal-help-centers/": {
+    "state": "IL",
+    "role": "parent",
+    "heading": "Legal Self-Help Centers",
+    "match": "member_office",
+    "sources": [
+      "https://firstcircuitil.org/court-community-directory/legal-help-centers/"
+    ],
+    "labels": {
+      "IL0121": "Crab Orchard Public Library"
+    }
   }
 }

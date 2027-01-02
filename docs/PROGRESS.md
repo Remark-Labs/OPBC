@@ -6,26 +6,26 @@ The coordinator uses `--write` to refresh this report and the README together.
 
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
-| 1. Final library statuses | 4,274 | 4,975 | Missing files: 4,800. Provisional outages: 118. Incomplete negative findings: 57. |
-| 2. Site coverage | 2,572 | 6,677 | 4,800 missing and 1,877 access or identity reviews open. Outstanding retry days: 135. |
-| 3. Perk evidence | 81,430 archive matches | 4,800 systems and 52 state topics to review | 979 perks still cite the generic OverDrive prompt. Meaning checks remain open. |
-| 4. Card fields | 4,449 systems | 4,800 systems | 6,889 quoted answers, 6,889 checked against archived text. 2,084 records have all six answers unknown. |
-| 5. State and DC records | 38 | 13 | Files: 38. Topics reviewed: 152/204. Supported benefits: 1373. |
+| 1. Final library statuses | 4,321 | 4,928 | Missing files: 4,750. Provisional outages: 121. Incomplete negative findings: 57. |
+| 2. Site coverage | 2,610 | 6,639 | 4,750 missing and 1,889 access or identity reviews open. Outstanding retry days: 141. |
+| 3. Perk evidence | 81,846 archive matches | 4,750 systems and 52 state topics to review | 888 perks still cite the generic OverDrive prompt. Meaning checks remain open. |
+| 4. Card fields | 4,499 systems | 4,750 systems | 6,946 quoted answers, 6,946 checked against archived text. 2,114 records have all six answers unknown. |
+| 5. State and DC records | 38 | 13 | Files: 38. Topics reviewed: 152/204. Supported benefits: 1363. |
 | 6. Accuracy audits | 0 precision, 0 recall | 100 precision, 30 recall | Awaiting a complete sampling frame and independent reviews. |
 | 7. README | 2 fields | 2 fields | Counts and as-of date computed. Both measured figures pending. |
 
 ## Source identity audit
 
-Checked 4,449 records. 2,820 have identity evidence for all content sources,
-397 document an access or discovery attempt without content, and
-1,232 still need source verification. These flagged records contain 24,703 perks.
-Across library and host pairs, 3,745 have matching evidence and 1,486 remain unresolved.
+Checked 4,499 records. 2,896 have identity evidence for all content sources,
+411 document an access or discovery attempt without content, and
+1,192 still need source verification. These flagged records contain 24,569 perks.
+Across library and host pairs, 3,799 have matching evidence and 1,436 remain unresolved.
 
 Confirmed wrong-library records: 0. Incorrect location proofs withdrawn: 18 systems.
-Systems with out-of-scope citations corrected: 223. Perks removed for identity errors: 154.
+Systems with out-of-scope citations corrected: 264. Perks removed for identity errors: 235.
 Perks re-cited for identity errors: 246. See the [correction log](../data/identity-corrections.json).
-Of the corrected systems, 13 now have only an access finding. They remain outside verified reads.
-Separate [state corrections](../data/state-corrections.json) affected 5 of 51 jurisdictions. State perks removed: 3. Re-cited: 12.
+Of the corrected systems, 14 now have only an access finding. They remain outside verified reads.
+Separate [state corrections](../data/state-corrections.json) affected 5 of 51 jurisdictions. State perks removed: 13. Re-cited: 12.
 The number of additional errors among unresolved records is unknown. No accuracy sample has been drawn.
 See [the per-library files](../data/identities) for exact URLs and [the rules](SCHEMA.md#source-identity) for proof requirements.
 Records with unresolved sources are excluded from local reads. Their archived claims remain under review.
@@ -35,22 +35,22 @@ Records with unresolved sources are excluded from local reads. Their archived cl
 | Shard | Assigned | Files | Read | Missing files | Identity pending |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 1 | 1,548 | 500 | 336 | 1,048 | 84 |
-| 2 | 1,536 | 949 | 476 | 587 | 278 |
-| 3 | 1,536 | 783 | 472 | 753 | 170 |
+| 2 | 1,536 | 974 | 496 | 562 | 238 |
+| 3 | 1,536 | 808 | 489 | 728 | 170 |
 | 4 | 1,549 | 469 | 224 | 1,080 | 182 |
 | 5 | 1,537 | 815 | 494 | 722 | 194 |
 | 6 | 1,543 | 933 | 520 | 610 | 324 |
-| **All** | 9,249 | 4,449 | 2,522 | 4,800 | 1,232 |
+| **All** | 9,249 | 4,499 | 2,559 | 4,750 | 1,192 |
 
-`blocked_by_robots` 301 · `done` 3,905 · `no_website` 58 · `nothing_found` 135 · `site_unreachable` 50
+`blocked_by_robots` 310 · `done` 3,939 · `no_website` 60 · `nothing_found` 137 · `site_unreachable` 53
 
 ## Evidence checks
 
-The generic OverDrive card prompt remains in 929 local perks
-across 415 systems. It is the primary quote for 731,
-including 333 magazine or newspaper perks. Another
+The generic OverDrive card prompt remains in 848 local perks
+across 374 systems. It is the primary quote for 650,
+including 292 magazine or newspaper perks. Another
 198 cite it only as additional evidence.
-Of 50 state perks citing the same prompt, 39 use it as the primary quote.
+Of 40 state perks citing the same prompt, 29 use it as the primary quote.
 Each perk counts once even if the sentence appears in multiple citations.
 These counts cover one known sentence. Other repeated quotes still need review.
 
@@ -58,11 +58,11 @@ The offline validator checks source URLs and dates. It matches all perk quotes
 and archived card quotes to saved text after normalizing whitespace. A match cannot establish that a claim
 is true. [Independent audits](ACCURACY.md) test meaning and missed benefits separately.
 A read requires a content page. Flagged title-only or navigation-only visits stay unread.
-Partner evidence supports benefits for 600 systems without a substantive local read.
-Of these, 20 have no identifiable local website,
+Partner evidence supports benefits for 599 systems without a substantive local read.
+Of these, 19 have no identifiable local website,
 0 remained unreachable after retries and
 580 still need local review. These systems stay outside the read count.
-Of the 118 provisional outages, 68 have partner evidence.
+Of the 121 provisional outages, 68 have partner evidence.
 A `nothing_found` record with an open access or identity review remains provisional.
 A missing website, blocked visit or outage
 requires individual site review. Outages also remain provisional for condition 1 until
@@ -351,7 +351,6 @@ two later, distinct UTC retry days are documented.
 - IL0256 — `done` — local site `site_unreachable` — 1/2 retry days, next eligible 2027-01-03 UTC ([review](../data/reviews/IL0256.json))
 - IL0258 — `done` — local site blocked by robots ([review](../data/reviews/IL0258.json))
 - IL0266 — `done` — substantive read pending ([review](../data/reviews/IL0266.json))
-- IL0271 — `done` — substantive read pending ([review](../data/reviews/IL0271.json))
 - IL0284 — `done` — local site blocked by robots ([review](../data/reviews/IL0284.json))
 - IL0287 — `done` — substantive read pending ([review](../data/reviews/IL0287.json))
 - IL0295 — `done` — local site blocked by robots ([review](../data/reviews/IL0295.json))
@@ -567,6 +566,11 @@ two later, distinct UTC retry days are documented.
 - ME0008 — `no_website`
 - ME0009 — `blocked_by_robots`
 - ME0019 — `blocked_by_robots`
+- ME0036 — `blocked_by_robots`
+- ME0044 — `blocked_by_robots`
+- ME0053 — `blocked_by_robots`
+- ME0060 — `site_unreachable` — initial failure details needed
+- ME0065 — `no_website`
 - MI0010 — `done` — local site blocked by robots ([review](../data/reviews/MI0010.json))
 - MI0013 — `done` — local site blocked by robots ([review](../data/reviews/MI0013.json))
 - MI0018 — `done` — local site blocked by robots ([review](../data/reviews/MI0018.json))
@@ -945,6 +949,8 @@ two later, distinct UTC retry days are documented.
 - NJ0261 — `blocked_by_robots`
 - NJ0276 — `blocked_by_robots`
 - NJ0302 — `site_unreachable` — initial failure details needed
+- NJ0307 — `site_unreachable` — initial failure details needed
+- NJ9009 — `site_unreachable` — initial failure details needed
 - NV0006 — `blocked_by_robots`
 - NV0014 — `done` — substantive read pending ([review](../data/reviews/NV0014.json))
 - NV0018 — `done` — substantive read pending ([review](../data/reviews/NV0018.json))
@@ -1073,3 +1079,9 @@ two later, distinct UTC retry days are documented.
 - TN0064 — `nothing_found` — substantive read pending ([review](../data/reviews/TN0064.json))
 - TN0072 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-03 UTC ([review](../data/reviews/TN0072.json))
 - TN0085 — `blocked_by_robots`
+- TX0002 — `blocked_by_robots`
+- TX0005 — `blocked_by_robots`
+- TX0006 — `blocked_by_robots`
+- TX0020 — `blocked_by_robots`
+- TX0023 — `blocked_by_robots`
+- TX0026 — `blocked_by_robots`
