@@ -1,14 +1,33 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://cwmars.overdrive.com/support/card",
-    "https://www.hadleypubliclibrary.org/",
-    "https://www.hadleypubliclibrary.org/faq",
-    "https://www.hadleypubliclibrary.org/hpl-library-of-things-1",
-    "https://www.hadleypubliclibrary.org/margaret-noble-freeman-local-history-room",
-    "https://www.hadleypubliclibrary.org/meeting-spaces",
-    "https://www.hadleypubliclibrary.org/museum-passes",
-    "https://www.hadleypubliclibrary.org/policies"
+  "proofs": [
+    {
+      "url": "https://www.hadleypubliclibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-recheck-MA0117-2027-01-02.txt.gz",
+      "role": "library",
+      "name": "Hadley Public Library",
+      "location": "Hadley, MA",
+      "sources": [
+        "https://www.hadleypubliclibrary.org/",
+        "https://www.hadleypubliclibrary.org/faq",
+        "https://www.hadleypubliclibrary.org/hpl-library-of-things-1",
+        "https://www.hadleypubliclibrary.org/margaret-noble-freeman-local-history-room",
+        "https://www.hadleypubliclibrary.org/meeting-spaces",
+        "https://www.hadleypubliclibrary.org/museum-passes",
+        "https://www.hadleypubliclibrary.org/policies"
+      ]
+    },
+    {
+      "url": "https://libraries.state.ma.us/libby",
+      "date_read": "2027-01-02",
+      "snapshot": "id-malibby-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://libraries.state.ma.us/libby"
+      ],
+      "linked_to": "https://www.hadleypubliclibrary.org/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

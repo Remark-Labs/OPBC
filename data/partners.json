@@ -135,5 +135,27 @@
     "role": "vendor",
     "heading": "Support - Digital Library of Illinois - OverDrive",
     "match": "name"
+  },
+  "https://cwmars.overdrive.com/support/card": {
+    "state": "MA",
+    "role": "vendor",
+    "heading": "Support - CW MARS - OverDrive",
+    "match": "name",
+    "city_prefix": true
+  },
+  "https://www.mass.gov/info-details/find-where-you-can-borrow-a-parkspass": {
+    "state": "MA",
+    "role": "vendor",
+    "heading": "Find where you can borrow a ParksPass",
+    "match": "joined_name_city"
+  },
+  "https://libraries.state.ma.us/libby": {
+    "state": "MA",
+    "role": "state_library",
+    "heading": "Getting Started with Libby – Massachusetts Board of Library Commissioners",
+    "match": "statewide",
+    "service": "Libby",
+    "quote": "Borrow eBooks and audiobooks instantly using your local library card – and now with LEA (Library eBooks and Audiobooks), Massachusetts library users can borrow from a statewide collection of more than 1.6 million items, thanks to an innovative collaboration from eight participating library networks.",
+    "type": "ebooks_and_audiobooks"
   }
 }

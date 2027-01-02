@@ -108,6 +108,18 @@ line in the dated snapshot, plus the evidence below.
   A vendor list registered with `county_suffix: true` can append the survey
   county in parentheses, for example `Wells Public Library (Faribault Co.)`.
   Keep the entire line. The county must match the same roster entry.
+  A registered `city_prefix: true` permits the exact roster city and a
+  spaced hyphen before the full library name, as in `Chester - Hamilton
+  Memorial Library`. Retain the whole entry.
+- `joined_name_city` requires the full library name and town concatenated
+  on one line in a program provider’s table. Keep the column heading in
+  the snapshot. Use the provider role `vendor` for the program operator,
+  including a public agency such as Massachusetts DCR.
+- `statewide` requires an official state library page and an independently
+  verified local site. The primary benefit quote must explicitly describe
+  statewide access. The URL, type, service and quote must match the
+  state record. Include a separate citation from the linked local library
+  naming the service. Never use a statewide benefit to infer local card rules.
 - `program` is for a state library's explanation of a specific shared
   program. It also requires the registered membership page for that program
   to name the same local library. A program description cannot be its own

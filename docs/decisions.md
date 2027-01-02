@@ -86,6 +86,28 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Massachusetts network and ParksPass attribution
+
+Reviewed five systems with 51 perks. CW MARS explicitly lists Cushman and
+Hamilton Memorial with their towns, and Easthampton and Huntington by unique
+full name. The Massachusetts Department of Conservation and Recreation
+also names Huntington in its ParksPass table. Keep all four local reviews
+open. No blocked library sites were requested. Eight generic OverDrive
+quotes in those four records still require the separate evidence review.
+
+Hadley’s homepage shows 50 Middle Street, Hadley, MA 01035. CW MARS names
+Goodwin Memorial Library in Hadley. We have no proof connecting that name to
+the current library. Remove the magazine claim supported only by generic
+vendor text and headings. Preserve partner borrowing using the state
+board’s explicit statewide Libby terms and the library’s own Libby FAQ.
+Drop the unsupported count of seven partner networks. Require the state
+record, exact state quote, benefit type and a local service citation.
+
+Zero confirmed wrong-library assignments, one perk removed, one re-cited.
+All five identity files now cover every retained URL. The earlier Hadley
+location withdrawal remains logged. The other four libraries still need
+local review even though the shared program sources now match.
+
 ## 2027-01-02 · Replace six withdrawn locations with library contact details
 
 Reviewed the 12 unresolved systems with prior location withdrawals. Re-read

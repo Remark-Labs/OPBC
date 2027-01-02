@@ -6,14 +6,14 @@ streaming, classes and research databases. Each published benefit needs a
 verbatim sentence and a link to its source.
 
 <!-- coverage:start -->
-**Data as of 2027-01-02 UTC** · 9,249 systems listed · 3,724 records · 1,874 libraries read · 66,315 local perks documented.
+**Data as of 2027-01-02 UTC** · 9,249 systems listed · 3,749 records · 1,918 libraries read · 66,528 local perks documented.
 
 State and DC research covers 152 of 204 topics with 1376 documented benefits.
 
 Precision and recall are **not yet measured**. See the [audit plan](docs/ACCURACY.md)
 and [checkpoint counts](docs/PROGRESS.md). Missing records are pending. A record
 counts as read after a substantive local review with source identity evidence.
-1,507 records still need identity checks. Their 26,148 local perks are included in the inventory above.
+1,482 records still need identity checks. Their 25,808 local perks are included in the inventory above.
 Partner-only findings, unresolved identities and access failures are excluded from reads.
 <!-- coverage:end -->
 
