@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://nblibrary.org/",
-    "https://nblibrary.org/accuquilt/",
-    "https://nblibrary.org/e-services/",
-    "https://nblibrary.org/library-loan-request-pause/",
-    "https://nblibrary.org/memory-kits/",
-    "https://nblibrary.org/museum-passes/",
-    "https://nblibrary.org/policies/",
-    "https://nblibrary.org/steam-kits/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://nblibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "North Bingham County District",
+      "location": "Shelley, ID",
+      "sources": [
+        "https://nblibrary.org/",
+        "https://nblibrary.org/museum-passes/",
+        "https://nblibrary.org/library-loan-request-pause/",
+        "https://nblibrary.org/policies/",
+        "https://nblibrary.org/e-services/",
+        "https://nblibrary.org/memory-kits/",
+        "https://nblibrary.org/steam-kits/",
+        "https://nblibrary.org/accuquilt/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
