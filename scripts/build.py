@@ -31,6 +31,7 @@ def build(archive):
         from .identity import street
     else:
         from identity import street
+    partners = json.loads((ROOT / "data/partners.json").read_text())
     for path in (ROOT / "data/identities").glob("??/*.json"):
         for proof in json.loads(path.read_text())["proofs"]:
             if proof["role"] != "directory":
@@ -39,8 +40,9 @@ def build(archive):
             snapshot = ROOT / "pages" / row["STABR"] / path.stem / proof["snapshot"]
             with gzip.open(snapshot, "rt", encoding="utf-8") as stream:
                 lines = [line.strip() for line in stream if line.strip()]
-            if (len(lines) != 7 or street(lines[5]) != street(row["ADDRESS"]) or
-                    lines[6].split()[-1] != row["ZIP"]):
+            expected = 4 if partners[proof["url"]]["match"] == "county_offices" else 7
+            if (len(lines) != expected or street(lines[-2]) != street(row["ADDRESS"]) or
+                    lines[-1].split()[-1] != row["ZIP"]):
                 raise ValueError(f"Directory address differs from the survey for {path.stem}")
     libraries = [
         dict(id=r["FSCSKEY"], name=r["LIBNAME"], state=r["STABR"],

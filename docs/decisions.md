@@ -86,6 +86,51 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Indiana Digital Library membership and collection scope
+
+Checked 26 flagged systems and the Indiana shared collection entry.
+Verified 23 systems. Three remain flagged. Zero wrong-library assignments
+confirmed. Removed 23 magazine perks and re-cited 22 local collection
+perks and one state perk. No card answers changed.
+
+Of the 26, 23 used [Oakland City’s local page](https://www.in.gov/occtplibrary/e-resources)
+and three relied on vendor sign-in text and headings. The local page
+describes one member’s access. It cannot establish the formats, app or
+card conditions at another system. Removed that January 1 page from
+21 corrected systems and the state entry. Retained the original provider
+visits. The [state library](https://www.in.gov/library/services-for-libraries/indiana-digital-library/)
+confirms a shared OverDrive collection. The [provider](https://idl.overdrive.com/support/card)
+lists each verified system. No qualifying sentence established shared
+magazine access. Parke County already had its own e-book and audio
+evidence. Re-read its [homepage](https://www.parkecountypl.lib.in.us/)
+to match the system and street in Rockville. Kept the existing local
+benefit without adding a duplicate.
+
+Four systems have local proofs. Sixteen match [state library county
+entries](https://www.in.gov/library/collections-and-services/by-county/by-county/)
+by county, system name and town. Check each section heading in context.
+The Benton section says “Public Libraries in Adams County” and the Jay
+County entry omits Portland. Used the full [Benton](https://www.bentoncounty.in.gov/libraries)
+and [Jay](https://www.in.gov/counties/jay/contact-us/our-community/libraries)
+county listings instead. Both agree with survey streets, towns, ZIPs and
+phones. For IN0198 the [state delivery directory](https://digital.statelib.lib.in.us/infoexpress/participants.aspx)
+uses Vernon Township Public Library at the Fortville survey address with
+the same phone. The vendor names that system. Recorded the name as an
+alias. Delivery participation alone establishes no digital benefit.
+
+All 19 partner-only reviews stay open. Preserved 12 robots exclusions,
+two outage histories and five other access reviews. The January 2 Jay
+County library robots check returned 503 with Retry-After. Stopped before
+content. The alternate mis.isl.lib.in.us robots endpoint returned 403.
+No request to a previously excluded library.
+
+Three unchanged records need more evidence. IN0039 lacks “Township” on
+both the provider and county list, while the delivery directory and
+survey include it. IN0247 lacks “Public” on the provider list. IN0200
+matches the state directory and provider. Its local homepage confirms
+the name and phone but omits the city and state even with the footer.
+Those six partner claims remain unverified. No accuracy sample drawn.
+
 ## 2027-01-02 · Kentucky Libraries Unbound membership and terms
 
 Checked 25 flagged library records and the two Unbound entries in the

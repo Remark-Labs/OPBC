@@ -281,7 +281,7 @@ def validate(root):
                 require(review_path.is_file() and "local_status" in load(review_path),
                         "partner membership alone requires a local access review")
             if (any(("table_section" in rules.get(p["url"], {}) or
-                     rules.get(p["url"], {}).get("match") == "state_offices") and "linked_to" not in p
+                     rules.get(p["url"], {}).get("match") in {"state_offices", "state_counties", "county_offices"}) and "linked_to" not in p
                     for p in identity["proofs"]) and not any(
                         p["role"] == "library" for p in identity["proofs"])):
                 require((root / "data/reviews" / path.name).is_file(),

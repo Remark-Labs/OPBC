@@ -155,6 +155,20 @@ line in the dated snapshot, plus the evidence below.
   name. The uniqueness check counts both forms together within the state.
   Cite the vendor’s actual offer. Neither directory can support card terms
   or benefits. Keep the local access review open for partner-only records.
+- A state library’s `state_counties` directory identifies a library with
+  the state heading, the “Public Libraries in … County” heading and one
+  complete “Library Name, Town” line. The county, name and town must match
+  the survey. “Twp” may stand for “Township” on this list. Preserve the
+  original spelling. See [Muncie](../data/identities/IN/IN0138.json).
+- For `county_offices`, use an official county government library directory.
+  Save the county heading, full system name, physical street and city with
+  state and ZIP from one listing. Match the survey county, name and entire
+  office address. Keep the ZIP in `location`. See
+  [York Township](../data/identities/IN/IN0094.json).
+  Neither type of directory establishes a benefit. Link a separately
+  registered provider entry naming the system to the directory. Any state
+  program description must link to the same proof and require this exact
+  membership list. Keep the local review open for partner-only systems.
 - A registered `state_offices` page from a state library can identify a
   system using five lines from a single entry. Keep the directory heading,
   county and “Main Office” label, full library name, physical street and
@@ -167,6 +181,12 @@ line in the dated snapshot, plus the evidence below.
   proof. The directory cannot support card or benefit claims. Keep the
   local review open for partner-only evidence. See
   [Franklin County](../data/identities/KY/KY0034.json).
+  For a statewide office list organized by participant instead of county,
+  register its exact `office_section` as the second line in place of the
+  county main office label. Retain only the library name, street and
+  city/state/ZIP from the corresponding row, omitting contact names.
+  Match the full survey office address and check alternate names against
+  the provider. See [Vernon Township](../data/identities/IN/IN0198.json).
 - A state library’s `name_city` list registered with `table_section`
   can establish identity directly. Save exactly the state program heading,
   section title, LIBRARY and CITY column headings, then one complete name

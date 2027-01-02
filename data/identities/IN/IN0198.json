@@ -1,8 +1,37 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://idl.overdrive.com/support/card",
-    "https://www.in.gov/occtplibrary/e-resources"
+  "proofs": [
+    {
+      "url": "https://digital.statelib.lib.in.us/infoexpress/participants.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "id-in-express-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://digital.statelib.lib.in.us/infoexpress/participants.aspx"
+      ],
+      "name": "Vernon Township Public Library",
+      "location": "FORTVILLE, IN 46040-1549"
+    },
+    {
+      "url": "https://idl.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-in-provider-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://idl.overdrive.com/support/card"
+      ],
+      "linked_to": "https://digital.statelib.lib.in.us/infoexpress/participants.aspx"
+    },
+    {
+      "url": "https://www.in.gov/library/services-for-libraries/indiana-digital-library/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-in-state-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://www.in.gov/library/services-for-libraries/indiana-digital-library/"
+      ],
+      "linked_to": "https://digital.statelib.lib.in.us/infoexpress/participants.aspx"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
