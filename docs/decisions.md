@@ -4831,6 +4831,16 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, source review AK0069–CA0005
+
+- Checked 25 flagged systems. Verified six in Alaska and three in California, including distinct tribal government and library proofs for AK0137. No confirmed wrong assignments, removals or re-citations.
+- AK0069. The Soldotna robots redirect points to a path excluded by the destination host. Stopped before following the redirect.
+- AK0070, AK0072, AK0080 and AK0103. The borough pages returned titles without addresses. AK0142 identifies the school district without the required library name.
+- AK0085. Kenny Lake lists a Copper Center postal address. AK0094 shows the city as Utqiaġvik. Kept the exact spelling locally for review.
+- AK0116, AK0117, AK0139 and AK0140. The Nome service description does not name these consortium members. Left unresolved.
+- AK0134 uses Whale Pass Community Library. AK0141 says the City of Adak hosts the Adak Public Library. Both differ from the survey names.
+- CA0003. The eight archived Alhambra pages did not establish the full Civic Center name. CA0004 uses Alpine County Library System and labels the department Library & Archives. Left both unresolved.
+
 ## Worker 2, 2027-01-02, Alaska source review AK0002–AK0067
 
 - Checked 25 flagged systems in roster order. Verified 18 from same-host public text. Confirmed wrong assignments 0, perks removed 0, perks re-cited 0. Seven remain open.

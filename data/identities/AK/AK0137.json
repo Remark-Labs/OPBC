@@ -1,11 +1,31 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://chilkat-nsn.gov/community-library/",
-    "https://klukwanlibrary.org/",
-    "https://klukwanlibrary.org/about/",
-    "https://klukwanlibrary.org/collections/",
-    "https://klukwanlibrary.org/links-resources/"
+  "proofs": [
+    {
+      "role": "parent",
+      "url": "https://chilkat-nsn.gov/community-library/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Klukwan Community/School Library",
+      "location": "Klukwan, AK",
+      "sources": [
+        "https://chilkat-nsn.gov/community-library/"
+      ]
+    },
+    {
+      "role": "library",
+      "url": "https://klukwanlibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-2.txt.gz",
+      "name": "Klukwan Community & School Library",
+      "location": "Klukwan Alaska",
+      "sources": [
+        "https://klukwanlibrary.org/",
+        "https://klukwanlibrary.org/collections/",
+        "https://klukwanlibrary.org/links-resources/",
+        "https://klukwanlibrary.org/about/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

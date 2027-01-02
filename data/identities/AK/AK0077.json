@@ -1,9 +1,19 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.valdezak.gov/148/Library",
-    "https://www.valdezak.gov/178/Library-Policies",
-    "https://www.valdezak.gov/179/Programs-Services"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.valdezak.gov/178/Library-Policies",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Valdez Consortium Library",
+      "location": "Valdez, AK",
+      "sources": [
+        "https://www.valdezak.gov/148/Library",
+        "https://www.valdezak.gov/179/Programs-Services",
+        "https://www.valdezak.gov/178/Library-Policies"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
