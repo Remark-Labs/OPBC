@@ -2,7 +2,13 @@
   "status": "done",
   "url": "https://www.clpl.org/robots.txt",
   "date_read": "2027-01-01",
-  "retries": [],
+  "retries": [
+    {
+      "url": "https://www.clpl.org/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:00:49 UTC. Connection timed out while checking robots.txt. No content requested."
+    }
+  ],
   "details": "Two separate connection timeouts on January 1 at the robots endpoint. No content requested. Two later retry days required. Museum Adventure Pass lists Crystal Lake Public Library. Partner evidence only. Keep the local review open. North Suburban Digital Consortium lists Crystal Lake Public Library.",
   "local_status": "site_unreachable"
 }

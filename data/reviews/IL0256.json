@@ -2,7 +2,13 @@
   "status": "done",
   "url": "https://www.itascalibrary.org/robots.txt",
   "date_read": "2027-01-01",
-  "retries": [],
+  "retries": [
+    {
+      "url": "https://www.itascalibrary.org/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:02:44 UTC. Connection timed out while checking robots.txt. No content requested."
+    }
+  ],
   "details": "Two connection timeouts checking robots on January 1. No local content requested. Two later UTC retry days required. Digital Library of Illinois lists Itasca Community Library. Museum Adventure Pass lists Itasca Community Library. Partner evidence only. Keep the local review open.",
   "local_status": "site_unreachable"
 }

@@ -1,12 +1,37 @@
 {
   "status": "done",
   "card": {
-    "residents": "unknown",
-    "non_residents": "unknown",
-    "non_resident_fee": "unknown",
+    "residents": {
+      "details": "Residents apply free in person. Same-day issuance requires ID and recent proof of residence with matching Calumet City addresses. Minors need a parent or guardian present to authorize and accept responsibility.",
+      "quote": "Residents\nResidents may apply for Calumet City Library cards free of charge. Application for a card must be made in person at the library. To receive a library card on the same day of application patrons must provide two items, identification and proof of residency. Identification Requirements\nValid State of Illinois driver’s license, State of Illinois ID card or Green Card\nMust have Calumet City address on identification\nProof of Residency\nUtility bill, issued within the last thirty (30) days, or\nPostmarked letter or piece of personal mail sent to the current address within the last thirty (30) days, or\nBank statement dated within last thirty (30) days, or\nMortgage papers within last thirty (30) days\nAddress must match the Calumet City address on identification\nIf the applicant cannot present both materials, they cannot receive their library card the same day. For children under the age of 18, they must have a parent or legal guardian with them to authorize the library card application and assume financial responsibility for materials checked out with the child’s card.",
+      "url": "https://www.calumetcitypl.org/library-cards/",
+      "date_read": "2027-01-02"
+    },
+    "non_residents": {
+      "details": "The policy lists Illinois non-residents and a separate billing arrangement for Burnham residents. Burnham families may have individual cards with a common expiry and must meet the resident documentation rules.",
+      "quote": "Non-Residents\nIllinois non-residents may obtain a library card for an annual fee of $100 per household.\nResidents of the town of Burnham may obtain a library card at the Calumet City Public Library. The library will issue the library card to the individual and then directly bill the City of Burnham for an annual fee of $100. Each family member in a household may have their own card with the expiration date as that of the card initially issued. Burnham residents will be subject to the same rules and regulations regarding application and proof of residence as outlined in Resident Cards.",
+      "url": "https://www.calumetcitypl.org/library-cards/",
+      "date_read": "2027-01-02"
+    },
+    "non_resident_fee": {
+      "details": "USD 100 per household per year for the category the library calls Illinois non-residents. For Burnham residents the library bills the city USD 100 annually.",
+      "quote": "Non-Residents\nIllinois non-residents may obtain a library card for an annual fee of $100 per household.\nResidents of the town of Burnham may obtain a library card at the Calumet City Public Library. The library will issue the library card to the individual and then directly bill the City of Burnham for an annual fee of $100. Each family member in a household may have their own card with the expiration date as that of the card initially issued. Burnham residents will be subject to the same rules and regulations regarding application and proof of residence as outlined in Resident Cards.",
+      "url": "https://www.calumetcitypl.org/library-cards/",
+      "date_read": "2027-01-02"
+    },
     "statewide": "unknown",
-    "reciprocal": "unknown",
-    "online_signup": "unknown"
+    "reciprocal": {
+      "details": "Chicago residents with a valid Chicago Public Library card in good standing may apply for free RAILS reciprocal borrowing.",
+      "quote": "Chicago residents holding a valid Chicago Public Library card in good standing may apply for RAILS System/Chicago Public Library reciprocal borrowing services at no charge.",
+      "url": "https://www.calumetcitypl.org/library-cards/",
+      "date_read": "2027-01-02"
+    },
+    "online_signup": {
+      "details": "Calumet City and Burnham residents aged 13 or older without a current card may register online for 90 days of digital access. For physical borrowing, bring ID and mail dated within 30 days to circulation.",
+      "quote": "Digital Cards\nA digital library card is a convenient option to start using the Calumet City Public Library! This digital card gives you access to thousands of e-books, digital magazines, movies and more. If you live in Calumet City or Burnham and do not have a Calumet City Public Library card, you can register online for a digital card.\nVisit your library catalog and follow the link at the top that says “Sign Up”.\nConfirm you are 13 years of age or older.\nFill out all the information.\nPress Submit.\nThis card is only valid for 90 days and only allows you to use our online resources. Stop by the Circulation Desk at the Calumet City Public Library to pick up a permanent card to start borrowing items from our collection in-house. You will need to bring identification and a piece of mail dated within the last 30 days. Have questions? Feel free to stop at the Circulation Desk for more information.",
+      "url": "https://www.calumetcitypl.org/library-cards/",
+      "date_read": "2027-01-02"
+    }
   },
   "perks": [
     {
@@ -30,6 +55,146 @@
           "date_read": "2027-01-01"
         }
       ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Digital card",
+      "details": "Use e-books, digital magazines and movies with an online registration.",
+      "limits": "Online only for 90 days. Permanent card pickup requires identification and mail dated within 30 days.",
+      "restrictions": "Calumet City or Burnham residents age 13 or older without a Calumet City Public Library card.",
+      "quote": "Digital Cards\nA digital library card is a convenient option to start using the Calumet City Public Library! This digital card gives you access to thousands of e-books, digital magazines, movies and more. If you live in Calumet City or Burnham and do not have a Calumet City Public Library card, you can register online for a digital card.\nVisit your library catalog and follow the link at the top that says “Sign Up”.\nConfirm you are 13 years of age or older.\nFill out all the information.\nPress Submit.\nThis card is only valid for 90 days and only allows you to use our online resources. Stop by the Circulation Desk at the Calumet City Public Library to pick up a permanent card to start borrowing items from our collection in-house. You will need to bring identification and a piece of mail dated within the last 30 days. Have questions? Feel free to stop at the Circulation Desk for more information.",
+      "url": "https://www.calumetcitypl.org/library-cards/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "SWAN Libraries app",
+      "details": "Use the library app on Android or Apple devices.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "SWAN Libraries App\nTake the library with you courtesy of the all-new SWAN Libraries app, now available on the Google Play and Apple App stores.",
+      "url": "https://www.calumetcitypl.org/library-cards/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "RAILS reciprocal borrowing",
+      "details": "Apply for reciprocal borrowing at no charge.",
+      "limits": "unknown",
+      "restrictions": "Chicago residents with a valid Chicago Public Library card in good standing.",
+      "quote": "Chicago residents holding a valid Chicago Public Library card in good standing may apply for RAILS System/Chicago Public Library reciprocal borrowing services at no charge.",
+      "url": "https://www.calumetcitypl.org/library-cards/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Computer assistance",
+      "details": "Get help with basic computer startup procedures.",
+      "limits": "Staff do not handle personal devices.",
+      "restrictions": "unknown",
+      "quote": "The library currently has many offerings patrons can use. We are more than happy to assist you with computer needs, however we will not handle your devices. Staff can only assist with basic startup procedures.",
+      "url": "https://www.calumetcitypl.org/technology/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Print using the library computers or send a document or email from a personal device.",
+      "limits": "Computer printing costs $0.10 per black-and-white page or $0.50 per color page.",
+      "restrictions": "A temporary guest slip is available without a Calumet City card.",
+      "quote": "The library currently has many offerings patrons can use. We are more than happy to assist you with computer needs, however we will not handle your devices. Staff can only assist with basic startup procedures.\nPrinting with our computers:\nblack and white printing is $0.10 per page\ncolor printing is $0.50 per page\npatrons do not need a CCPL library card as they can pick up a temporary guest slip\nMobile Printing:\nFrom your device this is the easiest way to print an email or document",
+      "url": "https://www.calumetcitypl.org/technology/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "document_services",
+      "name": "Faxing",
+      "details": "Send faxes using a self-service machine.",
+      "limits": "US, Canada and Caribbean $1.75 first page and $1 each additional. International $3.95 first page and $3.45 each additional.",
+      "restrictions": "Card payment only.",
+      "quote": "Fax:\nThe public fax machine is a self-service, voice-prompted telephone. It only accepts card payment, no cash.\npricing for USA, Canada & Caribbean: $1.75 1st page - $1.00 each additional Page\npricing for international: $3.95 1st page - $3.45 Each Additional Page",
+      "url": "https://www.calumetcitypl.org/technology/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Scan to a phone, email, USB drive or Google Drive using a flatbed or document scanner.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Scanning:\nThe libary maintains a self service scan station. To use:\nTouch the screen to get started.\nSelect the desired delivery option for your scans.\nSmartphone (QR code)\nEmail\nUSB drive\nGoogle Drive\nBlack & White or Color\nChoose the flatbed or document scanner.",
+      "url": "https://www.calumetcitypl.org/technology/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "document_services",
+      "name": "Copies",
+      "details": "Make letter or legal copies in black and white.",
+      "limits": "$0.10 per page. Cash or change only.",
+      "restrictions": "unknown",
+      "quote": "Copies:\nCurrent copiers only print in black and white, letter or legal size. Cash or change only. Black and White copies cost $0.10 per page",
+      "url": "https://www.calumetcitypl.org/technology/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "details": "Borrow free e-books, audiobooks and graphic novels.",
+      "limits": "unknown",
+      "restrictions": "Calumet City Public Library card.",
+      "quote": "Hoopla\nBorrow digital video, music and audiobooks with your CCPL library card. For FREE ebooks, audiobooks, graphic novels, movies, music and more, sign up for hoopla now!",
+      "url": "https://www.calumetcitypl.org/digital-video-audio/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "details": "Borrow digital movies and music for free.",
+      "limits": "unknown",
+      "restrictions": "Calumet City Public Library card.",
+      "quote": "Hoopla\nBorrow digital video, music and audiobooks with your CCPL library card. For FREE ebooks, audiobooks, graphic novels, movies, music and more, sign up for hoopla now!",
+      "url": "https://www.calumetcitypl.org/digital-video-audio/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "details": "Stream free films, documentaries and children’s content.",
+      "limits": "unknown",
+      "restrictions": "Calumet City Public Library card.",
+      "quote": "Kanopy\nStream classic, indie and foreign films from Kanopy with a CCPL library card. For FREE movies, documentaries and kids content, sign up for Kanopy today!",
+      "url": "https://www.calumetcitypl.org/digital-video-audio/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Illinois Talking Book and Braille Service",
+      "details": "Access talking books and braille materials.",
+      "limits": "unknown",
+      "restrictions": "Individuals with visual or physical limitations.",
+      "quote": "Illinois Talking Book and Braille Service\nProvides talking book and Braille service to individuals with visual or physical limitations.",
+      "url": "https://www.calumetcitypl.org/digital-video-audio/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "other",
+      "name": "Remote reference help",
+      "details": "Ask staff questions by phone, email or Facebook message.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Reference Services\nOur staff is available and eager to answer your questions! Contact us via phone, email or Facebook message for service. To reach a staff member, call (708) 862-6220. If we are helping other patrons when you call, please leave a voicemail including your name, phone number, and the information you need. Ee will get back to you shortly.\nFor juvenile inquiries, dial extension 3 for Youth Services.\nFor adult and teen questions, dial extension 2 for Adult Services.\nFor questions about your account, dial extension 1 for Circulation.\nYou can email us at info@calumetcitypl.org and your inquiry will be routed to the appropriate staff for assistance. Our Facebook page is www.facebook.com/calcitypublib where we can be reached any time via messenger.",
+      "url": "https://www.calumetcitypl.org/reference-services/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study rooms",
+      "details": "Call the adult services reference desk to reserve one of two rooms.",
+      "limits": "Two hours per day. Schedule up to one week in advance.",
+      "restrictions": "Noncommercial use.",
+      "quote": "We offer two study rooms that patrons may use for non-commercial purposes. Patrons may reserve a room for up to two hours per day. The rooms can be scheduled up to a week ahead of time. Please click here to read the full policy on study room use and call the Adult Services Reference Desk at (708) 862-6220 ext 2. if you have any questions or would like to reserve a room.",
+      "url": "https://www.calumetcitypl.org/study-rooms/",
+      "date_read": "2027-01-02"
     }
   ],
   "pages_read": [
@@ -42,6 +207,36 @@
       "url": "https://www.museumadventure.org/about/",
       "date_read": "2027-01-01",
       "snapshot": "2027-01-01-il-maprules.txt.gz"
+    },
+    {
+      "url": "https://www.calumetcitypl.org/",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.calumetcitypl.org/library-cards/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-il069c.txt.gz"
+    },
+    {
+      "url": "https://www.calumetcitypl.org/technology/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-il069t.txt.gz"
+    },
+    {
+      "url": "https://www.calumetcitypl.org/digital-video-audio/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-il069d.txt.gz"
+    },
+    {
+      "url": "https://www.calumetcitypl.org/reference-services/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-il069r.txt.gz"
+    },
+    {
+      "url": "https://www.calumetcitypl.org/study-rooms/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-il069s.txt.gz"
     }
   ]
 }

@@ -2,7 +2,13 @@
   "status": "done",
   "url": "https://www.mchenrylibrary.org/robots.txt",
   "date_read": "2027-01-01",
-  "retries": [],
+  "retries": [
+    {
+      "url": "https://www.mchenrylibrary.org/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:03:03 UTC. TLS issuer verification failed while checking robots.txt. No content requested."
+    }
+  ],
   "details": "Shard 2 reported two connection timeouts at the directory-listed www host and a certificate verification failure at the bare host. No same-day attempt counts as a retry. North Suburban Digital Consortium lists McHenry Public Library District. Museum Adventure Pass lists McHenry Public Library District. Partner evidence only. Keep the local review open.",
   "local_status": "site_unreachable"
 }

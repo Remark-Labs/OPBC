@@ -1,5 +1,11 @@
 # Decisions
 
+## 2027-01-02 · First retry results and Calumet City recovery
+
+- Recorded 34 failed rechecks through IL0385, one per library on a later UTC date. Thirty-three failed at robots.txt, so no content was requested there. Melvin’s homepage returned HTTP 404 after a separate robots check. The homepage result is the evidence for Melvin. The interrupted Peoria, Arizona request has no result and earns no credit. No outage is final on the first retry day.
+- Calumet City’s robots check succeeded. Kept the previously documented museum pass, added 14 local benefits and five card answers, then cleared its partner-only flag. The [card policy](https://www.calumetcitypl.org/library-cards/) distinguishes temporary digital signup from physical borrowing. It also limits free reciprocal registration to eligible Chicago cardholders. Counted this agreement in the Illinois regional record with its stated scope.
+- Checked the local and regional quotations against archived text. The local and regional totals both include reciprocal borrowing. These are counts of records, not unique services.
+
 ## 2027-01-02 · Northern Minnesota and exception reviews through PR #228
 
 - Finished the January 1 captures for MN0023 through MN0012 from the [Arrowhead directory](https://www.alslib.info/connect-with-your-public-library-website/) and the named [digital collection](https://arrowhead.overdrive.com/support/card). Matched 385 local and 30 regional excerpts to archived pages. Seven local reads. Keewatin, Hibbing and Ely exclude crawlers on their listed sites. Grand Rapids refused robots access. Kinney has no identifiable public site after separate directory and town searches. No inference about closure.

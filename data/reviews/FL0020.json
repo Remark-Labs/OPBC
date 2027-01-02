@@ -2,7 +2,13 @@
   "status": "done",
   "url": "https://www.collierlibrary.org/robots.txt",
   "date_read": "2027-01-01",
-  "retries": [],
+  "retries": [
+    {
+      "url": "https://www.collierlibrary.org/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "00:59:16 UTC. TLS certificate had expired while checking robots.txt. No content requested."
+    }
+  ],
   "details": "Both robots checks failed TLS verification. No local content requested. Two later UTC retry days required. The SWFLN directory names Collier County Public Library. Partner evidence only. Keep the local review open.",
   "local_status": "site_unreachable"
 }

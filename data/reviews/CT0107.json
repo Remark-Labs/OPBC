@@ -3,6 +3,12 @@
   "url": "https://www.chboothlibrary.org/robots.txt",
   "date_read": "2027-01-01",
   "details": "Worker 1 logged two connection timeouts before receiving an HTTP response for robots.txt. No page was read. Both attempts occurred on the same initial day. The eGO directory confirms participation independently. Local access remains under review.",
-  "retries": [],
+  "retries": [
+    {
+      "url": "https://www.chboothlibrary.org/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "00:58:21 UTC. Connection timed out while checking robots.txt. No content requested."
+    }
+  ],
   "local_status": "site_unreachable"
 }

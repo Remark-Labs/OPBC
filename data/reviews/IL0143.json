@@ -2,7 +2,13 @@
   "status": "done",
   "url": "https://www.doltonpubliclibrary.org/robots.txt",
   "date_read": "2027-01-01",
-  "retries": [],
+  "retries": [
+    {
+      "url": "https://www.doltonpubliclibrary.org/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:01:07 UTC. Connection timed out while checking robots.txt. No content requested."
+    }
+  ],
   "details": "Two separate timeouts at robots on January 1. No local content requested. Two subsequent UTC retry days required. Media On Demand names Dolton Public Library District. Museum Adventure Pass lists Dolton Public Library District. Partner evidence only. Keep the local review open.",
   "local_status": "site_unreachable"
 }

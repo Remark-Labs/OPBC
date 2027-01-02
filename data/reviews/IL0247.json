@@ -2,7 +2,13 @@
   "status": "done",
   "url": "https://www.hodgkinslibrary.org/robots.txt",
   "date_read": "2027-01-01",
-  "retries": [],
+  "retries": [
+    {
+      "url": "https://www.hodgkinslibrary.org/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:02:08 UTC. Connection timed out while checking robots.txt. No content requested."
+    }
+  ],
   "details": "Two connection timeouts checking robots on January 1. No local content requested. Two later UTC retry days required. Media On Demand lists Hodgkins Public Library District. Museum Adventure Pass lists Hodgkins Public Library District. Partner evidence only. Keep the local review open.",
   "local_status": "site_unreachable"
 }

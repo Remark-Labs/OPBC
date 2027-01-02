@@ -1357,6 +1357,18 @@
           "quote": "SMRP Six Mile Delmar Avenue Branch ZED 2001 Delmar Avenue, Granite City, IL 62040"
         }
       ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "RAILS reciprocal borrowing",
+      "details": "Apply for reciprocal borrowing at no charge.",
+      "limits": "unknown",
+      "restrictions": "Chicago residents with a valid Chicago Public Library card in good standing.",
+      "quote": "Chicago residents holding a valid Chicago Public Library card in good standing may apply for RAILS System/Chicago Public Library reciprocal borrowing services at no charge.",
+      "url": "https://www.calumetcitypl.org/library-cards/",
+      "date_read": "2027-01-02",
+      "topic": "reciprocal_cards",
+      "scope": "Calumet City Public Library and eligible Chicago Public Library cardholders."
     }
   ],
   "pages_read": [
@@ -1519,6 +1531,11 @@
       "url": "https://share.illinoisheartland.org/join",
       "date_read": "2027-01-01",
       "snapshot": "il-sharejoin.txt.gz"
+    },
+    {
+      "url": "https://www.calumetcitypl.org/library-cards/",
+      "date_read": "2027-01-02",
+      "snapshot": "il069c.txt.gz"
     }
   ]
 }

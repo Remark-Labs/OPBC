@@ -2,7 +2,13 @@
   "status": "done",
   "url": "https://www.mapld.org/robots.txt",
   "date_read": "2027-01-01",
-  "retries": [],
+  "retries": [
+    {
+      "url": "https://www.mapld.org/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:03:09 UTC. Connection timed out while checking robots.txt. No content requested."
+    }
+  ],
   "details": "Shard 2 reported two connection timeouts at the Matteson Area Public Library District robots endpoint. No same-day retries credited. Media On Demand lists Matteson Area Public Library. Museum Adventure Pass lists Matteson Public Library. The directory and pass listing agree on 801 School Avenue in Matteson. Partner evidence only. Keep the local review open.",
   "local_status": "site_unreachable"
 }

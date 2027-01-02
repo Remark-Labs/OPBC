@@ -2,7 +2,13 @@
   "status": "done",
   "url": "https://www.henry.lib.il.us/robots.txt",
   "date_read": "2027-01-01",
-  "retries": [],
+  "retries": [
+    {
+      "url": "https://www.henry.lib.il.us/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:02:02 UTC. TLS handshake failed while checking robots.txt. No content requested."
+    }
+  ],
   "details": "Two TLS handshake failures at the robots endpoint. No content read. Retry on two later UTC days. Alliance Digital Media Library lists Henry Public Library. Partner evidence only. Keep the local review open.",
   "local_status": "site_unreachable"
 }

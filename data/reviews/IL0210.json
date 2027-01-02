@@ -2,7 +2,13 @@
   "status": "done",
   "url": "https://www.glencoelibrary.org/robots.txt",
   "date_read": "2027-01-01",
-  "retries": [],
+  "retries": [
+    {
+      "url": "https://www.glencoelibrary.org/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:01:25 UTC. Connection timed out while checking robots.txt. No content requested."
+    }
+  ],
   "details": "Two connection timeouts at the robots endpoint. No local content requested. Two later UTC retry days required. Digital Library of Illinois lists Glencoe Public Library. Museum Adventure Pass lists Glencoe Public Library. Partner evidence only. Keep the local review open.",
   "local_status": "site_unreachable"
 }

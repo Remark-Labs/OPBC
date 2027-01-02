@@ -3,5 +3,11 @@
   "url": "https://leepertown.lib.il.us/robots.txt",
   "date_read": "2027-01-01",
   "details": "The listed hostname and its www variant both failed TLS certificate checks at the robots endpoint on January 1. No content requested. Keep certificate verification enabled for both later retry days.",
-  "retries": []
+  "retries": [
+    {
+      "url": "https://leepertown.lib.il.us/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:00:18 UTC. TLS certificate hostname mismatch while checking robots.txt. No content requested."
+    }
+  ]
 }

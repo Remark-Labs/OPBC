@@ -3,6 +3,12 @@
   "url": "https://www.waterfordpubliclibrary.org/robots.txt",
   "date_read": "2027-01-01",
   "details": "Worker 1 matched Waterford through the Connecticut directory. Two robots requests ended in connection resets before an HTTP response. No library page was requested. Both failures belong to the initial observation day. The eGO directory confirms participation independently. Local access remains under review.",
-  "retries": [],
+  "retries": [
+    {
+      "url": "https://www.waterfordpubliclibrary.org/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "00:59:03 UTC. Connection reset by peer while checking robots.txt. No content requested."
+    }
+  ],
   "local_status": "site_unreachable"
 }

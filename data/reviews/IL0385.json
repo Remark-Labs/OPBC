@@ -3,5 +3,11 @@
   "url": "https://www.ncplibrary.org/robots.txt",
   "date_read": "2027-01-01",
   "details": "Two connection timeouts retrieving robots.txt at North Chicago Public Library. No content requested.",
-  "retries": []
+  "retries": [
+    {
+      "url": "https://www.ncplibrary.org/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:03:57 UTC. Connection timed out while checking robots.txt. No content requested."
+    }
+  ]
 }

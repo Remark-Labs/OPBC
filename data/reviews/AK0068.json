@@ -3,5 +3,11 @@
   "url": "https://skagwaylibrary.com/robots.txt",
   "date_read": "2027-01-01",
   "details": "Worker 2 documented two connection timeouts for the Skagway library domain. The separate denial at the municipal directory is not an outage attempt.",
-  "retries": []
+  "retries": [
+    {
+      "url": "https://skagwaylibrary.com/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "00:56:04 UTC. Connection timed out while checking robots.txt. No content requested."
+    }
+  ]
 }
