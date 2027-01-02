@@ -2432,6 +2432,28 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-02 · Worker 5 · Batch 25
+
+- MA0218 completed after observing the ten-minute crawl delay. Omitted the museum promotional code and kept the admission description. The visitor fee applies to out-of-state cards, with a separate free worker card.
+- MA0231 left pending after certificate errors on both robots requests. Did not bypass TLS verification.
+- MA0232 used the town’s current library page after the directory path returned 404. The service price table lacked full sentences for copying, printing and Wi-Fi. Digital materials were not identified by format.
+- MA0235 excluded sold-out tickets and FY26 database coverage. The booking page confirms the general museum pass program.
+- MA0238 omitted adult equipment and other services listed only by name. Retained described children’s kits. Museum discounts lacking a named venue were not assigned to individual attractions.
+- MA0241 paired the explicit home borrowing statement with individual equipment listings. Omitted items marked coming soon and excluded the laptops and hotspots from locker pickup.
+- MA0246 used individual admission terms where they differ from the general group size. Excluded Hildene because the library explicitly says the pass is unavailable this year. The vehicle park pass appeared only as a list entry.
+- MA0236 the card page rules out Things renewals but the collection FAQ allows some. Left that restriction unknown. Excluded dated Heritage hours and promotional instructions from pass evidence.
+- MA0237 the museum page returned 404. A late fee alone did not establish current admission terms or an available pass.
+- MA0252 Library of Things linked to a Google document, which was not opened. The Gale description did not confirm local access.
+- MA0243 excluded meeting room changes scheduled for February 9, 2027. Recorded the current requirements and kept separate terms for Zoom reservations.
+- MA0254 the borrowing and pass pages give a one-day pass term but the policy says three. Left museum loan durations unknown. Omitted a specific DVD term and the policy-only Davis Farmland listing. The library issues accounts without physical cards.
+- MA0240 used the verified Quincy domain and paired each named Thing with the library’s explicit free lending terms. Omitted products that require a separate Boston Public Library card.
+- MA0257 counted Ventfort Hall once despite the duplicate listing. The pass description confirms free or reduced admission without a specific rate for each venue.
+- MA0248 the robots rules disallow the FAQ path, so card terms remain unknown. Retained imperative service sentences from the resources page and omitted bare titles.
+- MA0245 circulation policy explicitly confirms Things and museum passes even though the collection page describes expansion and the pass page shows only a heading. Excluded login instructions from database evidence.
+- MA0249 did not interpret ambiguous public computer printing units as dollar amounts. The copier price is explicitly in dollars. Ignored placeholder text on the general services page.
+- MA0250 Gale appeared only as a heading. No attachments opened from the town document index.
+- MA0234 the state directory linked to a town URL whose robots redirect could not be verified. Left pending.
+
 ## 2027-01-01 · Worker 5 · Batch 24
 
 - MA0197 uses the collection lending statement, age and loan rules and named listings together. Combined two Blu-ray player models. The eCard eligibility text does not explicitly confirm online enrollment.
