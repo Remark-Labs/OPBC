@@ -73,6 +73,14 @@ class CoordinatorTests(unittest.TestCase):
             record = dict(status="nothing_found", card={}, pages_read=[source], perks=[])
             (root / "perks/AK/AK0001.json").write_text(json.dumps(record))
             self.assertEqual(counts(root)[2][2], 1)
+            identities = root / "data/identities/AK"
+            identities.mkdir(parents=True)
+            identity = identities / "AK0001.json"
+            identity.write_text(json.dumps(dict(unresolved=[source["url"]], proofs=[])))
+            self.assertEqual(counts(root)[2][2], 0)
+            self.assertEqual(counts(root)[-1], [("AK0001", "nothing_found")])
+            identity.write_text(json.dumps(dict(unresolved=[], proofs=[{"role": "library"}])))
+            self.assertEqual(counts(root)[2][2], 1)
             # A directory page is insufficient if robots excluded the library.
             (root / "perks/AK/AK0001.json").write_text(
                 json.dumps(dict(record, status="blocked_by_robots")))

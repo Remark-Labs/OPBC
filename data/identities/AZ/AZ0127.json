@@ -1,0 +1,44 @@
+{
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.paysonaz.gov/departments/library",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Payson Public Library",
+      "location": "Payson, AZ",
+      "sources": [
+        "https://www.paysonaz.gov/departments/library",
+        "https://www.paysonaz.gov/departments/library/library-card-info",
+        "https://www.paysonaz.gov/departments/library/policies",
+        "https://www.paysonaz.gov/departments/library/services"
+      ]
+    },
+    {
+      "role": "library",
+      "url": "https://libraryfriendsofpayson.wordpress.com/faq/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-2.txt.gz",
+      "name": "Payson Public Library",
+      "location": "Payson, AZ",
+      "sources": [
+        "https://libraryfriendsofpayson.wordpress.com/faq/"
+      ]
+    },
+    {
+      "role": "parent",
+      "url": "https://gcldaz.org/payson-public-library/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-3.txt.gz",
+      "name": "Payson Public Library",
+      "location": "Payson, AZ",
+      "sources": [
+        "https://gcldaz.org/digital-resources/general-resources/",
+        "https://gcldaz.org/northstar-digital-literacy/",
+        "https://gcldaz.org/payson-public-library/"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "attempted": null
+}

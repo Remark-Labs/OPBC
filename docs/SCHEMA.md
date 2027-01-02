@@ -5,11 +5,56 @@ Copy the uppercase state and exact FSCSKEY from the roster. The path identifies
 the library. All fields shown below are required. Use only the documented fields. Do not duplicate
 keys. No file means unprocessed.
 
-**A null roster website means IMLS did not collect a URL.** Identify the official
+**A null roster website means the FY 2024 public-use entity file supplies no URL.** Identify the official
 site from a trustworthy public directory or government source and match name,
 city and state before reading it. Never bulk-label missing survey URLs as
 `no_website`. If identity is unresolved, leave it pending and flag the ID in
 your worker log.
+
+## Source identity
+
+Each system needs a companion file at `data/identities/<state>/<id>.json`.
+See [Elba](../data/identities/AL/AL0039.json) for two sites and
+[Adamsville](../data/identities/AL/AL0090.json) for a cooperative.
+Check the candidate against public directory or government evidence. Then
+confirm the roster name, city and state in the page itself. Search results,
+a familiar domain, an area code or a matching library name alone cannot do this.
+
+- `proofs` is an array. Each proof supplies `role` (`library`, `parent`,
+  `state_library` or `vendor`), `url`, `date_read`, `snapshot`, `name`,
+  `location` and `sources`. Use a library’s municipal department as
+  `library`. Establish membership before using a cooperative. A library
+  directory entry by itself establishes no entitlement to a service.
+- Copy the name and city with state verbatim from a single page listed
+  in `pages_read`. The validator checks spelling against the roster with
+  limited punctuation, capitalization and whitespace normalization.
+  It accepts the state name or uppercase postal abbreviation. Leave
+  a different name or city pending until the discrepancy is resolved.
+  For partner pages, the name and address must refer to the same entry.
+  A vendor must identify the actual library. A generic help page is insufficient.
+- Keep the evidence as trimmed text in the library’s usual gzip directory.
+  Reuse a page snapshot if it already contains both excerpts. Otherwise
+  use a dedicated file such as `identity-1.txt.gz`. Retain only public
+  information. Two excerpt lines from the same page can be separated by
+  a blank line. Do not represent the gap as a continuous quote.
+- `sources` enumerates the exact reviewed URLs this proof covers, including
+  its own URL. Check the same host and organization for each. Never combine
+  separate tenants, library profiles or unaffiliated links. Every distinct
+  URL in `pages_read` must occur once across the proofs. Use `unresolved: []`
+  and `attempted: null` for a new content record.
+- With no content pages, use empty `proofs` and `unresolved` arrays. Set
+  `attempted` to an object with the directory or failed access `url`,
+  `date_read` and `details` documenting the match and access result.
+  A retrospective check of an existing log uses `date_checked` instead
+  of attributing a new visit to that date. Never visit a prohibited site.
+- The initial audit lists individual unresolved URLs in older files.
+  [The frozen manifest](../data/identity-baseline.json) fingerprints
+  those records at the audit boundary. It permits only unchanged legacy
+  content while identity proofs are collected. Never add an exception.
+  Complete the proofs before amending content. An unresolved system
+  cannot count as a verified read. For each confirmed wrong assignment,
+  add its `id`, reason, evidence and counts `removed` and `recited`
+  to [the correction log](../data/identity-corrections.json).
 
 ## Example
 

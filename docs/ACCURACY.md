@@ -1,5 +1,7 @@
 # Accuracy audit
 
+Do not draw either sample until the source identity review and generic quotation review are complete.
+
 No measured figures yet. Zero of 100 precision reviews and zero of 30 recall
 reviews have been performed. Missing measurements do not imply zero accuracy.
 

@@ -1,0 +1,33 @@
+{
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://townofdrummondmt.gov/library",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Drummond School & Community Library",
+      "location": "Drummond, Montana",
+      "sources": [
+        "https://townofdrummondmt.gov/library"
+      ]
+    },
+    {
+      "role": "state_library",
+      "url": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1214",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-2.txt.gz",
+      "name": "Drummond School & Community Library",
+      "location": "Drummond, MT",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1214",
+        "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29"
+      ]
+    }
+  ],
+  "unresolved": [
+    "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
+    "https://plainslibrary.org/partner-libraries/",
+    "https://greatfallslibrary.org/library-partner-sharing-and-interlibrary-loans/"
+  ],
+  "attempted": null
+}

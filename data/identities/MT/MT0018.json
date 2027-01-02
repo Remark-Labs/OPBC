@@ -1,0 +1,33 @@
+{
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.conradlibrary.com/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Conrad Public Library",
+      "location": "Conrad, Montana",
+      "sources": [
+        "https://www.conradlibrary.com/",
+        "https://www.conradlibrary.com/collections",
+        "https://www.conradlibrary.com/services"
+      ]
+    },
+    {
+      "role": "library",
+      "url": "https://www.cityofconrad.com/library",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-2.txt.gz",
+      "name": "Conrad Public Library",
+      "location": "Conrad, Montana",
+      "sources": [
+        "https://www.cityofconrad.com/library"
+      ]
+    }
+  ],
+  "unresolved": [
+    "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
+    "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+  ],
+  "attempted": null
+}

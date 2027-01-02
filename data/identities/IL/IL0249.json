@@ -1,0 +1,32 @@
+{
+  "proofs": [
+    {
+      "role": "vendor",
+      "url": "https://www.museumadventure.org/libraries/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-map.txt.gz",
+      "name": "Homer Township Public Library District",
+      "location": "Homer Glen IL",
+      "sources": [
+        "https://www.museumadventure.org/about/",
+        "https://www.museumadventure.org/libraries/"
+      ]
+    },
+    {
+      "role": "parent",
+      "url": "https://support.prairiecat.info/library/homer-township-public-library-district",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-pc249.txt.gz",
+      "name": "Homer Township Public Library District",
+      "location": "Homer Glen, IL",
+      "sources": [
+        "https://support.prairiecat.info/about",
+        "https://support.prairiecat.info/library/homer-township-public-library-district"
+      ]
+    }
+  ],
+  "unresolved": [
+    "https://omnilibraries.overdrive.com/support/card"
+  ],
+  "attempted": null
+}

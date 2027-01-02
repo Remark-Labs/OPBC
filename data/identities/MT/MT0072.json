@@ -1,0 +1,31 @@
+{
+  "proofs": [
+    {
+      "role": "state_library",
+      "url": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1074",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Broadwater School and Community Library",
+      "location": "Townsend, MT",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1074",
+        "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29"
+      ]
+    },
+    {
+      "role": "library",
+      "url": "https://townsendmt.com/business-directory/broadwater-school-community-library/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-2.txt.gz",
+      "name": "Broadwater School & Community Library",
+      "location": "Townsend Montana",
+      "sources": [
+        "https://townsendmt.com/business-directory/broadwater-school-community-library/"
+      ]
+    }
+  ],
+  "unresolved": [
+    "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+  ],
+  "attempted": null
+}

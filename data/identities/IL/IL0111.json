@@ -1,0 +1,32 @@
+{
+  "proofs": [
+    {
+      "role": "vendor",
+      "url": "https://www.museumadventure.org/libraries/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-map.txt.gz",
+      "name": "Coal City Public Library District",
+      "location": "Coal City IL",
+      "sources": [
+        "https://www.museumadventure.org/about/",
+        "https://www.museumadventure.org/libraries/"
+      ]
+    },
+    {
+      "role": "parent",
+      "url": "https://support.prairiecat.info/library/coal-city-public-library-district",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-pc111.txt.gz",
+      "name": "Coal City Public Library District",
+      "location": "Coal City, IL",
+      "sources": [
+        "https://support.prairiecat.info/about",
+        "https://support.prairiecat.info/library/coal-city-public-library-district"
+      ]
+    }
+  ],
+  "unresolved": [
+    "https://omnilibraries.overdrive.com/support/card"
+  ],
+  "attempted": null
+}

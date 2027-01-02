@@ -1,5 +1,12 @@
 # Decisions
 
+## 2027-01-02 · First source identity audit through PR #249
+
+- Rechecked the [original FY 2024 archive](SOURCES.md) against its recorded SHA-256. The 190 columns of the administrative entity file have postal addresses and a phone field, but no website field. All 9,249 keys match. Preserve the survey roster. Keep the URL, site role and exact name and location evidence in [a file per system](SCHEMA.md#source-identity).
+- Screened every record at dcb806d2 against its saved text and available dated worker caches. Matched each source by URL and date. Kept short public excerpts, including separated name and address lines from the same page. For the initial automatic partner matches, also required the survey ZIP and a nearby name preceding the location. Other names, insufficient context and unproven relationships stay open. The archive can omit an address when an earlier extraction stripped the footer. A missing address does not establish a wrong assignment.
+- A second offline screen compared phone numbers and out-of-state postal matches at single-system hosts with the original survey. The Massachusetts address on NH0179 belongs to the Peabody Essex Museum. The Camden County number on NJ0084 belongs to Literacy Volunteers. Neither identifies the host library. No confirmed wrong assignment in these two leads. Other identities remain under review.
+- Freeze the original unresolved records by digest, require attribution for new or changed records, and exclude unresolved identities from read counts. A recorded discovery attempt without a page establishes no identity or perk. Record retrospective checks as such. Keep previous robots exclusions in force. No library revisits or perk changes in this initial screening. Re-read flagged systems as access permits. Defer both accuracy samples until identity and generic evidence reviews are complete.
+
 ## 2027-01-02 · Oregon and local reviews through PR #247
 
 - The [State Library](https://slo.oregon.gov/SDLP_FAQ/FAQ) confirms the Gale suite and the consortium’s Library2Go subscription. Paired the [Gale product list](https://slo.oregon.gov/SDLP_FAQ/Gale) with the licensing and access sentences. Used the standard spelling of Nursing and Allied Health and preserved the source spelling in the quote. Excluded canceled LearningExpress and separate legal database registration without evidence of library card access.

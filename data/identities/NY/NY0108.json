@@ -1,0 +1,34 @@
+{
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.perufreelibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Peru Free Library",
+      "location": "Peru, NY",
+      "sources": [
+        "https://www.perufreelibrary.org/",
+        "https://www.perufreelibrary.org/about-us",
+        "https://www.perufreelibrary.org/services"
+      ]
+    },
+    {
+      "role": "parent",
+      "url": "https://cefls.org/libraries/peru/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz",
+      "name": "Peru Free Library",
+      "location": "Peru, New York",
+      "sources": [
+        "https://cefls.org/libraries/peru/",
+        "https://cefls.org/library-of-things/",
+        "https://cefls.org/library-patrons/new-catalog-help/",
+        "https://cefls.org/library-patrons/overdrive/",
+        "https://cefls.org/library-patrons/reader-services/"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "attempted": null
+}
