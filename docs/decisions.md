@@ -2474,6 +2474,31 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-02 · Worker 5 · Batch 27
+
+- MA0275 excluded a paused hotspot program, an expired Samuel Slater Experience pass and equipment supported only by a list. The JFK discount requires a Massachusetts library card, with no separate pass.
+- MA0286 excluded discontinued Classica. Preserved the requested donation language for printing, copying, scanning and faxing.
+- MA0288 omitted the cancelled HeritageQuest and Gale in Context Elementary subscriptions. Museum passes are resident-only. Used the decertification policy to qualify borrowing and digital access.
+- MA0287 seed listing refers specifically to the 2026 gardening season. Omitted current seed availability. Grouped the board games because titles run together in the table.
+- MA0298 did not infer formats from the generic Hoopla tagline. The library mentions a possible out-of-state loan fee without an amount.
+- MA0299 the town library page confirms museum passes. The separate municipal pass list establishes which museums and the resident restriction, without admission amounts.
+- MA0292 homepage denied access with HTTP 403. Left pending without further requests to the host. The municipal minutes and budget attachments were not opened.
+- MA0293 left pending after HTTP 403 on robots.txt. No alternate library service page on the town site was identified. Did not try other host aliases.
+- MA0300 neighboring libraries might offer passes. No confirmed Upton museum pass in the reviewed text. Omitted study rooms due to a repair notice and technology entries without supporting sentences.
+- MA0302 left pending after HTTP 403 for robots.txt. No alternate municipal library service page identified.
+- MA0301 omitted future amenities on the expansion FAQ. The museum page has no service sentence, so no pass details were inferred.
+- MA0290 retained the library’s overlapping age 12 registration rules together. The Downloads and Streaming link redirected. No media retrieved.
+- MA0291 the municipal Mango page invites readers to learn a language and links the Boynton platform. No residency or fee details given. Omitted the audio books image caption.
+- MA0294 Norman Rockwell Museum text mentions both a $10 discounted rate and free admission. Kept the two-adult discount and left the exact price unresolved. The $25 deposit applies separately.
+- MA0303 the municipal introduction and calendar provide no specific borrowing terms. Recorded the linked library site’s robots restriction without requesting its content.
+- MA0308 excluded the EcoTarium entry under the West Warren pickup heading. Kept the unnamed digital borrowing offer generic because the service name was only in a link.
+- MA0304 treated the network migration suspension as controlling for eCard registration. Omitted Boston Globe offers requiring Boston Public Library cards and the Minuteman collection text on this OCLN site.
+- MA0309 omitted the October 2025 puzzle book giveaway while supplies last. Volunteer delivery is conditional on availability.
+- MA0296 recorded the out-of-state employment waiver alongside the annual fee. The token replacement amount is a requested donation.
+- MA0306 lists ages 17 and 18 for hotspot borrowers on different pages. Left minimum age unknown. Omitted ambiguous fractional cents for printing and additional fax pages.
+- MA0307 distinguishes one-year eCards with verified Massachusetts addresses from three-week eCards pending address verification. Both require conversion for physical checkouts and pass reservations.
+- MA0310 pairs the online resources availability statement with specific directory entries. Individual remote access restrictions remain unknown unless stated. Omitted a listing containing access credentials.
+
 ## 2027-01-02 · Worker 5 · Batch 26
 
 - MA0255 used the online account instructions on the FAQ and omitted the separate eCard redirect destination. PDF-only policies were not opened.

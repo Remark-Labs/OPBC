@@ -1,0 +1,940 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Apply online or bring proof of residence to the desk for immediate issuance.",
+      "quote": "Residents of Tyngsborough: Register online or in person. If in person, bring proof of residency (driver’s license, lease, utility bill, etc.) to the Circulation Desk. Fill out our application. Your card will be issued immediately.",
+      "url": "https://www.tynglib.org/services/library-card/",
+      "date_read": "2027-01-02"
+    },
+    "non_residents": {
+      "details": "Out-of-state applicants must document work, school attendance or property ownership in Massachusetts.",
+      "quote": "Out of state residents: Must meet one of the following requirements, and provide sufficient identification:\nWork in Massachusetts (recent letter from employer, paycheck stub, etc.)\nAttend school in Massachusetts (recent letter from school, tuition bill, etc.)\nOwn property in Massachusetts (tax bill, etc.)",
+      "url": "https://www.tynglib.org/services/library-card/",
+      "date_read": "2027-01-02"
+    },
+    "non_resident_fee": "unknown",
+    "statewide": {
+      "details": "Massachusetts residents may register online or in person.",
+      "quote": "Residents of Tyngsborough: Register online or in person. If in person, bring proof of residency (driver’s license, lease, utility bill, etc.) to the Circulation Desk. Fill out our application. Your card will be issued immediately.\nResidents of any Massachusetts town whose libraries belong to the Merrimack Valley Library Consortium (MVLC): Register online or in person. If in person, bring proof of residency (driver’s license, lease, utility bill, etc.) to the Circulation Desk. Fill out our application. Your card will be issued immediately; however, digital resources specific to you hometown library may take up to 72 hours to activate.\nResidents of other Massachusetts towns: Register online or in person. If in person, bring proof of residency (driver’s license, lease, utility bill, etc.) to the Circulation Desk. Fill out our application. Your card will be issued immediately.",
+      "url": "https://www.tynglib.org/services/library-card/",
+      "date_read": "2027-01-02"
+    },
+    "reciprocal": {
+      "details": "Use at all 36 MVLC libraries. Registration also available at public libraries statewide.",
+      "quote": "Yes, you may use your library card at any of the 36 members of the Merrimack Valley Library Consortium. You may also register to use any public library in Massachusetts.",
+      "url": "https://www.tynglib.org/services/library-card/",
+      "date_read": "2027-01-02"
+    },
+    "online_signup": {
+      "details": "Full-access eCard for Massachusetts residents without a Tyngsborough or other MVLC card. Collect a physical card in person.",
+      "quote": "Get an eCard to borrow electronic resources right now!\nAn eCard now provides the same access as if you came in and registered with the library. If you would like to have a physical card, just come into the library.\nThe eCard is for those who do not already have a Tyngsborough or other MVLC library card. You must be a resident of Massachusetts.",
+      "url": "https://www.tynglib.org/services/library-card/",
+      "date_read": "2027-01-02"
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Card renewal",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Renew every three years.",
+      "quote": "MVLC library cards, including Tyngsborough Public Library cards, must be renewed every three years to stay active. This helps us to confirm that we have the most current contact information for you. You can renew your library card in person or by using this online form. Note: The online renewal may not work if your name and/or address have changed.",
+      "url": "https://www.tynglib.org/services/library-card/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Replacement card",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Replacement cards cost $1.",
+      "quote": "Please report a lost or stolen card immediately. Replacement cards have a fee of $1.00.",
+      "url": "https://www.tynglib.org/services/library-card/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Automatic renewals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Most items renew once automatically if nobody is waiting.",
+      "quote": "Most items will automatically renew once if no one is waiting for them.",
+      "url": "https://www.tynglib.org/services/library-card/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Book drops",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Return items any time in the parking lot.",
+      "quote": "Yes, the Library has book drops in the parking lot that is open 24/7.",
+      "url": "https://www.tynglib.org/services/library-card/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Late fines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Limited to museum passes, games on video, new DVDs and some Things.",
+      "quote": "The Library charges fines only on the late return of Museum passes, video games, new DVDs, and some items from the Library of Things collection. Circulation lending charts are available on the Library’s Policy page.",
+      "url": "https://www.tynglib.org/services/library-card/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Request checked-out consortium items.",
+      "quote": "You may reserve Tyngsborough Public Library and other Merrimack Valley Library Consortium items that are out in circulation by:",
+      "url": "https://www.tynglib.org/services/library-card/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study rooms",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Reserve either of two study rooms online or by phone.",
+      "quote": "To reserve one of our two study rooms, please call the Library at 978-649-7361 or click here to reserve online. Please note that you need a valid library card to reserve online, and the online reservation calendar is best viewed on a desktop, laptop, or in desktop mode on your mobile device.",
+      "url": "https://www.tynglib.org/room/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum and visitor passes",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Reserve online or through the library.",
+      "quote": "You can reserve a pass online or contact Tyngsborough Public Library to make a pass reservation.",
+      "url": "https://www.tynglib.org/services/museum-visitor-passes/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "MVLC passes",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Some other consortium passes are available to Tyngsborough cardholders.",
+      "quote": "If you are unable to find the pass you are looking for, please check the list of all museum/visitor passes available within MVLC, our library network.\nSome of these passes are available to all MVLC cardholders, which includes Tyngsborough Public Library cardholders.",
+      "url": "https://www.tynglib.org/services/museum-visitor-passes/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "MVLC",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Request materials exchanged between member libraries.",
+      "quote": "The Tyngsborough Public Library is part of the Merrimack Valley Library Consortium (MVLC), which includes 36 public libraries in northeastern Massachusetts. All MVLC libraries exchange items every business day via a delivery service. Can’t find what you’re looking for? Request it from another library!",
+      "url": "https://www.tynglib.org/services/interlibrary-loans/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Commonwealth Catalog",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Request materials through ComCat.",
+      "quote": "We can also borrow items through the Commonwealth Catalog (ComCat). This catalog includes public and academic libraries throughout Massachusetts. Delivery may take longer than an MVLC ILL request, as the requested item may have farther to travel.",
+      "url": "https://www.tynglib.org/services/interlibrary-loans/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Out-of-state loans",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Staff can request books from out of state. A fee may apply.",
+      "quote": "We can also borrow items from out of state libraries. The Library places these requests on your behalf, but there may be a minimal fee to borrow the book.",
+      "url": "https://www.tynglib.org/services/interlibrary-loans/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "WiFi Hotspots",
+      "limits": "Two or three weeks depending on item.",
+      "restrictions": "Age 18 or older with signed waiver.",
+      "details": "Borrow and return in Tyngsborough.",
+      "quote": "All of the “things” below are available for checkout from the Library. Things must be checked out and returned in Tyngsborough. Borrowers must be at least 18 years of age and sign a liability waiver.\nItems in the Library of Things may be borrowed for either two or three weeks, depending on the item. View the full Library of Things Table of Loan Periods and Limits here.",
+      "url": "https://www.tynglib.org/books-more/library-of-things/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "WiFi Hotspots\nT-9 Mobile Hotspots",
+          "url": "https://www.tynglib.org/books-more/library-of-things/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Virtual Reality Headset",
+      "limits": "Two or three weeks depending on item.",
+      "restrictions": "Age 18 or older with signed waiver.",
+      "details": "Borrow and return in Tyngsborough.",
+      "quote": "All of the “things” below are available for checkout from the Library. Things must be checked out and returned in Tyngsborough. Borrowers must be at least 18 years of age and sign a liability waiver.\nItems in the Library of Things may be borrowed for either two or three weeks, depending on the item. View the full Library of Things Table of Loan Periods and Limits here.",
+      "url": "https://www.tynglib.org/books-more/library-of-things/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Virtual Reality Headset\nMeta Quest 2 VR Headset",
+          "url": "https://www.tynglib.org/books-more/library-of-things/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Nintendo Switch Lite system (2)",
+      "limits": "Two or three weeks depending on item.",
+      "restrictions": "Age 18 or older with signed waiver.",
+      "details": "Borrow and return in Tyngsborough.",
+      "quote": "All of the “things” below are available for checkout from the Library. Things must be checked out and returned in Tyngsborough. Borrowers must be at least 18 years of age and sign a liability waiver.\nItems in the Library of Things may be borrowed for either two or three weeks, depending on the item. View the full Library of Things Table of Loan Periods and Limits here.",
+      "url": "https://www.tynglib.org/books-more/library-of-things/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Nintendo Switch Lite system (2)\nGame system, AC adapter, instruction booklet, and carrying case",
+          "url": "https://www.tynglib.org/books-more/library-of-things/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Chromebooks",
+      "limits": "Two or three weeks depending on item.",
+      "restrictions": "Age 18 or older with signed waiver.",
+      "details": "Borrow and return in Tyngsborough.",
+      "quote": "All of the “things” below are available for checkout from the Library. Things must be checked out and returned in Tyngsborough. Borrowers must be at least 18 years of age and sign a liability waiver.\nItems in the Library of Things may be borrowed for either two or three weeks, depending on the item. View the full Library of Things Table of Loan Periods and Limits here.",
+      "url": "https://www.tynglib.org/books-more/library-of-things/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Chromebooks\nHP Chromebook Laptops",
+          "url": "https://www.tynglib.org/books-more/library-of-things/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Mobile Document Scanner",
+      "limits": "Two or three weeks depending on item.",
+      "restrictions": "Age 18 or older with signed waiver.",
+      "details": "Borrow and return in Tyngsborough.",
+      "quote": "All of the “things” below are available for checkout from the Library. Things must be checked out and returned in Tyngsborough. Borrowers must be at least 18 years of age and sign a liability waiver.\nItems in the Library of Things may be borrowed for either two or three weeks, depending on the item. View the full Library of Things Table of Loan Periods and Limits here.",
+      "url": "https://www.tynglib.org/books-more/library-of-things/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Mobile Document Scanner\nMobile scanner\nDigitally scan paper documents to a computer with this portable scanner.",
+          "url": "https://www.tynglib.org/books-more/library-of-things/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Film Scanner",
+      "limits": "Two or three weeks depending on item.",
+      "restrictions": "Age 18 or older with signed waiver.",
+      "details": "Borrow and return in Tyngsborough.",
+      "quote": "All of the “things” below are available for checkout from the Library. Things must be checked out and returned in Tyngsborough. Borrowers must be at least 18 years of age and sign a liability waiver.\nItems in the Library of Things may be borrowed for either two or three weeks, depending on the item. View the full Library of Things Table of Loan Periods and Limits here.",
+      "url": "https://www.tynglib.org/books-more/library-of-things/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Film Scanner\nKodak Slide N Scan digital film scanner\nCan scan color and b&w film negatives (135, 110, 126) and 50 mm slides (135, 110, 126) to convert to digital files.",
+          "url": "https://www.tynglib.org/books-more/library-of-things/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Metal Detector",
+      "limits": "Two or three weeks depending on item.",
+      "restrictions": "Age 18 or older with signed waiver.",
+      "details": "Borrow and return in Tyngsborough.",
+      "quote": "All of the “things” below are available for checkout from the Library. Things must be checked out and returned in Tyngsborough. Borrowers must be at least 18 years of age and sign a liability waiver.\nItems in the Library of Things may be borrowed for either two or three weeks, depending on the item. View the full Library of Things Table of Loan Periods and Limits here.",
+      "url": "https://www.tynglib.org/books-more/library-of-things/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Metal Detector\nBounty Hunter TK4 Tracker IV metal detector",
+          "url": "https://www.tynglib.org/books-more/library-of-things/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "4-to-Score Giant Game Set",
+      "limits": "Two or three weeks depending on item.",
+      "restrictions": "Age 18 or older with signed waiver.",
+      "details": "Borrow and return in Tyngsborough.",
+      "quote": "All of the “things” below are available for checkout from the Library. Things must be checked out and returned in Tyngsborough. Borrowers must be at least 18 years of age and sign a liability waiver.\nItems in the Library of Things may be borrowed for either two or three weeks, depending on the item. View the full Library of Things Table of Loan Periods and Limits here.",
+      "url": "https://www.tynglib.org/books-more/library-of-things/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "4-to-Score Giant Game Set\nJumbo 4-to-Score Game Set with carrying bag",
+          "url": "https://www.tynglib.org/books-more/library-of-things/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Ukulele (2)",
+      "limits": "Two or three weeks depending on item.",
+      "restrictions": "Age 18 or older with signed waiver.",
+      "details": "Borrow and return in Tyngsborough.",
+      "quote": "All of the “things” below are available for checkout from the Library. Things must be checked out and returned in Tyngsborough. Borrowers must be at least 18 years of age and sign a liability waiver.\nItems in the Library of Things may be borrowed for either two or three weeks, depending on the item. View the full Library of Things Table of Loan Periods and Limits here.",
+      "url": "https://www.tynglib.org/books-more/library-of-things/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Ukulele (2)\n2 kits (ukulele, 1 Snark ukulele tuner, 2 felt pics); in black nylon carrying case.",
+          "url": "https://www.tynglib.org/books-more/library-of-things/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Orion StarBlast Telescope",
+      "limits": "Two or three weeks depending on item.",
+      "restrictions": "Age 18 or older with photo ID, card in good standing and signed borrowing agreement.",
+      "details": "Borrow and return in Tyngsborough.",
+      "quote": "All of the “things” below are available for checkout from the Library. Things must be checked out and returned in Tyngsborough. Borrowers must be at least 18 years of age and sign a liability waiver.\nItems in the Library of Things may be borrowed for either two or three weeks, depending on the item. View the full Library of Things Table of Loan Periods and Limits here.",
+      "url": "https://www.tynglib.org/books-more/library-of-things/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Orion StarBlast Telescope\nNational Audubon Society Pocket Guide Constellations ISBN 9780679779988 (pbk.)\nTelescope must be borrowed from and returned to the library from which it was borrowed. Borrowers must be 18 or older, picture ID required. Library card must be in good standing. Borrower must sign the Telescope Borrowing Agreement at time of checkout.",
+          "url": "https://www.tynglib.org/books-more/library-of-things/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Academic OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Academic OneFile is the premier source of peer-reviewed full-text scholarly content across the academic disciplines.",
+      "quote": "Academic OneFile\nAcademic OneFile is the premier source of peer-reviewed full-text scholarly content across the academic disciplines. With millions of articles available in both PDF and HTML full-text, Academic OneFile is both authoritative and comprehensive.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Agriculture Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Agriculture Collection provides a comprehensive view of agriculture and related fields.",
+      "quote": "Agriculture Collection\nAgriculture Collection provides a comprehensive view of agriculture and related fields. The database provides access to current and authoritative content that spans the industry -- from practical aspects of farming to cutting edge scientific research in horticulture.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "America’s News",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore and stay informed on local and national topics, people, and events in areas such as business, health, education, jobs and careers, political and social issues and more.",
+      "quote": "America’s News\nExplore and stay informed on local and national topics, people, and events in areas such as business, health, education, jobs and careers, political and social issues and more. Features a wide variety of credible, vetted news sources spanning the U.S.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "American Ancestors",
+      "limits": "unknown",
+      "restrictions": "In-library use only.",
+      "details": "AmericanAncestors.org by New England Historic Genealogical Society provides access to 1.4+ billion records spanning the United States, the British Isles, continental Europe, and beyond.",
+      "quote": "American Ancestors\nAmericanAncestors.org by New England Historic Genealogical Society provides access to 1.4+ billion records spanning the United States, the British Isles, continental Europe, and beyond. Only available within Tyngsborough Public Library.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "limits": "unknown",
+      "restrictions": "In-library use only.",
+      "details": "Search billions of records in census data, vital records, directories, photos, and more.",
+      "quote": "Ancestry Library Edition\nSearch billions of records in census data, vital records, directories, photos, and more. Only available within Tyngsborough Public Library.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Asian Life in America",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The experience and impact of Asian Americans as recorded by the news media",
+      "quote": "Asian Life in America\nThe experience and impact of Asian Americans as recorded by the news media",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "AtoZ the USA",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "A large-scale encyclopedia of US state and country information.",
+      "quote": "AtoZ the USA\nA large-scale encyclopedia of US state and country information. State information is arranged into 103 editorial and image datasets for each state. Topics include history, geography, demographics, education, food and recipes, government, crime, maps, media outlets, symbols, sports, and more.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Black Life in America",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The experience and impact of African Americans as recorded by the news media",
+      "quote": "Black Life in America\nThe experience and impact of African Americans as recorded by the news media",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Business Collection provides coverage of all business disciplines, including accounting, economics, finance, marketing, management and strategy, as well as business theory and practice.",
+      "quote": "Business Collection\nBusiness Collection provides coverage of all business disciplines, including accounting, economics, finance, marketing, management and strategy, as well as business theory and practice. Users will understand the activities of companies and industries worldwide through business and trade publications, complemented by a selection of international, U.S., and regional news publications.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business Economics and Theory",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Business Economics and Theory Collection provides access to academic journals and magazines focusing on topics in economics and related fields.",
+      "quote": "Business Economics and Theory\nBusiness Economics and Theory Collection provides access to academic journals and magazines focusing on topics in economics and related fields. The database has an emphasis on titles indexed in the American Economic Association's EconLit bibliography.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Culinary Arts Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Culinary Arts Collection provides access to academic journals and magazines on all aspects of cooking and nutrition.",
+      "quote": "Culinary Arts Collection\nCulinary Arts Collection provides access to academic journals and magazines on all aspects of cooking and nutrition. The database includes thousands of searchable recipes, restaurant reviews, and industry information.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "DigitalCommonwealth: Massachusetts Collections Online",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "DigitalCommonwealth is a Web portal for online cultural heritage materials held by Massachusetts libraries, museums, historical societies, and archives.",
+      "quote": "DigitalCommonwealth: Massachusetts Collections Online\nDigitalCommonwealth is a Web portal for online cultural heritage materials held by Massachusetts libraries, museums, historical societies, and archives. The portal facilitates the searching and browsing of member institutions' digital assets, allowing the discovery of all kinds of digital resources including manuscripts, images, historical documents, and sound recordings.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Diversity Studies Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Diversity Studies Collection provides access to scholarly journals and magazines that explore cultural differences, contributions, and influences in the global community.",
+      "quote": "Diversity Studies Collection\nDiversity Studies Collection provides access to scholarly journals and magazines that explore cultural differences, contributions, and influences in the global community. The database is a must-have for social science, history and liberal arts coursework.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Encyclopaedia Britannica – School Edition",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "For Elementary, Middle and High School students.",
+      "quote": "Encyclopaedia Britannica – School Edition\nFor Elementary, Middle and High School students.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Encyclopaedia Britannica – Learning Zone",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Art activities, learning materials, audio & video, and vocabulary builders.",
+      "quote": "Encyclopaedia Britannica – Learning Zone\nArt activities, learning materials, audio & video, and vocabulary builders. Age 4-7.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Encyclopaedia Britannica – Public Library Edition",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Includes a dictionary, thesaurus, videos, images, primary sources, and e-books.",
+      "quote": "Encyclopaedia Britannica – Public Library Edition\nIncludes a dictionary, thesaurus, videos, images, primary sources, and e-books.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Encyclopaedia Britannica – Public Library Edition for Kids",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Online kids encyclopedia provides general knowledge information.",
+      "quote": "Encyclopaedia Britannica – Public Library Edition for Kids\nOnline kids encyclopedia provides general knowledge information.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Environmental Studies and Policy Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore environmental issues and policy through nearly 200 journals.",
+      "quote": "Environmental Studies and Policy Collection\nEnvironmental Studies and Policy Collection provides access to scholarly journals, magazines, and other reference sources covering environmental issues and policies. The database includes diverse perspectives from the scientific community, governmental policymakers, and corporate interests.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "FamilySearch",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Provides genealogy resources from over 100 countries and includes over a billion names and images.",
+      "quote": "FamilySearch\nProvides genealogy resources from over 100 countries and includes over a billion names and images.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Health and Wellness",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find alternative medicine-focused magazines, journals, newspapers, definitions, directories, videos, & reference information on: Medicine, Nutrition, Diseases, Public Health, Pregnancy, Herbal remedies, etc.",
+      "quote": "Gale Health and Wellness\nFind alternative medicine-focused magazines, journals, newspapers, definitions, directories, videos, & reference information on: Medicine, Nutrition, Diseases, Public Health, Pregnancy, Herbal remedies, etc. Included are links to diet, cancer, health assessment sites & government databases. Easily access 700+ videos from Healthology, Inc.'s consumer health video library. Spanish-language videos are available. The material contained in this Resource Center is intended for informational purposes only.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale in Context: Biography",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Biography in Context is an engaging online experience for those seeking contextual information on the world's most influential people.",
+      "quote": "Gale in Context: Biography\nBiography in Context is an engaging online experience for those seeking contextual information on the world's most influential people. It merges Gale's authoritative reference content (including Lives & Perspectives) with periodicals and multimedia organized into a user-friendly portal experience while also allowing users to search for people based on name, occupation, nationality, ethnicity, birth/death dates and places, or gender as well as keyword and full text.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale in Context: Global Issues",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Global Issues in Context offers international viewpoints on a broad spectrum of global issues, topics, and current events.",
+      "quote": "Gale in Context: Global Issues\nGlobal Issues in Context offers international viewpoints on a broad spectrum of global issues, topics, and current events. Featured are hundreds of continuously updated issue and country portals that bring together a variety of specially selected, highly relevant sources for analysis of social, political, military, economic, environmental, health, and cultural issues. Each of these gateway pages includes an overview, unique \"perspectives\" articles written by local experts, reference, periodical, primary source and statistical information. Rich multimedia - including podcasts, video, and interactive graphs - enhance each portal. Use Browse Issues and Topics, Country Finder, Basic Search or Advanced Search to explore the database.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Science",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Science in Context is an engaging online experience for those seeking contextual information on hundreds of today's most significant science topics.",
+      "quote": "Gale In Context: Science\nScience in Context is an engaging online experience for those seeking contextual information on hundreds of today's most significant science topics. The solution merges Gale's authoritative and continuously updated reference content with full-text magazines, academic journals, news articles, experiments, images, videos, audio files and links to vetted websites organized into a user-friendly portal experience.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: U.S. History",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research U.S. history in scholarly journals and magazines.",
+      "quote": "Gale In Context: U.S. History\nU.S. History Collection provides access to scholarly journals and magazines useful to both novice historians as well as advanced academic researchers. The database offers balanced coverage of events in U.S. history and scholarly work being established in the field.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale in Context: World History",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "World History in Context is an engaging online experience for those seeking contextual information on hundreds of the most significant people, events and topics in World History.",
+      "quote": "Gale in Context: World History\nWorld History in Context is an engaging online experience for those seeking contextual information on hundreds of the most significant people, events and topics in World History. The new solution merges Gale's authoritative reference content with full-text magazines, academic journals, news articles, primary source documents, images, videos, audio files and links to vetted websites organized into a user-friendly portal experience.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gardening, Landscape and Horticulture Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Gardening, Landscape, and Horticulture Collection provides access to academic journals and magazines focused on both the practical aspects as well as the scientific theory of horticulture studies.",
+      "quote": "Gardening, Landscape and Horticulture Collection\nGardening, Landscape, and Horticulture Collection provides access to academic journals and magazines focused on both the practical aspects as well as the scientific theory of horticulture studies. The database offers biotechnologists, farmers, hobbyists, and landscape architects alike access to important content relevant to their pursuits.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "General OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "General OneFile is a one-stop source for news, magazine, and periodical articles across a wide range of general interest topics and academic disciplines.",
+      "quote": "General OneFile\nGeneral OneFile is a one-stop source for news, magazine, and periodical articles across a wide range of general interest topics and academic disciplines. With millions of articles available in both PDF and HTML full-text, General OneFile serves a wide audience of readers.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Global Road Warrior",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Contains 175 country guides with 126 content modules each.",
+      "quote": "Global Road Warrior\nContains 175 country guides with 126 content modules each. Topics include culture & society, travel, education, history, holidays and festivals, language, media outlets, music, maps, money, national symbols, and religion. Illustrated with more than 30,000 photos, maps, and flag images.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Reference Center Academic",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Health Reference Center Academic provides access to medical and professional periodicals, health and fitness magazines, and reference books and pamphlets.",
+      "quote": "Health Reference Center Academic\nHealth Reference Center Academic provides access to medical and professional periodicals, health and fitness magazines, and reference books and pamphlets. The database is designed for both nursing and allied health students as well as consumer health researchers. The material contained in this database is intended for informational purposes only.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "HeritageHub",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search U.S. obituaries and death notices from 1704 onward.",
+      "quote": "HeritageHub\nExplore your family history with the premier collection of U.S. obituaries and death notices for in-depth genealogical research from 1704 – today. Heritage Hub helps you easily identify relatives, uncover new information and potentially unknown family members. Includes deep coverage from all 50 states, hard-to-find content from the mid 1900’s, and original obituary images. Access is available 24/7.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Hispanic Life in America",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The experience and impact of Hispanic Americans as recorded by the news media",
+      "quote": "Hispanic Life in America\nThe experience and impact of Hispanic Americans as recorded by the news media",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Hospitality, Tourism and Leisure Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research tourism and hospitality across more than 500 industry journals.",
+      "quote": "Hospitality, Tourism and Leisure Collection\nHospitality, Tourism, and Leisure Collection provides access to scholarly journals, magazines, and trade publications that cover topics including the cultural and economic aspects of travel and tourism. The database offers current and relevant content that provides well-rounded coverage of both the historical and current state of affairs in the hospitality and tourism industries.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Indigenous Life in America",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The experience and impact of Indigenous Americans as recorded by the news media",
+      "quote": "Indigenous Life in America\nThe experience and impact of Indigenous Americans as recorded by the news media",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Information Science and Library Issues Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Information Science and Library Issues Collection provides access to scholarly journals and trade publications essential for information professionals and other knowledge workers.",
+      "quote": "Information Science and Library Issues Collection\nInformation Science and Library Issues Collection provides access to scholarly journals and trade publications essential for information professionals and other knowledge workers. The database offers coverage of topics including information infrastructure, metadata architecture, publishing, and more.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "InfoTrac K-12 Student Edition",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "InfoTrac K-12 Student Edition.Periodicals database designed for high-school students with access to a variety of indexed and full-text magazines, newspapers and reference books.",
+      "quote": "InfoTrac K-12 Student Edition\nInfoTrac K-12 Student Edition.Periodicals database designed for high-school students with access to a variety of indexed and full-text magazines, newspapers and reference books.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "InfoTrac Newsstand",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "InfoTrac Newsstand.",
+      "quote": "InfoTrac Newsstand\nInfoTrac Newsstand. Search full-text articles by headline, date, newspaper section and more in this comprehensive collection of current and archival news content.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Insurance and Liability Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Insurance and Liability Collection provides access to academic journals and trade publications covering the insurance industry and topics such as labor relations, mortgage banking, legal issues, and more.",
+      "quote": "Insurance and Liability Collection\nInsurance and Liability Collection provides access to academic journals and trade publications covering the insurance industry and topics such as labor relations, mortgage banking, legal issues, and more. The database offers content of interest to individual property owners and multinational corporations alike.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Kanopy is a video-streaming platform with a collection of over 30,000 films and instructional videos, available to stream anytime and anywhere -- from desktop to TV to tablet.",
+      "quote": "Kanopy\nKanopy is a video-streaming platform with a collection of over 30,000 films and instructional videos, available to stream anytime and anywhere -- from desktop to TV to tablet.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Lowell Sun Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore Tyngsborough history through local news, events and people with the Lowell Sun Collection.",
+      "quote": "Lowell Sun Collection\nExplore Tyngsborough history through local news, events and people with the Lowell Sun Collection. Search current and archived issues with full-color newspaper pages, full-text articles and content only published online. Also available remotely 24/7 on any device.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Military and Intelligence Database",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Military and Intelligence Database Collection provides access to scholarly journals, magazines, and reports covering all aspects of the past and current state of military affairs.",
+      "quote": "Military and Intelligence Database\nMilitary and Intelligence Database Collection provides access to scholarly journals, magazines, and reports covering all aspects of the past and current state of military affairs. The database offers content in key subject areas including governmental policies, the socioeconomic effects of war, the structure of the armed forces, and more.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "NewpaperArchive (from Home)",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore your family history and discover key historical events with NewspaperArchive.com, one of the world's largest online newspaper archives.",
+      "quote": "NewpaperArchive (from Home)\nExplore your family history and discover key historical events with NewspaperArchive.com, one of the world's largest online newspaper archives.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "NewpaperArchive (in Library)",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore your family history and discover key historical events with NewspaperArchive.com, one of the world's largest online newspaper archives.",
+      "quote": "NewpaperArchive (in Library)\nExplore your family history and discover key historical events with NewspaperArchive.com, one of the world's largest online newspaper archives.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Novelist",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Allows readers to use a favorite author or title as a template to locate other authors and titles.",
+      "quote": "Novelist\nAllows readers to use a favorite author or title as a template to locate other authors and titles.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Nursing and Allied Health Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Nursing and Allied Health Collection provides access to academic journals and other reference content covering all aspects of the nursing profession, from direct patient care to health care administration.",
+      "quote": "Nursing and Allied Health Collection\nNursing and Allied Health Collection provides access to academic journals and other reference content covering all aspects of the nursing profession, from direct patient care to health care administration. The database offers current and authoritative content for professionals already working in the field as well as students pursuing a nursing-focused curriculum.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NuWav Legal Documents",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "NuWav Legal Documents offers free access to fillable, printable,legal forms accessible from anywhere with your library card.",
+      "quote": "NuWav Legal Documents\nNuWav Legal Documents offers free access to fillable, printable,legal forms accessible from anywhere with your library card. Choose from hundreds of forms for business, civil, divorce, personal, family, bankruptcy, and more. For many topics the process is as easy as inputting your information and then generating a personalized form.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Opposing Viewpoints (Gale in Context)",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Covers timely issues, from capital punishment to immigration to marijuana.",
+      "quote": "Opposing Viewpoints (Gale in Context)\nCovers timely issues, from capital punishment to immigration to marijuana. This cross-curricular resource supports science, social studies, current events, and language arts classes. Informed, differing views help learners develop critical-thinking skills and draw their own conclusions.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Audiobooks, radio shows, music, and e-books you can download.",
+      "quote": "OverDrive\nAudiobooks, radio shows, music, and e-books you can download.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "PebbleGo",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "PebbleGo is a curricular content hub for K-2 students.",
+      "quote": "PebbleGo\nPebbleGo is a curricular content hub for K-2 students. Featuring resources on people (biographies) and animals.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Physical Therapy and Sports Medicine Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Physical Therapy and Sports Medicine Collection provides access to academic journals and magazines covering the fields of fitness and sports.",
+      "quote": "Physical Therapy and Sports Medicine Collection\nPhysical Therapy and Sports Medicine Collection provides access to academic journals and magazines covering the fields of fitness and sports. The database offers a wide spectrum of information, including proven treatment techniques, experimental research and more.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Pop Culture Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Pop Culture Collection provides access to scholarly journals and magazines that both analyze and contribute to popular culture.",
+      "quote": "Pop Culture Collection\nPop Culture Collection provides access to scholarly journals and magazines that both analyze and contribute to popular culture. The database offers useful information for researchers in social science, history, art or liberal arts courses.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Popular Magazines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Popular Magazines provides access to the most searched magazines across the InfoTrac products.",
+      "quote": "Popular Magazines\nPopular Magazines provides access to the most searched magazines across the InfoTrac products. All of the titles are selected based on actual publication searches performed by library patrons and the database includes many titles recommended by Bowker's \"Magazines for Libraries\".",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Psychology Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Psychology Collection provides access to academic journals and magazines that cover the study of emotions, personality, and the human mind.",
+      "quote": "Psychology Collection\nPsychology Collection provides access to academic journals and magazines that cover the study of emotions, personality, and the human mind. The database offers content of interest to both researchers and general users.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "SPORTDiscus with Full Text",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "SPORTDiscus with Full Text is the definitive database for sports and sports medicine research.",
+      "quote": "SPORTDiscus with Full Text\nSPORTDiscus with Full Text is the definitive database for sports and sports medicine research. Providing hundreds of full-text sports medicine journals, it is an essential tool for health professionals and researchers studying fitness, health and sports. Subjects covered include nutrition, physical therapy, occupational health, exercise physiology and kinesiology.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Student Edition",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "InfoTrac Student Edition provides high school students with access to magazines, newspapers, books, and other reference content.",
+      "quote": "Student Edition\nInfoTrac Student Edition provides high school students with access to magazines, newspapers, books, and other reference content. The database offers audience-appropriate information on current events, the arts, science, popular culture, health, people, government, history, sports, and more.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Transparent Language Online",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Transparent Language Online makes learning a language on your own fun and effective.",
+      "quote": "Transparent Language\nTransparent Language Online makes learning a language on your own fun and effective. Learners build confidence and build listening, speaking, reading, and writing skills, so they’re ready to use their new language in the real world. Explore robust courses, supplemental vocabulary, and grammar resources at your own pace. With 140+ languages to choose from, including ASL and ESL for speakers of 40+ languages, there is something for every learner. Best of all, with mobile apps for iOS and Android, learners can learn at home, in the library, or on the go.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Vocations and Careers Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Vocations and Careers Collection provides access to journals and magazines that aid users in researching a vocation, finding an appropriate institution of learning, job searching, and maintaining a career.",
+      "quote": "Vocations and Careers Collection\nVocations and Careers Collection provides access to journals and magazines that aid users in researching a vocation, finding an appropriate institution of learning, job searching, and maintaining a career. The database offers current and applicable content from general career guides to highly specialized industry journals.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "War and Terrorism Collection – Massachusetts Libraries Login",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "War and Terrorism Collection provides access to academic journals and magazines of interest to analysts, risk management professionals, and students of military science, history, and social science.",
+      "quote": "War and Terrorism Collection – Massachusetts Libraries Login\nWar and Terrorism Collection provides access to academic journals and magazines of interest to analysts, risk management professionals, and students of military science, history, and social science. The database offers balanced coverage of both historic and contemporary topics in the fields of war and terrorism.",
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.tynglib.org/",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.tynglib.org/services/library-card/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-02.txt.gz"
+    },
+    {
+      "url": "https://www.tynglib.org/books-more/library-of-things/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-03.txt.gz"
+    },
+    {
+      "url": "https://www.tynglib.org/digital/resources/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-04.txt.gz"
+    },
+    {
+      "url": "https://www.tynglib.org/services/",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.tynglib.org/room/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-06.txt.gz"
+    },
+    {
+      "url": "https://www.tynglib.org/services/museum-visitor-passes/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-07.txt.gz"
+    },
+    {
+      "url": "https://www.tynglib.org/services/interlibrary-loans/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-08.txt.gz"
+    }
+  ]
+}
