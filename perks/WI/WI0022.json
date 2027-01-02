@@ -1,0 +1,400 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "interlibrary_loan",
+      "name": "WISCAT",
+      "details": "Request books and materials outside the Monarch Library System.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.beaverdamlibrary.org/161/Services",
+      "date_read": "2027-01-02",
+      "quote": "Request books and other materials from libraries outside the Monarch Library System through WISCAT."
+    },
+    {
+      "type": "in_person_services",
+      "name": "JobPod",
+      "details": "Get job search support through private meeting space, a laptop, Wi-Fi, printing, scanning and employment service connections.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.beaverdamlibrary.org/161/Services",
+      "date_read": "2027-01-02",
+      "quote": "Beaver Dam Community Library JobPod provides resources and technology to support job seekers. Services include private meeting spaces, JobPod laptop, Wi-Fi, printing, scanning, career resources, and connections to community employment services."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting and study rooms",
+      "details": "Reserve rooms online or at the library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.beaverdamlibrary.org/161/Services",
+      "date_read": "2027-01-02",
+      "quote": "Meeting rooms and study rooms are available to reserve in the library or book online."
+    },
+    {
+      "type": "document_services",
+      "name": "Printing and photocopying",
+      "details": "Print or copy in black and white or color for a fee. Send mobile jobs from anywhere.",
+      "limits": "unknown",
+      "restrictions": "Pick up mobile prints at least 30 minutes before closing.",
+      "url": "https://www.beaverdamlibrary.org/161/Services",
+      "date_read": "2027-01-02",
+      "quote": "Black-and-white and color printing, photocopying, and mobile printing are available for a fee. Use Mobile Printing to print from anywhere and pick up your documents at the library up to 30 minutes before closing."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Computers and Wi-Fi",
+      "details": "Use internet computers in the Technology Area and free Wi-Fi throughout the library.",
+      "limits": "unknown",
+      "restrictions": "Valid photo ID or a Monarch library card with fees below $10.",
+      "url": "https://www.beaverdamlibrary.org/161/Services",
+      "date_read": "2027-01-02",
+      "quote": "Public computers with internet access are available in the Technology Area. Free WiFi is available throughout the library. Access is available for those who have a valid photo ID or Monarch Library System library card (with fees under $10)."
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Scan to email, USB and other destinations for free.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.beaverdamlibrary.org/161/Services",
+      "date_read": "2027-01-02",
+      "quote": "Free scanning to email, USB, and other digital destinations is available."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Test proctoring",
+      "details": "Arrange proctoring during normal hours.",
+      "limits": "unknown",
+      "restrictions": "Advance scheduling and staff availability required. Verify institutional acceptance.",
+      "url": "https://www.beaverdamlibrary.org/161/Services",
+      "date_read": "2027-01-02",
+      "quote": "Test proctoring is available during regular library hours, depending on staff availability, and must be scheduled in advance. Review the library's proctoring guidelines in detail and verify that your institution will accept these conditions."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Hoopla",
+      "details": "Read ebooks, comics and manga or listen to audiobooks for free.",
+      "limits": "unknown",
+      "restrictions": "Beaver Dam library card required.",
+      "url": "https://www.beaverdamlibrary.org/381/Digital-Library",
+      "date_read": "2027-01-02",
+      "quote": "Hoopla\nRead, listen, and watch more than 1.5 million audiobooks, eBooks, comics and manga, music, movies, TV, and more with BingePasses, free with your Beaver Dam library card! Download hoopla from your favorite app store or visit the website to get started. Visit Hoopla Website"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla",
+      "details": "Access movies, television and music for free.",
+      "limits": "unknown",
+      "restrictions": "Beaver Dam library card required.",
+      "url": "https://www.beaverdamlibrary.org/381/Digital-Library",
+      "date_read": "2027-01-02",
+      "quote": "Hoopla\nRead, listen, and watch more than 1.5 million audiobooks, eBooks, comics and manga, music, movies, TV, and more with BingePasses, free with your Beaver Dam library card! Download hoopla from your favorite app store or visit the website to get started. Visit Hoopla Website"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Access ebooks and audiobooks.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.beaverdamlibrary.org/381/Digital-Library",
+      "date_read": "2027-01-02",
+      "quote": "Libby & Overdrive\nDownload the Libby app by OverDrive to enjoy ebooks, audiobooks, and magazines. You can browse our Wisconsin's Digital Library of ebooks, audiobooks, magazines, and videos on your computer too. Visit Libby & Overdrive Website"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby magazines",
+      "details": "Read magazines in the app.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.beaverdamlibrary.org/381/Digital-Library",
+      "date_read": "2027-01-02",
+      "quote": "Libby & Overdrive\nDownload the Libby app by OverDrive to enjoy ebooks, audiobooks, and magazines. You can browse our Wisconsin's Digital Library of ebooks, audiobooks, magazines, and videos on your computer too. Visit Libby & Overdrive Website"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Wisconsin’s Digital Library",
+      "details": "Browse videos on a computer.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.beaverdamlibrary.org/381/Digital-Library",
+      "date_read": "2027-01-02",
+      "quote": "Libby & Overdrive\nDownload the Libby app by OverDrive to enjoy ebooks, audiobooks, and magazines. You can browse our Wisconsin's Digital Library of ebooks, audiobooks, magazines, and videos on your computer too. Visit Libby & Overdrive Website"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "cloudLibrary",
+      "details": "Listen to audiobooks and read ebooks on a computer or mobile device.",
+      "limits": "unknown",
+      "restrictions": "Incompatible with Kindle Paperwhites and Kindle apps.",
+      "url": "https://www.beaverdamlibrary.org/381/Digital-Library",
+      "date_read": "2027-01-02",
+      "quote": "CloudLibrary\nClouldLibrary offers audiobooks and ebooks available on your computer or mobile device with the clouldLibrary app. cloudLibrary is currently not compatible with Kindle Paperwhites or the Kindle Apps. Visit CloudLibrary Website"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newspapers",
+      "details": "Read news from Beaver Dam, Wisconsin, the US and around the world.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.beaverdamlibrary.org/381/Digital-Library",
+      "date_read": "2027-01-02",
+      "quote": "Newspapers\nA comprehensive collection of reliable news sources covering a wide array of topics and issues. If you are looking for news, we have local Beaver Dam, Wisconsin, US, and World news options available! View Newspapers Page"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "UniversalClass",
+      "details": "Complete self-paced courses in business, computers and more and receive certificates.",
+      "limits": "unknown",
+      "restrictions": "Beaver Dam library card for online login.",
+      "url": "https://www.beaverdamlibrary.org/212/Learning-Research",
+      "date_read": "2027-01-02",
+      "quote": "Universal Class\nExplore self-paced online courses in business, computers, hobbies, and personal development. Certificates are available on completion. Access a UniversalClass User Guide for assistance.",
+      "additional_sources": [
+        {
+          "url": "https://www.beaverdamlibrary.org/212/Learning-Research",
+          "date_read": "2027-01-02",
+          "quote": "Explore information and research with the library's online resources by logging in with your Beaver Dam library card. Select a resource from popular categories or the A to Z list below."
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Transparent Language Online",
+      "details": "Study more than 100 languages including English.",
+      "limits": "unknown",
+      "restrictions": "Beaver Dam library card for online login.",
+      "url": "https://www.beaverdamlibrary.org/212/Learning-Research",
+      "date_read": "2027-01-02",
+      "quote": "Transparent Languages\nTransparent Language Online offers an engaging learning experience for all levels, providing comprehensive courses and resources for over 100 languages, including English.",
+      "additional_sources": [
+        {
+          "url": "https://www.beaverdamlibrary.org/212/Learning-Research",
+          "date_read": "2027-01-02",
+          "quote": "Explore information and research with the library's online resources by logging in with your Beaver Dam library card. Select a resource from popular categories or the A to Z list below."
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Peterson’s Test and Career Prep",
+      "details": "Use practice exams, tutorials, scholarship resources, a résumé builder and interview guidance.",
+      "limits": "unknown",
+      "restrictions": "Beaver Dam library card for online login.",
+      "url": "https://www.beaverdamlibrary.org/212/Learning-Research",
+      "date_read": "2027-01-02",
+      "quote": "Gale Presents: Petersons Test and Career Prep\nGale Presents: Peterson's Test and Career Prep offers test prep tools, practice exams, study guides, tutorials, scholarship resources, career exams, a resume builder, and interview tips for college and career readiness.",
+      "additional_sources": [
+        {
+          "url": "https://www.beaverdamlibrary.org/212/Learning-Research",
+          "date_read": "2027-01-02",
+          "quote": "Explore information and research with the library's online resources by logging in with your Beaver Dam library card. Select a resource from popular categories or the A to Z list below."
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports",
+      "details": "Read full issues and search articles from 1991 onward.",
+      "limits": "unknown",
+      "restrictions": "Any Wisconsin library card.",
+      "url": "https://www.beaverdamlibrary.org/212/Learning-Research",
+      "date_read": "2027-01-02",
+      "quote": "Consumer Reports Magazine (BadgerLink)\nView the Full-text PDF version of the popular consumer magazine provided by BadgerLink. Find information on hundreds of consumer products and browse or search articles from 1991 to the current issue. Log in with any Wisconsin Library Card.",
+      "additional_sources": [
+        {
+          "url": "https://www.beaverdamlibrary.org/212/Learning-Research",
+          "date_read": "2027-01-02",
+          "quote": "Explore information and research with the library's online resources by logging in with your Beaver Dam library card. Select a resource from popular categories or the A to Z list below."
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "details": "Research family history.",
+      "limits": "unknown",
+      "restrictions": "In-library use only.",
+      "url": "https://www.beaverdamlibrary.org/212/Learning-Research",
+      "date_read": "2027-01-02",
+      "quote": "Ancestry Library Edition (In-Library Use Only)\nAncestry Library Edition is a genealogical database to research and preserve family history online.",
+      "additional_sources": [
+        {
+          "url": "https://www.beaverdamlibrary.org/212/Learning-Research",
+          "date_read": "2027-01-02",
+          "quote": "Explore information and research with the library's online resources by logging in with your Beaver Dam library card. Select a resource from popular categories or the A to Z list below."
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "BadgerLink",
+      "details": "Access licensed online material for Wisconsin residents.",
+      "limits": "unknown",
+      "restrictions": "Wisconsin residents.",
+      "url": "https://www.beaverdamlibrary.org/212/Learning-Research",
+      "date_read": "2027-01-02",
+      "quote": "Badgerlink-Wisconsin's Online Library\nBadgerLink is Wisconsin's online library, providing Wisconsin residents with licensed content not available through regular search engines.",
+      "additional_sources": [
+        {
+          "url": "https://www.beaverdamlibrary.org/212/Learning-Research",
+          "date_read": "2027-01-02",
+          "quote": "Explore information and research with the library's online resources by logging in with your Beaver Dam library card. Select a resource from popular categories or the A to Z list below."
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ChiltonLibrary",
+      "details": "Look up vehicle service and repair procedures and diagnostic codes.",
+      "limits": "unknown",
+      "restrictions": "Beaver Dam library card for online login.",
+      "url": "https://www.beaverdamlibrary.org/212/Learning-Research",
+      "date_read": "2027-01-02",
+      "quote": "ChiltonLibrary (BadgerLink)\nChiltonLibrary provides access to repair, maintenance, and service information for popular vehicles, offering step-by-step procedures, troubleshooting guides, diagnostic trouble codes, and multimedia to simplify tasks.",
+      "additional_sources": [
+        {
+          "url": "https://www.beaverdamlibrary.org/212/Learning-Research",
+          "date_read": "2027-01-02",
+          "quote": "Explore information and research with the library's online resources by logging in with your Beaver Dam library card. Select a resource from popular categories or the A to Z list below."
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Driving-Tests.org",
+      "details": "Take free DMV practice tests including motorcycle and commercial license preparation.",
+      "limits": "unknown",
+      "restrictions": "Beaver Dam library card for online login.",
+      "url": "https://www.beaverdamlibrary.org/212/Learning-Research",
+      "date_read": "2027-01-02",
+      "quote": "Driver’s License & Permit Exams for Wisconsin\nThe Beaver Dam Community Library and Driving-Tests.org, a company dedicated to driver safety and education, have partnered to offer free Department of Motor Vehicles (DMV) practice tests to library patrons. Motorcycle and CDL exam preparation.",
+      "additional_sources": [
+        {
+          "url": "https://www.beaverdamlibrary.org/212/Learning-Research",
+          "date_read": "2027-01-02",
+          "quote": "Explore information and research with the library's online resources by logging in with your Beaver Dam library card. Select a resource from popular categories or the A to Z list below."
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "EBSCOhost",
+      "details": "Search health, literature, encyclopedia and collection development databases.",
+      "limits": "unknown",
+      "restrictions": "Beaver Dam library card for online login.",
+      "url": "https://www.beaverdamlibrary.org/212/Learning-Research",
+      "date_read": "2027-01-02",
+      "quote": "EBSCO Host Databases\nEBSCOhost is a powerful online reference system accessible via the Internet. It offers the following proprietary full-text databases, Consumer Health Complete, NoveList, Literary Reference Center, Explora Encyclopedias, and Core Collections Complete.",
+      "additional_sources": [
+        {
+          "url": "https://www.beaverdamlibrary.org/212/Learning-Research",
+          "date_read": "2027-01-02",
+          "quote": "Explore information and research with the library's online resources by logging in with your Beaver Dam library card. Select a resource from popular categories or the A to Z list below."
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "HeritageQuest Online",
+      "details": "Search genealogy resources and family histories.",
+      "limits": "unknown",
+      "restrictions": "Beaver Dam library card for online login.",
+      "url": "https://www.beaverdamlibrary.org/212/Learning-Research",
+      "date_read": "2027-01-02",
+      "quote": "Heritage Quest (Badgerlink)\nHeritageQuest Online is a comprehensive treasury of American genealogical sources--rich in unique primary sources, local and family histories, and finding aids.",
+      "additional_sources": [
+        {
+          "url": "https://www.beaverdamlibrary.org/212/Learning-Research",
+          "date_read": "2027-01-02",
+          "quote": "Explore information and research with the library's online resources by logging in with your Beaver Dam library card. Select a resource from popular categories or the A to Z list below."
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Genealogy assistance",
+      "details": "Get basic research help in the library, by hotline during business hours or through an online request.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.beaverdamlibrary.org/185/Genealogy-Local-History",
+      "date_read": "2027-01-02",
+      "quote": "The Beaver Dam Community Library welcomes you to our Genealogy and Local History Collection. Our library is the resource library for Dodge County, Wisconsin. The library maintains a collection of resources for researching Dodge County history and family genealogy in our Local History and Genealogy Room. Staff members are available at the Information Desk to assist with collection orientation and basic research assistance.\nCall the Genealogy Hotline at 920-306-5201 during business hours for assistance with your genealogy and local history questions. Submit research assistance questions through the Genealogy Assistance Online Form."
+    },
+    {
+      "type": "other",
+      "name": "BookPage",
+      "details": "Find reading recommendations.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.beaverdamlibrary.org/179/Recommendations",
+      "date_read": "2027-01-02",
+      "quote": "BookPage is a recommendation guide for readers."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList and NoveList K-8 Plus",
+      "details": "Explore book lists and find read-alikes for younger readers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.beaverdamlibrary.org/179/Recommendations",
+      "date_read": "2027-01-02",
+      "quote": "NoveList offers lots of great articles and book lists for all readers. NoveList K-8 Plus is a trusted source of read-alike recommendations specifically for younger readers."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Adventure Passes",
+      "details": "Get household admission to regional attractions. Some offers include additional access or discounts.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.beaverdamlibrary.org/",
+      "date_read": "2027-01-02",
+      "quote": "The Library offers Adventure Passes to a variety of regional educational (and fun) attractions. Each Adventure Pass offers admission for a household; some may offer additional access or other discounts. Read on..."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.beaverdamlibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-01.txt.gz"
+    },
+    {
+      "url": "https://www.beaverdamlibrary.org/161/Services",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-02.txt.gz"
+    },
+    {
+      "url": "https://www.beaverdamlibrary.org/381/Digital-Library",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-03.txt.gz"
+    },
+    {
+      "url": "https://www.beaverdamlibrary.org/212/Learning-Research",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-04.txt.gz"
+    },
+    {
+      "url": "https://www.beaverdamlibrary.org/185/Genealogy-Local-History",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-05.txt.gz"
+    },
+    {
+      "url": "https://www.beaverdamlibrary.org/159/About-Us",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.beaverdamlibrary.org/179/Recommendations",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-07.txt.gz"
+    }
+  ]
+}
