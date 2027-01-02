@@ -1,12 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://middletownpubliclibrary.net/",
-    "https://middletownpubliclibrary.net/contact/",
-    "https://middletownpubliclibrary.net/library-policies/",
-    "https://middletownpubliclibrary.net/programs/",
-    "https://middletownpubliclibrary.net/resources/",
-    "https://middletownpubliclibrary.net/seed-library/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://middletownpubliclibrary.net/library-policies/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Middletown Fall Creek Township Public Library",
+      "location": "Middletown, IN",
+      "sources": [
+        "https://middletownpubliclibrary.net/",
+        "https://middletownpubliclibrary.net/resources/",
+        "https://middletownpubliclibrary.net/library-policies/",
+        "https://middletownpubliclibrary.net/seed-library/",
+        "https://middletownpubliclibrary.net/programs/",
+        "https://middletownpubliclibrary.net/contact/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

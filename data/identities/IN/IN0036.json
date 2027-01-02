@@ -1,13 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://lacrosse.lib.in.us/",
-    "https://lacrosse.lib.in.us/about/policies/",
-    "https://lacrosse.lib.in.us/local-history/",
-    "https://lacrosse.lib.in.us/resources/",
-    "https://lacrosse.lib.in.us/resources/adults/",
-    "https://lacrosse.lib.in.us/resources/kids-teens/",
-    "https://lacrosse.lib.in.us/services/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://lacrosse.lib.in.us/contact/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "LaCrosse Public Library",
+      "location": "La Crosse, IN",
+      "sources": [
+        "https://lacrosse.lib.in.us/",
+        "https://lacrosse.lib.in.us/resources/adults/",
+        "https://lacrosse.lib.in.us/services/",
+        "https://lacrosse.lib.in.us/about/policies/",
+        "https://lacrosse.lib.in.us/resources/kids-teens/",
+        "https://lacrosse.lib.in.us/resources/",
+        "https://lacrosse.lib.in.us/local-history/",
+        "https://lacrosse.lib.in.us/contact/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

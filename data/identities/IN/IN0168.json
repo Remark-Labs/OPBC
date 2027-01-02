@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://hagerstownlibrary.org/",
-    "https://hagerstownlibrary.org/ask-a-librarian/",
-    "https://hagerstownlibrary.org/browse/",
-    "https://hagerstownlibrary.org/get-a-library-card/",
-    "https://hagerstownlibrary.org/homebound-delivery/",
-    "https://hagerstownlibrary.org/interlibrary-loan/",
-    "https://hagerstownlibrary.org/policies-fees/",
-    "https://hagerstownlibrary.org/use-your-library/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://hagerstownlibrary.org/homebound-delivery/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Hagerstown Library",
+      "location": "Hagerstown, Indiana",
+      "sources": [
+        "https://hagerstownlibrary.org/",
+        "https://hagerstownlibrary.org/get-a-library-card/",
+        "https://hagerstownlibrary.org/interlibrary-loan/",
+        "https://hagerstownlibrary.org/policies-fees/",
+        "https://hagerstownlibrary.org/homebound-delivery/",
+        "https://hagerstownlibrary.org/browse/",
+        "https://hagerstownlibrary.org/use-your-library/",
+        "https://hagerstownlibrary.org/ask-a-librarian/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

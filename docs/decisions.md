@@ -1,5 +1,11 @@
 # Decisions
 
+## 2027-01-02 · Worker 5 · Identity review 6
+
+- The FY 2024 administrative entity file confirms the public street and ZIP for AR0027, AR0071, ID0060, ID0062, IN0031, IN0036 and IN0168 despite different name forms. Registered only their precise library pages. Also checked the archive checksum and confirmed the earlier AR0078 address.
+- IN0002’s town page identifies Odon Winklepleck Public Library. The survey street, ZIP and telephone number all match. Proved only that municipal URL. The town’s linked odon.lib.in.us page contained hosting support text and remains unresolved. No perk or card claim relies on it.
+- IN0175’s state-hosted local library profile confirms Linton. Its vendor page remains unresolved. IN0169 and IN0182 already have local evidence but lack complete partner proofs. Retained the shared-page cases without local evidence as unresolved. IN0159’s history collection describes research about Pendleton, Indiana, which does not establish the library’s own location.
+
 ## 2027-01-02 · Worker 5 · Identity review 5
 
 - IN0064, IN0110 and IN0119 identify the library and location together on their contact pages. IN0115’s room list gives the Wyandotte and Wea Prairie branches in Lafayette. Excluded the West Lafayette entry from the identity excerpt.

@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.latahlibrary.org/",
-    "https://www.latahlibrary.org/all-services/",
-    "https://www.latahlibrary.org/curiosity-collection/",
-    "https://www.latahlibrary.org/digital-resources/",
-    "https://www.latahlibrary.org/faq/",
-    "https://www.latahlibrary.org/how-do-i/",
-    "https://www.latahlibrary.org/moscow-seed-library/",
-    "https://www.latahlibrary.org/open-a-library-card/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.latahlibrary.org/all-services/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Latah County Library District",
+      "location": "Moscow, Idaho",
+      "sources": [
+        "https://www.latahlibrary.org/",
+        "https://www.latahlibrary.org/open-a-library-card/",
+        "https://www.latahlibrary.org/digital-resources/",
+        "https://www.latahlibrary.org/all-services/",
+        "https://www.latahlibrary.org/how-do-i/",
+        "https://www.latahlibrary.org/faq/",
+        "https://www.latahlibrary.org/curiosity-collection/",
+        "https://www.latahlibrary.org/moscow-seed-library/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
