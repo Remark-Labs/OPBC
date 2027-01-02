@@ -3,17 +3,25 @@
     {
       "role": "library",
       "url": "https://cityofwestbrookmn.com/public-library/",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-2.txt.gz",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn0066-2027-01-02.txt.gz",
       "name": "Westbrook Public Library",
       "location": "Westbrook, MN",
       "sources": [
         "https://cityofwestbrookmn.com/public-library/"
       ]
+    },
+    {
+      "url": "https://plumcreeklibrary.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn-plum-2027-01-02.txt.gz",
+      "role": "vendor",
+      "linked_to": "https://cityofwestbrookmn.com/public-library/",
+      "sources": [
+        "https://plumcreeklibrary.overdrive.com/support/card"
+      ]
     }
   ],
-  "unresolved": [
-    "https://plumcreeklibrary.overdrive.com/support/card"
-  ],
+  "unresolved": [],
   "attempted": null
 }

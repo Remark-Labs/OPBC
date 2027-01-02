@@ -3,8 +3,8 @@
     {
       "role": "library",
       "url": "https://www.zumbrota.info/about-us/faq/",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-3.txt.gz",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn0098-2027-01-02.txt.gz",
       "name": "Zumbrota Public Library",
       "location": "Zumbrota, Minnesota",
       "sources": [
@@ -13,11 +13,18 @@
         "https://www.zumbrota.info/ebooks-eaudio/",
         "https://www.zumbrota.info/local-history-guide/"
       ]
+    },
+    {
+      "url": "https://selco.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn-selco-2027-01-02.txt.gz",
+      "role": "vendor",
+      "linked_to": "https://www.zumbrota.info/about-us/faq/",
+      "sources": [
+        "https://selco.overdrive.com/support/card"
+      ]
     }
   ],
-  "unresolved": [
-    "https://selco.overdrive.com/support/card",
-    "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/"
-  ],
+  "unresolved": [],
   "attempted": null
 }
