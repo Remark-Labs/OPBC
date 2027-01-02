@@ -1,0 +1,900 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free to regional year-round and seasonal residents of any town. Current photo ID. Children need guardian permission. Renew annually in person or by phone.",
+      "url": "https://nehlibrary.org/borrowing/",
+      "date_read": "2027-01-02",
+      "quote": "We offer library cards free of charge to year-round and seasonal residents in our region, regardless of your town of residence. One-time visitors may receive a temporary card for a $20 fee that is refundable at the end of your visit. Please bring a current photo ID when you sign up for a card. Children may receive a card with parent or guardian permission. Library cards expire once per year to ensure that our contact information stays current. You may stop in or call the library to renew your card."
+    },
+    "non_residents": {
+      "details": "Temporary card for one-time visitors",
+      "url": "https://nehlibrary.org/borrowing/",
+      "date_read": "2027-01-02",
+      "quote": "We offer library cards free of charge to year-round and seasonal residents in our region, regardless of your town of residence. One-time visitors may receive a temporary card for a $20 fee that is refundable at the end of your visit."
+    },
+    "non_resident_fee": {
+      "details": "$20 refundable at the end of the visit",
+      "url": "https://nehlibrary.org/borrowing/",
+      "date_read": "2027-01-02",
+      "quote": "We offer library cards free of charge to year-round and seasonal residents in our region, regardless of your town of residence. One-time visitors may receive a temporary card for a $20 fee that is refundable at the end of your visit."
+    },
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Bring a valid card in good standing to participating libraries. Return to any participant.",
+      "url": "https://nehlibrary.org/borrowing/",
+      "date_read": "2027-01-02",
+      "quote": "With your Northeast Harbor Library Card, you can walk into another participating library and borrow items. Those items can be returned to any participating library. Not all Minerva libraries are participating in Reciprocal Borrowing; locally, Southwest Harbor Public Library and Jesup Memorial Library (Bar Harbor) are both participants. You will need to present a valid library card in good standing in order to borrow items at other libraries."
+    },
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "interlibrary_loan",
+      "name": "Minerva",
+      "details": "Request delivery from other participating libraries",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/borrowing/",
+      "date_read": "2027-01-02",
+      "quote": "We are part of the statewide Minerva consortium, a shared catalog of more than 60 libraries statewide. You can request materials from any library in the system and they will be delivered to our library."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Reciprocal borrowing",
+      "details": "Borrow and return in person at participating libraries with a valid card in good standing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/borrowing/",
+      "date_read": "2027-01-02",
+      "quote": "With your Northeast Harbor Library Card, you can walk into another participating library and borrow items. Those items can be returned to any participating library. Not all Minerva libraries are participating in Reciprocal Borrowing; locally, Southwest Harbor Public Library and Jesup Memorial Library (Bar Harbor) are both participants. You will need to present a valid library card in good standing in order to borrow items at other libraries."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Physical loans and renewals",
+      "details": "Books, magazines, audio and video lend for 21 days with a 14-day renewal. Further renewals subject to availability. Physical card required.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/borrowing/",
+      "date_read": "2027-01-02",
+      "quote": "Physical library cards are required in the Minerva system. Please stop by to request one if you don’t currently have a physical card. Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days Museum Passes 7 Days 0 Days"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Due date reminders",
+      "details": "Reminder two days in advance. Billing after 20 days overdue blocks reciprocal borrowing.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/borrowing/",
+      "date_read": "2027-01-02",
+      "quote": "Our system will send you an item due reminder 2 days before the due date. If an item is not returned on time, it is overdue. After 5 days overdue, you will receive a first notice. After 10 days overdue, you will receive a second notice. After 20 days overdue, you will be sent a bill for an item. Once you are billed for an item, your account is blocked and you will not be able to participate in reciprocal borrowing. We do not charge overdue fees, however, for interlibrary loan items. There may be fees applied from the lending library."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Minerva account",
+      "details": "Opt into history and SMS, save searches and lists, renew and manage holds",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/borrowing/",
+      "date_read": "2027-01-02",
+      "quote": "In Minerva, you can: See your circulation history (you must log in, select “Reading History” at the bottom of the menu on the left to opt-in to this feature) Build preferred searches and title lists Receive SMS notices (patrons must opt-in for SMS notices; we recommend sticking with email) See current checkouts and renew items from home Place, suspend and cancel holds from home"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Maine Discovery Museum",
+      "details": "Free pass available at the desk",
+      "limits": "Seven days without renewal",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/museum-passes/",
+      "date_read": "2027-01-02",
+      "quote": "We offer free passes to the museums listed below. Inquire at the desk for more information! Maine Discovery Museum Bangor Farnsworth Art Museum Rockland Portland Museum Art Portland Coastal Maine Botanical Gardens Boothbay Seal Cove Auto Museum Seal Cove Oceanarium Bar Harbor Wendell Gilley Museum Southwest Harbor Maine Granite Industry Historical Society and Museum Mount Desert Abbe Museum Land & Garden Preserve George B. Dorr Museum of Natural History",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days Museum Passes 7 Days 0 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Farnsworth Art Museum",
+      "details": "Free pass available at the desk",
+      "limits": "Seven days without renewal",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/museum-passes/",
+      "date_read": "2027-01-02",
+      "quote": "We offer free passes to the museums listed below. Inquire at the desk for more information! Maine Discovery Museum Bangor Farnsworth Art Museum Rockland Portland Museum Art Portland Coastal Maine Botanical Gardens Boothbay Seal Cove Auto Museum Seal Cove Oceanarium Bar Harbor Wendell Gilley Museum Southwest Harbor Maine Granite Industry Historical Society and Museum Mount Desert Abbe Museum Land & Garden Preserve George B. Dorr Museum of Natural History",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days Museum Passes 7 Days 0 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Portland Museum Art",
+      "details": "Free pass available at the desk",
+      "limits": "Seven days without renewal",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/museum-passes/",
+      "date_read": "2027-01-02",
+      "quote": "We offer free passes to the museums listed below. Inquire at the desk for more information! Maine Discovery Museum Bangor Farnsworth Art Museum Rockland Portland Museum Art Portland Coastal Maine Botanical Gardens Boothbay Seal Cove Auto Museum Seal Cove Oceanarium Bar Harbor Wendell Gilley Museum Southwest Harbor Maine Granite Industry Historical Society and Museum Mount Desert Abbe Museum Land & Garden Preserve George B. Dorr Museum of Natural History",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days Museum Passes 7 Days 0 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Coastal Maine Botanical Gardens",
+      "details": "Free pass available at the desk",
+      "limits": "Seven days without renewal",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/museum-passes/",
+      "date_read": "2027-01-02",
+      "quote": "We offer free passes to the museums listed below. Inquire at the desk for more information! Maine Discovery Museum Bangor Farnsworth Art Museum Rockland Portland Museum Art Portland Coastal Maine Botanical Gardens Boothbay Seal Cove Auto Museum Seal Cove Oceanarium Bar Harbor Wendell Gilley Museum Southwest Harbor Maine Granite Industry Historical Society and Museum Mount Desert Abbe Museum Land & Garden Preserve George B. Dorr Museum of Natural History",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days Museum Passes 7 Days 0 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Seal Cove Auto Museum",
+      "details": "Free pass available at the desk",
+      "limits": "Seven days without renewal",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/museum-passes/",
+      "date_read": "2027-01-02",
+      "quote": "We offer free passes to the museums listed below. Inquire at the desk for more information! Maine Discovery Museum Bangor Farnsworth Art Museum Rockland Portland Museum Art Portland Coastal Maine Botanical Gardens Boothbay Seal Cove Auto Museum Seal Cove Oceanarium Bar Harbor Wendell Gilley Museum Southwest Harbor Maine Granite Industry Historical Society and Museum Mount Desert Abbe Museum Land & Garden Preserve George B. Dorr Museum of Natural History",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days Museum Passes 7 Days 0 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Oceanarium",
+      "details": "Free pass available at the desk",
+      "limits": "Seven days without renewal",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/museum-passes/",
+      "date_read": "2027-01-02",
+      "quote": "We offer free passes to the museums listed below. Inquire at the desk for more information! Maine Discovery Museum Bangor Farnsworth Art Museum Rockland Portland Museum Art Portland Coastal Maine Botanical Gardens Boothbay Seal Cove Auto Museum Seal Cove Oceanarium Bar Harbor Wendell Gilley Museum Southwest Harbor Maine Granite Industry Historical Society and Museum Mount Desert Abbe Museum Land & Garden Preserve George B. Dorr Museum of Natural History",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days Museum Passes 7 Days 0 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Wendell Gilley Museum",
+      "details": "Free pass available at the desk",
+      "limits": "Seven days without renewal",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/museum-passes/",
+      "date_read": "2027-01-02",
+      "quote": "We offer free passes to the museums listed below. Inquire at the desk for more information! Maine Discovery Museum Bangor Farnsworth Art Museum Rockland Portland Museum Art Portland Coastal Maine Botanical Gardens Boothbay Seal Cove Auto Museum Seal Cove Oceanarium Bar Harbor Wendell Gilley Museum Southwest Harbor Maine Granite Industry Historical Society and Museum Mount Desert Abbe Museum Land & Garden Preserve George B. Dorr Museum of Natural History",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days Museum Passes 7 Days 0 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Maine Granite Industry Historical Society and Museum",
+      "details": "Free pass available at the desk",
+      "limits": "Seven days without renewal",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/museum-passes/",
+      "date_read": "2027-01-02",
+      "quote": "We offer free passes to the museums listed below. Inquire at the desk for more information! Maine Discovery Museum Bangor Farnsworth Art Museum Rockland Portland Museum Art Portland Coastal Maine Botanical Gardens Boothbay Seal Cove Auto Museum Seal Cove Oceanarium Bar Harbor Wendell Gilley Museum Southwest Harbor Maine Granite Industry Historical Society and Museum Mount Desert Abbe Museum Land & Garden Preserve George B. Dorr Museum of Natural History",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days Museum Passes 7 Days 0 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Abbe Museum",
+      "details": "Free pass available at the desk",
+      "limits": "Seven days without renewal",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/museum-passes/",
+      "date_read": "2027-01-02",
+      "quote": "We offer free passes to the museums listed below. Inquire at the desk for more information! Maine Discovery Museum Bangor Farnsworth Art Museum Rockland Portland Museum Art Portland Coastal Maine Botanical Gardens Boothbay Seal Cove Auto Museum Seal Cove Oceanarium Bar Harbor Wendell Gilley Museum Southwest Harbor Maine Granite Industry Historical Society and Museum Mount Desert Abbe Museum Land & Garden Preserve George B. Dorr Museum of Natural History",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days Museum Passes 7 Days 0 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Land & Garden Preserve",
+      "details": "Free pass available at the desk",
+      "limits": "Seven days without renewal",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/museum-passes/",
+      "date_read": "2027-01-02",
+      "quote": "We offer free passes to the museums listed below. Inquire at the desk for more information! Maine Discovery Museum Bangor Farnsworth Art Museum Rockland Portland Museum Art Portland Coastal Maine Botanical Gardens Boothbay Seal Cove Auto Museum Seal Cove Oceanarium Bar Harbor Wendell Gilley Museum Southwest Harbor Maine Granite Industry Historical Society and Museum Mount Desert Abbe Museum Land & Garden Preserve George B. Dorr Museum of Natural History",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days Museum Passes 7 Days 0 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "George B. Dorr Museum of Natural History",
+      "details": "Free pass available at the desk",
+      "limits": "Seven days without renewal",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/museum-passes/",
+      "date_read": "2027-01-02",
+      "quote": "We offer free passes to the museums listed below. Inquire at the desk for more information! Maine Discovery Museum Bangor Farnsworth Art Museum Rockland Portland Museum Art Portland Coastal Maine Botanical Gardens Boothbay Seal Cove Auto Museum Seal Cove Oceanarium Bar Harbor Wendell Gilley Museum Southwest Harbor Maine Granite Industry Historical Society and Museum Mount Desert Abbe Museum Land & Garden Preserve George B. Dorr Museum of Natural History",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days Museum Passes 7 Days 0 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Wireless Microphone",
+      "details": "Check availability and request through Minerva",
+      "limits": "Library of Things generally lends for seven days with one seven-day renewal. Exceptions apply.",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "quote": "Wireless Microphone Hey, podcasters and home recordists - the Behringer Ultralink ULM300USB isn't just for live performance. It also connects your microphone to your Mac or PC to send high-def audio directly into your recording app. CONTENTS: Microphone USB Receiver 2 AA batteries Instructions Container RESTRICTIONS: None. Fragile - Please handle with care! LOCATION: Circ Desk To check availability, find more information, or place a hold on this item, go to the Minerva catalog.",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Softbox Photography Lighting Kit",
+      "details": "Check availability and request through Minerva",
+      "limits": "Library of Things generally lends for seven days with one seven-day renewal. Exceptions apply.",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "quote": "Softbox Photography Lighting Kit This softbox photography lighting kit has 2 remote controlled lighting elements. The LED bulbs are adjustable between 7500 - 3000k and dimmable. Illuminate your photography and film projects! CONTENTS: Fabric container Instructions 2 LED bulbs in card containers 2 remote controls 4 AAA batteries 2 diffusers 2 71\" adjustable tripod stands 2 16\"x16\" softboxes in fabric containers RESTRICTIONS & CARE INSTRUCTIONS: Fragile - handle with care! LOCATION: Circ Desk To check availability, find more information, or place a hold on this item, go to the Minerva catalog.",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "CD Player & Radio - Portable",
+      "details": "Check availability and request through Minerva",
+      "limits": "Library of Things generally lends for seven days with one seven-day renewal. Exceptions apply.",
+      "restrictions": "Signed waiver required",
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "quote": "CD Player & Radio - Portable Enjoy music, audiobooks and radio on the go with this portable CD player radio. Equipped with headphone jack, and aux cord. CONTENTS: 1 carrying case 1 Blu-Ray & DVD player 1 user manual 1 remote control 2 AAA batteries 1 car charger 1 3.5mm-RCA cable 1 AC power adapter 1 HDMI cable RESTRICTIONS: Must sign a waiver LOCATION: Circ Desk, ask librarian for assistance To check availability, find more information, or place a hold on this item, go to the Minerva catalog.",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "CD Player & Radio - Boombox",
+      "details": "Check availability and request through Minerva",
+      "limits": "Library of Things generally lends for seven days with one seven-day renewal. Exceptions apply.",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "quote": "CD Player & Radio - Boombox This portable cd player is equipped with a standard headphone port (headphones not included), power cord and batteries, and an AM/FM radio. CONTENTS: 1 boombox 1 power cord 6 C batteries RESTRICTIONS: None LOCATION: Circ Desk, ask librarian for assistance. To check availability, find more info or place a hold on this item, check the Minerva catalog.",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "DVD Player",
+      "details": "Check availability and request through Minerva",
+      "limits": "Library of Things generally lends for seven days with one seven-day renewal. Exceptions apply.",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "quote": "DVD Player No DVD player? No problem! Borrow ours to enjoy DVDs at home; this player can connect to your home TV using either HDMI or RCA. CONTENTS: DVD player Remote control and batteries HDMI cable RCA cable case RESTRICTIONS: None LOCATION: Circ desk, ask librarian for assistance. To find more information, check availability or place a hold on this item, go to the Minerva catalog.",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Energy Monitor - Efficiency Maine Energy Monitoring Kit",
+      "details": "Check availability and request through Minerva",
+      "limits": "Library of Things generally lends for seven days with one seven-day renewal. Exceptions apply.",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "quote": "Energy Monitor - Efficiency Maine Energy Monitoring Kit This electricity monitor kit is part of a statewide education campaign being conducted by Efficiency Maine designed to help consumers monitor, measure and manage their electricity consumption. Simply plug the monitor into an electrical outlet and plug an appliance into the monitor to get a read-out of electricity usage. Follow the instructions to calculate how much the appliance is costing you each month. Learn more at https://www.efficiencymaine.com/at-home/electricity-monitor-loaners/ CONTENTS: Energy monitor extension cord instruction sheet worksheet RESTRICTIONS: None 2 copies LOCATION: Circ Desk To check availability, find more info, or place a hold on this item, go to the Minerva catalog.",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Audio Recorder - Zoom H1n Handy Recorder",
+      "details": "Check availability and request through Minerva",
+      "limits": "Library of Things generally lends for seven days with one seven-day renewal. Exceptions apply.",
+      "restrictions": "Signed waiver required",
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "quote": "Audio Recorder - Zoom H1n Handy Recorder This travel-size recorder and mic is perfect for interviews, field recordings and more. It not only functions as a standard mic and handheld recorder, but also as a USB desktop mic. CONTENTS: Pelican V100c Vault equipment case Zoom padded shell case Zoom H1n Handy recorder 32 GB micro SD card and adapter 2 foam microphone windscreens 1 furry microphone windscreen 2 aaa batteries USB AC adapter and micro USB cable tripod mic clip adapter user manual RESTRICTIONS: Must sign a waiver LOCATION: Circ Desk To check availability, find more information, or place a hold on this item, go to the Minerva catalog.",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "DVD & Blu-Ray Player - Wonnie Portable 16.9\"",
+      "details": "Check availability and request through Minerva",
+      "limits": "Library of Things generally lends for seven days with one seven-day renewal. Exceptions apply.",
+      "restrictions": "Signed waiver required",
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "quote": "DVD & Blu-Ray Player - Wonnie Portable 16.9\" The WONNIE 16.9″ Portable Blu Ray DVD Player boasts a 14.1″ 1080P Full HD swivel screen and surround audio sound, delivering a premium viewing and listening experience. Its large screen and high-quality sound make it perfect for enjoying movies in full HD, whether at home or on the go. CONTENTS: Blu-ray/DVD player carrying case user manual remote control 2 AAA batteries car charger 3.5mm-RCA cable AC power adapter HDMI cable RESTRICTIONS: Must sign a waiver 2 copies LOCATION: Circ Desk, ask a librarian for assistance To check availability, find more info or place a hold on this item, check the Minerva catalog.",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Bubble Machine",
+      "details": "Check availability and request through Minerva",
+      "limits": "Library of Things generally lends for seven days with one seven-day renewal. Exceptions apply.",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "quote": "Bubble Machine Battery or adapter powered, multispeed bubble machine. Bubble solution not included. 320 ml reservoir holds enough solution for 30 minutes of continuous bubbles at a rate of 18,000 bubbles per minute! Bring the bubble fun to your next party! CONTENTS Bubble machine Power adapter Instructions Containter Bubble fluid not included LOCATION: Circ Desk RESTRICTIONS: None To check availability, find more information, or place a hold on this item, go to the Minerva catalog.",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Kit - Acorn Naturalists Mammal Prints Plaster Molds",
+      "details": "Check availability and request through Minerva",
+      "limits": "Library of Things generally lends for seven days with one seven-day renewal. Exceptions apply.",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "quote": "Kit - Acorn Naturalists Mammal Prints Plaster Molds This kit contains 9 sets of track molds of mammals common to the Northeastern United States. Provide your own plaster to make impressions from the silicone molds. Impressions can be used in the field to help identify tracks. CONTENTS: 9 sets of mammal track molds (2 per set) 18 wooden stir sticks 9 Yogurt Cups Tracker Finder by Dorcas Miller Animal Tracks guide Instruction sheet Plastic Tote Additional Materials Provided by the User: Plaster of paris, water, paper cups, drop cloth RESTRICTIONS: None LOCATION: Children’s Room Closet, Ask Librarian for Assistance To check availability, find more information or place a hold on this item, go to the Minerva catalog.",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Telescope - 4\" Meade 2045 Schmidt Cassegrain",
+      "details": "Check availability and request through Minerva",
+      "limits": "Library of Things generally lends for seven days with one seven-day renewal. Exceptions apply.",
+      "restrictions": "Signed waiver required. Ages 18 and older.",
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "quote": "Telescope - 4\" Meade 2045 Schmidt Cassegrain Popularized by Celestron and Meade, the Schmidt–Cassegrain telescope has become a mainstay for amateur astronomers looking for big aperture and focal length in a compact package. CONTENTS: Telescope Viewfinder Eyepiece Holder 2 Eyepieces 3 Tripod Legs (Ask at desk) Dust Covers Power Cord Case RESTRICTIONS: Must sign a waiver; must be 18 years or older to borrow LOCATION: Circ desk To check availability, find more information, or place a hold on this item, go to the Minerva catalog.",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Telescope - 4.5\" Orion Starblast Astro Reflector",
+      "details": "Check availability and request through Minerva",
+      "limits": "Library of Things generally lends for seven days with one seven-day renewal. Exceptions apply.",
+      "restrictions": "Signed waiver required",
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "quote": "Telescope - 4.5\" Orion Starblast Astro Reflector This portable, compact telescope is ideal for beginning amateur astronomers. It’s 4.5\" aperture and f/4 focal ratio provide bright, detailed views of solar system. Tote it to your viewing location and set it on a table, the hood of your car, or the ground. WARNING: Never look directly at the sun through a telescope or its finder scope - even for an instant - or permanent eye damage could result. Do not point the telescope at the sun as parts will melt. Children should use this telescope only with adult supervision. CONTENTS: Telescope EZ finder II and battery pack (attached) Eye piece Bag Cornerstones of Science User Guide and NEHL user guide Constellation Guide (Audubon Society Pocket Guide) Night Sky constellation map Trash bag for rain protection Lens brush RESTRICTIONS: Must sign a waver LOCATION: Circ Desk To check availability or to place a hold on this item, go to the Minerva catalog.",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Violin: 4/4 Full Size Easter EVA-3",
+      "details": "Check availability and request through Minerva",
+      "limits": "Library of Things generally lends for seven days with one seven-day renewal. Exceptions apply.",
+      "restrictions": "Signed waiver required",
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "quote": "Violin: 4/4 Full Size Easter EVA-3 A violin is a stringed instrument played by drawing a bow across the strings with the dominant hand while pressing the strings against the fretted neck with the non-dominant hand to achieve different notes. The sound produced is amplified by means of the hollow body. Violins commonly have four strings, usually tuned in perfect fifths. Other methods of playing include gently plucking or striking the strings. CONTENTS: Violin Bow 1 set of replacement strings (4) Shoulder rest Rosin Replacement bridge Tuner Case Owner’s manual Restrictions: Must sign waiver FRAGILE - Parts of a violin are fragile; please handle with care and store it somewhere that it will be safe. Please do not keep the violin somewhere where it will be exposed to extreme temperature or humidity changes (next to a heater, in a car, etc.) Location: Circ Desk To check availability, find more information, or place a hold on this item, go to the Minerva catalog.",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Guitar (Acoustic) - Fender Dreadnought FA Series",
+      "details": "Check availability and request through Minerva",
+      "limits": "Library of Things generally lends for seven days with one seven-day renewal. Exceptions apply.",
+      "restrictions": "Signed waiver required",
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "quote": "Guitar (Acoustic) - Fender Dreadnought FA Series A guitar is a stringed instrument played by strumming or plucking strings with the dominant hand while pressing the strings against the fretted neck with the non-dominant hand to achieve different notes. The sound produced is amplified by means of the hollow guitar body. The modern guitar is a versatile instrument common in many genres. This guitar has six strings. FRAGILE - Parts of a guitar are fragile; please handle with care and store it somewhere that it will be safe. Please do not keep the guitar somewhere where it will be exposed to extreme temperature or humidity changes (next to a heater, in a car, etc.) CONTENTS: Guitar 3 plastic guitar picks Tuner Capo (not pictured) Case (not pictured) Care instructions RESTRICTIONS: Must sign a waiver to borrow. LOCATION: Circ Desk To check availability, find more information or place a hold on this item, go to the Minerva catalog.",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "2-Tier Chocolate Fountain",
+      "details": "Check availability and request through Minerva",
+      "limits": "Library of Things generally lends for seven days with one seven-day renewal. Exceptions apply.",
+      "restrictions": "Clean before returning",
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "quote": "2-Tier Chocolate Fountain The Rival Chocolate Fountain creates a waterfall of melted chocolate. The reservoir holds up to 5 lbs of chocolate. Dishwasher safe parts for easy disassembly and cleaning. Minimal noise during operation. CONTENTS: Base Bowl 2 part drip tray Auger Tower Guard Large canopy Small canopy Cap 8 fondue sticks in cardboard container Instructions Cardboard container RESTRICTIONS: None. Item must be cleaned before returning to the library. LOCATION: Circ Desk. To check availability, find more information, or place a hold on this item, go to the Minerva catalog.",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Hamilton Beach 6 Speed Electric Hand Mixer",
+      "details": "Check availability and request through Minerva",
+      "limits": "Library of Things generally lends for seven days with one seven-day renewal. Exceptions apply.",
+      "restrictions": "Clean before returning",
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "quote": "Hamilton Beach 6 Speed Electric Hand Mixer Whip up an airy meringue or decadent cake with the Hamilton Beach hand mixer. This mixer is for mixing, whisking, and folding with 250W of peak power. The mixer has six speeds. A case keeps attachments together. CONTENTS: Mixer 2 beater attachments 2 hook attachments 1 whisk attachment Container RESTRICTIONS: None. Please clean item before returning to the library; attachments are dishwasher safe, wipe mixer off with a damp towel. LOCATION: Circ desk To check availability, find more information, or place a hold on this item, go to the Minerva catalog.",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Chocolate Melter - Chocomaker Candy Melter & Fondue Pot",
+      "details": "Check availability and request through Minerva",
+      "limits": "Library of Things generally lends for seven days with one seven-day renewal. Exceptions apply.",
+      "restrictions": "Clean before returning",
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "quote": "Chocolate Melter - Chocomaker Candy Melter & Fondue Pot 0 Sale The ChocoMaker chocolate melter is great for candymaking and as a fondue bowl at parties for dipping fruits, cookies and salty treats. You name it, you can do it! CONTENTS: Chocomaker base Stainless steel bowl Instructions Container RESTRICTIONS: None. Must be cleaned before return to the library. LOCATION: Circ Desk To check availability, find more information, or place a hold on this item, go to the Minerva catalog.",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "8\" Cast Iron Tortilla Press",
+      "details": "Check availability and request through Minerva",
+      "limits": "Library of Things generally lends for seven days with one seven-day renewal. Exceptions apply.",
+      "restrictions": "Clean before returning",
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "quote": "8\" Cast Iron Tortilla Press With this tortilla press, you can make homemade flour, corn, gluten-free, paleo, and wheat tortillas! You can also use it as a roti maker or to make quesadillas, empanadas, arepas, patacones, tostones, and more. Contents Tortilla press top and base Presser Arm Rivet with cotter pin Cardboard case Instructions Restrictions: None. Must be cleaned before return to the library. Location: Circ Desk To check availability, find more information, or place a hold on this item, go to the Minerva catalog.",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Pasta Maker - VeoHome Manual Pasta Machine",
+      "details": "Check availability and request through Minerva",
+      "limits": "Library of Things generally lends for seven days with one seven-day renewal. Exceptions apply.",
+      "restrictions": "Clean before returning",
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "quote": "Pasta Maker - VeoHome Manual Pasta Machine Prepare a variety of homemade fresh pasta such as Tagliatelle, Pappardelle, Fettucine, Lasagna and stuffed pasta like Ravioli, Cannelloni and much more. Made of food-grade stainless steel that will not break, rust or damage easily over time, this pasta maker has 7 different thickness settings for making a variety of pastas. CONTENTS: Pasta machine with adjustable thickness Table Clamp Crank handle Pasta drying rack Ravioli maker Cleaning brush 2 cutting blades Instruction booklet Container RESTRICTIONS: None. Item must be cleaned before return to the library. LOCATION: Circ desk, ask librarian for assistance To check availability, find more information, or place a hold on this item, go to the Minerva catalog.",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Food Dehydrator - Elite Gourmet 5-Tier",
+      "details": "Check availability and request through Minerva",
+      "limits": "Library of Things generally lends for seven days with one seven-day renewal. Exceptions apply.",
+      "restrictions": "Clean before returning",
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "quote": "Food Dehydrator - Elite Gourmet 5-Tier The Elite Gourmet 5-Tier Food Dehydrator has 350 Watts of drying power to ensure you can dry more food, faster and easier. The adjustable temperature control (95°F -160°F) gives you the flexibility to achieve the best results when drying different foods that need varying temperature settings. The air flow forces the heated air up into the 5 trays with no rotation needed, keeping the air always circulating and moving to give optimal and consistent drying. Each dehydrating tray is BPA free and provides plenty of drying space. Cleanup is a cinch, each tray is dishwasher safe or simply wash with warm soapy water. Contents: 5 trays lid dehydrator base Restrictions: None. Must be cleaned before return to the library. Location: Circ Desk To check availability, find more information, or place a hold on this item, go to the Minerva catalog.",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Live Animal Cage Trap - Havahart (X-Small)",
+      "details": "Check availability and request through Minerva",
+      "limits": "Library of Things generally lends for seven days with one seven-day renewal. Exceptions apply.",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "quote": "Live Animal Cage Trap - Havahart (X-Small) No assembly required. Ideal for small squirrels, weasels, chipmunks, rats, and other similar sized nuisance animals. Two spring loaded doors allow animals to enter from either direction. CONTENTS: Trap Cardboard container RESTRICTIONS: None LOCATION: Circ Desk, ask librarian for assistance. To check availability, find more information, or place a hold on this item, go to the Minerva catalog.",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Adjustable Ice Skates: Children's Sizes 1-4 US",
+      "details": "Check availability and request through Minerva",
+      "limits": "Library of Things generally lends for seven days with one seven-day renewal. Exceptions apply.",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "quote": "Adjustable Ice Skates: Children's Sizes 1-4 US Adjustable ice skates to fit children sizes 1-4 (EU 34-37). 3 easy steps: unbuckle, push button and slide the boot to fit! CONTENTS: 1 pair of skates 1 pair of blade guards Cardboard container RESTRICTIONS: None LOCATION: Circ Desk To check availability, find more information, or place a hold on this item, go to the Minerva catalog.",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Binoculars",
+      "details": "Check availability and request through Minerva",
+      "limits": "Library of Things generally lends for seven days with one seven-day renewal. Exceptions apply.",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "quote": "Binoculars These compact binoculars provide a crystal clear view with 12x magnification. Take these to the opera, birdwatching, or on other adventures! WARNING: Never look directly at the sun through binoculars or permanent eye damage could result. CONTENTS: Binoculars with neck strap Soft case Cleaning cloth Instruction manual Box Restrictions: None. Location: Circ Desk To check availability, find more information or place a hold on this item, go to the Minerva catalog.",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Cricut Joy Xtra: Smart Cutting Machine",
+      "details": "Check availability and request through Minerva",
+      "limits": "Library of Things generally lends for seven days with one seven-day renewal. Exceptions apply.",
+      "restrictions": "Signed waiver required",
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "quote": "Cricut Joy Xtra: Smart Cutting Machine Cricut Joy Xtra works with 50+ materials, including vinyl, iron-on HTV, cardstock, stickers & so much more. This machine not only cuts, but it also draws, foils, & more. CONTENTS: Cricut Joy Xtra Smart Cutting Machine Fine Point Blade and Tool Housing (in machine) Cricut Fine Point Pen (Black) Power adapter & cord Weeding tool Instructions Container RESTRICTIONS: Must sign a waiver to borrow. LOCATION: Circ Desk. To check availability, find more information, or place a hold on this item, go to the Minerva catalog.",
+      "additional_sources": [
+        {
+          "quote": "Items can be renewed once; if you need more time after your renewal period, please let library staff know and we can check availability of the item and possibly grant additional renewals. Items Checkout Renewal Books, Magazines, Audiobooks, CDs, DVDs & Blu-Rays 21 Days 14 Days Library of Things Items (with some exceptions) 7 Days 7 Days",
+          "url": "https://nehlibrary.org/borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Harpsichord - Hubbard and Broekman",
+      "details": "Use at the library only. Ask at the desk first.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "quote": "Harpsichord - Hubbard and Broekman The harpsichord is a musical instrument played via a keyboard; a harpsichord’s strings are plucked, producing a harp like sound. Likely invented in the 1500's, the harpsichord was widely used in Renaissance and Baroque music by composers like Johann Sebastian Bach (1685-1750) until it was surpassed in popularity by the newer pianoforte. Our harpsichord has a beautiful painted interior (not shown in photo above). Contents: Harpsichord bench Restrictions: Not for loan; in library use only. Please ask at the desk before using. Location: Lobby, under the stairs"
+    },
+    {
+      "type": "other",
+      "name": "Piano - Mason and Hamlin Baby Grand",
+      "details": "Use at the library only. Ask at the desk first.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "quote": "Piano - Mason and Hamlin Baby Grand A piano is a keyboard instrument that produces sound via hammers striking the internal strings when the keys are pressed. Modern pianos have a row of 88 black and white keys, tuned to a chromatic scale in equal temperament. A grand piano is arranged horizontally (versus the vertically arranged upright piano) - the horizontal arrangement produces a higher quality sound. Likely invented in the 1600s, pianos remain a very popular instrument. Contents: Piano bench Restrictions: Not for loan, in library use only. Please ask at desk before using. Location: Mellon Room"
+    },
+    {
+      "type": "other",
+      "name": "Electric Keyboard - Yamaha Digital P45 88-Key (Weighted Action)",
+      "details": "Use at the library only.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "quote": "Electric Keyboard - Yamaha Digital P45 88-Key (Weighted Action) A digital piano is a type of electronic keyboard instrument designed as a portable, alternative to the traditional acoustic piano, both in how it feels to play and in the sound it produces. A digital piano has several other advantages such as less sensitive to changes in humidity or climate, not needing to be tuned, and being able to produce synthesized sounds. Contents: Keyboard sustain pedal bench keyboard stand music stand AC Power adapter headphones (at desk) and headphone adapter user manual available upon request Restrictions: Not for loan; in-library use only. Location: Hallway, near Mellon Room"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "cloudLibrary",
+      "details": "Ebooks and audiobooks with NEHL card",
+      "limits": "Three at once",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/digital-resources/",
+      "date_read": "2027-01-02",
+      "quote": "cloudLibrary, a large collection of audiobooks and e-books, is available to libraries that belong to the Maine InfoNet consortium. Login using your NEHL cardnumber. With cloudLibrary, you can borrow up to 3 items at a time."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Hoopla",
+      "details": "Ebooks, graphic novels and audio without a waitlist",
+      "limits": "Five items per month across formats",
+      "restrictions": "NEHL card and email",
+      "url": "https://nehlibrary.org/digital-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Hoopla‘s collection includes audiobooks, e-books, graphic novels, music, television, documentaries, and films. Hoopla can be used in a browser or with the app. To create an account you will need to provide your NEHL card number and an email address; you will also choose a password for your Hoopla account. The library pays per item borrowed with Hoopla; you may borrow up to five items per month. Items in Hoopla are always available and there is no waitlist."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla",
+      "details": "Music, television, documentaries and films without a waitlist",
+      "limits": "Five items per month across formats",
+      "restrictions": "NEHL card and email",
+      "url": "https://nehlibrary.org/digital-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Hoopla‘s collection includes audiobooks, e-books, graphic novels, music, television, documentaries, and films. Hoopla can be used in a browser or with the app. To create an account you will need to provide your NEHL card number and an email address; you will also choose a password for your Hoopla account. The library pays per item borrowed with Hoopla; you may borrow up to five items per month. Items in Hoopla are always available and there is no waitlist."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "OverDrive ebooks and audiobooks",
+      "limits": "Three at once across formats",
+      "restrictions": "NEHL card and PIN",
+      "url": "https://nehlibrary.org/digital-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Overdrive is a digital collection of e-books, audiobooks and magazines. As a member of Hancock County Download Library, NEHL patrons have access to Overdrive. To access the Overdrive Collection via web browser or their app, Libby, create an account by selecting “Northeast Harbor Library” and using your NEHL card number. You may borrow up to 3 items at a time. As of Monday, October 5th, Overdrive will require a PIN when signing in to help protect your account. Conveniently, this will be the same PIN you use to sign in to Minerva (our online catalog and patron portal system). While librarians cannot see your PIN once it is set, they can assist with setting a new PIN or resetting an old one."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby magazines",
+      "details": "OverDrive magazines",
+      "limits": "Three at once across formats",
+      "restrictions": "NEHL card and PIN",
+      "url": "https://nehlibrary.org/digital-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Overdrive is a digital collection of e-books, audiobooks and magazines. As a member of Hancock County Download Library, NEHL patrons have access to Overdrive. To access the Overdrive Collection via web browser or their app, Libby, create an account by selecting “Northeast Harbor Library” and using your NEHL card number. You may borrow up to 3 items at a time. As of Monday, October 5th, Overdrive will require a PIN when signing in to help protect your account. Conveniently, this will be the same PIN you use to sign in to Minerva (our online catalog and patron portal system). While librarians cannot see your PIN once it is set, they can assist with setting a new PIN or resetting an old one."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "details": "Print and digital subscription. Get a new home code every 24 hours or use library WiFi with a Times account.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/digital-resources/",
+      "date_read": "2027-01-02",
+      "quote": "We have both the print and digital subscription to the New York Times. Our digital subscription comes with membership of the Hancock County Download Library. Access NYT from home: This link gives the user an access code that for 24 hours. You will need to create a free account or login with an existing New York Times account. Use this link for a new code every 24 hours. Access NYT at the library: Onsite access is automatically granted when using the library’s wifi network; visit nytimes.com. You will need to create a free account or login with an existing New York Times account."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Digital Archives",
+      "details": "Photographs, maps, postcards, documents and oral history recordings",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/digital-resources/",
+      "date_read": "2027-01-02",
+      "quote": "We have more than 7,300 records in our Digital Archives catalogue, with close to 20,000 scanned items, including photographs, postcards, maps, documents and oral history recordings."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Digital Maine Library",
+      "details": "Research articles, abstracts and references. NEHL barcode may be required for location verification.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/digital-resources/",
+      "date_read": "2027-01-02",
+      "quote": "The Digital Maine Library (formerly Marvel!) provides access to full text articles and abstracts from magazines, newspapers, journals and reference books to assist in research. If you have location sharing turned off, you may be asked to input your NEHL barcode to verify that you are a Maine user. Access to the Digital Maine Library is provided via the MaineInfo Net consortium."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "details": "Use an NEHL card to access courses including ESL and children’s programs",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/digital-resources/",
+      "date_read": "2027-01-02",
+      "quote": "Mango Languages has over 72 courses of language learning programs, including special topics such as “Spanish for Librarians,” children’s programs, ESL programs, and Mango Premiere subtitled films. Mango can be accessed via web browser or app. You can use your NEHL card number to create an account with Mango."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Request books from Maine and out of state. Deliveries Tuesdays and Thursdays.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/interlibrary-loan/",
+      "date_read": "2027-01-02",
+      "quote": "We participate in a statewide interlibrary loan system and can order nearly any book from other libraries within the state of Maine, as well as out-of-state. We receive deliveries twice a week, on Tuesdays and Thursdays. Most items arrive in about one week. Learn more about placing holds and interlibrary loans."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Three Macs and two PCs, first come first served",
+      "limits": "30 minutes if others wait or user is under 18",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/computers-wifi/",
+      "date_read": "2027-01-02",
+      "quote": "The Library has five public access computers (3 Macs and 2 PCs). Computers are first come, first serve and there is a 30-minute time limit if others are waiting or for users under 18 years old. The library also offers free WiFi in the building and within the immediate vicinity."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "WiFi",
+      "details": "Free in and immediately around the library",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/computers-wifi/",
+      "date_read": "2027-01-02",
+      "quote": "The Library has five public access computers (3 Macs and 2 PCs). Computers are first come, first serve and there is a 30-minute time limit if others are waiting or for users under 18 years old. The library also offers free WiFi in the building and within the immediate vicinity."
+    },
+    {
+      "type": "document_services",
+      "name": "Photocopies and printing",
+      "details": "Copies and black and white or color printing for $0.25 per sheet. Email printing available.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/photocopying-printing-scanning/",
+      "date_read": "2027-01-02",
+      "quote": "There is a copy machine for public use at the circulation desk on the first floor. Copies are $.25 per piece of paper. The library’s public access computers can print either color or black and white documents for $.25 per piece of paper. The librarians can print for you at the same cost; email them to printthis@nehlibrary.org. The copy machine can scan and email documents for you at no cost. Sorry, no faxing."
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Scan and email documents free",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/photocopying-printing-scanning/",
+      "date_read": "2027-01-02",
+      "quote": "There is a copy machine for public use at the circulation desk on the first floor. Copies are $.25 per piece of paper. The library’s public access computers can print either color or black and white documents for $.25 per piece of paper. The librarians can print for you at the same cost; email them to printthis@nehlibrary.org. The copy machine can scan and email documents for you at no cost. Sorry, no faxing."
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "3D printing",
+      "details": "Single-color PLA printing by email. $1 minimum plus $0.20 per gram payable at pickup.",
+      "limits": "Up to 220 × 220 × 250 mm and under seven hours. Color depends on stock.",
+      "restrictions": "unknown",
+      "url": "https://nehlibrary.org/photocopying-printing-scanning/",
+      "date_read": "2027-01-02",
+      "quote": "To have something 3D printed, email your file as a .stl, .obj or .amf to the library or a pre-sliced g-code file. Email your files to printthis@nehlibrary.org with “3D Print” in the subject line. The library can do single color PLA printing; color is determined by our current stock of PLA. The maximum dimensions are 220 x 220 x 250 mm (8.66w x 8.66d x 9.84h inches). All print jobs must take less than 7 hours to complete. Library staff will email you to confirm when your item is printed. The cost is $1 minimum and an additional $.20/gram of filament used. Payment is due at pickup."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://nehlibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://nehlibrary.org/borrowing/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-02.txt.gz"
+    },
+    {
+      "url": "https://nehlibrary.org/museum-passes/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-03.txt.gz"
+    },
+    {
+      "url": "https://nehlibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-04.txt.gz"
+    },
+    {
+      "url": "https://nehlibrary.org/digital-resources/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-05.txt.gz"
+    },
+    {
+      "url": "https://nehlibrary.org/interlibrary-loan/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-06.txt.gz"
+    },
+    {
+      "url": "https://nehlibrary.org/computers-wifi/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-07.txt.gz"
+    },
+    {
+      "url": "https://nehlibrary.org/photocopying-printing-scanning/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-08.txt.gz"
+    }
+  ]
+}

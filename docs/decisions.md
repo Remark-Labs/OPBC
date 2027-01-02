@@ -86,6 +86,14 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Southern Tier Library System
+
+- Checked 12 flagged New York systems with 178 original perks. Resolved all 12 source identities. Confirmed wrong assignments 0. Removed two duplicate format entries and re-cited 123 perks, including 121 regional claims. Preserved the original card answers.
+- Matched each system to a named participant on the Southern Tier provider page. The membership list identifies the library. The system’s own digital guides establish what a digital card provides and who can sign up from home. Kept the dated membership entry with each regional citation. Removed unrelated statements about other services as supporting evidence.
+- The provider lists Savona Free Library and links directly to Benedek Memorial Library. Its verified homepage uses both names. The regional reference guide says 24 hours and the local page says 48. Preserved both statements without guaranteeing a turnaround.
+- For Wayland, the provider names the library but lists a different domain. Used the current site’s name, survey phone and Southern Tier guide link together with a directory row matching the full administrative office. Replaced “Available for check out!” with the archived sentence naming the Empire Pass.
+- Whitesville’s local list and the system guide described the same digital books and magazines as OverDrive and Libby. Retained both sources under one entry for each format. Included the local Mango Languages heading with the sentence about language access.
+
 ## 2027-01-02 · New Hampshire digital collection
 
 - Checked 18 flagged systems. All have verified source links. Confirmed wrong assignments 0. Removed 0 perks and re-cited 36 local perks. Re-cited the state book entry and added a separate state magazine entry. The state reader guide explicitly names all three formats, eligibility, book loan limits and magazine availability. The earlier collection policy described possible formats.
@@ -3204,6 +3212,21 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-02 · Worker 5 · Batch 35
+- PA0059 includes the Orion Starblast under three-week materials on its general borrowing list. Used the dedicated telescope page’s more specific one-week loan and excluded navigation-only electronic resources.
+- PA0080 held. Eight pages reviewed, including directions and history. North East is named but no matching city and state appear together in accessible library text. No identity proof recorded.
+- PA0048 announces Biblio+ and Comics Plus for early January without a confirmed start date. Kept the current Hoopla terms and January 31 end date. No replacements inferred.
+- PA0082 provisional outage after two TLS failures at the borough-listed domain. The borough’s outbound link targets a shared catalog. No TLS bypass or catalog content used.
+- PA0053 states free statewide registration. Its $1 charge to switch another Allegheny County library card to Sewickley is described under Kanopy and is not treated as a general registration fee.
+- PA0083 held. Seneca district lists the matching address and website, but local pages omit the library location. The city and state on the history page label an 1895 map, not the library. Held for linked directory proof.
+- PA0085 uses Tidioute Public Library at the survey address and ZIP. Its About page also describes the founding of the Tidioute Library Association.
+- PA0086 identifies its governing Warren Library Association in the policy statement and gives the matching Warren address. The borrowing rules exclude paid and ACCESS PA cards from online resources.
+- PA0089 uses Foxburg Free Library without Association. The contact page matches the original survey street and ZIP.
+- PA0090 lists categories of things and gives no names in its digital resources text. Recorded the collection with borrowing terms and omitted unnamed digital products.
+- PA0104 held. Eight pages, including history and parking, did not establish the library location with city and state together. No record submitted.
+- PA0096 lists four desktops on Resources & Services and six on What’s Available. Recorded access without a desktop count.
+- PA0092 explicitly exempts valid out-of-county Access PA cards from its $25 fee. Retained that exception alongside the broader online registration wording.
+
 ## 2027-01-02 · Worker 5 · Batch 34
 - PA0039 advertises rooms but reports a lower-level closure without identifying the affected rooms. Cited both pages and left current availability unknown. The card policy link targets an admin editor, so only public service text was used.
 - PA0040 explicitly limits faxing to the Sharpsburg branch. The Library of Things page has an inventory without a borrowing sentence, so only its purchase suggestion service was recorded from that page.
@@ -5702,6 +5725,18 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, Maine ME0139 through ME0172
+
+- Checked 28 systems against the [Maine directory](https://publiclibraries.com/state/maine/). Verified 20 content identities, recorded five access or discovery outcomes and left three pending. No confirmed wrong assignments, removals or re-citations. Separately corrected ME0138’s Imagination Library type to other because the mailed books are gifts.
+- ME0140, ME0148 and ME0159 exclude GPTBot. ME0142 specifies on-site access to FamilySearch and dates the end of cloudLibrary. ME0143’s harpsichord, piano and electric keyboard are for in-library use only. Kept the refundable visitor fee separate from permanent membership. ME0145’s meeting room has approval and cleaning conditions. ME0146’s WiFi password was omitted. ME0147 describes the transition to Libby as expected.
+- ME0149’s [library](https://ditzlerlibrary-ljhcz.wordpress.com/) lists hours and contact details. The [town page](https://www.newsharon.maine.gov/library) mainly discusses history and meetings. ME0152’s [history](https://newportculturalcenter.com/about/) explicitly confirms the merger of Newport Public Library and Newport Historical Society. ME0153 timed out twice on the official URL after robots permitted access.
+- ME0154 distinguishes equipment fines from general fine relief. ME0156’s pass page describes a separate replacement fee for the state park pass. ME0157’s nearby interlibrary requests are free but postage may apply. ME0158’s [town directory](https://www.oobmaine.com/department/j1-students/libraries/) names the official host. Its garden dates were for 2025. ME0160’s theatre name alone did not establish a pass. ME0161 confirms fee-based nonresident borrowing without a price.
+- ME0163’s [services](https://www.freeland-holmes.lib.me.us/Services.html) give half an hour for computer use and [information](https://www.freeland-holmes.lib.me.us/Info.html) gives an hour. Left the limit unknown and retained both excerpts. ME0164’s public links do not establish subscriptions. ME0165’s title references Paris Hill and the same page gives the physical address in South Paris. ME0166 returned directory entries only in searches by name, town, address and phone.
+- ME0167’s [homepage](https://www.kezarfallslibrary.org/home) agrees with the survey at 2 Wadleigh Street, Parsonsfield, ME 04047. Its contact page uses Road. The full name, town and state match without an alias. ME0169’s [Friends page](https://friendsofvmlpatten.org/current-library/) identifies the temporary location and links to the library. Its own backpack policy confirms 61 Shin Pond Road, Patten, ME. Used only library-hosted evidence. ME0171’s gardens notice reports the completed 2026 season. ME0172 distinguishes the out-of-state loan charge and town membership reimbursements.
+- ME0139 pending. [Maine directory](https://publiclibraries.com/state/maine/) and [Milo Free Public Library](https://www.milomaine.org/library). The official library page returned HTTP 403. No retry or alternate access attempted.
+- ME0150 pending. [Maine directory](https://publiclibraries.com/state/maine/) and [New Vineyard Public Library](https://www.newvineyardlibrary.com/about). Seven pages confirm the name and mention Lake Street, but none displays the required city and state together. No identity approved.
+- ME0170 pending. [Maine directory](https://publiclibraries.com/state/maine/) and [Phillips Public Library](https://phillipspl.org/robots.txt). Robots request returned HTTP 403. No content read and no alternate access attempted.
+
 ## Worker 2, 2027-01-02, Maine ME0101 through ME0138
 
 - Checked 30 systems. Verified 24 content identities, found no confirmed library site for one and left five pending. No confirmed wrong assignments, removals or re-citations.
@@ -6484,3 +6519,20 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - TX0100’s old atlantalib.com address failed DNS. The current Atlanta library robots request redirected to a path excluded by cms3.revize.com. No content was requested.
 - TX0105’s county directory redirected its robots request to a WordPress cron query. The separately identified Imperial Public Library site prohibits GPTBot. No library content was requested.
 - TX0102 remains pending. Both school district URLs label the service Howe ISD / Community Library and show district offices at 105 W. Tutt Street. The library survey address is 315 S Collins Fwy.
+
+### Shard 3 · Texas · 2027-01-02
+
+- TX0107 remains pending. The Iowa Park library pages omit the full roster name and the linked catalog excludes the research agent.
+- TX0111’s [digital resources page](https://library.austintexas.gov/digital/streaming-movies-and-music) distinguishes a seven-day Libby magazine loan from a 21-day OverDrive website loan. The card overview gives only the 21-day figure. The more specific page supplies both periods.
+- TX0112 remains pending. Jacksboro lists Gladys Johnson Ritchie Library at 626 W College without the street type. The catalog lists Gladys J. Ritchie Public Library at 626 West College St. Neither variant was applied to both pages.
+- TX0116’s local site and catalog each name Johnson City Library in Johnson City, Texas. The site uses 501 N Nugent Ave where the survey gives 501 Nugent St. No name variant was needed. The catalog displays a suspension notice, so no electronic benefits were inferred from its listings.
+- TX0114 remains pending. Jasper redirected its robots request to an HTML error page. There was no confirmed HTTP 404 or readable robots policy.
+- TX0124’s county page describes the Kermit branch and its history. The linked library site excludes GPTBot. No benefit was inferred from the homepage link.
+- TX0134’s city robots request redirects to a path excluded by cms4files1.revize.com. No request went to that path or to the library page.
+- TX0125’s services page offers wireless printing via Princh. The internet policy states that printing is unavailable via library Wi-Fi. Both are preserved without assuming direct printing on that network. The nonresident membership fee amount remains unknown.
+- TX0131’s [makerspace page](https://www.cityofkyle.gov/living-here/library/books-and-services/makerspace/) gives supervision instructions for children under 12. The [formal policy](https://www.cityofkyle.gov/living-here/library/about-the-library/library-policies/) specifies age 12 and up. Both excerpts are retained without asserting access for younger children.
+- TX0127’s city page identifies Killeen Libraries at the exact survey address. The linked catalog names Killeen Public Library at the same address. No electronic subscriptions were inferred from suspended catalog access.
+- TX0137 and TX0139 remain pending because of a different street type and an omitted street type respectively. TX0143’s city text lacks geographic proof and the Ploud site excludes the agent.
+- TX0144’s digital resources page repeats unrelated film, tutoring and e-book descriptions under other product names. Only services with matching descriptions were included. Notary service is explicitly unavailable.
+- TX0141 remains pending after eight pages without combined city and state proof. TX0142 used the full eight requests including municipal redirects.
+- TX0133’s city page advertises Libby and subject databases. The linked catalog displays an electronic-resource suspension notice. The records retain both sources without assuming a cause or scope for the suspension.

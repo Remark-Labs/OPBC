@@ -15,11 +15,38 @@
         "https://hammondsportlibrary.org/library-collection-and-services/",
         "https://hammondsportlibrary.org/links/"
       ]
+    },
+    {
+      "url": "https://stls.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-southern-tier-2027-01-02.txt.gz",
+      "role": "vendor",
+      "linked_to": "https://hammondsportlibrary.org/",
+      "sources": [
+        "https://stls.overdrive.com/support/card"
+      ]
+    },
+    {
+      "url": "https://stls.libguides.com/c.php?g=1443924&p=10726464",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz",
+      "role": "parent",
+      "linked_to": "https://hammondsportlibrary.org/",
+      "sources": [
+        "https://stls.libguides.com/c.php?g=1443924&p=10726464"
+      ]
+    },
+    {
+      "url": "https://stls.libguides.com/digitalresources/DigitalLibraryCard",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz",
+      "role": "parent",
+      "linked_to": "https://hammondsportlibrary.org/",
+      "sources": [
+        "https://stls.libguides.com/digitalresources/DigitalLibraryCard"
+      ]
     }
   ],
-  "unresolved": [
-    "https://stls.libguides.com/c.php?g=1443924&p=10726464",
-    "https://stls.libguides.com/digitalresources/DigitalLibraryCard"
-  ],
+  "unresolved": [],
   "attempted": null
 }
