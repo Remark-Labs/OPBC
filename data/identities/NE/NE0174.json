@@ -1,0 +1,44 @@
+{
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://pawneecitynebraska.com/library",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Pawnee City Public Library",
+      "location": "Pawnee City, Nebraska",
+      "sources": [
+        "https://pawneecitynebraska.com/library"
+      ]
+    },
+    {
+      "role": "vendor",
+      "url": "https://pawnee.biblionix.com/catalog/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-2.txt.gz",
+      "name": "Pawnee City Public Library",
+      "location": "Pawnee City, NE",
+      "sources": [
+        "https://pawnee.biblionix.com/catalog/"
+      ]
+    },
+    {
+      "role": "library",
+      "url": "http://pawneecitylibrary.com/wp/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-3.txt.gz",
+      "name": "Pawnee City Public Library",
+      "location": "Pawnee City, NE",
+      "sources": [
+        "http://pawneecitylibrary.com/wp/",
+        "https://pawneecitylibrary.com/wp/?page_id=4727",
+        "https://pawneecitylibrary.com/wp/?page_id=43",
+        "https://pawneecitylibrary.com/wp/?page_id=1140",
+        "https://pawneecitylibrary.com/wp/?page_id=3785",
+        "https://pawneecitylibrary.com/wp/?page_id=4626"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "attempted": null
+}
