@@ -1,12 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://pagepubliclibrary.org/",
-    "https://pagepubliclibrary.org/about/faq/",
-    "https://pagepubliclibrary.org/about/policy-and-procedures/",
-    "https://pagepubliclibrary.org/library-of-things/",
-    "https://pagepubliclibrary.org/library-services/",
-    "https://pagepubliclibrary.org/resources/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://pagepubliclibrary.org/about/contact/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Page Public Library",
+      "location": "Page, AZ",
+      "sources": [
+        "https://pagepubliclibrary.org/",
+        "https://pagepubliclibrary.org/about/faq/",
+        "https://pagepubliclibrary.org/about/policy-and-procedures/",
+        "https://pagepubliclibrary.org/library-of-things/",
+        "https://pagepubliclibrary.org/library-services/",
+        "https://pagepubliclibrary.org/resources/",
+        "https://pagepubliclibrary.org/about/contact/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

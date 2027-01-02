@@ -4930,6 +4930,10 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - Shard 6 · ND0092 · The directory spelling failed DNS. Williston’s consortium-listed site excluded automated reading. No content requested there. A vendor’s general card instructions did not substantiate a benefit.
 - Shard 6 · NE0046 · The services list contains labels without supporting sentences. No benefits recorded.
 - Shard 6 · AZ0036, AZ0048, AZ0110, AZ0161, AZ0163, AZ0164 · Matched the municipal sites and district entries against roster names and locations. Re-read Scottsdale’s uncited homepage for its address. Winslow’s district member page verifies the county sources only. The municipal sources remain unresolved.
+- Shard 6 · AZ0112–AZ0116 · The [Culture Pass list](https://www.bensonaz.gov/202/Culture-Passes) names the libraries and the [Kanopy notice](https://www.bensonaz.gov/270/Kanopy-and-Kanopy-Kids) describes district support for independent city libraries. Benson’s address cannot establish the locations of the five other libraries. Retained their separate evidence pending verification.
+- Shard 6 · AZ0177 · [La Paz County](https://www.lapaz.gov/197/Libraries) lists Centennial in Salome and Bouse in Bouse. Neither branch address confirms the roster name La Paz County Services. Kept the system unresolved.
+- Shard 6 · KY0042 · The apparent Greenup geographic match spans unrelated text. Neither resource list identifies a Greenup, Kentucky library address. Kept the identity unresolved.
+- Shard 6 · KY0054, KY0060 and KY0063 · A Kroger book drop and a local museum do not establish library locations. For Leslie County the library’s own address and an event announcement on its homepage establish identity independently of the foundation’s mailing address.
 
 ### Shard 4 · Alabama identity review AL0047–AL0107 · 2027-01-02
 
