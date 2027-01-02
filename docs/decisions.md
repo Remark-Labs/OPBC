@@ -5264,6 +5264,17 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, Illinois collection from IL0575
+
+- Checked 26 systems in the [Illinois directory](https://publiclibraries.com/state/illinois/). Filed 25 through IL0602. Thirteen local sites confirmed their identities. No wrong assignments, removals or re-citations.
+- IL0575, IL0578, IL0584, IL0590, IL0592 and IL0594 excluded OPBCResearch. IL0576 excluded ChatGPT-User and IL0587 excluded GPTBot. [Illinois L2 for IL0598](https://librarylearning.org/raymond-sapp-memorial-township-library) lists only a Facebook website. Its robots file denied the profile.
+- IL0579 and IL0599 use local names matched to the original survey street and ZIP. Wyoming’s 119 N. 7th Street matches 119 NORTH SEVENTH STREET, 61491. CA0196 and FL8002 also passed the updated validator with registry addresses unchanged.
+- IL0580 gives fax rates below and above ten pages. The price for exactly ten remains unknown. IL0581 documents starting an application online. IL0585 names Palace as the replacement for Boundless. Related loan equipment shares the free checkout sentence and has supporting inventory excerpts.
+- IL0588 gives ten monthly hoopla checkouts in its limits section and five under Bonus Borrows. Left the monthly cap unknown. IL0593’s dated fax policy excludes incoming faxes despite a price in the summary. IL0595 lists a 2025 nonresident price only. Current fee unknown.
+- Illinois L2 and independent searches found no separate library sites for [Witt](https://librarylearning.org/witt-township-memorial-library) or [Worden](https://librarylearning.org/worden-public-library-district).
+- IL0597 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Worth Public Library District](https://www.worthlibrary.com/). Worth returned HTTP 403 for robots.txt. No content requested.
+- IL0600 timed out twice on robots.txt. IL0602 opens its maker space during scheduled programs only, so omitted it. No form submissions or sign-ins.
+
 ## Worker 2, 2027-01-02, Illinois collection from IL0550
 
 - IL0550. The district’s own Explore More Illinois page specifies discounts and provides a Viola ticket link. The catalog states a two-item OverDrive limit. Excluded generic third-party links and contests.
