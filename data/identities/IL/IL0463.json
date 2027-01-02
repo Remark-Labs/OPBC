@@ -1,13 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.rmlib.org/",
-    "https://www.rmlib.org/borrowing-info",
-    "https://www.rmlib.org/databases",
-    "https://www.rmlib.org/digital-apps",
-    "https://www.rmlib.org/explore-more-il",
-    "https://www.rmlib.org/get-library-card",
-    "https://www.rmlib.org/museum-adventure-pass"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.rmlib.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Rolling Meadows Library",
+      "location": "Rolling Meadows, IL",
+      "sources": [
+        "https://www.rmlib.org/",
+        "https://www.rmlib.org/get-library-card",
+        "https://www.rmlib.org/borrowing-info",
+        "https://www.rmlib.org/museum-adventure-pass",
+        "https://www.rmlib.org/explore-more-il",
+        "https://www.rmlib.org/digital-apps",
+        "https://www.rmlib.org/databases"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -137,6 +137,82 @@ class IdentityTests(unittest.TestCase):
                     self.linked()
                 self.lib[field] = old
 
+    def test_city_prefix_is_exact_and_opt_in(self):
+        url = "https://consortium.example/names"
+        self.add_link(url, "name", "Illinois Consortium\nSpringfield - Springfield Public Library")
+        with self.assertRaisesRegex(ValueError, "exact member"):
+            self.linked()
+        self.registry[url]["city_prefix"] = True
+        self.assertTrue(self.linked())
+        path = self.folder / "partner-name.txt.gz"
+        for row in ("Other - Springfield Public Library", "Springfield - Other Library"):
+            path.write_bytes(gzip.compress(("Illinois Consortium\n" + row).encode()))
+            with self.assertRaisesRegex(ValueError, "exact member"):
+                self.linked()
+
+    def test_joined_member_row_matches_both_columns(self):
+        url = "https://parks.example/borrow"
+        self.add_link(url, "joined_name_city", "Illinois Consortium\nSpringfield Public LibrarySpringfield")
+        self.assertTrue(self.linked())
+        path = self.folder / "partner-joined_name_city.txt.gz"
+        for row in ("Springfield Public LibraryOther", "Other LibrarySpringfield",
+                    "West Springfield Public LibrarySpringfield", "Springfield Public LibrarySpringfield South"):
+            path.write_bytes(gzip.compress(("Illinois Consortium\n" + row).encode()))
+            with self.assertRaisesRegex(ValueError, "exact library and town"):
+                self.linked()
+
+    def test_state_service_requires_both_state_and_local_citations(self):
+        url = "https://state.example/read"
+        quote = "Use a card to borrow statewide digital books."
+        self.add_link(url, "statewide", "Illinois Consortium\n" + quote, "state_library")
+        self.registry[url].update(service="Libby", type="ebooks_and_audiobooks", quote=quote)
+        perk = dict(url=url, date_read="2025-04-10", quote=quote, additional_sources=[],
+                    type="ebooks_and_audiobooks")
+        self.record.update(card={}, perks=[perk])
+        with self.assertRaisesRegex(ValueError, "local service citation"):
+            self.linked()
+        perk["additional_sources"].append(dict(url=self.url, quote="Borrow eBooks through Libby."))
+        self.assertTrue(self.linked())
+        perk["type"] = "newspapers_and_magazines"
+        with self.assertRaisesRegex(ValueError, "different state program"):
+            self.linked()
+        perk["type"] = "ebooks_and_audiobooks"
+        perk["additional_sources"][0]["url"] = "https://another.example/"
+        with self.assertRaisesRegex(ValueError, "local service citation"):
+            self.linked()
+        perk["quote"] = "A different service."
+        with self.assertRaisesRegex(ValueError, "different state program"):
+            self.linked()
+
+    def test_state_member_row_is_limited_to_one_named_program(self):
+        directory = "https://state.example/members"
+        program = "https://state.example/loans"
+        self.add_link(program, "program", "Illinois Consortium", "state_library")
+        self.registry[program]["membership_url"] = directory
+        self.registry[directory] = dict(state="IL", role="state_library", match="state_members",
+                                        heading="Illinois Library", section="Public Libraries")
+        self.record["pages_read"][0]["url"] = directory
+        self.proof.update(role="state_library", url=directory, location="Springfield", sources=[directory])
+        self.meta["proofs"][1]["linked_to"] = directory
+        body = "Illinois Library\nPublic Libraries\nSpringfield Public Library, Springfield"
+        self.write(body)
+        self.assertTrue(self.linked())
+        for bad in ("Indiana Library", "Other Libraries", "Springfield Public Library, Other",
+                    "West Springfield Public Library, Springfield"):
+            lines = body.splitlines()
+            lines[0 if bad == "Indiana Library" else 1 if bad == "Other Libraries" else 2] = bad
+            self.write("\n".join(lines))
+            with self.assertRaisesRegex(ValueError, "complete member row"):
+                self.linked()
+        self.write(body)
+        self.meta["proofs"][1]["linked_to"] = self.url
+        with self.assertRaisesRegex(ValueError, "direct state membership"):
+            self.linked()
+        self.meta["proofs"][1]["linked_to"] = directory
+        self.proof["sources"].append("https://state.example/other")
+        with self.assertRaisesRegex(ValueError, "only proves"):
+            self.linked()
+
     def test_program_needs_the_right_membership(self):
         url = "https://state.example/collection"
         member = "https://consortium.example/members"

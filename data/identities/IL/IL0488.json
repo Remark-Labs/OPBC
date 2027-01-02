@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.shelbyvillelibrary.org/",
-    "https://www.shelbyvillelibrary.org/about",
-    "https://www.shelbyvillelibrary.org/resources",
-    "https://www.shelbyvillelibrary.org/services",
-    "https://www.shelbyvillelibrary.org/using-the-library"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.shelbyvillelibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Shelbyville Public Library",
+      "location": "Shelbyville, IL",
+      "sources": [
+        "https://www.shelbyvillelibrary.org/",
+        "https://www.shelbyvillelibrary.org/using-the-library",
+        "https://www.shelbyvillelibrary.org/services",
+        "https://www.shelbyvillelibrary.org/resources",
+        "https://www.shelbyvillelibrary.org/about"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,0 +1,921 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Resident Card: Anyone who lives in or pays property taxes in the Borough of Metuchen is eligible to receive a Metuchen Public Library resident card, free of charge, with full privileges to library materials, resources, and programs.",
+      "quote": "Resident Card: Anyone who lives in or pays property taxes in the Borough of Metuchen is eligible to receive a Metuchen Public Library resident card, free of charge, with full privileges to library materials, resources, and programs.",
+      "url": "https://www.metuchenlibrary.org/library-cards/",
+      "date_read": "2027-01-02"
+    },
+    "non_residents": {
+      "details": "People working in Metuchen whose home library is outside STELLA may get a free card with limited privileges.",
+      "quote": "“Works-in-town” Card: Anyone who works in the Borough of Metuchen and whose home library is outside of STELLA is eligible to receive a Metuchen Public Library card, free of charge. The library card will be updated on a yearly basis. Patrons with a reciprocal card have:\nA limited borrowing privilege to Metuchen Public Library materials.\nRights to participate in most library programs except programs that are limited to Metuchen residents.\nLimited access to online databases and e-resources that are subscribed to by STELLA.\nNo access to online databases and e-resources that are subscribed to solely by the Metuchen Public Library.\nNo access to materials from other STELLA libraries.",
+      "url": "https://www.metuchenlibrary.org/library-cards/",
+      "date_read": "2027-01-02"
+    },
+    "non_resident_fee": {
+      "details": "Paid Non-Resident Card: Anyone who lives outside the STELLA can purchase a non-resident Metuchen Public Library card for $75.00 per year.",
+      "quote": "Paid Non-Resident Card: Anyone who lives outside the STELLA can purchase a non-resident Metuchen Public Library card for $75.00 per year.",
+      "url": "https://www.metuchenlibrary.org/library-cards/",
+      "date_read": "2027-01-02"
+    },
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "To apply for a temporary library card online, please visit the temporary card application page.",
+      "quote": "To apply for a temporary library card online, please visit the temporary card application page.",
+      "url": "https://www.metuchenlibrary.org/library-cards/",
+      "date_read": "2027-01-02"
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Senior overdue fine exemption",
+      "limits": "Card will be blocked when library account has reached 5 overdue items.",
+      "restrictions": "Senior Card: Metuchen residents ages 65 and over are eligible for a Senior Card.",
+      "details": "Exempt from overdue fines on materials that are checked out ONLY at Metuchen Public Library.",
+      "quote": "Exempt from overdue fines on materials that are checked out ONLY at Metuchen Public Library.",
+      "url": "https://www.metuchenlibrary.org/library-cards/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Senior Card: Metuchen residents ages 65 and over are eligible for a Senior Card.",
+          "url": "https://www.metuchenlibrary.org/library-cards/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Card will be blocked when library account has reached 5 overdue items.",
+          "url": "https://www.metuchenlibrary.org/library-cards/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Overdue fines may be charged when items are checked out at other libraries in STELLA (Sharing & Technology Enhancing Local Library Access).",
+          "url": "https://www.metuchenlibrary.org/library-cards/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Card will be blocked when library account has reached $10.00 in overdue fines charged by other STELLA libraries.",
+          "url": "https://www.metuchenlibrary.org/library-cards/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Responsible for paying lost or damaged items.",
+          "url": "https://www.metuchenlibrary.org/library-cards/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Curbside delivery",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Curbside Delivery – The library offers curbside delivery of hold requests to those who are able to get to the library but are unable to come inside.",
+      "quote": "Curbside Delivery – The library offers curbside delivery of hold requests to those who are able to get to the library but are unable to come inside.",
+      "url": "https://www.metuchenlibrary.org/library-services/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "When you arrive at the library, call (732) 632-8526 to let us know you are outside, then we will deliver to your vehicle.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Homebound service",
+      "limits": "unknown",
+      "restrictions": "“Homebound” is defined as being generally confined to one’s residence either temporarily due to illness or accident or permanently due to disability, age, or other mobility issues.",
+      "details": "Homebound Service – The Homebound Service program provides library materials to Metuchen library cardholders of all ages who are temporarily or permanently unable to come to the library in person.",
+      "quote": "Homebound Service – The Homebound Service program provides library materials to Metuchen library cardholders of all ages who are temporarily or permanently unable to come to the library in person.",
+      "url": "https://www.metuchenlibrary.org/library-services/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Library materials can be delivered and picked up for homebound patrons upon request.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "In most cases, if a patron drives, he/she would not be considered homebound.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Once a homebound patron profile is set up, a librarian will contact the patron to schedule a delivery in response to a request for library materials.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "The librarian will have the library materials ready based on the patron’s interest or specific selection.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "“Homebound” is defined as being generally confined to one’s residence either temporarily due to illness or accident or permanently due to disability, age, or other mobility issues.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "All computer users are allotted 30 minutes of use on a given computer.",
+      "restrictions": "unknown",
+      "details": "Public computers are available for use by adults and children at the Metuchen Public Library.",
+      "quote": "Public computers are available for use by adults and children at the Metuchen Public Library.",
+      "url": "https://www.metuchenlibrary.org/library-services/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "You may use your library card to log in to the public computers, or obtain a guest pass from the circulation desk.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Computers located on the upper level are for use by children only.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "More time may be granted if there are no other people waiting for the computers.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "All computer users are allotted 30 minutes of use on a given computer.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Hotspot lending",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The hotspot lending program is free with an unlimited data plan available to Metuchen Library cardholders.",
+      "quote": "The hotspot lending program is free with an unlimited data plan available to Metuchen Library cardholders.",
+      "url": "https://www.metuchenlibrary.org/library-services/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "The Metuchen Library Hotspot Lending Program is designed to circulate mobile WiFi hotspot devices and provide a means for library patrons to have high-speed internet access to the Library’s digital online resources and other needs.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "A Library hotspot is perfect for those who have no internet access at home, are going on vacation, or taking their business on the road.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Standard one-sided printing is available at the Metuchen Public Library.",
+      "quote": "Standard one-sided printing is available at the Metuchen Public Library.",
+      "url": "https://www.metuchenlibrary.org/library-services/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "All interested in printing copies must sign-up at the circulations desk.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "As of September 2026, you may now pay for print jobs with Google Pay, Apple Pay, credit card, cash or check.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Wireless printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The Metuchen Public Library offers wireless printing services to all.",
+      "quote": "The Metuchen Public Library offers wireless printing services to all.",
+      "url": "https://www.metuchenlibrary.org/library-services/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Come to the library and print right from your phone with a handy QR code!",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Black and white prints are $0.20 per page, and color prints are $.0.50 per page.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "As of September 2026, you may now pay for print jobs with Google Pay, Apple Pay, credit card, cash or check.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Photocopying",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "A photocopying machine is available at the Metuchen Public Library.",
+      "quote": "A photocopying machine is available at the Metuchen Public Library.",
+      "url": "https://www.metuchenlibrary.org/library-services/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Photocopies are only available in black-and-white.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "There is a coin machine located on the side of the photocopying machine for payment.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "All photocopies are $0.20 per page, per side.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Domestic and international faxing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The Metuchen Public Library offers Domestic and International faxing services.",
+      "quote": "The Metuchen Public Library offers Domestic and International faxing services.",
+      "url": "https://www.metuchenlibrary.org/library-services/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Unfortunately, the Library cannot receive faxes for patrons.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Domestic Faxing: $1.00 per page.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "International Faxing: $2.50 per page.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Self-service scanning",
+      "limits": "Please limit to 15 pages per session.",
+      "restrictions": "unknown",
+      "details": "The Metuchen Public Library offers free, self-service electronic scanning (no printing).",
+      "quote": "The Metuchen Public Library offers free, self-service electronic scanning (no printing).",
+      "url": "https://www.metuchenlibrary.org/library-services/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Individuals are asked to limit their time to 15 minutes at the scanning computer.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Please limit to 15 pages per session.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Notary service",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The Metuchen Public Library offers limited Notary Services to the public by appointment only.",
+      "quote": "The Metuchen Public Library offers limited Notary Services to the public by appointment only.",
+      "url": "https://www.metuchenlibrary.org/library-services/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "There is a charge of $2.50 per notary signature, payable by cash or check only.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Exam proctoring",
+      "limits": "unknown",
+      "restrictions": "Any student who is a registered library card holder in good standing with the Metuchen Public Library or another library in the Sharing & Technology Enhancing Local Library Access (STELLA) is eligible for this service.",
+      "details": "The proctoring of examinations is a service offered by the Metuchen Public Library.",
+      "quote": "The proctoring of examinations is a service offered by the Metuchen Public Library.",
+      "url": "https://www.metuchenlibrary.org/library-services/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "The library will offer proctoring services based on the availability of personnel, facilities, and technology.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Metuchen residents – $5 for each exam.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Non-Metuchen residents – $25 for each exam.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Fees for computer use, printing, postage, and faxing will be included.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Payment by cash or check is only due on the scheduled date of the exam.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Any student who is a registered library card holder in good standing with the Metuchen Public Library or another library in the Sharing & Technology Enhancing Local Library Access (STELLA) is eligible for this service.",
+          "url": "https://www.metuchenlibrary.org/library-services/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Academic Search Premier",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "An extensive collection of scholarly journal abstracts and full-text articles on a wide range of subjects.",
+      "quote": "An extensive collection of scholarly journal abstracts and full-text articles on a wide range of subjects.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "African-American History",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Covering more than 500 years of the African-American experience, African-American History offers a fresh way to explore the full spectrum of African-American history and culture.",
+      "quote": "Covering more than 500 years of the African-American experience, African-American History offers a fresh way to explore the full spectrum of African-American history and culture.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "American History",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Specially selected content on different eras and themes of American history—including articles, shareable slideshows, videos, and more—provide valuable study guides and entry points into the content.",
+      "quote": "Specially selected content on different eras and themes of American history—including articles, shareable slideshows, videos, and more—provide valuable study guides and entry points into the content.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "American Indian History",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "American Indian History offers fast access to more than 15,000 years of culture and history, covering more than 600 Native American groups, through videos and slideshows, images, biographies of key people, event and topic entries, primary sources, maps and graphs, and timelines.",
+      "quote": "American Indian History offers fast access to more than 15,000 years of culture and history, covering more than 600 Native American groups, through videos and slideshows, images, biographies of key people, event and topic entries, primary sources, maps and graphs, and timelines.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancient & Medieval History",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The perfect complement to our Modern World History, Ancient and Medieval History offers thorough coverage of world history from prehistory through the mid-1500s, with a user-friendly interface and award-winning content.",
+      "quote": "The perfect complement to our Modern World History, Ancient and Medieval History offers thorough coverage of world history from prehistory through the mid-1500s, with a user-friendly interface and award-winning content.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Bloom’s Literature Online",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "This database provides access to Bloom’s Literature – an expansive collection that includes literary criticism, overviews, synopses, author biographies, and video performances of the great works.",
+      "quote": "This database provides access to Bloom’s Literature – an expansive collection that includes literary criticism, overviews, synopses, author biographies, and video performances of the great works.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse HelpNow",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Brainfuse HelpNow offers personalized academic assistance in core subjects (math, reading, writing, science), a 24/7 Writing Lab, academic content and practice tests for skills-building (including SAT preparation), and much more.",
+      "quote": "Brainfuse HelpNow offers personalized academic assistance in core subjects (math, reading, writing, science), a 24/7 Writing Lab, academic content and practice tests for skills-building (including SAT preparation), and much more.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Brainfuse JobNow",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Brainfuse JobNow is designed to support every step of the job search process, featuring live online coaches who assist in resume/cover letter preparation, and help patrons prepare for job interviews, as well as supplemental content including templates, career assessment exams, and more.",
+      "quote": "Brainfuse JobNow is designed to support every step of the job search process, featuring live online coaches who assist in resume/cover letter preparation, and help patrons prepare for job interviews, as well as supplemental content including templates, career assessment exams, and more.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business Source Elite",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "This business database provides full text for over 1,000 business publications.",
+      "quote": "This business database provides full text for over 1,000 business publications.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Offers product reviews and includes articles on health, public safety, and regulatory actions that affect consumers.",
+      "quote": "Offers product reviews and includes articles on health, public safety, and regulatory actions that affect consumers.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Curriculum Resource Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Curriculum Resource Center gives teachers instant access to thousands of easily reproduced handouts to supplement text and lesson plans used in middle school, high school, and junior college classrooms.",
+      "quote": "Curriculum Resource Center gives teachers instant access to thousands of easily reproduced handouts to supplement text and lesson plans used in middle school, high school, and junior college classrooms.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Driving Tests",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find free state-specific practice tests for driving exams.",
+      "quote": "Find free state-specific practice tests for driving exams.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ERIC",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Provides access to education literature and resources, with hundreds of thousands of full-text documents.",
+      "quote": "Provides access to education literature and resources, with hundreds of thousands of full-text documents.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Ferguson’s Career Guidance Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "A comprehensive resource for career exploration and planning that allows users to quickly find the valuable career information they need, whether it’s industry and professions articles, school planning resources, or skills and career advice.",
+      "quote": "A comprehensive resource for career exploration and planning that allows users to quickly find the valuable career information they need, whether it’s industry and professions articles, school planning resources, or skills and career advice.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "GreenFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Well-researched information on topics including global climate change, green building, pollution, sustainable agriculture, renewable energy, recycling, and more.",
+      "quote": "Well-researched information on topics including global climate change, green building, pollution, sustainable agriculture, renewable energy, recycling, and more.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Reference Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Includes comprehensive, in-depth coverage of body systems, current health issues, major diseases and conditions, treatments, and procedures, as well as health and nutrition information specific to men, women, children, teens, and seniors.",
+      "quote": "Includes comprehensive, in-depth coverage of body systems, current health issues, major diseases and conditions, treatments, and procedures, as well as health and nutrition information specific to men, women, children, teens, and seniors.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Source: Consumer Edition",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Provides access to full-text consumer health magazines and reference books.",
+      "quote": "Provides access to full-text consumer health magazines and reference books.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Source: Nursing/Academic Edition",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Provides researchers, allied health professionals, nurses and medical educators with access to full-text scholarly journals focusing on many medical disciplines.",
+      "quote": "Provides researchers, allied health professionals, nurses and medical educators with access to full-text scholarly journals focusing on many medical disciplines.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Heritage Quest",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Delivers a comprehensive treasury of American genealogical sources, including the U.S. Federal Census from 1790-1940, Revolutionary War Records, U.S. Freedman’s Bank Records, and City Directories.",
+      "quote": "Delivers a comprehensive treasury of American genealogical sources, including the U.S. Federal Census from 1790-1940, Revolutionary War Records, U.S. Freedman’s Bank Records, and City Directories.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Historical Newspapers: New Jersey Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access the archives of eight New Jersey newspapers and their previous iterations (48 total), including the Home News Tribune.",
+      "quote": "Access the archives of eight New Jersey newspapers and their previous iterations (48 total), including the Home News Tribune.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Image Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "A wide array of photos and maps, including contemporary and historical photos of people, places, and the natural kingdom.",
+      "quote": "A wide array of photos and maps, including contemporary and historical photos of people, places, and the natural kingdom.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Issues & Controversies",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Issues & Controversies helps students and researchers understand today’s crucial issues by exploring hundreds of hot topics in politics, government, business, society, education, and popular culture.",
+      "quote": "Issues & Controversies helps students and researchers understand today’s crucial issues by exploring hundreds of hot topics in politics, government, business, society, education, and popular culture.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Legal Information Reference Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Offers coverage of a wide-range of legal issues.",
+      "quote": "Offers coverage of a wide-range of legal issues.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Library, Information Science & Technology Abstracts",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Indexes more than 700 journals.",
+      "quote": "Indexes more than 700 journals.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LinkedIn Learning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "LinkedIn Learning, formerly Lynda.com, is an online educational site with thousands of courses and video tutorials that helps individuals grow business, technology, and creative skills.",
+      "quote": "LinkedIn Learning, formerly Lynda.com, is an online educational site with thousands of courses and video tutorials that helps individuals grow business, technology, and creative skills.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Literary Reference Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Provides users with a broad spectrum of information on thousands of authors and their works across literary disciplines and timeframes.",
+      "quote": "Provides users with a broad spectrum of information on thousands of authors and their works across literary disciplines and timeframes.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Local History Digital Archives",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The library’s Local History Digital Archives include searchable, printable editions of the newspapers Metuchen Recorder (1900-1986), Metuchen Review (1980-2003), and Metuchen Mirror (2017-2021); the Metuchen High School Yearbooks (1921-1989); and the book Metuchen and Her History (1870).",
+      "quote": "The library’s Local History Digital Archives include searchable, printable editions of the newspapers Metuchen Recorder (1900-1986), Metuchen Review (1980-2003), and Metuchen Mirror (2017-2021); the Metuchen High School Yearbooks (1921-1989); and the book Metuchen and Her History (1870).",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Learn languages in a fun and efficient way with real-life conversations, native-speaker audio and cultural context so you can speak like a local.",
+      "quote": "Learn languages in a fun and efficient way with real-life conversations, native-speaker audio and cultural context so you can speak like a local.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MasterFile Elite",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Covers virtually every subject area and offers the full text for over 1,050 general reference publications, 52 reference books, and an image collection of over 502,000 photos, maps, and flags.",
+      "quote": "Covers virtually every subject area and offers the full text for over 1,050 general reference publications, 52 reference books, and an image collection of over 502,000 photos, maps, and flags.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Middle Search Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Includes the full text of popular middle school magazines, biographies and historical essays.",
+      "quote": "Includes the full text of popular middle school magazines, biographies and historical essays.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Military & Government Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Covers current news pertaining to all branches of the military and government.",
+      "quote": "Covers current news pertaining to all branches of the military and government.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Modern World History",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Thousands of subject entries, biographies, images, videos and slideshows, maps and graphs, primary sources, and timelines combine to provide a detailed and comparative view of the people, places, events, and ideas that have defined modern world history.",
+      "quote": "Thousands of subject entries, biographies, images, videos and slideshows, maps and graphs, primary sources, and timelines combine to provide a detailed and comparative view of the people, places, events, and ideas that have defined modern world history.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newspaper Source Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "A full-text digital collection of the world’s major news content, including millions of articles from newspapers, newswires and news magazines.",
+      "quote": "A full-text digital collection of the world’s major news content, including millions of articles from newspapers, newswires and news magazines.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "NJ.com",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access NJ.com from anywhere — unlimited full access.",
+      "quote": "Access NJ.com from anywhere — unlimited full access.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList K-8 Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "NoveList K-8 Plus is the go-to resource for young readers (PreK through Teens) and caregivers looking for the next book they’ll love.",
+      "quote": "NoveList K-8 Plus is the go-to resource for young readers (PreK through Teens) and caregivers looking for the next book they’ll love.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Looking for your next great read?",
+      "quote": "Looking for your next great read?",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Peterson’s Test and Career Prep",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access full-length, timed practice exams and explore articles with tips on applying, paying, and preparing for college.",
+      "quote": "Access full-length, timed practice exams and explore articles with tips on applying, paying, and preparing for college.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Points of View Reference Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Provides students with a series of essays that present multiple sides of a current issue.",
+      "quote": "Provides students with a series of essays that present multiple sides of a current issue.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "PressReader",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Enjoy access to more than 7,000 national and international newspapers, including USA Today, The Philadelphia Inquirer, The Guardian, The Boston Globe, as well as many newspapers from around the world in many different languages.",
+      "quote": "Enjoy access to more than 7,000 national and international newspapers, including USA Today, The Philadelphia Inquirer, The Guardian, The Boston Globe, as well as many newspapers from around the world in many different languages.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Primary Search",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Includes the full text of popular children’s magazines, easy-to-read encyclopedic entries, and a vast image collection.",
+      "quote": "Includes the full text of popular children’s magazines, easy-to-read encyclopedic entries, and a vast image collection.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Reference Solutions",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The leading source for business and residential data in the United States.",
+      "quote": "The leading source for business and residential data in the United States.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Referencia Latina",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Esta base de datos en español ofrece contenido de libros de referencia, revistas de interés general e informes de salud.",
+      "quote": "Esta base de datos en español ofrece contenido de libros de referencia, revistas de interés general e informes de salud.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Regional Business News",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Provides full-text coverage of regional business publications, including business journals, newspapers, and newswires.",
+      "quote": "Provides full-text coverage of regional business publications, including business journals, newspapers, and newswires.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Science Online",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Science Online offers expansive reference coverage of the full range of scientific disciplines through extensive essays, videos, diagrams, definitions, interactives, and experiments.",
+      "quote": "Science Online offers expansive reference coverage of the full range of scientific disciplines through extensive essays, videos, diagrams, definitions, interactives, and experiments.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Small Business Reference Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "A comprehensive resource for small business owners, offering support in the areas of planning, financing and managing a business, as well as exit strategies.",
+      "quote": "A comprehensive resource for small business owners, offering support in the areas of planning, financing and managing a business, as well as exit strategies.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Teacher Reference Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Provides indexing and abstracts of more than 200 peer-reviewed journals focusing on education.",
+      "quote": "Provides indexing and abstracts of more than 200 peer-reviewed journals focusing on education.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access The New York Times from anywhere.",
+      "quote": "Access The New York Times from anywhere.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Wall Street Journal",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access The Wall Street Journal from anywhere.",
+      "quote": "Access The Wall Street Journal from anywhere.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Today’s Science",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Today’s Science bridges the gap between the science taught in class and real-world discoveries by leading scientists—giving comprehensive and in-depth explanations of some of the most important advances in biology, chemistry, environmental science, space, physics, and technology.",
+      "quote": "Today’s Science bridges the gap between the science taught in class and real-world discoveries by leading scientists—giving comprehensive and in-depth explanations of some of the most important advances in biology, chemistry, environmental science, space, physics, and technology.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "World Almanac for Kids",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "The World Almanac® for Kids is the ideal one-stop reference resource for intermediate-level students.",
+      "quote": "The World Almanac® for Kids is the ideal one-stop reference resource for intermediate-level students.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "World Geography & Culture",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "World Geography and Culture is the definitive resource for the study of countries, cultures, and geography concepts and skills.",
+      "quote": "World Geography and Culture is the definitive resource for the study of countries, cultures, and geography concepts and skills.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Digital Learn",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Provided by the Public Library Association, this online hub for digital literacy support offers short, video-based courses that can help you tackle technology at your own pace and gain skills and confidence.",
+      "quote": "Provided by the Public Library Association, this online hub for digital literacy support offers short, video-based courses that can help you tackle technology at your own pace and gain skills and confidence.",
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "If so, Digital Learn could be for you.",
+          "url": "https://www.metuchenlibrary.org/learning-research/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Digital Learn is free and accessible from anywhere and does not require a library card.",
+          "url": "https://www.metuchenlibrary.org/learning-research/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.metuchenlibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.metuchenlibrary.org/library-cards/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-02.txt.gz"
+    },
+    {
+      "url": "https://www.metuchenlibrary.org/library-services/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-03.txt.gz"
+    },
+    {
+      "url": "https://www.metuchenlibrary.org/learning-research/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-04.txt.gz"
+    },
+    {
+      "url": "https://www.metuchenlibrary.org/about-us/library-policies-guidelines/",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    }
+  ]
+}

@@ -86,6 +86,47 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Colorado Libraries Collaborate membership
+
+Reviewed 24 flagged systems against the Colorado Virtual Library’s public
+library list. Re-read the list, program page and FAQ once each, with the
+site’s ten-second delay. Confirmed 16 complete name-and-town rows and
+checked the 112 associated citations for 32 perks and 16 reciprocal card
+answers. The directory heading establishes Colorado. Only the public
+library section and the exact program pages qualify. Preserve all local
+reviews and robots exclusions.
+
+Fourteen systems now have every source attributed. Julesburg uses its
+January 2 municipal page from the worker cache. Hugo and Wetmore have
+confirmed membership but their local pages remain unresolved. Their
+proofs use January 1 snapshots so their original records stay frozen.
+Leave CO0012, CO0015, CO0056, CO0107, CO0109, CO0112, CO0141 and CO0144
+open because a name or town is missing or differs. No confirmed wrong
+assignments, no perks removed and no perks re-cited. No additional local
+reads credited from membership.
+
+## 2027-01-02 · Massachusetts network and ParksPass attribution
+
+Reviewed five systems with 51 perks. CW MARS explicitly lists Cushman and
+Hamilton Memorial with their towns, and Easthampton and Huntington by unique
+full name. The Massachusetts Department of Conservation and Recreation
+also names Huntington in its ParksPass table. Keep all four local reviews
+open. No blocked library sites were requested. Eight generic OverDrive
+quotes in those four records still require the separate evidence review.
+
+Hadley’s homepage shows 50 Middle Street, Hadley, MA 01035. CW MARS names
+Goodwin Memorial Library in Hadley. We have no proof connecting that name to
+the current library. Remove the magazine claim supported only by generic
+vendor text and headings. Preserve partner borrowing using the state
+board’s explicit statewide Libby terms and the library’s own Libby FAQ.
+Drop the unsupported count of seven partner networks. Require the state
+record, exact state quote, benefit type and a local service citation.
+
+Zero confirmed wrong-library assignments, one perk removed, one re-cited.
+All five identity files now cover every retained URL. The earlier Hadley
+location withdrawal remains logged. The other four libraries still need
+local review even though the shared program sources now match.
+
 ## 2027-01-02 · Replace six withdrawn locations with library contact details
 
 Reviewed the 12 unresolved systems with prior location withdrawals. Re-read
@@ -2704,6 +2745,35 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-02 · Worker 5 · Batch 28
+- MA0311 applied the more specific Library of Things rules to the examples on the borrowing page. Omitted directory fragments that lack an offer sentence and retained the recipe search sentence only.
+- MA0312 technology and printing pages disagree on printing, copying and scanning rates. Retained both sources and left prices unknown. The card policy specifies documented student and taxpayer waivers for out-of-state cards.
+- MA0314 two service links redirected to identical online-services text with different fragments. Counted each perk once. Community Cutlery is offered through the Wellfleet Recycling Committee.
+- MA0297 and MA0305 are pending same-host identity evidence. No further visits after eight library pages each.
+- MA0313 used the Library of Things availability sentence and the individual entries from the categorized list. Avoided repeating items from the alphabetical index and combined duplicate listings. Location confirmed on the branches page.
+- MA0318 omitted 3D printing because the page says requests are suspended. Kept sewing machine use in the library separate from take-home loans.
+- MA0319 excluded redemption credentials and retained the Salem Witch Museum pass exclusions. Used the library’s own policy for e-reader requirements and photocopy prices.
+- MA0321 and MA0323 held after eight pages because none contained the full roster name and location together.
+- MA0317 retained separate loan rules for hotspots, telescopes and the general collection. Pass details were in a file, so only HTML eligibility and reservation terms were used.
+- MA0320 uses the common borrowing sentence and the corresponding inventory entry for each Library of Things item. Kept eCard exclusions separate from in-person eligibility. Omitted Boston’s separate eCard offer.
+- MA0324’s reproduction policy gives the library’s own required credit line. Used its precise name and municipality. Applied the stricter over-18 requirement specifically to hotspot loans.
+- MA0325 lists an old hotspot renewal date on the Things page. Used the explicit FAQ loan terms. Omitted services offered through a separate Boston card.
+- MA0326’s public Visit section confirms Westford despite a street change from the survey. Omitted conflicting MVLC membership totals.
+- MA0330 and MA0331 remain pending. A cross-host CMS robots redirect and a denied robots request did not establish permission or downtime.
+- MA0329 omitted the discontinued Freegal service and conflicting AskART and Asian Life labels. The home delivery page confirms card requirements for that service only.
+- MA0333 held after the town’s robots file redirected to a separate hosting domain. No page was read on the town host.
+- MA0332 used the official town library department at the redirected path over HTTPS. The borrowing page contains eCard eligibility and conversion terms. Omitted PDF policies.
+- MA0334 states that BPL patrons receive Kanopy tickets. Did not attribute these to Whitman. The Massachusetts Parks Pass is restricted to adult Whitman cardholders.
+- MA0335’s museum pass loan row gives a limit without a sentence offering the pass. Omitted it. Used the library’s direct descriptions of research and tutoring services.
+- MA0336 uses Meekins Library. Its 2 Williams Street, Williamsburg, MA 01096 matches the original survey’s 2 WILLIAMS ST. and ZIP. Preserved the intervening P.O. Box 772 in the address excerpt.
+- MA0337 did not specify a billing period for out-of-state cards. Kept it unknown. Excluded the expired 2026 maze pass and distinguished the two loan periods.
+- MA0338 listed Things without a borrowing sentence. Omitted those items. Used pass rules with each named venue and omitted unconfirmed pass formats.
+- MA0339 applied the specific age and holds rules on the technology page alongside the Things page residency rule. Omitted the separate Boston eCard program.
+- MA0341 used the town’s library page and its pass list. Left admission amounts unknown and omitted the PDF. Statewide programs available independent of a card were not attributed to Windsor.
+- MA0340 used the specific late fee for returnable passes despite general fine-free wording. Applied the Kids Library of Things renewal rules only to that collection.
+- MA0342 states the JFK discount requires only a Massachusetts library card. Omitted the separate museum loan table because the merged columns were ambiguous.
+- MA0343 applied the resident-only rule from the Things page together with the two-week hotspot terms on the technology page. Database names alone did not establish individual access conditions.
+
 ## 2027-01-02 · Worker 5 · Batch 27
 
 - MA0275 excluded a paused hotspot program, an expired Samuel Slater Experience pass and equipment supported only by a list. The JFK discount requires a Massachusetts library card, with no separate pass.
@@ -5047,6 +5117,19 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, final initial review and Camp Point recheck
+
+- IL0511, IL0512 and IL0519 lack a full local match in the eight available pages. The [Stockton contact page](https://stocktonlibrary.org/contact) gives “140 W. Benton St.” while the survey gives “140 WEST BENTON AVENUE”. Kept IL0513 unresolved despite the name and city match.
+- IL0072. Rechecked the [Camp Point homepage](https://www.camppointpubliclibrary.com/) under the updated address rules. The public name omits District. The survey street and ZIP match with “P.O. BOX 377” between the street and city. Preserved the exact text and original survey address.
+- Rechecked the unresolved inventory against cached text. Retained the exclusions for unrelated addresses, library foundation names, and partner pages that do not independently establish the local library or its participation.
+
+## Worker 2, 2027-01-02, source review IL0422–IL0509
+
+- Verified Peru, Henry C. Adams, Rolling Meadows, Seneca, Sesser, Shawneetown, Shelbyville and Allin Township. Sesser’s municipal page identifies its own public library. Shelbyville’s homepage gives the full name and city with uppercase IL. Its About page confirms the full street and ZIP.
+- Matched the [Ridge Farm Library](https://ridgefarmlibrary.org/), [Rock Falls Public Library](https://rockfallslibrary.com/) and [Spoon River Library](https://www.cubaspoonriverlibrary.org/about-us) names to the survey streets and ZIPs. The Ridge Farm page also gives the Elwood District Carnegie name.
+- IL0447 and IL0483. After both retry intervals expired, reread only the homepages. Neither Red Bud homepage established city and state. IL0444’s contact page is a placeholder. IL0464 retains its prior review. IL0475’s linked www host redirected its robots file, so no page was read on that host.
+- IL0509. Excluded the village hall address from the library’s notary referral. IL0422, IL0437, IL0441, IL0452, IL0456, IL0471, IL0473, IL0480 and IL0481 lack a complete supported name and location match.
+
 ## Worker 2, 2027-01-02, source review IL0347–IL0421
 
 - Verified Kitchell Memorial Library and Pecatonica. The [Nippersink homepage](https://nippersinklibrary.org/) and [North Suburban homepage](https://www.northsuburbanlibrary.org/) match the survey streets and ZIPs under shorter names. Used the Loves Park branch for North Suburban.
@@ -5415,3 +5498,11 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 
 - Compared the original survey and saved public pages after PR #310. CO0050 uses Hwy for Highway, CO0078 uses 1st for First and NJ0025 uses DR for Drive. The house numbers, street types, directions and ZIP codes agree.
 - CO0087 prints the complete street before a PO box. Kept both in the snapshot and the full survey street in the registry. CO9025 prints 200 Hwy 72 N for 200 HIGHWAY 72 NORTH. Preserved the north direction.
+
+### Shard 3 · New Jersey · 2027-01-02
+
+- NJ0164 displays the surveyed address at 31 Old Turnpike Road and announces a move to 18 Miller Avenue. Preserved both statements and cited the limited services at the temporary location. NJ0166 prints its full survey name and address on its Hoopla page.
+- NJ0165, NJ0167 and NJ0186 exclude a research agent at the root. NJ0173 failed TLS certificate validation twice before any content request. NJ0174 returned HTTP 403 for robots.txt and remains pending.
+- NJ0169 says the American Museum of Natural History pass ended December 31, 2026. Excluded it. NJ0171 lists resources without a sentence establishing access. NJ0177 gives conflicting one-year and three-year nonresident terms, so the record covers only the agreed eligibility. NJ0178 puts 3D printing on hold and closes meeting rooms to outside reservations beginning January 2027.
+- NJ0181 uses Monroe Twp. in place of Monroe Township. NJ0187 uses 9 Van Doren Street in its directions, while the survey gives 9 Van Doren Drive. Kept both pending without altering the public wording.
+- NJ0185 names Princeton cardholders on its interlibrary loan page. Used the separate Perth Amboy card page for book requests and omitted the conflicting eligibility and loan terms.
