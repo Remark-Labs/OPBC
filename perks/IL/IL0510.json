@@ -1,0 +1,376 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free two-year cards for city residents able to write their names, with proof of residence.",
+      "url": "https://www.sterlingpubliclibrary.org/using-the-library/",
+      "date_read": "2027-01-02",
+      "quote": "Individuals who live within the Sterling City limits pay for library service through real estate taxes. Resident cards are free and can be issued to any family member living in the household as long as the person can write his/her name. Proof of residency (driver’s license, utility bill, tax bill, etc.) is required. Resident cards are valid for 2 years."
+    },
+    "non_residents": {
+      "details": "Free annual card for city property owners with a paid tax receipt showing library taxes. Unit 5 residents outside city limits may buy annual household privileges or a lower-priced digital card.",
+      "url": "https://www.sterlingpubliclibrary.org/using-the-library/",
+      "date_read": "2027-01-02",
+      "quote": "Individuals who live outside the Sterling City limits, yet own property within the city limits may receive a free library card provided he/she supplies the library with a copy of a current, paid tax receipt showing library taxes. This type of card is valid for 1 year. Non-residents Individuals who live outside the city limits and inside Sterling Unit 5 school district may purchase a library card for a fee. Once paid, each individual within the non-resident’s household is entitled to a library card. Non-resident cards are valid for 1 year. Resident and non-resident cards may be used at the Dixon Public Library and the Rock Falls Public Library. If you would like to pay for your non-resident card online, click the link below. Please contact the library first for the amount due. Click here for library card payment. Non-resident Digital Cards Individuals who live outside the city limits and inside Sterling Unit 5 school district may purchase a card for a lower fee that may only be used with our digital resources."
+    },
+    "non_resident_fee": "unknown",
+    "statewide": {
+      "details": "Register a valid Illinois public library card for circulation privileges.",
+      "url": "https://www.sterlingpubliclibrary.org/using-the-library/",
+      "date_read": "2027-01-02",
+      "quote": "Individuals with a valid library card from any of the public libraries in Illinois can register their card with the Sterling Public Library for circulation privileges."
+    },
+    "reciprocal": {
+      "details": "Resident and non-resident cards accepted at Dixon and Rock Falls.",
+      "url": "https://www.sterlingpubliclibrary.org/using-the-library/",
+      "date_read": "2027-01-02",
+      "quote": "Individuals who live outside the city limits and inside Sterling Unit 5 school district may purchase a library card for a fee. Once paid, each individual within the non-resident’s household is entitled to a library card. Non-resident cards are valid for 1 year. Resident and non-resident cards may be used at the Dixon Public Library and the Rock Falls Public Library."
+    },
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Standard loans",
+      "details": "Two weeks for books, magazines, DVDs, audiobooks and CDs",
+      "limits": "Interlibrary due dates vary by lender",
+      "restrictions": "unknown",
+      "url": "https://www.sterlingpubliclibrary.org/using-the-library/",
+      "date_read": "2027-01-02",
+      "quote": "Books, magazines, DVDs, audiobooks and CDs can be checked out for 2 weeks. Materials borrowed through interlibrary loan are due in accordance with the lending library’s stated due date."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free regular collection",
+      "details": "No regular overdue fines",
+      "limits": "Lost or damaged items cost replacement plus $1.50. Lost fees still apply after 28 days if a replacement was purchased.",
+      "restrictions": "unknown",
+      "url": "https://www.sterlingpubliclibrary.org/using-the-library/",
+      "date_read": "2027-01-02",
+      "quote": "The Sterling Public Library does not charge overdue fines on items in our regular collections. If an item is lost or damaged, we will charge the cost of the item plus $1.50 processing fee. If an item is more than 28 days overdue AND we have purchased a replacement item, we will still charge the lost item fee regardless if it is returned."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Internet card",
+      "details": "Free computer access card for people outside city limits",
+      "limits": "60 minutes daily",
+      "restrictions": "unknown",
+      "url": "https://www.sterlingpubliclibrary.org/using-the-library/",
+      "date_read": "2027-01-02",
+      "quote": "Individuals who live outside the Sterling City limits may obtain a free internet card. Internet cardholders can use the Sterling Public Library’s public internet computers for a maximum 60 minutes per day."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Hoopla",
+      "details": "Always available ebooks and audiobooks",
+      "limits": "Four titles per month",
+      "restrictions": "unknown",
+      "url": "https://www.sterlingpubliclibrary.org/digital-services/",
+      "date_read": "2027-01-02",
+      "quote": "Hoopla Always-available ebooks and audiobooks on your tablet, phone or PC. Each patron may check out 4 titles per month."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Ebooks and audiobooks with holds",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sterlingpubliclibrary.org/digital-services/",
+      "date_read": "2027-01-02",
+      "quote": "Libby Ebooks and audiobooks on your tablet, phone, PC or Kindle. Patrons can check out books and put books on hold like regular library materials."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "The Palace Project",
+      "details": "Ebooks and audiobooks with holds",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sterlingpubliclibrary.org/digital-services/",
+      "date_read": "2027-01-02",
+      "quote": "The Palace Project Ebooks and audiobooks on your tablet, phone, PC or Kindle. Patrons can check out books and put books on hold like regular library materials."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Find More Illinois",
+      "details": "Order books outside the consortium with a library card",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sterlingpubliclibrary.org/digital-services/",
+      "date_read": "2027-01-02",
+      "quote": "FindMore Illinois Use your card to search for and order books that are not in our consortium. We’ll contact you when it comes in."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "details": "Book recommendations",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sterlingpubliclibrary.org/digital-services/",
+      "date_read": "2027-01-02",
+      "quote": "NoveList Plus Are you looking for a good book to read? This website is a great tool for finding book recommendations."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "America’s News",
+      "details": "Local and national newspapers and news transcripts",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sterlingpubliclibrary.org/digital-services/",
+      "date_read": "2027-01-02",
+      "quote": "America’s News Access to Local and National newspapers (including Chicago Sun Times, Rockford Register Star and The Daily Gazette), news transcripts, and other news sources."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Chicago Tribune",
+      "details": "Online edition with a Sterling card",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sterlingpubliclibrary.org/digital-services/",
+      "date_read": "2027-01-02",
+      "quote": "Chicago Tribune Access to the online edition of the Chicago Tribune with your SPL card."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "details": "Over 70 languages and modules for young children",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sterlingpubliclibrary.org/digital-services/",
+      "date_read": "2027-01-02",
+      "quote": "Mango Languages Personal language-learning with over 70 world languages available. Mango also has modules for very young children in several languages."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Illinois Reliable Information Sources",
+      "details": "Free journals, magazines, ebooks and databases for Illinois residents",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sterlingpubliclibrary.org/digital-services/",
+      "date_read": "2027-01-02",
+      "quote": "IRIS: Illinois Reliable Information Sources Find thousands of journals, magazines, e-books, and online databases on various topics– all free to Illinois residents."
+    },
+    {
+      "type": "accessible_reading_and_technology",
+      "name": "Talking Book and Braille Service",
+      "details": "Audio and braille delivery by mail or download for Illinois residents unable to read standard print due to visual or physical disability",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sterlingpubliclibrary.org/digital-services/",
+      "date_read": "2027-01-02",
+      "quote": "Illinois State Library Talking Book and Braille Service The Talking Book and Braille Service (TBBS) provides audio and braille library service via mail or digital download to any Illinois resident who is unable to read standard print material due to a permanent or temporary visual or physical disability. Follow the link below for more information and to access the application."
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Curbside pickup",
+      "details": "Call from the parking lot for delivery to the car",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sterlingpubliclibrary.org/using-the-library/library-services/",
+      "date_read": "2027-01-02",
+      "quote": "If you would like, we can bring your materials to your car so you don’t have to walk in the building. This service is available Monday-Tuesday: 9am-7pm, Wednesday- Friday: 9am-4pm, and Saturday: 9am-noon. Simply call us from your car in the parking lot."
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "SPL Smart Lockers",
+      "details": "Outdoor pickup after hours",
+      "limits": "Collect within three days",
+      "restrictions": "Sterling cardholders only",
+      "url": "https://www.sterlingpubliclibrary.org/using-the-library/library-services/",
+      "date_read": "2027-01-02",
+      "quote": "If you can’t make it to the library when we are open, we can put your material in our outdoor pickup locker located on the Northeast corner of the building (near the large book drop). When you put material on hold, you can select “SPL Smart Lockers” as the pickup location, or just call us to let us know you want your material placed there. You will get a text and an email with the code to retrieve your materials. Be sure to pick them up within 3 days. This service is available to Sterling Public Library cardholders only."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Free wireless access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sterlingpubliclibrary.org/using-the-library/library-services/",
+      "date_read": "2027-01-02",
+      "quote": "The Sterling Public Library is a mobile hotspot with free Wi-Fi. Cardholders may also use our on-site internet computers for a maximum of 60 minutes per day."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Internet access for cardholders",
+      "limits": "60 minutes daily",
+      "restrictions": "unknown",
+      "url": "https://www.sterlingpubliclibrary.org/using-the-library/library-services/",
+      "date_read": "2027-01-02",
+      "quote": "The Sterling Public Library is a mobile hotspot with free Wi-Fi. Cardholders may also use our on-site internet computers for a maximum of 60 minutes per day."
+    },
+    {
+      "type": "document_services",
+      "name": "Copies and printing",
+      "details": "On-site and mobile printing, $0.20 per black and white page or $0.25 per color page",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sterlingpubliclibrary.org/using-the-library/library-services/",
+      "date_read": "2027-01-02",
+      "quote": "All copies and printouts are 20 cents per page for black & white and 25 cents per page for color. Copies can be made at the Adult Circulation Desk. Individuals may send printing requests from our on-site internet computers or from personal computer devices or smart phones using our Mobile Printing application."
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Self-service PDF scanning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.sterlingpubliclibrary.org/using-the-library/library-services/",
+      "date_read": "2027-01-02",
+      "quote": "The Sterling Public Library has a self-service scanner to scan documents into a pdf file."
+    },
+    {
+      "type": "document_services",
+      "name": "Lamination",
+      "details": "$0.20 for most items",
+      "limits": "Higher prices possible for large items",
+      "restrictions": "unknown",
+      "url": "https://www.sterlingpubliclibrary.org/using-the-library/library-services/",
+      "date_read": "2027-01-02",
+      "quote": "The Sterling Public Library offers lamination services at 20 cents/item for most items. If the items are especially large, they may cost more. The turnover time will depend on the time of day and staff availability."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Chromebooks",
+      "details": "Schedule extended use for tests, classes, job applications, interviews, tax returns or online meetings",
+      "limits": "unknown",
+      "restrictions": "In-library use for special purposes requiring over an hour",
+      "url": "https://www.sterlingpubliclibrary.org/using-the-library/library-services/",
+      "date_read": "2027-01-02",
+      "quote": "The Sterling Public Library has Chromebooks available for in house use. They are not for general internet use, but for special circumstances. These machines are for people who need more than one hour for: Taking an online test Online interviews Filling out job applications Taking an online class Filling out tax returns Online meetings Call the library to schedule the use of one."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Request materials from other libraries",
+      "limits": "Allow two to four weeks. New books may be unavailable.",
+      "restrictions": "Valid Sterling resident or non-resident card",
+      "url": "https://www.sterlingpubliclibrary.org/using-the-library/library-services/",
+      "date_read": "2027-01-02",
+      "quote": "If the Sterling Public Library does not have a particular item, an interlibrary loan request form can be completed in an attempt to obtain the item from another location.",
+      "additional_sources": [
+        {
+          "quote": "You must have a valid resident or non-resident Sterling Public Library card. If your home library is not Sterling Public Library, you must place the request at your home library. Requests for new books (six months old or newer) may not be able to be filled. Please allow 2 – 4 weeks for your request to be arrive. You will receive a call or email when your item is at the library. You will also be notified if the request cannot be filled.",
+          "url": "https://www.sterlingpubliclibrary.org/using-the-library/interlibrary-loan/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Notary services",
+      "details": "$1 by appointment",
+      "limits": "unknown",
+      "restrictions": "Photo ID required. Sign in front of the notary.",
+      "url": "https://www.sterlingpubliclibrary.org/using-the-library/library-services/",
+      "date_read": "2027-01-02",
+      "quote": "The Sterling Public Library has two Notary Publics on staff to notarize documents for $1. Make sure not to sign your documents until in the presence of the Notary Public. Please bring a valid form of picture ID. Please call to make an appointment."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Putnam Museum",
+      "details": "General admission in Davenport",
+      "limits": "Three days for up to five people",
+      "restrictions": "Adult Sterling card and refundable $20 deposit",
+      "url": "https://www.sterlingpubliclibrary.org/using-the-library/cultural-venue-discounts/",
+      "date_read": "2027-01-02",
+      "quote": "The Sterling Public Library has Putnam Museum passes available for checkout to Adult Sterling Library cards. They can be checked out for three days and will cover the general admission to the Putnam Museum in Davenport for up to five people. You must leave a refundable $20 deposit when checking out the pass."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Explore More Illinois",
+      "details": "Free and discounted cultural and recreational tickets online",
+      "limits": "unknown",
+      "restrictions": "Adult resident and non-resident cardholders",
+      "url": "https://www.sterlingpubliclibrary.org/using-the-library/cultural-venue-discounts/",
+      "date_read": "2027-01-02",
+      "quote": "Explore More Illinois is a free service that provides instant online access to free and discounted tickets to museums, science centers, sporting events, zoos, park districts, theatres, and other fun and local cultural venues. This service is available to adult resident and non-resident cardholders. Click here to see what is available."
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "3D printing",
+      "details": "PLA printing at $0.10 per meter, $1 minimum",
+      "limits": "Normally under seven inches in each dimension",
+      "restrictions": "Open to anyone, payment in advance",
+      "url": "https://www.sterlingpubliclibrary.org/using-the-library/3d-printing/",
+      "date_read": "2027-01-02",
+      "quote": "3D printing services are available to anyone. Persons wanting to print an item must email the library with the request to [email protected]. Or you may submit a form by clicking here.",
+      "additional_sources": [
+        {
+          "quote": "Prints will be made using PLA filament. PLA is good for decorative items that won’t be outside or under stress. We have PETG filament available for parts that will be under stress or outside. Please note that if you want us to use PETG. (We only have PETG in black)",
+          "url": "https://www.sterlingpubliclibrary.org/using-the-library/3d-printing/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Final prints should be less than 7” x 7” x 7”. Larger prints may be possible under special circumstances.",
+          "url": "https://www.sterlingpubliclibrary.org/using-the-library/3d-printing/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "The cost will be ten cents per meter of filament used with a $1 minimum charge. The fee must be paid before the print is made. Most prints will be less than $5.",
+          "url": "https://www.sterlingpubliclibrary.org/using-the-library/3d-printing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "GoGo Gadget Library",
+      "details": "Borrow STEAM kits at the Children’s Desk",
+      "limits": "One kit for one week. $5 daily overdue fine capped at replacement cost.",
+      "restrictions": "Adult Sterling card in good standing, signed agreement and return to Children’s Desk",
+      "url": "https://www.sterlingpubliclibrary.org/using-the-library/gogo-gadget/",
+      "date_read": "2027-01-02",
+      "quote": "Sterling Public Library’s GoGo Gadget Library consists of STEAM educational kits and other items available for loaning to our patrons.",
+      "additional_sources": [
+        {
+          "quote": "Objects lent by the Sterling Public Library through GoGo Gadgets must be checked out from and returned to the Children’s Desk of the Sterling Public Library. A valid adult resident or adult non-resident Sterling Public Library card, in good standing, is required to borrow a Gadget. Adult patrons may only have one kit checked out at a time. Borrowers must sign a copy of the Go-Go Gadgets Lending Agreement. Loan Periods and Fines A Gadget may be borrowed for 1 week. The overdue fine is $5 per day up to the total replacement cost of the item.",
+          "url": "https://www.sterlingpubliclibrary.org/using-the-library/gogo-gadget/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.sterlingpubliclibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.sterlingpubliclibrary.org/using-the-library/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-02.txt.gz"
+    },
+    {
+      "url": "https://www.sterlingpubliclibrary.org/digital-services/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-03.txt.gz"
+    },
+    {
+      "url": "https://www.sterlingpubliclibrary.org/using-the-library/library-services/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-04.txt.gz"
+    },
+    {
+      "url": "https://www.sterlingpubliclibrary.org/using-the-library/interlibrary-loan/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-05.txt.gz"
+    },
+    {
+      "url": "https://www.sterlingpubliclibrary.org/using-the-library/cultural-venue-discounts/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-06.txt.gz"
+    },
+    {
+      "url": "https://www.sterlingpubliclibrary.org/using-the-library/3d-printing/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-07.txt.gz"
+    },
+    {
+      "url": "https://www.sterlingpubliclibrary.org/using-the-library/gogo-gadget/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-08.txt.gz"
+    }
+  ]
+}
