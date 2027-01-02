@@ -3,5 +3,11 @@
   "url": "https://www.cocolib.org/robots.txt",
   "date_read": "2027-01-01",
   "details": "The Arkansas State Library directory identifies the Columbia County Library in Magnolia. Worker 5 logged two same-day TLS handshake failures before any HTTP response. Neither is a later retry.",
-  "retries": []
+  "retries": [
+    {
+      "url": "https://www.cocolib.org/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "00:56:35 UTC. TLS internal error alert while checking robots.txt. No content requested."
+    }
+  ]
 }

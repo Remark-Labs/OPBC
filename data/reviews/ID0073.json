@@ -3,5 +3,11 @@
   "url": "https://www.oakley.lili.org/robots.txt",
   "date_read": "2027-01-01",
   "details": "Worker 5 recorded two attempts to read robots.txt on January 1 UTC. The directory hostname failed DNS resolution both times. Neither attempt counts as a later retry.",
-  "retries": []
+  "retries": [
+    {
+      "url": "https://www.oakley.lili.org/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "00:59:54 UTC. DNS lookup failed while checking robots.txt. No content requested."
+    }
+  ]
 }

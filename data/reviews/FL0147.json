@@ -3,5 +3,11 @@
   "url": "https://3riverslibrary.com/robots.txt",
   "date_read": "2027-01-01",
   "details": "Florida Department of State lists Three Rivers Regional Library System at 3riverslibrary.com. Shard 2 recorded two failures to establish a connection for robots. No library content requested. Two later UTC retry days required.",
-  "retries": []
+  "retries": [
+    {
+      "url": "https://3riverslibrary.com/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "00:59:30 UTC. Connection refused while checking robots.txt. No content requested."
+    }
+  ]
 }

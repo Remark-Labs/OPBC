@@ -2,7 +2,13 @@
   "status": "done",
   "url": "https://www.indiantrailslibrary.org/robots.txt",
   "date_read": "2027-01-01",
-  "retries": [],
+  "retries": [
+    {
+      "url": "https://www.indiantrailslibrary.org/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "01:02:26 UTC. Connection timed out while checking robots.txt. No content requested."
+    }
+  ],
   "details": "Two connection timeouts checking robots on January 1. No local content requested. Two later UTC retry days required. Museum Adventure Pass lists Indian Trails Public Library District. Partner evidence only. Keep the local review open. North Suburban Digital Consortium lists Indian Trails Public Library District.",
   "local_status": "site_unreachable"
 }

@@ -3,5 +3,11 @@
   "url": "https://seviercountylibrary.com/robots.txt",
   "date_read": "2027-01-01",
   "details": "State and county listings identify seviercountylibrary.com. Worker 5 reported a connection reset and a TLS certificate failure before any HTTP response on the initial day. Start each retry at the robots endpoint with certificate verification enabled.",
-  "retries": []
+  "retries": [
+    {
+      "url": "https://seviercountylibrary.com/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "00:56:47 UTC. Connection reset by peer while checking robots.txt. No content requested."
+    }
+  ]
 }

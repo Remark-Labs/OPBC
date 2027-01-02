@@ -3,5 +3,11 @@
   "url": "https://cityoftrumannar.gov/robots.txt",
   "date_read": "2027-01-01",
   "details": "Worker 5 traced Trumann Public Library to the municipal site and observed two TLS certificate validation failures at the robots endpoint on the same day. No certificate check was bypassed.",
-  "retries": []
+  "retries": [
+    {
+      "url": "https://cityoftrumannar.gov/robots.txt",
+      "date_read": "2027-01-02",
+      "details": "00:56:41 UTC. TLS issuer verification failed while checking robots.txt. No content requested."
+    }
+  ]
 }

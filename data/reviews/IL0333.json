@@ -2,7 +2,13 @@
   "status": "done",
   "url": "https://melvinpubliclibrary.com/",
   "date_read": "2027-01-01",
-  "retries": [],
+  "retries": [
+    {
+      "url": "https://melvinpubliclibrary.com/",
+      "date_read": "2027-01-02",
+      "details": "01:03:33 UTC. HTTP 404 at the listed page after a robots check (HTTP 404)."
+    }
+  ],
   "details": "Illinois L2 identifies the Melvin Public Library domain. Shard 2 found 404 responses at both the listed host and the www homepage after separate robots checks. Digital Library of Illinois lists Melvin Public Library. The SHARE directory matches the library name and city. Partner evidence only. Keep the local review open.",
   "local_status": "site_unreachable"
 }
