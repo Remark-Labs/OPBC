@@ -74,9 +74,9 @@ def build(archive):
     (ROOT / "data/montana-survey.json").write_text(
         json.dumps(montana, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    phones = {k: r["PHONE"] for k, r in sorted(by_id.items()) if r["STABR"] == "IL"}
-    (ROOT / "data/illinois-phones.json").write_text(
-        json.dumps(phones, indent=2) + "\n", encoding="utf-8")
+    for state, filename in (("IL", "illinois-phones.json"), ("MI", "michigan-phones.json")):
+        phones = {k: r["PHONE"] for k, r in sorted(by_id.items()) if r["STABR"] == state}
+        (ROOT / "data" / filename).write_text(json.dumps(phones, indent=2) + "\n", encoding="utf-8")
 
     counts = Counter(lib["state"] for lib in libraries)
     groups = [[] for _ in range(6)]

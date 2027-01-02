@@ -1,8 +1,27 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.taschools.org/",
-    "https://upnorth.overdrive.com/support/card"
+  "proofs": [
+    {
+      "url": "https://publiclibraries.com/state/michigan/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-mi-office-2027-01-01.txt.gz",
+      "role": "directory",
+      "sources": [
+        "https://publiclibraries.com/state/michigan/"
+      ],
+      "name": "Tahquamenon Area Public Library",
+      "location": "Newberry"
+    },
+    {
+      "url": "https://upnorth.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://upnorth.overdrive.com/support/card"
+      ],
+      "linked_to": "https://publiclibraries.com/state/michigan/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

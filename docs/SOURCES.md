@@ -30,6 +30,13 @@ address, town, ZIP and county. The build regenerates the extract and
 validation checks its digest and IDs. Do not treat a phone as a website
 or as proof of access to any service.
 
+The [Michigan phone extract](../data/michigan-phones.json) contains
+the same FY2024 `PHONE` field for all 396 Michigan systems. The build
+and validation apply the same ID and digest checks as for Illinois.
+Use the [Michigan directory](https://publiclibraries.com/state/michigan/)
+for corroboration only. Preserve a single complete administrative office
+row and match a separate named participant on the service provider’s site.
+
 The [Montana extract](../data/montana-survey.json) keeps the same file’s
 state-assigned `LIBID` and `PHONE` for all 84 Montana systems. The builder
 regenerates it and validation checks its digest and IDs. Use the state ID

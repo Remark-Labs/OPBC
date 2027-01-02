@@ -260,6 +260,15 @@ def partner_registry(root):
             member = partners.get(rule["membership_url"], {})
             require(rule["role"] == "state_library" and member.get("state") == rule["state"]
                     and member.get("match") in {"name", "name_city", "state_members"}, "missing named membership list")
+    # Reuse the state record's dated program statements as the reference
+    # for the exact partner lists. They cannot establish local membership.
+    michigan = load(root / "perks/_state/MI.json")
+    for perk in michigan["perks"]:
+        if perk["name"] == "OverDrive partner borrowing":
+            for citation in [perk, *perk.get("additional_sources", [])]:
+                rule = partners.get(citation["url"], {})
+                if rule.get("state") == "MI" and rule["match"] == "name":
+                    rule["partner_statement"] = citation["quote"]
     return partners
 
 
@@ -288,7 +297,8 @@ def check_link(proof, lib, lines, rules, anchors, names, aliases):
     require(rule["heading"] in lines, "partner heading missing")
     target = proof["linked_to"]
     if rule["match"] == "collection":
-        require(target in rule["membership_urls"] and rule["quote"] in lines,
+        block = "\n" + "\n".join(lines) + "\n"
+        require(target in rule["membership_urls"] and "\n" + rule["quote"] + "\n" in block,
                 "collection needs the registered membership list and exact statement")
         return
     if "member_name" in proof:
@@ -371,6 +381,21 @@ def check_link(proof, lib, lines, rules, anchors, names, aliases):
         row = (lib["name"] + lib["city"]).casefold()
         require(any(line.casefold() == row for line in lines), "no exact library and town row")
         return
+    # Only accept a city prefix that matches the separately verified office.
+    # Keep other towns and branch labels distinct from system membership.
+    if directory.get("match") == "office_row" and lib["state"] == "MI" and rule["match"] == "name":
+        if url == "https://tln.overdrive.com/support/card":
+            expected = name_re(dict(lib, name=lib["city"] + " " + lib["name"]))
+            if any(expected.fullmatch(plain(line)) for line in lines):
+                return
+        if url == "https://smdl.overdrive.com/support/card" and lib["id"] == "MI0220":
+            if lib["city"] == "SAINT JOSEPH" and any(line.startswith("St. Joseph/") and
+                    name_re(lib).fullmatch(plain(line.removeprefix("St. Joseph/"))) for line in lines):
+                return
+        if url == "https://tadl.overdrive.com/support/card" and lib["id"] == "MI0342":
+            if any(name_re(dict(lib, name=lib["name"] + " - Main Library")).fullmatch(plain(line))
+                   for line in lines):
+                return
     for i, line in enumerate(lines):
         if rule.get("city_prefix"):
             prefix = lib["city"] + " - "
@@ -395,7 +420,8 @@ def street(value):
     # Accept common written variants of the same street type, never a
     # different street number or a switch from Street to Avenue.
     forms = {"street": "st", "avenue": "ave", "road": "rd", "boulevard": "blvd",
-             "place": "pl", "drive": "dr", "highway": "hwy", "north": "n", "south": "s",
+             "place": "pl", "lane": "ln", "trail": "trl", "drive": "dr", "highway": "hwy",
+             "north": "n", "south": "s",
              "east": "e", "west": "w", "northeast": "ne", "northwest": "nw",
              "southeast": "se", "southwest": "sw", "first": "1st", "second": "2nd",
              "third": "3rd", "fourth": "4th", "fifth": "5th", "sixth": "6th",
@@ -849,6 +875,22 @@ def check_collection(record, proof, rule, proofs, lib, aliases):
             "collection statement is for member benefits only")
 
 
+def check_michigan_lending(lib, record, proofs, rules, anchors, names, aliases):
+    for perk in record["perks"]:
+        if perk["name"] != "OverDrive partner borrowing":
+            continue
+        url = perk["url"]
+        rule = rules.get(url, {})
+        proof = next((p for p in proofs if p["url"] == url and "linked_to" in p), None)
+        require(proof and rule.get("partner_statement") == perk["quote"]
+                and proof["date_read"] == perk["date_read"], "expected the matching Michigan partner list")
+        extra = perk.get("additional_sources", [])
+        require(len(extra) == 1 and page_key(extra[0]) == page_key(proof)
+                and len(extra[0]["quote"].splitlines()) == 1, "cite one dated Michigan member entry")
+        # Recheck the cited label itself, even if the archive has other entries.
+        check_link(proof, lib, [rule["heading"], extra[0]["quote"]], rules, anchors, names, aliases)
+
+
 def check_statewide_use(record, proof, anchors, rule):
     """The state's general statement needs separate local service evidence."""
     url = proof["url"]
@@ -958,6 +1000,8 @@ def check_identity(lib, record, identity, folder, legacy=None, rules=None, names
         require(legacy == original or withdrawal,
                 "unverified source identity on new or changed record")
         return False
+    if lib["state"] == "MI":
+        check_michigan_lending(lib, record, identity["proofs"], rules, anchors, names or {}, aliases or {})
     if not expected:
         require(record["status"] in {"blocked_by_robots", "no_website", "site_unreachable"},
                 "missing identity evidence for a content record")

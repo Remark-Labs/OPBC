@@ -232,14 +232,19 @@ def validate(root):
             "administrative addresses must match the FY2024 survey extract")
     offices = load(office_file)
     require(offices.keys() == roster.keys(), "survey address IDs differ from roster")
-    phone_file = root / "data/illinois-phones.json"
-    require(hashlib.sha256(phone_file.read_bytes()).hexdigest() ==
-            "b44b22fd210b5ead108b1ef8a885de422fa37ddeffede631be596e474ffa7be9",
-            "Illinois office phones must match the FY2024 survey")
-    phones = load(phone_file)
-    require(phones.keys() == {k for k in roster if roster[k]["state"] == "IL"}, "Illinois phone IDs differ")
-    for key, phone in phones.items():
-        offices[key]["phone"] = phone
+    phone_sources = {
+        "IL": ("illinois-phones.json", "b44b22fd210b5ead108b1ef8a885de422fa37ddeffede631be596e474ffa7be9"),
+        "MI": ("michigan-phones.json", "50f6799443f6e35f6a789da39f6347fab35a820c797ef51942139829274f2be5"),
+    }
+    for state, (filename, expected) in phone_sources.items():
+        phone_file = root / "data" / filename
+        require(hashlib.sha256(phone_file.read_bytes()).hexdigest() == expected,
+                f"{state} office phones must match the FY2024 survey")
+        phones = load(phone_file)
+        require(phones.keys() == {k for k in roster if roster[k]["state"] == state},
+                f"{state} phone IDs differ")
+        for key, phone in phones.items():
+            offices[key]["phone"] = phone
     montana = root / "data/montana-survey.json"
     require(hashlib.sha256(montana.read_bytes()).hexdigest() ==
             "eb48fec61e5662c6289808ff5d7e3cfeb00374a7e801153debc989a5bc010e7f",
