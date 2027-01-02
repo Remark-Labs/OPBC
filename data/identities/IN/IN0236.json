@@ -1,12 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://scott.lib.in.us/",
-    "https://scott.lib.in.us/about/",
-    "https://scott.lib.in.us/how-to-get-a-library-card/",
-    "https://scott.lib.in.us/policies/",
-    "https://scott.lib.in.us/resources/",
-    "https://scott.lib.in.us/service/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://scott.lib.in.us/contact/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Scott County Public Library",
+      "location": "Scottsburg, IN",
+      "sources": [
+        "https://scott.lib.in.us/",
+        "https://scott.lib.in.us/how-to-get-a-library-card/",
+        "https://scott.lib.in.us/service/",
+        "https://scott.lib.in.us/policies/",
+        "https://scott.lib.in.us/resources/",
+        "https://scott.lib.in.us/about/",
+        "https://scott.lib.in.us/contact/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

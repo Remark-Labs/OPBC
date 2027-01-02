@@ -1,5 +1,11 @@
 # Decisions
 
+## 2027-01-02 · Worker 5 · Identity review 8
+
+- IN0231 and IN0248 supply the system name and location in their own state-hosted profiles. IN0234 and IN0236 associate Osgood and Scottsburg with the corresponding local branches on their contact pages.
+- MA0006’s municipal page and the MBLC directory use Alford Children's Library. Its street and ZIP match Alford Free Public Library in the survey. MA0032’s Blackstone Public Library also matches the original survey street and ZIP.
+- MA0035's museum pass page gives an attraction address in Boston. Left the library identity unresolved. MA0029 has local proof but lacks a verified program link. Kept other shared pages and incomplete local matches pending.
+
 ## 2027-01-02 · Worker 5 · Identity review 7
 
 - IN0201’s Brownsburg Library address and ZIP match the FY 2024 administrative entity record. IN0216 explicitly locates the main branch in Nashville. IN0229 supplies the library name and street address on the contact page.
