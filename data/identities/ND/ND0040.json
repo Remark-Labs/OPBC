@@ -1,12 +1,32 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://hazenndlibrary.com/",
-    "https://hazenndlibrary.com/1027-2/",
-    "https://hazenndlibrary.com/dolly-parton-imagination-library/",
-    "https://hazenndlibrary.com/policies/",
-    "https://hazenndlibrary.com/resources/",
-    "https://ndlibrary2go.overdrive.com/support/card"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://hazenndlibrary.com/about/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Hazen Public Library",
+      "location": "Hazen, ND",
+      "sources": [
+        "https://hazenndlibrary.com/",
+        "https://hazenndlibrary.com/1027-2/",
+        "https://hazenndlibrary.com/dolly-parton-imagination-library/",
+        "https://hazenndlibrary.com/policies/",
+        "https://hazenndlibrary.com/resources/",
+        "https://hazenndlibrary.com/about/"
+      ]
+    },
+    {
+      "url": "https://ndlibrary2go.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://ndlibrary2go.overdrive.com/support/card"
+      ],
+      "linked_to": "https://hazenndlibrary.com/about/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -12,10 +12,18 @@
         "https://newrockfordndlibrary.com/about/",
         "https://newrockfordndlibrary.com/policy/"
       ]
+    },
+    {
+      "url": "https://ndlibrary2go.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://ndlibrary2go.overdrive.com/support/card"
+      ],
+      "linked_to": "https://newrockfordndlibrary.com/"
     }
   ],
-  "unresolved": [
-    "https://ndlibrary2go.overdrive.com/support/card"
-  ],
+  "unresolved": [],
   "attempted": null
 }
