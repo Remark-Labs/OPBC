@@ -5548,6 +5548,17 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, Maine ME0006 through ME0035
+
+- Checked 27 systems against the [Maine directory](https://publiclibraries.com/state/maine/). Verified 22 sites. No confirmed wrong assignments, removals or re-citations. CA0196 and FL8002 still match the full survey streets and ZIPs in the alias registry.
+- ME0006 uses the local town and library evidence without attributing Madison services. ME0008 had only directories and news by name, town and phone. Maine’s state robots file returned 403. ME0009 excludes OPBCResearch. ME0019 excludes GPTBot on the town site. No requests to excluded content.
+- ME0010 omits closed gardens and a future Libby migration and retains the monthly park pass restriction. ME0011’s town page names Woodland and its public computers. ME0012 documents the separate Portland card. ME0013 distinguishes digital access from on-site newspaper use. ME0014’s reciprocal borrowing terms do not establish local card eligibility. ME0015’s public Chromebooks are for in-library use. ME0016 has different pass and general borrowing rules.
+- ME0017’s Association and ME0032’s Free Public Library match the survey streets and ZIPs at the exact URLs. Brownville lists hours and contact information only. ME0018’s card page includes Public in the name. ME0020 lists conflicting Farnsworth headcounts. Left the limit unknown.
+- ME0022 excludes Hoopla for Courtesy Cards. ME0023 requests postage per interlibrary title. No admission benefit stated for the railway attraction. ME0026 includes on-demand author recordings only. ME0027’s game kits remain on site. ME0029 restricts Ancestry to in-library use. ME0030’s /search rule prevented a collection page request. ME0033’s Chocolate Church offer ended in July 2026.
+- ME0035 lists a 2025 park pass and a 2025 garden season. Excluded both and the future statewide Libby transition.
+- ME0021 pending. [Maine directory](https://publiclibraries.com/state/maine/) and [East Blue Hill Public Library](https://www.eastbluehillpubliclibrary.org/home). Physical address has East Blue Hill without state. Mailing address uses Blue Hill, Maine. Neither page confirms the complete roster location.
+- ME0034 pending. [Maine directory](https://publiclibraries.com/state/maine/) and [Zadoc Long Free Library](https://townofbuckfield.com/robots.txt). The town robots request returned HTTP 403. No content requested. State directory host also denied robots access.
+
 ## Worker 2, 2027-01-02, Illinois IL0668 through Maine ME0005
 
 - Checked 25 systems against the [Illinois](https://publiclibraries.com/state/illinois/) and [Maine](https://publiclibraries.com/state/maine/) directories. Verified 18 library sites. No confirmed wrong assignments, removals or re-citations.
