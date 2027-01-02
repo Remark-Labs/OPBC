@@ -249,5 +249,55 @@
     "vendor_urls": [
       "https://kyunbound.overdrive.com/support/card"
     ]
+  },
+  "https://idl.overdrive.com/support/card": {
+    "state": "IN",
+    "role": "vendor",
+    "match": "name",
+    "heading": "Support - Indiana Digital Library - OverDrive"
+  },
+  "https://www.in.gov/library/services-for-libraries/indiana-digital-library/": {
+    "state": "IN",
+    "role": "state_library",
+    "match": "program",
+    "heading": "Indiana Digital Library",
+    "membership_url": "https://idl.overdrive.com/support/card"
+  },
+  "https://www.in.gov/library/collections-and-services/by-county/by-county/": {
+    "state": "IN",
+    "role": "state_library",
+    "match": "state_counties",
+    "heading": "Indiana State Library: By County",
+    "vendor_urls": [
+      "https://idl.overdrive.com/support/card"
+    ]
+  },
+  "https://www.bentoncounty.in.gov/libraries": {
+    "state": "IN",
+    "role": "directory",
+    "match": "county_offices",
+    "heading": "Libraries | Benton County",
+    "vendor_urls": [
+      "https://idl.overdrive.com/support/card"
+    ]
+  },
+  "https://www.in.gov/counties/jay/contact-us/our-community/libraries": {
+    "state": "IN",
+    "role": "directory",
+    "match": "county_offices",
+    "heading": "Jay County: Libraries",
+    "vendor_urls": [
+      "https://idl.overdrive.com/support/card"
+    ]
+  },
+  "https://digital.statelib.lib.in.us/infoexpress/participants.aspx": {
+    "state": "IN",
+    "role": "state_library",
+    "match": "state_offices",
+    "heading": "InfoExpress :: Delivery Services for Indiana Libraries",
+    "office_section": "Participating Libraries",
+    "vendor_urls": [
+      "https://idl.overdrive.com/support/card"
+    ]
   }
 }
