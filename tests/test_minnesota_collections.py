@@ -75,3 +75,29 @@ class MinnesotaCollections(unittest.TestCase):
         p["additional_sources"][0]["quote"] = "Owatonna Public Library"
         with self.assertRaisesRegex(ValueError, "naming the member"):
             self.check()
+
+    def test_arrowhead_directory_and_local_link(self):
+        self.use("MN0021")
+        parent = next(p for p in self.meta["proofs"] if p["role"] == "parent")
+        path = self.folder / parent["snapshot"]
+        original = gzip.decompress(path.read_bytes())
+        for value in [b"750", b"8051", b"56649", b"www.internationalfallslibrary.us"]:
+            with self.subTest(value=value):
+                self.assertIn(value, original)
+                path.write_bytes(gzip.compress(original.replace(value, b"other")))
+                with self.assertRaisesRegex(ValueError, "Arrowhead"):
+                    self.check()
+        path.write_bytes(gzip.compress(original))
+        self.local.write_bytes(gzip.compress(b"Other Public Library\n"))
+        with self.assertRaisesRegex(ValueError, "member name"):
+            self.check()
+
+    def test_arrowhead_formats_require_the_named_member(self):
+        self.use("MN0027")
+        p = next(p for p in self.record["perks"] if p["name"].startswith("Arrowhead Library System OverDrive"))
+        p["additional_sources"][0]["quote"] = "Ely Public Library"
+        with self.assertRaisesRegex(ValueError, "naming the member"):
+            self.check()
+        self.use("MN0023")
+        self.assertTrue(all(a == "unknown" for a in self.record["card"].values()))
+        self.assertFalse(any(p["role"] == "parent" for p in self.meta["proofs"]))

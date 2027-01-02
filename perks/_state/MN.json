@@ -2833,76 +2833,15 @@
     },
     {
       "topic": "shared_ebooks",
+      "scope": "Libraries participating in the Arrowhead Library System digital collection.",
+      "name": "Arrowhead Library System OverDrive / Libby",
       "type": "ebooks_and_audiobooks",
-      "name": "OverDrive",
-      "scope": "Listed Arrowhead Library System member libraries.",
-      "details": "Borrow digital books and audiobooks, place holds and save titles to a wish list.",
+      "details": "Download e-books and audiobooks with OverDrive or Libby.",
       "limits": "unknown",
-      "restrictions": "Library card required.",
-      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
-      "url": "https://arrowhead.overdrive.com/support/card",
-      "date_read": "2027-01-01",
-      "additional_sources": [
-        {
-          "quote": "Support - Arrowhead Library System - OverDrive",
-          "url": "https://arrowhead.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
-          "url": "https://arrowhead.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Select a library Aurora Public Library Babbitt Public Library Baudette Public Library Bovey Public Library Buhl Public Library Calumet Public Library Carlton Public Library Chisholm Public Library Cloquet Public Library Coleraine Public Library Cook Public Library Duluth Public Library Ely Public Library Eveleth Public Library Gilbert Public Library Grand Marais Public Library Grand Rapids Area Library Hibbing Public Library Hoyt Lakes Public Library International Falls Public Library Keewatin Public Library Kinney Public Library Marble Public Library Moose Lake Public Library Mt. Iron Public Library Silver Bay Public Library Two Harbors Public Library Virginia Public Library",
-          "url": "https://arrowhead.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "EBOOKS",
-          "url": "https://arrowhead.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "AUDIOBOOKS",
-          "url": "https://arrowhead.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "topic": "shared_ebooks",
-      "type": "newspapers_and_magazines",
-      "name": "OverDrive",
-      "scope": "Listed Arrowhead Library System member libraries.",
-      "details": "Borrow digital magazines.",
-      "limits": "unknown",
-      "restrictions": "Library card required.",
-      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
-      "url": "https://arrowhead.overdrive.com/support/card",
-      "date_read": "2027-01-01",
-      "additional_sources": [
-        {
-          "quote": "Support - Arrowhead Library System - OverDrive",
-          "url": "https://arrowhead.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
-          "url": "https://arrowhead.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Select a library Aurora Public Library Babbitt Public Library Baudette Public Library Bovey Public Library Buhl Public Library Calumet Public Library Carlton Public Library Chisholm Public Library Cloquet Public Library Coleraine Public Library Cook Public Library Duluth Public Library Ely Public Library Eveleth Public Library Gilbert Public Library Grand Marais Public Library Grand Rapids Area Library Hibbing Public Library Hoyt Lakes Public Library International Falls Public Library Keewatin Public Library Kinney Public Library Marble Public Library Moose Lake Public Library Mt. Iron Public Library Silver Bay Public Library Two Harbors Public Library Virginia Public Library",
-          "url": "https://arrowhead.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "MAGAZINES",
-          "url": "https://arrowhead.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        }
-      ]
+      "restrictions": "Participating Arrowhead libraries.",
+      "quote": "OverDrive/Libby App, offering eBooks and audiobooks that can be downloaded onto devices for quick reading and listening",
+      "url": "https://www.alslib.info/blog/als-library-card-application-and-resources-available/",
+      "date_read": "2027-01-02"
     },
     {
       "topic": "reciprocal_cards",
@@ -3546,11 +3485,6 @@
       "snapshot": "mn-alsmob.txt.gz"
     },
     {
-      "url": "https://arrowhead.overdrive.com/support/card",
-      "date_read": "2027-01-01",
-      "snapshot": "mn-alsod.txt.gz"
-    },
-    {
       "url": "https://www.virginiapubliclibrary.info/adults",
       "date_read": "2027-01-01",
       "snapshot": "mn030u.txt.gz"
@@ -3624,6 +3558,11 @@
       "url": "https://sels.selco.info/public-library-resources/overdrive",
       "date_read": "2027-01-02",
       "snapshot": "selco-collection-2027-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.alslib.info/blog/als-library-card-application-and-resources-available/",
+      "date_read": "2027-01-02",
+      "snapshot": "als-overdrive-2027-01-02.txt.gz"
     }
   ]
 }

@@ -1,13 +1,33 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://sites.google.com/site/gilbertpubliclibrary/home",
-    "https://sites.google.com/site/gilbertpubliclibrary/how-to-request",
-    "https://sites.google.com/site/gilbertpubliclibrary/kid-stuff",
-    "https://sites.google.com/site/gilbertpubliclibrary/library-policies",
-    "https://sites.google.com/site/gilbertpubliclibrary/links",
-    "https://www.alslib.info/how-to-get-a-library-card/",
-    "https://arrowhead.overdrive.com/support/card"
+  "proofs": [
+    {
+      "url": "https://www.alslib.info/connect-with-your-public-library-website/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-als-2027-01-02.txt.gz",
+      "role": "parent",
+      "sources": [
+        "https://www.alslib.info/connect-with-your-public-library-website/",
+        "https://www.alslib.info/how-to-get-a-library-card/"
+      ],
+      "name": "Gilbert Public Library",
+      "location": "Gilbert, MN"
+    },
+    {
+      "url": "https://sites.google.com/site/gilbertpubliclibrary/home",
+      "date_read": "2027-01-02",
+      "snapshot": "id-local-2027-01-02.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://sites.google.com/site/gilbertpubliclibrary/home",
+        "https://sites.google.com/site/gilbertpubliclibrary/how-to-request",
+        "https://sites.google.com/site/gilbertpubliclibrary/kid-stuff",
+        "https://sites.google.com/site/gilbertpubliclibrary/library-policies",
+        "https://sites.google.com/site/gilbertpubliclibrary/links"
+      ],
+      "name": "Gilbert Public Library",
+      "location": "Gilbert, MN"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

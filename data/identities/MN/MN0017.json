@@ -1,13 +1,53 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://grandmaraislibrary.org/",
-    "https://grandmaraislibrary.org/book-a-room/",
-    "https://grandmaraislibrary.org/forms/",
-    "https://grandmaraislibrary.org/get-a-library-card/",
-    "https://www.alslib.info/how-to-get-a-library-card/",
-    "https://www.alslib.info/mail-a-book/",
-    "https://arrowhead.overdrive.com/support/card"
+  "proofs": [
+    {
+      "url": "https://www.alslib.info/connect-with-your-public-library-website/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-als-2027-01-02.txt.gz",
+      "role": "parent",
+      "sources": [
+        "https://www.alslib.info/connect-with-your-public-library-website/",
+        "https://www.alslib.info/how-to-get-a-library-card/",
+        "https://www.alslib.info/mail-a-book/"
+      ],
+      "name": "Grand Marais Public Library",
+      "location": "Grand Marais, MN"
+    },
+    {
+      "url": "https://grandmaraislibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-local-2027-01-02.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://grandmaraislibrary.org/",
+        "https://grandmaraislibrary.org/book-a-room/",
+        "https://grandmaraislibrary.org/forms/",
+        "https://grandmaraislibrary.org/get-a-library-card/"
+      ],
+      "name": "Grand Marais Public Library",
+      "location": "Grand Marais, MN"
+    },
+    {
+      "url": "https://arrowhead.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-arrowhead-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://arrowhead.overdrive.com/support/card"
+      ],
+      "linked_to": "https://grandmaraislibrary.org/"
+    },
+    {
+      "url": "https://www.alslib.info/blog/als-library-card-application-and-resources-available/",
+      "date_read": "2027-01-02",
+      "snapshot": "als-overdrive-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://www.alslib.info/blog/als-library-card-application-and-resources-available/"
+      ],
+      "linked_to": "https://arrowhead.overdrive.com/support/card"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,13 +1,34 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.internationalfallslibrary.us/",
-    "https://www.internationalfallslibrary.us/online-library-new/",
-    "https://www.internationalfallslibrary.us/online-library-new/junior-library/",
-    "https://www.internationalfallslibrary.us/resources-2/",
-    "https://www.internationalfallslibrary.us/services-new/",
-    "https://www.alslib.info/how-to-get-a-library-card/",
-    "https://arrowhead.overdrive.com/support/card"
+  "proofs": [
+    {
+      "url": "https://www.alslib.info/connect-with-your-public-library-website/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-als-2027-01-02.txt.gz",
+      "role": "parent",
+      "sources": [
+        "https://www.alslib.info/connect-with-your-public-library-website/",
+        "https://www.alslib.info/how-to-get-a-library-card/"
+      ],
+      "name": "International Falls Public Library",
+      "location": "International Falls, MN",
+      "website": "https://www.internationalfallslibrary.us/"
+    },
+    {
+      "url": "https://www.internationalfallslibrary.us/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-local-2027-01-02.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://www.internationalfallslibrary.us/",
+        "https://www.internationalfallslibrary.us/online-library-new/",
+        "https://www.internationalfallslibrary.us/online-library-new/junior-library/",
+        "https://www.internationalfallslibrary.us/resources-2/",
+        "https://www.internationalfallslibrary.us/services-new/"
+      ],
+      "name": "International Falls Public Library",
+      "listed_by": "https://www.alslib.info/connect-with-your-public-library-website/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

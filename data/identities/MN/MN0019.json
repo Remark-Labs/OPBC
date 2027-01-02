@@ -1,8 +1,49 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.alslib.info/how-to-get-a-library-card/",
-    "https://arrowhead.overdrive.com/support/card"
+  "proofs": [
+    {
+      "url": "https://www.alslib.info/connect-with-your-public-library-website/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-als-2027-01-02.txt.gz",
+      "role": "parent",
+      "sources": [
+        "https://www.alslib.info/connect-with-your-public-library-website/",
+        "https://www.alslib.info/how-to-get-a-library-card/"
+      ],
+      "name": "Hibbing Public Library",
+      "location": "Hibbing, MN"
+    },
+    {
+      "url": "https://publiclibraries.com/state/minnesota/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-mn-office-2027-01-01.txt.gz",
+      "role": "directory",
+      "sources": [
+        "https://publiclibraries.com/state/minnesota/"
+      ],
+      "name": "Hibbing Public Library",
+      "location": "Hibbing"
+    },
+    {
+      "url": "https://arrowhead.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-arrowhead-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://arrowhead.overdrive.com/support/card"
+      ],
+      "linked_to": "https://publiclibraries.com/state/minnesota/"
+    },
+    {
+      "url": "https://www.alslib.info/blog/als-library-card-application-and-resources-available/",
+      "date_read": "2027-01-02",
+      "snapshot": "als-overdrive-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://www.alslib.info/blog/als-library-card-application-and-resources-available/"
+      ],
+      "linked_to": "https://arrowhead.overdrive.com/support/card"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

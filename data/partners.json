@@ -540,7 +540,8 @@
     "match": "office_row",
     "vendor_urls": [
       "https://selco.overdrive.com/support/card",
-      "https://tds.overdrive.com/support/card"
+      "https://tds.overdrive.com/support/card",
+      "https://arrowhead.overdrive.com/support/card"
     ]
   },
   "https://sels.selco.info/public-library-resources/overdrive": {
@@ -556,6 +557,32 @@
     ],
     "membership_urls": [
       "https://selco.overdrive.com/support/card"
+    ]
+  },
+  "https://arrowhead.overdrive.com/support/card": {
+    "state": "MN",
+    "role": "vendor",
+    "match": "name",
+    "heading": "Support - Arrowhead Library System - OverDrive",
+    "member_labels": {
+      "MN0027": {
+        "name": "Mt. Iron Public Library",
+        "local_url": "https://www.mountainironlibrary.com/"
+      }
+    }
+  },
+  "https://www.alslib.info/blog/als-library-card-application-and-resources-available/": {
+    "state": "MN",
+    "role": "vendor",
+    "match": "collection",
+    "heading": "ALS Library Card Application and Resources Available! - Arrowhead Library",
+    "service": "Arrowhead Library System OverDrive / Libby",
+    "quote": "OverDrive/Libby App, offering eBooks and audiobooks that can be downloaded onto devices for quick reading and listening",
+    "types": [
+      "ebooks_and_audiobooks"
+    ],
+    "membership_urls": [
+      "https://arrowhead.overdrive.com/support/card"
     ]
   }
 }
