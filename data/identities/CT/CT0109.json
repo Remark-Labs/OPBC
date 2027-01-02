@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://nbranfordlibraries.org/",
-    "https://nbranfordlibraries.org/library-of-things/",
-    "https://nbranfordlibraries.org/museum-passes/",
-    "https://nbranfordlibraries.org/services-in-the-library/"
+  "proofs": [
+    {
+      "url": "https://nbranfordlibraries.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-local-1.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://nbranfordlibraries.org/",
+        "https://nbranfordlibraries.org/museum-passes/",
+        "https://nbranfordlibraries.org/library-of-things/",
+        "https://nbranfordlibraries.org/services-in-the-library/"
+      ],
+      "name": "North Branford Libraries",
+      "location": "North Branford, CT"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

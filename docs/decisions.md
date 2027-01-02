@@ -5061,6 +5061,12 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NY0113 and NY0122. The parent directory uses shorter names for Hammond and Black Watch. The Ticonderoga municipal footer lists 132 Montcalm Street, while the library listing and survey use 99. The municipal footer cannot establish the library address.
 - NY0138. The former directory domain hosts an independent guide. No citation uses that page. Preserved the visit as unresolved. The address at [Powers Library](https://powerslibraryny.org/) matches the survey. This proof covers only that host.
 
+## 2027-01-02 · Worker 1 · Finger Lakes and Connecticut name review
+
+- NY0150. The Seneca Falls homepage identifies the library at 47 Cayuga Street, Seneca Falls, NY 13148. Verified all eight local URLs.
+- NY0139–NY0161. The [Finger Lakes public page](https://www.flls.org/public/) lists towns and links to local sites. The town labels lack full roster names. The borrowing pages do not supply individual membership evidence. [Seneca Falls](https://senecafallslibrary.org/about-us/services/) names Candor, Spencer and Groton as members but is a peer library. Kept these links unresolved. The Waterloo site prints “waterloo, ny” on its history page, which lacks the required uppercase state code or full state name.
+- CT0030, CT0033, CT0101, CT0109, CT0143 and CT0162. Reviewed the public names against the original survey street and ZIP. North Branford Libraries lists Atwater Memorial Library at the survey address. Kept the branch label in the snapshot. Bakerville’s independent site is confirmed, but its separate catalog uses the shorter name and remains unresolved.
+
 ### Worker 3 · Third identity review, after PR #264
 
 - CO0017. The municipal page names Cañon City Public Library and gives its location as Canon City, CO. Kept each spelling as published.
