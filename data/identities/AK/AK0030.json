@@ -1,10 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.tvclibrary.org/",
-    "https://www.tvclibrary.org/Home/library-information",
-    "https://www.tvclibrary.org/library-board/library-policies-procedures",
-    "https://www.tvclibrary.org/library-programs-events/north-star-imagination-library"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.tvclibrary.org/contact-the-library",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Tri-Valley Community Library",
+      "location": "Healy, AK",
+      "sources": [
+        "https://www.tvclibrary.org/",
+        "https://www.tvclibrary.org/Home/library-information",
+        "https://www.tvclibrary.org/library-board/library-policies-procedures",
+        "https://www.tvclibrary.org/library-programs-events/north-star-imagination-library",
+        "https://www.tvclibrary.org/Home/location-directions",
+        "https://www.tvclibrary.org/contact-the-library"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,12 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.fnsb.gov/1039/Inter-Library-Loan",
-    "https://www.fnsb.gov/1054/Reference-Services",
-    "https://www.fnsb.gov/1119/Public-Libraries",
-    "https://www.fnsb.gov/439/Services",
-    "https://www.fnsb.gov/442/Books-eLibrary",
-    "https://www.fnsb.gov/610/Library-Card"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.fnsb.gov/1119/Public-Libraries",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Fairbanks North Star Borough Public Libraries",
+      "location": "Fairbanks, AK",
+      "sources": [
+        "https://www.fnsb.gov/1119/Public-Libraries",
+        "https://www.fnsb.gov/610/Library-Card",
+        "https://www.fnsb.gov/442/Books-eLibrary",
+        "https://www.fnsb.gov/439/Services",
+        "https://www.fnsb.gov/1039/Inter-Library-Loan",
+        "https://www.fnsb.gov/1054/Reference-Services"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

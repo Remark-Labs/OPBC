@@ -4824,6 +4824,18 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, Alaska source review AK0002–AK0067
+
+- Checked 25 flagged systems in roster order. Verified 18 from same-host public text. Confirmed wrong assignments 0, perks removed 0, perks re-cited 0. Seven remain open.
+- AK0002. The database page lists an unrelated family history center in Anchorage. Used the [library homepage](https://www.anchoragelibrary.org/) for the library’s own name and address.
+- AK0007. The borough’s [Big Lake page](https://libraries.matsugov.us/pages/big-lake-public-library) still supplies only a title. The roster city is Wasilla.
+- AK0008, AK0021 and AK0046. Consortium member lists alone do not establish each local address. The separate description on Nome’s website does not identify the three libraries. Preserved the original flagged records pending linked evidence.
+- AK0030. The [contact page](https://www.tvclibrary.org/contact-the-library) gives both the library name and Healy mailing address.
+- AK0041. The [university’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) names Kotzebue without a state beside it. Left unresolved.
+- AK0044. The [city page](https://www.cityofmcgrath.org/community/library/) confirms McGrath Community Library. The separate library homepage lacks the required city and state. Retained both sources locally for linked review.
+- AK0047. The Biblionix catalog names Martin Monsen Regional Library alongside its Naknek mailing address. Classified the source as a vendor.
+- AK0052. [Nome](https://www.nomealaska.org/1317/Kegoayah-Kozga-Public-Library) calls its library Kegoayah Kozga Public Library. The roster omits “Public”. Left the name discrepancy open.
+
 ## 2027-01-02 · Worker 3 · Batch 25
 
 - NJ0099. Counted both township pages toward the eight-page limit. The township board listing linked directly to Waterford Township Public Library, where the card terms, passes and hotspot policy were documented.
