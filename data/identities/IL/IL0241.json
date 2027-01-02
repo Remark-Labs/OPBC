@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://highlandillibrary.org/",
-    "https://highlandillibrary.org/ask-a-librarian/",
-    "https://highlandillibrary.org/at-the-library/",
-    "https://highlandillibrary.org/digital/",
-    "https://highlandillibrary.org/genealogy/",
-    "https://highlandillibrary.org/historical-highland/",
-    "https://highlandillibrary.org/join-the-library/",
-    "https://highlandillibrary.org/yearbooks/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://highlandillibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Louis Latzer Memorial Public Library",
+      "location": "Highland, Illinois",
+      "sources": [
+        "https://highlandillibrary.org/",
+        "https://highlandillibrary.org/join-the-library/",
+        "https://highlandillibrary.org/at-the-library/",
+        "https://highlandillibrary.org/digital/",
+        "https://highlandillibrary.org/genealogy/",
+        "https://highlandillibrary.org/historical-highland/",
+        "https://highlandillibrary.org/yearbooks/",
+        "https://highlandillibrary.org/ask-a-librarian/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
