@@ -1,0 +1,822 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Apply in person at any age with photo ID and proof of current Massachusetts address.",
+      "quote": "Come in person to the library with a photo ID and proof of your current Massachusetts address.\nAccepted forms of photo ID include, but are not limited to: state driver’s license or ID, passport, military ID, and student ID\nAccepted forms of current address include, but are not limited to: state driver’s license or ID, passport, bill, and government sent mail\nIf your document has both a photo ID and your current address, that is the only document needed to obtain a library card.\nChildren’s cards are issued in the Children’s Department (Lower Level). Please go here for more information.\nAny age person may have a library card.",
+      "url": "https://waylandlibrary.org/services/library-card/",
+      "date_read": "2027-01-02"
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Borrow at Wayland and 41 other Minuteman libraries.",
+      "quote": "The Wayland Library is a member of the Minuteman Library Network (MLN). Your library card entitles you to borrow materials at our library, as well as at 41 other public and academic libraries. Most items belonging to other MLN libraries can be requested for pick up in Wayland right through the Minuteman Catalog.",
+      "url": "https://waylandlibrary.org/services/loan-periods-renewals-and-overdue-charges-draft/",
+      "date_read": "2027-01-02"
+    },
+    "online_signup": {
+      "details": "Start with a temporary e-card and bring proof of address to convert to full membership.",
+      "quote": "You can get started with a temporary e-card here. Come into the library with proof of address to convert it into a standard account with full permissions.",
+      "url": "https://waylandlibrary.org/services/library-card/",
+      "date_read": "2027-01-02"
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Card renewal",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Some patrons can renew online using Minuteman’s e-renew form.",
+      "quote": "Some patrons are able to renew their library card online via Minuteman’s e-renew form.",
+      "url": "https://waylandlibrary.org/services/library-card/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Minuteman Mobile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Carry a digital library card on a smartphone.",
+      "quote": "YES! The Minuteman Mobile app is available at the Apple App Store or Google Play Store. The app puts your library card AND your library in your pocket!",
+      "url": "https://waylandlibrary.org/services/library-card/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Reading history",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Keep a reading history using a card number and PIN.",
+      "quote": "As a Massachusetts resident and a member of the Minuteman Library Network, your card provides access to materials at more than forty libraries. With your card number and a PIN, you can browse our catalog, access databases, reserve museum passes, request materials, keep a reading history, view your own account, and more.",
+      "url": "https://waylandlibrary.org/services/library-card/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Checkout identification",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use picture ID if the card is unavailable at Wayland.",
+      "quote": "The most efficient and reliable way to check out materials is to have your card. If you do not have it with you, a picture ID is acceptable. Other MLN libraries may require a card.",
+      "url": "https://waylandlibrary.org/services/library-card/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Minuteman requests",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Request most network items through the catalog for pickup in Wayland.",
+      "quote": "The Wayland Library is a member of the Minuteman Library Network (MLN). Your library card entitles you to borrow materials at our library, as well as at 41 other public and academic libraries. Most items belonging to other MLN libraries can be requested for pick up in Wayland right through the Minuteman Catalog.",
+      "url": "https://waylandlibrary.org/services/loan-periods-renewals-and-overdue-charges-draft/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Borrowing limits",
+      "limits": "Borrowing and renewals blocked above $100 in fines or charges.",
+      "restrictions": "unknown",
+      "details": "Check out 150 items at once and make up to 50 requests per account.",
+      "quote": "Patrons are allowed a total of 150 items to be checked out to their account at one time. There is a limit of 50 requests per account. Items cannot be borrowed or renewed if you have more than $100 in fines or charges on your account.",
+      "url": "https://waylandlibrary.org/services/loan-periods-renewals-and-overdue-charges-draft/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Automatic renewals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Eligible items renew automatically. Email notices identify renewed and due items.",
+      "quote": "The Minuteman Library Network provides automatic renewals for eligible items.\nYou will receive an email courtesy notice identifying which items are due soon and which items were auto-renewed.\nItems are renewed if:\nThere are no holds on that title\nYour library allows this type of item to renew\nThe item has not reached its maximum allowed renewals\nThe patron card is not blocked or expired",
+      "url": "https://waylandlibrary.org/services/loan-periods-renewals-and-overdue-charges-draft/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Network returns",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Return items across Minuteman unless labeled for return to the owning library.",
+      "quote": "Wayland Library materials may be returned to any MLN library, and materials from any MLN library may be returned to Wayland, except for those items with labels indicating that they must be returned to their owning library (eg. Library of Things items, Inter-Library Loan items, Museum Passes).",
+      "url": "https://waylandlibrary.org/services/loan-periods-renewals-and-overdue-charges-draft/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Outside returns",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use separate bins for books and media. Daytime returns checked in the following business day.",
+      "quote": "We have two book returns outside the library, one for books and one for media (i.e. CDs, DVDs, and audiobooks). These bins are emptied once a day in the morning. Items returned in these bins during the day will be checked in the following business day.",
+      "url": "https://waylandlibrary.org/services/loan-periods-renewals-and-overdue-charges-draft/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "limits": "No renewals.",
+      "restrictions": "unknown",
+      "details": "Return materials from beyond Minuteman at the Wayland circulation desk.",
+      "quote": "Library materials that are obtained through Inter-Library Loan (from outside the Minuteman Library Network) must be returned to the circulation desk at this library. These items will have a notice attached that tells you this.",
+      "url": "https://waylandlibrary.org/services/loan-periods-renewals-and-overdue-charges-draft/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Items received from outside the Minuteman Library Network are not renewable. Please call and ask for the Inter-Library Loan Department for assistance about extenuating circumstances.",
+          "url": "https://waylandlibrary.org/services/loan-periods-renewals-and-overdue-charges-draft/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Item requests",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Request online, by phone or in person with a card number.",
+      "quote": "With your card number in hand you may request online, by phone, or in person at the library.",
+      "url": "https://waylandlibrary.org/services/loan-periods-renewals-and-overdue-charges-draft/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Curbside pickup",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Request outdoor pickup from shelving outside the parking lot door.",
+      "quote": "The Wayland Library still offers the ability to pick up items without coming inside the library by allowing you to collect requested items from our walk-up pick up shelving just outside our Parking Lot door.\nYou must specifically request that items be placed outside for curbside pick up by either calling the library, following the link in the email notifying you that your item is ready, or scheduling your pick up here.",
+      "url": "https://waylandlibrary.org/services/loan-periods-renewals-and-overdue-charges-draft/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Raytheon Room",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Meeting space for Wayland organizations and civic groups subject to the room policy.",
+      "quote": "The library’s meeting room, the Raytheon Room, is for Wayland organizations and civic groups to use, subject to the limitations outlined in the Meeting Room Policy.",
+      "url": "https://waylandlibrary.org/services/meeting-room/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Hotspot",
+      "limits": "Two weeks without renewal. Three Library of Things checkouts per month.",
+      "restrictions": "At least 18 with a valid Minuteman card in good standing, no fines above $10 and no overdue Things.",
+      "details": "Reserve and borrow at the Wayland reference desk. Return there during open hours.",
+      "quote": "Most items in the Library of Things may be checked out for up to 14 days and cannot be renewed.",
+      "url": "https://waylandlibrary.org/beyond-books/library-of-things/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Borrowers must be 18 years of age or older. A valid Minuteman Library Network card in good standing with no outstanding fines above $10, and no overdue Things, is required to reserve and borrow a Thing.\nA Thing may be reserved in advance. Borrowers should pick up a reserved Thing on the first day of the reservation period. Wayland Free Public Library reserves the right to cancel reservations if a Thing is not picked up within 2 days.\nThings lent by the Wayland Free Public Library must be checked out from, and returned to, the Reference Desk of Wayland Free Public Library during operating hours. Things may not be returned in any book drops or to any other library.",
+          "url": "https://waylandlibrary.org/beyond-books/library-of-things/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Patrons are limited to three Library of Things checkouts per month.",
+          "url": "https://waylandlibrary.org/beyond-books/library-of-things/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Library of Things (hotspots, portable DVD players, ukuleles, etc.) – 2 weeks, no renewals",
+          "url": "https://waylandlibrary.org/services/loan-periods-renewals-and-overdue-charges-draft/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Portable DVD player",
+      "limits": "Two weeks without renewal. Three Library of Things checkouts per month.",
+      "restrictions": "At least 18 with a valid Minuteman card in good standing, no fines above $10 and no overdue Things.",
+      "details": "Reserve and borrow at the Wayland reference desk. Return there during open hours.",
+      "quote": "Most items in the Library of Things may be checked out for up to 14 days and cannot be renewed.",
+      "url": "https://waylandlibrary.org/beyond-books/library-of-things/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Borrowers must be 18 years of age or older. A valid Minuteman Library Network card in good standing with no outstanding fines above $10, and no overdue Things, is required to reserve and borrow a Thing.\nA Thing may be reserved in advance. Borrowers should pick up a reserved Thing on the first day of the reservation period. Wayland Free Public Library reserves the right to cancel reservations if a Thing is not picked up within 2 days.\nThings lent by the Wayland Free Public Library must be checked out from, and returned to, the Reference Desk of Wayland Free Public Library during operating hours. Things may not be returned in any book drops or to any other library.",
+          "url": "https://waylandlibrary.org/beyond-books/library-of-things/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Patrons are limited to three Library of Things checkouts per month.",
+          "url": "https://waylandlibrary.org/beyond-books/library-of-things/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Library of Things (hotspots, portable DVD players, ukuleles, etc.) – 2 weeks, no renewals",
+          "url": "https://waylandlibrary.org/services/loan-periods-renewals-and-overdue-charges-draft/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Ukulele",
+      "limits": "Two weeks without renewal. Three Library of Things checkouts per month.",
+      "restrictions": "At least 18 with a valid Minuteman card in good standing, no fines above $10 and no overdue Things.",
+      "details": "Reserve and borrow at the Wayland reference desk. Return there during open hours.",
+      "quote": "Most items in the Library of Things may be checked out for up to 14 days and cannot be renewed.",
+      "url": "https://waylandlibrary.org/beyond-books/library-of-things/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Borrowers must be 18 years of age or older. A valid Minuteman Library Network card in good standing with no outstanding fines above $10, and no overdue Things, is required to reserve and borrow a Thing.\nA Thing may be reserved in advance. Borrowers should pick up a reserved Thing on the first day of the reservation period. Wayland Free Public Library reserves the right to cancel reservations if a Thing is not picked up within 2 days.\nThings lent by the Wayland Free Public Library must be checked out from, and returned to, the Reference Desk of Wayland Free Public Library during operating hours. Things may not be returned in any book drops or to any other library.",
+          "url": "https://waylandlibrary.org/beyond-books/library-of-things/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Patrons are limited to three Library of Things checkouts per month.",
+          "url": "https://waylandlibrary.org/beyond-books/library-of-things/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Library of Things (hotspots, portable DVD players, ukuleles, etc.) – 2 weeks, no renewals",
+          "url": "https://waylandlibrary.org/services/loan-periods-renewals-and-overdue-charges-draft/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum discount passes",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Reserve discounts at local museums and attractions up to three weeks ahead. Admission rules vary.",
+      "quote": "Thanks to the ongoing generosity of The Friends of the Wayland Public Library, we are pleased to offer discount passes to a variety of local museums and attractions.\nPasses may be booked up to 3 weeks in advance. The Museum Discount program uses three types of passes, varying by museum: E-voucher, Paper Coupon, and Circulating Laminated Pass.\nEach museum has its own policy for use of its discount pass. Some may require reservations and/or timed entries, while others do not require advance purchase. Please make sure to check each institution’s website for the most updated information before booking and before visiting.",
+      "url": "https://waylandlibrary.org/beyond-books/museum-passes/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computer stations",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use desktop-style public workstations.",
+      "quote": "The library offers multiple public computer stations, these work like standard desktops and patrons are free to print as many pages as needed. The fee for printing is 10¢ per page for black & white, and 25¢ per page for color. Patrons are also able to print wirelessly from their phones or laptops, just be sure to connect to our wifi first! If you need additional help, please consult one of the service desks.",
+      "url": "https://waylandlibrary.org/services/computers-printing-internet-access/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Print from public computers or wirelessly from a phone or laptop over library Wi-Fi. Black and white costs 10 cents per page and color costs 25 cents.",
+      "quote": "The library offers multiple public computer stations, these work like standard desktops and patrons are free to print as many pages as needed. The fee for printing is 10¢ per page for black & white, and 25¢ per page for color. Patrons are also able to print wirelessly from their phones or laptops, just be sure to connect to our wifi first! If you need additional help, please consult one of the service desks.",
+      "url": "https://waylandlibrary.org/services/computers-printing-internet-access/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "document_services",
+      "name": "Copying",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Copies cost 10 cents in black and white and 25 cents in color.",
+      "quote": "Located near the public computer stations is our public copier and scanner. These are separate devices, and the copier has the same fees as printing (10¢ for black and white, 25¢ for color). The public scanner is free, and will send completed scans to a specified email address.",
+      "url": "https://waylandlibrary.org/services/computers-printing-internet-access/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Scan to email at no charge.",
+      "quote": "Located near the public computer stations is our public copier and scanner. These are separate devices, and the copier has the same fees as printing (10¢ for black and white, 25¢ for color). The public scanner is free, and will send completed scans to a specified email address.",
+      "url": "https://waylandlibrary.org/services/computers-printing-internet-access/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "other",
+      "name": "Charging stations",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use charging hubs and power strips throughout the library.",
+      "quote": "There are multiple charging hubs and power strips located throughout the library. If you don’t have one nearby or can’t find one, you can check out a portable charger from the information desk, but these do require a library card.",
+      "url": "https://waylandlibrary.org/services/computers-printing-internet-access/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Portable charger",
+      "limits": "In-library use only.",
+      "restrictions": "Library card required.",
+      "details": "Check out a charger at the information desk.",
+      "quote": "There are multiple charging hubs and power strips located throughout the library. If you don’t have one nearby or can’t find one, you can check out a portable charger from the information desk, but these do require a library card.",
+      "url": "https://waylandlibrary.org/services/computers-printing-internet-access/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "These items are for in-library use only. For technology that you can take home, please visit our Library of Things page.",
+          "url": "https://waylandlibrary.org/services/computers-printing-internet-access/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Download ebooks, comics and graphic novels with a library card and hoopla account.",
+      "quote": "eBooks from hoopla\nLibrary Card Required\nhoopla provides digital copies of popular ebooks, comics and graphic novels for users to download to desktop and mobile devices through www.hoopladigital.com or the hoopla mobile app (You'll need to create an account with hoopla to access their content)",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Download audiobooks and ebooks, including public domain classics.",
+      "quote": "Libby (eBooks & eAudiobooks)\nThe Digital Media Catalog (Libby, formerly known as OverDrive) provides popular audiobooks and eBooks for users to download\nThere is also a collection of Public Domain eBooks that includes many popular classics.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Download music with a hoopla account.",
+      "quote": "Music from hoopla\nhoopla provides digital copies of popular music for users to download to desktop and mobile devices through www.hoopladigital.com or the hoopla mobile app (You'll need to create an account with hoopla to access their content)",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Discover authors and fiction.",
+      "quote": "NoveList\nNoveList is an electronic readers’ advisory resource which assists fiction readers in finding new authors and titles. Through its attractive and easy-to-use interface, NoveList allows readers to use a favorite author or title as a template to locate other authors and titles of interest. Readers can also enter words that describe the contents of a book they would like to read, and NoveList retrieves titles that contain these words in the book’s subject headings field. In addition, users can browse over 1,200 theme-oriented book lists, 150 award lists and 1,000 fiction related web-sites. NoveList contains materials for all ages including picture books, children’s “chapter” books, young adult titles and books for adult readers. The product’s database provides enhanced subject access to over 92,000 fiction titles. Updated quarterly, the NoveList database integrates information from a variety of sources.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla audiobooks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Download audiobooks with a library card and hoopla account.",
+      "quote": "eAudiobooks from hoopla\nLibrary Card Required\nhoopla provides digital copies of popular audiobooks for users to download to desktop and mobile devices through www.hoopladigital.com or the hoopla mobile app (You'll need to create an account with hoopla to access their content)",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Value Line Investment Survey",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access investment research with a library card.",
+      "quote": "Value Line Investment Survey-Plus Edition\nLibrary Card Required\nValue Line Investment Survey - PLUS Edition is an objective and well-regarded source of information about the companies in which you invest, or are considering investing. Value Line Investment Survey - PLUS Edition provides independent analysis, ratings, charts, financials and consensus estimates for ~95% of US stock investment opportunities",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Get product advice with a library card.",
+      "quote": "Consumer Reports\nLibrary Card Required\nConsumer Reports Online is published by Consumers Union, an independent, nonprofit testing and information organization. Since 1936, CU's mission has been to test products, inform the public and protect consumers. It is a comprehensive source for unbiased advice about products and services, personal finance, health and nutrition, and other consumer concerns.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Boston Globe",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Get 72 hours of full digital access with a library card, including archives back to 1872.",
+      "quote": "Boston Globe\nLibrary Card Required\nGain full access to the Boston Globe for 72 hours. This includes the latest news, magazine, puzzles, games, videos, and archived articles dating back to 1872.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "New York Times Database",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search full text from January 1985 onward with a library card.",
+      "quote": "New York Times Database\nLibrary Card Required\nThis database includes full-text of the New York Times from January 1, 1985 to the present.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "InfoTrac Newsstand",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research news from over 1,100 sources.",
+      "quote": "News\nInfoTrac Newsstand provides access to more than 1,100 major U.S. regional, national and local newspapers as well as leading titles from around the world. It also includes thousands of images, radio and TV broadcasts and transcripts",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Access NYTimes.com free at home or in the library with an account. Home access includes five premium archive articles per day.",
+      "quote": "NYTimes.com\nEnjoy free access to NYTimes.com. For both in-library and home access, create an account and log in using that account. Coverage includes 1981 to Current, plus historic coverage 1851-1922. Home Access includes NY Times App and 5 Premium Archive (1923-1980) articles per day. For more information see Minuteman's NY Times FAQ.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla movies",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Watch movies with a library card and hoopla account.",
+      "quote": "hoopla\nLibrary Card Required\nBringing you hundreds of thousands of movies, full music albums, ebooks, audiobooks and more, hoopla is a revolutionary digital service made possible by your local library. From Hollywood blockbusters to best selling artists and authors – not just the hits, but the niche and hard-to-find as well – you’ll soon discover that hoopla provides you the freedom you've been searching for to experience, explore and enjoy what you want, when you want, and where you want. Simple to access and use, without the hassle of having to return the items you've borrowed, all you need is your library card, a web browser, smart phone or tablet to get started. The freedom you want is here, now.\nSign up for an account with hoopla to access their content!",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Stream movies free from home with a library card and verified email. Up to five views per month.",
+      "quote": "Kanopy\nLibrary Card Required\nStream movies from home, for free! Patrons are limited to 5 views a month. 'Sign up' and verify email before entering library card.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Watch free shows and movies in a browser.",
+      "quote": "Libby\nBorrow and watch free shows, movies, and more from your library network's digital collection right in your web browser, without having to download files or use special software.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Transparent Language Online",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Learn languages in online courses.",
+      "quote": "Transparent Languages\nLearn a wide variety of languages through online courses and save your progress as you go. Account creation is free and only requires an email account.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Wayland Historical Maps",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Browse digital maps.",
+      "quote": "Wayland Historical Maps\nBrowse our many historical maps on digitalcommonwealth.org. Maps range from the 1600s to the 1900s.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Wayland on Internet Archive",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Browse digitized local history.",
+      "quote": "Wayland on Internet Archive\nBrowse our digitized collection of local history on the Internet Archive. Annual reports + listings, yearbooks, the Town Crier, meeting minutes, and more!",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Fine Arts and Music collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search more than 100 full-text magazines and journals.",
+      "quote": "Fine Arts and Music collection\nWith more than 100 full-text magazines and journals covered in databases such as the Wilson Art Index and RILM, this collection provide resources to support research in areas such as drama, music, art history, and filmmaking.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research accounting, finance, marketing and other business fields.",
+      "quote": "Business Collection\nBusiness Collection provides coverage of all business disciplines, including accounting, economics, finance, marketing, management and strategy, as well as business theory and practice. Users will understand the activities of companies and industries worldwide through business and trade publications, complemented by a selection of international, U.S., and regional news publications.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Economics and Theory Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read economics journals and magazines.",
+      "quote": "Economics and Theory Collection\nThis collection provides academic journals and magazines focusing on topics in economics. Perfect for business classes, users will find more than 150 full-text journals to support their research.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Insurance and Liability collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search nearly 40 insurance journals.",
+      "quote": "Insurance and Liability collection\nThis collection, comprising nearly 40 insurance-related journals, takes a broad view of this multimillion dollar industry, covering such topics as labor relations, mortgage banking, legal issues, and more.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Home Improvement Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research building techniques, tools and zoning.",
+      "quote": "Home Improvement Collection\nCoverage includes such topics as architectural techniques, tool and material selection, zoning requirements, and many more.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Academic OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search academic journals.",
+      "quote": "Academic OneFile\nAcademic Onefile contains 8,000 academic journals, the majority in full-text, available in HTML and PDF formats. In addition it contains hundreds of podcasts and transcripts from NPR, CNN, and the CBC, as well as full-text New York Times content from 1985.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Opposing Viewpoints",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research current debates.",
+      "quote": "Opposing Viewpoints\nCovers timely issues, from capital punishment to immigration to marijuana. This cross-curricular resource supports science, social studies, current events, and language arts classes. Informed, differing views help learners develop critical-thinking skills and draw their own conclusions.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Popular Magazines Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search popular magazines.",
+      "quote": "Popular Magazines Collection\nPopular Magazines includes 1000 of the most searched magazines across our InfoTrac product line. All the titles were selected based on the actual publication searches performed by library patrons.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health and Medicine",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find articles on fitness, pregnancy and medicine.",
+      "quote": "Health and Medicine\nUse this database to find articles on: Fitness, Pregnancy, Medicine, Nutrition, Diseases, Public Health, Occupational Health & Safety, Alcohol and Drug Abuse, HMOs, Prescription Drugs, etc. The material contained in this database is intended for informational purposes only.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Nursing & Allied Health Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research nursing and allied health.",
+      "quote": "Nursing & Allied Health Collection\nThis collection's current and authoritative content will be of use to both professionals already working in the field as well as students pursuing a nursing-focused curriculum.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Physical Therapy & Sports Medicine Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore physical therapy and sports medicine.",
+      "quote": "Physical Therapy & Sports Medicine Collection\nThis collection covers the fields of physical therapy and sports medicine, providing researchers with access to topics discussed in the field, including proven treatment techniques, experimental research theses, and many more.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Criminal Justice Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research criminal justice.",
+      "quote": "Criminal Justice Collection\nThe Criminal Justice Collection database focuses on all aspects of the criminal justice field. Publications include: American Criminal Law Review; Corrections Today; Criminal Justice; Criminal Justice Ethics; Forensic Examiner; Psychology Today; and more.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Culinary Arts Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search cooking and nutrition magazines from 1980 onward.",
+      "quote": "Culinary Arts Collection\nThe Culinary Arts Collection includes 150 of the major cooking and nutrition magazines from 1980 to present. Coverage includes thousands of searchable recipes, restaurant reviews, and industry information.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Vocations & Careers Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore careers using nearly 400 journals.",
+      "quote": "Vocations & Careers Collection\nOffering content from nearly 400 journals, this collection provides content from general career guides to highly specialized industry journals.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Spanish Reference Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Consult Spanish reference collections for ages 6–12 and high school or college students.",
+      "quote": "Britannica Spanish Reference Center\nSpanish Reference Center delivers two products in one—a reference collection for ages 6-12 and another for the high school and college ages. Separate home pages for each level allow schools and libraries to tailor the product to their users' needs, making it the only online Spanish-language database that offers age-appropriate content for everyone.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Information Science and Library Issues Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research information and library issues.",
+      "quote": "Information Science and Library Issues Collection\nInformation professionals and other knowledge workers will find information in their areas of expertise, including such topics as information infrastructure, data processing techniques, metadata architectures, and more.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Communications and Mass Media Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find material from more than 100 journals.",
+      "quote": "Communications and Mass Media Collection\nThis collection provides information from more than 100 journals focused on the communications field. Key subjects covered include: marketing, advertising and public relations, literature and writing, linguistics, and more.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Diversity Studies Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore cultural differences and contributions.",
+      "quote": "Diversity Studies Collection\nA must-have for social science, history and liberal arts coursework, this collection explores cultural differences, contributions and influences in our global community. This set includes 150 journals.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gender Studies",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Study gender through journals.",
+      "quote": "Gender Studies\nThis collection of journals aims to provide balanced coverage of this significant aspect of our culture, covering such topics as gender studies, family and marital issues, health aspects, and many more.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Military and Intelligence Database Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search articles on government policy and related topics.",
+      "quote": "Military and Intelligence Database Collection\nFind articles on governmental policies, socioeconomics effects of war, and more. Includes The Columbia Electronic Encyclopedia and The World Almanac and Book of Facts.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Pop Culture Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research popular culture.",
+      "quote": "Pop Culture Collection\nThis collection provides useful information for any researcher in a social science, history, art or liberal arts course. This collection is made up of 100 subject-appropriate full-text periodicals.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Psychology Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find articles on personality and memory.",
+      "quote": "Psychology Collection\nFind articles on personality, the human mind, memory, and more. Access hundreds of subject-appropriate full-text periodicals - many cited in the PsycINFO index.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Religion and Philosophy Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research religions and philosophies.",
+      "quote": "Religion and Philosophy Collection\nResearch religions and philosophies of the world and how they affect our daily lives. This collection includes journals relating to spirituality and ideas.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "War & Terrorism Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore causes and impacts of conflict.",
+      "quote": "War & Terrorism Collection\nA collection for students of history, social science and current events. Gain valuable insight the causes, impacts and perceptions of war and terrorism on a global scale.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "High School Edition",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find high school research material.",
+      "quote": "High School Edition\nFind information on high school research topics plus pop culture, sports, and more the arts, science, popular culture, health, people, government, history, sports and more.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "InfoTrac Student Edition",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search age-appropriate articles and reference books for secondary students.",
+      "quote": "InfoTrac Student Edition\nInfoTrac Student Edition is specifically designed for secondary school students, providing instant access to screened, age-appropriate content from magazines, journals, newspapers and reference books. The ideal alternative to random Web searching, InfoTrac Student Edition covers a wide range of subjects, from science, history and literature to political science, sports and environmental studies, offering reliable, authoritative content for classroom assignments and general reference research.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Novelist K-8 Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use a children’s readers’ advisory resource.",
+      "quote": "Novelist K-8 Plus\nCreated especially for kids (and the adults who work with them), it has a colorful, graphic-rich homepage and is very easy to use and is a great online resource for helping teachers, school media specialists, children's librarians and kids find that next great fiction read. Features include Grab and Go Book Lists on a variety of fiction and nonfiction curricular-based topics, BookTalks, Curricular Connections and feature articles by industry experts. Hundreds of hand-crafted Recommended Reads reading lists created for teens and kids are perfect for exciting even the most reluctant of readers.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Eat Your Books",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search the library collection for recipes.",
+      "quote": "Use this site (created by a Wayland resident) to find just the right recipe from our collection.",
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Eat Your Books",
+          "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://waylandlibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://waylandlibrary.org/services/library-card/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-02.txt.gz"
+    },
+    {
+      "url": "https://waylandlibrary.org/beyond-books/library-of-things/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-03.txt.gz"
+    },
+    {
+      "url": "https://waylandlibrary.org/beyond-books/e-resources/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-04.txt.gz"
+    },
+    {
+      "url": "https://waylandlibrary.org/services/loan-periods-renewals-and-overdue-charges-draft/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-05.txt.gz"
+    },
+    {
+      "url": "https://waylandlibrary.org/services/meeting-room/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-06.txt.gz"
+    },
+    {
+      "url": "https://waylandlibrary.org/beyond-books/museum-passes/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-07.txt.gz"
+    },
+    {
+      "url": "https://waylandlibrary.org/services/computers-printing-internet-access/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-08.txt.gz"
+    }
+  ]
+}

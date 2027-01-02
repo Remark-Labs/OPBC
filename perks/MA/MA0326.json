@@ -1,0 +1,651 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Westford residents of any age can register with proof of residence. Identification must show name and current legal address.",
+      "quote": "Upon proof of residence, any Westford resident may register for a Merrimack Valley Library Consortium (MVLC) library card, which may be used at the J. V. Fletcher Library, any of the other MVLC libraries, and across the Commonwealth. There is no minimum age requirement. Residents in good standing with other cities and towns in the MVLC network may use their home town’s card at the J. V. Fletcher Library.\nResident of Towns not in MVLC: Massachusetts residents outside of the MVLC Network may register by presenting a valid library card from their home town library or by registering for a library card in-person. Identification (i.e. driver’s license, mail, student ID, paystub) is necessary\nIdentification\nTo register, patrons must present an acceptable form of identification showing name and current legal address. Acceptable ID includes a driver’s license, tax bill, a checkbook with a current address, or a utility bill.",
+      "url": "https://westfordlibrary.org/services/library-cards-borrowing/",
+      "date_read": "2027-01-02"
+    },
+    "non_residents": {
+      "details": "Massachusetts residents outside MVLC can present a home library card or register in person with identification.",
+      "quote": "Resident of Towns not in MVLC: Massachusetts residents outside of the MVLC Network may register by presenting a valid library card from their home town library or by registering for a library card in-person. Identification (i.e. driver’s license, mail, student ID, paystub) is necessary",
+      "url": "https://westfordlibrary.org/services/library-cards-borrowing/",
+      "date_read": "2027-01-02"
+    },
+    "non_resident_fee": "unknown",
+    "statewide": {
+      "details": "Westford cards can be used across the Commonwealth. Massachusetts residents outside MVLC may register.",
+      "quote": "Upon proof of residence, any Westford resident may register for a Merrimack Valley Library Consortium (MVLC) library card, which may be used at the J. V. Fletcher Library, any of the other MVLC libraries, and across the Commonwealth. There is no minimum age requirement. Residents in good standing with other cities and towns in the MVLC network may use their home town’s card at the J. V. Fletcher Library.\nResident of Towns not in MVLC: Massachusetts residents outside of the MVLC Network may register by presenting a valid library card from their home town library or by registering for a library card in-person. Identification (i.e. driver’s license, mail, student ID, paystub) is necessary",
+      "url": "https://westfordlibrary.org/services/library-cards-borrowing/",
+      "date_read": "2027-01-02"
+    },
+    "reciprocal": {
+      "details": "MVLC residents in good standing may use their hometown cards.",
+      "quote": "Upon proof of residence, any Westford resident may register for a Merrimack Valley Library Consortium (MVLC) library card, which may be used at the J. V. Fletcher Library, any of the other MVLC libraries, and across the Commonwealth. There is no minimum age requirement. Residents in good standing with other cities and towns in the MVLC network may use their home town’s card at the J. V. Fletcher Library.",
+      "url": "https://westfordlibrary.org/services/library-cards-borrowing/",
+      "date_read": "2027-01-02"
+    },
+    "online_signup": {
+      "details": "Massachusetts residents without an MVLC card can get an eCard for immediate electronic access. Register in person to borrow physical materials.",
+      "quote": "An eCard is a Merrimack Valley Library Consortium (MVLC) library card that allows you immediate access to resources, such as e-books, e-audiobooks, e-magazines, streaming music and video, and databases.\nThe eCard is for those who do not already have an MVLC library card. You must be a resident of Massachusetts.\nIf you wish to take out books, DVDs, etc., you must come in and register for a library card with the proper identification (please see above).\nApply to get your eCard now",
+      "url": "https://westfordlibrary.org/services/library-cards-borrowing/",
+      "date_read": "2027-01-02"
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Loan periods",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Generally unlimited items for three weeks. DVDs circulate for one week. Return launch pads to the original desk.",
+      "quote": "In general, patrons may take out as many items as they wish for a period of 3 weeks.\nCertain special loan periods may apply. Though items may be returned in the library book drop, launch pads must be returned to the desk where it was checked out.\nThe exceptions to this policy are:\nBest Sellers3 Weeks\n*Friends’ Bestseller Collection Titles3 Weeks\nDVD’s1 Week\nMuseum Passes1 Day",
+      "url": "https://westfordlibrary.org/services/library-cards-borrowing/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Friends’ Bestseller Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Browse new bestsellers at the library.",
+      "quote": "*The FBC titles are a Friends Funded collection The FBC assures patrons that we have a browsing collection of new, bestsellers when they visit the Library; otherwise, new titles would most likely only be available via a waiting list. If you would like to further support this collection, please consider a Friends membership.",
+      "url": "https://westfordlibrary.org/services/library-cards-borrowing/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Renew in person, by telephone or remotely unless requested by someone else.",
+      "quote": "Library materials may be renewed in person, by telephone, or remotely unless requested by another patron. When renewing by telephone, patrons must provide the barcode number on their library card.",
+      "url": "https://westfordlibrary.org/services/library-cards-borrowing/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Reserve circulating items in person or by phone.",
+      "quote": "Circulating\nitems may be reserved in person or by telephone at any Public Service Desk.",
+      "url": "https://westfordlibrary.org/services/library-cards-borrowing/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "MVLC interlibrary loan",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Network requests generally arrive within a week.",
+      "quote": "Patrons\nmay request items from other libraries through our Inter-Library Loan (ILL)\nservice. ILL requests from within the MVLC Network generally arrive within a\nweek.",
+      "url": "https://westfordlibrary.org/services/library-cards-borrowing/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Overdue fines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "No fines for overdue items.",
+      "quote": "The\nJ. V. Fletcher Library is interested in having materials returned, not in\ncollecting fines. Unlike many libraries, we do NOT charge fines for overdue\nitems. We are pleased that our patrons generally respect this privilege, and\nreturn their materials promptly.",
+      "url": "https://westfordlibrary.org/services/library-cards-borrowing/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Orion StarBlast Telescope",
+      "limits": "One week. Replacement costs $150.",
+      "restrictions": "Ages 18 and older with photo ID and library card. Local holds and in-person returns only.",
+      "details": "Borrow a reflector telescope and accessories.",
+      "quote": "Orion StarBlast Telescope\nThe Starblast is a 4.5 inch reflector telescope mounted on a rotating base. Unit contains a copy of the National Audubon Society Pocket Guide to Constellations and peripheral parts.\nThe library is not liable for any injuries incurred as the result of telescope use. The telescope should be used on a stable, sturdy table and one should never look at the sun directly as permanent eye damage could result.\nTelescope must be borrowed from and returned to the library from which it was borrowed. Borrowers must be 18 or older, picture ID and library card required.\nLoan Period: 1 week\nPlace a hold.\nReplacement cost: $150",
+      "url": "https://westfordlibrary.org/services/library-of-things/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "In addition to traditional library items (books, magazines, etc.) the library also has some “non-traditional items” to loan. This collection will grow in the future along with our building project. Stay tuned!\nItems must be borrowed from and returned to the J.V. Fletcher Library.\nItems should not be returned in the Book Drop.\nLocal holds only.",
+          "url": "https://westfordlibrary.org/services/library-of-things/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Wi-Fi hotspots",
+      "limits": "Replacement costs $100.",
+      "restrictions": "Ages 18 and older. Local holds only. Pick up and return at Information Services.",
+      "details": "Borrow a T9 hotspot for up to 15 connections.",
+      "quote": "WiFi Hotspots\nThe T9 model is a 4G Mobile Hotspot that simultaneously supports 15 device connections through built-in Wi-Fi Access Points. With advanced 4G technology and multiband support, T9 provides seamless wireless data connection whenever needed, wherever it goes.\nHotspot must be borrowed from and returned to the library from which it was borrowed. Borrowers must be 18 or older. Local holds only. Pick up and return to the Information Services Desk. Please do not place this item in the book drop.\nThe library has 4 Hotspots to loan,\nPlace a hold.\nReplacement cost: $100",
+      "url": "https://westfordlibrary.org/services/library-of-things/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Kill A Watt Meter",
+      "limits": "Replacement costs $35.",
+      "restrictions": "Local holds only. Collect and return at the Main Desk.",
+      "details": "Measure appliance energy usage.",
+      "quote": "Kill A Watt Meter\nConsumers can monitor and project energy costs and find out what electric devices cost to operate. The Kill a watt electricity usage monitor assesses the efficiency of home appliances; provides the ability to determine electrical expense by the day, week, month or year; and can be used to evaluate the quality of the electrical power from a utility company by monitoring voltage, line frequency, and power factor.\nPick up and return to the Main Desk.\nPlace a hold.\nReplacement Cost: $35",
+      "url": "https://westfordlibrary.org/services/library-of-things/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "In addition to traditional library items (books, magazines, etc.) the library also has some “non-traditional items” to loan. This collection will grow in the future along with our building project. Stay tuned!\nItems must be borrowed from and returned to the J.V. Fletcher Library.\nItems should not be returned in the Book Drop.\nLocal holds only.",
+          "url": "https://westfordlibrary.org/services/library-of-things/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Access World News",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read local and international news.",
+      "quote": "Access World News\nExplore and stay informed on local, national and international topics, people and events in areas such as business, health, education, jobs and careers, political and social issues and more. Features a wide variety of credible, vetted news sources from around the world to around the corner. Also available remotely 24/7 on any device.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "American Ancestors (formerly called New England Ancestors)",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search genealogical resources.",
+      "quote": "American Ancestors (formerly called New England Ancestors)\nSearch a variety of genealogical resources specific to New England including: Massachusetts Vital Records through 1910, New York Probate Records (1787-1835), Social Security Death Index, church records, census, tax, and voter lists, diaries and journals, land records, military records, and published genealogies and biographies.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search census, court and other genealogy records.",
+      "quote": "Ancestry.com Library Edition\nThis extensive genealogy database includes over 1.5 billion names. Search records from the U.S. census, military records, court, land, and probate records, vital and church records, passenger lists, and more!",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "BookBrowse",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find reading recommendations.",
+      "quote": "BookBrowse\nLooking for your next great read? Find it at “BookBrowse” your guide to exceptional books! Search for book information by theme, read-alikes, book club resources, articles and reviews, and much more! This exciting new database can be accessed from the library or from home with your Westford Library card number.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Boston Globe Historical Archives (1872-1991)",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read article images and full text from 1872–1991.",
+      "quote": "Boston Globe Historical Archives (1872-1991)\nIncludes full-text and article images from 1872-1991. To search the full text of the Boston Globe from 1980 to the present, please scroll down and log onto “Massachusetts Newspapers- Proquest”.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports Online",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find ratings and expert buying advice.",
+      "quote": "Consumer Reports Online\nSearch 1000+ ratings, reviews, expert buying advice, product comparisons, consumer user reviews, and product video clips on everything from baby gear to SUVs.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "CultureGrams",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Consult country reports.",
+      "quote": "CultureGrams\nIn-library access link\nCultureGrams provides up to date reports on over 200 countries, every U.S. state, and all 13 Canadian provinces and territories. Access information on history, culture, population, politics, and more. The database is organized into four sections “World Edition”, “Kids Edition” (kid’s eye-view of daily life in countries around the world), “States Edition”, and a “Provinces Edition”.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Eagle-Independent (formerly the Westford Eagle)",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search full text from June 2019 to May 2022.",
+      "quote": "Eagle-Independent (formerly the Westford Eagle)\nStarting in June 2019, the Chelmsford Independent, the Littleton Independent and the Westford Eagle combined to become the Eagle-Independent. Search the full text of the Eagle-Independent from 6/7/2019 to 5/6/2022. For Westford Eagle articles, click on this link.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Encyclopedia Britannica",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore the online encyclopedia.",
+      "quote": "Encyclopedia Britannica\nExplore the updated online encyclopedia with hundreds of thousands of articles, biographies, videos, images, and web sites. This database is funded by the Massachusetts Board of Library Commissioners.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Freegal",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Stream music three hours daily and download five tracks weekly.",
+      "quote": "Freegal\nStreaming Music\n“Freegal® Music is a free music service from your library. Freegal offers 3 hours of streaming per day and 5 downloads per week. The catalog includes 16 million+ songs, millions of albums, hundreds of curated playlists, thousands of audio books and thousands of music videos. In total the collection is comprised of music from over 40,000+ labels with music that originates in over 100 countries. Free apps are available at the App Store and Google Play.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale E-Books",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Browse encyclopedias and reference books.",
+      "quote": "Gale E-Books\nExplore this database of encyclopedias and reference sources within the Gale eBooks platform. For multidisciplinary research.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Health and Medicine",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search nursing and allied health publications.",
+      "quote": "Gale Health and Medicine\nSearch the full text of nursing and allied health journals, newspapers, medical reference books, and health pamphlets. This database is funded by the Massachusetts Board of Library Commissioners.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale In Context: Opposing Viewpoints",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Compare views on current issues.",
+      "quote": "Gale In Context: Opposing Viewpoints\nFind overviews, news, and opinions on hundreds of today’s important social issues.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Leadership and Management",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find leadership and management research.",
+      "quote": "Gale Leadership and Management\nSearch for articles on leadership and management.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Agriculture",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read agriculture periodicals.",
+      "quote": "Gale OneFile: Agriculture\nAccess current and authoritative periodical content covering agriculture and its related fields.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Business",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search business publications.",
+      "quote": "Gale OneFile: Business\nUse this database to search nearly 4,000 leading business & trade publications including content from Predicasts Overview of Markets & Technology (PROMT), as well as international company profiles and all business and management topics. This database is funded by the Massachusetts Board of Library Commissioners.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Culinary Arts",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search culinary publications.",
+      "quote": "Gale OneFile: Culinary Arts\nFind a variety of information from major cooking and nutrition magazines as well as key reference titles.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Diversity Studies",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore diversity studies periodicals.",
+      "quote": "Gale OneFile: Diversity Studies\nAccess a range of periodical content to explore cultural differences, contributions, and influences in the global community.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Economics and Theory",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find business and economics information.",
+      "quote": "Gale OneFile: Economics and Theory\nDiscover content useful for starting a business, marketing a product, developing policy, analyzing trends, and more.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Gender Studies",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research gender studies.",
+      "quote": "Gale OneFile: Gender Studies\nDiscover balanced coverage of topics related to gender studies, family and marital issues, and more.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: High School Edition",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research topics for high school students.",
+      "quote": "Gale OneFile: High School Edition\nThis database is geared towards high school students with access to a variety of indexed and full-text magazines, newspapers and reference books for information on current events, the arts, science, popular culture, health, people, government, history, sports, and more. This database is funded by the Massachusetts Board of Library Commissioners.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Home Improvement",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research home improvement.",
+      "quote": "Gale OneFile: Home Improvement\nSearch home improvement topics such as architectural techniques, tool and material selection, zoning requirements, and more.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Gale OneFile: News",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search news publications.",
+      "quote": "Gale OneFile: News\nProvides access to more than 2,300 major U.S. regional, national, and local newspapers, as well as leading titles from around the world. It also includes thousands of images, radio and TV broadcasts and transcripts. This database is funded by the Massachusetts Board of Library Commissioners.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile: Nursing & Allied Health",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read nursing and allied health journals.",
+      "quote": "Gale OneFile: Nursing & Allied Health\nProvides access to academic journals and other reference content covering all aspects of the nursing profession, from direct patient care to health care administration. The database offers current and authoritative content for professionals already working in the field as well as students pursuing a nursing-focused curriculum. This database is funded by the Massachusetts Board of Library Commissioners.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Stream films, documentaries, courses and Kanopy Kids.",
+      "quote": "Kanopy\nStreaming Movies\nStream thousands of classic movies, documentaries, independent films, The Great Courses, The Criterion Collection, and access the Kanopy Kids film and TV collection.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow free eBooks and audiobooks.",
+      "quote": "Libby\nBorrow ebooks, audiobooks, magazines, and more from your local library for free! Libby is the newer library reading app by OverDrive, loved by millions of readers worldwide.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Lowell Sun",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search the text of The Lowell Sun.",
+      "quote": "Lowell Sun\nSearch the full text of The Lowell Sun from 2001 to the present.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "New York Times (Off-site Use)",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read the newspaper remotely for 24 hours.",
+      "quote": "New York Times (Off-site Use)\nBrowse the New York Times digital newspaper from your home. Access lasts for 24 hours. The code is auto-filled in the text box. Simply click “redeem” to access the content.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "New York Times (On-site Use)",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read the digital newspaper with an account inside the library.",
+      "quote": "New York Times (On-site Use)\nCreate an account using your email to be granted access to the New York Times digital newspaper from within the library.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "New York Times Cooking (Off-site Use)",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use recipes and cooking tools from home for 24 hours per redemption.",
+      "quote": "New York Times Cooking (Off-site Use)\nAn inspiring cooking guide, innovative and interactive kitchen tool, and diverse recipe collection that helps home cooks of every level discover, save and organize the world’s best recipes, while also helping them become better, more competent cooks. Access from home for 24 hours per redemption code. The code is auto-filled in the text box. Simply click “redeem” to access the content.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newspaper Archive",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search historical Massachusetts newspapers. The page flags a temporary Lowell Sun coverage gap for 1978–2010.",
+      "quote": "Newspaper Archive\nContains the full text of historical Massachusetts newspapers, including the Lowell Sun from 1879-2010 and the Boston Globe from 1784-1977. *Please note, access to The Lowell Sun from 1978-2010 is temporarily unavailable through this database while the distributer negotiates a new copyright agreement with the publisher. 7/29/24",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find similar titles, series and discussion guides free with an MVLC card.",
+      "quote": "Novelist Plus\nA reader’s advisory database which helps readers find lists of works by a particular author, helps identify similar authors and titles, series lists, and selected book discussion guides. Funded by the Merrimack Valley Library Consortium, and free to all MVLC library cardholders.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus K-8",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find children’s titles and reading guides from home with an MVLC card.",
+      "quote": "Novelist Plus K-8\nA reader’s advisory database that includes children’s literature and helps readers find lists of works by a particular author, helps identify similar authors and titles, series lists, and selected book discussion guides. Funded by the Merrimack Valley Library Consortium, and free to all MVLC library cardholders. Connect from home",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "PebbleGo – Animals and Biographies",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore animals and biographies.",
+      "quote": "PebbleGo – Animals and Biographies\nYouth-Oriented\nDiscover animals and learn about new people (biographies).",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Peterson’s Career & Test Prep",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research colleges and graduate programs.",
+      "quote": "Peterson’s Career & Test Prep\nSearch thousands of college and graduate schools, identify scholarships, take practice tests, create resumes, and explore careers.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Salem Press History",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search historical reference works.",
+      "quote": "Salem Press History\nSearch the full text of the Salem Reference sets: The Fifities, Sixties, Seventies, Eighties, and Nineties in America, Historical Encyclopedia of American Business, Milestone Documents in American History (inlcudes primary documents), Milestone Documents of American Leaders (includes primary documents), and Musicians and Composers of the Twentieth Century.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Transparent Language",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Study over 120 languages.",
+      "quote": "Transparent Language\nLearn over 120 languages with interactive lessons, vocabulary practice, pronunciation tools, and progress tracking.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "U.S. Newsstream",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search U.S. news.",
+      "quote": "U.S. Newsstream\nU.S. Newsstream lets you search current U.S. news content, plus archives back into the 1980s. It features top newspapers, wires, broadcast transcripts, blogs and news sites in full-text format. Access it in the library, or from home with your Westford library card number.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Value Line",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research stocks and company information.",
+      "quote": "Value Line\nValue Line Investment Survey and Small and Mid Cap Edition Database – The Weekly Value Line Investment Survey is one of the most widely used independent investment information services in the world. Its up-to-date issues are a comprehensive reference that has useful information for virtually every investor. Every week, about 135 stocks in seven or eight industries are covered. The Small and Mid-Cap Edition features consensus earnings estimates for many companies, a business description of each company, including recent corporate developments, and Value Line’s Performance Ranks, designed to predict relative price performance over the next six to 12 months.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Westford Eagle",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search issues from August 2005 to May 2019.",
+      "quote": "Westford Eagle\nSearch the full text of the Westford Eagle from 8/11/2005 to 5/31/2019. For Westford news from 2019-2022, search the Eagle-Independent.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Westford Eagle (Historical: On-Site Use)",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search issues from 1977 through December 2011 inside the library only.",
+      "quote": "Westford Eagle (Historical: On-Site Use)\nSearch the full text of the Westford Eagle from 1977 to December 2011. This resource can only be accessed within the library.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Westford Eagle (Historical)",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search issues from 1970 to 1976 from home or at the library.",
+      "quote": "Westford Eagle (Historical)\nSearch the full text of the Westford Eagle from 1970 to 1976 from home or at the library.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "WorldCat",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search library catalogs worldwide.",
+      "quote": "Worldcat\nSearch the catalogs of libraries worldwide!",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow magazines for free.",
+      "quote": "Libby\nBorrow ebooks, audiobooks, magazines, and more from your local library for free! Libby is the newer library reading app by OverDrive, loved by millions of readers worldwide.",
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum passes",
+      "limits": "One day.",
+      "restrictions": "unknown",
+      "details": "Reserve online using a J.V. Fletcher card.",
+      "quote": "Use these links to reserve museum passes online, using your J.V. Fletcher library card. Museum passes are sponsored by the Friends of the J.V. Fletcher Library, Inc.",
+      "url": "https://westfordlibrary.org/services/museum-passes/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Museum Passes1 Day",
+          "url": "https://westfordlibrary.org/services/library-cards-borrowing/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Commonwealth Catalog",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow from participating Massachusetts libraries and colleges beyond MVLC. Delivery normally takes up to two weeks.",
+      "quote": "We can also borrow items through the Commonwealth Catalog (ComCat). This catalog includes many Massachusetts public libraries and state colleges outside of MVLC. Delivery time is usually up to two weeks.",
+      "url": "https://westfordlibrary.org/research/inter-library-loan/",
+      "date_read": "2027-01-02"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://westfordlibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://westfordlibrary.org/services/library-cards-borrowing/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-02.txt.gz"
+    },
+    {
+      "url": "https://westfordlibrary.org/services/library-of-things/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-03.txt.gz"
+    },
+    {
+      "url": "https://westfordlibrary.org/research/databases-a-z/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-04.txt.gz"
+    },
+    {
+      "url": "https://westfordlibrary.org/services/",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://westfordlibrary.org/research/",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://westfordlibrary.org/services/museum-passes/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-07.txt.gz"
+    },
+    {
+      "url": "https://westfordlibrary.org/research/inter-library-loan/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-08.txt.gz"
+    }
+  ]
+}

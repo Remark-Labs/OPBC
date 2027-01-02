@@ -2745,6 +2745,35 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-02 · Worker 5 · Batch 28
+- MA0311 applied the more specific Library of Things rules to the examples on the borrowing page. Omitted directory fragments that lack an offer sentence and retained the recipe search sentence only.
+- MA0312 technology and printing pages disagree on printing, copying and scanning rates. Retained both sources and left prices unknown. The card policy specifies documented student and taxpayer waivers for out-of-state cards.
+- MA0314 two service links redirected to identical online-services text with different fragments. Counted each perk once. Community Cutlery is offered through the Wellfleet Recycling Committee.
+- MA0297 and MA0305 are pending same-host identity evidence. No further visits after eight library pages each.
+- MA0313 used the Library of Things availability sentence and the individual entries from the categorized list. Avoided repeating items from the alphabetical index and combined duplicate listings. Location confirmed on the branches page.
+- MA0318 omitted 3D printing because the page says requests are suspended. Kept sewing machine use in the library separate from take-home loans.
+- MA0319 excluded redemption credentials and retained the Salem Witch Museum pass exclusions. Used the library’s own policy for e-reader requirements and photocopy prices.
+- MA0321 and MA0323 held after eight pages because none contained the full roster name and location together.
+- MA0317 retained separate loan rules for hotspots, telescopes and the general collection. Pass details were in a file, so only HTML eligibility and reservation terms were used.
+- MA0320 uses the common borrowing sentence and the corresponding inventory entry for each Library of Things item. Kept eCard exclusions separate from in-person eligibility. Omitted Boston’s separate eCard offer.
+- MA0324’s reproduction policy gives the library’s own required credit line. Used its precise name and municipality. Applied the stricter over-18 requirement specifically to hotspot loans.
+- MA0325 lists an old hotspot renewal date on the Things page. Used the explicit FAQ loan terms. Omitted services offered through a separate Boston card.
+- MA0326’s public Visit section confirms Westford despite a street change from the survey. Omitted conflicting MVLC membership totals.
+- MA0330 and MA0331 remain pending. A cross-host CMS robots redirect and a denied robots request did not establish permission or downtime.
+- MA0329 omitted the discontinued Freegal service and conflicting AskART and Asian Life labels. The home delivery page confirms card requirements for that service only.
+- MA0333 held after the town’s robots file redirected to a separate hosting domain. No page was read on the town host.
+- MA0332 used the official town library department at the redirected path over HTTPS. The borrowing page contains eCard eligibility and conversion terms. Omitted PDF policies.
+- MA0334 states that BPL patrons receive Kanopy tickets. Did not attribute these to Whitman. The Massachusetts Parks Pass is restricted to adult Whitman cardholders.
+- MA0335’s museum pass loan row gives a limit without a sentence offering the pass. Omitted it. Used the library’s direct descriptions of research and tutoring services.
+- MA0336 uses Meekins Library. Its 2 Williams Street, Williamsburg, MA 01096 matches the original survey’s 2 WILLIAMS ST. and ZIP. Preserved the intervening P.O. Box 772 in the address excerpt.
+- MA0337 did not specify a billing period for out-of-state cards. Kept it unknown. Excluded the expired 2026 maze pass and distinguished the two loan periods.
+- MA0338 listed Things without a borrowing sentence. Omitted those items. Used pass rules with each named venue and omitted unconfirmed pass formats.
+- MA0339 applied the specific age and holds rules on the technology page alongside the Things page residency rule. Omitted the separate Boston eCard program.
+- MA0341 used the town’s library page and its pass list. Left admission amounts unknown and omitted the PDF. Statewide programs available independent of a card were not attributed to Windsor.
+- MA0340 used the specific late fee for returnable passes despite general fine-free wording. Applied the Kids Library of Things renewal rules only to that collection.
+- MA0342 states the JFK discount requires only a Massachusetts library card. Omitted the separate museum loan table because the merged columns were ambiguous.
+- MA0343 applied the resident-only rule from the Things page together with the two-week hotspot terms on the technology page. Database names alone did not establish individual access conditions.
+
 ## 2027-01-02 · Worker 5 · Batch 27
 
 - MA0275 excluded a paused hotspot program, an expired Samuel Slater Experience pass and equipment supported only by a list. The JFK discount requires a Massachusetts library card, with no separate pass.
