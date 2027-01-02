@@ -6381,3 +6381,17 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - TX0030 remains pending after eight pages. The main branch address lacks city and state together on the same page.
 - TX0048’s [county page](https://www.jeffdaviscounty.texas.gov/page/CountyLibrary) identifies Jeff Davis County Library and gives its hours. The separate library site excludes automated access. No service was inferred from the contact information.
 - TX0042’s [contact page](https://www.farmersvilletx.com/library/page/contact-us) says 203 Orange Street. The survey says 203 Orange Ave. That discrepancy remains unresolved. No alias was approved. The city’s [Libby page](https://www.farmersvilletx.com/library/page/e-books-libby-app) separately pairs the full roster name with Farmersville, TX.
+
+### Shard 3 · Texas · 2027-01-02
+
+- TX0050’s robots rules exclude the library services paths for resident cards and research tools. No request went to either path. The [branch list](https://www.fortworthtexas.gov/departments/library/branches) identifies the community library at 200 Texas Street, distinct from the city hall footer and History Center.
+- TX0045’s county page says Wilson County Libraries and lists 1103 4th Street in Floresville. The linked library site gives the full survey name and matching location. Services and card terms are cited to the library site.
+- TX0054’s [home page](https://www.frionalibrary.org/) prints ZIP 79005. The directory and survey use 79035. The page matches the exact library name and Friona, Texas. The snapshot preserves the printed ZIP without correction.
+- TX0056’s [site](https://rosenberg-library.org/) uses Sealy Ave. where the survey has Sealy St. The exact library name and Galveston, Texas appear together. The street suffix was not used for an alias.
+- TX0061 and TX0064 show an electronic resources suspension notice. The catalog listings alone were not treated as active subscriptions. The Gilmer Mirror digitization announcement at Upshur County separately directs readers to the archive.
+- TX0070 redirected its robots request to a path on cms3.revize.com. That host’s robots rules excluded the path, so no library content was requested.
+- TX0077 remains pending. [Groveton’s library page](https://cityofgroveton.com/public-library/) lists Ethel Reese Library at 126 W. 1st St., while the survey has Ethel R Reese Public Library at 125 W First St. The street number difference prevents a name variant match.
+- TX0062’s directory host failed certificate verification. The [Georgetown catalog](https://catalog.georgetowntexas.gov/catalog/) identifies the library by name and address. No certificate checks were disabled.
+- TX0068 remains pending. The [city page](https://www.arlingtontx.gov/City-Services/Library) lists a municipal address, insufficient to match a library name variant. The linked library host disallows GPTBot.
+- TX0072 and TX0079 remain pending. Grand Saline’s website returned 404 on both the home and About Us paths. No verified current site was found for Gruver. Neither was classified as having no website.
+- TX0071’s interlibrary loan page announces a break through January 4, 2027. The citation and service name preserve the temporary suspension.
