@@ -23,11 +23,18 @@
       "type": "ebooks_and_audiobooks",
       "name": "OverDrive partner borrowing",
       "limits": "unknown",
-      "restrictions": "unknown",
-      "quote": "You can use your Finger Lakes Library System card to borrow titles from these partner libraries: Four County Library System OWWL Library System Southern Tier Library System",
-      "url": "https://flls.overdrive.com/flls-visitor/content/support/members",
-      "date_read": "2027-01-01",
-      "details": "Use a Finger Lakes card for digital borrowing from Four County, OWWL and Southern Tier."
+      "restrictions": "Finger Lakes Library System card.",
+      "quote": "You can use your Finger Lakes Library System card to borrow titles from these partner libraries:\nFour County Library System\nOWWL Library System\nSouthern Tier Library System",
+      "url": "https://flls.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "details": "Use a Finger Lakes card for digital borrowing from Four County, OWWL and Southern Tier.",
+      "additional_sources": [
+        {
+          "url": "https://flls.overdrive.com/support/card",
+          "date_read": "2027-01-02",
+          "quote": "Powers Library"
+        }
+      ]
     },
     {
       "type": "borrowing_holds_and_fines",
@@ -169,11 +176,6 @@
   ],
   "pages_read": [
     {
-      "url": "https://powerslibrary.org/",
-      "date_read": "2027-01-01",
-      "snapshot": null
-    },
-    {
       "url": "https://powerslibraryny.org/",
       "date_read": "2027-01-01",
       "snapshot": null
@@ -199,14 +201,14 @@
       "snapshot": null
     },
     {
-      "url": "https://flls.overdrive.com/flls-visitor/content/support/members",
-      "date_read": "2027-01-01",
-      "snapshot": "2027-01-01-07.txt.gz"
-    },
-    {
       "url": "https://www.flls.org/public/",
       "date_read": "2027-01-01",
       "snapshot": "2027-01-01-08.txt.gz"
+    },
+    {
+      "url": "https://flls.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-finger-partners-2027-01-02.txt.gz"
     }
   ]
 }

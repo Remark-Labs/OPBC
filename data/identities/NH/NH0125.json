@@ -1,13 +1,42 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.troylibrary.us/",
-    "https://www.troylibrary.us/about-us/",
-    "https://www.troylibrary.us/conference-room/",
-    "https://www.troylibrary.us/home-old/interlibrary-loan-request/",
-    "https://www.troylibrary.us/home-old/renew-items/",
-    "https://www.troylibrary.us/troy/",
-    "https://nh.overdrive.com/support/card"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.troylibrary.us/about-us/",
+      "name": "Gay-Kimball Library",
+      "location": "Troy, NH",
+      "date_read": "2027-01-01",
+      "snapshot": "id-nh-local-2027-01-01.txt.gz",
+      "sources": [
+        "https://www.troylibrary.us/",
+        "https://www.troylibrary.us/about-us/",
+        "https://www.troylibrary.us/conference-room/",
+        "https://www.troylibrary.us/home-old/interlibrary-loan-request/",
+        "https://www.troylibrary.us/home-old/renew-items/",
+        "https://www.troylibrary.us/troy/"
+      ]
+    },
+    {
+      "url": "https://nh.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-nh-member-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://nh.overdrive.com/support/card"
+      ],
+      "linked_to": "https://www.troylibrary.us/about-us/"
+    },
+    {
+      "url": "https://nhsl.libguides.com/nhdbpatron/account",
+      "date_read": "2027-01-02",
+      "snapshot": "nhdb-reader-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://nhsl.libguides.com/nhdbpatron/account"
+      ],
+      "linked_to": "https://nh.overdrive.com/support/card"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

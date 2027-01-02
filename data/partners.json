@@ -609,5 +609,41 @@
     "membership_urls": [
       "https://plumcreeklibrary.overdrive.com/support/card"
     ]
+  },
+  "https://publiclibraries.com/state/new-hampshire/": {
+    "state": "NH",
+    "role": "directory",
+    "heading": "New Hampshire Public Libraries",
+    "match": "office_row",
+    "vendor_urls": [
+      "https://nh.overdrive.com/support/card"
+    ]
+  },
+  "https://nh.overdrive.com/support/card": {
+    "state": "NH",
+    "role": "vendor",
+    "heading": "Support - New Hampshire State Library - OverDrive",
+    "match": "name",
+    "member_labels": {
+      "NH0221": {
+        "name": "Patten Library",
+        "local_url": "https://publiclibraries.com/state/new-hampshire/"
+      }
+    }
+  },
+  "https://nhsl.libguides.com/nhdbpatron/account": {
+    "state": "NH",
+    "role": "vendor",
+    "match": "collection",
+    "heading": "New Hampshire Downloadable Books: For Readers: Your Account & Settings",
+    "service": "New Hampshire Downloadable Books",
+    "quote": "New Hampshire Downloadable Books is a collaboration of more than 200 New Hampshire public libraries and the New Hampshire State Library. Patrons of participating public libraries have access to a large collection of digital audiobooks, eBooks, and magazines.",
+    "types": [
+      "ebooks_and_audiobooks",
+      "newspapers_and_magazines"
+    ],
+    "membership_urls": [
+      "https://nh.overdrive.com/support/card"
+    ]
   }
 }

@@ -107,6 +107,18 @@ and library classification checks. Only the words “public”, “free”,
 at the end. Other words must match in order. The roster name must be unique
 in its state and the alternate cannot match another system there.
 
+For Finger Lakes Library System, a `parent` proof saves the public
+guide heading, member section, county, town, exact link target and
+New York service area statement. Use `linked_to` for the independently
+verified library site. The parent proof covers only the public guide,
+member directory, One Card and interlibrary loan pages. Preserve the
+original URL scheme and host when recording a directory link.
+[Ovid](../data/identities/NY/NY0149.json) and Groton require the same
+domain in a second directory with the library name and county. That
+directory establishes membership only. For OverDrive partner borrowing
+save the named member and the complete lending statement on the same
+page. Both proofs must point to the same verified library.
+
 For Minnesota’s Arrowhead Library System, a `parent` proof saves the
 directory heading and a single entry with the library name, phone and
 full address. Check the name, town, state, ZIP and phone against the survey.
@@ -223,6 +235,14 @@ line in the dated snapshot, plus the evidence below.
   [Lake City](../data/identities/MN/MN0081.json) names its town and
   southeastern Minnesota in adjoining sentences. Its proof also requires
   the independent office row and SELCO membership.
+- For New Hampshire Downloadable Books, combine the state reader guide
+  with the exact entry in the provider list. Patten Library requires the
+  independently matched [North Haverhill office](../data/identities/NH/NH0221.json).
+  Only the exact municipality can be omitted from that system’s name and
+  no other New Hampshire system may have Patten in its name. Chichester’s
+  municipal “Town Library” label requires the full survey address and
+  the office phone immediately following the ZIP.
+
 - Minnesota `member_labels` in the partner registry bind a reviewed provider
   spelling to a single survey ID and verified local page. Preserve the
   entire entry, including any county or combined label. Check each county

@@ -86,6 +86,20 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · New Hampshire digital collection
+
+- Checked 18 flagged systems. All have verified source links. Confirmed wrong assignments 0. Removed 0 perks and re-cited 36 local perks. Re-cited the state book entry and added a separate state magazine entry. The state reader guide explicitly names all three formats, eligibility, book loan limits and magazine availability. The earlier collection policy described possible formats.
+- Matched the provider’s exact library entry to eight local sites and ten independent directory rows. Each row agrees with the survey name, street, municipality, county, ZIP and phone. The only New Hampshire survey name containing Patten is Patten-North Haverhill Library. Accepted “Patten Library” only with that office match and a check that dropping the exact town accounts for the entire difference. Kept Hill Library in Strafford separate from Hill Public Library in Hill.
+- Chichester’s town page labels its address “Town Library” and gives the survey street, town, state, ZIP and phone together. Troy’s About page joins the library name and address without spaces. Tarbell’s title-only homepage remains an access finding in the review. Its benefit evidence comes from the member list and guide. Used Gilsum’s verified municipal library page because a directory phone differed from the survey.
+- Retained every local review, including the access exclusions. None of these partner sources establishes local sign-up or card fees.
+
+## 2027-01-02 · Finger Lakes member links and lending partners
+
+- Checked 19 New York records containing 385 perks. All 19 now have complete source attribution. Confirmed wrong-library assignments 0. Removed 0 perks and re-cited 6. Local access reviews and retry history are unchanged.
+- Used the saved public guide’s county, town and exact link. Matched 17 to verified library websites. Waterloo’s lowercase state code appears with the survey street and ZIP. The Weedsport link uses HTTP. Phillips and Newfield list www links while their verified library pages use the same domains without www.
+- For Ovid and Groton, matched the same town links against the named county entries in Seneca Falls Library’s directory. Neither is a local read. Removed Seneca Falls citations from four online hold claims because the parent guide directly states that benefit.
+- Dropped the obsolete Powers domain from content sources. No benefit relied on it. Kept the finding in its local review. Re-cited Powers and Cortland partner borrowing from one provider page naming each library and all three lending systems. Checked the remaining directory evidence from saved text and links without new requests to local or regional library sites.
+
 ## 2027-01-02 · Plum Creek e-books and CareerForce offices
 
 - Checked 21 Minnesota systems against the saved sources. Closed 19 outstanding identity reviews and rechecked the two previously verified records. Confirmed wrong-library assignments 0. Re-cited 21 local perks, removed two and added one regional e-book entry. Local access exclusions remain open.
@@ -6458,3 +6472,14 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - TX0068 remains pending. The [city page](https://www.arlingtontx.gov/City-Services/Library) lists a municipal address, insufficient to match a library name variant. The linked library host disallows GPTBot.
 - TX0072 and TX0079 remain pending. Grand Saline’s website returned 404 on both the home and About Us paths. No verified current site was found for Gruver. Neither was classified as having no website.
 - TX0071’s interlibrary loan page announces a break through January 4, 2027. The citation and service name preserve the temporary suspension.
+
+### Shard 3 · Texas · 2027-01-02
+
+- TX0062’s [card page](https://www.georgetowntexas.gov/library/library_card.php) both excludes and lists Kanopy for nonresidents. The dedicated [digital resources page](https://www.georgetowntexas.gov/library/books_music_and_movies/digital_resources.php) specifies cardholders inside city limits only. No nonresident Kanopy access was inferred.
+- TX0090’s [county library page](https://www.co.waller.tx.us/page/Libraries) supplies branch locations and contact details. The linked Hempstead library site excludes GPTBot. The county page yielded no benefit sentence, and no library-host content was requested.
+- TX0098 remains pending. The [library’s interlibrary loan page](https://honeygrovelibrary.org/interlibrary-loans) uses Honey Grove Library and 500 N 6th St. The survey lists Honey Grove Library & Learning Center at 500 6th St. An alias cannot resolve the extra directional.
+- TX0085’s [catalog](https://harlingen.biblionix.com/catalog/) confirms the library name and address but carries an electronic resources suspension notice. No active subscriptions were inferred. The directory host failed certificate verification and the city site’s robots redirect targets an excluded path on cms3.revize.com.
+- TX0091’s two Rusk County pages give the system, branches, address and hours. No benefit sentence was found. The Book Systems catalog excludes the research agent and was not opened.
+- TX0100’s old atlantalib.com address failed DNS. The current Atlanta library robots request redirected to a path excluded by cms3.revize.com. No content was requested.
+- TX0105’s county directory redirected its robots request to a WordPress cron query. The separately identified Imperial Public Library site prohibits GPTBot. No library content was requested.
+- TX0102 remains pending. Both school district URLs label the service Howe ISD / Community Library and show district offices at 105 W. Tutt Street. The library survey address is 315 S Collins Fwy.

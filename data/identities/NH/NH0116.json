@@ -12,10 +12,28 @@
         "https://surry.nh.gov/category/about-the-town-of-surry/surry-reed-free-library/",
         "https://surry.nh.gov/surry-reed-free-library/"
       ]
+    },
+    {
+      "url": "https://nh.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-nh-member-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://nh.overdrive.com/support/card"
+      ],
+      "linked_to": "https://surry.nh.gov/about-surry-nh/surry-reed-free-library/"
+    },
+    {
+      "url": "https://nhsl.libguides.com/nhdbpatron/account",
+      "date_read": "2027-01-02",
+      "snapshot": "nhdb-reader-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://nhsl.libguides.com/nhdbpatron/account"
+      ],
+      "linked_to": "https://nh.overdrive.com/support/card"
     }
   ],
-  "unresolved": [
-    "https://nh.overdrive.com/support/card"
-  ],
+  "unresolved": [],
   "attempted": null
 }

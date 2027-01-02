@@ -14,12 +14,28 @@
       ],
       "name": "Powers Library",
       "location": "Moravia NY"
+    },
+    {
+      "role": "parent",
+      "url": "https://www.flls.org/public/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-finger-lakes-2027-01-01.txt.gz",
+      "linked_to": "https://powerslibraryny.org/",
+      "sources": [
+        "https://www.flls.org/public/"
+      ]
+    },
+    {
+      "url": "https://flls.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-finger-partners-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://flls.overdrive.com/support/card"
+      ],
+      "linked_to": "https://powerslibraryny.org/"
     }
   ],
-  "unresolved": [
-    "https://powerslibrary.org/",
-    "https://flls.overdrive.com/flls-visitor/content/support/members",
-    "https://www.flls.org/public/"
-  ],
+  "unresolved": [],
   "attempted": null
 }
