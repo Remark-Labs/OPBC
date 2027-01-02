@@ -4904,6 +4904,13 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, source review FL0036–FL0255
+
+- Verified six systems. FL0047 names Martin County Library System on the card page and gives a Stuart contact at 2401 SE Monterey Road. The survey lists 2351 SE Monterey Road. FL0065 lists its administrative office at the survey address under Pasco County Libraries.
+- FL0046. Used the Central Library address from the same dated Manatee County page. The separate database host still lacks a location. FL0094 has a confirmed city library page, while the other host returned a loading screen. FL0101 retains only the Walton library host proof.
+- FL0036, FL0042, FL0053, FL0092, FL0095, FL0099, FL0109, FL0149 and FL0249. Partner pages lack an independent local identity. Kept access restrictions and partner reviews in place.
+- FL0044 lists Leon County Main Library at the survey address. Left the system name unresolved. FL0146 gives the name and location on separate pages. FL0048, FL0064, FL0106, FL0150 and FL0248 lack a full match within the available eight pages.
+
 ## Worker 2, 2027-01-02, source review CA0242–FL0035
 
 - Verified five systems. Matched Placer County Sparks Law Library and Flagler Beach Library against the original survey street and ZIP. CA0251 returned a connection reset, then supplied the library name and San Luis Obispo address on retry.

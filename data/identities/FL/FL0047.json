@@ -1,9 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.martin.fl.us/Libraries",
-    "https://www.martin.fl.us/get-library-card",
-    "https://www.martin.fl.us/library-services"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.martin.fl.us/get-library-card",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Martin County Library System",
+      "location": "Stuart, FL",
+      "sources": [
+        "https://www.martin.fl.us/Libraries",
+        "https://www.martin.fl.us/get-library-card",
+        "https://www.martin.fl.us/library-services",
+        "https://www.martin.fl.us/secondary/library-hours-and-locations"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,11 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.wildernesscoast.org/",
-    "https://www.wildernesscoast.org/books",
-    "https://www.wildernesscoast.org/faqs",
-    "https://www.wildernesscoast.org/resources",
-    "https://www.wildernesscoast.org/services"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.wildernesscoast.org/contact-us",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Wilderness Coast Public Libraries",
+      "location": "Monticello, FL",
+      "sources": [
+        "https://www.wildernesscoast.org/",
+        "https://www.wildernesscoast.org/faqs",
+        "https://www.wildernesscoast.org/services",
+        "https://www.wildernesscoast.org/books",
+        "https://www.wildernesscoast.org/resources",
+        "https://www.wildernesscoast.org/contact-us"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

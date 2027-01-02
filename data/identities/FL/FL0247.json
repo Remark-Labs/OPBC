@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.boynton-beach.org/204/Library",
-    "https://www.boynton-beach.org/207/Adult-Services",
-    "https://www.boynton-beach.org/224/Digital-Library",
-    "https://www.boynton-beach.org/227/Online-Learning-and-Research",
-    "https://www.boynton-beach.org/228/Small-Business-Resources",
-    "https://www.boynton-beach.org/230/How-to-Get-a-Library-Card",
-    "https://www.boynton-beach.org/234/Library-Policies",
-    "https://www.boynton-beach.org/871/Books-Movies-Magazines"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.boynton-beach.org/207/Adult-Services",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Boynton Beach City Library",
+      "location": "Boynton Beach, FL",
+      "sources": [
+        "https://www.boynton-beach.org/204/Library",
+        "https://www.boynton-beach.org/230/How-to-Get-a-Library-Card",
+        "https://www.boynton-beach.org/224/Digital-Library",
+        "https://www.boynton-beach.org/227/Online-Learning-and-Research",
+        "https://www.boynton-beach.org/871/Books-Movies-Magazines",
+        "https://www.boynton-beach.org/207/Adult-Services",
+        "https://www.boynton-beach.org/234/Library-Policies",
+        "https://www.boynton-beach.org/228/Small-Business-Resources"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
