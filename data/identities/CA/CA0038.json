@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.escondido.gov/1111/Borrowing-and-Library-Accounts",
-    "https://www.escondido.gov/1112/Contact-the-Library",
-    "https://www.escondido.gov/1132/All-Digital-Resources",
-    "https://www.escondido.gov/162/Library",
-    "https://www.escondido.gov/164/Books-More",
-    "https://www.escondido.gov/165/Programs-Services",
-    "https://www.escondido.gov/755/Borrowing-Fines-Fees",
-    "https://www.escondido.gov/792/Get-a-Library-Card"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.escondido.gov/755/Borrowing-Fines-Fees",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Escondido Public Library",
+      "location": "Escondido, CA",
+      "sources": [
+        "https://www.escondido.gov/1112/Contact-the-Library",
+        "https://www.escondido.gov/162/Library",
+        "https://www.escondido.gov/792/Get-a-Library-Card",
+        "https://www.escondido.gov/1111/Borrowing-and-Library-Accounts",
+        "https://www.escondido.gov/164/Books-More",
+        "https://www.escondido.gov/755/Borrowing-Fines-Fees",
+        "https://www.escondido.gov/165/Programs-Services",
+        "https://www.escondido.gov/1132/All-Digital-Resources"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

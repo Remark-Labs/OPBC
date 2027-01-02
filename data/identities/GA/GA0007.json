@@ -1,12 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://wgrls.org/",
-    "https://wgrls.org/about/policies/",
-    "https://wgrls.org/digital/libby/",
-    "https://wgrls.org/services/",
-    "https://wgrls.org/services/librarycard/",
-    "https://wgrls.org/services/passes/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://wgrls.org/locations/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "West Georgia Regional Library",
+      "location": "Carrollton, GA",
+      "sources": [
+        "https://wgrls.org/",
+        "https://wgrls.org/services/librarycard/",
+        "https://wgrls.org/services/passes/",
+        "https://wgrls.org/digital/libby/",
+        "https://wgrls.org/services/",
+        "https://wgrls.org/about/policies/",
+        "https://wgrls.org/locations/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

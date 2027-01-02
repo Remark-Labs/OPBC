@@ -1,12 +1,11 @@
 # Decisions
 
-## 2027-01-02 · Identity re-reads and membership evidence through PR #259
+## 2027-01-02 · Worker 5 · Identity review 2
 
-- Rechecked 50 flagged records. Cleared 47 with dated evidence, including 40 in South Dakota, three in Alaska, two in Montana and one each in Minnesota and New Hampshire. Compared all 370 perks and all card claims in those 47 records with the prior versions. No changes, no confirmed wrong-library assignment and no perk removals or re-citations. A source identity check does not verify what the benefit quote says.
-- Re-read [South Dakota’s park list](https://library.sd.gov/sdstateparks/participating.aspx), [the vendor member directory](https://southdakota.overdrive.com/support/card) and [the state program](https://library.sd.gov/LIB/ERD/TitlesToGo.aspx) once each and reused those dated pages across verified participants. Required a direct local name, city and state match first. Checked 30 park entries by name and city and 29 vendor entries by full name unique in the state. Ten state program references also required that named vendor entry. No broader site approval follows from one member page.
-- Three South Dakota cases remain open. [De Smet](https://www.cityofdesmet.com/library) confirms the full name, but the state list shortens it. [Cozard’s contact page](https://cozardlibrary.org/contact-us/) gave no geographic proof. No forms used. Sisseton’s robots response requested a delay. Stopped before content. No failure credit. These checks are logged here while the historical records remain frozen.
-- The [Nome](https://www.nomealaska.org/1317/Kegoayah-Kozga-Public-Library) and [Adak](https://www.adak-ak.gov/1528/Library) municipal names differ from AK0052 and AK0141. Verified both street numbers, street names, city, state and ZIP in the original survey. Register only these names and URLs with the matching survey addresses. The [Tuzzy site](https://tuzzy.org/home) spells Utqiaġvik with an accent. Preserve it verbatim in the evidence, allowing the survey’s unaccented equivalent in the comparison.
-- Re-read [Rochester](https://www.rplmn.org/borrow/apply-for-a-library-card/), [Great Falls](https://greatfallslibrary.org/ada-services/), [Philipsburg](https://www.pburglibrary.org/contact) and [Andover](https://www.andovernhlibraries.org/). Each host supports its own system. Use by a different system still requires a separate match. On Nebraska’s shared host, compare library IDs and city parameters against the roster.
+- AR0083’s vendor page identifies the Hazen branch of the Prairie County system and gives the Hazen address. All four URLs are under the same library profile. It remains a vendor-only record for read counting.
+- AR0071 lacks the incorporated name. AR0078’s city page uses Iva Jane Public Library at 121 N. Main St., Decatur, AR 72722. The coordinator confirmed the survey address. Hold for alternate-name validation. AR0080’s city page lists Black Avenue where the survey lists Black Street. AR0079’s municipal pages lack the full library name.
+- GA0026 and GA0051 have separate location and system-name pages. GA0001, GA0017, GA0025, GA0031 and GA0056 did not establish the full name and location together within eight pages. GA0011 remains pending under its 600-second crawl delay.
+- ID0002 and ID0006 reached the page limit without a full match. ID0003 identifies itself as Lost Rivers Community Library and ID0012 returned titles only. Kept all four unresolved.
 
 ## 2027-01-02 · Worker 5 · Arkansas identity review 1
 
@@ -14,6 +13,14 @@
 - AR0004 and AR0007 remain open for coordinator review of regional headquarters and member locations. AR0062 uses Mount Ida instead of the roster’s Mt. Ida and cites two separate member libraries.
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
+
+## 2027-01-02 · Identity re-reads and membership evidence through PR #263
+
+- Rechecked 50 flagged records. Cleared 47 with dated evidence, including 40 in South Dakota, three in Alaska, two in Montana and one each in Minnesota and New Hampshire. Compared all 370 perks and all card claims in those 47 records with the prior versions. No changes, no confirmed wrong-library assignment and no perk removals or re-citations. A source identity check does not verify what the benefit quote says.
+- Re-read [South Dakota’s park list](https://library.sd.gov/sdstateparks/participating.aspx), [the vendor member directory](https://southdakota.overdrive.com/support/card) and [the state program](https://library.sd.gov/LIB/ERD/TitlesToGo.aspx) once each and reused those dated pages across verified participants. Required a direct local name, city and state match first. Checked 30 park entries by name and city and 29 vendor entries by full name unique in the state. Ten state program references also required that named vendor entry. No broader site approval follows from one member page.
+- Three South Dakota cases remain open. [De Smet](https://www.cityofdesmet.com/library) confirms the full name, but the state list shortens it. [Cozard’s contact page](https://cozardlibrary.org/contact-us/) gave no geographic proof. No forms used. Sisseton’s robots response requested a delay. Stopped before content. No failure credit. These checks are logged here while the historical records remain frozen.
+- The [Nome](https://www.nomealaska.org/1317/Kegoayah-Kozga-Public-Library) and [Adak](https://www.adak-ak.gov/1528/Library) municipal names differ from AK0052 and AK0141. Verified both street numbers, street names, city, state and ZIP in the original survey. Register only these names and URLs with the matching survey addresses. The [Tuzzy site](https://tuzzy.org/home) spells Utqiaġvik with an accent. Preserve it verbatim in the evidence, allowing the survey’s unaccented equivalent in the comparison.
+- Re-read [Rochester](https://www.rplmn.org/borrow/apply-for-a-library-card/), [Great Falls](https://greatfallslibrary.org/ada-services/), [Philipsburg](https://www.pburglibrary.org/contact) and [Andover](https://www.andovernhlibraries.org/). Each host supports its own system. Use by a different system still requires a separate match. On Nebraska’s shared host, compare library IDs and city parameters against the roster.
 
 ## 2027-01-02 · First source identity audit through PR #249
 
@@ -4839,6 +4846,12 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, source review CA0008–CA0041
+
+- Verified 16 of 25 flagged systems. CA0013 has a Brawley catalog address and remains vendor-only. CA0039 identifies the Eureka main branch of the county system. Used the street address under Fullerton Public Library for CA0041.
+- CA0011, CA0014, CA0015, CA0021, CA0024 and CA0028. The available text within eight pages lacked the required city and state alongside the library name. Left unresolved.
+- CA0019 uses Camarena Memorial Library, CA0022 uses Cerritos Library, and CA0027 lacks the full City of Commerce Public Library name. Left the three records open for alias review.
+
 ## Worker 2, 2027-01-02, source review AK0069–CA0005
 
 - Checked 25 flagged systems. Verified six in Alaska and three in California, including distinct tribal government and library proofs for AK0137. No confirmed wrong assignments, removals or re-citations.
@@ -4947,3 +4960,10 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - CO0017. The municipal page identifies Cañon City Public Library. The roster spelling lacks the tilde. Kept unresolved under the exact name check.
 - CO0147. The district identifies Sunnyside Library as its Durango branch. Preserved that branch label with the location.
 - For previously reviewed pages at the eight-page limit, refreshed the date only after comparing every cited sentence and retained excerpt to the new text. Kept earlier dates for other sources. No change to perk claims.
+
+## 2027-01-02 · Worker 1 · Second identity audit
+
+- CT0134, CT0149 and CT0187. The Ridgefield library guides, Sprague’s own Google Sites pages and North Woodstock’s municipal library page identify the corresponding library and location. The proofs cover only the reviewed library pages.
+- CT0171. The West Hartford location on the museum pass page describes an attraction. It cannot establish the library address.
+- CT0188–CT0190. The municipal listings use shorter names for Bracken and West Woodstock. May Memorial’s address says East Woodstock without a state on that line. The town’s own Woodstock, CT footer does not establish the roster locality of East Woodstock, CT.
+- DE0005. The Delaware government homepage is an unrelated landing page in the read history. No perk cites it. Retained the history and flagged URL. DE0015’s statewide pages do not identify New Castle, so its separate local proof remains insufficient for those pages.

@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.arcadiaca.gov/government/library/",
-    "https://www.arcadiaca.gov/government/library/resources/digital_library/a_z_eresources.php",
-    "https://www.arcadiaca.gov/government/library/services/assistive_services.php",
-    "https://www.arcadiaca.gov/government/library/services/california_state_library_parks_passes.php",
-    "https://www.arcadiaca.gov/government/library/services/community_memory_lab.php",
-    "https://www.arcadiaca.gov/government/library/services/computer_wi-fi_service.php",
-    "https://www.arcadiaca.gov/government/library/services/my_library_account/index.php",
-    "https://www.arcadiaca.gov/government/library/services/study_rooms.php"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.arcadiaca.gov/government/library/services/computer_wi-fi_service.php",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Arcadia Public Library",
+      "location": "Arcadia, CA",
+      "sources": [
+        "https://www.arcadiaca.gov/government/library/",
+        "https://www.arcadiaca.gov/government/library/services/my_library_account/index.php",
+        "https://www.arcadiaca.gov/government/library/services/california_state_library_parks_passes.php",
+        "https://www.arcadiaca.gov/government/library/services/community_memory_lab.php",
+        "https://www.arcadiaca.gov/government/library/services/study_rooms.php",
+        "https://www.arcadiaca.gov/government/library/services/assistive_services.php",
+        "https://www.arcadiaca.gov/government/library/services/computer_wi-fi_service.php",
+        "https://www.arcadiaca.gov/government/library/resources/digital_library/a_z_eresources.php"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,13 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://cdalibrary.org/",
-    "https://cdalibrary.org/explore/",
-    "https://cdalibrary.org/services/",
-    "https://cdalibrary.org/services/interlibrary-loan-service/",
-    "https://cdalibrary.org/services/library-of-things-service/",
-    "https://cdalibrary.org/services/printing-service/",
-    "https://cdalibrary.org/services/seed-library-service/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://cdalibrary.org/location-hours-contact/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Coeur d'Alene Public",
+      "location": "Coeur d’Alene, ID",
+      "sources": [
+        "https://cdalibrary.org/",
+        "https://cdalibrary.org/services/",
+        "https://cdalibrary.org/explore/",
+        "https://cdalibrary.org/services/library-of-things-service/",
+        "https://cdalibrary.org/services/interlibrary-loan-service/",
+        "https://cdalibrary.org/services/seed-library-service/",
+        "https://cdalibrary.org/services/printing-service/",
+        "https://cdalibrary.org/location-hours-contact/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
