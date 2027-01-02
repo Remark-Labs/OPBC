@@ -1,11 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://blythelibrary.org/",
-    "https://blythelibrary.org/index.php/library-services",
-    "https://blythelibrary.org/index.php/links/board-meeting-minutes/new-york-times-digital",
-    "https://blythelibrary.org/index.php/links/california-state-library-parks-pass",
-    "https://blythelibrary.org/index.php/links/rivcoparks-library-pass"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://blythelibrary.org/index.php/contact",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Palo Verde Valley District Library",
+      "location": "Blythe CA",
+      "sources": [
+        "https://blythelibrary.org/",
+        "https://blythelibrary.org/index.php/library-services",
+        "https://blythelibrary.org/index.php/links/california-state-library-parks-pass",
+        "https://blythelibrary.org/index.php/links/rivcoparks-library-pass",
+        "https://blythelibrary.org/index.php/links/board-meeting-minutes/new-york-times-digital",
+        "https://blythelibrary.org/index.php/about-us",
+        "https://blythelibrary.org/index.php/contact"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,12 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://hemetca.gov/1161/Services",
-    "https://hemetca.gov/191/Library-Policies",
-    "https://hemetca.gov/192/Programs-Services",
-    "https://hemetca.gov/306/Get-a-Library-Card",
-    "https://hemetca.gov/676/Adult-Literacy-Services",
-    "https://hemetca.gov/94/Library"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://hemetca.gov/306/Get-a-Library-Card",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Hemet Public Library",
+      "location": "Hemet, CA",
+      "sources": [
+        "https://hemetca.gov/94/Library",
+        "https://hemetca.gov/306/Get-a-Library-Card",
+        "https://hemetca.gov/1161/Services",
+        "https://hemetca.gov/676/Adult-Literacy-Services",
+        "https://hemetca.gov/192/Programs-Services",
+        "https://hemetca.gov/191/Library-Policies"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
