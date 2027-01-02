@@ -1,0 +1,322 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "in_person_services",
+      "name": "Test proctoring",
+      "details": "$25 for up to two hours, then $10 per hour",
+      "limits": "unknown",
+      "restrictions": "By appointment subject to staffing. Pay before the exam.",
+      "quote": "We invite you to use our services at the Fairhope Public Library. Proctoring is available Monday through Friday 9:00 am until 5:00 pm. Appointments are REQUIRED and MUST be scheduled ahead of time. Proctoring availability is subject to employee availability. Fees for tests are $25.00 for up to 2 hours with an additional $10.00 per hour. Fees are payable prior to taking the exam. Cash, checks, or credit card are accepted forms of payment.",
+      "url": "https://fairhopelibrary.org/index.php/additional-services/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Books cost $5 and journal articles start at $3. Additional lender charges possible.",
+      "limits": "Five simultaneous requests. Two-week loans with renewals at lender discretion.",
+      "restrictions": "Baldwin County library card required. Excludes new, high-demand, special collection, reference, audiovisual and electronic items.",
+      "quote": "Interlibrary Loan is a service that we provide to patrons who are library card holders at a Baldwin County Library. Patrons should check the Library OPAC to determine if the requested material is not available at any Baldwin County Library.",
+      "url": "https://fairhopelibrary.org/index.php/additional-services/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Special attention should be paid as to whether the item is in Reference or Special Collections at the lending libraries. • Requests for Items published during the last year or are in high demand as well as Special Collections, Reference materials, Audio Visual items and e-Resources are not available through Interlibrary Loan.",
+          "url": "https://fairhopelibrary.org/index.php/additional-services/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Patrons are limited to 5 simultaneous requests at a time. Fees of $5.00 for books and $3.00 minimum for journal articles, depending on the number of pages copied, must accompany requests. If any further fees are assessed by the lending library, patrons will be informed before the item is requested.",
+          "url": "https://fairhopelibrary.org/index.php/additional-services/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Some materials may be designated as “In Library Use Only” and cannot be checked out. Loan times are two weeks. Renewals are at the discretion of the lending library and must be requested from Technical Services staff.",
+          "url": "https://fairhopelibrary.org/index.php/additional-services/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Device charging stations",
+      "details": "Two stations with cables for different devices",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Through two gracious donations we now have two charging stations at Fairhope Public Library! Veronica Bishop of Butler & Co. Real Estate has sponsored a charging station located in the Youth Services area by the Juvenile Fiction. We received another sponsorship from Dr. Andy Tubertini, from Coastal Alabama Hearing; this charging station is at the entrance to the Periodicals Room. These stations feature different cords for a variety of mobile devices and a metal lip to hold your device(s) while it charges. Stop in and charge your device while you browse the stacks for your next exciting read!",
+      "url": "https://fairhopelibrary.org/index.php/additional-services/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "details": "Genealogy and census records",
+      "limits": "unknown",
+      "restrictions": "Available in the library",
+      "quote": "Ancestry: Library Edition contains genealogical and historical resources including census records. Available in the library.",
+      "url": "https://fairhopelibrary.org/index.php/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "biblio+",
+      "details": "Free unlimited streaming of ad-free films and television",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "biblio+ is a new streaming service that partners with libraries to provide communities with free and unlimited access to an exciting, ad-free catalogue of groundbreaking film and captivating television available on any device.",
+      "url": "https://fairhopelibrary.org/index.php/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "BookBrowse",
+      "details": "Online book review magazine",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "BookBrowse is an online magazine for booklovers – including reviews; previews; “beyond the book” articles; author interviews; extensive resources for book clubs, including reading guides; and much more.",
+      "url": "https://fairhopelibrary.org/index.php/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Craftsy",
+      "details": "Creative instruction through Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The library offers access to Craftsy, an online resource for all creative makers, where you can find everything you need – from basic instruction to advanced techniques. It is all available on Libby.",
+      "url": "https://fairhopelibrary.org/index.php/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Fairhope Courier Digital Newspaper Archive",
+      "details": "Search digitized issues from 1894–1980",
+      "limits": "unknown",
+      "restrictions": "Some issues missing",
+      "quote": "This is a digitized collection of the Fairhope Courier newspaper from 1894-1980. Later issues were released under the name Eastern Shore Courier. Some issues are currently missing from the archive; efforts to complete the collection are ongoing. Search the newspaper archive by keyword or limit by date range.",
+      "url": "https://fairhopelibrary.org/index.php/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Fairhope Library Digital History Collection",
+      "details": "Local history photographs, documents and multimedia",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Fairhope Library Digital History Collection includes photos, documents, and multi-media items arranged in collections and exhibits for patrons to explore Fairhope’s local history. The items have been collected from the Library’s archives and donations for educational or recreational research.",
+      "url": "https://fairhopelibrary.org/index.php/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Free digital book and audiobook borrowing through Camellia Net",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Libby (formerly Overdrive) Also known as Camellia Net, this a free service offered by your library that lets you borrow eBooks, eAudiobooks, and more from their digital collections. You may download the mobile app for your device to easily access any part of the Libby collection.",
+      "url": "https://fairhopelibrary.org/index.php/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Newspapers.com",
+      "details": "Historical newspapers in the library and from home",
+      "limits": "unknown",
+      "restrictions": "Fairhope card number required from home",
+      "quote": "Historical newspapers archive from the 1700s-2000s. Click here if you are accessing Newspapers.com inside the library. Click here if you are accessing Newspapers.com from home. Logging in from home will require entering your full Fairhope library card number without spaces when prompted by the box “barcode”.",
+      "url": "https://fairhopelibrary.org/index.php/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Pronunciator",
+      "details": "Free instruction in 315 languages",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Pronunciator is a fun and free way to learn any of 315 languages with Personalized Courses, movies, chat, and more.",
+      "url": "https://fairhopelibrary.org/index.php/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Wall Street Journal",
+      "details": "Daily news",
+      "limits": "unknown",
+      "restrictions": "Fairhope Public Library cardholders only",
+      "quote": "Get access to daily news from the Wall Street Journal. This access is for Fairhope Public Library card holders only. Click to see the special instructions to receive access.",
+      "url": "https://fairhopelibrary.org/index.php/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "details": "On-site and remote news access",
+      "limits": "Renew remote access every 24 hours",
+      "restrictions": "New York Times account",
+      "quote": "Enjoy access to The New York Times, compliments of Fairhope Public Library.",
+      "url": "https://fairhopelibrary.org/index.php/resources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Whether you are in the library or at home you will be prompted to create a New York Times account. If you are accessing The New York Times away from the library you will need to return to this Resources page on the library website every 24 hours to receive a fresh authentication token.",
+          "url": "https://fairhopelibrary.org/index.php/resources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Free internet access on adult, teen, juvenile and preschool computers",
+      "limits": "Two hours unless other computers are available",
+      "restrictions": "First come, first served",
+      "quote": "The Library offers free internet access via 16 adult use computers, 5 computers for teens, 8 computers for juveniles, and 6 for preschool age. First come, first serve basis with a 2-hour time limit. (unless other computers are available for use)",
+      "url": "https://fairhopelibrary.org/index.php/computers-and-printing-services/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Print from computers or personal devices. Letter $0.30 monochrome or $0.60 color. Legal and ledger $0.50 monochrome or $1.50 color. Double for two sides.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Patrons may use one of our public computers to print from or can print directly from a device.",
+      "url": "https://fairhopelibrary.org/index.php/computers-and-printing-services/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Printing and Copying: Letter size (8.5 X 11) Black & white: $0.30 Color: $0.60 Legal Size (8.5 X 14) and Ledger (11 x 17) Black & white: $0.50 Color: $1.50 **double cost for 2 sided printing or copying**",
+          "url": "https://fairhopelibrary.org/index.php/computers-and-printing-services/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Free scanning to email",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Library provides FREE scanning to email services. Patrons can scan and send documents to email addresses directly!",
+      "url": "https://fairhopelibrary.org/index.php/computers-and-printing-services/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Curbside pickup",
+      "details": "Pick up holds at the Bancroft Street driveway",
+      "limits": "unknown",
+      "restrictions": "Call for an appointment and on arrival. Bring the associated card.",
+      "quote": "The Fairhope Public Library began Curbside Service for patrons that wanted to pick up holds in 2020 during the middle of the COVID-19 pandemic. Our patrons have benefited from the ease and convenience of this service. The Library is happy to continue to provide this service to the public even as some public life returns to normalcy. Please read our instructions for taking advantage of this service.",
+      "url": "https://fairhopelibrary.org/index.php/curbside-service/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Call us at 251-928-7483 to schedule an appointment to pick up your hold items.** Drive your vehicle to the Bancroft Street driveway. Make sure you bring the card associated with the items you placed on hold. Call us again when you arrive. After verifying your library card we will hand you your items. **No other types of transactions during curbside service (i.e. fine payment , issuing a new card, etc.)",
+          "url": "https://fairhopelibrary.org/index.php/curbside-service/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "in_person_services",
+      "name": "Notary",
+      "details": "Free notarization by appointment",
+      "limits": "unknown",
+      "restrictions": "Signers and witnesses need current government photo ID. Bring your own witnesses if needed.",
+      "quote": "The Fairhope Public Library offers Notary Public services for no charge. The Notary witnesses the signing of a document or signing of a sworn statement on a document. NOTE: Notary services require an appointment and are dependent on the Notary’s availability. Please email adminasst@fairhopelibrary.org, or circ_asst@fairhopelibrary.org, or call 251-928-7483 and ask for the Administrative Assistant or Circulation Assistant to schedule an appointment.",
+      "url": "https://fairhopelibrary.org/index.php/notary-services/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Bring a current/valid government issued photo ID for every person who will be signing the document. This requirement also applies to witnesses. Expired IDs cannot be accepted.",
+          "url": "https://fairhopelibrary.org/index.php/notary-services/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "If your document requires witnesses, you are responsible for providing them. Witnesses may not be solicited from patrons or staff in the library. A witness must: Be personally known to you. Be willing to stand up in court on your behalf, be at least 18 years of age, and have a current/valid government issued photo ID.",
+          "url": "https://fairhopelibrary.org/index.php/notary-services/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Computer Lab",
+      "details": "Touchscreen PCs, iMacs and an instructional laptop with projector",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Computer Lab features the following: 10 touchscreen PCs. All use the Windows 10 Operating System. Each have Microsoft Office Professional 2010 installed. 5 iMac computers. Each have Apple productivity software installed. Additionally, a laptop with Windows 10 Operating System and Microsoft Office Professional 2010 that is connected to the room’s projector can be used for classroom style instruction.",
+      "url": "https://fairhopelibrary.org/index.php/meetingrooms/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study rooms",
+      "details": "Five rooms with whiteboards and outlets",
+      "limits": "Six or eight people depending on room. Reserve one hour up to a week ahead. Extensions subject to availability or approval.",
+      "restrictions": "Check in at Youth Services",
+      "quote": "The Fairhope Library offers five study rooms for patron use. Study Rooms 1-3 feature long rectangular wooden tables with six chairs and can accommodate a maximum of eight people. Study Room 4-5 feature round wooden tables with four chairs and can accommodate a maximum of six people. Each room is equipped with a table, electrical outlets, and a whiteboard.",
+      "url": "https://fairhopelibrary.org/index.php/studyrooms/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Study Rooms can be reserved for one hour, up to one week in advance. Study Rooms may be renewed if no one is waiting or no reservation has been made. Longer reservations can be made for special circumstances, pending approval from the Youth Services Department Head. Upon arrival, patrons must check-in with Library Staff at the Youth Services Department. Study Rooms are locked unless in use.",
+          "url": "https://fairhopelibrary.org/index.php/studyrooms/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "snapshot": null,
+      "url": "https://fairhopelibrary.org/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": "2027-01-02-02.txt.gz",
+      "url": "https://fairhopelibrary.org/index.php/additional-services/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": "2027-01-02-03.txt.gz",
+      "url": "https://fairhopelibrary.org/index.php/resources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": "2027-01-02-04.txt.gz",
+      "url": "https://fairhopelibrary.org/index.php/computers-and-printing-services/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": "2027-01-02-05.txt.gz",
+      "url": "https://fairhopelibrary.org/index.php/curbside-service/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": "2027-01-02-06.txt.gz",
+      "url": "https://fairhopelibrary.org/index.php/notary-services/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": "2027-01-02-07.txt.gz",
+      "url": "https://fairhopelibrary.org/index.php/meetingrooms/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": "2027-01-02-08.txt.gz",
+      "url": "https://fairhopelibrary.org/index.php/studyrooms/",
+      "date_read": "2027-01-02"
+    }
+  ]
+}

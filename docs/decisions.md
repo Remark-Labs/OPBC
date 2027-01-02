@@ -4817,3 +4817,15 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - Shard 6 · ND0062 · Minot lists research fees separately from the labels. Preserved the schedule without assuming which price applies to a particular search.
 - Shard 6 · ND0082 · Turtle Lake publishes regional rules on its policy page. Kept the temporary and permanent non-county fees separate and retained the discretionary hardship waiver.
 - Shard 6 · ND0085 · The directory link opened a city error page with a link to the named library. The city calls it Velva Library in its digital lending instructions. Used the consortium’s Velva Public Library listing and omitted video access mentioned only in the old app description.
+
+### Shard 4 · 2027-01-02 · Baldwin and Jefferson counties
+
+- AL0082 · Fairhope’s interlibrary loan overdue rate says “.50 cents” per day. Kept the unambiguous request fees and omitted a converted overdue amount.
+- AL0083 · Foley’s fee sentence combines fractional amounts with cent signs. Retained the wording for printing and copying without inferring dollar amounts.
+- AL0084–AL0086 · GPTBot is excluded at the root of each municipal host. No content requested.
+- AL0088 · Gulf Shores lists an accompanying adult for children under 18 on its About page and a guardian holding a current card for children under 16 on its card page. Kept confirmed resident requirements and left the age cutoff unresolved.
+- AL0092 · O’Neal’s temporary location notice suspends printing, scanning, copying, computer and laptop access, rooms, study spaces, makerspace and curbside pickup during renovation. Excluded these despite general service listings.
+- AL0090–AL0108 · The JCLC directory identifies participating locations. Reused its membership and lending evidence where applicable. The FAQ gives two renewals for most items but the card guide gives one. Left the count unknown in shared records, retaining local rules where independently confirmed. Excluded only listed services without supporting sentences.
+- AL0099, AL0100 · Omitted temporarily unavailable Hueytown notary services and Irondale meeting room reservations despite printed instructions for both.
+- AL0101 · Leeds’ municipal redirect target excludes GPTBot. Kept the local blocked status and logged the separate cooperative evidence for coordinator review.
+- AL0108 · The general services page lists three passport branches. The detailed passport page names Central and Avondale and gives appointment rules for both. Retained only the two confirmed branches.
