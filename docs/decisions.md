@@ -4696,6 +4696,29 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0460. Omitted the Brainfuse feature list and myLIBRO tagline as standalone evidence. The separate app instructions confirm holds and digital card storage.
 - IL0463. The Library of Things link redirected to a catalog search. Used the borrowing page for item limits. Combined duplicated alphabetical and subject listings and matched mobile apps with their database entries.
 
+## Worker 2, 2027-01-02, thirtieth batch
+
+- IL0464. [L2](https://librarylearning.org/roodhouse-public-library) and the [University of Illinois directory](https://www.library.illinois.edu/inp/participant_results_wp.php?location=Roodhouse+Public+Library) match 220 West Franklin and 217-589-5123. The listed domain returned only a portfolio template title in readable HTML and no service links. Recorded nothing_found without running scripts.
+- IL0468. Counted numbered ukuleles as one offering and the repeated pickleball set once. Kept the lending sentence and individual labels. Unexplained asterisks supply no additional terms.
+- IL0469. [Illinois L2](https://librarylearning.org/royalton-public-library-district) matches the district address and gives no public website. Independent phone, address and name searches located directory entries only.
+- IL0470. The [homepage](https://rushvillepubliclibrary.weebly.com/) confirms Wi-Fi during opening hours. The services list also mentions 24/7 Wi-Fi. Left after-hours access unconfirmed and omitted service labels without supporting sentences.
+- IL0471. The renter fee is explicitly dated 2025–2026. Retained the date and did not project that rate forward. Used the stricter appointment and eligibility rules for makerspace equipment. Counted duplicate featured databases once.
+- IL0472. Two TLS handshake failures at the [robots endpoint](https://stelmo.lib.il.us/robots.txt) with backoff. No site content requested.
+- IL0473. The policy manual was a PDF. Used only the services and related links pages.
+- IL0475. Retained independent puzzle use and self-paced reading logs with a completion reward. Excluded bingo and other scheduled events.
+- IL0479 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Schaumburg Township District Library](https://www.schaumburglibrary.org/). Robots request returned HTTP 403. No content requested.
+- IL0476. Sandwich quotes 24 hours and six days on different book locker pages. Preserved both, leaving the pickup limit unknown. Used the pass program statement with each named admission or discount row. Excluded the future-tense Palace migration notice.
+- IL0477. The homepage invites book requests without specifying fulfillment. Retained only that request service. Omitted scheduled activities and generic vendor descriptions that did not specify library access.
+- IL0483 pending. The [Seneca services page](https://senecalibrary.net/library-services/) returned HTTP 429 at 01:26:27 UTC on January 2 with a 3,600-second retry interval. Stopped collection. Retained the homepage, card and Library of Things pages. Resume at IL0481, the first outstanding record in this batch.
+- IL0480. Museum Adventure Pass instructions explicitly end virtual requests. Used the in-person rule despite an older reference to online requests. Counted repeated kit names once.
+- IL0482. [Illinois L2](https://librarylearning.org/selby-township-library-district) directs patrons to Facebook. The cached robots rules disallow the profile.
+- IL0483 resumed. Used the three successful pages without retrying the rate-limited host. Combined duplicate items across sections, including the capitalization variants of the sound backpack. The hotspot label alone does not confirm a loan.
+- IL0484. The [City of Sesser library section](https://www.sesser.org/education-schools-and-library/) confirms Illinois Heartland materials, paid document services and public computers.
+- IL0486. The fees and services page confirms mobile printing. Omitted the ambiguous “.50 cents” price. The genealogy collection is available for use in the library only.
+- IL0487. [Illinois L2](https://librarylearning.org/sheffield-public-library) links to a Facebook page denied by the cached robots policy.
+- IL0489. [Illinois L2](https://librarylearning.org/sheldon-public-library-district) lists the matching address without a website. Searches by name, address and phone did not identify a site.
+- IL0490. The current space limitation restricts reservations to the Quiet Reading Room despite the general two-room policy. The card page does not identify the community pass destinations, so the type is other.
+
 ## 2027-01-02 · Worker 4 · AL0026–AL0048
 
 - AL0026 · The services page calls notarization free while the overview lists it among paid services. Retain both passages and omit a price.
