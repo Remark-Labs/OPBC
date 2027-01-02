@@ -4868,3 +4868,9 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - AL0099, AL0100 · Omitted temporarily unavailable Hueytown notary services and Irondale meeting room reservations despite printed instructions for both.
 - AL0101 · Leeds’ municipal redirect target excludes GPTBot. Kept the local blocked status and logged the separate cooperative evidence for coordinator review.
 - AL0108 · The general services page lists three passport branches. The detailed passport page names Central and Avondale and gives appointment rules for both. Retained only the two confirmed branches.
+
+### Shard 4 · Alabama identity review through AL0046 · 2027-01-02
+
+- AL0001 · The Alabama directory places the regional system and Jasper Public Library at the same address. The [regional homepage](https://www2.youseemore.com/cerl/default.asp) labels the address as Jasper Public. Left the regional headquarters unresolved.
+- AL0017 · [Cheaha](https://www.cheaharegionallibrary.org/lineville-city-library.html) uses “Lineville Al” for the location. Preserved that spelling locally. No state abbreviation was rewritten to satisfy validation.
+- AL0031 · The [Midland City departments page](https://cityofmidlandcity.org/departments/) lists the matching library telephone but omits the memorial name. Kept unresolved.
