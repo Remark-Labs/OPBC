@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.alamedafree.org/Books-More/Digital-Library/List-of-Online-Resources",
-    "https://www.alamedafree.org/Books-More/More-to-Borrow/Discover-Go",
-    "https://www.alamedafree.org/Books-More/More-to-Borrow/Library-of-Things",
-    "https://www.alamedafree.org/California-Parks-Pass",
-    "https://www.alamedafree.org/Home"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.alamedafree.org/Home",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Alameda Free Library",
+      "location": "Alameda, CA",
+      "sources": [
+        "https://www.alamedafree.org/Home",
+        "https://www.alamedafree.org/Books-More/More-to-Borrow/Discover-Go",
+        "https://www.alamedafree.org/Books-More/More-to-Borrow/Library-of-Things",
+        "https://www.alamedafree.org/California-Parks-Pass",
+        "https://www.alamedafree.org/Books-More/Digital-Library/List-of-Online-Resources"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,12 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.altadenalibrary.org/",
-    "https://www.altadenalibrary.org/borrowing",
-    "https://www.altadenalibrary.org/databases",
-    "https://www.altadenalibrary.org/digitalreading",
-    "https://www.altadenalibrary.org/fablab",
-    "https://www.altadenalibrary.org/libraryofthings"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.altadenalibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Altadena Library District",
+      "location": "Altadena, California",
+      "sources": [
+        "https://www.altadenalibrary.org/",
+        "https://www.altadenalibrary.org/borrowing",
+        "https://www.altadenalibrary.org/libraryofthings",
+        "https://www.altadenalibrary.org/digitalreading",
+        "https://www.altadenalibrary.org/fablab",
+        "https://www.altadenalibrary.org/databases"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

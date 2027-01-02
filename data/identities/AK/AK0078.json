@@ -1,12 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.cityofwasilla.gov/189/Library",
-    "https://www.cityofwasilla.gov/194/Circulation-Policies",
-    "https://www.cityofwasilla.gov/195/Library-Cards",
-    "https://www.cityofwasilla.gov/214/Digital-Library",
-    "https://www.cityofwasilla.gov/216/Online-Resources",
-    "https://www.cityofwasilla.gov/218/Interlibrary-Loan"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.cityofwasilla.gov/218/Interlibrary-Loan",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Wasilla Public Library",
+      "location": "Wasilla, AK",
+      "sources": [
+        "https://www.cityofwasilla.gov/189/Library",
+        "https://www.cityofwasilla.gov/195/Library-Cards",
+        "https://www.cityofwasilla.gov/194/Circulation-Policies",
+        "https://www.cityofwasilla.gov/214/Digital-Library",
+        "https://www.cityofwasilla.gov/216/Online-Resources",
+        "https://www.cityofwasilla.gov/218/Interlibrary-Loan"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
