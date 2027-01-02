@@ -1,5 +1,11 @@
 # Decisions
 
+## 2027-01-02 · Worker 5 · Identity review 8
+
+- IN0231 and IN0248 supply the system name and location in their own state-hosted profiles. IN0234 and IN0236 associate Osgood and Scottsburg with the corresponding local branches on their contact pages.
+- MA0006’s municipal page and the MBLC directory use Alford Children's Library. Its street and ZIP match Alford Free Public Library in the survey. MA0032’s Blackstone Public Library also matches the original survey street and ZIP.
+- MA0035's museum pass page gives an attraction address in Boston. Left the library identity unresolved. MA0029 has local proof but lacks a verified program link. Kept other shared pages and incomplete local matches pending.
+
 ## 2027-01-02 · Worker 5 · Identity review 7
 
 - IN0201’s Brownsburg Library address and ZIP match the FY 2024 administrative entity record. IN0216 explicitly locates the main branch in Nashville. IN0229 supplies the library name and street address on the contact page.
@@ -5073,6 +5079,12 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NY0112, NY0117, NY0127 and NY0134. Left Au Sable Forks versus Ausable Forks, NY-73 versus Main Street, State Route 86 versus Route 86 and 176 versus 176–178 Genesee Street pending. [Seymour’s About page](https://seymourlibrary.org/about/) again lists 176 on January 2. This was the eighth page checked.
 - NY0113 and NY0122. The parent directory uses shorter names for Hammond and Black Watch. The Ticonderoga municipal footer lists 132 Montcalm Street, while the library listing and survey use 99. The municipal footer cannot establish the library address.
 - NY0138. The former directory domain hosts an independent guide. No citation uses that page. Preserved the visit as unresolved. The address at [Powers Library](https://powerslibraryny.org/) matches the survey. This proof covers only that host.
+
+## 2027-01-02 · Worker 1 · Finger Lakes and Connecticut name review
+
+- NY0150. The Seneca Falls homepage identifies the library at 47 Cayuga Street, Seneca Falls, NY 13148. Verified all eight local URLs.
+- NY0139–NY0161. The [Finger Lakes public page](https://www.flls.org/public/) lists towns and links to local sites. The town labels lack full roster names. The borrowing pages do not supply individual membership evidence. [Seneca Falls](https://senecafallslibrary.org/about-us/services/) names Candor, Spencer and Groton as members but is a peer library. Kept these links unresolved. The Waterloo site prints “waterloo, ny” on its history page, which lacks the required uppercase state code or full state name.
+- CT0030, CT0033, CT0101, CT0109, CT0143 and CT0162. Reviewed the public names against the original survey street and ZIP. North Branford Libraries lists Atwater Memorial Library at the survey address. Kept the branch label in the snapshot. Bakerville’s independent site is confirmed, but its separate catalog uses the shorter name and remains unresolved.
 
 ### Worker 3 · Third identity review, after PR #264
 

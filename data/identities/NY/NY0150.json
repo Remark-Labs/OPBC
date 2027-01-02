@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://senecafallslibrary.org/",
-    "https://senecafallslibrary.org/about-us/",
-    "https://senecafallslibrary.org/about-us/library-policies/",
-    "https://senecafallslibrary.org/about-us/services/",
-    "https://senecafallslibrary.org/adventure-passes/",
-    "https://senecafallslibrary.org/genealogy-local-history/",
-    "https://senecafallslibrary.org/library-of-things/",
-    "https://senecafallslibrary.org/services/"
+  "proofs": [
+    {
+      "url": "https://senecafallslibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-local-1.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://senecafallslibrary.org/",
+        "https://senecafallslibrary.org/adventure-passes/",
+        "https://senecafallslibrary.org/library-of-things/",
+        "https://senecafallslibrary.org/about-us/services/",
+        "https://senecafallslibrary.org/services/",
+        "https://senecafallslibrary.org/about-us/",
+        "https://senecafallslibrary.org/genealogy-local-history/",
+        "https://senecafallslibrary.org/about-us/library-policies/"
+      ],
+      "name": "Seneca Falls Library",
+      "location": "Seneca Falls, NY"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

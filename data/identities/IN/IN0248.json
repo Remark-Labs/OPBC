@@ -1,13 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.in.gov/adamspubliclibrary/",
-    "https://www.in.gov/adamspubliclibrary/collections/apls-online-services-and-collections",
-    "https://www.in.gov/adamspubliclibrary/collections/genealogy-research-and-services",
-    "https://www.in.gov/adamspubliclibrary/departments/makerspace",
-    "https://www.in.gov/adamspubliclibrary/services/",
-    "https://www.in.gov/adamspubliclibrary/services/library-cards",
-    "https://www.in.gov/adamspubliclibrary/services/wifi-printing"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.in.gov/adamspubliclibrary/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Adams Public Library System",
+      "location": "Decatur, IN",
+      "sources": [
+        "https://www.in.gov/adamspubliclibrary/",
+        "https://www.in.gov/adamspubliclibrary/services/library-cards",
+        "https://www.in.gov/adamspubliclibrary/collections/apls-online-services-and-collections",
+        "https://www.in.gov/adamspubliclibrary/services/",
+        "https://www.in.gov/adamspubliclibrary/departments/makerspace",
+        "https://www.in.gov/adamspubliclibrary/services/wifi-printing",
+        "https://www.in.gov/adamspubliclibrary/collections/genealogy-research-and-services"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
