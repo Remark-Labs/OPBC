@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.svld.net/",
-    "https://www.svld.net/adults",
-    "https://www.svld.net/databases",
-    "https://www.svld.net/how-do-i"
+  "proofs": [
+    {
+      "url": "https://www.svld.net/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-local-2027-01-01.txt.gz",
+      "role": "library",
+      "name": "Smoky Valley Library District",
+      "location": "Round Mountain, NV",
+      "sources": [
+        "https://www.svld.net/",
+        "https://www.svld.net/adults",
+        "https://www.svld.net/databases",
+        "https://www.svld.net/how-do-i"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

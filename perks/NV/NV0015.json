@@ -89,32 +89,17 @@
     {
       "type": "ebooks_and_audiobooks",
       "name": "Silver Star eLibrary (OverDrive)",
-      "details": "Borrow digital books and audiobooks, place holds and keep a wish list.",
+      "details": "Borrow free ebooks and audiobooks through Libby.",
       "limits": "unknown",
       "restrictions": "Participating library card.",
-      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
-      "url": "https://silverstarcoop.overdrive.com/support/card",
-      "date_read": "2027-01-01",
+      "quote": "Get access to free eBooks and eAudiobooks with any Nevada Library Cooperative library card with the Libby app.",
+      "url": "https://nsla.nv.gov/c.php?g=1483467&p=11161924",
+      "date_read": "2027-01-02",
       "additional_sources": [
         {
-          "quote": "Support - Nevada Library Cooperative - OverDrive",
           "url": "https://silverstarcoop.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "EBOOKS",
-          "url": "https://silverstarcoop.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "AUDIOBOOKS",
-          "url": "https://silverstarcoop.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Lyon County Library System",
-          "url": "https://silverstarcoop.overdrive.com/support/card",
-          "date_read": "2027-01-01"
+          "date_read": "2027-01-01",
+          "quote": "Lyon County Library System"
         }
       ]
     }
@@ -144,6 +129,16 @@
       "url": "https://silverstarcoop.overdrive.com/support/card",
       "date_read": "2027-01-01",
       "snapshot": "2027-01-01-nvs-star.txt.gz"
+    },
+    {
+      "url": "https://nsla.nv.gov/find-a-library-directory",
+      "date_read": "2027-01-02",
+      "snapshot": "id-nevada-directory-2027-01-02.txt.gz"
+    },
+    {
+      "url": "https://nsla.nv.gov/c.php?g=1483467&p=11161924",
+      "date_read": "2027-01-02",
+      "snapshot": "silver-star-2027-01-02.txt.gz"
     }
   ]
 }

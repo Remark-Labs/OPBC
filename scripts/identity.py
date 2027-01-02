@@ -1103,6 +1103,13 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, offi
         for perk in record["perks"]:
             claims.extend([perk, *perk.get("additional_sources", [])])
         require(all(c["url"] != proof["url"] for c in claims), "ASPeN profile is identity only")
+    if lib["state"] == "NV":
+        if __package__:
+            from . import nevada
+        else:
+            import nevada
+        if nevada.check(proof, lib, raw, office, anchors, record):
+            return urls
     if host(proof["url"]) == "cefls.org":
         require(proof["role"] == "parent" and proof["url"].startswith(CEF_BASE)
                 and all(u == proof["url"] or u in CEF_SHARED for u in urls),

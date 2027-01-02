@@ -15,11 +15,19 @@
         "https://carsoncitylibrary.org/digital-resources/",
         "https://carsoncitylibrary.org/meeting-rooms/"
       ]
+    },
+    {
+      "url": "https://nsla.nv.gov/c.php?g=1324954&p=11302847",
+      "date_read": "2027-01-01",
+      "snapshot": "id-nevada-borrowing-2027-01-01.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://nsla.nv.gov/c.php?g=1324954&p=11302847",
+        "https://nsla.nv.gov/library-cards-and-policies/library-card-application"
+      ],
+      "linked_to": "https://carsoncitylibrary.org/borrowing/"
     }
   ],
-  "unresolved": [
-    "https://nsla.nv.gov/c.php?g=1324954&p=11302847",
-    "https://nsla.nv.gov/library-cards-and-policies/library-card-application"
-  ],
+  "unresolved": [],
   "attempted": null
 }

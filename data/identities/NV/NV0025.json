@@ -1,14 +1,26 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.washoecountylibrary.us/",
-    "https://www.washoecountylibrary.us/about/faq.php",
-    "https://www.washoecountylibrary.us/downloads/discoverandgo.php",
-    "https://www.washoecountylibrary.us/downloads/index.php",
-    "https://www.washoecountylibrary.us/resources/databases.php",
-    "https://www.washoecountylibrary.us/services/homebound.php",
-    "https://www.washoecountylibrary.us/services/parkpass.php",
-    "https://www.washoecountylibrary.us/services/technology.php"
+  "proofs": [
+    {
+      "url": "https://www.washoecountylibrary.us/about/about.php",
+      "date_read": "2027-01-02",
+      "snapshot": "id-washoe-2027-01-02.txt.gz",
+      "role": "library",
+      "name": "Washoe County Library System",
+      "location": "Reno, NV",
+      "sources": [
+        "https://www.washoecountylibrary.us/",
+        "https://www.washoecountylibrary.us/about/about.php",
+        "https://www.washoecountylibrary.us/about/contact.php",
+        "https://www.washoecountylibrary.us/about/faq.php",
+        "https://www.washoecountylibrary.us/downloads/discoverandgo.php",
+        "https://www.washoecountylibrary.us/downloads/index.php",
+        "https://www.washoecountylibrary.us/resources/databases.php",
+        "https://www.washoecountylibrary.us/services/homebound.php",
+        "https://www.washoecountylibrary.us/services/parkpass.php",
+        "https://www.washoecountylibrary.us/services/technology.php"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

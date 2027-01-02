@@ -59,41 +59,21 @@
     {
       "type": "ebooks_and_audiobooks",
       "name": "Silver Star eLibrary (OverDrive)",
-      "details": "Borrow digital books and audiobooks, place holds and keep a wish list. The library lists Libby for e-books.",
+      "details": "Borrow free ebooks and audiobooks through Libby.",
       "limits": "unknown",
-      "restrictions": "Participating library card.",
-      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
-      "url": "https://silverstarcoop.overdrive.com/support/card",
-      "date_read": "2027-01-01",
+      "restrictions": "Participating library card. Nevada State Library cards are excluded.",
+      "quote": "Get access to free eBooks and eAudiobooks with any Nevada Library Cooperative library card with the Libby app.",
+      "url": "https://nsla.nv.gov/c.php?g=1483467&p=11161924",
+      "date_read": "2027-01-02",
       "additional_sources": [
         {
-          "quote": "Support - Nevada Library Cooperative - OverDrive",
           "url": "https://silverstarcoop.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "EBOOKS",
-          "url": "https://silverstarcoop.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "AUDIOBOOKS",
-          "url": "https://silverstarcoop.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "White Pine County Library",
-          "url": "https://silverstarcoop.overdrive.com/support/card",
-          "date_read": "2027-01-01"
+          "date_read": "2027-01-01",
+          "quote": "White Pine County Library"
         },
         {
           "quote": "*Nevada State Library cards do not work with the Silver Star eLibrary (Nevada Library Cooperative).",
           "url": "https://nsla.nv.gov/library-cards-and-policies/library-card-application",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "E-Books-Overdrive/Libby",
-          "url": "https://www.whitepinecounty.net/421/Whats-Available",
           "date_read": "2027-01-01"
         }
       ]
@@ -151,6 +131,11 @@
       "url": "https://nsla.nv.gov/library-cards-and-policies/library-card-application",
       "date_read": "2027-01-01",
       "snapshot": "2027-01-01-nvs-card.txt.gz"
+    },
+    {
+      "url": "https://nsla.nv.gov/c.php?g=1483467&p=11161924",
+      "date_read": "2027-01-02",
+      "snapshot": "silver-star-2027-01-02.txt.gz"
     }
   ]
 }

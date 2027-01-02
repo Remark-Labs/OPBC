@@ -1,8 +1,37 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://lincolncountynv.org/departments/",
-    "https://silverstarcoop.overdrive.com/support/card"
+  "proofs": [
+    {
+      "url": "https://nsla.nv.gov/find-a-library-directory",
+      "date_read": "2027-01-02",
+      "snapshot": "id-nevada-directory-2027-01-02.txt.gz",
+      "role": "state_library",
+      "name": "Lincoln County Library",
+      "location": "Pioche, NV",
+      "sources": [
+        "https://nsla.nv.gov/find-a-library-directory"
+      ]
+    },
+    {
+      "url": "https://silverstarcoop.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-nvs-star.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://silverstarcoop.overdrive.com/support/card"
+      ],
+      "linked_to": "https://nsla.nv.gov/find-a-library-directory"
+    },
+    {
+      "url": "https://nsla.nv.gov/c.php?g=1483467&p=11161924",
+      "date_read": "2027-01-02",
+      "snapshot": "silver-star-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://nsla.nv.gov/c.php?g=1483467&p=11161924"
+      ],
+      "linked_to": "https://nsla.nv.gov/find-a-library-directory"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

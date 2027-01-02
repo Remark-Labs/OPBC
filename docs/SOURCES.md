@@ -50,6 +50,16 @@ to verify the office and the [state provider list](https://nh.overdrive.com/supp
 to confirm membership. The [state reader guide](https://nhsl.libguides.com/nhdbpatron/account)
 documents formats, card requirements and loan limits. Read January 2, 2027.
 
+The [Nevada phone extract](../data/nevada-phones.json) contains the
+administrative survey’s `PHONE` for all 21 systems. The roster build
+regenerates it and validation checks the digest and IDs. Read the
+[public library directory](https://nsla.nv.gov/find-a-library-directory)
+and [Silver Star guide](https://nsla.nv.gov/c.php?g=1483467&p=11161924)
+on January 2, 2027. The [OverDrive directory](https://silverstarcoop.overdrive.com/support/card),
+[state borrowing list](https://nsla.nv.gov/c.php?g=1324954&p=11302847)
+and [card policy](https://nsla.nv.gov/library-cards-and-policies/library-card-application)
+were read January 1. Their participation rules differ.
+
 The [New York phone extract](../data/new-york-phones.json) preserves the
 same administrative survey field for all 759 systems. The build and
 validator check the IDs and source data. The [New York directory](https://publiclibraries.com/state/new-york/)

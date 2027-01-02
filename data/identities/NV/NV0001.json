@@ -1,14 +1,43 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.amargosalibrary.org/",
-    "https://www.amargosalibrary.org/adults",
-    "https://www.amargosalibrary.org/books-and-more",
-    "https://www.amargosalibrary.org/copy-of-services",
-    "https://www.amargosalibrary.org/library-info",
-    "https://www.amargosalibrary.org/research",
-    "https://www.amargosalibrary.org/senior-food-pantry",
-    "https://silverstarcoop.overdrive.com/support/card"
+  "proofs": [
+    {
+      "url": "https://www.amargosalibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-local-2027-01-01.txt.gz",
+      "role": "library",
+      "name": "Amargosa Valley Public Library",
+      "location": "Amargosa Valley, NV",
+      "sources": [
+        "https://www.amargosalibrary.org/",
+        "https://www.amargosalibrary.org/adults",
+        "https://www.amargosalibrary.org/books-and-more",
+        "https://www.amargosalibrary.org/copy-of-services",
+        "https://www.amargosalibrary.org/library-info",
+        "https://www.amargosalibrary.org/research",
+        "https://www.amargosalibrary.org/senior-food-pantry"
+      ]
+    },
+    {
+      "url": "https://silverstarcoop.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-nvs-star.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://silverstarcoop.overdrive.com/support/card"
+      ],
+      "linked_to": "https://www.amargosalibrary.org/"
+    },
+    {
+      "url": "https://nsla.nv.gov/c.php?g=1483467&p=11161924",
+      "date_read": "2027-01-02",
+      "snapshot": "silver-star-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://nsla.nv.gov/c.php?g=1483467&p=11161924"
+      ],
+      "linked_to": "https://www.amargosalibrary.org/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
