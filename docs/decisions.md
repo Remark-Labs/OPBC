@@ -5449,3 +5449,11 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 
 - Compared the original survey and saved public pages after PR #310. CO0050 uses Hwy for Highway, CO0078 uses 1st for First and NJ0025 uses DR for Drive. The house numbers, street types, directions and ZIP codes agree.
 - CO0087 prints the complete street before a PO box. Kept both in the snapshot and the full survey street in the registry. CO9025 prints 200 Hwy 72 N for 200 HIGHWAY 72 NORTH. Preserved the north direction.
+
+### Shard 3 · New Jersey · 2027-01-02
+
+- NJ0164 displays the surveyed address at 31 Old Turnpike Road and announces a move to 18 Miller Avenue. Preserved both statements and cited the limited services at the temporary location. NJ0166 prints its full survey name and address on its Hoopla page.
+- NJ0165, NJ0167 and NJ0186 exclude a research agent at the root. NJ0173 failed TLS certificate validation twice before any content request. NJ0174 returned HTTP 403 for robots.txt and remains pending.
+- NJ0169 says the American Museum of Natural History pass ended December 31, 2026. Excluded it. NJ0171 lists resources without a sentence establishing access. NJ0177 gives conflicting one-year and three-year nonresident terms, so the record covers only the agreed eligibility. NJ0178 puts 3D printing on hold and closes meeting rooms to outside reservations beginning January 2027.
+- NJ0181 uses Monroe Twp. in place of Monroe Township. NJ0187 uses 9 Van Doren Street in its directions, while the survey gives 9 Van Doren Drive. Kept both pending without altering the public wording.
+- NJ0185 names Princeton cardholders on its interlibrary loan page. Used the separate Perth Amboy card page for book requests and omitted the conflicting eligibility and loan terms.
