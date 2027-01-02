@@ -1,12 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.craigak.com/",
-    "https://www.craigak.com/1352/Library",
-    "https://www.craigak.com/1354/Using-the-Library",
-    "https://www.craigak.com/1355/Borrowing",
-    "https://www.craigak.com/1356/Get-a-library-card",
-    "https://www.craigak.com/1363/Libby-and-the-Alaska-Digital-Library"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.craigak.com/1352/Library",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Craig Public Library",
+      "location": "Craig, AK",
+      "sources": [
+        "https://www.craigak.com/",
+        "https://www.craigak.com/1352/Library",
+        "https://www.craigak.com/1354/Using-the-Library",
+        "https://www.craigak.com/1356/Get-a-library-card",
+        "https://www.craigak.com/1363/Libby-and-the-Alaska-Digital-Library",
+        "https://www.craigak.com/1355/Borrowing"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

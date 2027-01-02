@@ -1,12 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://haineslibrary.org/",
-    "https://haineslibrary.org/discovery-kits/",
-    "https://haineslibrary.org/ebooks-and-audiobooks/",
-    "https://haineslibrary.org/elearning/",
-    "https://haineslibrary.org/online-tools/",
-    "https://haineslibrary.org/using-the-library/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://haineslibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Haines Borough Public Library",
+      "location": "Haines, Alaska",
+      "sources": [
+        "https://haineslibrary.org/",
+        "https://haineslibrary.org/ebooks-and-audiobooks/",
+        "https://haineslibrary.org/discovery-kits/",
+        "https://haineslibrary.org/elearning/",
+        "https://haineslibrary.org/online-tools/",
+        "https://haineslibrary.org/using-the-library/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,13 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://juneau.org/library",
-    "https://juneau.org/library/ebooks",
-    "https://juneau.org/library/interlibrary-loan",
-    "https://juneau.org/library/library-card",
-    "https://juneau.org/library/meeting-rooms",
-    "https://juneau.org/library/resources",
-    "https://juneau.org/library/technology-services"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://juneau.org/library/resources",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Juneau Public Libraries",
+      "location": "Juneau Alaska",
+      "sources": [
+        "https://juneau.org/library",
+        "https://juneau.org/library/library-card",
+        "https://juneau.org/library/ebooks",
+        "https://juneau.org/library/interlibrary-loan",
+        "https://juneau.org/library/meeting-rooms",
+        "https://juneau.org/library/technology-services",
+        "https://juneau.org/library/resources"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

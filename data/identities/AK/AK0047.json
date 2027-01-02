@@ -1,7 +1,17 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://monsen.biblionix.com/catalog/"
+  "proofs": [
+    {
+      "role": "vendor",
+      "url": "https://monsen.biblionix.com/catalog/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Martin Monsen Regional Library",
+      "location": "Naknek, Alaska",
+      "sources": [
+        "https://monsen.biblionix.com/catalog/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
