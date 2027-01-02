@@ -611,6 +611,54 @@
       "quote": "Borrowing is available from the Lakeland Library Cooperative members on the shared system and the MelCat statewide resource sharing system. Grand Rapids Public Library and Kent District Library do not participate in the Lakeland shared system. Their resources are available through the MelCat system.\nBooks, Audiobooks, CDs and DVDs are available through the Lakeland Library Cooperative, while only print materials are available through the MelCat system. New and Express Books, Audiobooks, CDs and DVDs are not available. Most new materials are shared with patrons of other libraries after approximately 6 months, depending on that library’s policies.\nThe lending library’s due dates, fees and fines apply.\nMelCat and Lakeland Library Cooperative materials can take 1 to 6 weeks for delivery to your home library.",
       "url": "https://llcoop.org/interlibrary-loan-information/",
       "date_read": "2027-01-01"
+    },
+    {
+      "topic": "shared_ebooks",
+      "scope": "Participating libraries in the MCLS Digital Libraries group.",
+      "type": "ebooks_and_audiobooks",
+      "name": "MCLS Digital Libraries",
+      "details": "Browse, borrow and download e-books and audiobooks through OverDrive.",
+      "limits": "unknown",
+      "restrictions": "Registered cardholders at participating libraries.",
+      "quote": "MCLS Digital Libraries is a shared, growing collection of digital materials including downloadable eBooks and audiobooks. All content is available to patrons of our 24 participating libraries at mlc.overdrive.com as well as a growing number of reciprocal lending libraries across Michigan. Registered card holders may browse, borrow, and download OverDrive content including eBooks, Audiobooks, and magazines.",
+      "url": "https://mcls.org/eresources/vendors/overdrive/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "topic": "shared_ebooks",
+      "scope": "Participating libraries in the MCLS Digital Libraries group.",
+      "type": "newspapers_and_magazines",
+      "name": "MCLS Digital Libraries",
+      "details": "Browse, borrow and download magazines through OverDrive.",
+      "limits": "unknown",
+      "restrictions": "Registered cardholders at participating libraries.",
+      "quote": "MCLS Digital Libraries is a shared, growing collection of digital materials including downloadable eBooks and audiobooks. All content is available to patrons of our 24 participating libraries at mlc.overdrive.com as well as a growing number of reciprocal lending libraries across Michigan. Registered card holders may browse, borrow, and download OverDrive content including eBooks, Audiobooks, and magazines.",
+      "url": "https://mcls.org/eresources/vendors/overdrive/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "topic": "shared_ebooks",
+      "scope": "Suburban Library Cooperative members.",
+      "type": "ebooks_and_audiobooks",
+      "name": "Suburban Library Cooperative OverDrive",
+      "details": "Access OverDrive e-books through the cooperative subscription.",
+      "limits": "unknown",
+      "restrictions": "Patrons of Suburban Library Cooperative member libraries.",
+      "quote": "The Suburban Library Cooperative provides subscriptions to the following\ndigital resources for all SLC member library patrons. These\nsubscriptions are recommended by the Advisory Council each spring for\nthe following year, based on the availability of funds in the SLC budget.\nAncestry Library Edition\nAncestry Library Edition is available in the U.S., the UK, Australia, Canada, New Zealand, Denmark, Ireland and Norway, and provides access to billions of historical documents, millions of historical photos, plus local narratives, oral histories, indexes and other resources in over 30,000 databases that span from the 1500s to the 2000s.\nLearn More\nOverDrive eBooks & Magazines",
+      "url": "https://libcoop.net/slc-subscriptions/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "topic": "shared_ebooks",
+      "scope": "Suburban Library Cooperative members.",
+      "type": "newspapers_and_magazines",
+      "name": "Suburban Library Cooperative OverDrive",
+      "details": "Access OverDrive magazines through the cooperative subscription.",
+      "limits": "unknown",
+      "restrictions": "Patrons of Suburban Library Cooperative member libraries.",
+      "quote": "The Suburban Library Cooperative provides subscriptions to the following\ndigital resources for all SLC member library patrons. These\nsubscriptions are recommended by the Advisory Council each spring for\nthe following year, based on the availability of funds in the SLC budget.\nAncestry Library Edition\nAncestry Library Edition is available in the U.S., the UK, Australia, Canada, New Zealand, Denmark, Ireland and Norway, and provides access to billions of historical documents, millions of historical photos, plus local narratives, oral histories, indexes and other resources in over 30,000 databases that span from the 1500s to the 2000s.\nLearn More\nOverDrive eBooks & Magazines",
+      "url": "https://libcoop.net/slc-subscriptions/",
+      "date_read": "2027-01-02"
     }
   ],
   "pages_read": [
@@ -773,6 +821,16 @@
       "url": "https://llcoop.org/interlibrary-loan-information/",
       "date_read": "2027-01-01",
       "snapshot": "mi-llill.txt.gz"
+    },
+    {
+      "url": "https://mcls.org/eresources/vendors/overdrive/",
+      "date_read": "2027-01-02",
+      "snapshot": "mi-mlc-subscription-2027-01-02.txt.gz"
+    },
+    {
+      "url": "https://libcoop.net/slc-subscriptions/",
+      "date_read": "2027-01-02",
+      "snapshot": "mi-slc-subscription-2027-01-02.txt.gz"
     }
   ]
 }

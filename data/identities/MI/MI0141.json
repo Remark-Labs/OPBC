@@ -1,7 +1,37 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://slc.overdrive.com/support/card"
+  "proofs": [
+    {
+      "url": "https://publiclibraries.com/state/michigan/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-mi-office-2027-01-01.txt.gz",
+      "role": "directory",
+      "sources": [
+        "https://publiclibraries.com/state/michigan/"
+      ],
+      "name": "Harper Woods Public Library",
+      "location": "Harper Woods"
+    },
+    {
+      "url": "https://slc.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mi-slc.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://slc.overdrive.com/support/card"
+      ],
+      "linked_to": "https://publiclibraries.com/state/michigan/"
+    },
+    {
+      "url": "https://libcoop.net/slc-subscriptions/",
+      "date_read": "2027-01-02",
+      "snapshot": "mi-slc-subscription-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://libcoop.net/slc-subscriptions/"
+      ],
+      "linked_to": "https://slc.overdrive.com/support/card"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -86,6 +86,13 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Michigan digital collections and reciprocal lending
+
+- Screened 143 Michigan records citing the generic OverDrive prompt. Corrected 118 systems and left 25 under review. The remaining cases include conflicting directory addresses or phones, partial names, and additional sources without verified identities. MI0422 has Moline in the directory and Wayland in the survey. Neither that difference nor the remaining flags establish a wrong assignment. Confirmed wrong libraries in this batch: zero.
+- Resolved 104 previously open identities. In 102 cases, checked one complete office entry against FY2024 and a named provider entry. Two records returned to their documented local robots exclusions after losing all benefits. The other 14 corrected systems already had complete identities. Preserved the original exclusion evidence for [Flint](../data/identities/MI/MI0111.json) and [Grand Rapids](../data/identities/MI/MI0131.json). The uncited municipal and school homepages for MI0053 and MI0330 remain in their access reviews only. No local review was closed on the strength of a provider list.
+- Read the 16 collection homepages and compared the archived support pages, local text and available operator terms. Removed 215 unsupported or duplicate claims, including 105 magazine claims. Re-cited 131. Of these, 116 retain the exact list of 16 reciprocal partners and the named member entry after dropping generic instructions. All 116 match the independently archived Michigan record. The list establishes borrowing from partner collections without promising specific formats. The 15 other re-citations use explicit terms from [MCLS](https://mcls.org/eresources/vendors/overdrive/), [Suburban Library Cooperative](https://libcoop.net/slc-subscriptions/) or Aitkin’s own archived page. Sebewaing already documented both formats in its own catalog.
+- Added four regional entries covering the two operators’ supported formats. SLC explicitly lists e-books and magazines under its all-member subscriptions. Preserved the whole passage from eligibility through the named item, including intervening text. Did not infer SLC audiobook access from marketing copy, or patron entitlements from White Pine’s library-level subsidy. The Library Network returned 403 for robots. No further requests to that host. Local card answers and all retry dates are unchanged.
+
 ## 2027-01-02 · Illinois partner evidence and format limits
 
 - Reviewed 41 library records and the Illinois state record for eMediaLibrary, Arlington Heights, Rolling Prairie, Media On Demand, Online Media of Northern Illinois Libraries and North Suburban Digital Consortium. Checked saved support pages and the six collection homepages. The sign-in prompt, member menu and format headings did not establish each member’s access. Removed 40 local digital book claims and 41 local magazine claims, plus five state claims in each category. Re-cited zero. No confirmed wrong-library assignments. Retained 56 independently supported local benefits and the Algonquin-only digital book example.
@@ -3160,6 +3167,25 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-02 · Worker 5 · Batch 33
+- PA0014 has a dedicated Fredericktown resources page linked directly from its county-hosted library page. Excluded a countywide pass list from 2023 without current local confirmation.
+- PA0011 uses Charleroi Area Public Library today. Its history records John K. Tener Public Library at the former post office, and the contact page confirms the survey street and ZIP. Copy rates use ambiguous fractional cents.
+- PA0016 uses the county site’s blank-3 path. The Marianna library page labels it Resources and the destination identifies itself as Marianna Resources. No shared pass claims from the 2023 list.
+- PA0018 digital media page places a general database description under ScienceFlix. Did not assign those resources to ScienceFlix. WAGGIN delivery is recorded as interlibrary loan.
+- PA0021 confirms Hoopla borrowing through January 31, 2027 at 5 PM. Biblio+ and Comics Plus have an announced early January launch without a confirmed start date. Left them out.
+- PA0019 lists $10 for an out-of-state card without a billing period. Kept the period unknown and separated Makerspace To Go lending conditions from on-site use.
+- PA0026 confirms Experience Kits and Heinz History Center admission on its service page. The separate venue list specifies 2026, so no other venue was assumed current. Newspaper access is by appointment, with online availability described as future.
+- PA0028’s general services page groups scanning with paid printing. The scanning and printing page explicitly makes scanning free with a personal USB device. Used the detailed terms.
+- PA0020 uses Avella Area Public Library at the survey address of 11 School Court, Avella, PA 15312. The Pennsylvania Trolley Museum family pass was a September to November 2026 offer and is excluded.
+- PA0031 labels its main branch Edgewood. Its Visit page gives the survey mailing address of 1 Pennwood Ave, Pittsburgh PA 15218 for that branch.
+- PA0025 describes current Experience Kit terms but labels its location map 2026. Retained the general benefit without assuming those specific venues continue.
+- PA0033 held. Eight local pages including Contact The Library name Jefferson Hills Public Library without confirming Jefferson Hills, PA as the library location. Directory evidence alone cannot establish the local host.
+- PA0027 identifies itself by the roster name and city. Its move notice and location text confirm 609 Miller Avenue, replacing the older survey street number.
+- PA0029 held. Roster city Pittsburgh. All eight pages, including Visit and About, give Crafton, PA 15205 at the survey street. No local Pittsburgh address confirmed.
+- PA0038 shows 245 Foster Road in North Versailles. The county association identifies that address as temporary. The local services and policies link returned 404, so no rules were assumed from it.
+- PA0030 invites out-of-county visitors to ask in person but says a card only may be available. Eligibility and fees remain unknown.
+- PA0036 gives three business days to collect prints on Services & Facilities and five on 3D Printing. Left the pickup deadline unknown. The dedicated page specifies that staff operate both printers.
+
 ## 2027-01-02 · Worker 5 · Batch 32
 - NC0066 held. The main library page gives 249 Nash St. N in Wilson. The survey gives 249 Nash St W. Pages naming the system lack the city and state together. No address alias asserted.
 - NC0080 ties each dated or year-round partner entry to the Borrow an Experience eligibility sentence and the corresponding ticket allocation. Library Elf is expressly unaffiliated and excluded.
@@ -5626,6 +5652,18 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, Maine ME0067 through ME0100
+
+- Checked 28 systems using the [Maine directory](https://publiclibraries.com/state/maine/) and independent discovery. Verified 22 content identities, recorded three access or discovery outcomes and left three pending. No confirmed wrong assignments, removals or re-citations in this batch.
+- ME0067 confirms outdoor fiber access. The drop box appears only as a label. ME0068 specifies that one of two computers has internet access. ME0070 uses the full William Fogg Public Library name on its policies page. ME0071 describes free passes but lists venues for 2026 only. Its CloudLibrary access ends February 1, 2027. ME0072 searches by name, town, street and telephone found directory listings only.
+- ME0073 asks for a refundable deposit and explicitly disclaims Maine InfoNet audio participation. ME0074’s general information link returns 404. ME0075 and ME0076 list some resources only as labels. ME0078 welcomes all residents and nonresidents free. ME0079’s CloudLibrary description refers to participating libraries without explicitly confirming membership.
+- ME0081 excludes courtesy student and teacher cards from passes and the Library of Things. Its CloudLibrary notice says January 30, with Libby starting February 2. ME0082’s on-demand courses have a separate monthly allowance. ME0083’s service labels alone were excluded. ME0084’s pass page includes older operating hours. Those dates were omitted. ME0088 announces a February transition, so Libby is excluded.
+- ME0089’s [site](https://www.dorcaslibrary1.org/) prints 28 Maine Street and the survey uses 28 Main Street. The full roster name, city, state, ZIP and telephone agree. No alias needed. Its catalog label and calendar notices do not establish ongoing benefits. ME0090 limits passes per household per month. ME0092’s [contact page](https://shawpubliclibrary.org/contact/) confirms the exact survey street 9 LILY BAY ROAD and ZIP 04441 for the shorter name SHAW PUBLIC LIBRARY in Greenville.
+- ME0094’s circulation policy explicitly exempts nonresident owners of local tax-paying businesses from the annual charge. Unexplained pass labels omitted. ME0095 excludes GPTBot. ME0097’s linked policies are files, so no files were requested. ME0098 allows applicants without housing to seek an address exemption. ME0099 has hours and telephone in the [municipal directory](https://www.otisfieldme.gov/1216/Libraries) but no library website found. ME0100’s take-home kits and free books are subject to availability.
+- ME0086 pending. [Maine directory](https://publiclibraries.com/state/maine/) and [Laura E. Richards Library](https://lauraerichardslibrary.com/). The home page names Laura E. Richards Library. Its [contact page](https://lauraerichardslibrary.com/contact/) gives the survey street, Georgetown, Maine and ZIP, but the name and location do not appear together on one reviewed page.
+- ME0093 pending. [Maine directory](https://publiclibraries.com/state/maine/) and [Guilford Memorial Library](https://www.guilfordmemoriallibrary.org/). No city and state together on any of eight reviewed pages, including the contact and history pages. No form submitted.
+- ME0096 pending. [Maine directory](https://publiclibraries.com/state/maine/) and [Orrs Island Library](https://www.orrsislandlibrary.org/). The name and city on the official site both use Orr’s rather than the survey spelling Orrs. The site prints Harpswell Islands Rd and the survey prints HARPSWELL ISLAND ROAD. No alias approved.
+
 ## Worker 2, 2027-01-02, Maine ME0036 through ME0066
 
 - Checked 26 systems using the [Maine directory](https://publiclibraries.com/state/maine/) and independent discovery. Verified 20 library identities. No confirmed wrong assignments, removals or re-citations.
@@ -6184,6 +6222,32 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NY0330. Schoharie spells out Association where the survey abbreviates it. Verified 103 Knower Avenue and 12157 on the home page. No bulk printing. The linked card application was not opened.
 - NY0331. Used the undated About the Library description of services on the state-listed blog. Excluded old meeting announcements and board minutes. No specific digital provider inferred.
 
+## 2027-01-02 · Worker 1 · Twenty-first collection batch
+
+- NY0333 pending. Shelter Rock returned HTTP 403 for https://www.srpl.org/robots.txt. No body of robots directives available. Stopped before requesting content.
+- NY0334 pending. HTTP 403 at https://www.baldwinpl.org/robots.txt. No readable robots rules. Stopped without reading content.
+- NY0336 pending. HTTP 403 at https://www.bellmorelibrary.org/robots.txt. No readable robots rules. Stopped without reading content.
+- NY0337 pending. HTTP 403 at https://www.bethpagelibrary.info/robots.txt. No readable robots rules. Stopped without reading content.
+- NY0344 pending. HTTP 403 at https://www.franklinsquarepl.org/robots.txt. No readable robots rules. Stopped without reading content.
+- NY0338 omits the seed program closed for the 2026 season. NY0340 has no usable admission statement on the museum page.
+- NY0342 has no linked site in the state directory. The indexed library result matches its name and survey street, city, state and ZIP. Both the Nassau directory and the library disallow reading. No library content requested.
+- NY0346 pending. HTTP 403 on the home page at https://www.gardencitypl.org/ after robots review. Stopped without retrying.
+- NY0352 pending. HTTP 403 at https://www.islandparklibrary.org/robots.txt. No readable robots rules. Stopped without reading content.
+- NY0353 pending. HTTP 403 at https://www.islandtreespubliclibrary.org/robots.txt. No readable robots rules. Stopped without reading content.
+- NY0358 pending. HTTP 403 on the home page at https://www.locustvalleylibrary.org/ after robots review. Stopped without retrying.
+- NY0360 pending. HTTP 403 on the home page at https://www.lynbrooklibrary.org/ after robots review. Stopped without retrying.
+- NY0361 pending. HTTP 403 at https://www.malvernelibrary.org/robots.txt. No readable robots rules. Stopped without reading content.
+- NY0348 uses the full local name and 159 Bayview Avenue on the library site after the directory redirect. NY0353 is Island Trees, listed under Island Trees in the directory and Levittown in the roster. NY0357 is the separate Levittown Public Library on Bluegrass Lane.
+- NY0357 leaves mobile printing cost unknown because the page mixes dollar and cent units. NY0359 lists the Empire Pass in its membership program. No assertion about which parks or charges it covers.
+- NY0364 pending. HTTP 403 at https://www.merricklibrary.org/robots.txt. No readable robots rules. Stopped without reading content.
+- NY0365 pending. HTTP 403 at https://www.mineolalibrary.info/robots.txt. No readable robots rules. Stopped without reading content.
+- NY0368 pending. HTTP 403 at https://www.northbellmorelibrary.org/robots.txt. No readable robots rules. Stopped without reading content.
+- NY0369 pending. HTTP 403 on the home page at https://www.nmerricklibrary.org/ after robots review. Stopped without retrying.
+- NY0370 matches Oceanside Library and Oceanside, NY on its site. Public contact address is 30 Davison Avenue, while the survey listed 26 Atlantic Avenue. The directory links to this domain under Oceanside Free Library. Used the exact local roster name, with no address-based alias.
+- NY0370 states both 18 and older and over 18 for Hoopla. Retained both excerpts and left eligibility at exactly 18 unknown.
+- NY0371 pending. HTTP 403 at https://www.oysterbaylibrary.org/robots.txt. No readable robots rules. Stopped without reading content.
+- NY0372 pending. Identity mismatch on 2027-01-02. https://plainedgelibrary.org/contact/ shows Plainedge Public Library at 1085 Hicksville Road, Seaford, NY 11783. Roster lists 1060 Hicksville Road, North Massapequa, NY 11758. Phone matches, but none of eight pages confirms the roster city. No benefits assigned.
+
 ### Worker 3 · Third identity review, after PR #264
 
 - CO0017. The municipal page names Cañon City Public Library and gives its location as Canon City, CO. Kept each spelling as published.
@@ -6295,3 +6359,17 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - TX0002, TX0005, TX0006, TX0020, TX0023 and TX0026 excluded automated readers. Only robots files were read.
 - TX0009 lists a suspension ending June 14, 2024 on its [interlibrary loan page](https://www.valverdecounty.texas.gov/507/Inter-Library-Loans-ILLs). Retained the dated notice alongside the posted loan limits and charges.
 - TX0014’s [Denver City catalog](https://yoakumcountylibrarydenvercity.biblionix.com/catalog/) displays both electronic services and a suspension notice. Whether the notice applies to a particular account is unclear. No active benefit was inferred from the catalog or its controls.
+
+### Shard 3 · Texas · 2027-01-02
+
+- TX0012 redirected from [Denton’s directory URL](https://www.dentonlibrary.com/) to the [city library host](https://library.cityofdenton.com/robots.txt), which excludes ChatGPT-User. No destination page was requested.
+- TX0018 and TX0021 both linked to a shared database directory. Only local statements were used. Killgore’s service record excludes offers limited to the Cactus and Sunray locations.
+- TX0022 distinguishes the libraries whose cards are accepted from the groups eligible for Kanopy. The [circulation page](https://www.duncanvilletx.gov/551/Circulation-Information) and [online resources](https://www.duncanvilletx.gov/557/Online-Resources) have separate citations.
+- TX0025’s [municipal page](https://www.eaglepasstx.gov/467/Library) identified the library but offered no service sentence. The catalog host excludes all automated access. No service was inferred from the upload link or the catalog link.
+- TX0031 explicitly introduces a list of services. Each listed benefit retains that introduction and the complete service list. No off-site loan was inferred for the tablets or wireless connection.
+- TX0043’s robots endpoint returned HTTP 403. No content was requested and the library remains pending.
+- TX0017 and TX0040 display a suspension notice in their catalogs. Dickinson’s card application and legal forms evidence comes from the city, independent of that catalog. Brooks County lists its catalog and location without a confirmed active perk.
+- TX0028 currently lists GED and ESL as unavailable, so those classes were excluded.
+- TX0030 remains pending after eight pages. The main branch address lacks city and state together on the same page.
+- TX0048’s [county page](https://www.jeffdaviscounty.texas.gov/page/CountyLibrary) identifies Jeff Davis County Library and gives its hours. The separate library site excludes automated access. No service was inferred from the contact information.
+- TX0042’s [contact page](https://www.farmersvilletx.com/library/page/contact-us) says 203 Orange Street. The survey says 203 Orange Ave. That discrepancy remains unresolved. No alias was approved. The city’s [Libby page](https://www.farmersvilletx.com/library/page/e-books-libby-app) separately pairs the full roster name with Farmersville, TX.

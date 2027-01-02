@@ -196,6 +196,18 @@ line in the dated snapshot, plus the evidence below.
   any local access review. See [Goose Creek](../data/identities/IL/IL0136.json).
   On Illinois SHARE, the forms “Du Quoin” and “Twp” require the full
   survey office address and phone in the same member row.
+  In Michigan, an independently matched office can also support the
+  survey town followed by the full library name on Download Destination.
+  On Southwest Michigan’s list, MI0220 prints Saint Joseph as St. Joseph
+  before the full name. Traverse’s MI0342 uses the full name with the
+  suffix “Main Library”. These labels identify the system for membership
+  only. See [Clawson](../data/identities/MI/MI0036.json).
+- For Michigan OverDrive partner borrowing, cite the **home collection’s**
+  full reciprocal borrowing statement and partner list. It must match
+  that provider’s statement in the [Michigan record](../perks/_state/MI.json).
+  Give one additional citation for the specific member on the same dated
+  page. Preserve both in its snapshot. A reciprocal list does not establish
+  which formats are in the home collection.
 - `member_office` links a partner’s shortened participant name to an
   independent `office_row` using `linked_to`. Register the exact label by
   survey ID, the heading, and the allowed URLs in `data/partners.json`.
