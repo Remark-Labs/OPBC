@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.fresnolibrary.org/",
-    "https://www.fresnolibrary.org/card/index.html",
-    "https://www.fresnolibrary.org/ebooks.html",
-    "https://www.fresnolibrary.org/ref/databases/index.html",
-    "https://www.fresnolibrary.org/stateparkpass/index.html"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.fresnolibrary.org/ebooks.html",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Fresno County Public Library",
+      "location": "Fresno, California",
+      "sources": [
+        "https://www.fresnolibrary.org/",
+        "https://www.fresnolibrary.org/card/index.html",
+        "https://www.fresnolibrary.org/stateparkpass/index.html",
+        "https://www.fresnolibrary.org/ebooks.html",
+        "https://www.fresnolibrary.org/ref/databases/index.html"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

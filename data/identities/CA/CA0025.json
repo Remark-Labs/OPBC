@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://coltonca.gov/1098/Digital-Resources",
-    "https://coltonca.gov/1149/Library-Policies",
-    "https://coltonca.gov/134/Library",
-    "https://coltonca.gov/634/Library-Programs"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://coltonca.gov/634/Library-Programs",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Colton Public Library",
+      "location": "Colton, CA",
+      "sources": [
+        "https://coltonca.gov/134/Library",
+        "https://coltonca.gov/1098/Digital-Resources",
+        "https://coltonca.gov/1149/Library-Policies",
+        "https://coltonca.gov/634/Library-Programs"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

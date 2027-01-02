@@ -4831,6 +4831,12 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, source review CA0008–CA0041
+
+- Verified 16 of 25 flagged systems. CA0013 has a Brawley catalog address and remains vendor-only. CA0039 identifies the Eureka main branch of the county system. Used the street address under Fullerton Public Library for CA0041.
+- CA0011, CA0014, CA0015, CA0021, CA0024 and CA0028. The available text within eight pages lacked the required city and state alongside the library name. Left unresolved.
+- CA0019 uses Camarena Memorial Library, CA0022 uses Cerritos Library, and CA0027 lacks the full City of Commerce Public Library name. Left the three records open for alias review.
+
 ## Worker 2, 2027-01-02, source review AK0069–CA0005
 
 - Checked 25 flagged systems. Verified six in Alaska and three in California, including distinct tribal government and library proofs for AK0137. No confirmed wrong assignments, removals or re-citations.

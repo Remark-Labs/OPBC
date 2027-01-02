@@ -1,13 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://delnortecountylibrary.org/",
-    "https://delnortecountylibrary.org/del-norte-reads",
-    "https://delnortecountylibrary.org/mango-languages",
-    "https://delnortecountylibrary.org/online-learning",
-    "https://delnortecountylibrary.org/policies",
-    "https://delnortecountylibrary.org/resources",
-    "https://delnortecountylibrary.org/services-1"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://delnortecountylibrary.org/services-1",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Del Norte County Library District",
+      "location": "Crescent City, California",
+      "sources": [
+        "https://delnortecountylibrary.org/",
+        "https://delnortecountylibrary.org/services-1",
+        "https://delnortecountylibrary.org/policies",
+        "https://delnortecountylibrary.org/resources",
+        "https://delnortecountylibrary.org/online-learning",
+        "https://delnortecountylibrary.org/mango-languages",
+        "https://delnortecountylibrary.org/del-norte-reads"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
