@@ -1,12 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.cubaspoonriverlibrary.org/",
-    "https://www.cubaspoonriverlibrary.org/about-us",
-    "https://www.cubaspoonriverlibrary.org/ebooks-audio-books",
-    "https://www.cubaspoonriverlibrary.org/educational-sites",
-    "https://www.cubaspoonriverlibrary.org/interlibrary-loan-request",
-    "https://www.cubaspoonriverlibrary.org/our-services"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.cubaspoonriverlibrary.org/about-us",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Spoon River Library",
+      "location": "Cuba, Illinois",
+      "sources": [
+        "https://www.cubaspoonriverlibrary.org/",
+        "https://www.cubaspoonriverlibrary.org/our-services",
+        "https://www.cubaspoonriverlibrary.org/ebooks-audio-books",
+        "https://www.cubaspoonriverlibrary.org/interlibrary-loan-request",
+        "https://www.cubaspoonriverlibrary.org/educational-sites",
+        "https://www.cubaspoonriverlibrary.org/about-us"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

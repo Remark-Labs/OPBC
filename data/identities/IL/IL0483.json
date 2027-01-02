@@ -1,9 +1,19 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://senecalibrary.net/",
-    "https://senecalibrary.net/library-of-things/",
-    "https://senecalibrary.net/visit/library-cards/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://senecalibrary.net/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Seneca Public Library District",
+      "location": "Seneca, IL",
+      "sources": [
+        "https://senecalibrary.net/",
+        "https://senecalibrary.net/visit/library-cards/",
+        "https://senecalibrary.net/library-of-things/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

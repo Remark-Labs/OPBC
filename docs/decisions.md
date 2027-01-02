@@ -5047,6 +5047,13 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, source review IL0422–IL0509
+
+- Verified Peru, Henry C. Adams, Rolling Meadows, Seneca, Sesser, Shawneetown, Shelbyville and Allin Township. Sesser’s municipal page identifies its own public library. Shelbyville’s homepage gives the full name and city with uppercase IL. Its About page confirms the full street and ZIP.
+- Matched the [Ridge Farm Library](https://ridgefarmlibrary.org/), [Rock Falls Public Library](https://rockfallslibrary.com/) and [Spoon River Library](https://www.cubaspoonriverlibrary.org/about-us) names to the survey streets and ZIPs. The Ridge Farm page also gives the Elwood District Carnegie name.
+- IL0447 and IL0483. After both retry intervals expired, reread only the homepages. Neither Red Bud homepage established city and state. IL0444’s contact page is a placeholder. IL0464 retains its prior review. IL0475’s linked www host redirected its robots file, so no page was read on that host.
+- IL0509. Excluded the village hall address from the library’s notary referral. IL0422, IL0437, IL0441, IL0452, IL0456, IL0471, IL0473, IL0480 and IL0481 lack a complete supported name and location match.
+
 ## Worker 2, 2027-01-02, source review IL0347–IL0421
 
 - Verified Kitchell Memorial Library and Pecatonica. The [Nippersink homepage](https://nippersinklibrary.org/) and [North Suburban homepage](https://www.northsuburbanlibrary.org/) match the survey streets and ZIPs under shorter names. Used the Loves Park branch for North Suburban.
