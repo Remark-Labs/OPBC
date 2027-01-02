@@ -5196,6 +5196,28 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, Illinois collection from IL0550
+
+- IL0550. The district’s own Explore More Illinois page specifies discounts and provides a Viola ticket link. The catalog states a two-item OverDrive limit. Excluded generic third-party links and contests.
+- IL0551. The [City of Virden](https://virden.municipalimpact.com/library-grand-prairie-of-the-west) uses Library-Grand Prairie of the West. Its address matches 142 WEST JACKSON STREET, ZIP 62690, and the directory phone agrees. The city describes the location without a specific card benefit.
+- IL0552. The library directs ebook readers to Libby. Excluded retired Boundless and the pass heading without an admission sentence.
+- IL0553. The household price is explicitly for FY 2023–24. Preserved the year and left the current rate unknown. Omitted link-only resources.
+- IL0554. Used the FAQ for current borrowing and technology services and the loan table as additional evidence. The homepage retires the older catalog interface, so excluded its navigation instructions.
+- IL0555. The [Warren County website](https://wcplibrary.org/) uses Warren County Public Library at 62 Public Square, Monmouth IL, 61462. Verified the full survey street and ZIP. Excluded convenience links and a fee table without service sentences.
+- IL0556. Connection to [Warren-Newport robots](https://www.wnpl.info/robots.txt) timed out twice. No content requested.
+- IL0557. Skipped a flattened two-column loan chart and hidden notification table. Kept explicit renewal and hold terms.
+- IL0558 and IL0559. Omitted heading-only archive links and an incomplete renewal term. Used Washington’s named Friends page with the directory street and ZIP for identity.
+- IL0560. Linked the FAQ’s named equipment to the specific Library of Things inventory and recorded the return restrictions. Left the current nonresident fee amount unknown.
+- IL0561. Excluded general web recommendations and retired Axis360. The services and resources pages both identify Explore More Illinois, despite a different label in the FAQ.
+- IL0562. Watseka lists free cards for city property owners but describes a payment for anyone outside the city. The fee’s application to nonresident owners is unclear.
+- IL0563, IL0564 and IL0571. Honored the OPBCResearch, ChatGPT-User and GPTBot exclusions respectively without opening content pages.
+- IL0565 and IL0566. Recorded same-day card issuance without inferring residency rules. Waverly’s history spells Pearl as Peral, but the official city, exact library name, number, ZIP and telephone match. Excluded past programming and slide labels.
+- IL0567. Verified the library and [village listing](https://waynesvillevillage.com/library) independently. The library site omits the east direction but uses the exact roster name and town. The village lists the complete address and same phone as the library directory.
+- IL0568. Left ambiguous fractional-cent incoming fax and small lamination prices unknown. The full-page lamination and sending prices are explicit.
+- IL0569 and IL0572. Municipal pages identify both libraries but contain no qualifying service sentences. Wenona’s Wi-Fi heading alone is insufficient.
+- IL0570. Used the in-library-only restriction for the ASUS CS15 despite a general 21-day Chromebook rule. Omitted items listed only by name. The resources directory spans seven pages, so the eight-page review covers its first page alongside borrowing, pass and service information.
+- IL0573 and IL0574. Skipped program-only cameras and an unloaded database widget. Orion’s printing and fax list lacks clear currency units. Recorded its self-paced reading rewards and excluded scheduled events.
+
 ## Worker 2, 2027-01-02, Illinois collection from IL0520
 
 - IL0520. The [Talcott contact page](https://www.talcottfreelibrary.com/contact/) uses the short name Talcott Library. Verified the survey street and ZIP in Rockton and preserved the name in the alias registry.
