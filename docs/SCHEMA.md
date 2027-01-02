@@ -21,7 +21,8 @@ confirm the roster name, city and state in the page itself. Search results,
 a familiar domain, an area code or a matching library name alone cannot do this.
 
 - `proofs` is an array. Each proof supplies `role` (`library`, `parent`,
-  `state_library`, `vendor` or identity-only `directory`), `url`, `date_read`, `snapshot`, `name`,
+  `state_library`, `vendor`, identity-only `directory` or corroborating
+  `association`), `url`, `date_read`, `snapshot`, `name`,
   `location` and `sources`. Use a library’s municipal department as
   `library`. Establish membership before using a cooperative. A library
   directory entry by itself establishes no entitlement to a service.
@@ -95,6 +96,16 @@ it accepts a suite, PO box or “on Hwy” route note. A house number such as
 ZIP against the survey. The roster builder checks registered addresses
 and ZIPs against the original survey.
 
+A linked `name` or `name_city` proof may use `member_name` for a second
+name the library itself uses. See [Potter County](../data/identities/SD/SD0084.json).
+Check that the name refers to this system in context. The exact alternate
+name must be present in the verified local excerpt (up to 1,200 characters)
+and form an entire membership row or name cell. Keep all applicable city
+and library classification checks. Only the words “public”, “free”,
+“community”, “Carnegie” and “library” may differ, with “library” required
+at the end. Other words must match in order. The roster name must be unique
+in its state and the alternate cannot match another system there.
+
 A member list can establish participation alongside a separate local proof.
 See [Centerville](../data/identities/SD/SD0006.json). Check the program and
 the jurisdiction before registering its exact page in
@@ -134,14 +145,28 @@ line in the dated snapshot, plus the evidence below.
   common written forms such as East and E. Directions must agree.
   The directory can reproduce survey data,
   so it cannot independently establish participation. Require the unique
-  system name on the official state list (`state_url`) and on the specific
-  provider page used for each offer. Register these pages in `vendor_urls`.
+  system name on the state library or statewide library association list
+  (`state_url`) and on the specific provider page used for each offer.
+  An `association` proof is only valid as this second directory check.
+  See [Pike County](../data/identities/KY/KY0093.json). Register these pages in `vendor_urls`.
   Each proof uses `linked_to` with the directory URL. One provider’s list
   cannot establish membership in another provider’s program.
   For name lists, an initial “St.” may stand for “Saint” in the survey
   name. The uniqueness check counts both forms together within the state.
   Cite the vendor’s actual offer. Neither directory can support card terms
   or benefits. Keep the local access review open for partner-only records.
+- A registered `state_offices` page from a state library can identify a
+  system using five lines from a single entry. Keep the directory heading,
+  county and “Main Office” label, full library name, physical street and
+  city/state/ZIP. Preserve the ZIP in `location`. The county, street, city,
+  state and five-digit ZIP must match the survey. A trailing PO box or
+  ZIP+4 extension is allowed. Register a different official name at this
+  URL in the alias list. Only a trailing “ - Main Library” may be omitted
+  when matching that name on the provider page. Require the named vendor
+  membership entry and link any program description to the same office
+  proof. The directory cannot support card or benefit claims. Keep the
+  local review open for partner-only evidence. See
+  [Franklin County](../data/identities/KY/KY0034.json).
 - A state library’s `name_city` list registered with `table_section`
   can establish identity directly. Save exactly the state program heading,
   section title, LIBRARY and CITY column headings, then one complete name

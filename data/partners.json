@@ -211,5 +211,43 @@
     "role": "vendor",
     "match": "name",
     "heading": "Support - Municipal Library Consortium of St. Louis County - OverDrive"
+  },
+  "https://kdla.ky.gov/Library-Support/Pages/Public-Library-Directory.aspx": {
+    "state": "KY",
+    "role": "state_library",
+    "match": "state_offices",
+    "heading": "Kentucky Public Library Directory",
+    "vendor_urls": [
+      "https://kyunbound.overdrive.com/support/card"
+    ]
+  },
+  "https://kyunbound.overdrive.com/support/card": {
+    "state": "KY",
+    "role": "vendor",
+    "match": "name",
+    "heading": "Support - Kentucky Libraries Unbound - OverDrive"
+  },
+  "https://kdla.ky.gov/Library-Support/directors-toolkit/Pages/StatewideConsortiums.aspx": {
+    "state": "KY",
+    "role": "state_library",
+    "match": "program",
+    "heading": "Statewide Consortiums",
+    "membership_url": "https://kyunbound.overdrive.com/support/card"
+  },
+  "https://kpla.org/public-library-directory/": {
+    "state": "KY",
+    "role": "association",
+    "match": "name",
+    "heading": "Kentucky Public Library Association"
+  },
+  "https://librarycardcatalog.com/systems/ky/": {
+    "state": "KY",
+    "role": "directory",
+    "match": "survey_directory",
+    "heading": "All library systems / Kentucky",
+    "state_url": "https://kpla.org/public-library-directory/",
+    "vendor_urls": [
+      "https://kyunbound.overdrive.com/support/card"
+    ]
   }
 }

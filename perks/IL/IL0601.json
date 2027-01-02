@@ -1,0 +1,97 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Online account",
+      "details": "Search for books, pay fees and create wish lists",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://zeiglerlibrary.org/",
+      "date_read": "2027-01-02",
+      "quote": "Log in to you library account to search for books, pay fees, create wish lists and much more."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Book borrowing",
+      "details": "Borrow books from the library",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://zeiglerlibrary.org/",
+      "date_read": "2027-01-02",
+      "quote": "We invite you to use the library not just as a place to borrow books."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting spaces",
+      "details": "Large community meeting room and smaller gathering spaces",
+      "limits": "Private access requires booking one week ahead",
+      "restrictions": "unknown",
+      "url": "https://zeiglerlibrary.org/about/",
+      "date_read": "2027-01-02",
+      "quote": "We offer more than books, we’re a hub for curiosity and collaboration. From our large community meeting room to smaller gathering spaces we provide flexible areas for events, programs and local groups. Our computer lab and free Wi-Fi ensure everyone in our community has access to the tools and information they need.",
+      "additional_sources": [
+        {
+          "quote": "Private access to spaces must be booked one week in advance.",
+          "url": "https://zeiglerlibrary.org/book-an-event/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Computer lab",
+      "details": "Use computers in the library lab",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://zeiglerlibrary.org/about/",
+      "date_read": "2027-01-02",
+      "quote": "We offer more than books, we’re a hub for curiosity and collaboration. From our large community meeting room to smaller gathering spaces we provide flexible areas for events, programs and local groups. Our computer lab and free Wi-Fi ensure everyone in our community has access to the tools and information they need."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Free wireless internet",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://zeiglerlibrary.org/about/",
+      "date_read": "2027-01-02",
+      "quote": "We offer more than books, we’re a hub for curiosity and collaboration. From our large community meeting room to smaller gathering spaces we provide flexible areas for events, programs and local groups. Our computer lab and free Wi-Fi ensure everyone in our community has access to the tools and information they need."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://zeiglerlibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-01.txt.gz"
+    },
+    {
+      "url": "https://zeiglerlibrary.org/about/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-02.txt.gz"
+    },
+    {
+      "url": "https://zeiglerlibrary.org/contact-us/",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://zeiglerlibrary.org/news/",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://zeiglerlibrary.org/book-an-event/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-05.txt.gz"
+    }
+  ]
+}

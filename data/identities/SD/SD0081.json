@@ -1,9 +1,37 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://sites.google.com/view/eurekasouthdakota/city-of-eureka",
-    "https://southdakota.overdrive.com/support/card",
-    "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx"
+  "proofs": [
+    {
+      "url": "https://sites.google.com/view/eurekasouthdakota/city-of-eureka",
+      "snapshot": "id-local-names-2027-01-02.txt.gz",
+      "date_read": "2027-01-02",
+      "role": "library",
+      "sources": [
+        "https://sites.google.com/view/eurekasouthdakota/city-of-eureka"
+      ],
+      "name": "Kathryn Schulkoski Public Library",
+      "location": "Eureka, SD"
+    },
+    {
+      "url": "https://southdakota.overdrive.com/support/card",
+      "snapshot": "id-lending-2027-01-02.txt.gz",
+      "date_read": "2027-01-02",
+      "role": "vendor",
+      "sources": [
+        "https://southdakota.overdrive.com/support/card"
+      ],
+      "linked_to": "https://sites.google.com/view/eurekasouthdakota/city-of-eureka"
+    },
+    {
+      "url": "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx",
+      "snapshot": "id-titles-2027-01-02.txt.gz",
+      "date_read": "2027-01-02",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx"
+      ],
+      "linked_to": "https://sites.google.com/view/eurekasouthdakota/city-of-eureka"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

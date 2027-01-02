@@ -86,6 +86,58 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Kentucky Libraries Unbound membership and terms
+
+Checked 25 flagged library records and the two Unbound entries in the
+Kentucky state record. Zero wrong-library assignments confirmed. Removed
+zero perks. Re-cited 50 local and two state perks. The [state guide](https://kdla.ky.gov/Library-Support/directors-toolkit/Pages/StatewideConsortiums.aspx)
+explicitly offers all three formats. The [provider list](https://kyunbound.overdrive.com/support/card)
+names each participating library. Removed generic card instructions and
+set the exact card requirement to unknown on all 52 entries. Kept the
+original snapshots and visits. No changes to the card fields.
+
+Twenty-four [state main office entries](https://kdla.ky.gov/Library-Support/Pages/Public-Library-Directory.aspx)
+match the survey county, city, state, street and ZIP. Anderson, Boone,
+Floyd and Franklin counties also matched survey phone numbers despite
+different official names. Franklin County uses Paul Sawyier Public Library.
+Boone’s provider row omits the directory’s “ - Main Library” suffix.
+
+For KY0093 the state directory lists Lee Avenue as the main office.
+The [public survey directory](https://librarycardcatalog.com/systems/ky/)
+identifies Pike County Public Library District at 119 College Street in
+Pikeville, matching the FY2024 administrative file. The [Kentucky Public
+Library Association](https://kpla.org/public-library-directory/) gives
+the same full district name and survey office phone. The provider lists
+that district by its full name. These establish system membership only.
+No claim about the current office location. The alternate pikelibrary.org
+robots request timed out. It earns no extra retry day.
+
+All 25 local reviews remain open, including 20 robots exclusions, two
+outages with one later retry each and three HTTP 403 responses. None of
+the partner checks count as local reads. No excluded site was requested.
+
+## 2027-01-02 · South Dakota alternate membership names
+
+Rechecked the remaining 19 shared-source cases. Six now have verified
+sources, with all 18 perks and six card answers unchanged. Checked 23
+program citations against the January 2 captures. No confirmed wrong
+library assignments, removals or re-citations. Local reviews remain open
+in Eureka, Burke and Presho. Their municipal directories name the library
+and city with state, and the original survey phones match the entries.
+
+The [Alcester city page](https://alcester.sdcity.gov/library) calls the
+same shared facility Alcester Public Library and Alcester Community Library.
+[Lake Andes](https://lakeandes.yoursdlibrary.org/) includes Carnegie in
+its title and omits it in its contact block. [Potter County](https://pottercounty.yoursdlibrary.org/)
+uses Free in its heading and omits it in its mission. Save both forms on the
+local page. Require each alternate verbatim in the local proof and on the
+corresponding state or vendor list. A similar name by itself is insufficient.
+
+Thirteen cases remain open. For example, Hamlin-Codington now cites Hayti
+where the survey says Watertown, and the Elk Point provider omits “Library”.
+The Cozard contact page gives a matching phone but lacks the city and state.
+The Dakota at Home robots policy excluded access. No content was requested.
+
 ## 2027-01-02 · South Dakota park and digital membership audit
 
 Checked 40 systems flagged for the shared South Dakota sources. Resolved
@@ -2858,6 +2910,26 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-02 · Worker 5 · Batch 30
+- NC0007 held. Dare County reported East Albemarle Regional Library would dissolve at the end of June 2026. Pasquotank County’s NC Kids instructions still mention the old system, but do not establish current regional eligibility.
+- NC0008 kept the Marianna Black Library service list specific to Bryson City. Left nonresident fees unknown because the fee table has no accompanying eligibility sentence.
+- NC0014 service FAQ and registration policy disagree on whether 17-year-olds need a guardian. Left the exact cutoff unconfirmed. Used the registration policy for the nonresident fee waiver.
+- NC0016 explicitly denies a direct Hoopla subscription. The NC LIVE mention alone does not specify what cardholders can borrow, so Hoopla was omitted.
+- NC0017 held. The Recovery Bladen directory links to bladenco.libguides.com/home. Both that page and the host root returned 404. A missing page does not establish system downtime or a missing website.
+- NC0019 held. County robots request returned HTTP 403. Access rules could not be verified. No content requested.
+- NC0020 lists different juvenile age thresholds on the FAQ and registration policy pages. Left the cutoff unconfirmed.
+- NC0023 held. The county library, locations and card pages returned county headings only in extracted text. No library address proof within eight page reads.
+- NC0029 uses Duplin County Public Libraries. The county identifies Kenansville as headquarters at 107 Bowden Drive, ZIP 28349, matching the survey street and ZIP.
+- NC0036 lists equipment, hotspots and subscriptions as inventory bullets. Only the NC Cardinal catalog has a full supporting service sentence.
+- NC0024 county site names Eugenia H. Young Memorial Library at the survey central library address, 104 Howie Dr, Shelby 28150. Its seed page also identifies Spangler, the second survey location. Interlibrary loan page lacked a service sentence.
+- NC0027 county and survey directory agree on the central branch name and 602 S Main Street, Lexington 27292. The fee table merges adjacent numbers in text, so only the separate sentence about the usual maximum fine was used.
+- NC0035 Central Library lists 219 N. Church St. in Greensboro with a mailing ZIP differing from the survey. Same street, city, state and exact library name on the city library site. No alternate-name match used.
+- NC0033 held. The county robots request returned HTTP 403. No page content requested without confirmed rules.
+- NC0034 held. The county robots request returned HTTP 403. No content requested without verified rules.
+- NC0031 card pricing appears under Homebound Outreach. Left general eligibility and prices unknown.
+- NC0032 matched the county’s Central Library contact address to the survey at 660 West Fifth Street. MUSE Winston-Salem is the attraction, not the library location. The Udemy label appeared next to a literary criticism description, so no Udemy benefit was inferred.
+- NC0039 county uses Henderson County Main Library for the central location at the survey address, 301 N Washington Street, Hendersonville 28739. Kept Main-specific room and computer details separate from countywide services.
+
 ## 2027-01-02 · Worker 5 · Batch 29
 - MA0344 returned identical pass information at two differently capitalized URLs. Counted the program once. Combined repeated Things categories across branches and used the specific policy on certified communities.
 - MA0350 applied the specific hotspot fee to hotspots only. Excluded truncated database descriptions and service price rows without a benefit sentence.
@@ -5263,6 +5335,17 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0514. The [Illinois contact directory](https://hillsidelibrary.org/wp-content/uploads/Illinois-Courthouses-and-Public-Libraries-Contacts-Tech-Resources_Updated.pdf#page=12) lists the HTTP address. Two homepage requests returned 404 after a missing robots file. [Illinois L2](https://librarylearning.org/stonington-township-public-library) supplies no alternative site.
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
+
+## Worker 2, 2027-01-02, Illinois collection from IL0575
+
+- Checked 26 systems in the [Illinois directory](https://publiclibraries.com/state/illinois/). Filed 25 through IL0602. Thirteen local sites confirmed their identities. No wrong assignments, removals or re-citations.
+- IL0575, IL0578, IL0584, IL0590, IL0592 and IL0594 excluded OPBCResearch. IL0576 excluded ChatGPT-User and IL0587 excluded GPTBot. [Illinois L2 for IL0598](https://librarylearning.org/raymond-sapp-memorial-township-library) lists only a Facebook website. Its robots file denied the profile.
+- IL0579 and IL0599 use local names matched to the original survey street and ZIP. Wyoming’s 119 N. 7th Street matches 119 NORTH SEVENTH STREET, 61491. CA0196 and FL8002 also passed the updated validator with registry addresses unchanged.
+- IL0580 gives fax rates below and above ten pages. The price for exactly ten remains unknown. IL0581 documents starting an application online. IL0585 names Palace as the replacement for Boundless. Related loan equipment shares the free checkout sentence and has supporting inventory excerpts.
+- IL0588 gives ten monthly hoopla checkouts in its limits section and five under Bonus Borrows. Left the monthly cap unknown. IL0593’s dated fax policy excludes incoming faxes despite a price in the summary. IL0595 lists a 2025 nonresident price only. Current fee unknown.
+- Illinois L2 and independent searches found no separate library sites for [Witt](https://librarylearning.org/witt-township-memorial-library) or [Worden](https://librarylearning.org/worden-public-library-district).
+- IL0597 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Worth Public Library District](https://www.worthlibrary.com/). Worth returned HTTP 403 for robots.txt. No content requested.
+- IL0600 timed out twice on robots.txt. IL0602 opens its maker space during scheduled programs only, so omitted it. No form submissions or sign-ins.
 
 ## Worker 2, 2027-01-02, Illinois collection from IL0550
 
