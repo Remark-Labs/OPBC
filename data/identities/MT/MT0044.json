@@ -8,15 +8,14 @@
       "name": "Laurel Public Library",
       "location": "Laurel, MT",
       "sources": [
-        "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=747",
-        "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29"
+        "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=747"
       ]
     },
     {
       "role": "library",
       "url": "https://www.laurelpubliclibrary.org/",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-2.txt.gz",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt0044-2027-01-02.txt.gz",
       "name": "Laurel Public Library",
       "location": "Laurel, MT",
       "sources": [
@@ -26,10 +25,28 @@
         "https://www.laurelpubliclibrary.org/services",
         "https://www.laurelpubliclibrary.org/tech-support"
       ]
+    },
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-members-2027-01-02.txt.gz",
+      "role": "state_library",
+      "linked_to": "https://www.laurelpubliclibrary.org/",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29"
+      ]
+    },
+    {
+      "url": "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-program-2027-01-02.txt.gz",
+      "role": "state_library",
+      "linked_to": "https://www.laurelpubliclibrary.org/",
+      "sources": [
+        "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+      ]
     }
   ],
-  "unresolved": [
-    "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
-  ],
+  "unresolved": [],
   "attempted": null
 }

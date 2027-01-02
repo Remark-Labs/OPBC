@@ -84,6 +84,14 @@ line in the dated snapshot, plus the evidence below.
   to name the same local library. A program description cannot be its own
   membership evidence.
 
+When an official state library maintains both a member list and a public
+directory, its directly verified profile can supply the name, city and
+state for that state program. Register the exact `directory_prefix` and
+`entry_type` on the `name_city` rule. Require a numeric profile ID and
+the matching classification on the line immediately after the member city.
+See [Ronan](../data/identities/MT/MT0058.json). A state profile alone
+cannot count as a local read or clear a local access exception.
+
 The source link establishes attribution only. Each card or perk claim
 still requires its own supporting sentence. A library describing another
 library's program or a vendor's general instructions cannot establish a perk.

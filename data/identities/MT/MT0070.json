@@ -3,19 +3,36 @@
     {
       "role": "library",
       "url": "https://thompsonfallspubliclibrary.org/",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-1.txt.gz",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt0070-2027-01-02.txt.gz",
       "name": "Thompson Falls Public Library",
       "location": "Thompson Falls, MT",
       "sources": [
         "https://thompsonfallspubliclibrary.org/",
         "https://thompsonfallspubliclibrary.org/info"
       ]
+    },
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-members-2027-01-02.txt.gz",
+      "role": "state_library",
+      "linked_to": "https://thompsonfallspubliclibrary.org/",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29"
+      ]
+    },
+    {
+      "url": "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-program-2027-01-02.txt.gz",
+      "role": "state_library",
+      "linked_to": "https://thompsonfallspubliclibrary.org/",
+      "sources": [
+        "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+      ]
     }
   ],
-  "unresolved": [
-    "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
-    "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
-  ],
+  "unresolved": [],
   "attempted": null
 }
