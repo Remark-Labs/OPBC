@@ -1,14 +1,32 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://selco.overdrive.com/support/card",
-    "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/",
-    "https://alplonline.org/",
-    "https://alplonline.org/about-us/borrowing-information/",
-    "https://alplonline.org/online-services/hoopla/",
-    "https://alplonline.org/online-services/hotspots/",
-    "https://alplonline.org/online-services/technology/",
-    "https://alplonline.org/welcome/get-a-library-card/"
+  "proofs": [
+    {
+      "url": "https://alplonline.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn0069-2027-01-02.txt.gz",
+      "role": "library",
+      "name": "Albert Lea Public Library",
+      "location": "Albert Lea, MN",
+      "sources": [
+        "https://alplonline.org/",
+        "https://alplonline.org/about-us/borrowing-information/",
+        "https://alplonline.org/online-services/hoopla/",
+        "https://alplonline.org/online-services/hotspots/",
+        "https://alplonline.org/online-services/technology/",
+        "https://alplonline.org/welcome/get-a-library-card/"
+      ]
+    },
+    {
+      "url": "https://selco.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn-selco-2027-01-02.txt.gz",
+      "role": "vendor",
+      "linked_to": "https://alplonline.org/",
+      "sources": [
+        "https://selco.overdrive.com/support/card"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

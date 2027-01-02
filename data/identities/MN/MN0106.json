@@ -1,14 +1,32 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://tds.overdrive.com/support/card",
-    "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/",
-    "https://www.beclibrary.org/",
-    "https://www.beclibrary.org/103/How-Do-I",
-    "https://www.beclibrary.org/141/Meeting-Room-Rental",
-    "https://www.beclibrary.org/150/Borrowing-From-Other-Libraries",
-    "https://www.beclibrary.org/151/Internet-Access",
-    "https://www.beclibrary.org/186/Rural-Library-Home-Delivery-Services"
+  "proofs": [
+    {
+      "url": "https://www.beclibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn0106-2027-01-02.txt.gz",
+      "role": "library",
+      "name": "Blue Earth County Library",
+      "location": "Mankato, MN",
+      "sources": [
+        "https://www.beclibrary.org/",
+        "https://www.beclibrary.org/103/How-Do-I",
+        "https://www.beclibrary.org/141/Meeting-Room-Rental",
+        "https://www.beclibrary.org/150/Borrowing-From-Other-Libraries",
+        "https://www.beclibrary.org/151/Internet-Access",
+        "https://www.beclibrary.org/186/Rural-Library-Home-Delivery-Services"
+      ]
+    },
+    {
+      "url": "https://tds.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn-tds-2027-01-02.txt.gz",
+      "role": "vendor",
+      "linked_to": "https://www.beclibrary.org/",
+      "sources": [
+        "https://tds.overdrive.com/support/card"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

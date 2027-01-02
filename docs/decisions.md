@@ -86,6 +86,26 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Minnesota exchange, 18 further member checks
+
+Checked 18 systems with unique matching member rows. Re-read 15 local
+sites. Winona, Elmore and Spring Grove prohibit access and received no
+requests. Lake City’s pages did not establish the city and state together.
+Brownsdale’s public name differs and the street direction follows the
+street type on the page. Leave these five unresolved.
+
+Verified 13 systems with 179 perks. Saint Peter spells out St. and Gaylord
+omits Public. Both match the survey address and ZIP. West Concord’s official
+city page names the public library and explicitly confirms SELCO membership.
+Use its municipal contact for jurisdiction only. Do not infer a branch
+address. These records now cite the named member and digital exchange
+terms. Drop the visiting restriction from Rochester’s January 1 reference.
+
+Zero confirmed wrong-library assignments, zero perks removed and 13 re-cited.
+Fourteen of 53 other-system Rochester cases remain. These 13 verified systems
+still have 21 generic OverDrive primary quotes due for benefit review.
+The progress count includes the 13 additional location withdrawals in #309.
+
 ## 2027-01-02 · Equivalent survey addresses
 
 Checked the original survey address fields for AL0129, CA0196, CO0050,
