@@ -5555,3 +5555,11 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NJ0169 says the American Museum of Natural History pass ended December 31, 2026. Excluded it. NJ0171 lists resources without a sentence establishing access. NJ0177 gives conflicting one-year and three-year nonresident terms, so the record covers only the agreed eligibility. NJ0178 puts 3D printing on hold and closes meeting rooms to outside reservations beginning January 2027.
 - NJ0181 uses Monroe Twp. in place of Monroe Township. NJ0187 uses 9 Van Doren Street in its directions, while the survey gives 9 Van Doren Drive. Kept both pending without altering the public wording.
 - NJ0185 names Princeton cardholders on its interlibrary loan page. Used the separate Perth Amboy card page for book requests and omitted the conflicting eligibility and loan terms.
+
+### Shard 3 · NJ0192 through NJ0219 · 2027-01-02
+
+- NJ0193 lists the library at 548 Main Street. The borough footer gives a separate municipal address. Used the library’s dated January 1 color rate. NJ0195 excludes digital items and passes from paid membership.
+- NJ0196 gives conflicting monthly Hoopla limits of four and five. Left the limit unknown. NJ0199’s robots redirect led to a path excluded by the destination host. Stopped before requesting that path or any content.
+- NJ0200 timed out on two service pages. Retained the four successful reads and identity evidence with site_unreachable and no claims. NJ0201 reported an internet outage, so omitted printing. NJ0204 identifies a temporary location during renovations.
+- NJ0209 gives conflicting general and format-specific renewal rules. Used the DVD policy and omitted disputed magazine terms.
+- NJ0210 and NJ0219 have named Monmouth County Library member profiles. Neither profile establishes access to all county services. NJ0210 lists services without supporting sentences. NJ0219’s municipal page confirms services at 810 Union Avenue. Its footer gives the separate borough office address.
