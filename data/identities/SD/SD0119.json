@@ -1,10 +1,30 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://edgemontpubliclibrary.org/",
-    "https://edgemontpubliclibrary.org/overdive",
-    "https://edgemontpubliclibrary.org/policies",
-    "https://library.sd.gov/sdstateparks/participating.aspx"
+  "proofs": [
+    {
+      "url": "https://edgemontpubliclibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-local-2027-01-02.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://edgemontpubliclibrary.org/",
+        "https://edgemontpubliclibrary.org/overdive",
+        "https://edgemontpubliclibrary.org/policies"
+      ],
+      "name": "Edgemont Public Library",
+      "location": "edgemont, sd"
+    },
+    {
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "id-park-participation-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/sdstateparks/participating.aspx"
+      ],
+      "name": "Edgemont Public Library",
+      "location": "Edgemont"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

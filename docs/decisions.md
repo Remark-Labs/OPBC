@@ -86,6 +86,43 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · South Dakota park and digital membership audit
+
+Checked 40 systems flagged for the shared South Dakota sources. Resolved
+21 with 120 perks and 29 quoted card answers. Twelve of those 21 still
+have a separate local access review. No wrong-library assignments
+confirmed, no perks removed or re-cited and no card changes. The other
+19 still have unresolved sources, including alternate names and locations.
+
+Checked 84 shared perk citations against the January 2 captures. The
+[state park list](https://library.sd.gov/sdstateparks/participating.aspx)
+gave 19 exact library and town rows. The [digital consortium](https://southdakota.overdrive.com/support/card)
+separately named 14 systems. Require the provider match for digital loans
+even with a verified park row. Keep the [state lending terms](https://library.sd.gov/LIB/ERD/TitlesToGo.aspx)
+separate. Parkston’s archive is a vendor. Deadwood’s visitor directory
+does not count as a local review. At Edgemont the lower-case postal code
+is supported by the complete survey street, town and ZIP in one address.
+
+Preserve the following dated discovery visits here. None supplied a
+benefit, a card term or a citation snapshot. Keep only verified sources
+in the active page lists. Sisseton has independent library evidence.
+All other systems in this table retain their existing local review files.
+No retry credit for robots delays or denials.
+
+| ID | Visited | Link | Reason excluded from evidence |
+| --- | --- | --- | --- |
+| SD0009 | 2027-01-01 | [Discovery page](https://www.cityofdellrapids.org/departments/library.php) | City navigation and policy titles only. The library name is incomplete. |
+| SD0009 | 2027-01-01 | [Discovery page](https://www.cityofdellrapids.org/library_policies/index.php) | City navigation and policy titles only. The library name is incomplete. |
+| SD0017 | 2027-01-01 | [Discovery page](https://www.cityoflennoxsd.com/page/lennox-community-library/) | No policy or city and state evidence. The recheck stopped on Retry-After. |
+| SD0043 | 2027-01-01 | [Discovery page](https://grantcounty.sd.gov/contact/) | The county lists the office street but labels its entry only “Library”. |
+| SD0044 | 2027-01-01 | [Discovery page](https://www.sisseton.com/page/sisseton-memorial-library) | An auxiliary city page has no claim. The earlier robots check requested a delay. Use the library’s own site. |
+| SD0068 | 2027-01-01 | [Discovery page](https://www.cityofplankinton.com/contactus.html) | Directory and contact leads only. The park table supplies the full name and town together. |
+| SD0068 | 2027-01-01 | [Discovery page](https://www.cityofplankinton.com/community.html) | Directory and contact leads only. The park table supplies the full name and town together. |
+| SD0068 | 2027-01-01 | [Discovery page](https://library.sd.gov/SDSL/combo.aspx) | Directory and contact leads only. The park table supplies the full name and town together. |
+| SD0109 | 2027-01-01 | [Discovery page](https://www.lemmonsd.com/city-of-lemmon) | The municipal entry says only “Library”. Keep the certificate failure open. |
+| SD0118 | 2027-01-01 | [Discovery page](https://www.deadwood.com/business/non-profit/deadwood-public-library/) | Visitor directory only. Use the state participation row. The city refused robots access. |
+| SD0137 | 2027-01-01 | [Discovery page](https://www.grotonsd.gov/page/library) | Navigation and a heading only. The recheck stopped on Retry-After. |
+
 ## 2027-01-02 · Missouri exceptions and survey office checks
 
 Checked all 23 remaining Missouri Libraries 2Go cases plus Ferguson in

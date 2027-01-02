@@ -10,11 +10,30 @@
       "sources": [
         "https://hcpublic.yoursdlibrary.org/"
       ]
+    },
+    {
+      "url": "https://www.hillcitysd.org/library",
+      "date_read": "2027-01-02",
+      "snapshot": "id-local-2027-01-02.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://www.hillcitysd.org/library"
+      ],
+      "name": "Hill City Public Library",
+      "location": "Hill City, SD"
+    },
+    {
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "id-park-participation-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/sdstateparks/participating.aspx"
+      ],
+      "name": "Hill City Public Library",
+      "location": "Hill City"
     }
   ],
-  "unresolved": [
-    "https://www.hillcitysd.org/library",
-    "https://library.sd.gov/sdstateparks/participating.aspx"
-  ],
+  "unresolved": [],
   "attempted": null
 }

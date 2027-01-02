@@ -1,11 +1,32 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://custercountylibrary.org/",
-    "https://custercountylibrary.org/library-info/faqs/",
-    "https://custercountylibrary.org/library-info/services/",
-    "https://custercountylibrary.org/library-policy/",
-    "https://library.sd.gov/sdstateparks/participating.aspx"
+  "proofs": [
+    {
+      "url": "https://custercountylibrary.org/library-info/contact/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-local-2027-01-02.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://custercountylibrary.org/",
+        "https://custercountylibrary.org/library-info/faqs/",
+        "https://custercountylibrary.org/library-info/services/",
+        "https://custercountylibrary.org/library-policy/",
+        "https://custercountylibrary.org/library-info/contact/"
+      ],
+      "name": "Custer County Library",
+      "location": "Custer, South Dakota"
+    },
+    {
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "id-park-participation-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/sdstateparks/participating.aspx"
+      ],
+      "name": "Custer County Library",
+      "location": "Custer"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

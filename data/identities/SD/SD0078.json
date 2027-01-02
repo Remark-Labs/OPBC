@@ -10,12 +10,39 @@
       "sources": [
         "https://www.bowdlesd.com/library"
       ]
+    },
+    {
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "id-park-participation-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/sdstateparks/participating.aspx"
+      ],
+      "name": "Bowdle Public Library",
+      "location": "Bowdle"
+    },
+    {
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-consortium-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://southdakota.overdrive.com/support/card"
+      ],
+      "linked_to": "https://www.bowdlesd.com/library"
+    },
+    {
+      "url": "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "id-titles-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx"
+      ],
+      "linked_to": "https://www.bowdlesd.com/library"
     }
   ],
-  "unresolved": [
-    "https://southdakota.overdrive.com/support/card",
-    "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx",
-    "https://library.sd.gov/sdstateparks/participating.aspx"
-  ],
+  "unresolved": [],
   "attempted": null
 }

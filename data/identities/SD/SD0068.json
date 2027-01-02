@@ -1,10 +1,17 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.cityofplankinton.com/community.html",
-    "https://www.cityofplankinton.com/contactus.html",
-    "https://library.sd.gov/SDSL/combo.aspx",
-    "https://library.sd.gov/sdstateparks/participating.aspx"
+  "proofs": [
+    {
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "id-park-participation-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/sdstateparks/participating.aspx"
+      ],
+      "name": "Plankinton Community Library",
+      "location": "Plankinton"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
