@@ -1,14 +1,33 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://ausableforksfreelibrary.com/",
-    "https://ausableforksfreelibrary.com/2026/06/19/homebound-service-announcement/",
-    "https://ausableforksfreelibrary.com/about-us/",
-    "https://ausableforksfreelibrary.com/faqs/",
-    "https://ausableforksfreelibrary.com/services/",
-    "https://cefls.org/libraries/au-sable-forks/",
-    "https://cefls.org/library-patrons/overdrive/",
-    "https://cefls.org/library-patrons/reader-services/"
+  "proofs": [
+    {
+      "url": "https://cefls.org/libraries/au-sable-forks/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-cefls-2027-01-01.txt.gz",
+      "role": "parent",
+      "sources": [
+        "https://cefls.org/libraries/au-sable-forks/",
+        "https://cefls.org/library-patrons/overdrive/",
+        "https://cefls.org/library-patrons/reader-services/"
+      ],
+      "name": "Au Sable Forks Free Library",
+      "location": "Au Sable Forks, New York"
+    },
+    {
+      "url": "https://ausableforksfreelibrary.com/",
+      "role": "library",
+      "snapshot": "id-cefls-local-2027-01-01.txt.gz",
+      "date_read": "2027-01-01",
+      "sources": [
+        "https://ausableforksfreelibrary.com/",
+        "https://ausableforksfreelibrary.com/2026/06/19/homebound-service-announcement/",
+        "https://ausableforksfreelibrary.com/about-us/",
+        "https://ausableforksfreelibrary.com/faqs/",
+        "https://ausableforksfreelibrary.com/services/"
+      ],
+      "linked_to": "https://cefls.org/libraries/au-sable-forks/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

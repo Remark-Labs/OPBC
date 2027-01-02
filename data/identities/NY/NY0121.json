@@ -1,9 +1,29 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://cefls.overdrive.com/support/card",
-    "https://cefls.org/how-do-i/",
-    "https://cefls.org/library-patrons/overdrive/"
+  "proofs": [
+    {
+      "url": "https://cefls.org/libraries/schroon-lake/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-cefls-2027-01-02.txt.gz",
+      "role": "parent",
+      "sources": [
+        "https://cefls.org/how-do-i/",
+        "https://cefls.org/libraries/schroon-lake/",
+        "https://cefls.org/library-patrons/overdrive/"
+      ],
+      "name": "Schroon Lake Public Library",
+      "location": "Schroon Lake, New York"
+    },
+    {
+      "url": "https://cefls.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-ny-cef.txt.gz",
+      "role": "vendor",
+      "linked_to": "https://cefls.org/libraries/schroon-lake/",
+      "sources": [
+        "https://cefls.overdrive.com/support/card"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

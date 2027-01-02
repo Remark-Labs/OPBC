@@ -1,14 +1,33 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://wilmingtoncooperlibrary.org/",
-    "https://wilmingtoncooperlibrary.org/?page_id=13",
-    "https://wilmingtoncooperlibrary.org/?page_id=363",
-    "https://wilmingtoncooperlibrary.org/?page_id=898",
-    "https://wilmingtoncooperlibrary.org/?page_id=900",
-    "https://cefls.org/how-do-i/",
-    "https://cefls.org/libraries/wilmington/",
-    "https://cefls.org/library-patrons/overdrive/"
+  "proofs": [
+    {
+      "url": "https://cefls.org/libraries/wilmington/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-cefls-2027-01-01.txt.gz",
+      "role": "parent",
+      "sources": [
+        "https://cefls.org/how-do-i/",
+        "https://cefls.org/libraries/wilmington/",
+        "https://cefls.org/library-patrons/overdrive/"
+      ],
+      "name": "Wilmington E.M. Cooper Memorial Public Library",
+      "location": "Wilmington, New York"
+    },
+    {
+      "url": "https://wilmingtoncooperlibrary.org/",
+      "role": "library",
+      "snapshot": "id-cefls-local-2027-01-01.txt.gz",
+      "date_read": "2027-01-01",
+      "sources": [
+        "https://wilmingtoncooperlibrary.org/",
+        "https://wilmingtoncooperlibrary.org/?page_id=13",
+        "https://wilmingtoncooperlibrary.org/?page_id=363",
+        "https://wilmingtoncooperlibrary.org/?page_id=898",
+        "https://wilmingtoncooperlibrary.org/?page_id=900"
+      ],
+      "linked_to": "https://cefls.org/libraries/wilmington/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
