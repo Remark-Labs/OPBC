@@ -1,5 +1,12 @@
 # Decisions
 
+## 2027-01-02 · Oregon and local reviews through PR #247
+
+- The [State Library](https://slo.oregon.gov/SDLP_FAQ/FAQ) confirms the Gale suite and the consortium’s Library2Go subscription. Paired the [Gale product list](https://slo.oregon.gov/SDLP_FAQ/Gale) with the licensing and access sentences. Used the standard spelling of Nursing and Allied Health and preserved the source spelling in the quote. Excluded canceled LearningExpress and separate legal database registration without evidence of library card access.
+- [Oregon State Parks](https://stateparks.oregon.gov/index.cfm?do=visit.borrow-a-permit) confirms day-use parking for one vehicle. No common loan period inferred. Kept [Washington County’s](https://www.wccls.org/using-library/types-library-cards) Passport limits separate from general Passport rules, MIX and Sage. Hood River’s exclusion and the Wallowa and Lake Oswego robots redirects stopped those reads.
+- Examined the archived [Jefferson County cooperative](https://www.jclc.org/info/libraries.aspx) evidence and cached rules. Six profiles with only contact details and links stay open. For AL0101, retained the local exclusion and used only cooperative evidence identifying Leeds, including its own fax charges. Omitted service labels without a sentence. No additional visits.
+- PR #246 provided two initial failures each at Somonauk and Stonington. Both require two later UTC retry days. IL0498 has corroborating directory and search evidence for no website. The Staunton page has contact details only. IL0517 remains unresolved after a robots redirect to an excluded site.
+
 ## 2027-01-02 · District of Columbia and local reviews through PR #244
 
 - DC Public Library’s main site remains excluded. No requests there and no reuse of the removed evidence. The library’s own [borrowing bulletin](https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/42446c2), [research guide](https://content.govdelivery.com/accounts/DCLIBRARY/bulletins/4267e54), other public bulletins and [Fairfax’s policy](https://research.fairfaxcounty.gov/board-policy-manual/addendum-10) independently support 32 local benefits and the reciprocal card field. The local read stays open. A dated maintenance notice did not establish current online application terms. General card eligibility and fees remain unknown.
