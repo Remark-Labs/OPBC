@@ -1,5 +1,11 @@
 # Decisions
 
+## 2027-01-02 · Worker 5 · Identity review 9
+
+- MA0059’s municipal page pairs the town and state with Hamilton Memorial Library under its library links. The vendor remains unresolved. No request was made to the disallowed catalog.
+- MA0070 and MA0076 confirm their addresses on contact and directions pages. MA0075 uses Dennis Memorial Library at the exact survey street and ZIP. MA0086’s Library of Things guide gives the library name and Eastham address. All five LibGuides pages name the same library.
+- MA0072 mentions Dartmouth Public Libraries as a history book title. The title alone does not prove the organization’s name. Kept other unmatched pages and shared programs without complete identity evidence pending.
+
 ## 2027-01-02 · Worker 5 · Identity review 8
 
 - IN0231 and IN0248 supply the system name and location in their own state-hosted profiles. IN0234 and IN0236 associate Osgood and Scottsburg with the corresponding local branches on their contact pages.
