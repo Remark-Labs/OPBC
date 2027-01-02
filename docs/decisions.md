@@ -4964,6 +4964,13 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, source review IL0154–IL0189
+
+- Verified seven systems. The archived First Judicial Circuit entry identifies Rick Warren Memorial Public Library District in Elkville. The [Alliance member list](https://alliance.overdrive.com/support/card) names Morrison and Mary Wiley Library, unique in Illinois. Linked this entry to the existing Elmwood proof. Forrest’s shorter public name matches the survey street and ZIP.
+- IL0184. The accessibility page gives the Progress Center’s Madison Street address. It cannot verify the library. IL0161 uses Elizabeth and Elizabethtown without an address. Kept both open.
+- IL0154, IL0158, IL0159, IL0160, IL0179, IL0183 and IL0188. Partner records remain unresolved. The court uses Eldorado Public Library without the full district name. Retained the access restrictions.
+- IL0155, IL0157, IL0165, IL0172, IL0178, IL0180, IL0182, IL0187 and IL0189 lack a complete match in the eight pages reviewed.
+
 ## Worker 2, 2027-01-02, source review IL0119–IL0153
 
 - Verified Coulterville, Deer Creek, Prairie Creek, Earlville and East Alton. Earlville’s homepage gives the survey street and ZIP under its shorter public name.
