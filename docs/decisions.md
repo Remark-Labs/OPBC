@@ -26,6 +26,12 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Montana identity review and worker updates through PR #272
+
+- Resolved 29 flagged systems with 87 dated page entries. Re-read 20 local sites and nine public Montana State Library directory profiles. Read the [participant list](https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29) and [program description](https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/) once each, then retained the applicable excerpts for each system. Compared the 192 existing perks and every card claim against the prior records. No confirmed wrong assignments, removals or re-citations.
+- A direct public state directory entry can support a state program when it contains the full name, city and state. Require the exact registered directory path with a numeric profile ID, the same jurisdiction and the exact member name, city and public-library classification in the list. The directory does not count as a local read. All existing local access reviews and retry dates are unchanged.
+- Left the Butte singular/plural discrepancy, North Jefferson district versus individual locations and Woodenlegs’ academic classification unresolved. Woodenlegs also describes a community role. The state participant row alone does not establish eligibility for community borrowers. Never count the excluded or unavailable local sites as re-read based on directory evidence.
+
 ## 2027-01-02 · Identity re-reads and membership evidence through PR #263
 
 - Rechecked 50 flagged records. Cleared 47 with dated evidence, including 40 in South Dakota, three in Alaska, two in Montana and one each in Minnesota and New Hampshire. Compared all 370 perks and all card claims in those 47 records with the prior versions. No changes, no confirmed wrong-library assignment and no perk removals or re-citations. A source identity check does not verify what the benefit quote says.

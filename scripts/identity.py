@@ -125,7 +125,15 @@ def partner_registry(root):
     partners = load(root / "data/partners.json")
     for url, rule in partners.items():
         program = rule.get("match") == "program"
-        fields(rule, {"role", "state", "heading", "match"} | ({"membership_url"} if program else set()))
+        required = {"role", "state", "heading", "match"}
+        if "directory_prefix" in rule:
+            required |= {"directory_prefix", "entry_type"}
+            prefix = rule["directory_prefix"]
+            require(rule["role"] == "state_library" and rule["match"] == "name_city"
+                    and prefix.startswith("https://") and host(prefix) == host(url)
+                    and prefix.endswith("="), "invalid official directory prefix")
+            text(rule["entry_type"], "directory membership type")
+        fields(rule, required | ({"membership_url"} if program else set()))
         require(rule["role"] in {"state_library", "vendor", "parent"} and rule["state"] in STATE_NAMES,
                 "expected partner role and jurisdiction")
         text(rule["heading"], "specific partner page heading")
@@ -152,7 +160,13 @@ def check_link(proof, lib, lines, rules, anchors, names):
             "wrong jurisdiction or unregistered partner")
     require(proof["sources"] == [url], "linked proof covers only the registered page")
     require(rule["heading"] in lines, "partner heading missing")
-    require(proof["linked_to"] in anchors, "partner lacks a direct local identity")
+    target = proof["linked_to"]
+    member = rules.get(rule["membership_url"], {}) if rule["match"] == "program" else rule
+    prefix = member.get("directory_prefix")
+    from_directory = (prefix and anchors.get(target) == "state_library"
+                      and target.startswith(prefix) and target[len(prefix):].isdecimal())
+    require(anchors.get(target) == "library" or from_directory,
+            "partner lacks a direct local identity or approved state directory entry")
     if rule["match"] == "program":
         # This page explains the program. The separately validated directory
         # entry establishes participation in that particular program.
@@ -161,8 +175,11 @@ def check_link(proof, lib, lines, rules, anchors, names):
         require(names.get(name_key(lib)) == 1, "ambiguous member name within this state")
     for i, line in enumerate(lines):
         if name_re(lib).fullmatch(plain(line)):
-            if rule["match"] == "name" or (i + 1 < len(lines) and words(lines[i+1]) == words(lib["city"])):
+            if rule["match"] == "name":
                 return
+            if i + 1 < len(lines) and words(lines[i+1]) == words(lib["city"]):
+                if "entry_type" not in rule or (i + 2 < len(lines) and lines[i+2] == rule["entry_type"]):
+                    return
     raise ValueError("no exact member entry for this library")
 
 
@@ -252,7 +269,7 @@ def check_identity(lib, record, identity, folder, legacy=None, rules=None, names
     expected = {p["url"] for p in record["pages_read"]}
     proven = set()
     rules = rules or {}
-    anchors = {p["url"] for p in identity["proofs"] if p["role"] == "library" and "linked_to" not in p}
+    anchors = {p["url"]: p["role"] for p in identity["proofs"] if "linked_to" not in p}
     member_links = {(p["url"], p["linked_to"]) for p in identity["proofs"] if "linked_to" in p}
     for proof in identity["proofs"]:
         urls = check_proof(proof, lib, record, folder, rules, anchors, names or {}, aliases or {})

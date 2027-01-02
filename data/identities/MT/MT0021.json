@@ -3,19 +3,36 @@
     {
       "role": "library",
       "url": "https://kohrslibrarymt.wixsite.com/library/about",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-1.txt.gz",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt0021-2027-01-02.txt.gz",
       "name": "William K. Kohrs Memorial Library",
       "location": "Deer Lodge, Montana",
       "sources": [
         "https://kohrslibrarymt.wixsite.com/library",
         "https://kohrslibrarymt.wixsite.com/library/about"
       ]
+    },
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-members-2027-01-02.txt.gz",
+      "role": "state_library",
+      "linked_to": "https://kohrslibrarymt.wixsite.com/library/about",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29"
+      ]
+    },
+    {
+      "url": "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-program-2027-01-02.txt.gz",
+      "role": "state_library",
+      "linked_to": "https://kohrslibrarymt.wixsite.com/library/about",
+      "sources": [
+        "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+      ]
     }
   ],
-  "unresolved": [
-    "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
-    "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
-  ],
+  "unresolved": [],
   "attempted": null
 }
