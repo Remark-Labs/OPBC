@@ -1,10 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.crawfordcountylib.org/",
-    "https://www.crawfordcountylib.org/databases",
-    "https://www.crawfordcountylib.org/e-books-and-audiobooks",
-    "https://www.crawfordcountylib.org/library-policies"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.crawfordcountylib.org/contact",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Crawford County Library System",
+      "location": "Van Buren, AR",
+      "sources": [
+        "https://www.crawfordcountylib.org/",
+        "https://www.crawfordcountylib.org/databases",
+        "https://www.crawfordcountylib.org/e-books-and-audiobooks",
+        "https://www.crawfordcountylib.org/library-policies",
+        "https://www.crawfordcountylib.org/contact"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

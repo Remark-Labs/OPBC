@@ -1,10 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.libraryinjonesboro.org/",
-    "https://www.libraryinjonesboro.org/about-us/fol.php",
-    "https://www.libraryinjonesboro.org/get-a-library-card.php",
-    "https://www.libraryinjonesboro.org/services/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.libraryinjonesboro.org/about-us/history.php",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Crowley Ridge Regional Library",
+      "location": "Jonesboro, Arkansas",
+      "sources": [
+        "https://www.libraryinjonesboro.org/",
+        "https://www.libraryinjonesboro.org/get-a-library-card.php",
+        "https://www.libraryinjonesboro.org/about-us/fol.php",
+        "https://www.libraryinjonesboro.org/services/",
+        "https://www.libraryinjonesboro.org/about-us/contact-information.php",
+        "https://www.libraryinjonesboro.org/about-us/history.php"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

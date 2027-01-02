@@ -1,12 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://gclibrary.com/",
-    "https://gclibrary.com/catalog/access-membership/faq/",
-    "https://gclibrary.com/explore/community/power-of-the-card/",
-    "https://gclibrary.com/research/research-databases/",
-    "https://gclibrary.com/visit/",
-    "https://gclibrary.com/visit/more/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://gclibrary.com/visit/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Garland County Library",
+      "location": "Hot Springs, AR",
+      "sources": [
+        "https://gclibrary.com/",
+        "https://gclibrary.com/visit/",
+        "https://gclibrary.com/explore/community/power-of-the-card/",
+        "https://gclibrary.com/visit/more/",
+        "https://gclibrary.com/catalog/access-membership/faq/",
+        "https://gclibrary.com/research/research-databases/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
