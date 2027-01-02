@@ -1,5 +1,11 @@
 # Decisions
 
+## 2027-01-02 · Worker 5 · Identity review 7
+
+- IN0201’s Brownsburg Library address and ZIP match the FY 2024 administrative entity record. IN0216 explicitly locates the main branch in Nashville. IN0229 supplies the library name and street address on the contact page.
+- IN0205 mentions Plainfield as a subject of local history publications. IN0218 gives the former location of a high school. IN0228 gives a health department address. None confirms the library’s location. Kept them unresolved.
+- IN0198, IN0212, IN0220, IN0225, IN0226 and IN0230 have shared sources without independent library proof. The other unresolved systems exhausted eight pages without a verified match for every source.
+
 ## 2027-01-02 · Worker 5 · Identity review 6
 
 - The FY 2024 administrative entity file confirms the public street and ZIP for AR0027, AR0071, ID0060, ID0062, IN0031, IN0036 and IN0168 despite different name forms. Registered only their precise library pages. Also checked the archive checksum and confirmed the earlier AR0078 address.
