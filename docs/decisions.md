@@ -1,5 +1,12 @@
 # Decisions
 
+## 2027-01-02 · Worker 5 · Arkansas identity review 1
+
+- AR0009’s history page identifies the Craighead County Jonesboro and Poinsett systems together as Crowley Ridge Regional Library. AR0012’s locations page lists the Dardanelle branch under the regional system. AR0019 names the regional system and its Searcy library in the same notice.
+- AR0004 and AR0007 remain open for coordinator review of regional headquarters and member locations. AR0062 uses Mount Ida instead of the roster’s Mt. Ida and cites two separate member libraries.
+- AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
+- AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
+
 ## 2027-01-02 · First source identity audit through PR #249
 
 - Rechecked the [original FY 2024 archive](SOURCES.md) against its recorded SHA-256. The 190 columns of the administrative entity file have postal addresses and a phone field, but no website field. All 9,249 keys match. Preserve the survey roster. Keep the URL, site role and exact name and location evidence in [a file per system](SCHEMA.md#source-identity).

@@ -1,11 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://cals.org/",
-    "https://cals.org/digital-library/",
-    "https://cals.org/library-card-basics/",
-    "https://cals.org/library-of-things/",
-    "https://cals.org/policies-and-governance/circulation-and-fees/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://cals.org/contact/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Central Arkansas Library System",
+      "location": "Little Rock, AR",
+      "sources": [
+        "https://cals.org/",
+        "https://cals.org/library-card-basics/",
+        "https://cals.org/digital-library/",
+        "https://cals.org/library-of-things/",
+        "https://cals.org/policies-and-governance/circulation-and-fees/",
+        "https://cals.org/contact/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,9 +1,19 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.whitecountylibraries.org/",
-    "https://www.whitecountylibraries.org/about/using-the-library",
-    "https://www.whitecountylibraries.org/services/computers"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.whitecountylibraries.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "White County Regional Library System",
+      "location": "Searcy, Arkansas",
+      "sources": [
+        "https://www.whitecountylibraries.org/",
+        "https://www.whitecountylibraries.org/about/using-the-library",
+        "https://www.whitecountylibraries.org/services/computers"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,10 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://forrestcitylibrary.gov/",
-    "https://forrestcitylibrary.gov/resources/ebooks/",
-    "https://forrestcitylibrary.gov/services/",
-    "https://forrestcitylibrary.gov/services/access-membership/library-cards/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://forrestcitylibrary.gov/about/get-involved/contact-us/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Forrest City Public Library",
+      "location": "Forrest City, AR",
+      "sources": [
+        "https://forrestcitylibrary.gov/",
+        "https://forrestcitylibrary.gov/services/access-membership/library-cards/",
+        "https://forrestcitylibrary.gov/resources/ebooks/",
+        "https://forrestcitylibrary.gov/services/",
+        "https://forrestcitylibrary.gov/about/get-involved/contact-us/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,10 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://lawrencecountylibrary.com/",
-    "https://lawrencecountylibrary.com/overdrive-ebooks/",
-    "https://lawrencecountylibrary.com/services/",
-    "https://lawrencecountylibrary.com/services/library-cards/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://lawrencecountylibrary.com/about-us/contact-us/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Lawrence County Library",
+      "location": "Walnut Ridge, AR",
+      "sources": [
+        "https://lawrencecountylibrary.com/",
+        "https://lawrencecountylibrary.com/services/library-cards/",
+        "https://lawrencecountylibrary.com/overdrive-ebooks/",
+        "https://lawrencecountylibrary.com/services/",
+        "https://lawrencecountylibrary.com/about-us/contact-us/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
