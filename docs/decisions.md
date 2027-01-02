@@ -4874,3 +4874,9 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - AL0001 · The Alabama directory places the regional system and Jasper Public Library at the same address. The [regional homepage](https://www2.youseemore.com/cerl/default.asp) labels the address as Jasper Public. Left the regional headquarters unresolved.
 - AL0017 · [Cheaha](https://www.cheaharegionallibrary.org/lineville-city-library.html) uses “Lineville Al” for the location. Preserved that spelling locally. No state abbreviation was rewritten to satisfy validation.
 - AL0031 · The [Midland City departments page](https://cityofmidlandcity.org/departments/) lists the matching library telephone but omits the memorial name. Kept unresolved.
+
+### Shard 4 · Alabama identity review AL0047–AL0107 · 2027-01-02
+
+- AL0064 · [Sheffield](https://sheffieldalabama.gov/government/departments/library/) names Sheffield Library. The phone number matches both library catalog hosts. Verified those hosts separately and left the city page open.
+- AL0076 · The [library resource list](https://www.alcpl.org/online-resources/) includes a description of the City of Athens. A city description and a separate reference to a historical figure from Athens do not establish the library address.
+- AL0099 · The cooperative directory identifies Hueytown and links to its site. The eight pages in the record do not include this directory. Kept the supporting text locally for review.

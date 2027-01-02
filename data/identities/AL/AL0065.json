@@ -1,13 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://northwestregional.net/",
-    "https://northwestregional.net/books-by-mail/",
-    "https://northwestregional.net/digital-services-card-application/",
-    "https://northwestregional.net/e-book-instructions/",
-    "https://northwestregional.net/faq/",
-    "https://northwestregional.net/history/",
-    "https://northwestregional.net/northwest-regional-libraries/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://northwestregional.net/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Northwest Regional Library",
+      "location": "Winfield, AL",
+      "sources": [
+        "https://northwestregional.net/",
+        "https://northwestregional.net/northwest-regional-libraries/",
+        "https://northwestregional.net/books-by-mail/",
+        "https://northwestregional.net/digital-services-card-application/",
+        "https://northwestregional.net/e-book-instructions/",
+        "https://northwestregional.net/faq/",
+        "https://northwestregional.net/history/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
