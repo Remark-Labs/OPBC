@@ -6,20 +6,20 @@ The coordinator uses `--write` to refresh this report and the README together.
 
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
-| 1. Final library statuses | 4,226 | 5,023 | Missing files: 4,850. Provisional outages: 117. Incomplete negative findings: 56. |
-| 2. Site coverage | 2,531 | 6,718 | 4,850 missing and 1,868 access or identity reviews open. Outstanding retry days: 133. |
-| 3. Perk evidence | 80,767 archive matches | 4,850 systems and 52 state topics to review | 1,013 perks still cite the generic OverDrive prompt. Meaning checks remain open. |
-| 4. Card fields | 4,399 systems | 4,850 systems | 6,824 quoted answers, 6,824 checked against archived text. 2,055 records have all six answers unknown. |
+| 1. Final library statuses | 4,251 | 4,998 | Missing files: 4,825. Provisional outages: 117. Incomplete negative findings: 56. |
+| 2. Site coverage | 2,548 | 6,701 | 4,825 missing and 1,876 access or identity reviews open. Outstanding retry days: 133. |
+| 3. Perk evidence | 81,082 archive matches | 4,825 systems and 52 state topics to review | 1,013 perks still cite the generic OverDrive prompt. Meaning checks remain open. |
+| 4. Card fields | 4,424 systems | 4,825 systems | 6,851 quoted answers, 6,851 checked against archived text. 2,071 records have all six answers unknown. |
 | 5. State and DC records | 38 | 13 | Files: 38. Topics reviewed: 152/204. Supported benefits: 1374. |
 | 6. Accuracy audits | 0 precision, 0 recall | 100 precision, 30 recall | Awaiting a complete sampling frame and independent reviews. |
 | 7. README | 2 fields | 2 fields | Counts and as-of date computed. Both measured figures pending. |
 
 ## Source identity audit
 
-Checked 4,399 records. 2,766 have identity evidence for all content sources,
-387 document an access or discovery attempt without content, and
+Checked 4,424 records. 2,783 have identity evidence for all content sources,
+395 document an access or discovery attempt without content, and
 1,246 still need source verification. These flagged records contain 24,731 perks.
-Across library and host pairs, 3,660 have matching evidence and 1,502 remain unresolved.
+Across library and host pairs, 3,677 have matching evidence and 1,502 remain unresolved.
 
 Confirmed wrong-library records: 0. Incorrect location proofs withdrawn: 18 systems.
 Systems with out-of-scope citations corrected: 207. Perks removed for identity errors: 138.
@@ -34,15 +34,15 @@ Records with unresolved sources are excluded from local reads. Their archived cl
 
 | Shard | Assigned | Files | Read | Missing files | Identity pending |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 1 | 1,548 | 475 | 319 | 1,073 | 84 |
+| 1 | 1,548 | 500 | 336 | 1,048 | 84 |
 | 2 | 1,536 | 949 | 476 | 587 | 292 |
 | 3 | 1,536 | 783 | 472 | 753 | 170 |
 | 4 | 1,549 | 469 | 224 | 1,080 | 182 |
 | 5 | 1,537 | 815 | 494 | 722 | 194 |
 | 6 | 1,543 | 908 | 499 | 635 | 324 |
-| **All** | 9,249 | 4,399 | 2,484 | 4,850 | 1,246 |
+| **All** | 9,249 | 4,424 | 2,501 | 4,825 | 1,246 |
 
-`blocked_by_robots` 291 · `done` 3,868 · `no_website` 58 · `nothing_found` 133 · `site_unreachable` 49
+`blocked_by_robots` 299 · `done` 3,884 · `no_website` 58 · `nothing_found` 134 · `site_unreachable` 49
 
 ## Evidence checks
 
@@ -1033,6 +1033,14 @@ two later, distinct UTC retry days are documented.
 - NY0289 — `blocked_by_robots`
 - NY0291 — `blocked_by_robots`
 - NY0295 — `blocked_by_robots`
+- NY0303 — `blocked_by_robots`
+- NY0313 — `blocked_by_robots`
+- NY0314 — `blocked_by_robots`
+- NY0315 — `blocked_by_robots`
+- NY0318 — `blocked_by_robots`
+- NY0320 — `blocked_by_robots`
+- NY0326 — `blocked_by_robots`
+- NY0328 — `blocked_by_robots`
 - PA0006 — `site_unreachable` — initial failure details needed
 - SC0002 — `blocked_by_robots`
 - SC0004 — `done` — local site blocked by robots ([review](../data/reviews/SC0004.json))
