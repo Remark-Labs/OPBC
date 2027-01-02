@@ -1,9 +1,19 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.forrestlibrary.com/",
-    "https://www.forrestlibrary.com/ebooks.html",
-    "https://www.forrestlibrary.com/services.html"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.forrestlibrary.com/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Forrest Public Library",
+      "location": "Forrest, IL",
+      "sources": [
+        "https://www.forrestlibrary.com/",
+        "https://www.forrestlibrary.com/services.html",
+        "https://www.forrestlibrary.com/ebooks.html"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
