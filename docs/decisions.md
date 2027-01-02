@@ -4517,6 +4517,23 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - Shard 6 · MI0409 · The computer page showed only a title. The Wi-Fi page confirms wireless coverage. The local history page describes the archive, but the internal network address was omitted. A general anniversary article did not establish local MeLCat membership.
 - Shard 6 · MI0410 · The e-library directory contained service names without descriptions. The hotspot loan period was a table entry alone. Omitted those claims. The notary and room pages explicitly give the member and group charges.
 
+## Worker 2, 2027-01-01, twenty-eighth batch
+
+- IL0411. The general household fee and the documented Cards for Kids exemption both apply. The library publishes formulas without dollar amounts.
+- IL0412. The library card policy is under the library-news path. Its one-year nonresident property-owner rule is more specific than the general three-year card introduction. Omitted the laminating price row because it has no service sentence.
+- IL0414. Each listed item uses the Library of Things checkout sentence and its item name. Visiting patrons may borrow available items in person but cannot place holds. Omitted database entries with only fragments and no other supporting sentence.
+- IL0416. [Illinois L2](https://librarylearning.org/patoka-public-library) and [SHARE](https://share.illinoisheartland.org/connect/member-libraries) match the Patoka address and phone. Neither identifies a public site, and independent searches found only directory entries.
+- IL0417. The Paw Paw District website matches the Illinois directory phone. Its service list has price rows without supporting sentences. The interlibrary loan statement establishes network access but does not specify in-person reciprocal borrowing.
+- IL0419. Paxton offers curbside checkout during elevator work. No inference about continued availability after the upgrade.
+- IL0420. Pearl City’s fee page links only to a PDF. No files were opened. The services, updates and welcome pages did not supply an HTML service sentence.
+- IL0423. Peoria’s Princh instructions support remote submission and in-person release. The older wireless policy denies direct printing over Wi-Fi. No direct wireless printing claim was made.
+- IL0425. Peotone’s research page explicitly offers the listed databases. Each uses the access sentence and its listing. No fee-only fax entry was included.
+- IL0426. Peru’s eBook and digital collection pages give different catalog totals. Kept the stated checkout limits and omitted collection counts. Only hotspots and Roku devices have one-week limits and Peru-only restrictions.
+- IL0428. [Illinois L2](https://librarylearning.org/philo-public-library-district) lists the HTTP address. HTTPS certificate verification failed. The listed origin allowed access with a ten-second delay but its homepage returned HTTP 500 twice.
+- IL0431. The [Illinois L2 directory](https://librarylearning.org/pittsfield-public-library) lists the HTTP address. The HTTPS certificate did not match. The listed HTTP site allowed access and matched the street address and phone. The About page timed out after five successful pages.
+- IL0435. Polo distinguishes an annual schoolchild card from the reduced household rate. The property taxpayer exemption is separate.
+- IL0436. Pontiac distinguishes local remote newspaper access from on-site access for neighboring library patrons. Excluded the general list of recommended websites. Polo and Pontiac snapshots retain their January 1 UTC retrieval dates.
+
 ## 2027-01-01 · Worker 1 · Fourteenth batch
 
 - NY0138. The state directory domain now hosts an unrelated independent guide. Its robots file had an empty Disallow directive despite a pre-launch comment. No claims were taken from it. [211 Lifeline](https://211lifeline.org/detail.php?id=71977974&s=1) identifies powerslibraryny.org for Powers Library in Moravia, NY.

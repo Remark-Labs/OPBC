@@ -1,0 +1,742 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "District residents qualify. For minors a responsible party with a Peotone card must sign and accept responsibility.",
+      "url": "https://peotonelibrary.org/library-card/",
+      "date_read": "2027-01-01",
+      "quote": "Any resident under the age of 18 must have a responsible party with a Peotone Public Library District card sign for the Library card of the minor. In signing for a card for a minor, the responsible party agrees to be responsible for any fees incurred on the minor’s card and assumes responsibility for all items on the minor’s account. Who can get a card? Anyone who lives within our Library District boundaries can get a Library card. You can check what Library your taxes go to here, courtesy of the State Library or give us a call (708-258-3436) to verify what Library you should go to. We serve all of Peotone, most of Monee, Green Garden, Wilton Center, and some of Monee & Will Townships, but if you are unsure if your taxes come to our Library, we will gladly help you."
+    },
+    "non_residents": {
+      "details": "Obtain a card from your home library.",
+      "url": "https://peotonelibrary.org/library-card/",
+      "date_read": "2027-01-01",
+      "quote": "If you do not live in our district boundaries, you must obtain a Library card from your home Library, which you can usually use it at our Library."
+    },
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "Home library cards can usually be used at Peotone.",
+      "url": "https://peotonelibrary.org/library-card/",
+      "date_read": "2027-01-01",
+      "quote": "If you do not live in our district boundaries, you must obtain a Library card from your home Library, which you can usually use it at our Library."
+    },
+    "online_signup": {
+      "details": "Digital card application available without visiting the library.",
+      "url": "https://peotonelibrary.org/library-card/",
+      "date_read": "2027-01-01",
+      "quote": "If you cannot or do not wish to come into the Library in person, you can fill out the digital card application."
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Loan periods",
+      "details": "Two weeks for books and one week for DVDs and magazines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/borrow/",
+      "date_read": "2027-01-01",
+      "quote": "Here are the basic checkout times to know: Books — 2 weeks DVDs — 1 week Magazines — 1 week"
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Hotspots",
+      "details": "Hotspot loans",
+      "limits": "One week, no renewals",
+      "restrictions": "Signed user agreement required",
+      "url": "https://peotonelibrary.org/borrow/",
+      "date_read": "2027-01-01",
+      "quote": "Here are the basic checkout times to know: Books — 2 weeks DVDs — 1 week Magazines — 1 week Hotspots — 1 week Hotspots-must sign user agreement ​ Hotspots can not be renewed"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "details": "Renew in the catalog, app, at the desk or by phone",
+      "limits": "No renewals for new items or items with holds",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/borrow/",
+      "date_read": "2027-01-01",
+      "quote": "You may renew items in the online catalog with your library card and PIN*, on the app, in person at the circulation desk or over the phone.",
+      "additional_sources": [
+        {
+          "quote": "Please note there is no renewal on new items or items with holds.",
+          "url": "https://peotonelibrary.org/borrow/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Monee book drop",
+      "details": "Returns collected twice weekly and backdated to the previous collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/borrow/",
+      "date_read": "2027-01-01",
+      "quote": "Monee Book drop location: 5130 W Court Street, Monee IL 60449 We check the Monee book drop twice a week and backdate returns to the last date we checked the Monee drop box."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "PrairieCat",
+      "details": "Mobile library card, catalog search and holds",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/borrow/",
+      "date_read": "2027-01-01",
+      "quote": "The PrairieCat app allows you to have your card on your phone, search the catalog, place holds, and more right from your smart device. Let us know if you need help with this!"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Palace Project",
+      "details": "eBooks and audiobooks on iOS and Android",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/digital-collections/",
+      "date_read": "2027-01-01",
+      "quote": "Palace Project is our newest e-media platform. You can enjoy any number of ebooks or audiobooks. The Palace Project app is available in both the AppleApp Store for iOS phones and tablets and the Google Play Store for Android phones and tablets."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Hoopla",
+      "details": "Instant digital book and audiobook loans",
+      "limits": "Five Hoopla items per month",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/digital-collections/",
+      "date_read": "2027-01-01",
+      "quote": "Hoopla is another e-media platform that allows any user to checkout up to 5 items per month. These are instant borrows, so no waiting, but you are limited to 5 items. Hoopla has e-books, e-audio, as well as some streaming video content."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla streaming",
+      "details": "Instant streaming video access",
+      "limits": "Five Hoopla items per month",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/digital-collections/",
+      "date_read": "2027-01-01",
+      "quote": "Hoopla is another e-media platform that allows any user to checkout up to 5 items per month. These are instant borrows, so no waiting, but you are limited to 5 items. Hoopla has e-books, e-audio, as well as some streaming video content."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "eBooks and digital audiobooks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/digital-collections/",
+      "date_read": "2027-01-01",
+      "quote": "You can check out e-books, e-audio, and magazines on the Libby app."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby magazines",
+      "details": "Digital magazine borrowing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/digital-collections/",
+      "date_read": "2027-01-01",
+      "quote": "You can check out e-books, e-audio, and magazines on the Libby app."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Computer use during opening hours",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/using-the-library/",
+      "date_read": "2027-01-01",
+      "quote": "We have several computers available for use during operating hours to anyone who needs them."
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Homebound service",
+      "details": "Personalized reading lists and delivery including DVDs and magazines",
+      "limits": "Twice monthly without overdue fines. Lost and damaged items remain chargeable.",
+      "restrictions": "Homebound due to illness, injury, age, disability or mobility difficulties",
+      "url": "https://peotonelibrary.org/using-the-library/",
+      "date_read": "2027-01-01",
+      "quote": "Homebound is defined as being generally confined to a residence either temporarily-due to illness or injury-or permanently-due to age, disability, or other mobility problems. Service is twice monthly and no overdue fines are incurred; participants are responsible for all lost or damaged items. Staff will curate reading lists based on your reading preferences. Magazines and DVDs are also available for delivery. If you live within the district boundaries and do not have a PPLD library card, we can bring you an application on our first visit to your home."
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Library lockers",
+      "details": "Round-the-clock remote pickup",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/using-the-library/",
+      "date_read": "2027-01-01",
+      "quote": "The library has lockers available to patrons for 24/7 remote pick-up."
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Maker Space",
+      "details": "One-on-one maker instruction by appointment",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/using-the-library/",
+      "date_read": "2027-01-01",
+      "quote": "Schedule a one on one appointment in our Maker Space to learn or fine tune your Maker skills."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting rooms",
+      "details": "Reserve a large or small meeting room in advance",
+      "limits": "Allow 48 hours for application processing",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/using-the-library/",
+      "date_read": "2027-01-01",
+      "quote": "The Library has two meeting room spaces available to book in advance: one larger room and one smaller room. Please review the Meeting Room Policy. If you wish to use our large or small meeting room for your group, please complete the application and allow us 48 hours to process. A staff member will get back to you as quickly as possible to confirm your reservation of the space."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Notary",
+      "details": "Staff notary service",
+      "limits": "Call at least 30 minutes ahead to confirm availability",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/using-the-library/",
+      "date_read": "2027-01-01",
+      "quote": "Need a notary? Select staff are public notaries for your convenience. Call the Library at least 30 minutes before you’d like to have a notary to confirm availability at 708-258-3436."
+    },
+    {
+      "type": "document_services",
+      "name": "Photocopying",
+      "details": "$0.20 per black-and-white page or $0.50 per color page",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/using-the-library/",
+      "date_read": "2027-01-01",
+      "quote": "The Library has a public copy machine for your usage. Copies $0.20 per page – Black & White $0.50 per page – Color copies"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study rooms",
+      "details": "Two rooms for quiet individual or group work",
+      "limits": "First come, first served",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/using-the-library/",
+      "date_read": "2027-01-01",
+      "quote": "The Library has two study rooms available on a first-come, first serve basis for quiet individual work or group work."
+    },
+    {
+      "type": "document_services",
+      "name": "Remote printing",
+      "details": "Print from home for desk pickup. Black and white costs $0.20 per page and color $0.50.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/using-the-library/",
+      "date_read": "2027-01-01",
+      "quote": "Print from your home or laptop and pick up print job from the circulation desk. $0.20 per page – Black and White $0.50 per page – Color"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Access World News Research Collection",
+      "details": "NewsBank collection access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "quote": "These databases are available to help with your research! You may need your library card to login, but if you need help with any of these resources, please contact the library.",
+      "additional_sources": [
+        {
+          "quote": "News Resources from Newsbank",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Access World News Research Collection",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "America’s News Magazines",
+      "details": "NewsBank collection access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "quote": "These databases are available to help with your research! You may need your library card to login, but if you need help with any of these resources, please contact the library.",
+      "additional_sources": [
+        {
+          "quote": "News Resources from Newsbank",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "America’s News Magazines",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Chicago Community Coverage",
+      "details": "NewsBank collection access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "quote": "These databases are available to help with your research! You may need your library card to login, but if you need help with any of these resources, please contact the library.",
+      "additional_sources": [
+        {
+          "quote": "News Resources from Newsbank",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Chicago Community Coverage",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Chicago Sun-Times Historical and Current Collection",
+      "details": "NewsBank collection access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "quote": "These databases are available to help with your research! You may need your library card to login, but if you need help with any of these resources, please contact the library.",
+      "additional_sources": [
+        {
+          "quote": "News Resources from Newsbank",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Chicago Sun-Times Historical and Current Collection",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Chicago Daily News Historical Archive",
+      "details": "NewsBank collection access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "quote": "These databases are available to help with your research! You may need your library card to login, but if you need help with any of these resources, please contact the library.",
+      "additional_sources": [
+        {
+          "quote": "News Resources from Newsbank",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Chicago Daily News Historical Archive",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Daily Southtown Collection: 2004-current",
+      "details": "NewsBank collection access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "quote": "These databases are available to help with your research! You may need your library card to login, but if you need help with any of these resources, please contact the library.",
+      "additional_sources": [
+        {
+          "quote": "News Resources from Newsbank",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Daily Southtown Collection: 2004-current",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Herald News Collection: 1997 – current",
+      "details": "NewsBank collection access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "quote": "These databases are available to help with your research! You may need your library card to login, but if you need help with any of these resources, please contact the library.",
+      "additional_sources": [
+        {
+          "quote": "News Resources from Newsbank",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Herald News Collection: 1997 – current",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "USA Today Collection: 1987-current",
+      "details": "NewsBank collection access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "quote": "These databases are available to help with your research! You may need your library card to login, but if you need help with any of these resources, please contact the library.",
+      "additional_sources": [
+        {
+          "quote": "News Resources from Newsbank",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "USA Today Collection: 1987-current",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Auto Repair Source",
+      "details": "Research database access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "quote": "These databases are available to help with your research! You may need your library card to login, but if you need help with any of these resources, please contact the library.",
+      "additional_sources": [
+        {
+          "quote": "Auto Repair Source",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Driving Tests",
+      "details": "Research database access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "quote": "These databases are available to help with your research! You may need your library card to login, but if you need help with any of these resources, please contact the library.",
+      "additional_sources": [
+        {
+          "quote": "Driving Tests",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ebsco Reference Center",
+      "details": "Research database access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "quote": "These databases are available to help with your research! You may need your library card to login, but if you need help with any of these resources, please contact the library.",
+      "additional_sources": [
+        {
+          "quote": "Ebsco Reference Center",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "First Search",
+      "details": "Research database access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "quote": "These databases are available to help with your research! You may need your library card to login, but if you need help with any of these resources, please contact the library.",
+      "additional_sources": [
+        {
+          "quote": "First Search",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "FuelEconomy.gov",
+      "details": "Research database access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "quote": "These databases are available to help with your research! You may need your library card to login, but if you need help with any of these resources, please contact the library.",
+      "additional_sources": [
+        {
+          "quote": "FuelEconomy.gov",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Job & Career Accelerator",
+      "details": "Research database access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "quote": "These databases are available to help with your research! You may need your library card to login, but if you need help with any of these resources, please contact the library.",
+      "additional_sources": [
+        {
+          "quote": "Job & Career Accelerator",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress",
+      "details": "Research database access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "quote": "These databases are available to help with your research! You may need your library card to login, but if you need help with any of these resources, please contact the library.",
+      "additional_sources": [
+        {
+          "quote": "Learning Express",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Legal Information Source",
+      "details": "Research database access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "quote": "These databases are available to help with your research! You may need your library card to login, but if you need help with any of these resources, please contact the library.",
+      "additional_sources": [
+        {
+          "quote": "Legal Information Source",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Small Engine Repair Source",
+      "details": "Research database access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "quote": "These databases are available to help with your research! You may need your library card to login, but if you need help with any of these resources, please contact the library.",
+      "additional_sources": [
+        {
+          "quote": "Small Engine Repair Source",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Small Business Source",
+      "details": "Research database access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "quote": "These databases are available to help with your research! You may need your library card to login, but if you need help with any of these resources, please contact the library.",
+      "additional_sources": [
+        {
+          "quote": "Small Business Source",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Lexile",
+      "details": "Research database access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "quote": "These databases are available to help with your research! You may need your library card to login, but if you need help with any of these resources, please contact the library.",
+      "additional_sources": [
+        {
+          "quote": "Lexile",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList",
+      "details": "Research database access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "quote": "These databases are available to help with your research! You may need your library card to login, but if you need help with any of these resources, please contact the library.",
+      "additional_sources": [
+        {
+          "quote": "Novelist",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList K-8",
+      "details": "Research database access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "quote": "These databases are available to help with your research! You may need your library card to login, but if you need help with any of these resources, please contact the library.",
+      "additional_sources": [
+        {
+          "quote": "Novelist K-8",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "details": "Research database access",
+      "limits": "unknown",
+      "restrictions": "In-library use only",
+      "url": "https://peotonelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "quote": "These databases are available to help with your research! You may need your library card to login, but if you need help with any of these resources, please contact the library.",
+      "additional_sources": [
+        {
+          "quote": "Ancestry–Library Edition (in library use only)",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Heritage Hub",
+      "details": "Research database access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "quote": "These databases are available to help with your research! You may need your library card to login, but if you need help with any of these resources, please contact the library.",
+      "additional_sources": [
+        {
+          "quote": "Heritage Hub",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "HeritageQuest",
+      "details": "Research database access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://peotonelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "quote": "These databases are available to help with your research! You may need your library card to login, but if you need help with any of these resources, please contact the library.",
+      "additional_sources": [
+        {
+          "quote": "Heritage Quest",
+          "url": "https://peotonelibrary.org/research/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum Adventure Pass",
+      "details": "Museum admission offers",
+      "limits": "One week, first come, first served without advance reservations",
+      "restrictions": "Peotone cardholders",
+      "url": "https://peotonelibrary.org/explore/",
+      "date_read": "2027-01-01",
+      "quote": "The Museum Adventure Pass (MAP) program has been around for many years now and most libraries participate. You must be a Peotone library cardholder to obtain a pass from our library. Please check the website for specific pass availability and which museums are currently participating. Passes are first come, first serve, cannot be reserved ahead of time, and can be applied for in person. Passes are checked out for one week only. Below is a list of popular participating museums:",
+      "additional_sources": [
+        {
+          "quote": "Did you know you can “checkout” museum passes from our two museum pass vendors? Sometimes you’ll get a discounted ticket, sometimes free parking, sometimes free tickets! You can either check out the passes online through the sites below or come in and get a printed pass if they are available. Check out the participating museums and zoos on the pass websites.",
+          "url": "https://peotonelibrary.org/explore/",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Explore More Illinois",
+      "details": "Museum discounts for Illinois taxpayers",
+      "limits": "unknown",
+      "restrictions": "Use a Peotone card to sign in",
+      "url": "https://peotonelibrary.org/explore/",
+      "date_read": "2027-01-01",
+      "quote": "Plan your next adventure with the Explore More Illinois program. This state-wide initiative partners with museums to offer discounts to Illinois taxpayers. They continually add new partners to their list, so check back often to see what’s new. Check the Explore More Illinois site for our Library to see what their offers are, and use your Peotone Library card to log in."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://peotonelibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://peotonelibrary.org/library-card/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://peotonelibrary.org/borrow/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://peotonelibrary.org/digital-collections/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://peotonelibrary.org/using-the-library/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://peotonelibrary.org/research/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://peotonelibrary.org/explore/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    }
+  ]
+}

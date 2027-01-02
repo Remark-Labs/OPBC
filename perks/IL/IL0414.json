@@ -1,0 +1,963 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Residents of Park Forest and Olympia Fields may get cards.",
+      "url": "https://www.pfpl.org/services/library-cards",
+      "date_read": "2027-01-01",
+      "quote": "Residents of Park Forest and Olympia Fields can get a Park Forest Public Library card."
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Online digital card registration in English, Spanish and Polish. SWAN detects the home library.",
+      "url": "https://www.pfpl.org/services/library-cards",
+      "date_read": "2027-01-01",
+      "quote": "How do I get a digital library card? Fill out the online library card registration form: English form (Get a card) Spanish form (Obtenga una tarjeta) Polish form (Zdobądź kartę) SWAN will automatically detect your home library."
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Media borrowing",
+      "details": "Borrow books, movies, music and video games",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/services/library-cards",
+      "date_read": "2027-01-01",
+      "quote": "Check out books, movies, music, and videogames. You can find them on our catalog."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "SWAN mobile app",
+      "details": "Manage an account and use a digital card in place of a physical card",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/services/library-cards",
+      "date_read": "2027-01-01",
+      "quote": "Sign in with your new library card number, and manage your account in the SWAN mobile app. You no longer need a physical library card if you use the SWAN mobile app. If you still prefer a physical card, just come to the library with your photo ID showing your current address to sign up for a library card. Once you have a digital library card number, the library cannot issue you a card with that same number."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "HeritageQuest",
+      "details": "Family history research",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/services/library-cards",
+      "date_read": "2027-01-01",
+      "quote": "Research your ancestry with Heritage Quest."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Flipster",
+      "details": "Digital magazines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/services/library-cards",
+      "date_read": "2027-01-01",
+      "quote": "Read a magazine on Flipster."
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Hotspot",
+      "details": "Borrow a hotspot",
+      "limits": "Three weeks, no renewals",
+      "restrictions": "Only Park Forest patrons may place holds. Other libraries’ patrons may borrow available items in person.",
+      "url": "https://www.pfpl.org/library-things",
+      "date_read": "2027-01-01",
+      "quote": "The Park Forest Public Library has a Library of Things available for checkout for three weeks. Items are holdable by Park Forest Public Library patrons only, but they may be checked out in person by patrons from other libraries, if available. Items may not be renewed. Come check out our Library of Things! To see what is available, you can search the catalog for \"PFS Library of Things.\"",
+      "additional_sources": [
+        {
+          "quote": "Hotspot",
+          "url": "https://www.pfpl.org/library-things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Chromebook",
+      "details": "Borrow a chromebook",
+      "limits": "Three weeks, no renewals",
+      "restrictions": "Only Park Forest patrons may place holds. Other libraries’ patrons may borrow available items in person.",
+      "url": "https://www.pfpl.org/library-things",
+      "date_read": "2027-01-01",
+      "quote": "The Park Forest Public Library has a Library of Things available for checkout for three weeks. Items are holdable by Park Forest Public Library patrons only, but they may be checked out in person by patrons from other libraries, if available. Items may not be renewed. Come check out our Library of Things! To see what is available, you can search the catalog for \"PFS Library of Things.\"",
+      "additional_sources": [
+        {
+          "quote": "Chromebook",
+          "url": "https://www.pfpl.org/library-things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "DVD Player",
+      "details": "Borrow a dvd player",
+      "limits": "Three weeks, no renewals",
+      "restrictions": "Only Park Forest patrons may place holds. Other libraries’ patrons may borrow available items in person.",
+      "url": "https://www.pfpl.org/library-things",
+      "date_read": "2027-01-01",
+      "quote": "The Park Forest Public Library has a Library of Things available for checkout for three weeks. Items are holdable by Park Forest Public Library patrons only, but they may be checked out in person by patrons from other libraries, if available. Items may not be renewed. Come check out our Library of Things! To see what is available, you can search the catalog for \"PFS Library of Things.\"",
+      "additional_sources": [
+        {
+          "quote": "DVD Player",
+          "url": "https://www.pfpl.org/library-things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Coin Sorter",
+      "details": "Borrow a coin sorter",
+      "limits": "Three weeks, no renewals",
+      "restrictions": "Only Park Forest patrons may place holds. Other libraries’ patrons may borrow available items in person.",
+      "url": "https://www.pfpl.org/library-things",
+      "date_read": "2027-01-01",
+      "quote": "The Park Forest Public Library has a Library of Things available for checkout for three weeks. Items are holdable by Park Forest Public Library patrons only, but they may be checked out in person by patrons from other libraries, if available. Items may not be renewed. Come check out our Library of Things! To see what is available, you can search the catalog for \"PFS Library of Things.\"",
+      "additional_sources": [
+        {
+          "quote": "Coin Sorter",
+          "url": "https://www.pfpl.org/library-things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Jump Starter",
+      "details": "Borrow a jump starter",
+      "limits": "Three weeks, no renewals",
+      "restrictions": "Only Park Forest patrons may place holds. Other libraries’ patrons may borrow available items in person.",
+      "url": "https://www.pfpl.org/library-things",
+      "date_read": "2027-01-01",
+      "quote": "The Park Forest Public Library has a Library of Things available for checkout for three weeks. Items are holdable by Park Forest Public Library patrons only, but they may be checked out in person by patrons from other libraries, if available. Items may not be renewed. Come check out our Library of Things! To see what is available, you can search the catalog for \"PFS Library of Things.\"",
+      "additional_sources": [
+        {
+          "quote": "Jump Starter",
+          "url": "https://www.pfpl.org/library-things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Record Player",
+      "details": "Borrow a record player",
+      "limits": "Three weeks, no renewals",
+      "restrictions": "Only Park Forest patrons may place holds. Other libraries’ patrons may borrow available items in person.",
+      "url": "https://www.pfpl.org/library-things",
+      "date_read": "2027-01-01",
+      "quote": "The Park Forest Public Library has a Library of Things available for checkout for three weeks. Items are holdable by Park Forest Public Library patrons only, but they may be checked out in person by patrons from other libraries, if available. Items may not be renewed. Come check out our Library of Things! To see what is available, you can search the catalog for \"PFS Library of Things.\"",
+      "additional_sources": [
+        {
+          "quote": "Record Player",
+          "url": "https://www.pfpl.org/library-things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Galaxy Projector",
+      "details": "Borrow a galaxy projector",
+      "limits": "Three weeks, no renewals",
+      "restrictions": "Only Park Forest patrons may place holds. Other libraries’ patrons may borrow available items in person.",
+      "url": "https://www.pfpl.org/library-things",
+      "date_read": "2027-01-01",
+      "quote": "The Park Forest Public Library has a Library of Things available for checkout for three weeks. Items are holdable by Park Forest Public Library patrons only, but they may be checked out in person by patrons from other libraries, if available. Items may not be renewed. Come check out our Library of Things! To see what is available, you can search the catalog for \"PFS Library of Things.\"",
+      "additional_sources": [
+        {
+          "quote": "Galaxy Projector",
+          "url": "https://www.pfpl.org/library-things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Bike Lock",
+      "details": "Borrow a bike lock",
+      "limits": "Three weeks, no renewals",
+      "restrictions": "Only Park Forest patrons may place holds. Other libraries’ patrons may borrow available items in person.",
+      "url": "https://www.pfpl.org/library-things",
+      "date_read": "2027-01-01",
+      "quote": "The Park Forest Public Library has a Library of Things available for checkout for three weeks. Items are holdable by Park Forest Public Library patrons only, but they may be checked out in person by patrons from other libraries, if available. Items may not be renewed. Come check out our Library of Things! To see what is available, you can search the catalog for \"PFS Library of Things.\"",
+      "additional_sources": [
+        {
+          "quote": "Bike Lock",
+          "url": "https://www.pfpl.org/library-things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Projector & Screen",
+      "details": "Borrow a projector & screen",
+      "limits": "Three weeks, no renewals",
+      "restrictions": "Only Park Forest patrons may place holds. Other libraries’ patrons may borrow available items in person.",
+      "url": "https://www.pfpl.org/library-things",
+      "date_read": "2027-01-01",
+      "quote": "The Park Forest Public Library has a Library of Things available for checkout for three weeks. Items are holdable by Park Forest Public Library patrons only, but they may be checked out in person by patrons from other libraries, if available. Items may not be renewed. Come check out our Library of Things! To see what is available, you can search the catalog for \"PFS Library of Things.\"",
+      "additional_sources": [
+        {
+          "quote": "Projector & Screen",
+          "url": "https://www.pfpl.org/library-things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "External Disc Player",
+      "details": "Borrow a external disc player",
+      "limits": "Three weeks, no renewals",
+      "restrictions": "Only Park Forest patrons may place holds. Other libraries’ patrons may borrow available items in person.",
+      "url": "https://www.pfpl.org/library-things",
+      "date_read": "2027-01-01",
+      "quote": "The Park Forest Public Library has a Library of Things available for checkout for three weeks. Items are holdable by Park Forest Public Library patrons only, but they may be checked out in person by patrons from other libraries, if available. Items may not be renewed. Come check out our Library of Things! To see what is available, you can search the catalog for \"PFS Library of Things.\"",
+      "additional_sources": [
+        {
+          "quote": "External Disc Player",
+          "url": "https://www.pfpl.org/library-things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Tire Air Compressor",
+      "details": "Borrow a tire air compressor",
+      "limits": "Three weeks, no renewals",
+      "restrictions": "Only Park Forest patrons may place holds. Other libraries’ patrons may borrow available items in person.",
+      "url": "https://www.pfpl.org/library-things",
+      "date_read": "2027-01-01",
+      "quote": "The Park Forest Public Library has a Library of Things available for checkout for three weeks. Items are holdable by Park Forest Public Library patrons only, but they may be checked out in person by patrons from other libraries, if available. Items may not be renewed. Come check out our Library of Things! To see what is available, you can search the catalog for \"PFS Library of Things.\"",
+      "additional_sources": [
+        {
+          "quote": "Tire Air Compressor",
+          "url": "https://www.pfpl.org/library-things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Sewing Machine",
+      "details": "Borrow a sewing machine",
+      "limits": "Three weeks, no renewals",
+      "restrictions": "Only Park Forest patrons may place holds. Other libraries’ patrons may borrow available items in person.",
+      "url": "https://www.pfpl.org/library-things",
+      "date_read": "2027-01-01",
+      "quote": "The Park Forest Public Library has a Library of Things available for checkout for three weeks. Items are holdable by Park Forest Public Library patrons only, but they may be checked out in person by patrons from other libraries, if available. Items may not be renewed. Come check out our Library of Things! To see what is available, you can search the catalog for \"PFS Library of Things.\"",
+      "additional_sources": [
+        {
+          "quote": "Sewing Machine",
+          "url": "https://www.pfpl.org/library-things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Digital Converter",
+      "details": "Borrow a digital converter",
+      "limits": "Three weeks, no renewals",
+      "restrictions": "Only Park Forest patrons may place holds. Other libraries’ patrons may borrow available items in person.",
+      "url": "https://www.pfpl.org/library-things",
+      "date_read": "2027-01-01",
+      "quote": "The Park Forest Public Library has a Library of Things available for checkout for three weeks. Items are holdable by Park Forest Public Library patrons only, but they may be checked out in person by patrons from other libraries, if available. Items may not be renewed. Come check out our Library of Things! To see what is available, you can search the catalog for \"PFS Library of Things.\"",
+      "additional_sources": [
+        {
+          "quote": "Digital Converter",
+          "url": "https://www.pfpl.org/library-things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Blood Pressure Monitor",
+      "details": "Borrow a blood pressure monitor",
+      "limits": "Three weeks, no renewals",
+      "restrictions": "Only Park Forest patrons may place holds. Other libraries’ patrons may borrow available items in person.",
+      "url": "https://www.pfpl.org/library-things",
+      "date_read": "2027-01-01",
+      "quote": "The Park Forest Public Library has a Library of Things available for checkout for three weeks. Items are holdable by Park Forest Public Library patrons only, but they may be checked out in person by patrons from other libraries, if available. Items may not be renewed. Come check out our Library of Things! To see what is available, you can search the catalog for \"PFS Library of Things.\"",
+      "additional_sources": [
+        {
+          "quote": "Blood Pressure Monitor",
+          "url": "https://www.pfpl.org/library-things",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "OverDrive eBooks and audiobooks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/digitalcorner",
+      "date_read": "2027-01-01",
+      "quote": "OverDrive / Libby Explore eBooks, audiobooks, magazines, and more. Access OverDrive/Media On Demand in your browser or download Libby, where you'll find the same great titles from your library in a modern, easy-to-use app."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby magazines",
+      "details": "OverDrive magazines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/digitalcorner",
+      "date_read": "2027-01-01",
+      "quote": "OverDrive / Libby Explore eBooks, audiobooks, magazines, and more. Access OverDrive/Media On Demand in your browser or download Libby, where you'll find the same great titles from your library in a modern, easy-to-use app."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Hoopla",
+      "details": "eBooks, audiobooks and graphic novels",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/digitalcorner",
+      "date_read": "2027-01-01",
+      "quote": "Hoopla Read, listen, and watch! Access movies, TV shows, eBooks, audiobooks, and graphic novels.",
+      "additional_sources": [
+        {
+          "quote": "Access to eBooks, Audiobooks, Movies, Television Episodes, Comic Books, Music, & More with a Park Forest library card.",
+          "url": "https://www.pfpl.org/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla streaming",
+      "details": "Movies and television",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/digitalcorner",
+      "date_read": "2027-01-01",
+      "quote": "Hoopla Read, listen, and watch! Access movies, TV shows, eBooks, audiobooks, and graphic novels.",
+      "additional_sources": [
+        {
+          "quote": "Access to eBooks, Audiobooks, Movies, Television Episodes, Comic Books, Music, & More with a Park Forest library card.",
+          "url": "https://www.pfpl.org/databases",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Kanopy",
+      "details": "Movies and documentaries",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/digitalcorner",
+      "date_read": "2027-01-01",
+      "quote": "Kanopy Enjoy thousands of critically-acclaimed movies, inspiring documentaries, award-winning foreign films and more."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Palace Project",
+      "details": "Instant eBook and audiobook access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/digitalcorner",
+      "date_read": "2027-01-01",
+      "quote": "The Palace Project Enjoy instant access to ebooks and audiobooks from your library—no matter where you are. Download the app for free today!"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Chicago Tribune",
+      "details": "Online and replica editions, with an account for home access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/digitalcorner",
+      "date_read": "2027-01-01",
+      "quote": "Chicago Tribune Browse the latest editions of the Chicago Tribune in an online or digital replica format! Read in the library or create an account to log in at home."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The New York Times",
+      "details": "Free All Access on-site and 24 hours off-site with a New York Times account",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/digitalcorner",
+      "date_read": "2027-01-01",
+      "quote": "The New York Times Enjoy complimentary All Access to the New York Times in the library and 24 hours of access off-site after logging in. You will need to create a NYT account."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "PressReader",
+      "details": "More than 7,000 newspapers and magazines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/digitalcorner",
+      "date_read": "2027-01-01",
+      "quote": "Pressreader Read digital copies of more than 7,000 top magazine and newspaper publications from around the globe."
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Explore More Illinois",
+      "details": "Use a library card for discount passes to museums, zoos and other attractions",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/digitalcorner",
+      "date_read": "2027-01-01",
+      "quote": "Explore More Illinois Use your library card to retrieve discount passes for museums, park districts, historical societies, zoos, arts centers, recreational facilities, and more!"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Up to 90 minutes with a library card or 30 minutes on an express computer without a card",
+      "limits": "Technology services end 15 minutes before closing",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/technology",
+      "date_read": "2027-01-01",
+      "quote": "If you have a library card, you can sign onto a computer and use it for up to 90 minutes. If you do not have a library card, you can use an express computer for 30 minutes.",
+      "additional_sources": [
+        {
+          "quote": "All tech services shut down automatically 15 minutes before closing. Also see our Internet Use Policy.",
+          "url": "https://www.pfpl.org/technology",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Printing and photocopying",
+      "details": "Cash only, $0.10 per black-and-white page or $0.50 per color page",
+      "limits": "Technology services end 15 minutes before closing",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/technology",
+      "date_read": "2027-01-01",
+      "quote": "Printing and photocopying costs 10 cents per black and white page and 50 cents for per color page. Printing and photocopying services are cash only.",
+      "additional_sources": [
+        {
+          "quote": "All tech services shut down automatically 15 minutes before closing. Also see our Internet Use Policy.",
+          "url": "https://www.pfpl.org/technology",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "details": "Self-service faxing for $1 per page, cash only",
+      "limits": "Technology services end 15 minutes before closing",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/technology",
+      "date_read": "2027-01-01",
+      "quote": "Faxing and scanning are available at our self-service stations. Faxing is $1 per page. Scanning is free. Fax service is cash only.",
+      "additional_sources": [
+        {
+          "quote": "All tech services shut down automatically 15 minutes before closing. Also see our Internet Use Policy.",
+          "url": "https://www.pfpl.org/technology",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Free self-service scanning",
+      "limits": "Technology services end 15 minutes before closing",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/technology",
+      "date_read": "2027-01-01",
+      "quote": "Faxing and scanning are available at our self-service stations. Faxing is $1 per page. Scanning is free. Fax service is cash only.",
+      "additional_sources": [
+        {
+          "quote": "All tech services shut down automatically 15 minutes before closing. Also see our Internet Use Policy.",
+          "url": "https://www.pfpl.org/technology",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Free throughout the building",
+      "limits": "Technology services end 15 minutes before closing",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/technology",
+      "date_read": "2027-01-01",
+      "quote": "Free Wi-Fi is available throughout the building.",
+      "additional_sources": [
+        {
+          "quote": "All tech services shut down automatically 15 minutes before closing. Also see our Internet Use Policy.",
+          "url": "https://www.pfpl.org/technology",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study rooms and booth",
+      "details": "Rooms for two or three people and a single-person booth",
+      "limits": "Up to two hours daily",
+      "restrictions": "No food, commercial ventures, purely social functions or disruption of library operations",
+      "url": "https://www.pfpl.org/room-reservations",
+      "date_read": "2027-01-01",
+      "quote": "One study room can hold up to 2 people, and the other can hold up to 3 people. The study booth is for 1 person. To reserve a study room, see the Adult Services desk or call 708-748-3731 ext. 242.",
+      "additional_sources": [
+        {
+          "quote": "The Park Forest Public Library has 2 small study rooms, 1 study booth, 1 conference room, and 1 large meeting room (Ringering Room). Rooms may be booked for up to 2 hours per day. No food is allowed in any of the rooms. You may not reserve a room for the purposes of commercial ventures, purely social functions, or anything that interferes with the running of the library.",
+          "url": "https://www.pfpl.org/room-reservations",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Conference room",
+      "details": "Seats 12. Four people required to reserve. Smaller groups can use it if both study rooms are occupied.",
+      "limits": "Up to two hours daily",
+      "restrictions": "No food, commercial ventures, purely social functions or disruption of library operations",
+      "url": "https://www.pfpl.org/room-reservations",
+      "date_read": "2027-01-01",
+      "quote": "Our conference room can hold up to 12 people. A group must have at least 4 people to book the Conference Room. A group with fewer than 4 people may use the Conference Room if both Study Rooms are in use. Please contact Kaitlyn to reserve the Conference Meeting Room at 708-748-3731 ext. 242.",
+      "additional_sources": [
+        {
+          "quote": "The Park Forest Public Library has 2 small study rooms, 1 study booth, 1 conference room, and 1 large meeting room (Ringering Room). Rooms may be booked for up to 2 hours per day. No food is allowed in any of the rooms. You may not reserve a room for the purposes of commercial ventures, purely social functions, or anything that interferes with the running of the library.",
+          "url": "https://www.pfpl.org/room-reservations",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Ringering Room",
+      "details": "Audiovisual meeting room for up to 80",
+      "limits": "Up to two hours daily",
+      "restrictions": "No food, commercial ventures, purely social functions or disruption of library operations",
+      "url": "https://www.pfpl.org/room-reservations",
+      "date_read": "2027-01-01",
+      "quote": "The Large Meeting Room (Ringering Room) can hold up to 80 people. It has audiovisual capabilities and is ideal for presentations and lectures. Please contact Sarah to reserve the Large Meeting Room at 708-748-3731 ext. 216.",
+      "additional_sources": [
+        {
+          "quote": "The Park Forest Public Library has 2 small study rooms, 1 study booth, 1 conference room, and 1 large meeting room (Ringering Room). Rooms may be booked for up to 2 hours per day. No food is allowed in any of the rooms. You may not reserve a room for the purposes of commercial ventures, purely social functions, or anything that interferes with the running of the library.",
+          "url": "https://www.pfpl.org/room-reservations",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Homebound delivery",
+      "details": "Free delivery of regular or large-print books, audiobooks, CDs and DVDs",
+      "limits": "unknown",
+      "restrictions": "Park Forest and Olympia Fields residents",
+      "url": "https://www.pfpl.org/homebound-delivery",
+      "date_read": "2027-01-01",
+      "quote": "The Park Forest Public Library offers free homebound delivery services to residents of Park Forest and Olympia Fields. Staff can provide books (regular or large type), audiobooks, CDs, and DVDs right to your doorstep. For more information or to request this service, please call Katherine at 708-748-3731 ext. 223."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Literary Reference Source",
+      "details": "Full-text literary research and criticism",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Literary Reference Source Category Arts & Literature Reference & Research Description Full-text literary database covering all genres and time periods. It includes thousands of synopses, critical essays, book reviews, literary journals, and author biographies, plus full-text classic novels, short stories, and poems."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Literary Reference Ultimate",
+      "details": "Literary magazines, journals and videos",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Literary Reference Ultimate Category Arts & Literature Description Literary Reference Ultimate is the all-in-one database for English Language Arts. It includes an extensive full-text collection of popular literary magazines, journals, videos, e-books and literary works — including poems, short fiction and critical analyses — as well as resources for film studies, journalism and theater studies."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business Source Complete",
+      "details": "Full-text business research",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Business Source Complete Category Business, Finance & Law Description Our library offers access to Business Source Complete, a full-text business research database containing more than 1,800 leading global journals and magazines, many of which are peer-reviewed. The database also offers a robust collection of non-journal content to supplement research, including case studies, company profiles, industry reports, SWOT analyses, and more than 75,000 videos from the Associated Press."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business Source Elite",
+      "details": "Management, business and economics journals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Business Source Elite Category Business, Finance & Law Description This database provides full-text coverage of top business, management and economics journals and periodicals. These valuable publications cover topics such as accounting, banking, finance, international business, marketing, sales and more."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "EBSCO eBooks Business Subscription Collection",
+      "details": "Business eBooks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "EBSCO eBooks Business Subscription Collection Category Business, Finance & Law eBooks and eAudiobooks Description Equip students and faculty with access to thousands of e-books dedicated to the study of business."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Auto Repair Source",
+      "details": "Free automotive service and repair information",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Auto Repair Source (EBCSO) Category Consumer & Auto Description DIY Auto Repair From EBSCO Our library provides free access to Auto Repair Source, an authoritative and easy-to-use auto service and repair reference tool. All content comes from the Original Equipment Manufacturers (OEM), and you can use it to help you diagnose, repair and maintain your car, truck or SUV. You can also take this valuable resource on the road — it’s designed for devices such as laptops and tablets!"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Financial Fit",
+      "details": "Online financial literacy program",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Financial Fit Category Consumer & Auto Description Our online financial literacy program is for those who care about their financial wellness."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Fuel Economy Guide",
+      "details": "Vehicle fuel economy comparisons and data since 1984",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Fuel Economy Guide Category Consumer & Auto Description This website features fuel economy data for new and used passenger vehicles dating back to 1984, allows side-by-side comparisons, and offers fuel-saving tips. You can also find safety ratings and links to car buying websites."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Small Engine Repair Source",
+      "details": "Small engine repair and maintenance guides",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Small Engine Repair Source Category Consumer & Auto Description Repair guides for small engines and routine maintenance (tune-ups, brake service, etc.). Also includes guides on extensive repairs such as engine and transmission disassembly. Coverage includes lawn mowers, motorcycles, tractors, and snowmobiles. Information on more than 25 years of engine models, with new and updated content added regularly."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "EBSCO eBooks Diversity & Ethnic Studies Subscription Collection",
+      "details": "Over 6,000 eBooks on diversity and inclusion",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "EBSCO eBooks Diversity & Ethnic Studies Subscription Collection Category Diversity and Special Interests eBooks and eAudiobooks Description This groundbreaking collection includes over 6,000 high-quality e-books on the topic of diversity, equity, and inclusion."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ethnic Diversity Source",
+      "details": "Research on ethnic groups in America",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Ethnic Diversity Source Category Diversity and Special Interests Description This full-text database is a dedicated resource covering the culture, traditions, social treatment and lived experiences of different ethnic groups in America."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "LGBTQ+ Life in America",
+      "details": "News coverage of LGBTQ+ Americans since 1705",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "LGBTQ+ Life in America Category Diversity and Special Interests Newspapers and Magazines Description Explore the experience and impacts of LGBTQ+ Americans as recorded by the news media, 1705 to today."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "LGBTQ+ Source",
+      "details": "Full-text LGBTQ+ publications and primary sources",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "LGBTQ+ Source Category Diversity and Special Interests Description LGBTQ+ Source is the definitive database for LGBTQ+ studies. It provides scholarly and popular LGBTQ+ publications in full text, plus historically important primary sources, including monographs, magazines, newspapers, and videos. It also includes a specialized LGBTQ+ thesaurus containing thousands of terms."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Book Collection: Nonfiction (MyEBSCO)",
+      "details": "Searchable nonfiction books",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Book Collection: Nonfiction (MyEBSCO) Category Science & Technology Reference & Research Jobs & Careers Health & Wellness Do It Yourself Description Book Collection: Nonfiction is a cross-curricular database providing abstracts and searchable full text for thousands of popular nonfiction books. Designed for public libraries, it covers core subject areas as well as information on careers, health, sports, adventure, technology, life skills and more."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Hobbies and Crafts Source",
+      "details": "Craft, hobby and outdoor reference materials",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Hobbies and Crafts Source Category Do It Yourself Description Subject areas include arts & crafts; games & electronics; models; needlework; outdoors & nature; and scrapbooking & paper craft."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Universal Class",
+      "details": "Hundreds of online courses",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Universal Class Category Do It Yourself Description Access hundreds of online courses to help you learn the skills needed to achieve your goals."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Biography Reference eBook Subscription",
+      "details": "Biographical eBooks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Biography Reference eBook Subscription Category Genealogy & Biography eBooks and eAudiobooks Description A companion to the Biography Reference Source database, this encompasses a rich selection of biographic titles, covering popular and important figures in business, film, history, music, politics, sports and more."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "EBSCO eBooks 6-8 grade Subscription Collection",
+      "details": "eBooks for grades 6–8",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "EBSCO eBooks 6-8 grade Subscription Collection Category Kids Educational Resources eBooks and eAudiobooks Description This e-book collection supports a quality learning experience for 6-8 grade students across all subject areas taught in elementary and middle schools."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "EBSCO eBooks Cricket Media Subscription Collection",
+      "details": "Digital fiction and nonfiction for pre-K through grade 8",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "EBSCO eBooks Cricket Media Subscription Collection Category eBooks and eAudiobooks Description Build strong literacy skills in students from pre-K to 8th grade by offering digital access to award-winning, short-form fiction and nonfiction titles."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "EBSCO eBooks High School Subscription Collection",
+      "details": "High school eBooks and reference works",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "EBSCO eBooks High School Subscription Collection Category eBooks and eAudiobooks Description Give students, educators, and administrators on-the-go access to popular e-books. This robust collection includes a selection of classic literary works, important historical documents, and general reference materials."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "EBSCO eBooks K-5 Subscription Collection",
+      "details": "Elementary school eBooks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "EBSCO eBooks K-5 Subscription Collection Category Kids Educational Resources eBooks and eAudiobooks Description This e-book collection supports a quality learning experience for K-5 students across all subject areas taught in elementary and middle schools."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "History Reference eBook Subscription",
+      "details": "World history eBooks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "History Reference eBook Subscription Category Reference & Research eBooks and eAudiobooks Description A companion to the History Reference Source database, this contains a rich selection of historical titles, covering global topics from the ancient world through today."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "details": "Free family history research",
+      "limits": "unknown",
+      "restrictions": "In-library use only",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Ancestry (Only Accessible in the Library) Category Genealogy & Biography Description Access the library edition of ancestry.com for free. A family tree takes you back generations—the world’s largest collection of online family history records makes it possible."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Biography Reference Ultimate",
+      "details": "Biographical reference works",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Biography Reference Ultimate Category Genealogy & Biography Description This premier biography database offers an unparalleled collection of authoritative biographies and rich contextual information. It includes full-text reference books, in-depth magazine articles, and scholarly coverage of international figures, both past and present."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Source: Consumer Edition",
+      "details": "Consumer health articles and books",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Health Source: Consumer Edition Category Health & Wellness Description Subjects include fitness, nutrition, diabetes, aging, women's health, children's health, and more. Information comes from magazines, books, Clinical Reference System reports, and pamphlets."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Teen Health & Wellness",
+      "details": "Health information for middle and high school students",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Teen Health & Wellness Category Health & Wellness Description Teen Health & Wellness provides middle and high school students with nonjudgmental, straightforward, curricular and self-help support, aligned to state, national, and provincial standards."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress",
+      "details": "Online test preparation and skills practice",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "LearningExpress Category Practice Exams Jobs & Careers Description LearningExpress Library is an easy-to-use online test prep resource that helps people improve their core academic skills, earn a high school equivalency, prepare for college, join the military, obtain occupational certification, change careers, become a U.S. citizen and much more."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "details": "Conversation practice in over 70 languages",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Mango Languages Category Languages Description A fun-infused way to learn a new language. Mango prepares learners for realistic conversations and strengthens everyday communication skills in over 70 world languages, including English."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Chicago Community Collection - Digital Newspapers",
+      "details": "Chicago news sources available on-site and remotely with a card",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Chicago Community Collection - Digital Newspapers Category Newspapers and Magazines Description Search Chicago Metro news sources. This extensive collection is available in the library and remotely with your library card on an easy-to-use mobile responsive interface. Includes easy citation tools, article sharing and email capability for your convenience."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Chicago Daily News Historical Archive",
+      "details": "Chicago Daily News archive from 1875 to 1978",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Chicago Daily News Historical Archive Category Newspapers and Magazines Description Research Chicago history through the Chicago Daily News Historical Archive Collection with coverage from 1875-1978. Primary source information to examine events, issues and daily life in the context of the historical period, featuring archived full newspaper pages. Available remotely 24/7 on any device."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Chicago Sun-Times Historical and Current Collection",
+      "details": "Chicago Sun-Times coverage since 1929",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Chicago Sun-Times Historical and Current Collection Category Newspapers and Magazines Description Research Chicago history through the Chicago Sun-Times Historical and Current Collection with coverage from 1929 through current. Study trends, issues, events, advertisements, companies and more through historical and current full newspaper pages, full-text articles and content only published online. Available remotely 24/7 on any device."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Daily Southtown Collection",
+      "details": "Current and archived Daily Southtown coverage",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Daily Southtown Collection Category Newspapers and Magazines Description Daily Southtown Collection – 2004-Current Explore Chicago history through local news, events and people with the Daily Southtown Collection. Search current and archived issues with full-color newspaper pages, full-text articles and content only published online. Also available remotely 24/7 on any device."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "AtoZDatabases",
+      "details": "U.S. business and household contact information",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "AtoZDatabases Category Reference & Research Description This simple, user-friendly, web-based solution provides details (e.g. phone numbers and addresses) on businesses and households within the U.S."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "History Reference Source",
+      "details": "History journals and primary documents",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "History Reference Source Category Reference & Research Description Covering topics in U.S. and world history from the earliest civilizations through the 21st century, this database contains full-text journals, magazines, reference books and thousands of primary source documents."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Science Reference eBook Subscription",
+      "details": "Science and technology eBooks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Science Reference eBook Subscription Category Science & Technology eBooks and eAudiobooks Description This encompasses a rich selection of titles covering science, technology, engineering, and mathematics."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Science Reference Ultimate",
+      "details": "Full-text science publications, experiments and videos",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "quote": "Science Reference Ultimate Category Science & Technology Description Science Reference Ultimate is a comprehensive database offering full-text access to popular science magazines, journals, videos, experiments, lesson plans and e-books. It supports core STEM courses and electives such as zoology and oceanography, making it a valuable resource for both students and educators."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.pfpl.org/",
+      "date_read": "2027-01-01",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.pfpl.org/services/library-cards",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.pfpl.org/library-things",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz"
+    },
+    {
+      "url": "https://www.pfpl.org/databases",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz"
+    },
+    {
+      "url": "https://www.pfpl.org/digitalcorner",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz"
+    },
+    {
+      "url": "https://www.pfpl.org/technology",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz"
+    },
+    {
+      "url": "https://www.pfpl.org/room-reservations",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz"
+    },
+    {
+      "url": "https://www.pfpl.org/homebound-delivery",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-08.txt.gz"
+    }
+  ]
+}
