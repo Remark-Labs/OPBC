@@ -1,5 +1,11 @@
 # Decisions
 
+## 2027-01-02 · Worker 5 · Identity review 10
+
+- GA0011’s Athens-Clarke County branch page names the system and gives the Athens address. Observed the 600-second delay between the robots request, redirect and page. Retained the final URL.
+- MA0089 and MA0107 use variant names at the exact FY 2024 survey addresses and ZIP codes. MA0097 and MA0116 identify their towns and libraries on the same page. MA0104 and MA0121 supply complete addresses on their contact pages.
+- MA0090’s directory did not give the roster location. MA0096 refers to a deed as identification. MA0109’s municipal contact and directory pages did not establish the Cuttyhunk identity. MA0117 retains local evidence but has a pending vendor URL. Left other incomplete matches unresolved.
+
 ## 2027-01-02 · Worker 5 · Identity review 9
 
 - MA0059’s municipal page pairs the town and state with Hamilton Memorial Library under its library links. The vendor remains unresolved. No request was made to the disallowed catalog.
