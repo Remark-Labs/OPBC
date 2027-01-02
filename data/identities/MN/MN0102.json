@@ -1,10 +1,28 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://tds.overdrive.com/support/card",
-    "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/",
-    "https://www.sleepyeyemn.gov/",
-    "https://www.sleepyeyemn.gov/dyckman-library.html"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.sleepyeyemn.gov/dyckman-library.html",
+      "date_read": "2027-01-01",
+      "snapshot": "id-regional-2027-01-01.txt.gz",
+      "name": "Dyckman Free Library",
+      "location": "Sleepy Eye, MN",
+      "sources": [
+        "https://www.sleepyeyemn.gov/",
+        "https://www.sleepyeyemn.gov/dyckman-library.html"
+      ]
+    },
+    {
+      "url": "https://tds.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn-tds-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://tds.overdrive.com/support/card"
+      ],
+      "linked_to": "https://www.sleepyeyemn.gov/dyckman-library.html"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

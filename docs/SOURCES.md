@@ -37,6 +37,12 @@ Use the [Michigan directory](https://publiclibraries.com/state/michigan/)
 for corroboration only. Preserve a single complete administrative office
 row and match a separate named participant on the service provider’s site.
 
+The [Minnesota phone extract](../data/minnesota-phones.json) contains the
+same survey field for all 140 systems. The build regenerates these numbers
+and the validator checks their IDs and digest. Where an office row is used,
+match the [Minnesota directory](https://publiclibraries.com/state/minnesota/)
+against the survey office and confirm membership separately.
+
 The [Montana extract](../data/montana-survey.json) keeps the same file’s
 state-assigned `LIBID` and `PHONE` for all 84 Montana systems. The builder
 regenerates it and validation checks its digest and IDs. Use the state ID

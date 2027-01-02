@@ -1,8 +1,27 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://tds.overdrive.com/support/card",
-    "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/"
+  "proofs": [
+    {
+      "url": "https://publiclibraries.com/state/minnesota/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-mn-office-2027-01-01.txt.gz",
+      "role": "directory",
+      "sources": [
+        "https://publiclibraries.com/state/minnesota/"
+      ],
+      "name": "Elmore Public Library",
+      "location": "Elmore"
+    },
+    {
+      "url": "https://tds.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn-tds-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://tds.overdrive.com/support/card"
+      ],
+      "linked_to": "https://publiclibraries.com/state/minnesota/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,13 +1,41 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://selco.overdrive.com/support/card",
-    "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/",
-    "https://pineisland.lib.mn.us/",
-    "https://pineisland.lib.mn.us/about-us/",
-    "https://pineisland.lib.mn.us/about-us/policies/",
-    "https://pineisland.lib.mn.us/ebooks/",
-    "https://pineisland.lib.mn.us/news/library-card-application/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://pineisland.lib.mn.us/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-regional-2027-01-01.txt.gz",
+      "name": "Pine Island Public Library",
+      "location": "Pine Island, MN",
+      "sources": [
+        "https://pineisland.lib.mn.us/",
+        "https://pineisland.lib.mn.us/about-us/",
+        "https://pineisland.lib.mn.us/about-us/policies/",
+        "https://pineisland.lib.mn.us/ebooks/",
+        "https://pineisland.lib.mn.us/news/library-card-application/"
+      ]
+    },
+    {
+      "url": "https://selco.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn-selco-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://selco.overdrive.com/support/card"
+      ],
+      "linked_to": "https://pineisland.lib.mn.us/"
+    },
+    {
+      "url": "https://sels.selco.info/public-library-resources/overdrive",
+      "date_read": "2027-01-02",
+      "snapshot": "selco-collection-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://sels.selco.info/public-library-resources/overdrive"
+      ],
+      "linked_to": "https://selco.overdrive.com/support/card"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
