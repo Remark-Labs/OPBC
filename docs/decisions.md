@@ -4998,6 +4998,17 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - MS0012. Used the Greenwood library address in the FAQ. The parade notice on the homepage was insufficient evidence for the library location.
 - MS0017. The roster name ends in “FORREST C” while the library uses “Forrest County”. Left unresolved instead of truncating the published name.
 
+## 2027-01-02 · Worker 1 · Western New York identity review
+
+- NY0010, NY0019 and NY0027. Matched the county directory’s branch groupings to individual [Julia Boyer Reinstein](https://www.buffalolib.org/locations-hours/julia-boyer-reinstein-library), [Kenmore](https://www.buffalolib.org/locations-hours/kenmore-branch) and [Honorable Shirley Chisholm](https://www.buffalolib.org/locations-hours/audubon-branch) pages. Each page identifies the governing library in its own board or policy section and provides the local branch address. The saved excerpts preserve each branch name and separate noncontiguous passages. Used only the text of the pages, without opening linked documents.
+- NY0025. The county’s [Concord profile](https://www.buffalolib.org/locations-hours/concord-public-library) identifies the Hulbert Library of the Town of Concord and gives its Springville, NY address.
+- NY0007 and NY0023. The Alden association homepage lacks a geographic match. North Collins identifies the correct system membership but omits “Town of” from its library name. Left both pending.
+- NY0040, NY0049, NY0052 and NY0053. The vendor’s card directory names libraries without locations. Kept separate local proof where available. NY0052 remains blocked locally and the vendor omits “Association.” No new vendor citations added.
+- NY0041 and NY0046. The Nation’s site labels the local branch Allegany Library. Smith Memorial’s institution uses “Chautauqua, N.Y.” in the address. Neither page supplies both required excerpts in the accepted form.
+- NY0040, NY0049 and NY0053. Linked the exact Chautauqua-Cattaraugus OverDrive membership page to independently verified local pages after checking unique statewide names. This confirms membership only. The older generic borrowing citations still need separate benefit review.
+- NY0069, NY0072 and NY0082. Matched the public names at Belmont, Cuba and Watkins Glen to street and ZIP in the checksum-verified FY 2024 administrative entity survey. The names differ by word order, legal suffix or district wording. Kept the public names verbatim and used only the local URLs with matching addresses.
+- NY0023. The county system page has the matching street and ZIP but is a parent profile. Left it unresolved because the alternate name rule requires a local library proof. NY0041 uses Broad St. where the survey has Broad Street Extension. Did not treat these addresses as identical.
+
 ### Worker 3 · Third identity review, after PR #264
 
 - CO0017. The municipal page names Cañon City Public Library and gives its location as Canon City, CO. Kept each spelling as published.

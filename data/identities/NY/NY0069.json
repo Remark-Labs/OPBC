@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://belmontfreelibrary.org/",
-    "https://belmontfreelibrary.org/aboutus/",
-    "https://belmontfreelibrary.org/meeting-room/",
-    "https://belmontfreelibrary.org/policies/",
-    "https://belmontfreelibrary.org/things/"
+  "proofs": [
+    {
+      "url": "https://belmontfreelibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-local-1.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://belmontfreelibrary.org/",
+        "https://belmontfreelibrary.org/aboutus/",
+        "https://belmontfreelibrary.org/meeting-room/",
+        "https://belmontfreelibrary.org/policies/",
+        "https://belmontfreelibrary.org/things/"
+      ],
+      "name": "Belmont Literary & Historical Society Free Library",
+      "location": "Belmont, NY"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,13 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.buffalolib.org/borrower-information",
-    "https://www.buffalolib.org/borrower-information/fine-free",
-    "https://www.buffalolib.org/downloads",
-    "https://www.buffalolib.org/library-cards",
-    "https://www.buffalolib.org/locations-and-hours",
-    "https://www.buffalolib.org/locations-hours/concord-public-library",
-    "https://www.buffalolib.org/services/interlibrary-loan"
+  "proofs": [
+    {
+      "url": "https://www.buffalolib.org/locations-hours/concord-public-library",
+      "date_read": "2027-01-01",
+      "name": "Hulbert Library of the Town of Concord",
+      "location": "Springville, NY",
+      "snapshot": "identity-cache-1.txt.gz",
+      "role": "parent",
+      "sources": [
+        "https://www.buffalolib.org/borrower-information",
+        "https://www.buffalolib.org/borrower-information/fine-free",
+        "https://www.buffalolib.org/downloads",
+        "https://www.buffalolib.org/library-cards",
+        "https://www.buffalolib.org/locations-and-hours",
+        "https://www.buffalolib.org/locations-hours/concord-public-library",
+        "https://www.buffalolib.org/services/interlibrary-loan"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
