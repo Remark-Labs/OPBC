@@ -1,11 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://livoniapubliclibrary.org/",
-    "https://livoniapubliclibrary.org/books-movies-more/library-of-things/",
-    "https://livoniapubliclibrary.org/digital-library/",
-    "https://livoniapubliclibrary.org/digital-library/download-stream/",
-    "https://livoniapubliclibrary.org/services/library-cards/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://livoniapubliclibrary.org/about-us/hours-and-locations/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Livonia Public Library",
+      "location": "Livonia, MI",
+      "sources": [
+        "https://livoniapubliclibrary.org/",
+        "https://livoniapubliclibrary.org/books-movies-more/library-of-things/",
+        "https://livoniapubliclibrary.org/digital-library/",
+        "https://livoniapubliclibrary.org/digital-library/download-stream/",
+        "https://livoniapubliclibrary.org/services/library-cards/",
+        "https://livoniapubliclibrary.org/about-us/hours-and-locations/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

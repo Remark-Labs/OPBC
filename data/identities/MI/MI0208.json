@@ -1,12 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.mackinawlibrary.org/",
-    "https://www.mackinawlibrary.org/about-mapl",
-    "https://www.mackinawlibrary.org/digital-library",
-    "https://www.mackinawlibrary.org/local-history",
-    "https://www.mackinawlibrary.org/our-libraries",
-    "https://www.mackinawlibrary.org/services"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.mackinawlibrary.org/our-libraries",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Mackinaw Area Public Library",
+      "location": "Mackinaw City, MI",
+      "sources": [
+        "https://www.mackinawlibrary.org/",
+        "https://www.mackinawlibrary.org/about-mapl",
+        "https://www.mackinawlibrary.org/digital-library",
+        "https://www.mackinawlibrary.org/local-history",
+        "https://www.mackinawlibrary.org/our-libraries",
+        "https://www.mackinawlibrary.org/services"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

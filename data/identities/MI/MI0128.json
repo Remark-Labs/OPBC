@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://glenlakelibrary.net/",
-    "https://glenlakelibrary.net/about/",
-    "https://glenlakelibrary.net/catalog/",
-    "https://glenlakelibrary.net/library-card/",
-    "https://glenlakelibrary.net/periodicals/",
-    "https://glenlakelibrary.net/policies/",
-    "https://glenlakelibrary.net/resources/",
-    "https://glenlakelibrary.net/services/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://glenlakelibrary.net/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Glen Lake Community Library",
+      "location": "Empire Michigan",
+      "sources": [
+        "https://glenlakelibrary.net/",
+        "https://glenlakelibrary.net/about/",
+        "https://glenlakelibrary.net/catalog/",
+        "https://glenlakelibrary.net/library-card/",
+        "https://glenlakelibrary.net/periodicals/",
+        "https://glenlakelibrary.net/policies/",
+        "https://glenlakelibrary.net/resources/",
+        "https://glenlakelibrary.net/services/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

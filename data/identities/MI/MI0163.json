@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://huntingtonwoodslib.org/",
-    "https://huntingtonwoodslib.org/digital_library_-_history.php",
-    "https://huntingtonwoodslib.org/digital_library_-_learn.php",
-    "https://huntingtonwoodslib.org/digital_library_-_main.php",
-    "https://huntingtonwoodslib.org/i_want_to/borrow/borrow_more.php",
-    "https://huntingtonwoodslib.org/i_want_to/borrow/library_of_things.php",
-    "https://huntingtonwoodslib.org/i_want_to/library_card.php",
-    "https://huntingtonwoodslib.org/i_want_to/meeting_room.php"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://huntingtonwoodslib.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Huntington Woods Library",
+      "location": "Huntington Woods, MI",
+      "sources": [
+        "https://huntingtonwoodslib.org/",
+        "https://huntingtonwoodslib.org/digital_library_-_history.php",
+        "https://huntingtonwoodslib.org/digital_library_-_learn.php",
+        "https://huntingtonwoodslib.org/digital_library_-_main.php",
+        "https://huntingtonwoodslib.org/i_want_to/borrow/borrow_more.php",
+        "https://huntingtonwoodslib.org/i_want_to/borrow/library_of_things.php",
+        "https://huntingtonwoodslib.org/i_want_to/library_card.php",
+        "https://huntingtonwoodslib.org/i_want_to/meeting_room.php"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

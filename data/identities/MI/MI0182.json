@@ -1,13 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://kdl.org/",
-    "https://kdl.org/downloads/",
-    "https://kdl.org/ecard/",
-    "https://kdl.org/kdl-beyond-books-collection/",
-    "https://kdl.org/perkpass/",
-    "https://kdl.org/resource/",
-    "https://kdl.org/tbbc/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://kdl.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Kent District Library",
+      "location": "Comstock Park, MI",
+      "sources": [
+        "https://kdl.org/",
+        "https://kdl.org/downloads/",
+        "https://kdl.org/ecard/",
+        "https://kdl.org/kdl-beyond-books-collection/",
+        "https://kdl.org/perkpass/",
+        "https://kdl.org/resource/",
+        "https://kdl.org/tbbc/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
