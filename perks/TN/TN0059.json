@@ -1,0 +1,384 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "in_person_services",
+      "name": "Scanning assistance",
+      "details": "Staff can help with alternatives to faxing, such as scanning to email.",
+      "limits": "unknown",
+      "restrictions": "Offered during a temporary fax outage.",
+      "url": "https://franklincountylibrary.org/index.html",
+      "date_read": "2027-01-02",
+      "quote": "Please be aware that the library's public fax machine is temporarily out of service. A technician has been contacted for repairs, and we hope to have it up and running soon.\nIn the meantime, library staff can help you explore digital alternatives, such as scanning your documents to an email address. We appreciate your patience!"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Standard loans",
+      "details": "Borrow books and audiobooks for two weeks.",
+      "limits": "Two renewals.",
+      "restrictions": "Renew only if no holds are pending. Present a library card. Fees over $10 block borrowing.",
+      "url": "https://franklincountylibrary.org/borrowing-policy.html",
+      "date_read": "2027-01-02",
+      "quote": "Standard Materials (Books, Audiobooks & More): All materials, except DVDs and Nintendo Switch games, carry a two-week loan period and may be renewed up to two times, provided no other patron has placed a hold on the item.",
+      "additional_sources": [
+        {
+          "url": "https://franklincountylibrary.org/borrowing-policy.html",
+          "date_read": "2027-01-02",
+          "quote": "Presenting Your Card: Please present your library card at checkout. Account fees exceeding $10.00 will temporarily block borrowing privileges."
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "DVD loans",
+      "details": "Borrow DVDs for seven days.",
+      "limits": "Four DVDs per account and one renewal.",
+      "restrictions": "Ages 18 and up. Renewal depends on holds. Present a library card. Fees over $10 block borrowing.",
+      "url": "https://franklincountylibrary.org/borrowing-policy.html",
+      "date_read": "2027-01-02",
+      "quote": "DVDs: Patrons ages 18 and older may check out up to four DVDs per account for a seven-day loan period and may renew them once, subject to hold status.",
+      "additional_sources": [
+        {
+          "url": "https://franklincountylibrary.org/borrowing-policy.html",
+          "date_read": "2027-01-02",
+          "quote": "Presenting Your Card: Please present your library card at checkout. Account fees exceeding $10.00 will temporarily block borrowing privileges."
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Nintendo Switch games",
+      "details": "Borrow a Nintendo Switch game for seven days.",
+      "limits": "One game per account and one renewal.",
+      "restrictions": "Renewal depends on holds. Present a library card. Fees over $10 block borrowing.",
+      "url": "https://franklincountylibrary.org/borrowing-policy.html",
+      "date_read": "2027-01-02",
+      "quote": "Nintendo Switch Games: Patrons may check out one Nintendo Switch game per account for a seven-day loan period and may renew it once, subject to hold status.",
+      "additional_sources": [
+        {
+          "url": "https://franklincountylibrary.org/borrowing-policy.html",
+          "date_read": "2027-01-02",
+          "quote": "Presenting Your Card: Please present your library card at checkout. Account fees exceeding $10.00 will temporarily block borrowing privileges."
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "details": "Renew eligible items in person, by phone or online.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://franklincountylibrary.org/borrowing-policy.html",
+      "date_read": "2027-01-02",
+      "quote": "How to Renew: Renew eligible items in person, by phone at 931-967-3706, or online through your account at franklincountylibrary.org."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds",
+      "details": "Reserve materials in person, by phone or online.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://franklincountylibrary.org/borrowing-policy.html",
+      "date_read": "2027-01-02",
+      "quote": "Placing Holds & Interlibrary Loans: Reserve materials in person, by phone at 931-967-3706, or online at franklincountylibrary.org. Additional items are also available through Interlibrary Loan."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Request additional materials through interlibrary loan.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://franklincountylibrary.org/borrowing-policy.html",
+      "date_read": "2027-01-02",
+      "quote": "Placing Holds & Interlibrary Loans: Reserve materials in person, by phone at 931-967-3706, or online at franklincountylibrary.org. Additional items are also available through Interlibrary Loan."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free borrowing",
+      "details": "There are no overdue fines.",
+      "limits": "unknown",
+      "restrictions": "Lost items or damage beyond reasonable wear incur replacement charges.",
+      "url": "https://franklincountylibrary.org/borrowing-policy.html",
+      "date_read": "2027-01-02",
+      "quote": "Fine-Free Policy: The Franklin County Library is fine free for overdue materials. Please return items on or before their due date prior to library closing.\nAfter-Hours Dropbox: When the library is closed, return items using the exterior dropbox. Please place DVDs and disc-based media in the designated disc slot, and do not place money in the dropbox.\nLost or Damaged Materials: Items that are lost or damaged beyond reasonable wear must be paid for at their current replacement value, to the satisfaction of the Library Director."
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "After-hours dropbox",
+      "details": "Return items outside when the library is closed.",
+      "limits": "unknown",
+      "restrictions": "Use the disc slot for DVDs and disc media. No money in the box.",
+      "url": "https://franklincountylibrary.org/borrowing-policy.html",
+      "date_read": "2027-01-02",
+      "quote": "After-Hours Dropbox: When the library is closed, return items using the exterior dropbox. Please place DVDs and disc-based media in the designated disc slot, and do not place money in the dropbox."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Borrow e-books and digital audiobooks.",
+      "limits": "unknown",
+      "restrictions": "Library card number and PIN required.",
+      "url": "https://franklincountylibrary.org/digital--downloads.html",
+      "date_read": "2027-01-02",
+      "quote": "Libby\nBorrow e-books, digital audiobooks, and magazines to enjoy on your phone, tablet, or Kindle.\nHow to Access: Download the Libby app from your device's app store, or select the Libby button below.\nGetting Started: Open the app, search for our library system (Tennessee R.E.A.D.S.), and log in using your library card number and PIN.\nKindle Users: You can seamlessly send your borrowed Libby books directly to your Kindle device or Kindle app."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "details": "Borrow digital magazines.",
+      "limits": "unknown",
+      "restrictions": "Library card number and PIN required.",
+      "url": "https://franklincountylibrary.org/digital--downloads.html",
+      "date_read": "2027-01-02",
+      "quote": "Libby\nBorrow e-books, digital audiobooks, and magazines to enjoy on your phone, tablet, or Kindle.\nHow to Access: Download the Libby app from your device's app store, or select the Libby button below.\nGetting Started: Open the app, search for our library system (Tennessee R.E.A.D.S.), and log in using your library card number and PIN."
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "details": "Stream movies, TV and music.",
+      "limits": "unknown",
+      "restrictions": "Free account with email and library card number.",
+      "url": "https://franklincountylibrary.org/digital--downloads.html",
+      "date_read": "2027-01-02",
+      "quote": "Hoopla\nStream digital movies, television shows, music, audiobooks, e-books, and comic books.\nHow to Access: Download the Hoopla app on your mobile device or compatible smart TV, or select the Hoopla button below.\nGetting Started: Create a free account using your email address, select the Franklin County Library, and enter your library card number."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "details": "Access audiobooks, e-books and comics.",
+      "limits": "unknown",
+      "restrictions": "Free account with email and library card number.",
+      "url": "https://franklincountylibrary.org/digital--downloads.html",
+      "date_read": "2027-01-02",
+      "quote": "Hoopla\nStream digital movies, television shows, music, audiobooks, e-books, and comic books.\nHow to Access: Download the Hoopla app on your mobile device or compatible smart TV, or select the Hoopla button below.\nGetting Started: Create a free account using your email address, select the Franklin County Library, and enter your library card number."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Librista",
+      "details": "Search the catalog, manage a library account and renew items on a smartphone or tablet.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://franklincountylibrary.org/digital--downloads.html",
+      "date_read": "2027-01-02",
+      "quote": "​Librista\nManage your library account, search our physical catalog, and renew your checked-out items on the go.\nHow to Access: Download the Librista app on your smartphone or tablet, or select the Librista button below."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Universal Class",
+      "details": "Choose from over 500 instructor-led courses.",
+      "limits": "unknown",
+      "restrictions": "Create an account with a library card number.",
+      "url": "https://franklincountylibrary.org/digital--downloads.html",
+      "date_read": "2027-01-02",
+      "quote": "Universal Class\nChoose from over 500 premium online continuing education courses led by real instructors.\nHow to Access: Select the Universal Class link above to visit our portal and create an account using your library card number.​"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Capstone Interactive",
+      "details": "Explore children’s interactive read-along e-books.",
+      "limits": "unknown",
+      "restrictions": "Call the library for access details.",
+      "url": "https://franklincountylibrary.org/digital--downloads.html",
+      "date_read": "2027-01-02",
+      "quote": "Capstone Interactive\nExplore a vast library of interactive, read-along e-books designed specifically for children.\nHow to Access: Select the Capstone Interactive link above and call the library at 931-967-3706 to receive the current system login ID and password."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Scholastic Teachables",
+      "details": "Find printable worksheets, lesson plans and activities for pre-K through eighth grade.",
+      "limits": "unknown",
+      "restrictions": "Use a card number at home or in the classroom.",
+      "url": "https://franklincountylibrary.org/digital--downloads.html",
+      "date_read": "2027-01-02",
+      "quote": "Scholastic Teachables\nFind thousands of printable worksheets, lesson plans, and activities for pre-K through 8th grade.\nHow to Access: Open the Scholastic Teachables link above and sign in with your library card number for home or classroom use."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Chattanooga Times Free Press",
+      "details": "Read regional news and archives online.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://franklincountylibrary.org/digital--downloads.html",
+      "date_read": "2027-01-02",
+      "quote": "Chattanooga Times Free Press\nRead current regional headlines, news stories, and archives online.\nHow to Access: Select the Chattanooga Times Free Press link above to view digital coverage."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Visitors can use desktop computers in order of arrival.",
+      "limits": "Two hours per day. Computers shut down 15 minutes before closing.",
+      "restrictions": "Children under 12 must be accompanied by a parent or legal guardian.",
+      "url": "https://franklincountylibrary.org/computers--internet.html",
+      "date_read": "2027-01-02",
+      "quote": "Our desktop computers are available to all visitors on a first-come, first-served basis.\nHow to Log In: Select the \"I Agree\" button on the welcome screen to begin.\nTerms of Use: By logging in, you agree to comply with all library computer and internet policies displayed on the screen.\nTime Limits: Computer sessions are limited to a maximum of two hours per day.\nYouth Supervision: A parent or legal guardian must accompany computer users under age 12.\nClosing Time: All public computers automatically shut down 15 minutes prior to library closing.",
+      "additional_sources": [
+        {
+          "url": "https://franklincountylibrary.org/borrowing-policy.html",
+          "date_read": "2027-01-02",
+          "quote": "Computer Access: Public access computers are available on a first-come, first-served basis for up to two hours per session. A parent or legal guardian must accompany computer users under age 12. Limited staff computer assistance is available."
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Use free high-speed Wi-Fi throughout the building during library hours.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://franklincountylibrary.org/computers--internet.html",
+      "date_read": "2027-01-02",
+      "quote": "Wireless Internet Access (Wi-Fi)\nFree high-speed Wi-Fi connectivity is available throughout the building during standard library hours."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Connection assistance",
+      "details": "Ask front desk staff for help connecting or logging into a device.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://franklincountylibrary.org/computers--internet.html",
+      "date_read": "2027-01-02",
+      "quote": "Need Assistance?\nIf you experience any connectivity issues or need help logging into a device, please ask a library staff member at the front desk for assistance."
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Use self-service equipment for printing.",
+      "limits": "$0.10 per side in black and white or $0.25 per side in color. Equipment best suited for 50 or fewer prints or copies.",
+      "restrictions": "Pay at the time of service with cash or check.",
+      "url": "https://franklincountylibrary.org/copying--printing.html",
+      "date_read": "2027-01-02",
+      "quote": "Payment must be made at the time of service. We accept cash or check only.\nCopier & Printer Machine\nOur multi-function machine handles standard printing and photocopying jobs.\nBlack & White: $0.10 per side\nColor: $0.25 per side",
+      "additional_sources": [
+        {
+          "url": "https://franklincountylibrary.org/copying--printing.html",
+          "date_read": "2027-01-02",
+          "quote": "User Responsibility: All copying and printing tasks are entirely self-service. Library staff do not customize or format documents for users.\nJob Volume Limits: Library equipment is intended for smaller jobs and is best suited for print runs of 50 copies or prints or less."
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Photocopying",
+      "details": "Use self-service equipment for photocopying.",
+      "limits": "$0.10 per side in black and white or $0.25 per side in color. Equipment best suited for 50 or fewer prints or copies.",
+      "restrictions": "Pay at the time of service with cash or check.",
+      "url": "https://franklincountylibrary.org/copying--printing.html",
+      "date_read": "2027-01-02",
+      "quote": "Payment must be made at the time of service. We accept cash or check only.\nCopier & Printer Machine\nOur multi-function machine handles standard printing and photocopying jobs.\nBlack & White: $0.10 per side\nColor: $0.25 per side",
+      "additional_sources": [
+        {
+          "url": "https://franklincountylibrary.org/copying--printing.html",
+          "date_read": "2027-01-02",
+          "quote": "User Responsibility: All copying and printing tasks are entirely self-service. Library staff do not customize or format documents for users.\nJob Volume Limits: Library equipment is intended for smaller jobs and is best suited for print runs of 50 copies or prints or less."
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Microfilm reader and printer",
+      "details": "View and print historical records and archived newspapers.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://franklincountylibrary.org/copying--printing.html",
+      "date_read": "2027-01-02",
+      "quote": "Microfilm Reader & Printer\nA specialized microfilm reader and printer system is available for public use to view and print historical records or archived newspapers."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Notary services",
+      "details": "Schedule document notarization by phone.",
+      "limits": "$5 per document payable by cash or check.",
+      "restrictions": "Appointment and government photo ID required. Sign in the notary’s presence.",
+      "url": "https://franklincountylibrary.org/notary-services.html",
+      "date_read": "2027-01-02",
+      "quote": "​The library provides professional notary public services to help you authorize and validate your important documents.\n​General Guidelines & Requirements\nService Fee: $5.00 per document (payable at the time of service; cash or check only)\nBy Appointment Only: To ensure an authorized notary public is available to assist you, please call the library in advance at 931-967-3706 to schedule an appointment.\nIdentification: You must present a valid, government-issued photo ID (such as a state driver's license or passport) at the time of your appointment.\nSigning Policy: Do not sign your documents before meeting with the notary. All documents must be signed in the physical presence of the notary public to be validated."
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Curbside pickup",
+      "details": "Collect reserved books, movies and audiobooks at your vehicle.",
+      "limits": "Ten items total, including at most four DVDs and two audiobooks or Wonderbooks combined.",
+      "restrictions": "Call to schedule a pickup and again when you arrive.",
+      "url": "https://franklincountylibrary.org/curbside.html",
+      "date_read": "2027-01-02",
+      "quote": "Curbside Pickup Service\n​Can't make it inside the building? The library offers a convenient curbside pickup service so you can collect your reserved books, movies, and audiobooks directly from your vehicle.\nBorrowing Limits\nCardholders may borrow up to a total of 10 items at one time via curbside pickup. The following specific media limits apply within that total:\nDVDs: Maximum of four items\nAudiobooks & Wonderbooks: Maximum of two items",
+      "additional_sources": [
+        {
+          "url": "https://franklincountylibrary.org/curbside.html",
+          "date_read": "2027-01-02",
+          "quote": "Step 2: Schedule a Pickup Time\nOnce your items are ready, call the library at 931-967-3706 to schedule a convenient arrival window.\nStep 3: Arrive and Collect\nWhen you pull into the library parking lot (105 S. Porter Street, Winchester, TN), call us at 931-967-3706. Please tell the staff member where you are parked and the color of your vehicle. A team member will promptly bring your items out to you."
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Tennessee R.E.A.D.S. Kids",
+      "details": "Borrow children’s digital books and audiobooks through the regional collection.",
+      "limits": "unknown",
+      "restrictions": "Library card number required.",
+      "url": "https://franklincountylibrary.org/childrens-digital--downloads.html",
+      "date_read": "2027-01-02",
+      "quote": "Tennessee R.E.A.D.S. Kids\nAccess thousands of digital children's e-books and audiobooks through the regional download system.\nHow to Access: Log in using your library card number. You can also browse these titles directly through the kids' section of the Libby app."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "World Book Early Learning",
+      "details": "Practice early reading and logic with narrated stories, games and videos.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://franklincountylibrary.org/childrens-digital--downloads.html",
+      "date_read": "2027-01-02",
+      "quote": "World Book: Early Learning\nDeveloped for preschoolers and early elementary students, this platform uses narrated stories, interactive games, and guided videos to build foundational reading and logic skills.\nHow to Access: Select the link above to launch World Book Early Learning.​"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://franklincountylibrary.org/index.html",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-01.txt.gz"
+    },
+    {
+      "url": "https://franklincountylibrary.org/borrowing-policy.html",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-02.txt.gz"
+    },
+    {
+      "url": "https://franklincountylibrary.org/digital--downloads.html",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-03.txt.gz"
+    },
+    {
+      "url": "https://franklincountylibrary.org/computers--internet.html",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-04.txt.gz"
+    },
+    {
+      "url": "https://franklincountylibrary.org/copying--printing.html",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-05.txt.gz"
+    },
+    {
+      "url": "https://franklincountylibrary.org/notary-services.html",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-06.txt.gz"
+    },
+    {
+      "url": "https://franklincountylibrary.org/curbside.html",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-07.txt.gz"
+    },
+    {
+      "url": "https://franklincountylibrary.org/childrens-digital--downloads.html",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-08.txt.gz"
+    }
+  ]
+}

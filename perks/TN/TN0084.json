@@ -1,0 +1,258 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Book and DVD loans",
+      "details": "Check out books and DVDs.",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "url": "https://www.humboldtpublic.org/services.html",
+      "date_read": "2027-01-02",
+      "quote": "A library card is required for...\n...checking out books, DVDs, ebooks and audiobooks."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive",
+      "details": "Download e-books and audiobooks for free.",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "url": "https://www.humboldtpublic.org/",
+      "date_read": "2027-01-02",
+      "quote": "Download eBooks and Audiobooks for free!",
+      "additional_sources": [
+        {
+          "url": "https://www.humboldtpublic.org/services.html",
+          "date_read": "2027-01-02",
+          "quote": "A library card is required for...\n...checking out books, DVDs, ebooks and audiobooks."
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Use desktops and laptops with internet access and Microsoft Office.",
+      "limits": "Twelve public computers.",
+      "restrictions": "Some equipment requires a library card.",
+      "url": "https://www.humboldtpublic.org/technology.html",
+      "date_read": "2027-01-02",
+      "quote": "The library has 12 public computers including desktop workstations and laptops equipped with internet access and Microsoft Office products. We also have Chromebooks available to use while in the library. Access to these in free but some items require a library card.​"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Chromebooks",
+      "details": "Use Chromebooks inside the library.",
+      "limits": "unknown",
+      "restrictions": "Some equipment requires a library card.",
+      "url": "https://www.humboldtpublic.org/technology.html",
+      "date_read": "2027-01-02",
+      "quote": "The library has 12 public computers including desktop workstations and laptops equipped with internet access and Microsoft Office products. We also have Chromebooks available to use while in the library. Access to these in free but some items require a library card.​"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Printing is available on letter-size paper.",
+      "limits": "50-page limit. Black and white costs $0.25 per page and color costs $1 per page.",
+      "restrictions": "unknown",
+      "url": "https://www.humboldtpublic.org/technology.html",
+      "date_read": "2027-01-02",
+      "quote": "All public computers are capable of printing, and we have a copy machine for public use.\n​\n​Print and copy rates (8.5 x 11)\n$0.25/page for black and white\n$1.00/page for color\n​*50 page limit"
+    },
+    {
+      "type": "document_services",
+      "name": "Copying",
+      "details": "Copying is available on letter-size paper.",
+      "limits": "50-page limit. Black and white costs $0.25 per page and color costs $1 per page.",
+      "restrictions": "unknown",
+      "url": "https://www.humboldtpublic.org/technology.html",
+      "date_read": "2027-01-02",
+      "quote": "All public computers are capable of printing, and we have a copy machine for public use.\n​\n​Print and copy rates (8.5 x 11)\n$0.25/page for black and white\n$1.00/page for color\n​*50 page limit"
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "details": "Fax documents without a library card.",
+      "limits": "$0.50 per single-sided page. Twenty-page maximum.",
+      "restrictions": "unknown",
+      "url": "https://www.humboldtpublic.org/technology.html",
+      "date_read": "2027-01-02",
+      "quote": "​We offer faxing and scan to email/ USB services.",
+      "additional_sources": [
+        {
+          "url": "https://www.humboldtpublic.org/technology.html",
+          "date_read": "2027-01-02",
+          "quote": "Faxing Rates\n$0.50 per single sided page. There is a 20 page limit on faxing."
+        },
+        {
+          "url": "https://www.humboldtpublic.org/services.html",
+          "date_read": "2027-01-02",
+          "quote": "No Library card needed to...\n... use the computers, print, fax, or connect to wifi."
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Scan to email or USB free of charge.",
+      "limits": "Up to 20 single-sided pages.",
+      "restrictions": "unknown",
+      "url": "https://www.humboldtpublic.org/technology.html",
+      "date_read": "2027-01-02",
+      "quote": "​We offer faxing and scan to email/ USB services.",
+      "additional_sources": [
+        {
+          "url": "https://www.humboldtpublic.org/technology.html",
+          "date_read": "2027-01-02",
+          "quote": "Scanning services are 100% free!\nTotal scan can not contain more than 20 single sided pages."
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Use free Wi-Fi inside the library without a card.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.humboldtpublic.org/technology.html",
+      "date_read": "2027-01-02",
+      "quote": "Wi-fi internet access\nFree Wi-fi access in the library for patrons that want to connect with their own devices.",
+      "additional_sources": [
+        {
+          "url": "https://www.humboldtpublic.org/services.html",
+          "date_read": "2027-01-02",
+          "quote": "No Library card needed to...\n... use the computers, print, fax, or connect to wifi."
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Verizon hotspots",
+      "details": "Borrow a hotspot for internet access at home.",
+      "limits": "unknown",
+      "restrictions": "Library card required. Other conditions apply.",
+      "url": "https://www.humboldtpublic.org/technology.html",
+      "date_read": "2027-01-02",
+      "quote": "We also lend Verizon hotspots for at home wi-fi internet access. (Must have library card, conditions apply)"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Tennessee Electronic Library",
+      "details": "Search scholarly journals, federal census records and Tennessee primary sources.",
+      "limits": "unknown",
+      "restrictions": "Internet access required.",
+      "url": "https://www.humboldtpublic.org/tennessee-electronic-library.html",
+      "date_read": "2027-01-02",
+      "quote": "The Tennessee Electronic Library (TEL) is a virtual library that you can access from your home computer, school computer lab, or smartphone – anywhere with an Internet connection. Access to over 400,000 electronic resources including magazines, scholarly journals, podcasts, videos, e-books, test preparation materials, federal census records, Tennessee primary source materials, and more can all be found here."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Tennessee Electronic Library",
+      "details": "Access test preparation materials.",
+      "limits": "unknown",
+      "restrictions": "Internet access required.",
+      "url": "https://www.humboldtpublic.org/tennessee-electronic-library.html",
+      "date_read": "2027-01-02",
+      "quote": "The Tennessee Electronic Library (TEL) is a virtual library that you can access from your home computer, school computer lab, or smartphone – anywhere with an Internet connection. Access to over 400,000 electronic resources including magazines, scholarly journals, podcasts, videos, e-books, test preparation materials, federal census records, Tennessee primary source materials, and more can all be found here."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Tennessee Electronic Library",
+      "details": "Access electronic books.",
+      "limits": "unknown",
+      "restrictions": "Internet access required.",
+      "url": "https://www.humboldtpublic.org/tennessee-electronic-library.html",
+      "date_read": "2027-01-02",
+      "quote": "The Tennessee Electronic Library (TEL) is a virtual library that you can access from your home computer, school computer lab, or smartphone – anywhere with an Internet connection. Access to over 400,000 electronic resources including magazines, scholarly journals, podcasts, videos, e-books, test preparation materials, federal census records, Tennessee primary source materials, and more can all be found here."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Tennessee Electronic Library",
+      "details": "Access magazines.",
+      "limits": "unknown",
+      "restrictions": "Internet access required.",
+      "url": "https://www.humboldtpublic.org/tennessee-electronic-library.html",
+      "date_read": "2027-01-02",
+      "quote": "The Tennessee Electronic Library (TEL) is a virtual library that you can access from your home computer, school computer lab, or smartphone – anywhere with an Internet connection. Access to over 400,000 electronic resources including magazines, scholarly journals, podcasts, videos, e-books, test preparation materials, federal census records, Tennessee primary source materials, and more can all be found here."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Annie Laurie James Genealogy Room",
+      "details": "Use the genealogy and Tennessee collections with staff assistance.",
+      "limits": "unknown",
+      "restrictions": "Genealogy books stay in the room.",
+      "url": "https://www.humboldtpublic.org/genealogy.html",
+      "date_read": "2027-01-02",
+      "quote": "Annie Laurie James Genealogy Room\n(Moved to new space and renovated in April 2026)\nThe Humboldt Chronicle is available on microfilm. We have a state of the art microfilm reader/printer/scanner. This room contains Genealogy research material as well as Tennessee materials. Genealogy books may not be checked out but may be used in this space.\nThe Library's Director is a trained genealogist and the current Gibson County Historian. John, along with the rest of the staff, is here to assist you."
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "The Humboldt Chronicle",
+      "details": "Read the newspaper on microfilm using the library’s reader, printer and scanner.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.humboldtpublic.org/genealogy.html",
+      "date_read": "2027-01-02",
+      "quote": "The Humboldt Chronicle is available on microfilm. We have a state of the art microfilm reader/printer/scanner. This room contains Genealogy research material as well as Tennessee materials. Genealogy books may not be checked out but may be used in this space."
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Virginia C. Nicholson Children’s Library",
+      "details": "Visit the children’s space that opened in January 2026.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.humboldtpublic.org/youth.html",
+      "date_read": "2027-01-02",
+      "quote": "Virginia C. Nicholson Children's Library\n​Opened January 2026​\n​On July 22, 1996, the Humboldt Public Library opened the Virginia C. Nicholson Children's Room for the public. The room is dedicated to the memory of Virginia C. Nicholson, a long time first grade teacher in the Humboldt School System, and carries her name. ​A brand new 1800 square foot space was opened in January 2026."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.humboldtpublic.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-01.txt.gz"
+    },
+    {
+      "url": "https://www.humboldtpublic.org/services.html",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-02.txt.gz"
+    },
+    {
+      "url": "https://www.humboldtpublic.org/technology.html",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-03.txt.gz"
+    },
+    {
+      "url": "https://www.humboldtpublic.org/search-our-catalog.html",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.humboldtpublic.org/tennessee-electronic-library.html",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-05.txt.gz"
+    },
+    {
+      "url": "https://www.humboldtpublic.org/genealogy.html",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-06.txt.gz"
+    },
+    {
+      "url": "https://www.humboldtpublic.org/meeting-space.html",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.humboldtpublic.org/youth.html",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-08.txt.gz"
+    }
+  ]
+}

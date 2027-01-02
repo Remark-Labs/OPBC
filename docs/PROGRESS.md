@@ -6,20 +6,20 @@ The coordinator uses `--write` to refresh this report and the README together.
 
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
-| 1. Final library statuses | 4,251 | 4,998 | Missing files: 4,825. Provisional outages: 117. Incomplete negative findings: 56. |
-| 2. Site coverage | 2,548 | 6,701 | 4,825 missing and 1,876 access or identity reviews open. Outstanding retry days: 133. |
-| 3. Perk evidence | 81,082 archive matches | 4,825 systems and 52 state topics to review | 1,013 perks still cite the generic OverDrive prompt. Meaning checks remain open. |
-| 4. Card fields | 4,424 systems | 4,825 systems | 6,851 quoted answers, 6,851 checked against archived text. 2,071 records have all six answers unknown. |
+| 1. Final library statuses | 4,274 | 4,975 | Missing files: 4,800. Provisional outages: 118. Incomplete negative findings: 57. |
+| 2. Site coverage | 2,569 | 6,680 | 4,800 missing and 1,880 access or identity reviews open. Outstanding retry days: 135. |
+| 3. Perk evidence | 81,447 archive matches | 4,800 systems and 52 state topics to review | 1,013 perks still cite the generic OverDrive prompt. Meaning checks remain open. |
+| 4. Card fields | 4,449 systems | 4,800 systems | 6,889 quoted answers, 6,889 checked against archived text. 2,084 records have all six answers unknown. |
 | 5. State and DC records | 38 | 13 | Files: 38. Topics reviewed: 152/204. Supported benefits: 1374. |
 | 6. Accuracy audits | 0 precision, 0 recall | 100 precision, 30 recall | Awaiting a complete sampling frame and independent reviews. |
 | 7. README | 2 fields | 2 fields | Counts and as-of date computed. Both measured figures pending. |
 
 ## Source identity audit
 
-Checked 4,424 records. 2,783 have identity evidence for all content sources,
-395 document an access or discovery attempt without content, and
+Checked 4,449 records. 2,806 have identity evidence for all content sources,
+397 document an access or discovery attempt without content, and
 1,246 still need source verification. These flagged records contain 24,731 perks.
-Across library and host pairs, 3,677 have matching evidence and 1,502 remain unresolved.
+Across library and host pairs, 3,702 have matching evidence and 1,502 remain unresolved.
 
 Confirmed wrong-library records: 0. Incorrect location proofs withdrawn: 18 systems.
 Systems with out-of-scope citations corrected: 207. Perks removed for identity errors: 138.
@@ -39,10 +39,10 @@ Records with unresolved sources are excluded from local reads. Their archived cl
 | 3 | 1,536 | 783 | 472 | 753 | 170 |
 | 4 | 1,549 | 469 | 224 | 1,080 | 182 |
 | 5 | 1,537 | 815 | 494 | 722 | 194 |
-| 6 | 1,543 | 908 | 499 | 635 | 324 |
-| **All** | 9,249 | 4,424 | 2,501 | 4,825 | 1,246 |
+| 6 | 1,543 | 933 | 520 | 610 | 324 |
+| **All** | 9,249 | 4,449 | 2,522 | 4,800 | 1,246 |
 
-`blocked_by_robots` 299 · `done` 3,884 · `no_website` 58 · `nothing_found` 134 · `site_unreachable` 49
+`blocked_by_robots` 301 · `done` 3,905 · `no_website` 58 · `nothing_found` 135 · `site_unreachable` 50
 
 ## Evidence checks
 
@@ -62,7 +62,7 @@ Partner evidence supports benefits for 600 systems without a substantive local r
 Of these, 20 have no identifiable local website,
 0 remained unreachable after retries and
 580 still need local review. These systems stay outside the read count.
-Of the 117 provisional outages, 68 have partner evidence.
+Of the 118 provisional outages, 68 have partner evidence.
 A `nothing_found` record with an open access or identity review remains provisional.
 A missing website, blocked visit or outage
 requires individual site review. Outages also remain provisional for condition 1 until
@@ -1072,3 +1072,7 @@ two later, distinct UTC retry days are documented.
 - SD0154 — `nothing_found` — substantive read pending ([review](../data/reviews/SD0154.json))
 - TN0002 — `nothing_found` — substantive read pending ([review](../data/reviews/TN0002.json))
 - TN0018 — `nothing_found` — substantive read pending ([review](../data/reviews/TN0018.json))
+- TN0063 — `blocked_by_robots`
+- TN0064 — `nothing_found` — substantive read pending ([review](../data/reviews/TN0064.json))
+- TN0072 — `site_unreachable` — 0/2 retry days, next eligible 2027-01-03 UTC ([review](../data/reviews/TN0072.json))
+- TN0085 — `blocked_by_robots`
