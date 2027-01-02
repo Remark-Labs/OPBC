@@ -165,11 +165,18 @@
       "type": "ebooks_and_audiobooks",
       "name": "OverDrive partner borrowing",
       "limits": "unknown",
-      "restrictions": "unknown",
-      "quote": "You can use your Finger Lakes Library System card to borrow titles from these partner libraries: Four County Library System OWWL Library System Southern Tier Library System",
-      "url": "https://flls.overdrive.com/",
-      "date_read": "2027-01-01",
-      "details": "Use a Finger Lakes card with Four County, OWWL and Southern Tier digital collections."
+      "restrictions": "Finger Lakes Library System card.",
+      "quote": "You can use your Finger Lakes Library System card to borrow titles from these partner libraries:\nFour County Library System\nOWWL Library System\nSouthern Tier Library System",
+      "url": "https://flls.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "details": "Use a Finger Lakes card with Four County, OWWL and Southern Tier digital collections.",
+      "additional_sources": [
+        {
+          "url": "https://flls.overdrive.com/support/card",
+          "date_read": "2027-01-02",
+          "quote": "Cortland Free Library"
+        }
+      ]
     },
     {
       "type": "borrowing_holds_and_fines",
@@ -467,11 +474,6 @@
       "snapshot": "2027-01-01-03.txt.gz"
     },
     {
-      "url": "https://flls.overdrive.com/",
-      "date_read": "2027-01-01",
-      "snapshot": "2027-01-01-04.txt.gz"
-    },
-    {
       "url": "https://cortlandfreelibrary.org/about-borrowing/",
       "date_read": "2027-01-01",
       "snapshot": "2027-01-01-05.txt.gz"
@@ -490,6 +492,11 @@
       "url": "https://www.flls.org/flls-out-of-system-interlibrary-loan/",
       "date_read": "2027-01-01",
       "snapshot": "2027-01-01-08.txt.gz"
+    },
+    {
+      "url": "https://flls.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-finger-partners-2027-01-02.txt.gz"
     }
   ]
 }

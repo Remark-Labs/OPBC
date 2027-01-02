@@ -1,11 +1,30 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://wlhs-ny.com/",
-    "https://wlhs-ny.com/library-policies/",
-    "https://www.flls.org/flls-out-of-system-interlibrary-loan/",
-    "https://www.flls.org/onecard/",
-    "https://www.flls.org/public/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://wlhs-ny.com/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-waterloo-2027-01-01.txt.gz",
+      "name": "Waterloo Library & Historical Society",
+      "location": "Waterloo, ny",
+      "sources": [
+        "https://wlhs-ny.com/",
+        "https://wlhs-ny.com/library-policies/"
+      ]
+    },
+    {
+      "role": "parent",
+      "url": "https://www.flls.org/public/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-finger-lakes-2027-01-01.txt.gz",
+      "linked_to": "https://wlhs-ny.com/",
+      "sources": [
+        "https://www.flls.org/flls-out-of-system-interlibrary-loan/",
+        "https://www.flls.org/onecard/",
+        "https://www.flls.org/public/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
