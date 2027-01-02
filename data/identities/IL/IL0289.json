@@ -1,9 +1,19 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.lexington.lib.il.us/",
-    "https://www.lexington.lib.il.us/about-us",
-    "https://www.lexington.lib.il.us/services-9"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.lexington.lib.il.us/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Lexington Public Library District",
+      "location": "Lexington, IL",
+      "sources": [
+        "https://www.lexington.lib.il.us/",
+        "https://www.lexington.lib.il.us/services-9",
+        "https://www.lexington.lib.il.us/about-us"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

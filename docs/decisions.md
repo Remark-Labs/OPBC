@@ -5028,6 +5028,13 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, source review IL0275–IL0307
+
+- Verified Lansing, Lemont and Lexington. The [Lovington homepage](https://www.lovingtonpld.us/) confirms the district and street address. Ignored place names in book titles on the About page.
+- IL0275 and IL0294. The [La Harpe contact page](https://www.laharpelibrary.com/contact-us--hours.html) spaces the name differently and includes a mailing box. [Loda Township Library](https://lodatownshiplibrary.com/) uses a short name. Both give the survey street and ZIP.
+- IL0279 adds North to the survey street. IL0288 adds St to “1126 NORTH MAIN”. IL0305 prints “McLeansboro, Il.” on its homepage and “MC Leansboro, Il.” on the contact page. Left all three unresolved without changing source text. IL0304 lacks a ZIP beside the street.
+- IL0284, IL0287, IL0295, IL0299, IL0301 and IL0306 retain existing partner and access reviews. IL0276, IL0277, IL0278, IL0283, IL0290, IL0293, IL0300, IL0302 and IL0307 lack a complete local match within eight pages.
+
 ## Worker 2, 2027-01-02, source review IL0237–IL0274 and two address rechecks
 
 - CA0196 and FL8002. Rechecked the survey against the [Rancho Mirage FAQ](https://www.ranchomiragelibrary.org/explore/faqs.php) and [Apalachicola homepage](https://www.apalachicolalibrary.com/). Kept “71-100 HWY111” and “80 12th Street (on Hwy 98)” verbatim. The registry retains the full survey streets and ZIP codes. Neither site changes street type, number or direction.
