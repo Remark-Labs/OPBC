@@ -1,9 +1,19 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://placerlaw.org/",
-    "https://placerlaw.org/about/",
-    "https://placerlaw.org/policies/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://placerlaw.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Placer County Sparks Law Library",
+      "location": "Auburn, CA",
+      "sources": [
+        "https://placerlaw.org/",
+        "https://placerlaw.org/policies/",
+        "https://placerlaw.org/about/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

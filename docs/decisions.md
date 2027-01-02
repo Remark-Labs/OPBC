@@ -4881,6 +4881,13 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, source review CA0242–FL0035
+
+- Verified five systems. Matched Placer County Sparks Law Library and Flagler Beach Library against the original survey street and ZIP. CA0251 returned a connection reset, then supplied the library name and San Luis Obispo address on retry.
+- FL0025. Withdrew a partial identity proof from the initial audit. The [museum pass page](https://mdpls.org/museum-pass) gives Miami, FL 33130 for the Museum of Miami at 101 West Flagler St. That address cannot establish the library location. Restored all eight URLs to unresolved without changing the perks.
+- CA0247. The San Bernardino street address appears on a court self-help listing. CA0250, CA0255, CA0260, CA0273, FL0004, FL0024, FL0030 and FL0035 lack the required name and location together in the available text. FL0005 uses Orange County Library System without the survey street and ZIP together on the reviewed page.
+- FL0001, FL0003, FL0007, FL0011, FL0012, FL0019, FL0020, FL0021 and FL0032 have partner evidence only. Kept the outstanding local access reviews and existing restrictions. No independent local proof was available to link the member pages.
+
 ## Worker 2, 2027-01-02, source review CA0145–CA0241
 
 - Verified 10 systems. CA0147, CA0206, CA0212 and CA0230 use alternate names backed by the original survey street and ZIP. CA0159 lists its current contact at 915 8th Street in Marysville. The survey gives 303 Second Street in the same city. The full system name matches.
