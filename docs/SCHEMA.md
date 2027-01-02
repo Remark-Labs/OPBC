@@ -189,13 +189,25 @@ line in the dated snapshot, plus the evidence below.
   row’s library name and town in `name` and `location`. The office street,
   town, ZIP, county and phone must all match the survey. County names
   may differ in spacing or capitalization, as in De Witt and Dewitt.
-  A registered
-  alternate name also needs an independent local or parent listing under
-  the survey name. The directory cannot substantiate a perk or card rule.
+  A registered alternate name normally needs an independent local or
+  parent listing under the survey name. See the Matteson exception below.
+  The directory cannot substantiate a perk or card rule.
   Require a separate named provider entry from `vendor_urls` and preserve
   any local access review. See [Goose Creek](../data/identities/IL/IL0136.json).
   On Illinois SHARE, the forms “Du Quoin” and “Twp” require the full
   survey office address and phone in the same member row.
+- `member_office` links a partner’s shortened participant name to an
+  independent `office_row` using `linked_to`. Register the exact label by
+  survey ID, the heading, and the allowed URLs in `data/partners.json`.
+  Preserve the participant name, street, city, state, ZIP and phone in
+  one consecutive block. The phone must match all ten survey digits.
+  The office directory must give the full survey street, town and county.
+  On the Museum Adventure Pass list only, IL0146 prints Dundee for East
+  Dundee and IL0329 omits South from 801 School Avenue. Matteson Public
+  Library is the same shortened name in both listings for IL0329. These
+  two reviewed variations apply only to those entries. See
+  [Matteson](../data/identities/IL/IL0329.json). Membership establishes
+  identity. Cite the benefit separately from the program’s own terms.
 - `collection` links an operator’s benefit statement to a particular
   participant list. Register the operator’s exact statement, service
   name, types and allowed `membership_urls`. Match the state record.

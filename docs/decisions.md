@@ -86,6 +86,12 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Illinois partner evidence and format limits
+
+- Reviewed 41 library records and the Illinois state record for eMediaLibrary, Arlington Heights, Rolling Prairie, Media On Demand, Online Media of Northern Illinois Libraries and North Suburban Digital Consortium. Checked saved support pages and the six collection homepages. The sign-in prompt, member menu and format headings did not establish each member’s access. Removed 40 local digital book claims and 41 local magazine claims, plus five state claims in each category. Re-cited zero. No confirmed wrong-library assignments. Retained 56 independently supported local benefits and the Algonquin-only digital book example.
+- Cleared 40 open source reviews. Assumption had already satisfied the identity check. Nine shortened or variant partner listings matched the FY2024 system office and an independent Illinois directory row. Kept the matching phone and address together. The Matteson district and the pass list share the phone and ZIP for 801 South School Avenue. The Illinois directory gives the missing South. For Fox River Valley, the separate listing gives East Dundee at the same 555 Barrington Avenue address and phone. Six Mile’s SHARE row at 2001 Delmar Avenue matches its system office. The Johnson Road location does not.
+- Kept original local access findings and retry histories. Bedford Park’s title-only visit remains in [its review](../data/reviews/IL0037.json). Ladd lost both claims and returns to the [documented discovery finding](../data/reviews/IL0271.json). The correction logs preserve each retired vendor URL. No library card answer changed. No requests to excluded local sites.
+
 ## 2027-01-02 · Alliance Digital Media Library
 
 Checked all 16 Illinois records citing the Alliance OverDrive card
