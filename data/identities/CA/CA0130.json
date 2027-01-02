@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.santamonica.gov/categories/programs/library",
-    "https://www.santamonica.gov/process-explainers/how-to-get-a-library-card",
-    "https://www.santamonica.gov/topic-explainers/library-services",
-    "https://www.santamonica.gov/topic-explainers/library-youth-services",
-    "https://www.santamonica.gov/topic-explainers/online-library-resources"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.santamonica.gov/categories/programs/library",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Santa Monica Public Library",
+      "location": "Santa Monica, CA",
+      "sources": [
+        "https://www.santamonica.gov/categories/programs/library",
+        "https://www.santamonica.gov/process-explainers/how-to-get-a-library-card",
+        "https://www.santamonica.gov/topic-explainers/online-library-resources",
+        "https://www.santamonica.gov/topic-explainers/library-services",
+        "https://www.santamonica.gov/topic-explainers/library-youth-services"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.bbcomerlibrary.net/",
-    "https://www.bbcomerlibrary.net/ancestry-library-edition/",
-    "https://www.bbcomerlibrary.net/book-a-librarian-2/",
-    "https://www.bbcomerlibrary.net/databases/",
-    "https://www.bbcomerlibrary.net/ebooks-audiobooks/",
-    "https://www.bbcomerlibrary.net/magzter/",
-    "https://www.bbcomerlibrary.net/memory-lab/",
-    "https://www.bbcomerlibrary.net/services/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.bbcomerlibrary.net/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "B. B. Comer Memorial Library",
+      "location": "Sylacauga, AL",
+      "sources": [
+        "https://www.bbcomerlibrary.net/",
+        "https://www.bbcomerlibrary.net/services/",
+        "https://www.bbcomerlibrary.net/ebooks-audiobooks/",
+        "https://www.bbcomerlibrary.net/databases/",
+        "https://www.bbcomerlibrary.net/memory-lab/",
+        "https://www.bbcomerlibrary.net/book-a-librarian-2/",
+        "https://www.bbcomerlibrary.net/magzter/",
+        "https://www.bbcomerlibrary.net/ancestry-library-edition/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

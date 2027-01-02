@@ -1,13 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.plumascounty.us/2842/Our-Collection",
-    "https://www.plumascounty.us/2848/Learning-Resources---No-Library-Card-Req",
-    "https://www.plumascounty.us/3001/Online-Learning-Resources",
-    "https://www.plumascounty.us/3323/Plumas-County-Library-Bookmobile",
-    "https://www.plumascounty.us/546/Library",
-    "https://www.plumascounty.us/551/Get-a-Library-Card",
-    "https://www.plumascounty.us/556/Library-Kids-Page"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.plumascounty.us/546/Library",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Plumas County Library",
+      "location": "Quincy, CA",
+      "sources": [
+        "https://www.plumascounty.us/546/Library",
+        "https://www.plumascounty.us/551/Get-a-Library-Card",
+        "https://www.plumascounty.us/2842/Our-Collection",
+        "https://www.plumascounty.us/3001/Online-Learning-Resources",
+        "https://www.plumascounty.us/2848/Learning-Resources---No-Library-Card-Req",
+        "https://www.plumascounty.us/3323/Plumas-County-Library-Bookmobile",
+        "https://www.plumascounty.us/556/Library-Kids-Page"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
