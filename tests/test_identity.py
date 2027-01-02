@@ -201,3 +201,14 @@ class IdentityTests(unittest.TestCase):
         self.proof["role"] = "vendor"
         with self.assertRaisesRegex(ValueError, "approved state directory"):
             self.linked()
+
+    def test_corrections_separate_location_and_library_errors(self):
+        from scripts.validate import check_corrections
+        change = dict(id=self.lib["id"], kind="location_evidence", source=self.url,
+                      reason="Place name appears in a title.", removed=0, recited=0)
+        result = check_corrections([change], {self.lib["id"]})
+        self.assertEqual(result, {(self.lib["id"], self.url)})
+        for rows in ([change, change], [dict(change, removed=-1)], [dict(change, recited=True)],
+                     [dict(change, kind="guess")], [dict(change, id="ZZ0000")]):
+            with self.assertRaises(ValueError):
+                check_corrections(rows, {self.lib["id"]})

@@ -52,9 +52,16 @@ a familiar domain, an area code or a matching library name alone cannot do this.
   those records at the audit boundary. It permits only unchanged legacy
   content while identity proofs are collected. Never add an exception.
   Complete the proofs before amending content. An unresolved system
-  cannot count as a verified read. For each confirmed wrong assignment,
-  add its `id`, reason, evidence and counts `removed` and `recited`
-  to [the correction log](../data/identity-corrections.json).
+  cannot count as a verified read. For each correction use the
+  [correction log](../data/identity-corrections.json). Record the library
+  `id`, original `source` URL, `reason`, counts `removed` and `recited`, and
+  `kind`. Use `wrong_library` for a different system, `location_evidence`
+  when the address or place name describes another subject, and
+  `source_scope` for unsupported use of a partner’s terms. A withdrawn
+  location page cannot serve as that library’s identity proof. Its actual
+  services may still be cited once the host is verified independently.
+  Inspect the address in context. A museum, event venue or book title
+  can share the library’s city, state and ZIP.
 
 ### Name differences and shared programs
 
