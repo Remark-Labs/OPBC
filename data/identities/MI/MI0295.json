@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://rosevillelibrary.org/",
-    "https://rosevillelibrary.org/research/",
-    "https://rosevillelibrary.org/services/",
-    "https://rosevillelibrary.org/services/borrowing-items/",
-    "https://rosevillelibrary.org/services/computers/",
-    "https://rosevillelibrary.org/services/copy-fax/",
-    "https://rosevillelibrary.org/services/digital-resources/",
-    "https://rosevillelibrary.org/virtuallibrarycard/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://rosevillelibrary.org/services/borrowing-items/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Roseville Public Library",
+      "location": "Roseville, Michigan",
+      "sources": [
+        "https://rosevillelibrary.org/",
+        "https://rosevillelibrary.org/research/",
+        "https://rosevillelibrary.org/services/",
+        "https://rosevillelibrary.org/services/borrowing-items/",
+        "https://rosevillelibrary.org/services/computers/",
+        "https://rosevillelibrary.org/services/copy-fax/",
+        "https://rosevillelibrary.org/services/digital-resources/",
+        "https://rosevillelibrary.org/virtuallibrarycard/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
