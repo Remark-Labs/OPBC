@@ -12,10 +12,28 @@
         "https://www.richardson-memorial-library.org/about-us",
         "https://www.richardson-memorial-library.org/contact"
       ]
+    },
+    {
+      "url": "https://nh.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-nh-member-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://nh.overdrive.com/support/card"
+      ],
+      "linked_to": "https://www.richardson-memorial-library.org/about-us"
+    },
+    {
+      "url": "https://nhsl.libguides.com/nhdbpatron/account",
+      "date_read": "2027-01-02",
+      "snapshot": "nhdb-reader-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://nhsl.libguides.com/nhdbpatron/account"
+      ],
+      "linked_to": "https://nh.overdrive.com/support/card"
     }
   ],
-  "unresolved": [
-    "https://nh.overdrive.com/support/card"
-  ],
+  "unresolved": [],
   "attempted": null
 }

@@ -235,6 +235,14 @@ line in the dated snapshot, plus the evidence below.
   [Lake City](../data/identities/MN/MN0081.json) names its town and
   southeastern Minnesota in adjoining sentences. Its proof also requires
   the independent office row and SELCO membership.
+- For New Hampshire Downloadable Books, combine the state reader guide
+  with the exact entry in the provider list. Patten Library requires the
+  independently matched [North Haverhill office](../data/identities/NH/NH0221.json).
+  Only the exact municipality can be omitted from that system’s name and
+  no other New Hampshire system may have Patten in its name. Chichester’s
+  municipal “Town Library” label requires the full survey address and
+  the office phone immediately following the ZIP.
+
 - Minnesota `member_labels` in the partner registry bind a reviewed provider
   spelling to a single survey ID and verified local page. Preserve the
   entire entry, including any county or combined label. Check each county

@@ -43,6 +43,13 @@ and the validator checks their IDs and digest. Where an office row is used,
 match the [Minnesota directory](https://publiclibraries.com/state/minnesota/)
 against the survey office and confirm membership separately.
 
+The [New Hampshire phone extract](../data/new-hampshire-phones.json)
+contains the administrative survey’s `PHONE` for all 222 systems. Rebuild
+it with the same pinned archive. Use the [New Hampshire directory](https://publiclibraries.com/state/new-hampshire/)
+to verify the office and the [state provider list](https://nh.overdrive.com/support/card)
+to confirm membership. The [state reader guide](https://nhsl.libguides.com/nhdbpatron/account)
+documents formats, card requirements and loan limits. Read January 2, 2027.
+
 The [Montana extract](../data/montana-survey.json) keeps the same file’s
 state-assigned `LIBID` and `PHONE` for all 84 Montana systems. The builder
 regenerates it and validation checks its digest and IDs. Use the state ID

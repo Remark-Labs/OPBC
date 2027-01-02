@@ -235,16 +235,19 @@ def partner_registry(root):
                     "provider must confirm its own reciprocal card policy")
         if "member_labels" in rule:
             required.add("member_labels")
-            require(rule["match"] == "name" and rule["role"] == "vendor" and rule["state"] == "MN"
-                    and url in {"https://selco.overdrive.com/support/card", "https://tds.overdrive.com/support/card",
-                                "https://arrowhead.overdrive.com/support/card", PLUM_CREEK},
-                    "expected a Minnesota collection")
+            collections = {
+                "MN": {"https://selco.overdrive.com/support/card", "https://tds.overdrive.com/support/card",
+                       "https://arrowhead.overdrive.com/support/card", PLUM_CREEK},
+                "NH": {NH_DOWNLOADS},
+            }
+            require(rule["match"] == "name" and rule["role"] == "vendor"
+                    and url in collections.get(rule["state"], set()), "unexpected collection for member labels")
             labels = rule["member_labels"]
             require(isinstance(labels, dict) and labels, "missing reviewed labels")
             for key, entry in labels.items():
                 fields(entry, {"name", "local_url"})
-                require(re.fullmatch("MN[0-9]{4}", key) and entry["local_url"].startswith("https://")
-                        and host(entry["local_url"]) != host(url), "expected independent Minnesota library page")
+                require(re.fullmatch(rule["state"] + "[0-9]{4}", key) and entry["local_url"].startswith("https://")
+                        and host(entry["local_url"]) != host(url), "expected independent library page")
                 text(entry["name"], "provider entry")
             require(len({e["name"].casefold() for e in labels.values()}) == len(labels),
                     "provider entry assigned twice")
@@ -373,6 +376,16 @@ def check_link(proof, lib, lines, rules, anchors, names, aliases):
         reviewed = rule.get("member_labels", {}).get(lib["id"])
         if reviewed:
             label = reviewed["name"]
+            if url == NH_DOWNLOADS:
+                # Patten-North Haverhill Library is the only NH system whose
+                # name contains Patten. Only the exact survey town is omitted.
+                require(lib["id"] == "NH0221" and directory.get("match") == "office_row"
+                        and target == reviewed["local_url"] and label == "Patten Library" and label in lines
+                        and words(lib["name"]) == ["patten", *words(lib["city"]), "library"]
+                        and sum(n for (state, tokens), n in names.items()
+                                if state == "NH" and "patten" in tokens) == 1,
+                        "Patten needs the unique name and independent North Haverhill office")
+                return
             if url == PLUM_CREEK:
                 full, city = words(lib["name"]), words(lib["city"])
                 require(directory.get("match") == "office_row" and target == reviewed["local_url"]
@@ -540,6 +553,13 @@ def check_alias(proof, lib, raw, aliases, office=None):
             and alias["name"] == proof["name"], "library name differs from roster")
     expected = street(alias["address"])
     actual = street(raw)
+    if lib["id"] == "NH0163":
+        require(office and proof["url"] == "https://www.chichesternh.org/1238/Library"
+                and words(lib["name"]) == words(lib["city"]) + words(proof["name"])
+                and len(office["phone"]) == 10 and re.search(
+                    r"\b" + re.escape(alias["zip"]) + r"\s+Phone: " +
+                    r"-?".join(office["phone"]) + r"(?!\d)", raw),
+                "Chichester needs the survey phone immediately after the address")
     if lib["id"] == "MN0132":
         # The FAQ prints the city as part of the address rather than the title.
         require(office and proof["url"] == "https://meinderslibrary.com/faqs/"
@@ -662,6 +682,7 @@ def check_aspen(proof, lib, raw, office, aliases, record):
                 "academic profile alone cannot establish public benefits")
 
 
+NH_DOWNLOADS = "https://nh.overdrive.com/support/card"
 FINGER_LAKES = "https://www.flls.org/public/"
 SENECA = "https://senecafallslibrary.org/about-us/services/"
 FINGER_OVERDRIVE = "https://flls.overdrive.com/support/card"

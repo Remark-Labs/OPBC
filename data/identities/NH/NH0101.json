@@ -1,7 +1,37 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://nh.overdrive.com/support/card"
+  "proofs": [
+    {
+      "url": "https://publiclibraries.com/state/new-hampshire/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-nh-office-2027-01-02.txt.gz",
+      "role": "directory",
+      "sources": [
+        "https://publiclibraries.com/state/new-hampshire/"
+      ],
+      "name": "Somersworth Public Library",
+      "location": "Somersworth"
+    },
+    {
+      "url": "https://nh.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-nh-member-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://nh.overdrive.com/support/card"
+      ],
+      "linked_to": "https://publiclibraries.com/state/new-hampshire/"
+    },
+    {
+      "url": "https://nhsl.libguides.com/nhdbpatron/account",
+      "date_read": "2027-01-02",
+      "snapshot": "nhdb-reader-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://nhsl.libguides.com/nhdbpatron/account"
+      ],
+      "linked_to": "https://nh.overdrive.com/support/card"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

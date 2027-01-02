@@ -6,26 +6,26 @@ The coordinator uses `--write` to refresh this report and the README together.
 
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
-| 1. Final library statuses | 4,590 | 4,659 | Missing files: 4,475. Provisional outages: 122. Incomplete negative findings: 62. |
-| 2. Site coverage | 2,865 | 6,384 | 4,475 missing and 1,909 access or identity reviews open. Outstanding retry days: 143. |
-| 3. Perk evidence | 85,513 archive matches | 4,475 systems and 52 state topics to review | 401 perks still cite the generic OverDrive prompt. Meaning checks remain open. |
-| 4. Card fields | 4,774 systems | 4,475 systems | 7,271 quoted answers, 7,271 checked against archived text. 2,266 records have all six answers unknown. |
-| 5. State and DC records | 38 | 13 | Files: 38. Topics reviewed: 152/204. Supported benefits: 1368. |
+| 1. Final library statuses | 4,614 | 4,635 | Missing files: 4,450. Provisional outages: 122. Incomplete negative findings: 63. |
+| 2. Site coverage | 2,880 | 6,369 | 4,450 missing and 1,919 access or identity reviews open. Outstanding retry days: 143. |
+| 3. Perk evidence | 85,750 archive matches | 4,450 systems and 52 state topics to review | 365 perks still cite the generic OverDrive prompt. Meaning checks remain open. |
+| 4. Card fields | 4,799 systems | 4,450 systems | 7,307 quoted answers, 7,307 checked against archived text. 2,279 records have all six answers unknown. |
+| 5. State and DC records | 38 | 13 | Files: 38. Topics reviewed: 152/204. Supported benefits: 1369. |
 | 6. Accuracy audits | 0 precision, 0 recall | 100 precision, 30 recall | Awaiting a complete sampling frame and independent reviews. |
 | 7. README | 2 fields | 2 fields | Counts and as-of date computed. Both measured figures pending. |
 
 ## Source identity audit
 
-Checked 4,774 records. 3,291 have identity evidence for all content sources,
-462 document an access or discovery attempt without content, and
-1,021 still need source verification. These flagged records contain 23,467 perks.
-Across library and host pairs, 4,422 have matching evidence and 1,201 remain unresolved.
+Checked 4,799 records. 3,324 have identity evidence for all content sources,
+472 document an access or discovery attempt without content, and
+1,003 still need source verification. These flagged records contain 23,400 perks.
+Across library and host pairs, 4,486 have matching evidence and 1,180 remain unresolved.
 
 Confirmed wrong-library records: 0. Incorrect location proofs withdrawn: 18 systems.
-Systems with out-of-scope citations corrected: 439. Perks removed for identity errors: 479.
-Perks re-cited for identity errors: 509. See the [correction log](../data/identity-corrections.json).
+Systems with out-of-scope citations corrected: 457. Perks removed for identity errors: 479.
+Perks re-cited for identity errors: 545. See the [correction log](../data/identity-corrections.json).
 Of the corrected systems, 16 now have only an access finding. They remain outside verified reads.
-Separate [state corrections](../data/state-corrections.json) affected 6 of 51 jurisdictions. State perks removed: 15. Re-cited: 13.
+Separate [state corrections](../data/state-corrections.json) affected 7 of 51 jurisdictions. State perks removed: 15. Re-cited: 14.
 The number of additional errors among unresolved records is unknown. No accuracy sample has been drawn.
 See [the per-library files](../data/identities) for exact URLs and [the rules](SCHEMA.md#source-identity) for proof requirements.
 Records with unresolved sources are excluded from local reads. Their archived claims remain under review.
@@ -36,19 +36,19 @@ Records with unresolved sources are excluded from local reads. Their archived cl
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 1 | 1,548 | 550 | 380 | 998 | 65 |
 | 2 | 1,536 | 1,024 | 542 | 512 | 238 |
-| 3 | 1,536 | 858 | 524 | 678 | 170 |
+| 3 | 1,536 | 883 | 539 | 653 | 152 |
 | 4 | 1,549 | 469 | 246 | 1,080 | 134 |
 | 5 | 1,537 | 865 | 537 | 672 | 194 |
 | 6 | 1,543 | 1,008 | 583 | 535 | 220 |
-| **All** | 9,249 | 4,774 | 2,812 | 4,475 | 1,021 |
+| **All** | 9,249 | 4,799 | 2,827 | 4,450 | 1,003 |
 
-`blocked_by_robots` 357 · `done` 4,153 · `no_website` 63 · `nothing_found` 147 · `site_unreachable` 54
+`blocked_by_robots` 367 · `done` 4,165 · `no_website` 63 · `nothing_found` 150 · `site_unreachable` 54
 
 ## Evidence checks
 
-The generic OverDrive card prompt remains in 364 local perks
-across 166 systems. It is the primary quote for 285,
-including 131 magazine or newspaper perks. Another
+The generic OverDrive card prompt remains in 328 local perks
+across 148 systems. It is the primary quote for 249,
+including 113 magazine or newspaper perks. Another
 79 cite it only as additional evidence.
 Of 37 state perks citing the same prompt, 26 use it as the primary quote.
 Each perk counts once even if the sentence appears in multiple citations.
@@ -1138,3 +1138,13 @@ two later, distinct UTC retry days are documented.
 - TX0078 — `blocked_by_robots`
 - TX0080 — `blocked_by_robots`
 - TX0083 — `blocked_by_robots`
+- TX0086 — `blocked_by_robots`
+- TX0092 — `blocked_by_robots`
+- TX0096 — `blocked_by_robots`
+- TX0100 — `blocked_by_robots`
+- TX0105 — `blocked_by_robots`
+- TX0108 — `blocked_by_robots`
+- TX0109 — `blocked_by_robots`
+- TX0110 — `blocked_by_robots`
+- TX0115 — `blocked_by_robots`
+- TX0117 — `blocked_by_robots`

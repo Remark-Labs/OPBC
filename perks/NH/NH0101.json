@@ -11,79 +11,89 @@
   "perks": [
     {
       "type": "ebooks_and_audiobooks",
-      "name": "OverDrive",
-      "details": "Borrow e-books and audiobooks and place holds through New Hampshire State Library.",
-      "limits": "unknown",
-      "restrictions": "Participating library card.",
-      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
-      "url": "https://nh.overdrive.com/support/card",
-      "date_read": "2027-01-01",
+      "name": "New Hampshire Downloadable Books",
+      "details": "Borrow e-books and digital audiobooks.",
+      "limits": "Up to three e-books or audiobooks at once and five holds per account. Audiobooks default to 7 days and e-books to 14 days.",
+      "restrictions": "Valid card from a participating New Hampshire public library.",
+      "quote": "New Hampshire Downloadable Books is a collaboration of more than 200 New Hampshire public libraries and the New Hampshire State Library. Patrons of participating public libraries have access to a large collection of digital audiobooks, eBooks, and magazines.",
+      "url": "https://nhsl.libguides.com/nhdbpatron/account",
+      "date_read": "2027-01-02",
       "additional_sources": [
         {
-          "quote": "Support - New Hampshire State Library - OverDrive",
           "url": "https://nh.overdrive.com/support/card",
-          "date_read": "2027-01-01"
+          "date_read": "2027-01-02",
+          "quote": "Somersworth Public Library"
         },
         {
-          "quote": "eBooks",
-          "url": "https://nh.overdrive.com/support/card",
-          "date_read": "2027-01-01"
+          "url": "https://nhsl.libguides.com/nhdbpatron/account",
+          "date_read": "2027-01-02",
+          "quote": "A valid library card from a participating New Hampshire public library is required to use this service."
         },
         {
-          "quote": "Audiobooks",
-          "url": "https://nh.overdrive.com/support/card",
-          "date_read": "2027-01-01"
+          "url": "https://nhsl.libguides.com/nhdbpatron/account",
+          "date_read": "2027-01-02",
+          "quote": "Users may have up to three eBooks or audiobooks checked out at one time. A fourth item cannot be checked out, even if it is already on hold and available for the user."
         },
         {
-          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
-          "url": "https://nh.overdrive.com/support/card",
-          "date_read": "2027-01-01"
+          "url": "https://nhsl.libguides.com/nhdbpatron/account",
+          "date_read": "2027-01-02",
+          "quote": "Audiobooks are checked out for 7 days by default."
         },
         {
-          "quote": "Somersworth Public Library",
-          "url": "https://nh.overdrive.com/support/card",
-          "date_read": "2027-01-01"
+          "url": "https://nhsl.libguides.com/nhdbpatron/account",
+          "date_read": "2027-01-02",
+          "quote": "eBooks are checked out for 14 days by default. Users may change the default eBook lending period to either 7 days or 14 days. See below for more information."
+        },
+        {
+          "url": "https://nhsl.libguides.com/nhdbpatron/account",
+          "date_read": "2027-01-02",
+          "quote": "Users may have up to five holds on their account."
         }
       ]
     },
     {
       "type": "newspapers_and_magazines",
-      "name": "OverDrive",
-      "details": "Access digital magazines through New Hampshire State Library.",
-      "limits": "unknown",
-      "restrictions": "Participating library card.",
-      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
-      "url": "https://nh.overdrive.com/support/card",
-      "date_read": "2027-01-01",
+      "name": "New Hampshire Downloadable Books",
+      "details": "Read digital magazines.",
+      "limits": "No waiting period for magazines.",
+      "restrictions": "Valid card from a participating New Hampshire public library.",
+      "quote": "New Hampshire Downloadable Books is a collaboration of more than 200 New Hampshire public libraries and the New Hampshire State Library. Patrons of participating public libraries have access to a large collection of digital audiobooks, eBooks, and magazines.",
+      "url": "https://nhsl.libguides.com/nhdbpatron/account",
+      "date_read": "2027-01-02",
       "additional_sources": [
         {
-          "quote": "Support - New Hampshire State Library - OverDrive",
           "url": "https://nh.overdrive.com/support/card",
-          "date_read": "2027-01-01"
+          "date_read": "2027-01-02",
+          "quote": "Somersworth Public Library"
         },
         {
-          "quote": "Magazines",
-          "url": "https://nh.overdrive.com/support/card",
-          "date_read": "2027-01-01"
+          "url": "https://nhsl.libguides.com/nhdbpatron/account",
+          "date_read": "2027-01-02",
+          "quote": "A valid library card from a participating New Hampshire public library is required to use this service."
         },
         {
-          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
-          "url": "https://nh.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Somersworth Public Library",
-          "url": "https://nh.overdrive.com/support/card",
-          "date_read": "2027-01-01"
+          "url": "https://nhsl.libguides.com/nhdbpatron/account",
+          "date_read": "2027-01-02",
+          "quote": "Digital magazines are always available and do not require a waiting period."
         }
       ]
     }
   ],
   "pages_read": [
     {
+      "url": "https://publiclibraries.com/state/new-hampshire/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-nh-office-2027-01-02.txt.gz"
+    },
+    {
       "url": "https://nh.overdrive.com/support/card",
-      "date_read": "2027-01-01",
-      "snapshot": "2027-01-01-nh-member-list.txt.gz"
+      "date_read": "2027-01-02",
+      "snapshot": "id-nh-member-2027-01-02.txt.gz"
+    },
+    {
+      "url": "https://nhsl.libguides.com/nhdbpatron/account",
+      "date_read": "2027-01-02",
+      "snapshot": "nhdb-reader-2027-01-02.txt.gz"
     }
   ]
 }
