@@ -86,6 +86,13 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Clinton-Essex-Franklin Library System
+
+- Checked all 12 flagged records and their 145 perks. Resolved 12 source identities, with 0 confirmed wrong-library assignments, 0 removals and 32 re-citations. Preserved every card answer and access review. Crown Point, Schroon Lake and Malone still have partner-only evidence. No requests went to the two excluded local sites.
+- Used five archived and seven newly read member profiles. All 12 match the survey phone and ZIP. Retained the member name, street and locality with the system heading. Restricted each profile to its own member and reviewed shared pages. For Ticonderoga the town’s main office has a different address and phone. Used only the named library page, which gives the library’s survey phone and regional system.
+- Keene Valley’s regional profile lists 1796 Route 73, its linked site gives 1796 NY-73 and the survey gives 1796 Main Street. Accepted the match because the directory has the full roster name, links to the local site and both pages agree on the house number, town, ZIP and survey phone. Kept these street names distinct. The Akwesasne profile uses Hogansburg. Required the local page naming Akwesasne, New York at the same survey street and ZIP.
+- Replaced four generic OverDrive citations at Schroon Lake and Malone with the archived CEFLS statement that explicitly offers ebooks, downloadable audiobooks and digital magazines through Libby. Retained the named provider entries for membership only. For the other 28 re-citations, added the named profile in place of indirect participation evidence or included the saved service heading and context for Comics Plus, NoveList and the lending kits.
+
 ## 2027-01-02 · Southern Tier Library System
 
 - Checked 12 flagged New York systems with 178 original perks. Resolved all 12 source identities. Confirmed wrong assignments 0. Removed two duplicate format entries and re-cited 123 perks, including 121 regional claims. Preserved the original card answers.
