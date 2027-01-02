@@ -6183,6 +6183,32 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NY0330. Schoharie spells out Association where the survey abbreviates it. Verified 103 Knower Avenue and 12157 on the home page. No bulk printing. The linked card application was not opened.
 - NY0331. Used the undated About the Library description of services on the state-listed blog. Excluded old meeting announcements and board minutes. No specific digital provider inferred.
 
+## 2027-01-02 · Worker 1 · Twenty-first collection batch
+
+- NY0333 pending. Shelter Rock returned HTTP 403 for https://www.srpl.org/robots.txt. No body of robots directives available. Stopped before requesting content.
+- NY0334 pending. HTTP 403 at https://www.baldwinpl.org/robots.txt. No readable robots rules. Stopped without reading content.
+- NY0336 pending. HTTP 403 at https://www.bellmorelibrary.org/robots.txt. No readable robots rules. Stopped without reading content.
+- NY0337 pending. HTTP 403 at https://www.bethpagelibrary.info/robots.txt. No readable robots rules. Stopped without reading content.
+- NY0344 pending. HTTP 403 at https://www.franklinsquarepl.org/robots.txt. No readable robots rules. Stopped without reading content.
+- NY0338 omits the seed program closed for the 2026 season. NY0340 has no usable admission statement on the museum page.
+- NY0342 has no linked site in the state directory. The indexed library result matches its name and survey street, city, state and ZIP. Both the Nassau directory and the library disallow reading. No library content requested.
+- NY0346 pending. HTTP 403 on the home page at https://www.gardencitypl.org/ after robots review. Stopped without retrying.
+- NY0352 pending. HTTP 403 at https://www.islandparklibrary.org/robots.txt. No readable robots rules. Stopped without reading content.
+- NY0353 pending. HTTP 403 at https://www.islandtreespubliclibrary.org/robots.txt. No readable robots rules. Stopped without reading content.
+- NY0358 pending. HTTP 403 on the home page at https://www.locustvalleylibrary.org/ after robots review. Stopped without retrying.
+- NY0360 pending. HTTP 403 on the home page at https://www.lynbrooklibrary.org/ after robots review. Stopped without retrying.
+- NY0361 pending. HTTP 403 at https://www.malvernelibrary.org/robots.txt. No readable robots rules. Stopped without reading content.
+- NY0348 uses the full local name and 159 Bayview Avenue on the library site after the directory redirect. NY0353 is Island Trees, listed under Island Trees in the directory and Levittown in the roster. NY0357 is the separate Levittown Public Library on Bluegrass Lane.
+- NY0357 leaves mobile printing cost unknown because the page mixes dollar and cent units. NY0359 lists the Empire Pass in its membership program. No assertion about which parks or charges it covers.
+- NY0364 pending. HTTP 403 at https://www.merricklibrary.org/robots.txt. No readable robots rules. Stopped without reading content.
+- NY0365 pending. HTTP 403 at https://www.mineolalibrary.info/robots.txt. No readable robots rules. Stopped without reading content.
+- NY0368 pending. HTTP 403 at https://www.northbellmorelibrary.org/robots.txt. No readable robots rules. Stopped without reading content.
+- NY0369 pending. HTTP 403 on the home page at https://www.nmerricklibrary.org/ after robots review. Stopped without retrying.
+- NY0370 matches Oceanside Library and Oceanside, NY on its site. Public contact address is 30 Davison Avenue, while the survey listed 26 Atlantic Avenue. The directory links to this domain under Oceanside Free Library. Used the exact local roster name, with no address-based alias.
+- NY0370 states both 18 and older and over 18 for Hoopla. Retained both excerpts and left eligibility at exactly 18 unknown.
+- NY0371 pending. HTTP 403 at https://www.oysterbaylibrary.org/robots.txt. No readable robots rules. Stopped without reading content.
+- NY0372 pending. Identity mismatch on 2027-01-02. https://plainedgelibrary.org/contact/ shows Plainedge Public Library at 1085 Hicksville Road, Seaford, NY 11783. Roster lists 1060 Hicksville Road, North Massapequa, NY 11758. Phone matches, but none of eight pages confirms the roster city. No benefits assigned.
+
 ### Worker 3 · Third identity review, after PR #264
 
 - CO0017. The municipal page names Cañon City Public Library and gives its location as Canon City, CO. Kept each spelling as published.
