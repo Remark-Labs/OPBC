@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://sawyerfreelibrary.org/",
-    "https://sawyerfreelibrary.org/about/using-the-library/",
-    "https://sawyerfreelibrary.org/about/using-the-library/get-a-library-card/",
-    "https://sawyerfreelibrary.org/digital-learning-lab/",
-    "https://sawyerfreelibrary.org/discover/research-resources/",
-    "https://sawyerfreelibrary.org/discover/services-for-you/museum-passes/",
-    "https://sawyerfreelibrary.org/find-it/digital-services/",
-    "https://sawyerfreelibrary.org/find-it/library-of-things/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://sawyerfreelibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Gloucester Lyceum & Sawyer Free Library",
+      "location": "Gloucester, MA",
+      "sources": [
+        "https://sawyerfreelibrary.org/",
+        "https://sawyerfreelibrary.org/about/using-the-library/get-a-library-card/",
+        "https://sawyerfreelibrary.org/find-it/library-of-things/",
+        "https://sawyerfreelibrary.org/find-it/digital-services/",
+        "https://sawyerfreelibrary.org/about/using-the-library/",
+        "https://sawyerfreelibrary.org/discover/research-resources/",
+        "https://sawyerfreelibrary.org/discover/services-for-you/museum-passes/",
+        "https://sawyerfreelibrary.org/digital-learning-lab/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

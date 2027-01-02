@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.fitchburgma.gov/252/Online-Resources",
-    "https://www.fitchburgma.gov/266/Interlibrary-Loans",
-    "https://www.fitchburgma.gov/295/Museum-Passes",
-    "https://www.fitchburgma.gov/298/Get-a-library-card",
-    "https://www.fitchburgma.gov/541/eBooks-Digital-Resources",
-    "https://www.fitchburgma.gov/660/Services",
-    "https://www.fitchburgma.gov/662/About-the-Library",
-    "https://www.fitchburgma.gov/871/Library"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.fitchburgma.gov/871/Library",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Fitchburg Public Library",
+      "location": "Fitchburg, MA",
+      "sources": [
+        "https://www.fitchburgma.gov/871/Library",
+        "https://www.fitchburgma.gov/541/eBooks-Digital-Resources",
+        "https://www.fitchburgma.gov/660/Services",
+        "https://www.fitchburgma.gov/662/About-the-Library",
+        "https://www.fitchburgma.gov/295/Museum-Passes",
+        "https://www.fitchburgma.gov/266/Interlibrary-Loans",
+        "https://www.fitchburgma.gov/298/Get-a-library-card",
+        "https://www.fitchburgma.gov/252/Online-Resources"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
