@@ -1,0 +1,31 @@
+{
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://ashleypubliclibrary.org/services/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Ashley Public Library District",
+      "location": "Ashley, IL",
+      "sources": [
+        "https://ashleypubliclibrary.org/",
+        "https://ashleypubliclibrary.org/how-to-obtain-a-library-card/",
+        "https://ashleypubliclibrary.org/services/"
+      ]
+    },
+    {
+      "role": "parent",
+      "url": "https://share.illinoisheartland.org/connect/member-libraries",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-share.txt.gz",
+      "name": "Ashley Public Library District",
+      "location": "Ashley, IL",
+      "sources": [
+        "https://share.illinoisheartland.org/about",
+        "https://share.illinoisheartland.org/connect/member-libraries"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "attempted": null
+}

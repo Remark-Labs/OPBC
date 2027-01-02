@@ -1,0 +1,29 @@
+{
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://cityofmadisonil.com/residents/madison-public-library/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Madison Public Library",
+      "location": "Madison, IL",
+      "sources": [
+        "https://cityofmadisonil.com/residents/madison-public-library/"
+      ]
+    },
+    {
+      "role": "parent",
+      "url": "https://share.illinoisheartland.org/connect/member-libraries",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-il-share.txt.gz",
+      "name": "Madison Public Library",
+      "location": "Madison, IL",
+      "sources": [
+        "https://share.illinoisheartland.org/about",
+        "https://share.illinoisheartland.org/connect/member-libraries"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "attempted": null
+}

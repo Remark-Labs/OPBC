@@ -173,6 +173,11 @@ def check_review(review, status):
 
 
 def validate(root):
+    if __package__:
+        from .identity import baseline, check_identity, identity_path
+    else:
+        from identity import baseline, check_identity, identity_path
+    legacy = baseline(root)
     taxonomy = load(root / "data/taxonomy.json")
     fields(taxonomy, TYPES)
     for entry in taxonomy.values():
@@ -183,6 +188,7 @@ def validate(root):
             for value in entry[k]:
                 text(value, k)
     libraries = load(root / "data/libraries.json")
+    roster = {lib["id"]: lib for lib in libraries}
     states = {lib["id"]: lib["state"] for lib in libraries}
     require(len(libraries) == len(states) == 9249 and list(states) == sorted(states),
             "expected 9,249 unique, sorted library IDs")
@@ -207,10 +213,20 @@ def validate(root):
             state = states.get(path.stem)
             require(state and path == root / "perks" / state / f"{path.stem}.json"
                     and not path.is_symlink(), "expected perks/<state>/<id>.json from roster")
-            check_record(load(path), root / "pages" / state / path.stem)
+            folder = root / "pages" / state / path.stem
+            record = load(path)
+            check_record(record, folder)
+            lib = roster[path.stem]
+            identity_file = identity_path(root, lib)
+            require(identity_file.is_file() and not identity_file.is_symlink(),
+                    "missing source identity file")
+            check_identity(lib, record, load(identity_file), folder, legacy.get(path.stem))
             count += 1
         except (ValueError, TypeError, OSError, EOFError) as exc:
             errors.append(f"{path.relative_to(root)}: {exc}")
+    for path in (root / "data/identities").rglob("*.json"):
+        require(path.stem in roster and path == identity_path(root, roster[path.stem])
+                and (root / "perks" / states[path.stem] / path.name).is_file(), "orphan identity file")
     for path in sorted((root / "data/reviews").glob("*.json")):
         state = states.get(path.stem)
         require(state and not path.is_symlink(), "invalid review path")

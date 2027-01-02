@@ -1,0 +1,31 @@
+{
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.cityofweiser.net/library",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Weiser Public",
+      "location": "Weiser, ID",
+      "sources": [
+        "https://www.cityofweiser.net/library"
+      ]
+    },
+    {
+      "role": "library",
+      "url": "https://weiserlibrary.org/about-the-library/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-2.txt.gz",
+      "name": "Weiser Public",
+      "location": "Weiser, ID",
+      "sources": [
+        "https://weiserlibrary.org/",
+        "https://weiserlibrary.org/about-the-library/",
+        "https://weiserlibrary.org/library-policies/",
+        "https://weiserlibrary.org/resources/"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "attempted": null
+}

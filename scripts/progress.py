@@ -1,5 +1,6 @@
 """Compute the coordinator's checkpoint report from the current checkout, offline."""
 import argparse
+from urllib.parse import urlsplit
 from collections import Counter
 from datetime import date, datetime, timedelta, timezone
 
@@ -7,6 +8,28 @@ if __package__:
     from .validate import ROOT, STATUSES, check_review, load, validate
 else:
     from validate import ROOT, STATUSES, check_review, load, validate
+
+
+def identity_summary(root):
+    results = Counter()
+    for path in (root / "data/identities").glob("??/*.json"):
+        info = load(path)
+        results["checked"] += 1
+        results["proven_sites"] += len(info["proofs"])
+        results["pending_sites"] += len({urlsplit(u).netloc.lower() for u in info["unresolved"]})
+        if info["unresolved"]:
+            results["flagged"] += 1
+            record = load(root / "perks" / path.parent.name / path.name)
+            results["flagged_perks"] += len(record["perks"])
+        elif info["attempted"]:
+            results["no_page"] += 1
+        else:
+            results["verified"] += 1
+    changes = load(root / "data/identity-corrections.json")
+    results["wrong"] = len({row["id"] for row in changes})
+    for field in ("removed", "recited"):
+        results[field] = sum(row[field] for row in changes)
+    return results
 
 
 def counts(root):
@@ -29,6 +52,12 @@ def counts(root):
         statuses[status] += 1
         review = root / "data/reviews" / path.name
         local_read = status in ("done", "nothing_found") and not review.exists()
+        identity_path = root / "data/identities" / state / path.name
+        if identity_path.exists():
+            identity = load(identity_path)
+            if identity["unresolved"] or (identity["proofs"] and not any(
+                    p["role"] in {"library", "parent"} for p in identity["proofs"])):
+                local_read = False
         if record["pages_read"] and local_read:
             read[shard] += 1
         if not local_read:
@@ -36,7 +65,8 @@ def counts(root):
                 pending.append((key, status))
             else:
                 evidence = load(review)
-                if not check_review(evidence, status):
+                if not check_review(evidence, status) or (
+                        identity_path.exists() and identity["unresolved"]):
                     # A partner can confirm a perk while the local site is down.
                     # Keep the local outage on the same schedule as other failures.
                     if evidence.get("local_status") == "site_unreachable":
@@ -73,6 +103,7 @@ def follow_up(root, key, status):
 
 def render(root, day):
     total, seen, read, statuses, perks, known, archived, unknown, pending = counts(root)
+    audit = identity_summary(root)
     size, records, visited = total.total(), seen.total(), read.total()
     missing = size - records
     reviewed = records - len(pending)
@@ -95,11 +126,13 @@ def render(root, day):
             partner_only[review["local_status"] if resolved else "pending"] += 1
             if not resolved and review.get("local_status") == "site_unreachable":
                 partner_outages += 1
+    access_pending = {k for k, s in pending if s not in ("done", "nothing_found") or
+                      (root / "data/reviews" / (k + ".json")).exists()}
     rows = [
         ("1. Final library statuses", f"{final:,}", f"{size-final:,}",
          f"Missing files: {missing:,}. Provisional outages: {len(outages):,}."),
         ("2. Site coverage", f"{reviewed:,}", f"{size-reviewed:,}",
-         f"{missing:,} missing and {len(pending):,} access reviews open. Outstanding retry days: {attempts_due}."),
+         f"{missing:,} missing and {len(pending):,} access or identity reviews open. Outstanding retry days: {attempts_due}."),
         ("3. Perk evidence", f"{perks+benefits:,} perks checked", f"{missing:,} systems and {204-topics} state topics to review",
          "Final perk count unknown until collection ends. See evidence checks below."),
         ("4. Card fields", f"{records:,} systems", f"{missing:,} systems",
@@ -119,6 +152,16 @@ def render(root, day):
         "| Condition | Done | Remaining | Blocker or detail |",
         "| --- | ---: | ---: | --- |",
         *(" | ".join(("", *row, "")).strip() for row in rows), "",
+        "## Source identity audit", "",
+        f"Checked {audit['checked']:,} records. {audit['verified']:,} have identity evidence for all content sources,",
+        f"{audit['no_page']:,} document an access or discovery attempt without content, and",
+        f"{audit['flagged']:,} still need source verification. These flagged records contain {audit['flagged_perks']:,} perks.",
+        f"Across library and host pairs, {audit['proven_sites']:,} have matching evidence and {audit['pending_sites']:,} remain unresolved.", "",
+        f"Confirmed wrong-library records: {audit['wrong']:,}. Perks removed for identity errors: {audit['removed']:,}.",
+        f"Perks re-cited for identity errors: {audit['recited']:,}. These counts cover confirmed corrections only.",
+        "The number of additional errors among unresolved records is unknown. No accuracy sample has been drawn.",
+        "See [the per-library files](../data/identities) for exact URLs and [the rules](SCHEMA.md#source-identity) for proof requirements.",
+        "Records with unresolved sources are excluded from local reads. Their archived claims remain under review.", "",
         "## Library records by shard", "",
         "| Shard | Assigned | Files | Read | Missing files |",
         "| --- | ---: | ---: | ---: | ---: |",
@@ -140,7 +183,7 @@ def render(root, day):
         "requires individual site review. Outages also remain provisional for condition 1 until",
         "two later, distinct UTC retry days are documented.", "",
         "## Coordinator follow-up", "",
-        *([follow_up(root, key, status) for key, status in pending] or ["No access exceptions recorded yet."]),
+        *([follow_up(root, key, status) for key, status in pending if key in access_pending] or ["No access exceptions recorded yet."]),
         "",
     ]
     summary = f"""**Data as of {day} UTC** · {size:,} systems listed · {records:,} records · {visited:,} libraries read · {perks:,} local perks documented.
@@ -149,8 +192,9 @@ State and DC research covers {topics} of 204 topics with {benefits} documented b
 
 Precision and recall are **not yet measured**. See the [audit plan](docs/ACCURACY.md)
 and [checkpoint counts](docs/PROGRESS.md). Missing records are pending. A record
-counts as read after a substantive local review. Partner-only findings and
-access failures are excluded from that count."""
+counts as read after a substantive local review with source identity evidence.
+{audit['flagged']:,} records still need identity checks. Their {audit['flagged_perks']:,} local perks are included in the inventory above.
+Partner-only findings, unresolved identities and access failures are excluded from reads."""
     return "\n".join(lines), summary
 
 
