@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://mybcpl.org/",
-    "https://mybcpl.org/digital-library",
-    "https://mybcpl.org/get-a-library-card",
-    "https://mybcpl.org/lot",
-    "https://mybcpl.org/notary",
-    "https://mybcpl.org/policies",
-    "https://mybcpl.org/reserve",
-    "https://mybcpl.org/services"
+  "proofs": [
+    {
+      "url": "https://mybcpl.org/get-a-library-card",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-address-2027-01-02.txt.gz",
+      "role": "library",
+      "name": "Bartholomew County Public Library",
+      "location": "Columbus, IN",
+      "sources": [
+        "https://mybcpl.org/",
+        "https://mybcpl.org/digital-library",
+        "https://mybcpl.org/get-a-library-card",
+        "https://mybcpl.org/lot",
+        "https://mybcpl.org/notary",
+        "https://mybcpl.org/policies",
+        "https://mybcpl.org/reserve",
+        "https://mybcpl.org/services"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
