@@ -1,0 +1,297 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Bring proof of current residence to the front desk.",
+      "url": "https://hardincountylibrary.org/services/",
+      "date_read": "2027-01-02",
+      "quote": "You can get a library card at our front desk. All you need is proof of your current residence. When you get your library card, you can check out the following materials:"
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Bendable",
+      "details": "Learn new skills for free online from home or at the library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://hardincountylibrary.org/",
+      "date_read": "2027-01-02",
+      "quote": "Hardin County Public Library is excited to offer Bendable—a free online learning platform that helps people build new skills and advance their careers.\nBendable is free to use at home or here at the library, where our staff are happy to help you get started. Click the link to explore Bendable today!"
+    },
+    {
+      "type": "document_services",
+      "name": "Wireless printing",
+      "details": "Print wirelessly through the linked service.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://hardincountylibrary.org/",
+      "date_read": "2027-01-02",
+      "quote": "For wireless printing, click the link or scan below"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Books and audiobooks",
+      "details": "Borrow books and audiobooks for two weeks.",
+      "limits": "Book materials can be renewed twice.",
+      "restrictions": "No renewals on reserved materials.",
+      "url": "https://hardincountylibrary.org/services/",
+      "date_read": "2027-01-02",
+      "quote": "Books and Audiobooks can be checked out for a two-week period. Book materials within the two-week loan period may be renewed twice.",
+      "additional_sources": [
+        {
+          "url": "https://hardincountylibrary.org/services/",
+          "date_read": "2027-01-02",
+          "quote": "Materials may be renewed by telephone, online, or in person before or on the due date if they are not on reserve. Renew materials online by using your library card number to login to our card catalog."
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "DVD loans",
+      "details": "Borrow DVDs for three days.",
+      "limits": "Three DVDs per household. One renewal.",
+      "restrictions": "No DVDs for the first 60 days on a new card. Under 16 requires parental permission.",
+      "url": "https://hardincountylibrary.org/services/",
+      "date_read": "2027-01-02",
+      "quote": "DVDs and cake pans can be checked out for a three-day period. DVDs may be checked out three at a time, in any combination, per household. No exceptions. These materials may be renewed once. You can find these in the Barlow / Falls Reading Room on the far right corner of the library. We do not allow patrons under the age of 16 to check out DVDs without their parent’s permission.",
+      "additional_sources": [
+        {
+          "url": "https://hardincountylibrary.org/services/",
+          "date_read": "2027-01-02",
+          "quote": "New cards—limit of 5 items, no DVDs for 60 days; after the 60 days, limit is 10 items per card."
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Cake pans",
+      "details": "Borrow cake pans for three days.",
+      "limits": "One renewal.",
+      "restrictions": "unknown",
+      "url": "https://hardincountylibrary.org/services/",
+      "date_read": "2027-01-02",
+      "quote": "DVDs and cake pans can be checked out for a three-day period. DVDs may be checked out three at a time, in any combination, per household. No exceptions. These materials may be renewed once. You can find these in the Barlow / Falls Reading Room on the far right corner of the library. We do not allow patrons under the age of 16 to check out DVDs without their parent’s permission."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Reservations",
+      "details": "Request checked-out materials.",
+      "limits": "Two weeks for bestsellers with a waiting list.",
+      "restrictions": "Bestsellers with a waiting list cannot be renewed.",
+      "url": "https://hardincountylibrary.org/services/",
+      "date_read": "2027-01-02",
+      "quote": "If someone else has checked out materials that you want, you can request a reservation.\nPatrons may fill out a request card for any circulating item that the library owns. For books that are best sellers and have a waiting list, patrons have only two weeks to read this material. Unfortunately, due to waiting lists, we cannot allow this material to be renewed."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "details": "Renew by phone, online or in person.",
+      "limits": "unknown",
+      "restrictions": "Renew by the due date if the material is not reserved.",
+      "url": "https://hardincountylibrary.org/services/",
+      "date_read": "2027-01-02",
+      "quote": "Materials may be renewed by telephone, online, or in person before or on the due date if they are not on reserve. Renew materials online by using your library card number to login to our card catalog."
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Return grace period",
+      "details": "Return items on the first day after the due date without a fine.",
+      "limits": "$0.10 daily per 14-day item or $1 daily per three-day item. Maximum $2.50 per item.",
+      "restrictions": "Later returns forfeit the grace period.",
+      "url": "https://hardincountylibrary.org/services/",
+      "date_read": "2027-01-02",
+      "quote": "Patrons are allowed a day of grace when returning the above materials. This is the very first day after the due date. If items are not returned on the grace day, the grace period is forfeited and fines will be applied for each day late. Fines will be accrued at $0.10 per item per day for 14-day checkout items, and $1.00 per item per day for 3-day checkout items. All items carry a maximum fine of $2.50 per item."
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Interlibrary loan",
+      "details": "Request books unavailable locally for free. Audiobooks may also be requested.",
+      "limits": "unknown",
+      "restrictions": "No new releases or movies.",
+      "url": "https://hardincountylibrary.org/services/",
+      "date_read": "2027-01-02",
+      "quote": "If the library does not have the book you need, we will be happy to request it on inter-library loan from another library. There is no charge for this service.\nPlease note, however, we cannot request new releases as libraries will not send them out on ILL.",
+      "additional_sources": [
+        {
+          "url": "https://hardincountylibrary.org/services/",
+          "date_read": "2027-01-02",
+          "quote": "Can I request an audiobook interlibrary loan?\nYes, we allow audio books to be checked out. We also loan them to other libraries."
+        },
+        {
+          "url": "https://hardincountylibrary.org/services/",
+          "date_read": "2027-01-02",
+          "quote": "Can I request a movie through an interlibrary loan?\nRight now, we do not allows movies to be checked out through ILL."
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Use eleven public computers for email and internet searches.",
+      "limits": "One-hour sessions, renewable twice if no one is waiting. Finish 15 minutes before closing.",
+      "restrictions": "Follow library policies. Children need signed consent and supervision. Under 14 requires a parent or guardian on site.",
+      "url": "https://hardincountylibrary.org/services/",
+      "date_read": "2027-01-02",
+      "quote": "Computers will be used mainly for searching library materials and for patron research. There are eleven Public Access Computers (PAC) for the public to check email or search the web for information.",
+      "additional_sources": [
+        {
+          "url": "https://hardincountylibrary.org/services/",
+          "date_read": "2027-01-02",
+          "quote": "To ensure equal opportunity for computer use, there will be a limit of 3 hours of usage per patron. For the eleven PAC computers, one hour blocks of time are scheduled. If there is no one on the waiting list, these can be renewed twice. For the reference, job center, and study room computers, there will be a three-hour block of time that can be renewed only under special circumstances.\nEvery user must obtain a pin number for each session. For first time use, you must read the Internet policies on the computer screen, type in your pin code, and click “I Agree”. By doing so, you are agreeing to our terms of computer usage.\nChildren under 14 years must have a parent or legal guardian on site during Internet sessions.\nEach child and parent/legal guardian must sign a consent form in the presence of library personnel.\nParents must supervise their child’s Internet session."
+        },
+        {
+          "url": "https://hardincountylibrary.org/services/",
+          "date_read": "2027-01-02",
+          "quote": "All computer work and printing must be finished fifteen minutes before closing."
+        }
+      ]
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study rooms",
+      "details": "Use either of two rooms with computers for classes, study or small meetings.",
+      "limits": "unknown",
+      "restrictions": "Director approval required.",
+      "url": "https://hardincountylibrary.org/services/",
+      "date_read": "2027-01-02",
+      "quote": "There are two study rooms with computers for online classes, studying, or for small meetings, such as tutoring sessions. Access to these study rooms must have the director’s approval prior to use.",
+      "additional_sources": [
+        {
+          "url": "https://hardincountylibrary.org/services/",
+          "date_read": "2027-01-02",
+          "quote": "To ensure equal opportunity for computer use, there will be a limit of 3 hours of usage per patron. For the eleven PAC computers, one hour blocks of time are scheduled. If there is no one on the waiting list, these can be renewed twice. For the reference, job center, and study room computers, there will be a three-hour block of time that can be renewed only under special circumstances."
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Reference computers",
+      "details": "Use two computers for research or job searches only.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://hardincountylibrary.org/services/",
+      "date_read": "2027-01-02",
+      "quote": "Located in the Reference Department are two computers for research and job searching only."
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Children’s computers",
+      "details": "Play games on four computers in the children’s area.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://hardincountylibrary.org/services/",
+      "date_read": "2027-01-02",
+      "quote": "There are four computers with games in the Children’s Area and finally, three public access terminals are designated for computerized card catalog use only. There are two located in the adult area and one in the children’s area."
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive",
+      "details": "Borrow e-books and digital audiobooks free around the clock.",
+      "limits": "unknown",
+      "restrictions": "Library card required.",
+      "url": "https://hardincountylibrary.org/services/",
+      "date_read": "2027-01-02",
+      "quote": "Hardin County Library is proud to offer you best-selling and classic eBooks, digital audiobooks available 24/7 from the library’s digital collection.\nYou can browse the collection, borrow with your library card, and enjoy on your computer, tablet, smartphone, or eReader. Many borrowed eBooks, audiobooks, and more can be enjoyed immediately in your web browser or downloaded to the free OverDrive app for mobile devices. Digital titles can also be enjoyed on tablets and eReader devices such as the iPad®, NOOK®, and Kindle® [U.S. Libraries only]. No matter how you plan to enjoy, titles will automatically expire at the end of the lending period. There are no late fees!\nWith hundreds of popular titles to choose from, this collection is guaranteed to have something for everyone. You can enjoy best-sellers and classic literature, stories for kids and teens, and much more anytime, anywhere.\nThis service, powered by OverDrive, is free with your library card. To get started enjoying eBooks, audiobooks, and more, use your library card number to sign in and start checking out materials right here!"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "World Book Online",
+      "details": "Read articles and explore maps and videos.",
+      "limits": "unknown",
+      "restrictions": "Call the library for login information.",
+      "url": "https://hardincountylibrary.org/research/",
+      "date_read": "2027-01-02",
+      "quote": "World Book Online contains thousands of informational articles with stunning illustrations, videos, interactive maps, research help, and activities. It is available anytime, anywhere—at school and at home. Call Hardin County Public Library at 731-925-4314 for login information."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "PowerSpeak",
+      "details": "Learn a new language for free.",
+      "limits": "unknown",
+      "restrictions": "Call the library for login information.",
+      "url": "https://hardincountylibrary.org/research/",
+      "date_read": "2027-01-02",
+      "quote": "Learn a new language for free with access to PowerSpeak through your local library. Call Hardin County Public Library at 731-925-4314 for login information."
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Smithsonian",
+      "details": "Explore art, history, science and nature collections.",
+      "limits": "unknown",
+      "restrictions": "Call the library for login information.",
+      "url": "https://hardincountylibrary.org/research/",
+      "date_read": "2027-01-02",
+      "quote": "Select Art & Design, History & Culture, or Science & Nature to discover featured collections, stories, video, and more from around the Smithsonian.OR Search over 13.5 million digital resources. Call Hardin County Public Library at 731-925-4314 for login information."
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Career Transitions",
+      "details": "Get support with job searches, résumés and interview preparation.",
+      "limits": "unknown",
+      "restrictions": "Call the library for login information.",
+      "url": "https://hardincountylibrary.org/research/",
+      "date_read": "2027-01-02",
+      "quote": "Get immediate help in finding a job. Career Transitions helps you with your job search, resume and cover letter, and interview preparation. Call Hardin County Public Library at 731-925-4314 for login information."
+    },
+    {
+      "type": "in_person_services",
+      "name": "Tennessee Room",
+      "details": "Research Tennessee history, census records and family histories.",
+      "limits": "unknown",
+      "restrictions": "Sign in and out. Children under 14 must have a responsible adult present. Only pencils and paper or notebooks allowed. Materials may leave the room only for photocopying.",
+      "url": "https://hardincountylibrary.org/research/",
+      "date_read": "2027-01-02",
+      "quote": "Our Tennessee Room has a varied collection of books on Tennessee History and local history such as Brazelton’s History of Hardin County, Hardin County Pictorial History and issues of the Hardin County Historical Quarterly.\nA section of the Tennessee Room is reserved for genealogy materials and includes census records in books and on microfilm, many family histories, early marriage records, DAR books, the James B. MacLaren, Sr. Genealogy Collection, yearbooks, and the Hardin County Cemetery Census in book form and as a computer program. We also have a subscription to Ancestry Library Edition which is the library edition of ancestry.com The use of this database is free and the patron only pays for copies at $.15 per page.",
+      "additional_sources": [
+        {
+          "url": "https://hardincountylibrary.org/research/",
+          "date_read": "2027-01-02",
+          "quote": "Nothing will be taken into the Tennessee Room except pencils (no pens, please) and paper or notebooks. All other belongings can be locked away in lockers across from the Reference Desk.\nEach patron must sign in at the desk before entering and again upon leaving the Tennessee Room.\nChildren under the age of 14 that wish to use the Tennessee Room must be accompanied by a parent, legal guardian, or another responsible adult.\nThe door to the Tennessee Room will be kept closed and locked. Only the library staff will let another patron into the room.\nNo other library books will be taken into the Tennessee Room. Books will be removed from the room only for the purpose of photocopying. The library staff will return these books to the room.\nNo personal belongings will be left in the library at the end of the day.\nEach patron must agree to abide by these rules before entering the Tennessee Room. Violation of the rules will result in temporary or permanent loss of Tennessee Room privileges."
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Accelerated Reader Bookfinder",
+      "details": "Search in English or Spanish for books with reading quizzes.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://hardincountylibrary.org/kids/",
+      "date_read": "2027-01-02",
+      "quote": "Searching for books with a corresponding Renaissance Accelerated Reader 360® quiz is easy with Accelerated Reader Bookfinder®. Students, teachers, parents, and librarians can search in English or Spanish using criteria such as ATOS book level or a Lexile™ measure, interest level, title, author, fiction/nonfiction, subject, award-winners, state lists, CCSS Exemplars, and more."
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://hardincountylibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-01.txt.gz"
+    },
+    {
+      "url": "https://hardincountylibrary.org/services/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-02.txt.gz"
+    },
+    {
+      "url": "https://hardincountylibrary.org/research/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-03.txt.gz"
+    },
+    {
+      "url": "https://hardincountylibrary.org/kids/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-04.txt.gz"
+    },
+    {
+      "url": "https://hardincountylibrary.org/teens/",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    }
+  ]
+}
