@@ -1,9 +1,38 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.watertownsd.gov/185/Get-a-Library-Card",
-    "https://southdakota.overdrive.com/support/card",
-    "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx"
+  "proofs": [
+    {
+      "url": "https://www.watertownsd.gov/Facilities/Facility/Details/Watertown-Regional-Library-1",
+      "date_read": "2027-01-02",
+      "snapshot": "id-local-2027-01-02.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://www.watertownsd.gov/185/Get-a-Library-Card",
+        "https://www.watertownsd.gov/Facilities/Facility/Details/Watertown-Regional-Library-1"
+      ],
+      "name": "Watertown Regional Library",
+      "location": "Watertown, SD"
+    },
+    {
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-consortium-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://southdakota.overdrive.com/support/card"
+      ],
+      "linked_to": "https://www.watertownsd.gov/Facilities/Facility/Details/Watertown-Regional-Library-1"
+    },
+    {
+      "url": "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "id-titles-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx"
+      ],
+      "linked_to": "https://www.watertownsd.gov/Facilities/Facility/Details/Watertown-Regional-Library-1"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

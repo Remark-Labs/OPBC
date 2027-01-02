@@ -1,14 +1,52 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://madisonpubliclibrarysd.com/services/homebound-service/",
-    "https://madisonpubliclibrarysd.com/services/library-card/",
-    "https://madisonpubliclibrarysd.com/services/library-of-things/",
-    "https://madisonpubliclibrarysd.com/services/meeting-room/",
-    "https://madisonpubliclibrarysd.com/services/mobile-hotspots/",
-    "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx",
-    "https://library.sd.gov/sdstateparks/participating.aspx",
-    "https://southdakota.overdrive.com/support/card"
+  "proofs": [
+    {
+      "url": "https://madisonpubliclibrarysd.com/services/library-card/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-local-2027-01-02.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://madisonpubliclibrarysd.com/services/homebound-service/",
+        "https://madisonpubliclibrarysd.com/services/library-card/",
+        "https://madisonpubliclibrarysd.com/services/library-of-things/",
+        "https://madisonpubliclibrarysd.com/services/meeting-room/",
+        "https://madisonpubliclibrarysd.com/services/mobile-hotspots/"
+      ],
+      "name": "Madison Public Library",
+      "location": "Madison, SD"
+    },
+    {
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "id-park-participation-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/sdstateparks/participating.aspx"
+      ],
+      "name": "Madison Public Library",
+      "location": "Madison"
+    },
+    {
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-consortium-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://southdakota.overdrive.com/support/card"
+      ],
+      "linked_to": "https://madisonpubliclibrarysd.com/services/library-card/"
+    },
+    {
+      "url": "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "id-titles-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx"
+      ],
+      "linked_to": "https://madisonpubliclibrarysd.com/services/library-card/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

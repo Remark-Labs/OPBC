@@ -1,19 +1,17 @@
 {
   "proofs": [
     {
-      "role": "library",
-      "url": "https://www.deadwood.com/business/non-profit/deadwood-public-library/",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-1.txt.gz",
-      "name": "Deadwood Public Library",
-      "location": "Deadwood, SD",
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "id-park-participation-2027-01-02.txt.gz",
+      "role": "state_library",
       "sources": [
-        "https://www.deadwood.com/business/non-profit/deadwood-public-library/"
-      ]
+        "https://library.sd.gov/sdstateparks/participating.aspx"
+      ],
+      "name": "Deadwood Public Library",
+      "location": "Deadwood"
     }
   ],
-  "unresolved": [
-    "https://library.sd.gov/sdstateparks/participating.aspx"
-  ],
+  "unresolved": [],
   "attempted": null
 }

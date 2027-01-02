@@ -1,14 +1,35 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.spearfish.gov/220/Digital-Library",
-    "https://www.spearfish.gov/226/Research-Resources",
-    "https://www.spearfish.gov/259/Services",
-    "https://www.spearfish.gov/658/Policies",
-    "https://www.spearfish.gov/836/Library",
-    "https://www.spearfish.gov/841/Resources",
-    "https://www.spearfish.gov/m/faq",
-    "https://library.sd.gov/sdstateparks/participating.aspx"
+  "proofs": [
+    {
+      "url": "https://www.spearfish.gov/213/About-Us",
+      "date_read": "2027-01-02",
+      "snapshot": "id-local-2027-01-02.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://www.spearfish.gov/220/Digital-Library",
+        "https://www.spearfish.gov/226/Research-Resources",
+        "https://www.spearfish.gov/259/Services",
+        "https://www.spearfish.gov/658/Policies",
+        "https://www.spearfish.gov/836/Library",
+        "https://www.spearfish.gov/841/Resources",
+        "https://www.spearfish.gov/m/faq",
+        "https://www.spearfish.gov/213/About-Us"
+      ],
+      "name": "Grace Balloch Memorial Library",
+      "location": "Spearfish, SD"
+    },
+    {
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "id-park-participation-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/sdstateparks/participating.aspx"
+      ],
+      "name": "Grace Balloch Memorial Library",
+      "location": "Spearfish"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
