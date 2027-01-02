@@ -14,6 +14,14 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Identity re-reads and membership evidence through PR #263
+
+- Rechecked 50 flagged records. Cleared 47 with dated evidence, including 40 in South Dakota, three in Alaska, two in Montana and one each in Minnesota and New Hampshire. Compared all 370 perks and all card claims in those 47 records with the prior versions. No changes, no confirmed wrong-library assignment and no perk removals or re-citations. A source identity check does not verify what the benefit quote says.
+- Re-read [South Dakota’s park list](https://library.sd.gov/sdstateparks/participating.aspx), [the vendor member directory](https://southdakota.overdrive.com/support/card) and [the state program](https://library.sd.gov/LIB/ERD/TitlesToGo.aspx) once each and reused those dated pages across verified participants. Required a direct local name, city and state match first. Checked 30 park entries by name and city and 29 vendor entries by full name unique in the state. Ten state program references also required that named vendor entry. No broader site approval follows from one member page.
+- Three South Dakota cases remain open. [De Smet](https://www.cityofdesmet.com/library) confirms the full name, but the state list shortens it. [Cozard’s contact page](https://cozardlibrary.org/contact-us/) gave no geographic proof. No forms used. Sisseton’s robots response requested a delay. Stopped before content. No failure credit. These checks are logged here while the historical records remain frozen.
+- The [Nome](https://www.nomealaska.org/1317/Kegoayah-Kozga-Public-Library) and [Adak](https://www.adak-ak.gov/1528/Library) municipal names differ from AK0052 and AK0141. Verified both street numbers, street names, city, state and ZIP in the original survey. Register only these names and URLs with the matching survey addresses. The [Tuzzy site](https://tuzzy.org/home) spells Utqiaġvik with an accent. Preserve it verbatim in the evidence, allowing the survey’s unaccented equivalent in the comparison.
+- Re-read [Rochester](https://www.rplmn.org/borrow/apply-for-a-library-card/), [Great Falls](https://greatfallslibrary.org/ada-services/), [Philipsburg](https://www.pburglibrary.org/contact) and [Andover](https://www.andovernhlibraries.org/). Each host supports its own system. Use by a different system still requires a separate match. On Nebraska’s shared host, compare library IDs and city parameters against the roster.
+
 ## 2027-01-02 · First source identity audit through PR #249
 
 - Rechecked the [original FY 2024 archive](SOURCES.md) against its recorded SHA-256. The 190 columns of the administrative entity file have postal addresses and a phone field, but no website field. All 9,249 keys match. Preserve the survey roster. Keep the URL, site role and exact name and location evidence in [a file per system](SCHEMA.md#source-identity).
@@ -4937,6 +4945,10 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - Shard 6 · ND0092 · The directory spelling failed DNS. Williston’s consortium-listed site excluded automated reading. No content requested there. A vendor’s general card instructions did not substantiate a benefit.
 - Shard 6 · NE0046 · The services list contains labels without supporting sentences. No benefits recorded.
 - Shard 6 · AZ0036, AZ0048, AZ0110, AZ0161, AZ0163, AZ0164 · Matched the municipal sites and district entries against roster names and locations. Re-read Scottsdale’s uncited homepage for its address. Winslow’s district member page verifies the county sources only. The municipal sources remain unresolved.
+- Shard 6 · AZ0112–AZ0116 · The [Culture Pass list](https://www.bensonaz.gov/202/Culture-Passes) names the libraries and the [Kanopy notice](https://www.bensonaz.gov/270/Kanopy-and-Kanopy-Kids) describes district support for independent city libraries. Benson’s address cannot establish the locations of the five other libraries. Retained their separate evidence pending verification.
+- Shard 6 · AZ0177 · [La Paz County](https://www.lapaz.gov/197/Libraries) lists Centennial in Salome and Bouse in Bouse. Neither branch address confirms the roster name La Paz County Services. Kept the system unresolved.
+- Shard 6 · KY0042 · The apparent Greenup geographic match spans unrelated text. Neither resource list identifies a Greenup, Kentucky library address. Kept the identity unresolved.
+- Shard 6 · KY0054, KY0060 and KY0063 · A Kroger book drop and a local museum do not establish library locations. For Leslie County the library’s own address and an event announcement on its homepage establish identity independently of the foundation’s mailing address.
 
 ### Shard 4 · Alabama identity review AL0047–AL0107 · 2027-01-02
 
@@ -4966,3 +4978,10 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - CT0171. The West Hartford location on the museum pass page describes an attraction. It cannot establish the library address.
 - CT0188–CT0190. The municipal listings use shorter names for Bracken and West Woodstock. May Memorial’s address says East Woodstock without a state on that line. The town’s own Woodstock, CT footer does not establish the roster locality of East Woodstock, CT.
 - DE0005. The Delaware government homepage is an unrelated landing page in the read history. No perk cites it. Retained the history and flagged URL. DE0015’s statewide pages do not identify New Castle, so its separate local proof remains insufficient for those pages.
+
+### Worker 3 · Second identity review after PR #251
+
+- MO0030, MO0035, MO0036 and MO0119. Kept the records unresolved where the library page used a different name, abbreviation or word spacing. No evidence established a wrong assignment.
+- MS0002, MS0025, MS0041 and MS8001. The system pages name local branches in Coffeeville, Tupelo, Richton and Purvis. Used the branch locations for the corresponding system and retained the branch labels in the identity evidence.
+- MS0012. Used the Greenwood library address in the FAQ. The parade notice on the homepage was insufficient evidence for the library location.
+- MS0017. The roster name ends in “FORREST C” while the library uses “Forrest County”. Left unresolved instead of truncating the published name.

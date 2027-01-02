@@ -1,9 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://tuzzy.org/ILL",
-    "https://tuzzy.org/home",
-    "https://tuzzy.org/meeting-rooms"
+  "proofs": [
+    {
+      "url": "https://tuzzy.org/home",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-ak0094.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://tuzzy.org/ILL",
+        "https://tuzzy.org/home",
+        "https://tuzzy.org/location-hours",
+        "https://tuzzy.org/meeting-rooms"
+      ],
+      "name": "Tuzzy Consortium Library",
+      "location": "Utqiaġvik, AK"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

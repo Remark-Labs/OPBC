@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.yalobusha.lib.ms.us/",
-    "https://www.yalobusha.lib.ms.us/about-us/",
-    "https://www.yalobusha.lib.ms.us/about-us/coffeeville-public-library/",
-    "https://www.yalobusha.lib.ms.us/resources/",
-    "https://www.yalobusha.lib.ms.us/using-the-library/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.yalobusha.lib.ms.us/about-us/coffeeville-public-library/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Yalobusha County Library",
+      "location": "Coffeeville, MS",
+      "sources": [
+        "https://www.yalobusha.lib.ms.us/",
+        "https://www.yalobusha.lib.ms.us/using-the-library/",
+        "https://www.yalobusha.lib.ms.us/resources/",
+        "https://www.yalobusha.lib.ms.us/about-us/",
+        "https://www.yalobusha.lib.ms.us/about-us/coffeeville-public-library/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

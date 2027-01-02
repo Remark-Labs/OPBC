@@ -3,8 +3,8 @@
     {
       "role": "library",
       "url": "https://rapidcitylibrary.org/faq-6997",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-1.txt.gz",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd0112-2027-01-02.txt.gz",
       "name": "Rapid City Public Library",
       "location": "Rapid City, SD",
       "sources": [
@@ -16,10 +16,18 @@
         "https://rapidcitylibrary.org/online-resources-10348",
         "https://rapidcitylibrary.org/reserve"
       ]
+    },
+    {
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd-parks-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/sdstateparks/participating.aspx"
+      ],
+      "linked_to": "https://rapidcitylibrary.org/faq-6997"
     }
   ],
-  "unresolved": [
-    "https://library.sd.gov/sdstateparks/participating.aspx"
-  ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.lfpl.org/",
-    "https://www.lfpl.org/eMagazines",
-    "https://www.lfpl.org/howdoi",
-    "https://www.lfpl.org/lfpl-databases?g=none",
-    "https://www.lfpl.org/lifelong-learning",
-    "https://www.lfpl.org/music",
-    "https://www.lfpl.org/services",
-    "https://www.lfpl.org/video"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.lfpl.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Louisville Free Public Library",
+      "location": "Louisville, KY",
+      "sources": [
+        "https://www.lfpl.org/",
+        "https://www.lfpl.org/eMagazines",
+        "https://www.lfpl.org/howdoi",
+        "https://www.lfpl.org/lfpl-databases?g=none",
+        "https://www.lfpl.org/lifelong-learning",
+        "https://www.lfpl.org/music",
+        "https://www.lfpl.org/services",
+        "https://www.lfpl.org/video"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

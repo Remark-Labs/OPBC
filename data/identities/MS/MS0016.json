@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.harrison.lib.ms.us/",
-    "https://www.harrison.lib.ms.us/computer-services/",
-    "https://www.harrison.lib.ms.us/copier-faxing-2/",
-    "https://www.harrison.lib.ms.us/faq/",
-    "https://www.harrison.lib.ms.us/get-a-library-card/",
-    "https://www.harrison.lib.ms.us/hoopla/",
-    "https://www.harrison.lib.ms.us/interlibrary-loan/",
-    "https://www.harrison.lib.ms.us/outreach/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.harrison.lib.ms.us/interlibrary-loan/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Harrison County Library System",
+      "location": "Gulfport, MS",
+      "sources": [
+        "https://www.harrison.lib.ms.us/",
+        "https://www.harrison.lib.ms.us/get-a-library-card/",
+        "https://www.harrison.lib.ms.us/faq/",
+        "https://www.harrison.lib.ms.us/interlibrary-loan/",
+        "https://www.harrison.lib.ms.us/computer-services/",
+        "https://www.harrison.lib.ms.us/copier-faxing-2/",
+        "https://www.harrison.lib.ms.us/outreach/",
+        "https://www.harrison.lib.ms.us/hoopla/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

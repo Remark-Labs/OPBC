@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.tallahatchie.lib.ms.us/",
-    "https://www.tallahatchie.lib.ms.us/about-us/",
-    "https://www.tallahatchie.lib.ms.us/library-card/",
-    "https://www.tallahatchie.lib.ms.us/library-services/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.tallahatchie.lib.ms.us/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Tallahatchie County Library",
+      "location": "Charleston, MS",
+      "sources": [
+        "https://www.tallahatchie.lib.ms.us/",
+        "https://www.tallahatchie.lib.ms.us/library-card/",
+        "https://www.tallahatchie.lib.ms.us/library-services/",
+        "https://www.tallahatchie.lib.ms.us/about-us/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

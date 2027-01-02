@@ -3,19 +3,36 @@
     {
       "role": "library",
       "url": "https://cantonpubliclib.com/how-to-get-a-library-card",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-1.txt.gz",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd0005-2027-01-02.txt.gz",
       "name": "Canton Public Library",
       "location": "Canton, South Dakota",
       "sources": [
         "https://cantonpubliclib.com/how-to-get-a-library-card",
         "https://cantonpubliclib.com/library-information"
       ]
+    },
+    {
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd-od-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://southdakota.overdrive.com/support/card"
+      ],
+      "linked_to": "https://cantonpubliclib.com/how-to-get-a-library-card"
+    },
+    {
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd-parks-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/sdstateparks/participating.aspx"
+      ],
+      "linked_to": "https://cantonpubliclib.com/how-to-get-a-library-card"
     }
   ],
-  "unresolved": [
-    "https://southdakota.overdrive.com/support/card",
-    "https://library.sd.gov/sdstateparks/participating.aspx"
-  ],
+  "unresolved": [],
   "attempted": null
 }

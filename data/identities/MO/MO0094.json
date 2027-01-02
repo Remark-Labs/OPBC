@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://rollapubliclibrary.org/",
-    "https://rollapubliclibrary.org/birdwatching-kits/",
-    "https://rollapubliclibrary.org/ebooks/",
-    "https://rollapubliclibrary.org/library-membership/",
-    "https://rollapubliclibrary.org/seedlibrary/",
-    "https://rollapubliclibrary.org/services/",
-    "https://rollapubliclibrary.org/steam-kits/",
-    "https://rollapubliclibrary.org/subscription-resources/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://rollapubliclibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Rolla Public Library",
+      "location": "Rolla, MO",
+      "sources": [
+        "https://rollapubliclibrary.org/library-membership/",
+        "https://rollapubliclibrary.org/services/",
+        "https://rollapubliclibrary.org/subscription-resources/",
+        "https://rollapubliclibrary.org/ebooks/",
+        "https://rollapubliclibrary.org/steam-kits/",
+        "https://rollapubliclibrary.org/seedlibrary/",
+        "https://rollapubliclibrary.org/birdwatching-kits/",
+        "https://rollapubliclibrary.org/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

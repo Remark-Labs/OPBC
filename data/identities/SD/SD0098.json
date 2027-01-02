@@ -3,18 +3,26 @@
     {
       "role": "library",
       "url": "https://haakoncountypubliclibrary.yoursdlibrary.org/",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-1.txt.gz",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd0098-2027-01-02.txt.gz",
       "name": "Haakon County Public Library",
       "location": "Philip, SD",
       "sources": [
         "https://haakoncountypubliclibrary.yoursdlibrary.org/",
         "https://haakoncountypubliclibrary.yoursdlibrary.org/library-info/"
       ]
+    },
+    {
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd-od-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://southdakota.overdrive.com/support/card"
+      ],
+      "linked_to": "https://haakoncountypubliclibrary.yoursdlibrary.org/"
     }
   ],
-  "unresolved": [
-    "https://southdakota.overdrive.com/support/card"
-  ],
+  "unresolved": [],
   "attempted": null
 }

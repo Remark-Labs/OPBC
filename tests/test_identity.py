@@ -93,3 +93,88 @@ class IdentityTests(unittest.TestCase):
         self.proof["date_read"] = "2025-04-11"
         with self.assertRaisesRegex(ValueError, "absent"):
             self.check()
+
+    def add_link(self, url, method, body, role="vendor"):
+        from scripts.identity import name_counts
+        if not hasattr(self, "registry"):
+            self.registry = {}
+            self.names = name_counts([self.lib])
+        page = dict(url=url, date_read="2025-04-10", snapshot="partner-" + method + ".txt.gz")
+        self.record["pages_read"].append(page)
+        self.meta["proofs"].append(dict(page, role=role, sources=[url], linked_to=self.url))
+        self.registry[url] = dict(role=role, state="IL", heading="Illinois Consortium", match=method)
+        (self.folder / page["snapshot"]).write_bytes(gzip.compress(body.encode()))
+
+    def linked(self):
+        return check_identity(self.lib, self.record, self.meta, self.folder,
+                              rules=self.registry, names=self.names)
+
+    def test_member_is_named_and_state_specific(self):
+        from scripts.identity import name_counts
+        url = "https://consortium.example/borrow"
+        self.add_link(url, "name", "Illinois Consortium\nSpringfield Public Library")
+        self.assertTrue(self.linked())
+        self.names = name_counts([self.lib, dict(self.lib, city="Other")])
+        with self.assertRaisesRegex(ValueError, "ambiguous"):
+            self.linked()
+        self.registry[url]["state"] = "MA"
+        with self.assertRaisesRegex(ValueError, "jurisdiction"):
+            self.linked()
+
+    def test_program_needs_the_right_membership(self):
+        url = "https://state.example/collection"
+        member = "https://consortium.example/members"
+        self.add_link(url, "program", "Illinois Consortium", "state_library")
+        self.registry[url]["membership_url"] = member
+        with self.assertRaisesRegex(ValueError, "program membership"):
+            self.linked()
+        self.add_link(member, "name_city", "Illinois Consortium\nSpringfield Public Library\nSpringfield")
+        self.assertTrue(self.linked())
+        self.meta["proofs"][1]["linked_to"] = member
+        with self.assertRaisesRegex(ValueError, "direct local identity"):
+            self.linked()
+
+    def test_other_city_and_partial_names_fail(self):
+        url = "https://state.example/parks"
+        self.add_link(url, "name_city", "Illinois Consortium\nSpringfield Public Library\nOther City")
+        with self.assertRaisesRegex(ValueError, "no exact member"):
+            self.linked()
+        file = self.folder / "partner-name_city.txt.gz"
+        file.write_bytes(gzip.compress(b"Illinois Consortium\nWest Springfield Public Library\nSpringfield"))
+        with self.assertRaisesRegex(ValueError, "no exact member"):
+            self.linked()
+        self.meta["proofs"][1]["sources"].append("https://state.example/other")
+        with self.assertRaisesRegex(ValueError, "only the registered page"):
+            self.linked()
+
+    def test_alias_requires_full_address_at_the_reviewed_url(self):
+        name = "Springfield Central Public Library"
+        self.proof["name"] = name
+        aliases = {"IL0001": dict(name=name, address="12 Main Street", zip="62701", url=self.url)}
+        self.write(name + "\n12 Main Street\nSpringfield, IL 62701")
+        self.assertTrue(check_identity(self.lib, self.record, self.meta, self.folder, aliases=aliases))
+        self.write(name + "\n13 Main Street\nSpringfield, IL 62701")
+        with self.assertRaisesRegex(ValueError, "address and ZIP"):
+            check_identity(self.lib, self.record, self.meta, self.folder, aliases=aliases)
+        aliases["IL0001"]["url"] = "https://other.example/"
+        with self.assertRaisesRegex(ValueError, "name differs"):
+            check_identity(self.lib, self.record, self.meta, self.folder, aliases=aliases)
+
+    def test_cross_library_queries_on_shared_host(self):
+        url = "https://libs.ne.gov/?LibID=IL0001"
+        self.proof["url"] = self.record["pages_read"][0]["url"] = url
+        self.proof["sources"] = [url]
+        self.assertTrue(self.check())
+        for query in ("LibID=NE0020", "City=Other", "LibID=IL0001&LibID=NE0020"):
+            self.proof["sources"] = [url, "https://libs.ne.gov/Policies.asp?" + query]
+            with self.assertRaisesRegex(ValueError, "shared Nebraska host"):
+                self.check()
+
+    def test_geographic_accent_preserved(self):
+        self.lib.update(name="TUZZY CONSORTIUM LIBRARY", city="UTQIAGVIK", state="AK")
+        self.proof.update(name="Tuzzy Consortium Library", location="Utqiaġvik, AK")
+        self.write("Tuzzy Consortium Library\nUtqiaġvik, AK 99723")
+        self.assertTrue(self.check())
+        self.proof["location"] = "Utqiagvik, AK"
+        with self.assertRaisesRegex(ValueError, "absent"):
+            self.check()

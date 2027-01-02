@@ -1,13 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://moniteaucountylibrary.org/",
-    "https://moniteaucountylibrary.org/adults",
-    "https://moniteaucountylibrary.org/faqs",
-    "https://moniteaucountylibrary.org/interlibary-loan",
-    "https://moniteaucountylibrary.org/kids",
-    "https://moniteaucountylibrary.org/reserve-a-room",
-    "https://moniteaucountylibrary.org/resources"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://moniteaucountylibrary.org/faqs",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Moniteau County Library",
+      "location": "California, Missouri",
+      "sources": [
+        "https://moniteaucountylibrary.org/",
+        "https://moniteaucountylibrary.org/faqs",
+        "https://moniteaucountylibrary.org/resources",
+        "https://moniteaucountylibrary.org/interlibary-loan",
+        "https://moniteaucountylibrary.org/reserve-a-room",
+        "https://moniteaucountylibrary.org/adults",
+        "https://moniteaucountylibrary.org/kids"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

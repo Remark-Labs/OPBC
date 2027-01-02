@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.lowndeslibrary.com/",
-    "https://www.lowndeslibrary.com/digital-library",
-    "https://www.lowndeslibrary.com/ebooks-eaudiobooks",
-    "https://www.lowndeslibrary.com/frequently-asked-questions",
-    "https://www.lowndeslibrary.com/library-card-applications",
-    "https://www.lowndeslibrary.com/library-services",
-    "https://www.lowndeslibrary.com/mobile-printing",
-    "https://www.lowndeslibrary.com/reference-services"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.lowndeslibrary.com/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Columbus-Lowndes Public Library",
+      "location": "Columbus, MS",
+      "sources": [
+        "https://www.lowndeslibrary.com/library-card-applications",
+        "https://www.lowndeslibrary.com/frequently-asked-questions",
+        "https://www.lowndeslibrary.com/library-services",
+        "https://www.lowndeslibrary.com/digital-library",
+        "https://www.lowndeslibrary.com/ebooks-eaudiobooks",
+        "https://www.lowndeslibrary.com/mobile-printing",
+        "https://www.lowndeslibrary.com/reference-services",
+        "https://www.lowndeslibrary.com/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
