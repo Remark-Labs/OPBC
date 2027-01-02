@@ -1,0 +1,31 @@
+{
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://libs.ne.gov/?LibID=NE0257",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Yutan Public Library",
+      "location": "Yutan, Nebraska",
+      "sources": [
+        "https://libs.ne.gov/?LibID=NE0257",
+        "https://libs.ne.gov/services.asp?LibID=NE0257",
+        "https://libs.ne.gov/Policies.asp?City=Yutan",
+        "https://libs.ne.gov/Policies/Yutan/Wireless_Policy.asp?City=Yutan"
+      ]
+    },
+    {
+      "role": "vendor",
+      "url": "https://yutan.biblionix.com/catalog/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-2.txt.gz",
+      "name": "Yutan Public Library",
+      "location": "Yutan, NE",
+      "sources": [
+        "https://yutan.biblionix.com/catalog/"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "attempted": null
+}
