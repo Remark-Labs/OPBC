@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.dhlibrary.org/",
-    "https://www.dhlibrary.org/application",
-    "https://www.dhlibrary.org/archive",
-    "https://www.dhlibrary.org/e-media",
-    "https://www.dhlibrary.org/esl",
-    "https://www.dhlibrary.org/patron-services",
-    "https://www.dhlibrary.org/policies",
-    "https://www.dhlibrary.org/tickets"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.dhlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Dearborn Heights Library",
+      "location": "Dearborn Heights, MI",
+      "sources": [
+        "https://www.dhlibrary.org/",
+        "https://www.dhlibrary.org/application",
+        "https://www.dhlibrary.org/archive",
+        "https://www.dhlibrary.org/e-media",
+        "https://www.dhlibrary.org/esl",
+        "https://www.dhlibrary.org/patron-services",
+        "https://www.dhlibrary.org/policies",
+        "https://www.dhlibrary.org/tickets"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

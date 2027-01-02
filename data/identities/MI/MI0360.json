@@ -11,11 +11,20 @@
         "https://watervliet.biblionix.com/catalog/",
         "https://watervliet.biblionix.com/catalog/?lot=1"
       ]
+    },
+    {
+      "url": "https://smdl.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://smdl.overdrive.com/support/card"
+      ],
+      "linked_to": "https://watervliet.biblionix.com/catalog/"
     }
   ],
   "unresolved": [
     "https://watervlietlibrary.net/",
-    "https://smdl.overdrive.com/support/card",
     "https://newbuffalotownshiplibrary.org/how-to-sign-up-for-a-library-card/",
     "https://www.vbdl.org/get-a-library-card/"
   ],

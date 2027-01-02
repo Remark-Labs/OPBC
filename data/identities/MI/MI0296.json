@@ -14,12 +14,21 @@
         "https://ropl.org/1143/Online-Databases",
         "https://ropl.org/1443/Home-Delivery-Service"
       ]
+    },
+    {
+      "role": "library",
+      "url": "https://www.ropl.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-2.txt.gz",
+      "name": "Royal Oak Public Library",
+      "location": "Royal Oak, MI",
+      "sources": [
+        "https://www.ropl.org/",
+        "https://www.ropl.org/1079/Online-Resources",
+        "https://www.ropl.org/1145/eBooks-eAudio-eMovies-eMagazines"
+      ]
     }
   ],
-  "unresolved": [
-    "https://www.ropl.org/",
-    "https://www.ropl.org/1079/Online-Resources",
-    "https://www.ropl.org/1145/eBooks-eAudio-eMovies-eMagazines"
-  ],
+  "unresolved": [],
   "attempted": null
 }

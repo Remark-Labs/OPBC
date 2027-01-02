@@ -14,10 +14,18 @@
         "https://maxndlibrary.com/library-parton-account/",
         "https://maxndlibrary.com/policies/"
       ]
+    },
+    {
+      "url": "https://ndlibrary2go.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://ndlibrary2go.overdrive.com/support/card"
+      ],
+      "linked_to": "https://maxndlibrary.com/"
     }
   ],
-  "unresolved": [
-    "https://ndlibrary2go.overdrive.com/support/card"
-  ],
+  "unresolved": [],
   "attempted": null
 }

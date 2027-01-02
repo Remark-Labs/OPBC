@@ -1,9 +1,28 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.morleystanwood.org/districtinfo/mecosta-county-chapter-of-dolly-partons-imagination-library/",
-    "https://www.morleystanwood.org/staff-links/walton-erickson-library/",
-    "https://upnorth.overdrive.com/support/card"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.morleystanwood.org/staff-links/walton-erickson-library/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Walton Erickson Public Library",
+      "location": "Morley, MI",
+      "sources": [
+        "https://www.morleystanwood.org/districtinfo/mecosta-county-chapter-of-dolly-partons-imagination-library/",
+        "https://www.morleystanwood.org/staff-links/walton-erickson-library/"
+      ]
+    },
+    {
+      "url": "https://upnorth.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://upnorth.overdrive.com/support/card"
+      ],
+      "linked_to": "https://www.morleystanwood.org/staff-links/walton-erickson-library/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.youseemore.com/alma/",
-    "https://www.youseemore.com/alma/contentpages.asp?loc=40",
-    "https://www.youseemore.com/alma/contentpages.asp?loc=41",
-    "https://www.youseemore.com/alma/contentpages.asp?loc=57",
-    "https://www.youseemore.com/alma/contentpages.asp?loc=62",
-    "https://www.youseemore.com/alma/directory.asp",
-    "https://www.youseemore.com/alma/readyref.asp",
-    "https://www.youseemore.com/alma/readyref.asp?loc=7"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.youseemore.com/alma/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Alma Public Library",
+      "location": "Alma, MI",
+      "sources": [
+        "https://www.youseemore.com/alma/",
+        "https://www.youseemore.com/alma/contentpages.asp?loc=40",
+        "https://www.youseemore.com/alma/contentpages.asp?loc=41",
+        "https://www.youseemore.com/alma/contentpages.asp?loc=57",
+        "https://www.youseemore.com/alma/contentpages.asp?loc=62",
+        "https://www.youseemore.com/alma/directory.asp",
+        "https://www.youseemore.com/alma/readyref.asp",
+        "https://www.youseemore.com/alma/readyref.asp?loc=7"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

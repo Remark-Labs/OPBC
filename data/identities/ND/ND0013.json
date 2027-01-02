@@ -1,9 +1,28 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://carringtonlibrary.org/",
-    "https://carringtonlibrary.org/services/",
-    "https://ndlibrary2go.overdrive.com/support/card"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://carringtonlibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Carrington City Library",
+      "location": "Carrington, ND",
+      "sources": [
+        "https://carringtonlibrary.org/",
+        "https://carringtonlibrary.org/services/"
+      ]
+    },
+    {
+      "url": "https://ndlibrary2go.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://ndlibrary2go.overdrive.com/support/card"
+      ],
+      "linked_to": "https://carringtonlibrary.org/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

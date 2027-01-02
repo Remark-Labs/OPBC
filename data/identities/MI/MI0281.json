@@ -1,8 +1,27 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.rauchholzlibrary.org/",
-    "https://fuelyourmind.overdrive.com/support/card"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.rauchholzlibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Rauchholz Memorial Library",
+      "location": "Hemlock, MI",
+      "sources": [
+        "https://www.rauchholzlibrary.org/"
+      ]
+    },
+    {
+      "url": "https://fuelyourmind.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mi-fuel.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://fuelyourmind.overdrive.com/support/card"
+      ],
+      "linked_to": "https://www.rauchholzlibrary.org/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

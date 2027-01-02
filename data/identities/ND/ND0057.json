@@ -1,12 +1,32 @@
 {
-  "proofs": [],
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://sites.google.com/view/mayvillepubliclibrarynd/home",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Mayville Public Library",
+      "location": "Mayville, ND",
+      "sources": [
+        "https://sites.google.com/view/mayvillepubliclibrarynd/about",
+        "https://sites.google.com/view/mayvillepubliclibrarynd/catalog",
+        "https://sites.google.com/view/mayvillepubliclibrarynd/home",
+        "https://sites.google.com/view/mayvillepubliclibrarynd/library-resources"
+      ]
+    },
+    {
+      "url": "https://ndlibrary2go.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-06.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://ndlibrary2go.overdrive.com/support/card"
+      ],
+      "linked_to": "https://sites.google.com/view/mayvillepubliclibrarynd/home"
+    }
+  ],
   "unresolved": [
-    "https://www.mayvilleportland.com/library/",
-    "https://sites.google.com/view/mayvillepubliclibrarynd/about",
-    "https://sites.google.com/view/mayvillepubliclibrarynd/catalog",
-    "https://sites.google.com/view/mayvillepubliclibrarynd/home",
-    "https://sites.google.com/view/mayvillepubliclibrarynd/library-resources",
-    "https://ndlibrary2go.overdrive.com/support/card"
+    "https://www.mayvilleportland.com/library/"
   ],
   "attempted": null
 }
