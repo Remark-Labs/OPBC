@@ -1,0 +1,687 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free for Arrowhead residents with photo ID and current address verification. Children under 16 need a parent present with photo ID.",
+      "quote": "It's FREE and EASY! Library cards are free for anyone living in the Arrowhead Region. To get a card, you must have a photo ID and proof of your current address. If you are under 16, you will need a parent to come with you who can show their photo ID.",
+      "url": "https://www.hoytlakeslibrary.org/library-cards",
+      "date_read": "2027-01-01"
+    },
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": {
+      "details": "A Hoyt Lakes card can be used at any Arrowhead library.",
+      "quote": "The Hoyt Lakes Public Library is a member of the Arrowhead Library System (ALS). A Hoyt Lakes Public Library card grants you the ability to check out materials at any ALS library.",
+      "url": "https://www.hoytlakeslibrary.org/library-cards",
+      "date_read": "2027-01-01"
+    },
+    "online_signup": {
+      "details": "Online applications are available.",
+      "quote": "You can also apply for a Library Card online: (Click below)",
+      "url": "https://www.hoytlakeslibrary.org/library-cards",
+      "date_read": "2027-01-01"
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Arrowhead borrowing",
+      "details": "Check out materials at any Arrowhead member library.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Hoyt Lakes Public Library is a member of the Arrowhead Library System (ALS). A Hoyt Lakes Public Library card grants you the ability to check out materials at any ALS library.",
+      "url": "https://www.hoytlakeslibrary.org/library-cards",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Fine-free checkout",
+      "details": "Borrow without overdue fines.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Fines and Fees\nWe are a fine free library!",
+      "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Online holds",
+      "details": "Request items online and receive a pickup notice.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Requests for materials may be placed online.",
+      "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The library will contact you when your item is ready to be picked up.",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "details": "Renew most items in person, by phone or online.",
+      "limits": "The new due date runs from the renewal date. No renewal if someone is waiting.",
+      "restrictions": "unknown",
+      "quote": "Most items may be renewed as long as no-one else is waiting for them. The new due date is based on the date you are making the renewal, NOT on the original due date. Materials may be renewed in person, by phone or online.",
+      "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Book and DVD loans",
+      "details": "Borrow books and DVDs with a library card.",
+      "limits": "28 days for books, 14 for new books and TV series on DVD, seven for DVD movies.",
+      "restrictions": "unknown",
+      "quote": "The Hoyt Lakes Public Library is a member of the Arrowhead Library System (ALS). A Hoyt Lakes Public Library card grants you the ability to check out materials at any ALS library.",
+      "url": "https://www.hoytlakeslibrary.org/library-cards",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Loan Periods\nBooks - 28 days\nNew Books - 14 days\nDVD movies - 7 days\nDVD TV series - 14 days",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Hotspot",
+      "details": "Borrow from the Hoyt Lakes collection.",
+      "limits": "7 days.",
+      "restrictions": "Library card.",
+      "quote": "The Hoyt Lakes Public Library is a member of the Arrowhead Library System (ALS). A Hoyt Lakes Public Library card grants you the ability to check out materials at any ALS library.",
+      "url": "https://www.hoytlakeslibrary.org/library-cards",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Checking Out Items\nLoan Periods",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Hot Spots, Chromebooks, Laptops, Firesticks - 7 days",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Chromebook",
+      "details": "Borrow from the Hoyt Lakes collection.",
+      "limits": "7 days.",
+      "restrictions": "Library card.",
+      "quote": "The Hoyt Lakes Public Library is a member of the Arrowhead Library System (ALS). A Hoyt Lakes Public Library card grants you the ability to check out materials at any ALS library.",
+      "url": "https://www.hoytlakeslibrary.org/library-cards",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Checking Out Items\nLoan Periods",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Hot Spots, Chromebooks, Laptops, Firesticks - 7 days",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Laptop",
+      "details": "Borrow from the Hoyt Lakes collection.",
+      "limits": "7 days.",
+      "restrictions": "Library card.",
+      "quote": "The Hoyt Lakes Public Library is a member of the Arrowhead Library System (ALS). A Hoyt Lakes Public Library card grants you the ability to check out materials at any ALS library.",
+      "url": "https://www.hoytlakeslibrary.org/library-cards",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Checking Out Items\nLoan Periods",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Hot Spots, Chromebooks, Laptops, Firesticks - 7 days",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Firestick",
+      "details": "Borrow from the Hoyt Lakes collection.",
+      "limits": "7 days.",
+      "restrictions": "Library card.",
+      "quote": "The Hoyt Lakes Public Library is a member of the Arrowhead Library System (ALS). A Hoyt Lakes Public Library card grants you the ability to check out materials at any ALS library.",
+      "url": "https://www.hoytlakeslibrary.org/library-cards",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Checking Out Items\nLoan Periods",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Hot Spots, Chromebooks, Laptops, Firesticks - 7 days",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Robotics kit",
+      "details": "Borrow from the Hoyt Lakes collection.",
+      "limits": "14 days.",
+      "restrictions": "Library card.",
+      "quote": "The Hoyt Lakes Public Library is a member of the Arrowhead Library System (ALS). A Hoyt Lakes Public Library card grants you the ability to check out materials at any ALS library.",
+      "url": "https://www.hoytlakeslibrary.org/library-cards",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Checking Out Items\nLoan Periods",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Robotics & STEAM kits - 14 days",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "STEAM kit",
+      "details": "Borrow from the Hoyt Lakes collection.",
+      "limits": "14 days.",
+      "restrictions": "Library card.",
+      "quote": "The Hoyt Lakes Public Library is a member of the Arrowhead Library System (ALS). A Hoyt Lakes Public Library card grants you the ability to check out materials at any ALS library.",
+      "url": "https://www.hoytlakeslibrary.org/library-cards",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Checking Out Items\nLoan Periods",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Robotics & STEAM kits - 14 days",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Outdoor games",
+      "details": "Borrow from the Hoyt Lakes collection.",
+      "limits": "7 days.",
+      "restrictions": "Library card.",
+      "quote": "The Hoyt Lakes Public Library is a member of the Arrowhead Library System (ALS). A Hoyt Lakes Public Library card grants you the ability to check out materials at any ALS library.",
+      "url": "https://www.hoytlakeslibrary.org/library-cards",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Checking Out Items\nLoan Periods",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Outdoor Games, Xbox, Video games, Board games - 7 days",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Xbox",
+      "details": "Borrow from the Hoyt Lakes collection.",
+      "limits": "7 days.",
+      "restrictions": "Library card.",
+      "quote": "The Hoyt Lakes Public Library is a member of the Arrowhead Library System (ALS). A Hoyt Lakes Public Library card grants you the ability to check out materials at any ALS library.",
+      "url": "https://www.hoytlakeslibrary.org/library-cards",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Checking Out Items\nLoan Periods",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Outdoor Games, Xbox, Video games, Board games - 7 days",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Video games",
+      "details": "Borrow from the Hoyt Lakes collection.",
+      "limits": "7 days.",
+      "restrictions": "Library card.",
+      "quote": "The Hoyt Lakes Public Library is a member of the Arrowhead Library System (ALS). A Hoyt Lakes Public Library card grants you the ability to check out materials at any ALS library.",
+      "url": "https://www.hoytlakeslibrary.org/library-cards",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Checking Out Items\nLoan Periods",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Outdoor Games, Xbox, Video games, Board games - 7 days",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Board games",
+      "details": "Borrow from the Hoyt Lakes collection.",
+      "limits": "7 days.",
+      "restrictions": "Library card.",
+      "quote": "The Hoyt Lakes Public Library is a member of the Arrowhead Library System (ALS). A Hoyt Lakes Public Library card grants you the ability to check out materials at any ALS library.",
+      "url": "https://www.hoytlakeslibrary.org/library-cards",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Checking Out Items\nLoan Periods",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Outdoor Games, Xbox, Video games, Board games - 7 days",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Cake pans",
+      "details": "Borrow from the Hoyt Lakes collection.",
+      "limits": "28 days.",
+      "restrictions": "Library card.",
+      "quote": "The Hoyt Lakes Public Library is a member of the Arrowhead Library System (ALS). A Hoyt Lakes Public Library card grants you the ability to check out materials at any ALS library.",
+      "url": "https://www.hoytlakeslibrary.org/library-cards",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Checking Out Items\nLoan Periods",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Cake pans, Cookie cutters, Puzzles, Scrapbook tools, Crockpot, Food processor, Loom tools, Kindle - 28 days",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Cookie cutters",
+      "details": "Borrow from the Hoyt Lakes collection.",
+      "limits": "28 days.",
+      "restrictions": "Library card.",
+      "quote": "The Hoyt Lakes Public Library is a member of the Arrowhead Library System (ALS). A Hoyt Lakes Public Library card grants you the ability to check out materials at any ALS library.",
+      "url": "https://www.hoytlakeslibrary.org/library-cards",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Checking Out Items\nLoan Periods",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Cake pans, Cookie cutters, Puzzles, Scrapbook tools, Crockpot, Food processor, Loom tools, Kindle - 28 days",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Puzzles",
+      "details": "Borrow from the Hoyt Lakes collection.",
+      "limits": "28 days.",
+      "restrictions": "Library card.",
+      "quote": "The Hoyt Lakes Public Library is a member of the Arrowhead Library System (ALS). A Hoyt Lakes Public Library card grants you the ability to check out materials at any ALS library.",
+      "url": "https://www.hoytlakeslibrary.org/library-cards",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Checking Out Items\nLoan Periods",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Cake pans, Cookie cutters, Puzzles, Scrapbook tools, Crockpot, Food processor, Loom tools, Kindle - 28 days",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Scrapbook tools",
+      "details": "Borrow from the Hoyt Lakes collection.",
+      "limits": "28 days.",
+      "restrictions": "Library card.",
+      "quote": "The Hoyt Lakes Public Library is a member of the Arrowhead Library System (ALS). A Hoyt Lakes Public Library card grants you the ability to check out materials at any ALS library.",
+      "url": "https://www.hoytlakeslibrary.org/library-cards",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Checking Out Items\nLoan Periods",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Cake pans, Cookie cutters, Puzzles, Scrapbook tools, Crockpot, Food processor, Loom tools, Kindle - 28 days",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Crockpot",
+      "details": "Borrow from the Hoyt Lakes collection.",
+      "limits": "28 days.",
+      "restrictions": "Library card.",
+      "quote": "The Hoyt Lakes Public Library is a member of the Arrowhead Library System (ALS). A Hoyt Lakes Public Library card grants you the ability to check out materials at any ALS library.",
+      "url": "https://www.hoytlakeslibrary.org/library-cards",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Checking Out Items\nLoan Periods",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Cake pans, Cookie cutters, Puzzles, Scrapbook tools, Crockpot, Food processor, Loom tools, Kindle - 28 days",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Food processor",
+      "details": "Borrow from the Hoyt Lakes collection.",
+      "limits": "28 days.",
+      "restrictions": "Library card.",
+      "quote": "The Hoyt Lakes Public Library is a member of the Arrowhead Library System (ALS). A Hoyt Lakes Public Library card grants you the ability to check out materials at any ALS library.",
+      "url": "https://www.hoytlakeslibrary.org/library-cards",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Checking Out Items\nLoan Periods",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Cake pans, Cookie cutters, Puzzles, Scrapbook tools, Crockpot, Food processor, Loom tools, Kindle - 28 days",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Loom tools",
+      "details": "Borrow from the Hoyt Lakes collection.",
+      "limits": "28 days.",
+      "restrictions": "Library card.",
+      "quote": "The Hoyt Lakes Public Library is a member of the Arrowhead Library System (ALS). A Hoyt Lakes Public Library card grants you the ability to check out materials at any ALS library.",
+      "url": "https://www.hoytlakeslibrary.org/library-cards",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Checking Out Items\nLoan Periods",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Cake pans, Cookie cutters, Puzzles, Scrapbook tools, Crockpot, Food processor, Loom tools, Kindle - 28 days",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "hotspots_and_devices",
+      "name": "Kindle",
+      "details": "Borrow from the Hoyt Lakes collection.",
+      "limits": "28 days.",
+      "restrictions": "Library card.",
+      "quote": "The Hoyt Lakes Public Library is a member of the Arrowhead Library System (ALS). A Hoyt Lakes Public Library card grants you the ability to check out materials at any ALS library.",
+      "url": "https://www.hoytlakeslibrary.org/library-cards",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "Checking Out Items\nLoan Periods",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        },
+        {
+          "quote": "Cake pans, Cookie cutters, Puzzles, Scrapbook tools, Crockpot, Food processor, Loom tools, Kindle - 28 days",
+          "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+          "date_read": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Use four desktops, four laptops and three iPads with internet access and printer connections.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "We have four desktop computers, four laptops, and three iPads connected to the Internet for public use. Each of these are linked to a printer.",
+      "url": "https://www.hoytlakeslibrary.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Print from the public computers and tablets.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "We have four desktop computers, four laptops, and three iPads connected to the Internet for public use. Each of these are linked to a printer.",
+      "url": "https://www.hoytlakeslibrary.org/services",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "details": "Borrow audiobooks, e-books and comics.",
+      "limits": "unknown",
+      "restrictions": "Library card.",
+      "quote": "Hoopla\nBorrow audiobooks, eBooks, comics, movies, TV, magazines, or music on your device or TV. All you need is a library card.",
+      "url": "https://www.hoytlakeslibrary.org/library-apps",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "details": "Access movies, television and music on a device or TV.",
+      "limits": "unknown",
+      "restrictions": "Library card.",
+      "quote": "Hoopla\nBorrow audiobooks, eBooks, comics, movies, TV, magazines, or music on your device or TV. All you need is a library card.",
+      "url": "https://www.hoytlakeslibrary.org/library-apps",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "hoopla",
+      "details": "Borrow magazines digitally.",
+      "limits": "unknown",
+      "restrictions": "Library card.",
+      "quote": "Hoopla\nBorrow audiobooks, eBooks, comics, movies, TV, magazines, or music on your device or TV. All you need is a library card.",
+      "url": "https://www.hoytlakeslibrary.org/library-apps",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Borrow and read without a fee or subscription.",
+      "limits": "unknown",
+      "restrictions": "Library card.",
+      "quote": "Libby by Overdrive\nStart borrowing and reading with a library card or access through your school - no fees or subscription costs.",
+      "url": "https://www.hoytlakeslibrary.org/library-apps",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "TumbleBookLibrary",
+      "details": "Read unlimited books from home on any device.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Tumblebooks\nTumbleBooks are easy to use, and feature unlimited access from home. You can read as many books as you want on any device.",
+      "url": "https://www.hoytlakeslibrary.org/library-apps",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Online homework help",
+      "details": "Create flashcards and access tutoring, practice tests and writing and language labs.",
+      "limits": "Tutoring daily from 2 to 11 pm.",
+      "restrictions": "unknown",
+      "quote": "Free Online Homework Help\nOnline tutoring service everyday from 2 - 11 pm; Practice tests; Writing and Language labs; Create flashcards.",
+      "url": "https://www.hoytlakeslibrary.org/library-apps",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Craft & Hobby",
+      "details": "Use on-demand craft and hobby video lessons.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Craft & Hobby\nUnlock your creative potential with the largest resource of video-on-demand learning in the craft and hobby space.",
+      "url": "https://www.hoytlakeslibrary.org/library-apps",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Creativebug",
+      "details": "Access art and craft classes taught by designers and artists.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Creativebug\nCreativebug.com has thousands of award-winning art & craft video classes taught by recognized design experts and artists.",
+      "url": "https://www.hoytlakeslibrary.org/library-apps",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Minnesota Digital Library",
+      "details": "Explore shared digital collections from Minnesota cultural organizations.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Minnesota Digital Library\nThe Minnesota Digital Library is a unique digital collections shared by cultural heritage organizations from across the state of Minnesota.",
+      "url": "https://www.hoytlakeslibrary.org/library-apps",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Ebooks Minnesota",
+      "details": "Read fiction and nonfiction for all ages.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "EBOOKS MINNESOTA\nEbooks Minnesota is an online ebook collection that covers both fiction and non-fiction, for readers of all ages.",
+      "url": "https://www.hoytlakeslibrary.org/library-apps",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "document_services",
+      "name": "Photocopying",
+      "details": "Get the first three pages free each day.",
+      "limits": "Letter $0.25 black and white or $1 color per page. Legal or ledger $0.30 per page.",
+      "restrictions": "unknown",
+      "quote": "Photocopies\nFirst three pages per day are free to everyone.\nLetter size - $.25 per page black & white, $1.00 per page color\nLegal size - $.30 per page\nLedger size - $.30 per page",
+      "url": "https://www.hoytlakeslibrary.org/copy-scan-fax",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "MNLINK",
+      "details": "Request materials absent from the local catalog through MNLINK, the library catalog, by phone or at a service desk.",
+      "limits": "Recently released materials may be unavailable.",
+      "restrictions": "unknown",
+      "quote": "Borrowing materials from other libraries\nPlease confirm that Hoyt Lakes Public Library does not own a title by searching the library catalog by author, title, or keyword.\nIf the library does not own the item, the item can be borrowed through interlibrary loan.\nYou can place an interlibrary loan request for materials:\n• online through the library catalog\n• online through the MnLINK system\n• over the phone by calling 218-225-2412\n• or in person at any library service desk\nRecently published or released materials may not be borrowed through interlibrary loan.",
+      "url": "https://www.hoytlakeslibrary.org/interlibrary-loan",
+      "date_read": "2027-01-01"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting room",
+      "details": "Reserve a free room with two long tables for up to ten chairs.",
+      "limits": "During library hours only. No smoking or alcohol. Leave the space orderly. Users are responsible for damage.",
+      "restrictions": "unknown",
+      "quote": "The Library has one meeting room with two long tables which can accommodate 10 chairs. The meeting room may be reserved to be used during library hours and is free of charge.",
+      "url": "https://www.hoytlakeslibrary.org/meeting-room",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "quote": "The Library is a smoke-free building.\nNo alcoholic beverages may be dispensed or consumed on Library grounds.\nMeeting rooms must be left in an orderly condition. Damage is the responsibility of the meeting room user.",
+          "url": "https://www.hoytlakeslibrary.org/meeting-room",
+          "date_read": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.hoytlakeslibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mn020h.txt.gz"
+    },
+    {
+      "url": "https://www.hoytlakeslibrary.org/library-cards",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mn020c.txt.gz"
+    },
+    {
+      "url": "https://www.hoytlakeslibrary.org/checking-out-items",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mn020q.txt.gz"
+    },
+    {
+      "url": "https://www.hoytlakeslibrary.org/services",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mn020s.txt.gz"
+    },
+    {
+      "url": "https://www.hoytlakeslibrary.org/library-apps",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mn020a.txt.gz"
+    },
+    {
+      "url": "https://www.hoytlakeslibrary.org/copy-scan-fax",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mn020d.txt.gz"
+    },
+    {
+      "url": "https://www.hoytlakeslibrary.org/interlibrary-loan",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mn020i.txt.gz"
+    },
+    {
+      "url": "https://www.hoytlakeslibrary.org/meeting-room",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-mn020m.txt.gz"
+    }
+  ]
+}

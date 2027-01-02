@@ -1,5 +1,12 @@
 # Decisions
 
+## 2027-01-02 · Northern Minnesota and exception reviews through PR #228
+
+- Finished the January 1 captures for MN0023 through MN0012 from the [Arrowhead directory](https://www.alslib.info/connect-with-your-public-library-website/) and the named [digital collection](https://arrowhead.overdrive.com/support/card). Matched 385 local and 30 regional excerpts to archived pages. Seven local reads. Keewatin, Hibbing and Ely exclude crawlers on their listed sites. Grand Rapids refused robots access. Kinney has no identifiable public site after separate directory and town searches. No inference about closure.
+- Duluth’s visitor and annual fee rules explicitly exclude downloadable books and databases despite the general Libby wording. Kept visitor magazine access uncertain. Used the student card page for its separate hoopla eligibility. Matched Hoyt Lakes lending periods to its named inventory and checkout sentence. Omitted general external resource lists, authentication instructions and unrelated events.
+- PR #227 records January 1 failures at Park Ridge and Philo despite a January 2 merge. The workers’ request timestamps confirm the initial day. Patoka lacks a public site in two matching directories and independent searches. Pearl City’s readable pages supplied no supported benefit beyond a link to a file.
+- In PR #228 Oaklyn had only a county membership claim and remains open locally. Mount Holly’s pages describe the former library as a museum. Retained that reviewed negative result. No credit for an outage retry until the dated outcome is recorded separately.
+
 ## 2027-01-01 · Ohio statewide and regional access and reviews through PR #224
 
 - Reviewed 24 public pages. Matched 239 excerpts to 20 archives for 70 database and learning entries, ten shared digital and accessible reading entries, nine card and lending entries and one regional vehicle pass. The public Ohio Web Library index repeats resources by subject. Counted each title once there. Matched individually named EBSCOhost products to the network’s Libraries Connect Ohio offer. Preserved the in-library Ancestry restriction.
