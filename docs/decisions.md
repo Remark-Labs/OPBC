@@ -4963,3 +4963,10 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - CT0171. The West Hartford location on the museum pass page describes an attraction. It cannot establish the library address.
 - CT0188–CT0190. The municipal listings use shorter names for Bracken and West Woodstock. May Memorial’s address says East Woodstock without a state on that line. The town’s own Woodstock, CT footer does not establish the roster locality of East Woodstock, CT.
 - DE0005. The Delaware government homepage is an unrelated landing page in the read history. No perk cites it. Retained the history and flagged URL. DE0015’s statewide pages do not identify New Castle, so its separate local proof remains insufficient for those pages.
+
+### Worker 3 · Second identity review after PR #251
+
+- MO0030, MO0035, MO0036 and MO0119. Kept the records unresolved where the library page used a different name, abbreviation or word spacing. No evidence established a wrong assignment.
+- MS0002, MS0025, MS0041 and MS8001. The system pages name local branches in Coffeeville, Tupelo, Richton and Purvis. Used the branch locations for the corresponding system and retained the branch labels in the identity evidence.
+- MS0012. Used the Greenwood library address in the FAQ. The parade notice on the homepage was insufficient evidence for the library location.
+- MS0017. The roster name ends in “FORREST C” while the library uses “Forrest County”. Left unresolved instead of truncating the published name.

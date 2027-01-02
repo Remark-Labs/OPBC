@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.nereg.lib.ms.us/",
-    "https://www.nereg.lib.ms.us/abcmouse/",
-    "https://www.nereg.lib.ms.us/cloudlibrary/",
-    "https://www.nereg.lib.ms.us/hoopla/",
-    "https://www.nereg.lib.ms.us/libby/",
-    "https://www.nereg.lib.ms.us/magnoliadb/",
-    "https://www.nereg.lib.ms.us/policies/",
-    "https://www.nereg.lib.ms.us/services/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.nereg.lib.ms.us/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Northeast Regional Library",
+      "location": "Corinth, MS",
+      "sources": [
+        "https://www.nereg.lib.ms.us/",
+        "https://www.nereg.lib.ms.us/services/",
+        "https://www.nereg.lib.ms.us/policies/",
+        "https://www.nereg.lib.ms.us/libby/",
+        "https://www.nereg.lib.ms.us/hoopla/",
+        "https://www.nereg.lib.ms.us/cloudlibrary/",
+        "https://www.nereg.lib.ms.us/abcmouse/",
+        "https://www.nereg.lib.ms.us/magnoliadb/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

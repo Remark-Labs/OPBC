@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://midmisslib.com/",
-    "https://midmisslib.com/app/",
-    "https://midmisslib.com/borrowing/",
-    "https://midmisslib.com/digitallibrary/",
-    "https://midmisslib.com/library-cards/",
-    "https://midmisslib.com/policytext/",
-    "https://midmisslib.com/services/",
-    "https://midmisslib.com/using-the-library/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://midmisslib.com/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Mid-Mississippi Regional Library",
+      "location": "Kosciusko, Mississippi",
+      "sources": [
+        "https://midmisslib.com/services/",
+        "https://midmisslib.com/digitallibrary/",
+        "https://midmisslib.com/library-cards/",
+        "https://midmisslib.com/using-the-library/",
+        "https://midmisslib.com/app/",
+        "https://midmisslib.com/policytext/",
+        "https://midmisslib.com/borrowing/",
+        "https://midmisslib.com/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

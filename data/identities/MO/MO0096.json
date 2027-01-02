@@ -1,8 +1,18 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://cityofnorborne.org/norborne-public-library-2/",
-    "https://cityofnorborne.org/virtual-services/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://cityofnorborne.org/norborne-public-library-2/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Norborne Public Library",
+      "location": "Norborne, MO",
+      "sources": [
+        "https://cityofnorborne.org/norborne-public-library-2/",
+        "https://cityofnorborne.org/virtual-services/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

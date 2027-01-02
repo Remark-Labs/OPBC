@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.humphreys.lib.ms.us/",
-    "https://www.humphreys.lib.ms.us/about/",
-    "https://www.humphreys.lib.ms.us/children/",
-    "https://www.humphreys.lib.ms.us/library-services/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.humphreys.lib.ms.us/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Humphreys County Library System",
+      "location": "Belzoni, MS",
+      "sources": [
+        "https://www.humphreys.lib.ms.us/",
+        "https://www.humphreys.lib.ms.us/library-services/",
+        "https://www.humphreys.lib.ms.us/about/",
+        "https://www.humphreys.lib.ms.us/children/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

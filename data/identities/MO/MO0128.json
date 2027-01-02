@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://riversideregionallibrary.org/",
-    "https://riversideregionallibrary.org/check-out-return/",
-    "https://riversideregionallibrary.org/databases/",
-    "https://riversideregionallibrary.org/downloads-streaming-services/",
-    "https://riversideregionallibrary.org/ebooks-audiobooks/",
-    "https://riversideregionallibrary.org/library-card/",
-    "https://riversideregionallibrary.org/meeting-rooms/",
-    "https://riversideregionallibrary.org/wi-fi/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://riversideregionallibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Riverside Regional Library",
+      "location": "Jackson, MO",
+      "sources": [
+        "https://riversideregionallibrary.org/",
+        "https://riversideregionallibrary.org/library-card/",
+        "https://riversideregionallibrary.org/check-out-return/",
+        "https://riversideregionallibrary.org/wi-fi/",
+        "https://riversideregionallibrary.org/meeting-rooms/",
+        "https://riversideregionallibrary.org/ebooks-audiobooks/",
+        "https://riversideregionallibrary.org/downloads-streaming-services/",
+        "https://riversideregionallibrary.org/databases/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
