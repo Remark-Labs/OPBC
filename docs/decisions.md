@@ -3183,6 +3183,19 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-02 · Worker 5 · Batch 34
+- PA0039 advertises rooms but reports a lower-level closure without identifying the affected rooms. Cited both pages and left current availability unknown. The card policy link targets an admin editor, so only public service text was used.
+- PA0040 explicitly limits faxing to the Sharpsburg branch. The Library of Things page has an inventory without a borrowing sentence, so only its purchase suggestion service was recorded from that page.
+- PA0042 held. Robots request returned HTTP 403. No content read. The response does not establish a robots exclusion or outage.
+- PA0049 posted a renovation closure for its multipurpose room despite a general description of free bookings. Excluded that room. Kanopy is explicitly restricted to resident patrons.
+- PA0045 explicitly identifies its 2026–2027 Experience Kit season, separate reservation limits for the Heinz and other kits, and year-round operation for the Heinz kit only. Recorded the listed sites with season bounds.
+- PA0061 held. The F.D. Campbell site names Bessemer Borough as its service area but lacks a matching city and state together on the reviewed pages. Identity pending.
+- PA0050 held. The official hours page gives 605 Ross Ave, Pittsburgh, PA 15221 and describes the Wilkinsburg Borough Building. Street and ZIP match but the postal city differs from roster Wilkinsburg. Held for geographic review.
+- PA0051 uses Castle Shannon Library on its home page. The street, city and ZIP match the original Community Library of Castle Shannon survey entry.
+- PA0077 only lists names of children’s items without a borrowing sentence. Excluded inventory-only entries. The card statement confirms free community cards without specifying exact residence boundaries.
+- PA0044 uses Northland Public Library without Authority. Its home page gives the original survey street, city and ZIP. The Books-By-Mail page limits eligibility to five municipalities and excludes people who qualify for LAMP.
+- PA0047 names Northern Tier as the lender of preloaded readers, so no Springdale reader loan was recorded. The same page explicitly gives current Allegheny County cardholders OverDrive access.
+
 ## 2027-01-02 · Worker 5 · Batch 33
 - PA0014 has a dedicated Fredericktown resources page linked directly from its county-hosted library page. Excluded a countywide pass list from 2023 without current local confirmation.
 - PA0011 uses Charleroi Area Public Library today. Its history records John K. Tener Public Library at the former post office, and the contact page confirms the survey street and ZIP. Copy rates use ambiguous fractional cents.
