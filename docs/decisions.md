@@ -4956,6 +4956,14 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, source review IL0119–IL0153
+
+- Verified Coulterville, Deer Creek, Prairie Creek, Earlville and East Alton. Earlville’s homepage gives the survey street and ZIP under its shorter public name.
+- IL0121 and IL0142. The court listings give the survey addresses but omit District from the library names. The alternate name rule applies only to direct library evidence. IL0120 and IL0148 also have name differences in the SHARE directory.
+- IL0144. The Dongola entry lacks a ZIP. Other businesses on the same page have ZIP codes that cannot establish the library address. IL0131 gives the Dupo address without the district name on that page.
+- IL0125, IL0134, IL0136, IL0137, IL0138, IL0143, IL0146 and IL0147. Retained partner reviews and local access restrictions. No independent library evidence established the outstanding URLs.
+- IL0123, IL0124, IL0135, IL0139, IL0145 and IL0153 lack the required name and location together in the available eight pages.
+
 ## Worker 2, 2027-01-02, source review IL0073–IL0117
 
 - Verified nine systems. Cary Area Public Library uses the survey address and ZIP without the district suffix. Christopher’s city page and the SHARE directory agree on its East Market Street address. Retained the separate local review.

@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.earlvillelibrary.org/",
-    "https://www.earlvillelibrary.org/explore-more-illinois/",
-    "https://www.earlvillelibrary.org/knitting-machines/",
-    "https://www.earlvillelibrary.org/library-services/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.earlvillelibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Earlville Public Library",
+      "location": "Earlville, IL",
+      "sources": [
+        "https://www.earlvillelibrary.org/",
+        "https://www.earlvillelibrary.org/library-services/",
+        "https://www.earlvillelibrary.org/explore-more-illinois/",
+        "https://www.earlvillelibrary.org/knitting-machines/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
