@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.leonialibrary.org/",
-    "https://www.leonialibrary.org/3d-printing",
-    "https://www.leonialibrary.org/books",
-    "https://www.leonialibrary.org/digital-collections",
-    "https://www.leonialibrary.org/library-of-things",
-    "https://www.leonialibrary.org/museum-passes",
-    "https://www.leonialibrary.org/research",
-    "https://www.leonialibrary.org/seed-library"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.leonialibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Leonia Public Library",
+      "location": "LEONIA, NJ",
+      "sources": [
+        "https://www.leonialibrary.org/",
+        "https://www.leonialibrary.org/museum-passes",
+        "https://www.leonialibrary.org/library-of-things",
+        "https://www.leonialibrary.org/digital-collections",
+        "https://www.leonialibrary.org/research",
+        "https://www.leonialibrary.org/seed-library",
+        "https://www.leonialibrary.org/books",
+        "https://www.leonialibrary.org/3d-printing"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

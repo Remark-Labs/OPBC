@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.glenridgelibrary.org/",
-    "https://www.glenridgelibrary.org/bccls--rebl-libraries.html",
-    "https://www.glenridgelibrary.org/finefree.html",
-    "https://www.glenridgelibrary.org/hotspot.html",
-    "https://www.glenridgelibrary.org/museum.html",
-    "https://www.glenridgelibrary.org/onlineresources.html",
-    "https://www.glenridgelibrary.org/pickuplockers.html",
-    "https://www.glenridgelibrary.org/print-copy-fax--scan.html"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.glenridgelibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Glen Ridge Public Library",
+      "location": "Glen Ridge, NJ",
+      "sources": [
+        "https://www.glenridgelibrary.org/",
+        "https://www.glenridgelibrary.org/bccls--rebl-libraries.html",
+        "https://www.glenridgelibrary.org/museum.html",
+        "https://www.glenridgelibrary.org/hotspot.html",
+        "https://www.glenridgelibrary.org/onlineresources.html",
+        "https://www.glenridgelibrary.org/pickuplockers.html",
+        "https://www.glenridgelibrary.org/print-copy-fax--scan.html",
+        "https://www.glenridgelibrary.org/finefree.html"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

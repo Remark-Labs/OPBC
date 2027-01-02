@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://rutherfordlibrary.org/",
-    "https://rutherfordlibrary.org/about-us.html",
-    "https://rutherfordlibrary.org/esl/",
-    "https://rutherfordlibrary.org/grab-go.html",
-    "https://rutherfordlibrary.org/homebound-delivery/",
-    "https://rutherfordlibrary.org/library-of-things/",
-    "https://rutherfordlibrary.org/mobile-hotspot/",
-    "https://rutherfordlibrary.org/museum-passes/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://rutherfordlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Rutherford Public Library",
+      "location": "Rutherford, NJ",
+      "sources": [
+        "https://rutherfordlibrary.org/",
+        "https://rutherfordlibrary.org/about-us.html",
+        "https://rutherfordlibrary.org/esl/",
+        "https://rutherfordlibrary.org/grab-go.html",
+        "https://rutherfordlibrary.org/museum-passes/",
+        "https://rutherfordlibrary.org/mobile-hotspot/",
+        "https://rutherfordlibrary.org/library-of-things/",
+        "https://rutherfordlibrary.org/homebound-delivery/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

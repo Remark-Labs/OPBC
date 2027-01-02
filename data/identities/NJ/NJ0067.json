@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.westwoodpubliclibrary.org/",
-    "https://www.westwoodpubliclibrary.org/digital-resources-at-the-westwood-public-library",
-    "https://www.westwoodpubliclibrary.org/fax-printing-scanning-at-the-westwood-public-library",
-    "https://www.westwoodpubliclibrary.org/homebound-book-delivery-at-the-westwood-public-library",
-    "https://www.westwoodpubliclibrary.org/libraryofthings",
-    "https://www.westwoodpubliclibrary.org/museum-passes-from-the-westwood-public-library",
-    "https://www.westwoodpubliclibrary.org/policies-for-the-westwood-public-library",
-    "https://www.westwoodpubliclibrary.org/wifi-hotspots"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.westwoodpubliclibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "The Westwood Public Library",
+      "location": "Westwood NJ",
+      "sources": [
+        "https://www.westwoodpubliclibrary.org/",
+        "https://www.westwoodpubliclibrary.org/policies-for-the-westwood-public-library",
+        "https://www.westwoodpubliclibrary.org/museum-passes-from-the-westwood-public-library",
+        "https://www.westwoodpubliclibrary.org/libraryofthings",
+        "https://www.westwoodpubliclibrary.org/wifi-hotspots",
+        "https://www.westwoodpubliclibrary.org/digital-resources-at-the-westwood-public-library",
+        "https://www.westwoodpubliclibrary.org/homebound-book-delivery-at-the-westwood-public-library",
+        "https://www.westwoodpubliclibrary.org/fax-printing-scanning-at-the-westwood-public-library"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

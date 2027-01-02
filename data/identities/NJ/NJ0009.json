@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.bergenfieldlibrary.org/",
-    "https://www.bergenfieldlibrary.org/borrowing/",
-    "https://www.bergenfieldlibrary.org/childrens-library-of-things/",
-    "https://www.bergenfieldlibrary.org/computerswifi/",
-    "https://www.bergenfieldlibrary.org/copy-fax-scan/",
-    "https://www.bergenfieldlibrary.org/elibrary/",
-    "https://www.bergenfieldlibrary.org/library-of-things/",
-    "https://www.bergenfieldlibrary.org/museum-passes/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.bergenfieldlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Bergenfield Public Library",
+      "location": "Bergenfield, NJ",
+      "sources": [
+        "https://www.bergenfieldlibrary.org/",
+        "https://www.bergenfieldlibrary.org/borrowing/",
+        "https://www.bergenfieldlibrary.org/museum-passes/",
+        "https://www.bergenfieldlibrary.org/library-of-things/",
+        "https://www.bergenfieldlibrary.org/elibrary/",
+        "https://www.bergenfieldlibrary.org/childrens-library-of-things/",
+        "https://www.bergenfieldlibrary.org/computerswifi/",
+        "https://www.bergenfieldlibrary.org/copy-fax-scan/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.tenaflylibrary.org/",
-    "https://www.tenaflylibrary.org/elibrary",
-    "https://www.tenaflylibrary.org/esources",
-    "https://www.tenaflylibrary.org/language-learning",
-    "https://www.tenaflylibrary.org/local-history",
-    "https://www.tenaflylibrary.org/museum-passes",
-    "https://www.tenaflylibrary.org/policies",
-    "https://www.tenaflylibrary.org/services"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.tenaflylibrary.org/policies",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Tenafly Public Library",
+      "location": "Tenafly, NJ",
+      "sources": [
+        "https://www.tenaflylibrary.org/",
+        "https://www.tenaflylibrary.org/services",
+        "https://www.tenaflylibrary.org/policies",
+        "https://www.tenaflylibrary.org/museum-passes",
+        "https://www.tenaflylibrary.org/elibrary",
+        "https://www.tenaflylibrary.org/esources",
+        "https://www.tenaflylibrary.org/language-learning",
+        "https://www.tenaflylibrary.org/local-history"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

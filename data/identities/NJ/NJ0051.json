@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://parkridgelibrarynj.org/",
-    "https://parkridgelibrarynj.org/consumer-reports/",
-    "https://parkridgelibrarynj.org/digital-collections/",
-    "https://parkridgelibrarynj.org/library-policies/",
-    "https://parkridgelibrarynj.org/museum-passes/",
-    "https://parkridgelibrarynj.org/newsbank/",
-    "https://parkridgelibrarynj.org/online-learning/",
-    "https://parkridgelibrarynj.org/technology/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://parkridgelibrarynj.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Park Ridge Public Library",
+      "location": "Park Ridge, NJ",
+      "sources": [
+        "https://parkridgelibrarynj.org/",
+        "https://parkridgelibrarynj.org/library-policies/",
+        "https://parkridgelibrarynj.org/digital-collections/",
+        "https://parkridgelibrarynj.org/technology/",
+        "https://parkridgelibrarynj.org/online-learning/",
+        "https://parkridgelibrarynj.org/newsbank/",
+        "https://parkridgelibrarynj.org/consumer-reports/",
+        "https://parkridgelibrarynj.org/museum-passes/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
