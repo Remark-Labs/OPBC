@@ -14,11 +14,28 @@
         "https://montezuma.lib.in.us/programs/",
         "https://montezuma.lib.in.us/whats-new/"
       ]
+    },
+    {
+      "url": "https://idl.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-in-provider-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://idl.overdrive.com/support/card"
+      ],
+      "linked_to": "https://montezuma.lib.in.us/interesting-links/"
+    },
+    {
+      "url": "https://www.in.gov/library/services-for-libraries/indiana-digital-library/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-in-state-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://www.in.gov/library/services-for-libraries/indiana-digital-library/"
+      ],
+      "linked_to": "https://montezuma.lib.in.us/interesting-links/"
     }
   ],
-  "unresolved": [
-    "https://idl.overdrive.com/support/card",
-    "https://www.in.gov/occtplibrary/e-resources"
-  ],
+  "unresolved": [],
   "attempted": null
 }

@@ -15,11 +15,28 @@
         "https://dublinpl.lib.in.us/?page_id=60",
         "https://dublinpl.lib.in.us/?page_id=70"
       ]
+    },
+    {
+      "url": "https://idl.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-in-provider-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://idl.overdrive.com/support/card"
+      ],
+      "linked_to": "https://dublinpl.lib.in.us/?page_id=10"
+    },
+    {
+      "url": "https://www.in.gov/library/services-for-libraries/indiana-digital-library/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-in-state-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://www.in.gov/library/services-for-libraries/indiana-digital-library/"
+      ],
+      "linked_to": "https://dublinpl.lib.in.us/?page_id=10"
     }
   ],
-  "unresolved": [
-    "https://idl.overdrive.com/support/card",
-    "https://www.in.gov/occtplibrary/e-resources"
-  ],
+  "unresolved": [],
   "attempted": null
 }

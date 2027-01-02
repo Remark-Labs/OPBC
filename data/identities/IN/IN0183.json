@@ -1,13 +1,32 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.parkecountypl.lib.in.us/",
-    "https://www.parkecountypl.lib.in.us/library-cards",
-    "https://www.parkecountypl.lib.in.us/our-policies",
-    "https://www.parkecountypl.lib.in.us/printing-fax-services",
-    "https://www.parkecountypl.lib.in.us/resources",
-    "https://www.parkecountypl.lib.in.us/the-parke-county-public-library-is-here-to-serve-you",
-    "https://idl.overdrive.com/support/card"
+  "proofs": [
+    {
+      "url": "https://www.parkecountypl.lib.in.us/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-in-rock-2027-01-02.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://www.parkecountypl.lib.in.us/",
+        "https://www.parkecountypl.lib.in.us/library-cards",
+        "https://www.parkecountypl.lib.in.us/resources",
+        "https://www.parkecountypl.lib.in.us/our-policies",
+        "https://www.parkecountypl.lib.in.us/the-parke-county-public-library-is-here-to-serve-you",
+        "https://www.parkecountypl.lib.in.us/printing-fax-services"
+      ],
+      "name": "Parke County Public Library",
+      "location": "Rockville IN"
+    },
+    {
+      "url": "https://idl.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-in-provider-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://idl.overdrive.com/support/card"
+      ],
+      "linked_to": "https://www.parkecountypl.lib.in.us/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

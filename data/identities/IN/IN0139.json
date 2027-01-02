@@ -1,8 +1,37 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://idl.overdrive.com/support/card",
-    "https://www.in.gov/occtplibrary/e-resources"
+  "proofs": [
+    {
+      "url": "https://www.in.gov/library/collections-and-services/by-county/by-county/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-in-counties-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://www.in.gov/library/collections-and-services/by-county/by-county/"
+      ],
+      "name": "Fayette County Public Library",
+      "location": "Connersville"
+    },
+    {
+      "url": "https://idl.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-in-provider-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://idl.overdrive.com/support/card"
+      ],
+      "linked_to": "https://www.in.gov/library/collections-and-services/by-county/by-county/"
+    },
+    {
+      "url": "https://www.in.gov/library/services-for-libraries/indiana-digital-library/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-in-state-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://www.in.gov/library/services-for-libraries/indiana-digital-library/"
+      ],
+      "linked_to": "https://www.in.gov/library/collections-and-services/by-county/by-county/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
