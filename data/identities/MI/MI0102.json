@@ -1,12 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://evartlibrary.com/",
-    "https://evartlibrary.com/about-2/",
-    "https://evartlibrary.com/health-hub/",
-    "https://evartlibrary.com/home/community-information/",
-    "https://evartlibrary.com/museum/",
-    "https://evartlibrary.com/new/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://evartlibrary.com/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Evart Public District Library",
+      "location": "Evart, Michigan",
+      "sources": [
+        "https://evartlibrary.com/",
+        "https://evartlibrary.com/about-2/",
+        "https://evartlibrary.com/health-hub/",
+        "https://evartlibrary.com/home/community-information/",
+        "https://evartlibrary.com/museum/",
+        "https://evartlibrary.com/new/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
