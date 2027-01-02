@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.fullertonlibrary.org/",
-    "https://www.fullertonlibrary.org/borrowing-technology",
-    "https://www.fullertonlibrary.org/computers-and-printing",
-    "https://www.fullertonlibrary.org/digital-library-services",
-    "https://www.fullertonlibrary.org/homework-help",
-    "https://www.fullertonlibrary.org/parkspass",
-    "https://www.fullertonlibrary.org/policies",
-    "https://www.fullertonlibrary.org/study-room-policy"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.fullertonlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "FULLERTON PUBLIC LIBRARY",
+      "location": "Fullerton, CA",
+      "sources": [
+        "https://www.fullertonlibrary.org/",
+        "https://www.fullertonlibrary.org/digital-library-services",
+        "https://www.fullertonlibrary.org/borrowing-technology",
+        "https://www.fullertonlibrary.org/computers-and-printing",
+        "https://www.fullertonlibrary.org/parkspass",
+        "https://www.fullertonlibrary.org/study-room-policy",
+        "https://www.fullertonlibrary.org/homework-help",
+        "https://www.fullertonlibrary.org/policies"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

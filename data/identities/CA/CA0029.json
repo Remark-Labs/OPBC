@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.coronaca.gov/departments/library",
-    "https://www.coronaca.gov/departments/library/account-loan-limits-and-fees",
-    "https://www.coronaca.gov/departments/library/adults",
-    "https://www.coronaca.gov/departments/library/ask-a-librarian",
-    "https://www.coronaca.gov/departments/library/frequently-asked-questions",
-    "https://www.coronaca.gov/departments/library/printing-at-corona-public-library",
-    "https://www.coronaca.gov/departments/library/study-room-use",
-    "https://www.coronaca.gov/departments/library/zip-books"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.coronaca.gov/departments/library/zip-books",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Corona Public Library",
+      "location": "Corona, CA",
+      "sources": [
+        "https://www.coronaca.gov/departments/library",
+        "https://www.coronaca.gov/departments/library/account-loan-limits-and-fees",
+        "https://www.coronaca.gov/departments/library/frequently-asked-questions",
+        "https://www.coronaca.gov/departments/library/zip-books",
+        "https://www.coronaca.gov/departments/library/adults",
+        "https://www.coronaca.gov/departments/library/ask-a-librarian",
+        "https://www.coronaca.gov/departments/library/printing-at-corona-public-library",
+        "https://www.coronaca.gov/departments/library/study-room-use"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

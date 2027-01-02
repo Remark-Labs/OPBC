@@ -4831,6 +4831,12 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, source review CA0008–CA0041
+
+- Verified 16 of 25 flagged systems. CA0013 has a Brawley catalog address and remains vendor-only. CA0039 identifies the Eureka main branch of the county system. Used the street address under Fullerton Public Library for CA0041.
+- CA0011, CA0014, CA0015, CA0021, CA0024 and CA0028. The available text within eight pages lacked the required city and state alongside the library name. Left unresolved.
+- CA0019 uses Camarena Memorial Library, CA0022 uses Cerritos Library, and CA0027 lacks the full City of Commerce Public Library name. Left the three records open for alias review.
+
 ## Worker 2, 2027-01-02, source review AK0069–CA0005
 
 - Checked 25 flagged systems. Verified six in Alaska and three in California, including distinct tribal government and library proofs for AK0137. No confirmed wrong assignments, removals or re-citations.
@@ -4917,6 +4923,10 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - Shard 6 · ND0092 · The directory spelling failed DNS. Williston’s consortium-listed site excluded automated reading. No content requested there. A vendor’s general card instructions did not substantiate a benefit.
 - Shard 6 · NE0046 · The services list contains labels without supporting sentences. No benefits recorded.
 - Shard 6 · AZ0036, AZ0048, AZ0110, AZ0161, AZ0163, AZ0164 · Matched the municipal sites and district entries against roster names and locations. Re-read Scottsdale’s uncited homepage for its address. Winslow’s district member page verifies the county sources only. The municipal sources remain unresolved.
+- Shard 6 · AZ0112–AZ0116 · The [Culture Pass list](https://www.bensonaz.gov/202/Culture-Passes) names the libraries and the [Kanopy notice](https://www.bensonaz.gov/270/Kanopy-and-Kanopy-Kids) describes district support for independent city libraries. Benson’s address cannot establish the locations of the five other libraries. Retained their separate evidence pending verification.
+- Shard 6 · AZ0177 · [La Paz County](https://www.lapaz.gov/197/Libraries) lists Centennial in Salome and Bouse in Bouse. Neither branch address confirms the roster name La Paz County Services. Kept the system unresolved.
+- Shard 6 · KY0042 · The apparent Greenup geographic match spans unrelated text. Neither resource list identifies a Greenup, Kentucky library address. Kept the identity unresolved.
+- Shard 6 · KY0054, KY0060 and KY0063 · A Kroger book drop and a local museum do not establish library locations. For Leslie County the library’s own address and an event announcement on its homepage establish identity independently of the foundation’s mailing address.
 
 ### Shard 4 · Alabama identity review AL0047–AL0107 · 2027-01-02
 
@@ -4939,7 +4949,10 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - CO0017. The municipal page identifies Cañon City Public Library. The roster spelling lacks the tilde. Kept unresolved under the exact name check.
 - CO0147. The district identifies Sunnyside Library as its Durango branch. Preserved that branch label with the location.
 - For previously reviewed pages at the eight-page limit, refreshed the date only after comparing every cited sentence and retained excerpt to the new text. Kept earlier dates for other sources. No change to perk claims.
-- Shard 6 · AZ0112–AZ0116 · The [Culture Pass list](https://www.bensonaz.gov/202/Culture-Passes) names the libraries and the [Kanopy notice](https://www.bensonaz.gov/270/Kanopy-and-Kanopy-Kids) describes district support for independent city libraries. Benson’s address cannot establish the locations of the five other libraries. Retained their separate evidence pending verification.
-- Shard 6 · AZ0177 · [La Paz County](https://www.lapaz.gov/197/Libraries) lists Centennial in Salome and Bouse in Bouse. Neither branch address confirms the roster name La Paz County Services. Kept the system unresolved.
-- Shard 6 · KY0042 · The apparent Greenup geographic match spans unrelated text. Neither resource list identifies a Greenup, Kentucky library address. Kept the identity unresolved.
-- Shard 6 · KY0054, KY0060 and KY0063 · A Kroger book drop and a local museum do not establish library locations. For Leslie County the library’s own address and an event announcement on its homepage establish identity independently of the foundation’s mailing address.
+
+## 2027-01-02 · Worker 1 · Second identity audit
+
+- CT0134, CT0149 and CT0187. The Ridgefield library guides, Sprague’s own Google Sites pages and North Woodstock’s municipal library page identify the corresponding library and location. The proofs cover only the reviewed library pages.
+- CT0171. The West Hartford location on the museum pass page describes an attraction. It cannot establish the library address.
+- CT0188–CT0190. The municipal listings use shorter names for Bracken and West Woodstock. May Memorial’s address says East Woodstock without a state on that line. The town’s own Woodstock, CT footer does not establish the roster locality of East Woodstock, CT.
+- DE0005. The Delaware government homepage is an unrelated landing page in the read history. No perk cites it. Retained the history and flagged URL. DE0015’s statewide pages do not identify New Castle, so its separate local proof remains insufficient for those pages.
