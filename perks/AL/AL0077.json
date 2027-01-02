@@ -1,0 +1,283 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Resident cards last two years.",
+      "quote": "Library cards are valid for two years (residents) or one year (non-residents).",
+      "url": "https://mydpl.org/dplcards/",
+      "date_read": "2027-01-02"
+    },
+    "non_residents": {
+      "details": "Nonresident cards last one year.",
+      "quote": "Library cards are valid for two years (residents) or one year (non-residents).",
+      "url": "https://mydpl.org/dplcards/",
+      "date_read": "2027-01-02"
+    },
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Apply online and present documentation in person within 30 days to collect the card.",
+      "quote": "If you do not come into the library to present your documentation and get your card within 30 days after filling out our online card application, your information will be deleted from our system.",
+      "url": "https://mydpl.org/dplcards/",
+      "date_read": "2027-01-02"
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Juvenile borrowing",
+      "details": "Youth Services materials with the standard juvenile card",
+      "limits": "unknown",
+      "restrictions": "Under 18. Parent or guardian must be present and sign in person for full access.",
+      "quote": "No minimum age, but persons younger than 18 must have a parent or guardian present with valid proof of Morgan County residence or school attendance. DPL cards for patrons under 18 years old have restricted access, unless the parent/legal guardian authorizes full access by coming to the library to sign the Parental Agreement form.",
+      "url": "https://mydpl.org/dplcards/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Library cards for ages 17 and under will be designated as “juvenile” and may only checkout materials from the library’s Youth Services department.",
+          "url": "https://mydpl.org/ebooks/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Borrowing balance threshold",
+      "details": "Borrowing suspended for balances over $5",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Library privileges (borrowing materials) are suspended if more than $5 is owed.",
+      "url": "https://mydpl.org/dplcards/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Internet and Office 2019 in the main and youth areas",
+      "limits": "Two hours daily, divisible into shorter sessions",
+      "restrictions": "Valid card required",
+      "quote": "Your library card allows you 2 hours of computer time each day which can be used all at once or in increments throughout the day. A valid library card is required to use our computers. If you do not have a Decatur Public Library card, please check with the Public Services Desk for a computer card.",
+      "url": "https://mydpl.org/computers/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Decatur Public Library has: 14 public computers & 6 scanners in the main area; 3 public computers in Youth Services All have printer access (black & white and color printouts available) All have Microsoft Office 2019 & internet access",
+          "url": "https://mydpl.org/computers/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Computer use card",
+      "details": "Free computer access regardless of residence",
+      "limits": "Two hours per day. Computers close 15 minutes before the library.",
+      "restrictions": "Age 18 or older with identification showing name and address",
+      "quote": "Computer use only cards are available to anyone 18 years or older, free of charge, regardless of residence. You must present identification with name and address. Computer Time Limit: 2 hours per day, per person (time does not have to be used all at once & may be used in 15 minute increments) Computers shut down 15 minutes prior to closing.",
+      "url": "https://mydpl.org/dplcards/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "details": "Black and white $0.20 per page and color $1 per page",
+      "limits": "Print jobs retained for two hours",
+      "restrictions": "Letter size only",
+      "quote": "All computer printouts are available on 8.5 x 11 paper, only. Black & white prints are 20¢/page; color prints are $1/page.",
+      "url": "https://mydpl.org/computers/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Pay for and pick up your prints at the Public Services Desk. (Print jobs are retained in the system for two hours.)",
+          "url": "https://mydpl.org/computers/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Email printing",
+      "details": "Black and white $0.20 per page and color $1 per page",
+      "limits": "Five attachments or 20 pages per email",
+      "restrictions": "Pay at Public Services before printing",
+      "quote": "Send an email with what you want to print to: DPLprints1@gmail.com. If you would like your print to be in color, please let us know in your email. Each email has a limit of 5 attachments or 20 pages, total. Come to our Public Services desk and let us know that you have sent items to be printed from your personal device. (Items will not be printed until you come to the Public Services desk and pay for them. They will be deleted at close of business or when you pick them up, whichever comes first.) Pay for and take your prints (black & white prints are 20¢/page; color prints are $1/page).",
+      "url": "https://mydpl.org/computers/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds",
+      "details": "Online or by phone, filled in request order",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "You can place holds in our online catalog or by calling 256-353-2993, then press 2 for Public Services. Holds will be filled in the order they are received.",
+      "url": "https://mydpl.org/curbside/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Curbside pickup",
+      "details": "Staff deliver reserved books or DVDs to the vehicle",
+      "limits": "unknown",
+      "restrictions": "Wait for confirmation, call on arrival and provide card number",
+      "quote": "Place a hold on a book or DVD and wait for your confirmation phone call. Come to the library during the designated pickup times and pull into the circular drive on the Cherry Street side of the building. Park in front of the steps. Call the number on the sign to let staff know you have arrived for your pickup. Remain in your vehicle. Library staff members will bring your materials to you! Any library patron can use this service.",
+      "url": "https://mydpl.org/curbside/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "You must call the number on the sign to let the staff know you are here to pick up your materials. You will be asked to provide your DPL card number at that time.",
+          "url": "https://mydpl.org/curbside/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "CamelliaNet eBooks",
+      "limits": "Five checkouts and ten holds at a time",
+      "restrictions": "Juvenile cards require in-person parental or guardian authorization for digital access",
+      "quote": "CamelliaNet is an eBook consortium of which DPL is a part. It is accessible through the Libby app. DPL Card holders can check out 5 items at a time and have up to 10 items on hold.",
+      "url": "https://mydpl.org/ebooks/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Library cards for ages 17 and under will be designated as “juvenile” and may only checkout materials from the library’s Youth Services department. Juvenile designated cards will no longer have access to the hoopla and Libby platforms. Parents or guardians who wish to grant their child permission to access all sections of the library’s collection and the digital platforms of hoopla & Libby, may do so by signing the Parental Agreement Form in person at our Public Services Desk.",
+          "url": "https://mydpl.org/ebooks/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "Title suggestions",
+      "details": "Request titles missing from both digital collections",
+      "limits": "unknown",
+      "restrictions": "Purchase not guaranteed",
+      "quote": "Our hoopla & Libby collections are designed to complement each other, so they have different titles. If you’ve checked both apps and we don’t have what you’re looking for, suggest a title. Ask a librarian if you need assistance requesting a title. (Requesting a title does not guarantee the library will be able to purchase it.)",
+      "url": "https://mydpl.org/ebooks/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "details": "eBooks, audiobooks and comics",
+      "limits": "Four instant borrows per month and four flex borrows at a time",
+      "restrictions": "Juvenile cards require in-person parental or guardian authorization for digital access",
+      "quote": "Our hoopla & Libby collections are designed to complement each other, so they have different titles. If you’ve checked both apps and we don’t have what you’re looking for, suggest a title.",
+      "url": "https://mydpl.org/ebooks/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "simultaneous access to over 950,000 titles eBooks, eAudioBooks, comics, television series, music and movies, magazines, Great Courses, and more download or read/listen/watch in browser BingePasses – borrow multiple items for unlimited use during the checkout period using only one instant borrow! CLICK HERE for the list of BingePasses available. DPL cardholders have: 4 instant borrows per month and 4 flex borrows at a time. See “TWO great ways to borrow…” below for details. Instructions to watch hoopla on your television.",
+          "url": "https://mydpl.org/ebooks/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Library cards for ages 17 and under will be designated as “juvenile” and may only checkout materials from the library’s Youth Services department. Juvenile designated cards will no longer have access to the hoopla and Libby platforms. Parents or guardians who wish to grant their child permission to access all sections of the library’s collection and the digital platforms of hoopla & Libby, may do so by signing the Parental Agreement Form in person at our Public Services Desk.",
+          "url": "https://mydpl.org/ebooks/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "details": "Movies, television series and music",
+      "limits": "Four instant borrows per month and four flex borrows at a time",
+      "restrictions": "Juvenile cards require in-person parental or guardian authorization for digital access",
+      "quote": "Our hoopla & Libby collections are designed to complement each other, so they have different titles. If you’ve checked both apps and we don’t have what you’re looking for, suggest a title.",
+      "url": "https://mydpl.org/ebooks/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "simultaneous access to over 950,000 titles eBooks, eAudioBooks, comics, television series, music and movies, magazines, Great Courses, and more download or read/listen/watch in browser BingePasses – borrow multiple items for unlimited use during the checkout period using only one instant borrow! CLICK HERE for the list of BingePasses available. DPL cardholders have: 4 instant borrows per month and 4 flex borrows at a time. See “TWO great ways to borrow…” below for details. Instructions to watch hoopla on your television.",
+          "url": "https://mydpl.org/ebooks/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Library cards for ages 17 and under will be designated as “juvenile” and may only checkout materials from the library’s Youth Services department. Juvenile designated cards will no longer have access to the hoopla and Libby platforms. Parents or guardians who wish to grant their child permission to access all sections of the library’s collection and the digital platforms of hoopla & Libby, may do so by signing the Parental Agreement Form in person at our Public Services Desk.",
+          "url": "https://mydpl.org/ebooks/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "hoopla",
+      "details": "Magazines",
+      "limits": "Four instant borrows per month and four flex borrows at a time",
+      "restrictions": "Juvenile cards require in-person parental or guardian authorization for digital access",
+      "quote": "Our hoopla & Libby collections are designed to complement each other, so they have different titles. If you’ve checked both apps and we don’t have what you’re looking for, suggest a title.",
+      "url": "https://mydpl.org/ebooks/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "simultaneous access to over 950,000 titles eBooks, eAudioBooks, comics, television series, music and movies, magazines, Great Courses, and more download or read/listen/watch in browser BingePasses – borrow multiple items for unlimited use during the checkout period using only one instant borrow! CLICK HERE for the list of BingePasses available. DPL cardholders have: 4 instant borrows per month and 4 flex borrows at a time. See “TWO great ways to borrow…” below for details. Instructions to watch hoopla on your television.",
+          "url": "https://mydpl.org/ebooks/",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Library cards for ages 17 and under will be designated as “juvenile” and may only checkout materials from the library’s Youth Services department. Juvenile designated cards will no longer have access to the hoopla and Libby platforms. Parents or guardians who wish to grant their child permission to access all sections of the library’s collection and the digital platforms of hoopla & Libby, may do so by signing the Parental Agreement Form in person at our Public Services Desk.",
+          "url": "https://mydpl.org/ebooks/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "other",
+      "name": "hoopla BingePass for kids",
+      "details": "Unlimited use of included titles",
+      "limits": "Seven days per instant checkout",
+      "restrictions": "Juvenile cards require in-person parental or guardian authorization for digital access",
+      "quote": "hoopla has BingePasses for kids! One instant checkout gets 7 days of unlimited access to the titles on the BingePass. There are LOTS of options!",
+      "url": "https://mydpl.org/ebooks/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Library cards for ages 17 and under will be designated as “juvenile” and may only checkout materials from the library’s Youth Services department. Juvenile designated cards will no longer have access to the hoopla and Libby platforms. Parents or guardians who wish to grant their child permission to access all sections of the library’s collection and the digital platforms of hoopla & Libby, may do so by signing the Parental Agreement Form in person at our Public Services Desk.",
+          "url": "https://mydpl.org/ebooks/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "snapshot": null,
+      "url": "https://mydpl.org/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": "2027-01-02-02.txt.gz",
+      "url": "https://mydpl.org/dplcards/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": null,
+      "url": "https://mydpl.org/services/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": "2027-01-02-04.txt.gz",
+      "url": "https://mydpl.org/ebooks/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": null,
+      "url": "https://mydpl.org/ys/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": "2027-01-02-06.txt.gz",
+      "url": "https://mydpl.org/computers/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": "2027-01-02-07.txt.gz",
+      "url": "https://mydpl.org/curbside/",
+      "date_read": "2027-01-02"
+    }
+  ]
+}

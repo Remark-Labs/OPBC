@@ -4718,3 +4718,10 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - Shard 6 · ND0039 · The circulation and interlibrary loan sections give conflicting shipping amounts of $5 and $3.07 per book. Kept both passages and omitted a definitive rate. The local library explicitly requires a separate state card for Libby.
 - Shard 6 · ND0042 · The only bookmobile return reference accompanies a 2018/2019 schedule. No current service statement was available.
 - Shard 6 · ND0053 · The email process is specifically for a Libby account. General online registration remains unknown. The meeting area is a shared table rather than a private room.
+
+### Shard 4 · 2027-01-02 · Alabama AL0049–AL0081
+
+- AL0049, AL0051, AL0052, AL0060 and AL0063 remain pending after access errors or inconclusive robots checks. AL0050 has only municipal navigation after a certificate error at the directory host. AL0054 returned Retry-After on a successful response, so collection stopped there.
+- AL0064 · Sheffield gives conflicting Freegal download limits of three and five songs a week. Retained both quotes without choosing a weekly allowance.
+- AL0065–AL0074 · Applied the regional FAQ only to Northwest Regional and the seven members it names. Kept books by mail at the regional system only. Guin and Russellville were assessed separately.
+- AL0076 · Free walk-in study room use and paid advance reservations have different terms. AL0079’s database list did not clearly tie individual products to cardholder access. Omitted those claims.
