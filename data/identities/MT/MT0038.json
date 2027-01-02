@@ -1,12 +1,40 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://havrehilllibrary.org/",
-    "https://havrehilllibrary.org/about/",
-    "https://havrehilllibrary.org/catalogs/",
-    "https://havrehilllibrary.org/important-links/",
-    "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
-    "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+  "proofs": [
+    {
+      "url": "https://havrehilllibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-mt38a-2027-01-01.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://havrehilllibrary.org/",
+        "https://havrehilllibrary.org/about/",
+        "https://havrehilllibrary.org/important-links/",
+        "https://havrehilllibrary.org/catalogs/"
+      ],
+      "name": "Havre-Hill County Library",
+      "location": "Havre, MT"
+    },
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-members-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29"
+      ],
+      "linked_to": "https://havrehilllibrary.org/"
+    },
+    {
+      "url": "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-program-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+      ],
+      "linked_to": "https://havrehilllibrary.org/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

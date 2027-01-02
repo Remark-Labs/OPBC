@@ -1,11 +1,39 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://harlowtonpubliclibrary.com/",
-    "https://harlowtonpubliclibrary.com/about-us/",
-    "https://harlowtonpubliclibrary.com/services/",
-    "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
-    "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+  "proofs": [
+    {
+      "url": "https://harlowtonpubliclibrary.com/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt37a-2027-01-02.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://harlowtonpubliclibrary.com/",
+        "https://harlowtonpubliclibrary.com/about-us/",
+        "https://harlowtonpubliclibrary.com/services/"
+      ],
+      "name": "Harlowton Public Library",
+      "location": "Harlowton, MT"
+    },
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-members-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29"
+      ],
+      "linked_to": "https://harlowtonpubliclibrary.com/"
+    },
+    {
+      "url": "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-program-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+      ],
+      "linked_to": "https://harlowtonpubliclibrary.com/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

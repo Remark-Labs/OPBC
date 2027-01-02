@@ -86,6 +86,55 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Montana shared collections and local borrowing
+
+Checked 33 flagged systems with state or Plains sources. Resolved 21
+and left 12 open. No confirmed wrong-library assignments. The 21 records
+contained 222 perks before review and 212 after. Removed ten and re-cited
+two. Changed one card answer to unknown. Re-cited three state benefits
+without removing any. Kept all four access reviews and their histories.
+None of the four counts as a local read.
+
+Twenty systems match a public-library row in the [state participation
+list](https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29).
+Kept the [MontanaLibrary2Go terms](https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/)
+with the corresponding name, city and classification. The Woodenlegs
+entry is academic. Its public services remain, but a link and academic
+membership do not establish public e-book or magazine eligibility.
+Removed those two claims. For Joliet, removed the community guide from
+the collection evidence. Retired the January 1 discovery visits to the
+[town](https://www.townofjolietmt.net/) and [empty local page](https://jolietlib.org/)
+from the evidence file. The state directory and member list identify
+the public library. Joliet still needs a readable local site.
+
+The [state catalog](https://www.msl.mt.gov/libraries/statewide_projects/montana_shared_catalog/)
+says participation in its resource sharing groups is optional. Its linked
+policy host excluded the crawler. No policy page was requested.
+The January 1 [Plains list](https://plainslibrary.org/partner-libraries/)
+and [Great Falls terms](https://greatfallslibrary.org/library-partner-sharing-and-interlibrary-loans/)
+cannot establish individual card privileges elsewhere. Removed one claim
+each for MT0003, MT0024, MT0029, MT0032, MT0047, MT0050, MT0051 and MT0802.
+Retained the independently documented Miles City holds and Hearst sharing
+services. Narrowed MT0034 to [Bitterroot’s own free collection sharing](https://bitterrootpubliclibrary.org/).
+The January 1 [Philipsburg page](https://www.pburglibrary.org/find-anything-partners-sharing-grou)
+describes travel with a Philipsburg card and names Missoula as a place.
+Missoula’s reciprocal answer is now unknown. The state record keeps the
+explicit regional terms, drops the Plains-specific example and removes
+generic sign-in instructions from both digital entries.
+
+Hardin and Manhattan use shorter names at the survey street and ZIP.
+Manhattan’s physical address precedes a separate “POB 8” line. Miles City
+prints “1 s. 10th street” in its footer where the survey spells out
+“ONE SOUTH TENTH STREET”. The ZIP and phone also match. Kept the full
+dated excerpts and tested mismatched street numbers and directions.
+
+All 21 previously recorded Montana state profile numbers matched the
+original survey LIBID. This provides an independent check on directory
+URLs. Programs and addresses require separate evidence. Remaining cases are
+MT0007, MT0010, MT0011, MT0027, MT0036, MT0042, MT0046, MT0054, MT0075,
+MT0080, MT0804 and MT0806. These still need location, website or benefit
+evidence. No accuracy sample drawn.
+
 ## 2027-01-02 · Indiana Digital Library membership and collection scope
 
 Checked 26 flagged systems and the Indiana shared collection entry.

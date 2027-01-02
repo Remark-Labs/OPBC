@@ -327,6 +327,8 @@ def street(value):
              "seventh": "7th", "eighth": "8th", "ninth": "9th", "tenth": "10th"}
 
     value = re.sub(r"\bhwy(?=\d)", "hwy ", value, flags=re.I)
+    # Normalize only a leading written house number, never a street name.
+    value = re.sub(r"^one(?=\s)", "1", value, flags=re.I)
     # Preserve hyphenated house numbers as a single token.
     value = plain(value.casefold().replace("&", " and ").replace("–", "-"))
     tokens = re.findall(r"[a-z0-9]+(?:-\d+)*", value)
@@ -341,7 +343,7 @@ def check_alias(proof, lib, raw, aliases):
     expected = street(alias["address"])
     actual = street(raw)
     # Only well-defined additions after the complete survey street are allowed.
-    extra = (r"(?: (?:suite|ste) [a-z0-9]+| (?:po|p o) box [a-z0-9]+"
+    extra = (r"(?: (?:suite|ste) [a-z0-9]+| (?:(?:po|p o) box|pob) [a-z0-9]+"
              r"| on hwy [0-9]+)? ")
     pattern = (r"(?<![\w-])" + re.escape(expected) + extra +
                re.escape(street(proof["location"])) + " " + re.escape(alias["zip"]) + r"(?:-\d{4})?(?![\w-])")
@@ -367,7 +369,7 @@ def check_office(proof, lib, raw, rule, office, aliases):
     else:
         require(name_re(lib).fullmatch(plain(lines[2])), "office name differs from roster")
     # A mailing box can follow the physical street, never replace it.
-    address = re.sub(r" (?:po|p o) box [a-z0-9]+$", "", street(lines[3]))
+    address = re.sub(r" (?:(?:po|p o) box|pob) [a-z0-9]+$", "", street(lines[3]))
     place = re.fullmatch(r"(.+) (\d{5})(?:-\d{4})?", lines[4])
     require(address and address == street(office["address"]) and place and place[2] == office["zip"]
             and location_re(lib).fullmatch(plain(place[1])), "office must match survey street, city, state and ZIP")

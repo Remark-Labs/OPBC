@@ -1,12 +1,40 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.darbylibrary.net/",
-    "https://www.darbylibrary.net/collections/",
-    "https://www.darbylibrary.net/new-patrons/",
-    "https://www.darbylibrary.net/services/",
-    "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
-    "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+  "proofs": [
+    {
+      "url": "https://www.darbylibrary.net/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt20-2027-01-02.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://www.darbylibrary.net/",
+        "https://www.darbylibrary.net/new-patrons/",
+        "https://www.darbylibrary.net/collections/",
+        "https://www.darbylibrary.net/services/"
+      ],
+      "name": "Darby Community Public Library",
+      "location": "Darby MT"
+    },
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-members-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29"
+      ],
+      "linked_to": "https://www.darbylibrary.net/"
+    },
+    {
+      "url": "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-program-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+      ],
+      "linked_to": "https://www.darbylibrary.net/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

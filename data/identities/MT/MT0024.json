@@ -19,15 +19,30 @@
       "name": "Drummond School & Community Library",
       "location": "Drummond, MT",
       "sources": [
-        "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1214",
-        "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29"
+        "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1214"
       ]
+    },
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-members-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29"
+      ],
+      "linked_to": "https://townofdrummondmt.gov/library"
+    },
+    {
+      "url": "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-program-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+      ],
+      "linked_to": "https://townofdrummondmt.gov/library"
     }
   ],
-  "unresolved": [
-    "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
-    "https://plainslibrary.org/partner-libraries/",
-    "https://greatfallslibrary.org/library-partner-sharing-and-interlibrary-loans/"
-  ],
+  "unresolved": [],
   "attempted": null
 }

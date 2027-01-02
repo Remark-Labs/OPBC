@@ -186,28 +186,6 @@
       ]
     },
     {
-      "type": "borrowing_holds_and_fines",
-      "name": "Montana Shared Catalog Partners borrowing",
-      "details": "Use a Partner card at other libraries in the sharing group.",
-      "limits": "unknown",
-      "restrictions": "Partner library cardholders.",
-      "quote": "Patrons can use their Library cards at any Partner Library.",
-      "url": "https://greatfallslibrary.org/library-partner-sharing-and-interlibrary-loans/",
-      "date_read": "2027-01-01",
-      "additional_sources": [
-        {
-          "quote": "The MSC Partners Resource Sharing Group (Partners) is a consortium of libraries within the Montana Shared Catalog. Each Partner library opens its collections to the cardholders of all Partner libraries. Within the consortium, a Partner library cardholder in one community can reserve and check out items from a neighboring community or from a library several hundred miles away. Cardholders have access to many more materials, and to more diverse collections, than any one library could offer.",
-          "url": "https://greatfallslibrary.org/library-partner-sharing-and-interlibrary-loans/",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "As a member of the Partners Sharing Group, we have access to over 400,000 different books, DVDs, CDs, and more located throughout western Montana.",
-          "url": "https://www.hearstfreelibrary.org/about",
-          "date_read": "2027-01-01"
-        }
-      ]
-    },
-    {
       "type": "newspapers_and_magazines",
       "name": "MontanaLibrary2Go magazines",
       "details": "Borrow digital magazines through the shared collection.",
@@ -267,14 +245,19 @@
       "snapshot": "2027-01-01-mts-2golist.txt.gz"
     },
     {
-      "url": "https://greatfallslibrary.org/library-partner-sharing-and-interlibrary-loans/",
-      "date_read": "2027-01-01",
-      "snapshot": "2027-01-01-mts-gf.txt.gz"
-    },
-    {
       "url": "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
       "date_read": "2027-01-01",
       "snapshot": "2027-01-01-mts-2go.txt.gz"
+    },
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-members-2027-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-program-2027-01-02.txt.gz"
     }
   ]
 }
