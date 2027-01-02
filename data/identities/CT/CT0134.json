@@ -11,15 +11,24 @@
         "https://ridgefieldlibrary.org/",
         "https://ridgefieldlibrary.org/resources/database-a-z/"
       ]
+    },
+    {
+      "url": "https://libguides.ridgefieldlibrary.org/services/room",
+      "date_read": "2027-01-01",
+      "name": "RIDGEFIELD LIBRARY",
+      "location": "Ridgefield, CT",
+      "snapshot": "identity-cache-1.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://libguides.ridgefieldlibrary.org/museumpasses",
+        "https://libguides.ridgefieldlibrary.org/services/borrowmaterials",
+        "https://libguides.ridgefieldlibrary.org/services/librarycard",
+        "https://libguides.ridgefieldlibrary.org/services/room",
+        "https://libguides.ridgefieldlibrary.org/services/technology",
+        "https://libguides.ridgefieldlibrary.org/steamcorner"
+      ]
     }
   ],
-  "unresolved": [
-    "https://libguides.ridgefieldlibrary.org/museumpasses",
-    "https://libguides.ridgefieldlibrary.org/services/borrowmaterials",
-    "https://libguides.ridgefieldlibrary.org/services/librarycard",
-    "https://libguides.ridgefieldlibrary.org/services/room",
-    "https://libguides.ridgefieldlibrary.org/services/technology",
-    "https://libguides.ridgefieldlibrary.org/steamcorner"
-  ],
+  "unresolved": [],
   "attempted": null
 }
