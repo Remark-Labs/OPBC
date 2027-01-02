@@ -1,0 +1,104 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Online catalog",
+      "details": "Search by title, author, subject or keyword.",
+      "quote": "** The Enderlin Library catalog is now online!**\nhttp://enderlinlibrary.follettdestiny.com\nClick on the ENDERLIN CITY LIBRARY link\nThe next screen allows you to search author or title or subject or keyword.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.enderlinnd.com/library",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Access thousands of audiobooks and e-books.",
+      "quote": "Sign up for access to thousands of audio books and e-books with the\nLibby App! Download the app today and call, email, or stop into the library to get access info!",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "url": "https://www.enderlinnd.com/library",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Doorstep Delivery",
+      "details": "Receive requested or staff-selected items at home monthly.",
+      "quote": "Doorstep Delivery service is available to residents who are physically unable to visit the library, by reason of disability or infirmity for a period of three months or longer. Once a month, staff will bring library materials to your home. Like personal shoppers, we do our best to select items based on each individual’s tastes and needs. To be eligible for Doorstep Delivery you must live within the Library’s service area and complete an application for outreach services. As part of the application process, we will ask about your favorite authors and subjects to create your personal profile. You can also request specific items for delivery.",
+      "limits": "One-month checkout.",
+      "restrictions": "Enderlin residents unable to visit due to disability or infirmity for at least three months. Complete the service application and preferences questionnaire.",
+      "url": "https://www.enderlinnd.com/library",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "url": "https://www.enderlinnd.com/library",
+          "date_read": "2027-01-02",
+          "quote": "To be eligible for the Doorstep Delivery service, you must live in the library’s service area. You must also complete the Service Card Application, which is very similar to a regular card except it also requests a secondary contact, and a Material Preferences Questionnaire. The questionnaire is more detailed on the website, asking about favorite authors and subjects. Staff and patrons can start the process by filling out the online form.\nStaff must first verify the address is within the service area before proceeding, which is within the city limits.\nDelivery\nYou are assigned to a set route and receive their delivery on the same day each month. You can provide a list of requested titles or staff will choose materials based on their profile. You receive an extended checkout period of one month, and packages are usually prepared a day in advance, since sometimes we use different staff to deliver."
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "OverDrive",
+      "details": "Read digital magazines through North Dakota Digital Consortium.",
+      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
+      "limits": "unknown",
+      "restrictions": "Participating library card required.",
+      "url": "https://ndlibrary2go.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "additional_sources": [
+        {
+          "url": "https://ndlibrary2go.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "Support - North Dakota Digital Consortium - OverDrive"
+        },
+        {
+          "url": "https://ndlibrary2go.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "EBOOKS"
+        },
+        {
+          "url": "https://ndlibrary2go.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "AUDIOBOOKS"
+        },
+        {
+          "url": "https://ndlibrary2go.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card."
+        },
+        {
+          "url": "https://ndlibrary2go.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "Enderlin Municipal Library"
+        },
+        {
+          "url": "https://ndlibrary2go.overdrive.com/support/card",
+          "date_read": "2027-01-01",
+          "quote": "MAGAZINES"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.enderlinnd.com/library",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-01.txt.gz"
+    },
+    {
+      "url": "https://ndlibrary2go.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz"
+    }
+  ]
+}

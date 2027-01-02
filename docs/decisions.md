@@ -4680,3 +4680,18 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - AL0034 · The circulation table allows one renewal and the prose allows two. Kept both passages and left the limit unknown.
 - AL0038 and AL0046 · Service names and price fragments alone do not establish availability in a sentence. No perks recorded.
 - AL0042 and AL0044 · Florala and the Luverne .org robots endpoints returned HTTP 404. No robots rules were published. Luverne’s municipal link points to content about Rock County, outside the assigned Alabama jurisdiction. Excluded that page from the Alabama evidence.
+- Shard 6 · ND0016 and ND0017 · Excluded Cavalier’s historical curbside caption and Bowman’s service placeholders, example text and expired reading challenge.
+- Shard 6 · ND0018 · The directory-listed homepage returned HTTP 403. Kept the local review open. The consortium names Dickinson Public Library. The [ODIN directory](https://www.odin.nodak.edu/libraries/members/dickinson-area-public-library) and [building project listing](https://www.roers.com/project/dickinson-public-library/) match the two names to 139 3rd Street West in Dickinson, ND.
+- Shard 6 · ND0021 · Edgeley explicitly says it operates as one library with South Central Area Library. Retained that sentence alongside the named consortium entry and local digital media listing.
+- Shard 6 · ND0022 and ND0024 · Omitted standalone database names and equipment labels. Ellendale’s giveaway has a complete offer.
+- Shard 6 · ND0025 · The online application concerns Doorstep Delivery. Left ordinary card registration unknown.
+- Shard 6 · ND0026 · Fargo’s dated card rules restrict digital loans and streaming to residents. The digital collection includes property owners. Nonresident owner eligibility remains unconfirmed and both sources are saved.
+- Shard 6 · ND0036 · The directory’s Griggs County Public Library uses both names in the same Cooperstown listing. Used the explicit family fee, printing and interlibrary loan rows. Skipped the loan table where material columns ran together.
+- Shard 6 · ND0045 · Left policy attachments unopened. The homepage confirms Libby separately from the named consortium entry.
+- Shard 6 · ND0031 · The North Dakota Digital Consortium uses Garrison District Library and links to the same Garrison Public Library domain as the state directory. The support URL redirected to the identical homepage, counted once.
+- Shard 6 · ND0018 · The consortium’s separate municipal card link also returned HTTP 403. No local content was used.
+- Shard 6 · ND0051 · The directory identifies the Lidgerwood city library page. The shared robots check finds a GPTBot exclusion on all paths. No content requested.
+- Shard 6 · ND0035 · Excluded Creativebug because its listed end date was December 31, 2026. The library separately confirms Craft & Hobby as its 2027 replacement.
+- Shard 6 · ND0039 · The circulation and interlibrary loan sections give conflicting shipping amounts of $5 and $3.07 per book. Kept both passages and omitted a definitive rate. The local library explicitly requires a separate state card for Libby.
+- Shard 6 · ND0042 · The only bookmobile return reference accompanies a 2018/2019 schedule. No current service statement was available.
+- Shard 6 · ND0053 · The email process is specifically for a Libby account. General online registration remains unknown. The meeting area is a shared table rather than a private room.
