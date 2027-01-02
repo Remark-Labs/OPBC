@@ -62,6 +62,12 @@ def build(archive):
         "{\n" + ",\n".join(f'{json.dumps(k)}: {json.dumps(v, ensure_ascii=False)}'
                           for k, v in offices.items()) + "\n}\n", encoding="utf-8")
 
+    # Montana uses the survey's state-assigned ID for public ASPeN profiles.
+    montana = {k: {"libid": r["LIBID"], "phone": r["PHONE"]}
+               for k, r in sorted(by_id.items()) if r["STABR"] == "MT"}
+    (ROOT / "data/montana-survey.json").write_text(
+        json.dumps(montana, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
     counts = Counter(lib["state"] for lib in libraries)
     groups = [[] for _ in range(6)]
     loads = [0] * len(groups)

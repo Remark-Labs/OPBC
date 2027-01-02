@@ -1,20 +1,48 @@
 {
   "proofs": [
     {
-      "role": "state_library",
       "url": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1572",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-1.txt.gz",
-      "name": "North Jefferson County Library District",
-      "location": "Clancy, MT",
+      "date_read": "2027-01-02",
+      "snapshot": "id-aspen-2027-01-02.txt.gz",
+      "role": "state_library",
       "sources": [
-        "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1572",
+        "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1572"
+      ],
+      "name": "North Jefferson County Library District Clancy Library",
+      "location": "Clancy, MT 59634",
+      "website": "https://www.northjeffersoncountylibrary.org"
+    },
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-members-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
         "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29"
-      ]
+      ],
+      "linked_to": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1572"
+    },
+    {
+      "url": "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-program-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+      ],
+      "linked_to": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1572"
+    },
+    {
+      "url": "https://montana.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-provider-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://montana.overdrive.com/support/card"
+      ],
+      "linked_to": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1572"
     }
   ],
-  "unresolved": [
-    "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
-  ],
+  "unresolved": [],
   "attempted": null
 }

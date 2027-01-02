@@ -183,6 +183,18 @@ def partner_registry(root):
                 p["url"] == url and p["name"] == rule["service"]
                 and p["type"] == rule["type"] and p["quote"] == rule["quote"]
                 for p in state["perks"]), "state program missing from state record")
+        if rule["match"] == "card_acceptance":
+            required |= {"provider", "quote"}
+            key = rule["provider"]
+            require(rule["role"] == "vendor" and re.fullmatch(r"[A-Z]{2}\d{4}", key)
+                    and key[:2] == rule["state"], "invalid card provider")
+            lender = load(root / "perks" / key[:2] / (key + ".json"))
+            identity = load(root / "data/identities" / key[:2] / (key + ".json"))
+            card = lender["card"]["reciprocal"]
+            require(isinstance(card, dict) and card["url"] == url and card["quote"] == rule["quote"]
+                    and not identity["unresolved"] and any(
+                        p["role"] == "library" and url in p["sources"] for p in identity["proofs"]),
+                    "provider must confirm its own reciprocal card policy")
         if "city_prefix" in rule:
             required.add("city_prefix")
             require(rule["role"] == "vendor" and rule["match"] == "name"
@@ -204,7 +216,7 @@ def partner_registry(root):
                 "expected partner role and jurisdiction")
         text(rule["heading"], "specific partner page heading")
         require(rule["match"] in {"name", "name_city", "joined_name_city", "program", "statewide", "state_members",
-                                  "survey_directory", *DIRECTORIES},
+                                  "survey_directory", "card_acceptance", *DIRECTORIES},
                 "unknown partner match")
         if program:
             member = partners.get(rule["membership_url"], {})
@@ -272,8 +284,15 @@ def check_link(proof, lib, lines, rules, anchors, names, aliases):
     from_table = ((state_list or survey or government)
                   and rule.get("membership_url", url) in directory["vendor_urls"]
                   and member.get("match") == "name" and member.get("role") == "vendor")
-    require(anchors.get(target) == "library" or from_directory or listed or from_table,
+    aspen_vendor = (target.startswith(ASPEN) and anchors.get(target) == "state_library"
+                    and rule["role"] == "vendor" and rule["match"] == "name")
+    require(anchors.get(target) == "library" or from_directory or listed or from_table or aspen_vendor,
             "partner lacks a direct local identity or approved state directory entry")
+    if rule["match"] == "card_acceptance":
+        require(rule["provider"] != lib["id"] and rule["quote"] in lines
+                and name_re(lib).search(plain(rule["quote"])) and names.get(name_key(lib)) == 1,
+                "card acceptance must name this library")
+        return
     if rule["match"] == "statewide":
         require(rule["quote"] in lines, "statewide service quote missing")
         return
@@ -290,6 +309,14 @@ def check_link(proof, lib, lines, rules, anchors, names, aliases):
                             for a in aliases.values() if a["url"] == target)
             require(label in lines and name_key(dict(lib, name=label)) not in names and same_name == 1,
                     "expected unique registered office name on provider list")
+            return
+    if from_directory and target.startswith(ASPEN) and rule["match"] == "name_city":
+        alias = aliases.get(lib["id"], {})
+        if alias.get("url") == target:
+            require(any(row == alias["name"] and i + 2 < len(lines)
+                        and words(lines[i+1]) == words(lib["city"])
+                        and lines[i+2] == rule["entry_type"] == "Library - Public"
+                        for i, row in enumerate(lines)), "missing public profile membership row")
             return
     if rule["match"] == "joined_name_city":
         # A flattened two-column table can have no whitespace at the cell boundary.
@@ -397,7 +424,87 @@ def check_county(proof, lib, raw, rule, office):
                 and location_re(lib).fullmatch(plain(place[1])), "county office differs from survey")
 
 
-def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, office):
+ASPEN = "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID="
+
+
+def check_aspen(proof, lib, raw, office, aliases, record):
+    """Validate a complete state profile independently of the linked library site."""
+    require(proof["role"] == "state_library" and proof["sources"] == [proof["url"]]
+            and lib["state"] == "MT" and office and proof["url"] == ASPEN + office["libid"],
+            "ASPeN profile differs from survey ID")
+    lines = [line.strip() for line in raw.splitlines() if line.strip()]
+    require(len(lines) == 10 and lines[:3] == ["ASPeN: Library Directory", "Library", "-"]
+            and lines[3] in {"Public", "Academic"} and lines[5] == proof["name"]
+            and lines[7] == proof["location"] and lines[8:] == ["Visit Website", proof["website"]],
+            "expected a single ASPeN profile with website")
+    place = re.fullmatch(r"(.+) (\d{5})(?:-\d{4})?", lines[7])
+    require(place and location_re(lib).fullmatch(plain(place[1])) and place[2] == office["zip"]
+            and street(lines[6]) == street(office["address"]) and street(lines[6])
+            and re.sub(r"\D", "", lines[4]) == office["phone"] and len(office["phone"]) == 10,
+            "ASPeN address or phone differs from survey")
+    if not name_re(lib).fullmatch(plain(lines[5])):
+        alias = aliases.get(lib["id"], {})
+        require(alias.get("url") == proof["url"] and alias.get("name") == lines[5]
+                and all(alias[field] == office[field] for field in ("address", "zip")),
+                "unregistered ASPeN profile name")
+    site = urlsplit(proof["website"])
+    require(site.scheme in {"http", "https"} and site.hostname and not site.username
+            and not site.query and not site.fragment, "invalid directory website")
+    if lines[3] == "Academic":
+        require(record["status"] == "nothing_found" and not record["perks"]
+                and all(v == "unknown" for v in record["card"].values())
+                and all(p["url"] == proof["url"] for p in record["pages_read"]),
+                "academic profile alone cannot establish public benefits")
+
+
+def check_listed_site(proof, lib, raw, profiles, office):
+    """An official website link must reach the exact tenant or government department."""
+    profile = profiles.get(proof["listed_by"])
+    require(profile and lib["state"] == "MT" and office and profile["url"] == ASPEN + office["libid"],
+            "missing survey-matched website listing")
+    site = urlsplit(profile["website"])
+    name = proof["name"]
+    text(name, "site name")
+    require(re.search(r"(?<!\w)" + re.escape(name) + r"(?!\w)", raw)
+            and len(raw) <= 1200 and "librar" in name.casefold(),
+            "library name missing from site excerpt")
+    phone = re.search(r"(?<!\d)" + r"\D{0,4}".join(office["phone"]) + r"(?!\d)", raw)
+    place = location_re(lib).search(plain(raw))
+    if proof["role"] == "parent":
+        require(host(proof["url"]).endswith(".gov") and proof["sources"] == [proof["url"]]
+                and name.casefold() == (lib["county"] + " County Library System").casefold()
+                and place and phone and site.hostname in raw.splitlines()
+                and lib["city"].casefold() + " library" in raw.casefold(),
+                "county system must name the library, location, phone and listed host")
+        return
+    generic = {"montana", "county", "libraries", "school", "district", "system", "memorial"}
+    distinct = set(member_tokens(name)) - generic
+    require(proof["role"] == "library" and
+            (name_re(lib).fullmatch(plain(name)) or
+             ((place or phone) and distinct and distinct <= set(member_tokens(lib["name"])))),
+            "listed site does not corroborate the system")
+    actual = urlsplit(proof["url"])
+    if "redirect_from" in proof:
+        # The only accepted host change is the recorded www-to-apex redirect,
+        # with a matching local phone and location, never across tenants.
+        require(site.hostname.startswith("www.") and actual.netloc == site.netloc[4:]
+                and proof["redirect_from"] == "https://" + site.netloc + "/"
+                and site.path in {"", "/"} and phone and place, "unverified website redirect")
+    else:
+        require(actual.netloc == site.netloc, "host differs from official website")
+    base = site.path.rstrip("/")
+    require(actual.path.rstrip("/") == base and not actual.query and not actual.fragment,
+            "listed website path differs")
+    for source in proof["sources"]:
+        page = urlsplit(source)
+        require(page.scheme == "https" and page.netloc == actual.netloc
+                and not page.query and not page.fragment and "%" not in page.path
+                and not set(page.path.split("/")) & {".", ".."} and "\\" not in page.path
+                and (page.path.rstrip("/") == base or page.path.startswith(base + "/")),
+                "source outside the listed site or department")
+
+
+def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, office, profiles):
     linked = "linked_to" in proof
     required = {"role", "url", "date_read", "snapshot", "sources"}
     if rules.get(proof["url"], {}).get("match") in DIRECTORIES:
@@ -407,7 +514,15 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, offi
                 "association is only a corroborating list")
     if linked and "member_name" in proof:
         required.add("member_name")
-    fields(proof, required | ({"linked_to"} if linked else {"name", "location"}))
+    if "listed_by" in proof:
+        require(not linked and proof["role"] in {"library", "parent"}, "invalid listed site role")
+        fields(proof, required | {"listed_by", "name"} |
+               ({"redirect_from"} if "redirect_from" in proof and proof["role"] == "library" else set()))
+    else:
+        if "website" in proof:
+            require(not linked and proof["role"] == "state_library", "invalid website listing")
+            required.add("website")
+        fields(proof, required | ({"linked_to"} if linked else {"name", "location"}))
     require(proof["role"] in {"library", "parent", "state_library", "vendor", "directory", "association"},
             "invalid site role")
     key = page_key(proof)
@@ -422,6 +537,11 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, offi
     require(proof["url"] in urls and all(host(u) == host(proof["url"]) and
             tenant(u) == tenant(proof["url"]) for u in urls), "unrelated source in identity proof")
     for url in urls:
+        parsed = urlsplit(url)
+        if parsed.hostname == "mslservices.mt.gov" and parsed.path.lower().startswith("/aspen/organizations/organization_detail"):
+            require(lib["state"] == "MT" and office and url == ASPEN + office["libid"]
+                    and proof["role"] == "state_library" and urls == [url],
+                    "ASPeN profile differs from survey ID")
         if urlsplit(url).hostname == "libs.ne.gov":
             query = {k.casefold(): v for k, v in parse_qs(urlsplit(url).query).items()}
             if "libid" in query:
@@ -441,6 +561,17 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, offi
     with gzip.open(file, "rt", encoding="utf-8") as f:
         raw = f.read()
     rule = rules.get(proof["url"], {})
+    if proof["url"].startswith(ASPEN):
+        claims = [c for c in record["card"].values() if isinstance(c, dict)]
+        for perk in record["perks"]:
+            claims.extend([perk, *perk.get("additional_sources", [])])
+        require(all(c["url"] != proof["url"] for c in claims), "ASPeN profile is identity only")
+    if "website" in proof:
+        check_aspen(proof, lib, raw, office, aliases, record)
+        return urls
+    if "listed_by" in proof:
+        check_listed_site(proof, lib, raw, profiles, office)
+        return urls
     if rule.get("match") in {"state_counties", "county_offices"}:
         check_county(proof, lib, raw, rule, office)
         return urls
@@ -545,8 +676,9 @@ def check_identity(lib, record, identity, folder, legacy=None, rules=None, names
     rules = rules or {}
     anchors = {p["url"]: p["role"] for p in identity["proofs"] if "linked_to" not in p}
     member_links = {(p["url"], p["linked_to"]) for p in identity["proofs"] if "linked_to" in p}
+    profiles = {p["url"]: p for p in identity["proofs"] if "website" in p}
     for proof in identity["proofs"]:
-        urls = check_proof(proof, lib, record, folder, rules, anchors, names or {}, aliases or {}, office)
+        urls = check_proof(proof, lib, record, folder, rules, anchors, names or {}, aliases or {}, office, profiles)
         url = proof["url"]
         rule = rules.get(url, {})
         if proof["role"] == "directory" or rule.get("match") in DIRECTORIES:
@@ -561,6 +693,22 @@ def check_identity(lib, record, identity, folder, legacy=None, rules=None, names
                 claims.extend([perk, *perk.get("additional_sources", [])])
             require(not any(c["url"] in identity_only for c in claims),
                     "identity directories cannot substantiate a benefit")
+        if "linked_to" in proof and rule.get("match") == "card_acceptance":
+            answer = record["card"]["reciprocal"]
+            require(isinstance(answer, dict) and answer["url"] == url and answer["quote"] == rule["quote"]
+                    and answer["date_read"] == proof["date_read"], "expected exact provider acceptance")
+            other = [v for key, v in record["card"].items() if key != "reciprocal" and isinstance(v, dict)]
+            for perk in record["perks"]:
+                other.extend([perk, *perk.get("additional_sources", [])])
+            require(not any(c["url"] == url for c in other), "only reciprocal cards may cite acceptance")
+        if proof.get("linked_to", "").startswith(ASPEN):
+            target = proof["linked_to"]
+            alias = (aliases or {}).get(lib["id"], {})
+            if proof["role"] == "vendor":
+                require(target in profiles, "vendor needs a complete ASPeN profile")
+            if alias.get("url") == target:
+                require(target in profiles and profiles[target]["name"] == alias["name"],
+                        "alternate participant needs its complete profile")
         if "linked_to" in proof and rules[proof["url"]]["match"] == "statewide":
             local = {p["url"]: p["sources"] for p in identity["proofs"] if p["role"] == "library"}
             check_statewide_use(record, proof, local, rules[proof["url"]])

@@ -6,24 +6,24 @@ The coordinator uses `--write` to refresh this report and the README together.
 
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
-| 1. Final library statuses | 4,111 | 5,138 | Missing files: 5,025. Provisional outages: 113. |
-| 2. Site coverage | 2,358 | 6,891 | 5,025 missing and 1,866 access or identity reviews open. Outstanding retry days: 125. |
-| 3. Perk evidence | 77,451 perks checked | 5,025 systems and 52 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
-| 4. Card fields | 4,224 systems | 5,025 systems | 6,526 quoted answers, 6,526 checked against archived text. 1,988 records have all six answers unknown. |
+| 1. Final library statuses | 4,153 | 5,096 | Missing files: 4,925. Provisional outages: 115. Incomplete negative findings: 56. |
+| 2. Site coverage | 2,446 | 6,803 | 4,925 missing and 1,878 access or identity reviews open. Outstanding retry days: 129. |
+| 3. Perk evidence | 78,792 perks checked | 4,925 systems and 52 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
+| 4. Card fields | 4,324 systems | 4,925 systems | 6,661 quoted answers, 6,661 checked against archived text. 2,038 records have all six answers unknown. |
 | 5. State and DC records | 38 | 13 | Files: 38. Topics reviewed: 152/204. Supported benefits: 1374. |
 | 6. Accuracy audits | 0 precision, 0 recall | 100 precision, 30 recall | Awaiting a complete sampling frame and independent reviews. |
 | 7. README | 2 fields | 2 fields | Counts and as-of date computed. Both measured figures pending. |
 
 ## Source identity audit
 
-Checked 4,224 records. 2,573 have identity evidence for all content sources,
-360 document an access or discovery attempt without content, and
-1,291 still need source verification. These flagged records contain 25,103 perks.
-Across library and host pairs, 3,394 have matching evidence and 1,572 remain unresolved.
+Checked 4,324 records. 2,663 have identity evidence for all content sources,
+382 document an access or discovery attempt without content, and
+1,279 still need source verification. These flagged records contain 24,969 perks.
+Across library and host pairs, 3,507 have matching evidence and 1,538 remain unresolved.
 
 Confirmed wrong-library records: 0. Incorrect location proofs withdrawn: 18 systems.
-Systems with out-of-scope citations corrected: 180. Perks removed for identity errors: 136.
-Perks re-cited for identity errors: 182. See the [correction log](../data/identity-corrections.json).
+Systems with out-of-scope citations corrected: 185. Perks removed for identity errors: 138.
+Perks re-cited for identity errors: 186. See the [correction log](../data/identity-corrections.json).
 Of the corrected systems, 13 now have only an access finding. They remain outside verified reads.
 Separate [state corrections](../data/state-corrections.json) affected 4 of 51 jurisdictions. State perks removed: 2. Re-cited: 9.
 The number of additional errors among unresolved records is unknown. No accuracy sample has been drawn.
@@ -34,15 +34,15 @@ Records with unresolved sources are excluded from local reads. Their archived cl
 
 | Shard | Assigned | Files | Read | Missing files | Identity pending |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 1 | 1,548 | 450 | 305 | 1,098 | 84 |
-| 2 | 1,536 | 899 | 436 | 637 | 313 |
+| 1 | 1,548 | 475 | 319 | 1,073 | 84 |
+| 2 | 1,536 | 924 | 454 | 612 | 313 |
 | 3 | 1,536 | 758 | 448 | 778 | 170 |
-| 4 | 1,549 | 469 | 202 | 1,080 | 206 |
-| 5 | 1,537 | 765 | 449 | 772 | 194 |
-| 6 | 1,543 | 883 | 474 | 660 | 324 |
-| **All** | 9,249 | 4,224 | 2,314 | 5,025 | 1,291 |
+| 4 | 1,549 | 469 | 212 | 1,080 | 194 |
+| 5 | 1,537 | 790 | 470 | 747 | 194 |
+| 6 | 1,543 | 908 | 499 | 635 | 324 |
+| **All** | 9,249 | 4,324 | 2,402 | 4,925 | 1,279 |
 
-`blocked_by_robots` 273 · `done` 3,725 · `no_website` 53 · `nothing_found` 128 · `site_unreachable` 45
+`blocked_by_robots` 289 · `done` 3,799 · `no_website` 57 · `nothing_found` 132 · `site_unreachable` 47
 
 ## Evidence checks
 
@@ -50,11 +50,12 @@ The offline validator checks source URLs and dates. It matches all perk quotes
 and archived card quotes to saved text after normalizing whitespace. A match cannot establish that a claim
 is true. [Independent audits](ACCURACY.md) test meaning and missed benefits separately.
 A read requires a content page. Flagged title-only or navigation-only visits stay unread.
-Partner evidence supports benefits for 601 systems without a substantive local read.
+Partner evidence supports benefits for 600 systems without a substantive local read.
 Of these, 20 have no identifiable local website,
 0 remained unreachable after retries and
-581 still need local review. These systems stay outside the read count.
-Of the 113 provisional outages, 68 have partner evidence.
+580 still need local review. These systems stay outside the read count.
+Of the 115 provisional outages, 68 have partner evidence.
+A `nothing_found` record with an open access or identity review remains provisional.
 A missing website, blocked visit or outage
 requires individual site review. Outages also remain provisional for condition 1 until
 two later, distinct UTC retry days are documented.
@@ -439,6 +440,12 @@ two later, distinct UTC retry days are documented.
 - IL0613 — `no_website`
 - IL0637 — `blocked_by_robots`
 - IL0667 — `blocked_by_robots`
+- IL0668 — `no_website`
+- IL0695 — `site_unreachable` — initial failure details needed
+- IL0701 — `no_website`
+- IL8001 — `blocked_by_robots`
+- IL8007 — `no_website`
+- IL8030 — `site_unreachable` — initial failure details needed
 - IN0001 — `done` — local site blocked by robots ([review](../data/reviews/IN0001.json))
 - IN0005 — `done` — local site blocked by robots ([review](../data/reviews/IN0005.json))
 - IN0015 — `done` — local site blocked by robots ([review](../data/reviews/IN0015.json))
@@ -554,6 +561,7 @@ two later, distinct UTC retry days are documented.
 - MD0016 — `done` — local site blocked by robots ([review](../data/reviews/MD0016.json))
 - MD0023 — `done` — substantive read pending ([review](../data/reviews/MD0023.json))
 - MD0024 — `done` — local site blocked by robots ([review](../data/reviews/MD0024.json))
+- ME0002 — `no_website`
 - MI0010 — `done` — local site blocked by robots ([review](../data/reviews/MI0010.json))
 - MI0013 — `done` — local site blocked by robots ([review](../data/reviews/MI0013.json))
 - MI0018 — `done` — local site blocked by robots ([review](../data/reviews/MI0018.json))
@@ -846,13 +854,17 @@ two later, distinct UTC retry days are documented.
 - MT0083 — `site_unreachable` — 1/2 retry days, next eligible 2027-01-03 UTC ([review](../data/reviews/MT0083.json))
 - MT0801 — `done` — substantive read pending ([review](../data/reviews/MT0801.json))
 - MT0804 — `done` — local site `site_unreachable` — 1/2 retry days, next eligible 2027-01-03 UTC ([review](../data/reviews/MT0804.json))
-- MT0806 — `done` — substantive read pending ([review](../data/reviews/MT0806.json))
+- MT0806 — `nothing_found` — substantive read pending ([review](../data/reviews/MT0806.json))
 - NC0001 — `blocked_by_robots`
 - NC0015 — `blocked_by_robots`
 - NC0022 — `blocked_by_robots`
 - NC0025 — `blocked_by_robots`
 - NC0026 — `blocked_by_robots`
 - NC0030 — `blocked_by_robots`
+- NC0045 — `blocked_by_robots`
+- NC0054 — `blocked_by_robots`
+- NC0063 — `blocked_by_robots`
+- NC0071 — `blocked_by_robots`
 - ND0018 — `done` — substantive read pending ([review](../data/reviews/ND0018.json))
 - ND0031 — `done` — substantive read pending ([review](../data/reviews/ND0031.json))
 - ND0033 — `done` — substantive read pending ([review](../data/reviews/ND0033.json))
@@ -1001,6 +1013,17 @@ two later, distinct UTC retry days are documented.
 - NY0267 — `blocked_by_robots`
 - NY0269 — `blocked_by_robots`
 - NY0270 — `blocked_by_robots`
+- NY0272 — `blocked_by_robots`
+- NY0275 — `blocked_by_robots`
+- NY0276 — `blocked_by_robots`
+- NY0278 — `blocked_by_robots`
+- NY0282 — `blocked_by_robots`
+- NY0283 — `blocked_by_robots`
+- NY0287 — `blocked_by_robots`
+- NY0288 — `blocked_by_robots`
+- NY0289 — `blocked_by_robots`
+- NY0291 — `blocked_by_robots`
+- NY0295 — `blocked_by_robots`
 - SC0002 — `blocked_by_robots`
 - SC0004 — `done` — local site blocked by robots ([review](../data/reviews/SC0004.json))
 - SC0010 — `done` — local site blocked by robots ([review](../data/reviews/SC0010.json))

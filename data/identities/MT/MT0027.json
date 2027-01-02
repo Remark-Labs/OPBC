@@ -1,14 +1,54 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.ennislib.org/",
-    "https://www.ennislib.org/about.html",
-    "https://www.ennislib.org/find-books-or-audio.html",
-    "https://www.ennislib.org/how-do-i.html",
-    "https://www.ennislib.org/just-for-kids.html",
-    "https://www.ennislib.org/services.html",
-    "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
-    "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+  "proofs": [
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1135",
+      "date_read": "2027-01-02",
+      "snapshot": "id-aspen-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1135"
+      ],
+      "name": "Madison Valley Public Library",
+      "location": "Ennis, MT 59729-9058",
+      "website": "http://www.ennislib.org"
+    },
+    {
+      "url": "https://www.ennislib.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "id-mt27f-listed-2027-01-01.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://www.ennislib.org/services.html",
+        "https://www.ennislib.org/how-do-i.html",
+        "https://www.ennislib.org/find-books-or-audio.html",
+        "https://www.ennislib.org/about.html",
+        "https://www.ennislib.org/just-for-kids.html",
+        "https://www.ennislib.org/"
+      ],
+      "listed_by": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1135",
+      "name": "Madison Valley Public Library"
+    },
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-members-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29"
+      ],
+      "linked_to": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1135"
+    },
+    {
+      "url": "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-program-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+      ],
+      "linked_to": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=1135"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
