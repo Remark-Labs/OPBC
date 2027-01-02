@@ -3,19 +3,36 @@
     {
       "role": "library",
       "url": "https://wessingtonsprings.yoursdlibrary.org/",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-1.txt.gz",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd0073-2027-01-02.txt.gz",
       "name": "Wessington Springs Carnegie Library",
       "location": "Wessington Springs, SD",
       "sources": [
         "https://wessingtonsprings.yoursdlibrary.org/",
         "https://wessingtonsprings.yoursdlibrary.org/library-information/"
       ]
+    },
+    {
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd-od-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://southdakota.overdrive.com/support/card"
+      ],
+      "linked_to": "https://wessingtonsprings.yoursdlibrary.org/"
+    },
+    {
+      "url": "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd-titles-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx"
+      ],
+      "linked_to": "https://wessingtonsprings.yoursdlibrary.org/"
     }
   ],
-  "unresolved": [
-    "https://southdakota.overdrive.com/support/card",
-    "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx"
-  ],
+  "unresolved": [],
   "attempted": null
 }

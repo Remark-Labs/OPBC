@@ -3,8 +3,8 @@
     {
       "role": "library",
       "url": "https://www.centervillecommunitylibrary.com/home/about-us",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-1.txt.gz",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd0006-2027-01-02.txt.gz",
       "name": "Centerville Community Library",
       "location": "Centerville, SD",
       "sources": [
@@ -12,12 +12,38 @@
         "https://www.centervillecommunitylibrary.com/home/about-us",
         "https://www.centervillecommunitylibrary.com/home/services"
       ]
+    },
+    {
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd-od-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://southdakota.overdrive.com/support/card"
+      ],
+      "linked_to": "https://www.centervillecommunitylibrary.com/home/about-us"
+    },
+    {
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd-parks-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/sdstateparks/participating.aspx"
+      ],
+      "linked_to": "https://www.centervillecommunitylibrary.com/home/about-us"
+    },
+    {
+      "url": "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd-titles-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx"
+      ],
+      "linked_to": "https://www.centervillecommunitylibrary.com/home/about-us"
     }
   ],
-  "unresolved": [
-    "https://southdakota.overdrive.com/support/card",
-    "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx",
-    "https://library.sd.gov/sdstateparks/participating.aspx"
-  ],
+  "unresolved": [],
   "attempted": null
 }

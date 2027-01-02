@@ -3,18 +3,26 @@
     {
       "role": "library",
       "url": "https://bellefourche.yoursdlibrary.org/",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-1.txt.gz",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd0116-2027-01-02.txt.gz",
       "name": "Belle Fourche Public Library",
       "location": "Belle Fourche, SD",
       "sources": [
         "https://bellefourche.yoursdlibrary.org/",
         "https://bellefourche.yoursdlibrary.org/library-information/"
       ]
+    },
+    {
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd-parks-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/sdstateparks/participating.aspx"
+      ],
+      "linked_to": "https://bellefourche.yoursdlibrary.org/"
     }
   ],
-  "unresolved": [
-    "https://library.sd.gov/sdstateparks/participating.aspx"
-  ],
+  "unresolved": [],
   "attempted": null
 }

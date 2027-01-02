@@ -1,0 +1,21 @@
+{
+  "https://library.sd.gov/sdstateparks/participating.aspx": {
+    "state": "SD",
+    "role": "state_library",
+    "heading": "Check Out South Dakota State Parks",
+    "match": "name_city"
+  },
+  "https://southdakota.overdrive.com/support/card": {
+    "state": "SD",
+    "role": "vendor",
+    "heading": "Support - South Dakota Digital Consortium - OverDrive",
+    "match": "name"
+  },
+  "https://library.sd.gov/LIB/ERD/TitlesToGo.aspx": {
+    "state": "SD",
+    "role": "state_library",
+    "heading": "South Dakota Titles To Go eBook Consortium",
+    "match": "program",
+    "membership_url": "https://southdakota.overdrive.com/support/card"
+  }
+}

@@ -3,17 +3,25 @@
     {
       "role": "library",
       "url": "https://nwregional.yoursdlibrary.org/",
-      "date_read": "2027-01-01",
-      "snapshot": "2027-01-01-sd115-home.txt.gz",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd0115-2027-01-02.txt.gz",
       "name": "Northwest Regional Library",
       "location": "Buffalo SD",
       "sources": [
         "https://nwregional.yoursdlibrary.org/"
       ]
+    },
+    {
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd-parks-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/sdstateparks/participating.aspx"
+      ],
+      "linked_to": "https://nwregional.yoursdlibrary.org/"
     }
   ],
-  "unresolved": [
-    "https://library.sd.gov/sdstateparks/participating.aspx"
-  ],
+  "unresolved": [],
   "attempted": null
 }

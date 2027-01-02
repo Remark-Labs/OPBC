@@ -174,9 +174,9 @@ def check_review(review, status):
 
 def validate(root):
     if __package__:
-        from .identity import baseline, check_identity, identity_path
+        from .identity import baseline, check_identity, identity_path, name_counts, partner_registry
     else:
-        from identity import baseline, check_identity, identity_path
+        from identity import baseline, check_identity, identity_path, name_counts, partner_registry
     legacy = baseline(root)
     taxonomy = load(root / "data/taxonomy.json")
     fields(taxonomy, TYPES)
@@ -189,6 +189,13 @@ def validate(root):
                 text(value, k)
     libraries = load(root / "data/libraries.json")
     roster = {lib["id"]: lib for lib in libraries}
+    rules, names = partner_registry(root), name_counts(libraries)
+    aliases = load(root / "data/identity-aliases.json")
+    for key, alias in aliases.items():
+        require(key in roster, "unknown library alias")
+        fields(alias, {"name", "url", "address", "zip"})
+        for field in alias:
+            text(alias[field], field)
     states = {lib["id"]: lib["state"] for lib in libraries}
     require(len(libraries) == len(states) == 9249 and list(states) == sorted(states),
             "expected 9,249 unique, sorted library IDs")
@@ -220,7 +227,7 @@ def validate(root):
             identity_file = identity_path(root, lib)
             require(identity_file.is_file() and not identity_file.is_symlink(),
                     "missing source identity file")
-            check_identity(lib, record, load(identity_file), folder, legacy.get(path.stem))
+            check_identity(lib, record, load(identity_file), folder, legacy.get(path.stem), rules, names, aliases)
             count += 1
         except (ValueError, TypeError, OSError, EOFError) as exc:
             errors.append(f"{path.relative_to(root)}: {exc}")

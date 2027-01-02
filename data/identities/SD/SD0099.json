@@ -3,8 +3,8 @@
     {
       "role": "library",
       "url": "https://plattepubliclibrary.wordpress.com/",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-1.txt.gz",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd0099-2027-01-02.txt.gz",
       "name": "Platte Public Library",
       "location": "Platte, South Dakota",
       "sources": [
@@ -22,11 +22,28 @@
       "sources": [
         "https://platte.yoursdlibrary.org/"
       ]
+    },
+    {
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd-od-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://southdakota.overdrive.com/support/card"
+      ],
+      "linked_to": "https://plattepubliclibrary.wordpress.com/"
+    },
+    {
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd-parks-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/sdstateparks/participating.aspx"
+      ],
+      "linked_to": "https://plattepubliclibrary.wordpress.com/"
     }
   ],
-  "unresolved": [
-    "https://library.sd.gov/sdstateparks/participating.aspx",
-    "https://southdakota.overdrive.com/support/card"
-  ],
+  "unresolved": [],
   "attempted": null
 }

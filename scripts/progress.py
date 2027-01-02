@@ -1,8 +1,8 @@
 """Compute the coordinator's checkpoint report from the current checkout, offline."""
 import argparse
-from urllib.parse import urlsplit
 from collections import Counter
 from datetime import date, datetime, timedelta, timezone
+from urllib.parse import urlsplit
 
 if __package__:
     from .validate import ROOT, STATUSES, check_review, load, validate
@@ -12,13 +12,18 @@ else:
 
 def identity_summary(root):
     results = Counter()
+    owner = {state: i for i in range(1, 7) for state in
+             (root / f"shards/shard-{i}.txt").read_text().split()}
     for path in (root / "data/identities").glob("??/*.json"):
         info = load(path)
         results["checked"] += 1
-        results["proven_sites"] += len(info["proofs"])
-        results["pending_sites"] += len({urlsplit(u).netloc.lower() for u in info["unresolved"]})
+        unresolved = {urlsplit(u).netloc.lower() for u in info["unresolved"]}
+        matched = {urlsplit(p["url"]).netloc.lower() for p in info["proofs"]}
+        results["proven_sites"] += len(matched - unresolved)
+        results["pending_sites"] += len(unresolved)
         if info["unresolved"]:
             results["flagged"] += 1
+            results[owner[path.parent.name]] += 1
             record = load(root / "perks" / path.parent.name / path.name)
             results["flagged_perks"] += len(record["perks"])
         elif info["attempted"]:
@@ -163,11 +168,11 @@ def render(root, day):
         "See [the per-library files](../data/identities) for exact URLs and [the rules](SCHEMA.md#source-identity) for proof requirements.",
         "Records with unresolved sources are excluded from local reads. Their archived claims remain under review.", "",
         "## Library records by shard", "",
-        "| Shard | Assigned | Files | Read | Missing files |",
-        "| --- | ---: | ---: | ---: | ---: |",
-        *(f"| {i} | {total[i]:,} | {seen[i]:,} | {read[i]:,} | {total[i]-seen[i]:,} |"
+        "| Shard | Assigned | Files | Read | Missing files | Identity pending |",
+        "| --- | ---: | ---: | ---: | ---: | ---: |",
+        *(f"| {i} | {total[i]:,} | {seen[i]:,} | {read[i]:,} | {total[i]-seen[i]:,} | {audit[i]:,} |"
           for i in sorted(total)),
-        f"| **All** | {size:,} | {records:,} | {visited:,} | {missing:,} |", "",
+        f"| **All** | {size:,} | {records:,} | {visited:,} | {missing:,} | {audit['flagged']:,} |", "",
         " · ".join(f"`{s}` {statuses[s]:,}" for s in sorted(STATUSES)), "",
         "## Evidence checks", "",
         "The offline validator checks source URLs and dates. It matches all perk quotes",

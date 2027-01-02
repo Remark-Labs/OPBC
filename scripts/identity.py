@@ -4,10 +4,10 @@ import hashlib
 import json
 import re
 import unicodedata
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import parse_qs, urlsplit
 
 if __package__:
     from .validate import fields, load, page_key, require, text
@@ -76,9 +76,12 @@ def space(s):
     return " ".join(s.split())
 
 
+def plain(s):
+    return "".join(c for c in unicodedata.normalize("NFD", s) if not unicodedata.combining(c))
+
+
 def words(s):
-    s = unicodedata.normalize("NFKD", s.casefold().replace("&", " and "))
-    return re.findall(r"[a-z0-9]+", "".join(c for c in s if not unicodedata.combining(c)))
+    return re.findall(r"[a-z0-9]+", plain(s.casefold().replace("&", " and ")))
 
 
 def location_re(lib):
@@ -118,8 +121,76 @@ def tenant(url):
     return []
 
 
-def check_proof(proof, lib, record, folder):
-    fields(proof, {"role", "url", "date_read", "snapshot", "name", "location", "sources"})
+def partner_registry(root):
+    partners = load(root / "data/partners.json")
+    for url, rule in partners.items():
+        program = rule.get("match") == "program"
+        fields(rule, {"role", "state", "heading", "match"} | ({"membership_url"} if program else set()))
+        require(rule["role"] in {"state_library", "vendor", "parent"} and rule["state"] in STATE_NAMES,
+                "expected partner role and jurisdiction")
+        text(rule["heading"], "specific partner page heading")
+        require(rule["match"] in {"name", "name_city", "program"}, "unknown partner match")
+        if program:
+            member = partners.get(rule["membership_url"], {})
+            require(rule["role"] == "state_library" and member.get("state") == rule["state"]
+                    and member.get("match") in {"name", "name_city"}, "missing named membership list")
+    return partners
+
+
+def name_key(lib):
+    return lib["state"], tuple(words(lib["name"]))
+
+
+def name_counts(libraries):
+    return Counter(name_key(lib) for lib in libraries)
+
+
+def check_link(proof, lib, lines, rules, anchors, names):
+    url = proof["url"]
+    rule = rules.get(url)
+    require(rule and proof["role"] == rule["role"] and lib["state"] == rule["state"],
+            "wrong jurisdiction or unregistered partner")
+    require(proof["sources"] == [url], "linked proof covers only the registered page")
+    require(rule["heading"] in lines, "partner heading missing")
+    require(proof["linked_to"] in anchors, "partner lacks a direct local identity")
+    if rule["match"] == "program":
+        # This page explains the program. The separately validated directory
+        # entry establishes participation in that particular program.
+        return
+    if rule["match"] == "name":
+        require(names.get(name_key(lib)) == 1, "ambiguous member name within this state")
+    for i, line in enumerate(lines):
+        if name_re(lib).fullmatch(plain(line)):
+            if rule["match"] == "name" or (i + 1 < len(lines) and words(lines[i+1]) == words(lib["city"])):
+                return
+    raise ValueError("no exact member entry for this library")
+
+
+def check_alias(proof, lib, raw, aliases):
+    alias = aliases.get(lib["id"])
+    require(alias and proof["role"] == "library" and alias["url"] == proof["url"]
+            and alias["name"] == proof["name"], "library name differs from roster")
+    # Accept common written variants of the same street type, never a
+    # different street number or a switch from Street to Avenue.
+    forms = {"street": "st", "avenue": "ave", "road": "rd", "boulevard": "blvd",
+             "north": "n", "south": "s", "east": "e", "west": "w"}
+
+    def street(value):
+        return " ".join(forms.get(w, w) for w in words(value))
+
+    expected = street(alias["address"])
+    actual = street(raw)
+    pattern = (r"(?<!\w)" + re.escape(expected) + r"(?: (?:suite|ste) [a-z0-9]+)? " +
+               re.escape(street(proof["location"])) + " " + re.escape(alias["zip"]) + r"(?!\d)")
+    require(re.search(pattern, actual) and proof["name"] in raw and proof["location"] in raw
+            and abs(raw.index(proof["name"]) - raw.index(proof["location"])) < 650,
+            "alternate library name needs the matching survey address and ZIP")
+
+
+def check_proof(proof, lib, record, folder, rules, anchors, names, aliases):
+    linked = "linked_to" in proof
+    required = {"role", "url", "date_read", "snapshot", "sources"}
+    fields(proof, required | ({"linked_to"} if linked else {"name", "location"}))
     require(proof["role"] in {"library", "parent", "state_library", "vendor"}, "invalid site role")
     key = page_key(proof)
     if host(proof["url"]).endswith(".overdrive.com"):
@@ -132,6 +203,14 @@ def check_proof(proof, lib, record, folder):
     require(isinstance(urls, list) and urls and len(urls) == len(set(urls)), "invalid identity sources")
     require(proof["url"] in urls and all(host(u) == host(proof["url"]) and
             tenant(u) == tenant(proof["url"]) for u in urls), "unrelated source in identity proof")
+    for url in urls:
+        if urlsplit(url).hostname == "libs.ne.gov":
+            query = {k.casefold(): v for k, v in parse_qs(urlsplit(url).query).items()}
+            if "libid" in query:
+                require(query["libid"] == [lib["id"]], "different library ID on shared Nebraska host")
+            if "city" in query:
+                require(len(query["city"]) == 1 and words(query["city"][0]) == words(lib["city"]),
+                        "different city on shared Nebraska host")
     filename = proof["snapshot"]
     text(filename, "identity snapshot")
     for page in record["pages_read"]:
@@ -142,14 +221,21 @@ def check_proof(proof, lib, record, folder):
             and not file.is_symlink() and file.resolve().is_relative_to(folder.resolve()),
             "unsafe identity snapshot")
     with gzip.open(file, "rt", encoding="utf-8") as f:
-        body = space(f.read())
+        raw = f.read()
+    if linked:
+        lines = [space(line) for line in raw.splitlines() if line.strip()]
+        check_link(proof, lib, lines, rules, anchors, names)
+        return urls
+    body = space(raw)
     for field in ("name", "location"):
         text(proof[field], field)
         require(space(proof[field]) in body, f"identity {field} absent from snapshot")
-    require(name_re(lib).fullmatch(space(proof["name"])), "library name differs from roster")
-    require(location_re(lib).fullmatch(space(proof["location"])), "city or state differs from roster")
+    if not name_re(lib).fullmatch(plain(space(proof["name"]))):
+        check_alias(proof, lib, raw, aliases)
+    require(location_re(lib).fullmatch(plain(space(proof["location"]))), "city or state differs from roster")
     if proof["role"] != "library":
         # Avoid joining one entry's name to an unrelated city in a long directory.
+        body = plain(body)
         require(any(abs(n.start() - c.start()) < 350 for n in name_re(lib).finditer(body)
                     for c in location_re(lib).finditer(body)), "partner must identify this library together")
     return urls
@@ -160,13 +246,19 @@ def digest(record):
                                      separators=(",", ":")).encode()).hexdigest()
 
 
-def check_identity(lib, record, identity, folder, legacy=None):
+def check_identity(lib, record, identity, folder, legacy=None, rules=None, names=None, aliases=None):
     fields(identity, {"proofs", "unresolved", "attempted"})
     require(isinstance(identity["proofs"], list), "expected identity proofs")
     expected = {p["url"] for p in record["pages_read"]}
     proven = set()
+    rules = rules or {}
+    anchors = {p["url"] for p in identity["proofs"] if p["role"] == "library" and "linked_to" not in p}
+    member_links = {(p["url"], p["linked_to"]) for p in identity["proofs"] if "linked_to" in p}
     for proof in identity["proofs"]:
-        urls = check_proof(proof, lib, record, folder)
+        urls = check_proof(proof, lib, record, folder, rules, anchors, names or {}, aliases or {})
+        if "linked_to" in proof and rules[proof["url"]]["match"] == "program":
+            required = (rules[proof["url"]]["membership_url"], proof["linked_to"])
+            require(required in member_links, "no matching program membership proof")
         require(proven.isdisjoint(urls), "duplicate identity proof")
         proven.update(urls)
     pending = identity["unresolved"]

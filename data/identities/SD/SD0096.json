@@ -3,8 +3,8 @@
     {
       "role": "library",
       "url": "https://www.gregorylibrary.com/",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-1.txt.gz",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd0096-2027-01-02.txt.gz",
       "name": "Gregory Public Library",
       "location": "Gregory, SD",
       "sources": [
@@ -15,11 +15,28 @@
         "https://www.gregorylibrary.com/sd-titles-to-go.html",
         "https://www.gregorylibrary.com/services.html"
       ]
+    },
+    {
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd-od-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://southdakota.overdrive.com/support/card"
+      ],
+      "linked_to": "https://www.gregorylibrary.com/"
+    },
+    {
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd-parks-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/sdstateparks/participating.aspx"
+      ],
+      "linked_to": "https://www.gregorylibrary.com/"
     }
   ],
-  "unresolved": [
-    "https://library.sd.gov/sdstateparks/participating.aspx",
-    "https://southdakota.overdrive.com/support/card"
-  ],
+  "unresolved": [],
   "attempted": null
 }

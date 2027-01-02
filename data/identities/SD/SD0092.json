@@ -3,19 +3,36 @@
     {
       "role": "library",
       "url": "https://www.city.redfield-sd.com/departments/carnegie-library",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-1.txt.gz",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd0092-2027-01-02.txt.gz",
       "name": "Redfield Carnegie Library",
       "location": "Redfield, SD",
       "sources": [
         "https://www.city.redfield-sd.com/departments/carnegie-library",
         "https://www.city.redfield-sd.com/departments/carnegie-library/inside-the-library"
       ]
+    },
+    {
+      "url": "https://southdakota.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd-od-2027-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://southdakota.overdrive.com/support/card"
+      ],
+      "linked_to": "https://www.city.redfield-sd.com/departments/carnegie-library"
+    },
+    {
+      "url": "https://library.sd.gov/sdstateparks/participating.aspx",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-sd-parks-2027-01-02.txt.gz",
+      "role": "state_library",
+      "sources": [
+        "https://library.sd.gov/sdstateparks/participating.aspx"
+      ],
+      "linked_to": "https://www.city.redfield-sd.com/departments/carnegie-library"
     }
   ],
-  "unresolved": [
-    "https://library.sd.gov/sdstateparks/participating.aspx",
-    "https://southdakota.overdrive.com/support/card"
-  ],
+  "unresolved": [],
   "attempted": null
 }
