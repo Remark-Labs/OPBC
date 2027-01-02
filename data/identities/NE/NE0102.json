@@ -1,0 +1,30 @@
+{
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://libs.ne.gov/?LibID=NE0102",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Greenwood Public Library",
+      "location": "Greenwood, Nebraska",
+      "sources": [
+        "https://libs.ne.gov/?LibID=NE0102",
+        "https://libs.ne.gov/services.asp?LibID=NE0102",
+        "https://libs.ne.gov/Policies.asp?City=Greenwood"
+      ]
+    },
+    {
+      "role": "vendor",
+      "url": "https://greenwood.biblionix.com/catalog/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-2.txt.gz",
+      "name": "Greenwood Public Library",
+      "location": "Greenwood, NE",
+      "sources": [
+        "https://greenwood.biblionix.com/catalog/"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "attempted": null
+}

@@ -1,0 +1,30 @@
+{
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://libs.ne.gov/?LibID=NE0083",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Exeter Public Library",
+      "location": "Exeter, Nebraska",
+      "sources": [
+        "https://libs.ne.gov/?LibID=NE0083",
+        "https://libs.ne.gov/services.asp?LibID=NE0083",
+        "https://libs.ne.gov/Policies.asp?City=Exeter"
+      ]
+    },
+    {
+      "role": "vendor",
+      "url": "https://exeter.biblionix.com/catalog/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-2.txt.gz",
+      "name": "Exeter Public Library",
+      "location": "Exeter, NE",
+      "sources": [
+        "https://exeter.biblionix.com/catalog/"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "attempted": null
+}
