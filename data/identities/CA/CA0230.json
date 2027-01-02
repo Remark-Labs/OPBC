@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.lalawlibrary.org/",
-    "https://www.lalawlibrary.org/legal-research/research-databases/on-site-resources",
-    "https://www.lalawlibrary.org/services-rentals/borrower-information",
-    "https://www.lalawlibrary.org/services-rentals/borrower-information/borrowing-rules",
-    "https://www.lalawlibrary.org/services-rentals/borrower-information/fees-fines",
-    "https://www.lalawlibrary.org/services-rentals/computer-usage",
-    "https://www.lalawlibrary.org/services-rentals/e-delivery",
-    "https://www.lalawlibrary.org/services-rentals/inter-library-loan"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.lalawlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "LA Law Library",
+      "location": "Los Angeles, CA",
+      "sources": [
+        "https://www.lalawlibrary.org/",
+        "https://www.lalawlibrary.org/services-rentals/borrower-information",
+        "https://www.lalawlibrary.org/services-rentals/borrower-information/borrowing-rules",
+        "https://www.lalawlibrary.org/services-rentals/borrower-information/fees-fines",
+        "https://www.lalawlibrary.org/services-rentals/computer-usage",
+        "https://www.lalawlibrary.org/services-rentals/inter-library-loan",
+        "https://www.lalawlibrary.org/services-rentals/e-delivery",
+        "https://www.lalawlibrary.org/legal-research/research-databases/on-site-resources"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

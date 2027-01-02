@@ -24,6 +24,21 @@
     "heading": "Support - Chautauqua-Cattaraugus Library System - OverDrive",
     "match": "name"
   },
+  "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29": {
+    "state": "MT",
+    "role": "state_library",
+    "heading": "MontanaLibrary2Go",
+    "match": "name_city",
+    "directory_prefix": "https://mslservices.mt.gov/ASPeN/Organizations/Organization_Detail?Organization_ID=",
+    "entry_type": "Library - Public"
+  },
+  "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/": {
+    "state": "MT",
+    "role": "state_library",
+    "heading": "MontanaLibrary2Go Introduction | Montana State Library",
+    "match": "program",
+    "membership_url": "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29"
+  },
   "https://gldl.overdrive.com/support/card": {
     "state": "MI",
     "role": "vendor",

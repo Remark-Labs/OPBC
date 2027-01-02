@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://mrlinfo.org/",
-    "https://mrlinfo.org/borrowlibrary/",
-    "https://mrlinfo.org/faq/",
-    "https://mrlinfo.org/getlibrarycard/",
-    "https://mrlinfo.org/museum-passes/",
-    "https://mrlinfo.org/online-resources/",
-    "https://mrlinfo.org/research-main/",
-    "https://mrlinfo.org/tech-hub/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://mrlinfo.org/faq/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Morrisson-Reeves Library",
+      "location": "Richmond, Indiana",
+      "sources": [
+        "https://mrlinfo.org/",
+        "https://mrlinfo.org/getlibrarycard/",
+        "https://mrlinfo.org/museum-passes/",
+        "https://mrlinfo.org/online-resources/",
+        "https://mrlinfo.org/faq/",
+        "https://mrlinfo.org/research-main/",
+        "https://mrlinfo.org/borrowlibrary/",
+        "https://mrlinfo.org/tech-hub/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

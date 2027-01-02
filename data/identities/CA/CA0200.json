@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://moval.org/mv-library/",
-    "https://moval.org/mv-library/library-card.html",
-    "https://moval.org/mv-library/library-ebooks.html",
-    "https://moval.org/mv-library/policies.html"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://moval.org/mv-library/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Moreno Valley Public Library",
+      "location": "Moreno Valley, CA",
+      "sources": [
+        "https://moval.org/mv-library/",
+        "https://moval.org/mv-library/library-card.html",
+        "https://moval.org/mv-library/library-ebooks.html",
+        "https://moval.org/mv-library/policies.html"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

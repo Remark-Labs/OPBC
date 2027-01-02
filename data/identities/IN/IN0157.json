@@ -1,11 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://alexlibrary.net/",
-    "https://alexlibrary.net/about/",
-    "https://alexlibrary.net/history-and-genealogy/",
-    "https://alexlibrary.net/resources/",
-    "https://alexlibrary.net/using-the-library/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://alexlibrary.net/ampl-history/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Alexandria-Monroe Public Library",
+      "location": "Alexandria, IN",
+      "sources": [
+        "https://alexlibrary.net/",
+        "https://alexlibrary.net/using-the-library/",
+        "https://alexlibrary.net/resources/",
+        "https://alexlibrary.net/history-and-genealogy/",
+        "https://alexlibrary.net/about/",
+        "https://alexlibrary.net/ampl-history/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

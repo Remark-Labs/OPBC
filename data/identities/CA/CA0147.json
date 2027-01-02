@@ -1,13 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.trinitycounty.org/292/Library",
-    "https://www.trinitycounty.org/294/Cards",
-    "https://www.trinitycounty.org/328/Databases",
-    "https://www.trinitycounty.org/329/Digital-Media",
-    "https://www.trinitycounty.org/332/Services",
-    "https://www.trinitycounty.org/333/Library-Services-for-People-with-Print-D",
-    "https://www.trinitycounty.org/339/Library-To-Go"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.trinitycounty.org/292/Library",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Trinity County Library",
+      "location": "Weaverville, CA",
+      "sources": [
+        "https://www.trinitycounty.org/292/Library",
+        "https://www.trinitycounty.org/294/Cards",
+        "https://www.trinitycounty.org/332/Services",
+        "https://www.trinitycounty.org/328/Databases",
+        "https://www.trinitycounty.org/329/Digital-Media",
+        "https://www.trinitycounty.org/333/Library-Services-for-People-with-Print-D",
+        "https://www.trinitycounty.org/339/Library-To-Go"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

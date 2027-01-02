@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://crownpointlibrary.org/",
-    "https://crownpointlibrary.org/about/meeting-rooms/",
-    "https://crownpointlibrary.org/about/policies/",
-    "https://crownpointlibrary.org/digital-library/",
-    "https://crownpointlibrary.org/get-a-library-card/",
-    "https://crownpointlibrary.org/reader-resources/",
-    "https://crownpointlibrary.org/research/",
-    "https://crownpointlibrary.org/research/new-research-sub-page/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://crownpointlibrary.org/about/policies/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Crown Point Community Library",
+      "location": "Crown Point, IN",
+      "sources": [
+        "https://crownpointlibrary.org/",
+        "https://crownpointlibrary.org/get-a-library-card/",
+        "https://crownpointlibrary.org/digital-library/",
+        "https://crownpointlibrary.org/research/",
+        "https://crownpointlibrary.org/research/new-research-sub-page/",
+        "https://crownpointlibrary.org/about/meeting-rooms/",
+        "https://crownpointlibrary.org/about/policies/",
+        "https://crownpointlibrary.org/reader-resources/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

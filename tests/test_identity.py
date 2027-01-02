@@ -178,3 +178,26 @@ class IdentityTests(unittest.TestCase):
         self.proof["location"] = "Utqiagvik, AK"
         with self.assertRaisesRegex(ValueError, "absent"):
             self.check()
+
+    def test_official_directory_links_only_public_members(self):
+        base = "https://state.example/details?id="
+        direct = base + "91"
+        self.proof.update(role="state_library", url=direct, sources=[direct])
+        self.record["pages_read"][0]["url"] = direct
+        url = "https://state.example/members"
+        text = "Illinois Consortium\nSpringfield Public Library\nSpringfield\nLibrary - Public"
+        self.add_link(url, "name_city", text, "state_library")
+        self.meta["proofs"][1]["linked_to"] = direct
+        with self.assertRaisesRegex(ValueError, "approved state directory"):
+            self.linked()
+        self.registry[url].update(directory_prefix=base, entry_type="Library - Public")
+        self.assertTrue(self.linked())
+        f = self.folder / "partner-name_city.txt.gz"
+        for kind in ("Branch", "Academic"):
+            f.write_bytes(gzip.compress(text.replace("Library - Public", "Library - " + kind).encode()))
+            with self.assertRaisesRegex(ValueError, "no exact member"):
+                self.linked()
+        f.write_bytes(gzip.compress(text.encode()))
+        self.proof["role"] = "vendor"
+        with self.assertRaisesRegex(ValueError, "approved state directory"):
+            self.linked()

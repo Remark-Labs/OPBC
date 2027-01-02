@@ -1,5 +1,17 @@
 # Decisions
 
+## 2027-01-02 · Worker 5 · Identity review 7
+
+- IN0201’s Brownsburg Library address and ZIP match the FY 2024 administrative entity record. IN0216 explicitly locates the main branch in Nashville. IN0229 supplies the library name and street address on the contact page.
+- IN0205 mentions Plainfield as a subject of local history publications. IN0218 gives the former location of a high school. IN0228 gives a health department address. None confirms the library’s location. Kept them unresolved.
+- IN0198, IN0212, IN0220, IN0225, IN0226 and IN0230 have shared sources without independent library proof. The other unresolved systems exhausted eight pages without a verified match for every source.
+
+## 2027-01-02 · Worker 5 · Identity review 6
+
+- The FY 2024 administrative entity file confirms the public street and ZIP for AR0027, AR0071, ID0060, ID0062, IN0031, IN0036 and IN0168 despite different name forms. Registered only their precise library pages. Also checked the archive checksum and confirmed the earlier AR0078 address.
+- IN0002’s town page identifies Odon Winklepleck Public Library. The survey street, ZIP and telephone number all match. Proved only that municipal URL. The town’s linked odon.lib.in.us page contained hosting support text and remains unresolved. No perk or card claim relies on it.
+- IN0175’s state-hosted local library profile confirms Linton. Its vendor page remains unresolved. IN0169 and IN0182 already have local evidence but lack complete partner proofs. Retained the shared-page cases without local evidence as unresolved. IN0159’s history collection describes research about Pendleton, Indiana, which does not establish the library’s own location.
+
 ## 2027-01-02 · Worker 5 · Identity review 5
 
 - IN0064, IN0110 and IN0119 identify the library and location together on their contact pages. IN0115’s room list gives the Wyandotte and Wea Prairie branches in Lafayette. Excluded the West Lafayette entry from the identity excerpt.
@@ -30,6 +42,12 @@
 - AR0004 and AR0007 remain open for coordinator review of regional headquarters and member locations. AR0062 uses Mount Ida instead of the roster’s Mt. Ida and cites two separate member libraries.
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
+
+## 2027-01-02 · Montana identity review and worker updates through PR #276
+
+- Resolved 29 flagged systems with 87 dated page entries. Re-read 20 local sites and nine public Montana State Library directory profiles. Read the [participant list](https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29) and [program description](https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/) once each, then retained the applicable excerpts for each system. Compared the 192 existing perks and every card claim against the prior records. No confirmed wrong assignments, removals or re-citations.
+- A direct public state directory entry can support a state program when it contains the full name, city and state. Require the exact registered directory path with a numeric profile ID, the same jurisdiction and the exact member name, city and public-library classification in the list. The directory does not count as a local read. All existing local access reviews and retry dates are unchanged.
+- Left the Butte singular/plural discrepancy, North Jefferson district versus individual locations and Woodenlegs’ academic classification unresolved. Woodenlegs also describes a community role. The state participant row alone does not establish eligibility for community borrowers. Never count the excluded or unavailable local sites as re-read based on directory evidence.
 
 ## 2027-01-02 · Identity re-reads and membership evidence through PR #263
 
@@ -4863,6 +4881,15 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, source review CA0145–CA0241
+
+- Verified 10 systems. CA0147, CA0206, CA0212 and CA0230 use alternate names backed by the original survey street and ZIP. CA0159 lists its current contact at 915 8th Street in Marysville. The survey gives 303 Second Street in the same city. The full system name matches.
+- CA0208. Verified the library on www.moorparkca.gov. The separate online resources host lists City Hall without the full library name. Left that URL open.
+- CA0216. County Counsel gives the law library location as 1299 Gold Hunter Road, San Andreas. The complete city and state at 891 Mountain Ranch Road belong to the clerk. Kept the law library unresolved.
+- CA0224 and CA0240. Court pages name the law libraries separately from the courthouse addresses. The first address adds West and the second omits the survey suite. Neither established the exact name and location together.
+- CA0196. The local address uses HWY111 where the survey gives HIGHWAY 111. Preserved that difference for review.
+- CA0145, CA0148, CA0157, CA0163, CA0165, CA0167, CA0168, CA0197, CA0221 and CA0241. Available pages lacked the required name and location together for every host.
+
 ## Worker 2, 2027-01-02, source review CA0094–CA0141 and earlier aliases
 
 - Verified 15 of the next 25 systems and four earlier records. Matched the street and ZIP from the original FY 2024 administrative entity file to the local name and address on a single page for CA0003, CA0004, CA0019, CA0022 and CA0135. Preserved the local names and exact URLs in the alias registry.
@@ -5035,6 +5062,14 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NY0040, NY0049 and NY0053. Linked the exact Chautauqua-Cattaraugus OverDrive membership page to independently verified local pages after checking unique statewide names. This confirms membership only. The older generic borrowing citations still need separate benefit review.
 - NY0069, NY0072 and NY0082. Matched the public names at Belmont, Cuba and Watkins Glen to street and ZIP in the checksum-verified FY 2024 administrative entity survey. The names differ by word order, legal suffix or district wording. Kept the public names verbatim and used only the local URLs with matching addresses.
 - NY0023. The county system page has the matching street and ZIP but is a parent profile. Left it unresolved because the alternate name rule requires a local library proof. NY0041 uses Broad St. where the survey has Broad Street Extension. Did not treat these addresses as identical.
+
+## 2027-01-02 · Worker 1 · New York identity review through Moravia
+
+- NY0104, NY0126 and NY0132. Confirmed Champlain’s own Google Sites pages and the Clinton-Essex-Franklin profiles for Paine Memorial in Willsboro and Tupper Lake Public Library. Checked the system pages against their corresponding member profiles.
+- NY0095, NY0115, NY0129, NY0137 and NY0138. The public names at Savona, Essex, Akwesasne, Fair Haven and Moravia differ from survey names. Checked each street and ZIP against the original FY 2024 administrative entity file. In Savona and Essex, the mailing boxes between street and locality are omitted with a blank line separating the excerpts. Only Fair Haven has complete coverage across all sources.
+- NY0112, NY0117, NY0127 and NY0134. Left Au Sable Forks versus Ausable Forks, NY-73 versus Main Street, State Route 86 versus Route 86 and 176 versus 176–178 Genesee Street pending. [Seymour’s About page](https://seymourlibrary.org/about/) again lists 176 on January 2. This was the eighth page checked.
+- NY0113 and NY0122. The parent directory uses shorter names for Hammond and Black Watch. The Ticonderoga municipal footer lists 132 Montcalm Street, while the library listing and survey use 99. The municipal footer cannot establish the library address.
+- NY0138. The former directory domain hosts an independent guide. No citation uses that page. Preserved the visit as unresolved. The address at [Powers Library](https://powerslibraryny.org/) matches the survey. This proof covers only that host.
 
 ### Worker 3 · Third identity review, after PR #264
 

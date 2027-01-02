@@ -3,8 +3,8 @@
     {
       "role": "library",
       "url": "https://rooseveltcountylibrary.org/",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-1.txt.gz",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt0082-2027-01-02.txt.gz",
       "name": "Roosevelt County Library",
       "location": "WOLF POINT MT",
       "sources": [
@@ -13,11 +13,28 @@
         "https://rooseveltcountylibrary.org/library-card",
         "https://rooseveltcountylibrary.org/services"
       ]
+    },
+    {
+      "url": "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-members-2027-01-02.txt.gz",
+      "role": "state_library",
+      "linked_to": "https://rooseveltcountylibrary.org/",
+      "sources": [
+        "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29"
+      ]
+    },
+    {
+      "url": "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mt-program-2027-01-02.txt.gz",
+      "role": "state_library",
+      "linked_to": "https://rooseveltcountylibrary.org/",
+      "sources": [
+        "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
+      ]
     }
   ],
-  "unresolved": [
-    "https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29",
-    "https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/"
-  ],
+  "unresolved": [],
   "attempted": null
 }

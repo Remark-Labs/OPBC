@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.victorvilleca.gov/Government/City-Departments/Library",
-    "https://www.victorvilleca.gov/Government/City-Departments/Library/Digital-Resources",
-    "https://www.victorvilleca.gov/Government/City-Departments/Library/Passport-Services",
-    "https://www.victorvilleca.gov/Government/City-Departments/Library/Zip-Books"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.victorvilleca.gov/Government/City-Departments/Library",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Victorville City Library",
+      "location": "Victorville, CA",
+      "sources": [
+        "https://www.victorvilleca.gov/Government/City-Departments/Library",
+        "https://www.victorvilleca.gov/Government/City-Departments/Library/Digital-Resources",
+        "https://www.victorvilleca.gov/Government/City-Departments/Library/Zip-Books",
+        "https://www.victorvilleca.gov/Government/City-Departments/Library/Passport-Services"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

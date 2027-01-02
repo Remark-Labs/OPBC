@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://lawlibrary.alamedacountyca.gov/",
-    "https://lawlibrary.alamedacountyca.gov/copy-print-fax/",
-    "https://lawlibrary.alamedacountyca.gov/document-delivery/",
-    "https://lawlibrary.alamedacountyca.gov/library-cards-borrowing/",
-    "https://lawlibrary.alamedacountyca.gov/library-databases/",
-    "https://lawlibrary.alamedacountyca.gov/library-research-guides/",
-    "https://lawlibrary.alamedacountyca.gov/meeting-rooms/",
-    "https://lawlibrary.alamedacountyca.gov/reference-services/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://lawlibrary.alamedacountyca.gov/library-cards-borrowing/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Alameda County Law Library",
+      "location": "Oakland, CA",
+      "sources": [
+        "https://lawlibrary.alamedacountyca.gov/",
+        "https://lawlibrary.alamedacountyca.gov/library-cards-borrowing/",
+        "https://lawlibrary.alamedacountyca.gov/library-databases/",
+        "https://lawlibrary.alamedacountyca.gov/reference-services/",
+        "https://lawlibrary.alamedacountyca.gov/meeting-rooms/",
+        "https://lawlibrary.alamedacountyca.gov/copy-print-fax/",
+        "https://lawlibrary.alamedacountyca.gov/library-research-guides/",
+        "https://lawlibrary.alamedacountyca.gov/document-delivery/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
