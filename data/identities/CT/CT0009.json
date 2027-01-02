@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://bethanylibrary.org/",
-    "https://bethanylibrary.org/digital-branch-clark-memorial-library/",
-    "https://bethanylibrary.org/museum-passes/",
-    "https://bethanylibrary.org/sample-page/library-cards/"
+  "proofs": [
+    {
+      "url": "https://bethanylibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-2027-01-02.txt.gz",
+      "role": "library",
+      "name": "Clark Memorial Library",
+      "location": "Bethany, CT",
+      "sources": [
+        "https://bethanylibrary.org/",
+        "https://bethanylibrary.org/digital-branch-clark-memorial-library/",
+        "https://bethanylibrary.org/museum-passes/",
+        "https://bethanylibrary.org/sample-page/library-cards/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

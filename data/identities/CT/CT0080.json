@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.lebanonctlibrary.org/",
-    "https://www.lebanonctlibrary.org/free-apps-databases",
-    "https://www.lebanonctlibrary.org/library-card-and-access",
-    "https://www.lebanonctlibrary.org/museum-passes"
+  "proofs": [
+    {
+      "url": "https://www.lebanonctlibrary.org/",
+      "date_read": "2027-01-01",
+      "name": "Jonathan Trumbull Library",
+      "location": "Lebanon CT",
+      "snapshot": "identity-cache-1.txt.gz",
+      "role": "library",
+      "sources": [
+        "https://www.lebanonctlibrary.org/",
+        "https://www.lebanonctlibrary.org/free-apps-databases",
+        "https://www.lebanonctlibrary.org/library-card-and-access",
+        "https://www.lebanonctlibrary.org/museum-passes"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

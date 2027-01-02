@@ -1,11 +1,22 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.enfieldpubliclibrary.org/",
-    "https://www.enfieldpubliclibrary.org/databases",
-    "https://www.enfieldpubliclibrary.org/ebooks-tutorials",
-    "https://www.enfieldpubliclibrary.org/notary",
-    "https://www.enfieldpubliclibrary.org/passes"
+  "proofs": [
+    {
+      "url": "https://www.enfieldpubliclibrary.org/hours",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-2027-01-02.txt.gz",
+      "role": "library",
+      "name": "Enfield Public Library",
+      "location": "Enfield, CT",
+      "sources": [
+        "https://www.enfieldpubliclibrary.org/",
+        "https://www.enfieldpubliclibrary.org/databases",
+        "https://www.enfieldpubliclibrary.org/ebooks-tutorials",
+        "https://www.enfieldpubliclibrary.org/notary",
+        "https://www.enfieldpubliclibrary.org/passes",
+        "https://www.enfieldpubliclibrary.org/hours"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
