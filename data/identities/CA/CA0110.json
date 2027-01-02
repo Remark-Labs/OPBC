@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.sbpl.org/",
-    "https://www.sbpl.org/297/Services",
-    "https://www.sbpl.org/307/Information-Resources",
-    "https://www.sbpl.org/308/Information-Databases",
-    "https://www.sbpl.org/358/Library-Card",
-    "https://www.sbpl.org/367/Employment-Resources",
-    "https://www.sbpl.org/379/Government-Legal-Resources",
-    "https://www.sbpl.org/391/News-Resources"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.sbpl.org/308/Information-Databases",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "San Bernardino Public Library",
+      "location": "San Bernardino, CA",
+      "sources": [
+        "https://www.sbpl.org/",
+        "https://www.sbpl.org/297/Services",
+        "https://www.sbpl.org/308/Information-Databases",
+        "https://www.sbpl.org/358/Library-Card",
+        "https://www.sbpl.org/307/Information-Resources",
+        "https://www.sbpl.org/367/Employment-Resources",
+        "https://www.sbpl.org/391/News-Resources",
+        "https://www.sbpl.org/379/Government-Legal-Resources"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

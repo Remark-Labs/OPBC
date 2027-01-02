@@ -1,13 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://sanrafael.gov/ebooks/",
-    "https://sanrafael.gov/elibrary/",
-    "https://sanrafael.gov/get-a-library-card/",
-    "https://sanrafael.gov/library-of-things/",
-    "https://sanrafael.gov/library-services/",
-    "https://sanrafael.gov/library/",
-    "https://sanrafael.gov/your-library-account/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://sanrafael.gov/elibrary/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "San Rafael Public Library",
+      "location": "San Rafael, CA",
+      "sources": [
+        "https://sanrafael.gov/library/",
+        "https://sanrafael.gov/get-a-library-card/",
+        "https://sanrafael.gov/elibrary/",
+        "https://sanrafael.gov/library-services/",
+        "https://sanrafael.gov/your-library-account/",
+        "https://sanrafael.gov/library-of-things/",
+        "https://sanrafael.gov/ebooks/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
