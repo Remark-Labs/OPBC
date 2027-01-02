@@ -1,14 +1,32 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://selco.overdrive.com/support/card",
-    "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/",
-    "https://plainview.lib.mn.us/",
-    "https://plainview.lib.mn.us/services/accounts/",
-    "https://plainview.lib.mn.us/services/booth/",
-    "https://plainview.lib.mn.us/services/options/",
-    "https://plainview.lib.mn.us/services/outreach/",
-    "https://plainview.lib.mn.us/services/technology/"
+  "proofs": [
+    {
+      "url": "https://plainview.lib.mn.us/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn0087-2027-01-02.txt.gz",
+      "role": "library",
+      "name": "Plainview Public Library",
+      "location": "Plainview, MN",
+      "sources": [
+        "https://plainview.lib.mn.us/",
+        "https://plainview.lib.mn.us/services/accounts/",
+        "https://plainview.lib.mn.us/services/booth/",
+        "https://plainview.lib.mn.us/services/options/",
+        "https://plainview.lib.mn.us/services/outreach/",
+        "https://plainview.lib.mn.us/services/technology/"
+      ]
+    },
+    {
+      "url": "https://selco.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn-selco-2027-01-02.txt.gz",
+      "role": "vendor",
+      "linked_to": "https://plainview.lib.mn.us/",
+      "sources": [
+        "https://selco.overdrive.com/support/card"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

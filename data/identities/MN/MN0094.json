@@ -1,14 +1,32 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://selco.overdrive.com/support/card",
-    "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/",
-    "https://stewartvillelibrary.org/",
-    "https://stewartvillelibrary.org/computers-and-wi-fi/",
-    "https://stewartvillelibrary.org/databases/",
-    "https://stewartvillelibrary.org/hoopla/",
-    "https://stewartvillelibrary.org/library-cards/",
-    "https://stewartvillelibrary.org/policies/"
+  "proofs": [
+    {
+      "url": "https://stewartvillelibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn0094-2027-01-02.txt.gz",
+      "role": "library",
+      "name": "Stewartville Public Library",
+      "location": "Stewartville, MN",
+      "sources": [
+        "https://stewartvillelibrary.org/",
+        "https://stewartvillelibrary.org/computers-and-wi-fi/",
+        "https://stewartvillelibrary.org/databases/",
+        "https://stewartvillelibrary.org/hoopla/",
+        "https://stewartvillelibrary.org/library-cards/",
+        "https://stewartvillelibrary.org/policies/"
+      ]
+    },
+    {
+      "url": "https://selco.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn-selco-2027-01-02.txt.gz",
+      "role": "vendor",
+      "linked_to": "https://stewartvillelibrary.org/",
+      "sources": [
+        "https://selco.overdrive.com/support/card"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
