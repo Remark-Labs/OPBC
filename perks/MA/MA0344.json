@@ -1,0 +1,730 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Free with current address proof, usually valid for two years. Children through age 11 need guardian approval.",
+      "quote": "You may apply for a library card in person at any of the Worcester Public Library locations as well as the Mobile Libraries. You may also apply for an eCard online that you may update to a physical card by coming into any of our Worcester Public Library locations.\nWorcester Public Library cards are free to Massachusetts residents and are valid for two years unless otherwise noted. Non-residents working in Worcester may obtain a library card free of charge with proof of employment in Worcester (letter from employer on letterhead; business card; pay stub).\nChildren 11 or under need a parent or guardian’s approval.\nReplacement cards are available free of charge.\nIn order to get a Worcester Public Library card, you need proof of current address. Acceptable proof of address includes but is not limited to:",
+      "url": "https://www.mywpl.org/policies",
+      "date_read": "2027-01-02"
+    },
+    "non_residents": {
+      "details": "Nonresidents working in Worcester may apply free with employment proof.",
+      "quote": "Worcester Public Library cards are free to Massachusetts residents and are valid for two years unless otherwise noted. Non-residents working in Worcester may obtain a library card free of charge with proof of employment in Worcester (letter from employer on letterhead; business card; pay stub).",
+      "url": "https://www.mywpl.org/policies",
+      "date_read": "2027-01-02"
+    },
+    "non_resident_fee": {
+      "details": "Free for applicants with proof of Worcester employment.",
+      "quote": "Worcester Public Library cards are free to Massachusetts residents and are valid for two years unless otherwise noted. Non-residents working in Worcester may obtain a library card free of charge with proof of employment in Worcester (letter from employer on letterhead; business card; pay stub).",
+      "url": "https://www.mywpl.org/policies",
+      "date_read": "2027-01-02"
+    },
+    "statewide": {
+      "details": "Massachusetts residents can use materials on site. Borrowing generally requires a community with certified public library service, with exceptions for extenuating circumstances.",
+      "quote": "The Worcester Public Library extends reciprocal borrowing privileges to residents of the Commonwealth who reside in communities that offer state certified library services. It is the policy of the Worcester Public Library to discontinue borrowing privileges to residents of communities without certified public libraries and to discontinue interlibrary loans to such libraries, except when a library is not certified because of conditions beyond the community's control such as fire or natural disaster or other extenuating circumstances as determined by the Board of Directors. The Executive Director will notify the Board annually of libraries that are not certified.\nThe Worcester Public Library continues to extend access to its materials for use in the library by all Massachusetts residents as required by 605 CMR 4.01(l), which states that all residents of the Commonwealth shall have access to its reading and reference rooms under the same conditions as residents of the community.",
+      "url": "https://www.mywpl.org/policies",
+      "date_read": "2027-01-02"
+    },
+    "reciprocal": {
+      "details": "Worcester cards work across CW MARS.",
+      "quote": "Your Worcester Public Library card can be used at any library within the CW MARS consortium.",
+      "url": "https://www.mywpl.org/LibraryCard",
+      "date_read": "2027-01-02"
+    },
+    "online_signup": {
+      "details": "Apply online for an eCard and convert in person at a Worcester branch.",
+      "quote": "You may apply for a library card in person at any of the Worcester Public Library locations as well as the Mobile Libraries. You may also apply for an eCard online that you may update to a physical card by coming into any of our Worcester Public Library locations.",
+      "url": "https://www.mywpl.org/policies",
+      "date_read": "2027-01-02"
+    }
+  },
+  "perks": [
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Digital Studio",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Digitize material including photos at the Main Library.",
+      "quote": "Digitize Photos, VHS, Slides & More\nVisit the Digital Studio at the Main Library to convert your photos and more.",
+      "url": "https://www.mywpl.org/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Movie streaming",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Stream thousands of movies for free with a card.",
+      "quote": "Stream Movies for Free\nGet free access to thousands of movies with your library card.",
+      "url": "https://www.mywpl.org/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "makerspace_and_equipment",
+      "name": "Innovation Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Work on personal projects during Open Maker Hours.",
+      "quote": "Innovation Center\nLearn about our makerspace equipment and Open Maker Hours, when you can work on your own projects in the Innovation Center.",
+      "url": "https://www.mywpl.org/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Automatic renewals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Eligible items renew on their due date. Email and text notifications are available.",
+      "quote": "Eligible items will automatically renew on the due date.\nIf you have an email on file, you will receive a notification. Text notifications are also available. You can also check the status of items by logging into your account.",
+      "url": "https://www.mywpl.org/LibraryCard",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Holds",
+      "limits": "Up to 20 holds. Pickup within seven days.",
+      "restrictions": "unknown",
+      "details": "A person collecting for you must bring your card.",
+      "quote": "To have someone else pick up your holds, they must have your library card.\nHolds are kept for 7 days, and you can have up to 20 at a time. Contact the library if you cannot pick up your hold within the timeframe.",
+      "url": "https://www.mywpl.org/LibraryCard",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Replacement cards",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Replace a lost card for free or show photo ID at the circulation desk if the card was forgotten.",
+      "quote": "If you lose your card, notify the library immediately. Replacement cards are free of charge.\nIf you forget your card, you can use a photo ID at the circulation desk but will need your card for self-checkout machines.",
+      "url": "https://www.mywpl.org/LibraryCard",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Card renewal",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Renew every two years by confirming the address and bring new address proof if you moved.",
+      "quote": "Library cards are valid for two years. You can renew your card by confirming your address. If you’ve moved, provide proof of your new address.",
+      "url": "https://www.mywpl.org/LibraryCard",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Organization cards",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Submit a director’s letter listing approved users. Cards remain at the library.",
+      "quote": "Organizations can apply for a library card with a letter from the director on official letterhead, listing approved users. The card will be kept at the library, and the organization is responsible for all items checked out on the card.",
+      "url": "https://www.mywpl.org/LibraryCard",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Mobile Library",
+      "limits": "Up to six items and one renewal, subject to availability.",
+      "restrictions": "unknown",
+      "details": "Borrow on the mobile route with due dates based on the next visit.",
+      "quote": "Mobile Library patrons can borrow up to six items at a time, with one renewal allowed. The Worcester Public Library reserves the right to further limit the number of items borrowed based on the availability of materials on the Mobile Library. Loan periods are set according to the next scheduled visit and provided at checkout.",
+      "url": "https://www.mywpl.org/LibraryCard",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "Commonwealth Catalog",
+      "limits": "Ten active requests. 28 days without renewal.",
+      "restrictions": "unknown",
+      "details": "Request materials through an account. Return to the requesting location. Fees require prior approval.",
+      "quote": "Interlibrary Loan (ILL)\nILL allows borrowing materials from other libraries. Some requests may have a service fee, which must be approved before processing. Items are checked out as WORP-ILL and must be returned to the location where the request was made.\nCommonwealth Catalog ILLs\nPlace requests through the Commonwealth Catalog by creating an account.\nUp to 10 active requests are allowed at one time.\nLoan period: 28 days, no renewals.",
+      "url": "https://www.mywpl.org/LibraryCard",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "WorldShare",
+      "limits": "Four active requests. Request renewal three days before the due date. Approval is not guaranteed.",
+      "restrictions": "unknown",
+      "details": "Request items in person, by phone or online.",
+      "quote": "WorldShare ILL\nRequests can be made in person, by phone, or online through the Ask a Librarian page on the WPL website.\nYou may have up to 4 active requests.\nRenewals are not guaranteed and must be requested three days before the due date.\nLoan periods vary by the lending library.",
+      "url": "https://www.mywpl.org/LibraryCard",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "ILL allows borrowing materials from other libraries. Some requests may have a service fee, which must be approved before processing. Items are checked out as WORP-ILL and must be returned to the location where the request was made.",
+          "url": "https://www.mywpl.org/LibraryCard",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum passes",
+      "limits": "One pass. Return non-coupon passes before 11 a.m. the following day or next open day. Lost pass fee $30.",
+      "restrictions": "unknown",
+      "details": "Free or discounted admission. Show a card or photo ID for pickup. Bring the reserving family member’s card when collecting for them.",
+      "quote": "Thanks to the generosity of the Friends of the Worcester Public Library we are able to offer many passes for free or reduced admission to local and regional attractions. With the help of the library pass program, you and your family or friends can explore new places and revisit favorites.\nPatrons 18 and older with a valid card from any member of the CW MARS network may reserve one pass at a time online with their library card number and pin. You may reserve your pass up to one month before your visit, but can pick up no sooner than 1 day before for returnable passes/7 days for coupon passes. In addition to reserving online, you can also reserve a pass by calling any of our library locations.\nEach location of the Worcester Public Library offers different passes. Keep in mind some locations are closed on the weekends, and may have reduced hours. If you reserve a weekend pass from one of these branches, you will need to pick it up on a weekday. For locations and hours information click here. Please note that some cultural institutions require you to make reservations in addition to the library pass. Additionally, several museums are now offering electronic printable passes. If you have an email address, the digital pass will be sent to you. Without an email address, patrons can first call the library and then pick up the pass at the library.\nEach returnable pass is reserved for a specific day and can only be picked up the day before the reservation. If the library is closed the day of and day before the reservation, the pass can be picked up the last day the library is open before the reservation. Non-coupon passes should be returned at the library service desk before 11 a.m. the day following their use or the next day the library is open. Coupon passes are available 7 days before your reservation and do not need to be returned.\nPatrons must have their library card or photo identification to pick up Museum Passes. If picking up a pass for a family member, the person picking up the pass must bring the library card of the person who made the reservation.",
+      "url": "https://www.mywpl.org/Museum-Passes",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "The fee for a lost pass is $30. Please call and speak with a member of the Circulation Department if you have extenuating circumstances and cannot return your pass on time.",
+          "url": "https://www.mywpl.org/Museum-Passes",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "The maximum number of items a patron may have checked out on their account is 50, with the following limits:\nGames: Limit of 2\nMuseum Passes: Limit 1",
+          "url": "https://www.mywpl.org/policies",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "America’s News Magazines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read periodicals from across the country free.",
+      "quote": "America's News Magazines\nAccess periodicals from around the country for free.",
+      "url": "https://www.mywpl.org/research",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Morningstar Investment Research Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore companies, investments and markets.",
+      "quote": "Morningstar Investment Research Center\nFind information about companies, stocks, ETFs, and markets. Includes articles, newsletters, videos, portfolio tools, and educational materials.",
+      "url": "https://www.mywpl.org/research",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Worcester newspapers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read local historical papers from 1770 and the current Telegram and Gazette.",
+      "quote": "Historical Worcester Newspapers and Current Telegram & Gazette\nRead the historical newspapers of Worcester from 1770 onwards and the current Telegram and Gazette.",
+      "url": "https://www.mywpl.org/research",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Print periodicals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Browse magazines and newspapers at Main and branch libraries.",
+      "quote": "Newspapers & Magazines\nThe Main Library maintains a collection of several hundred magazines and newspapers. The branches also maintain a small selection in print.",
+      "url": "https://www.mywpl.org/research",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Genealogy and local history",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use local history and genealogy research materials.",
+      "quote": "Local History & Genealogy\nThe library holds a strong collection of materials available to assist genealogists and local historians in doing research.",
+      "url": "https://www.mywpl.org/research",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Financial literacy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find resources on investing and financial health.",
+      "quote": "Financial Literacy\nFind resources on financial literacy including investing and financial health.",
+      "url": "https://www.mywpl.org/research",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Career resources",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find job search and résumé resources.",
+      "quote": "Job Seeker Resources\nFind information on searching and applying for jobs, updating your resume, and other career services.",
+      "url": "https://www.mywpl.org/research",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "English and citizenship resources",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find English classes and citizenship information.",
+      "quote": "English Learning & Citizenship\nFind English classes and resources on citizenship and immigration.",
+      "url": "https://www.mywpl.org/research",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Librarian appointments",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Request an appointment with a librarian.",
+      "quote": "One-on-One Appointment\nRequest an appointment with a librarian on a number of topics.",
+      "url": "https://www.mywpl.org/research",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Borrowing limits",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Up to 50 items including at most two games. Books generally circulate for three weeks, new adult books for two and magazines for one.",
+      "quote": "All library materials may be borrowed for the loan periods listed below:\nBooks; Audiobooks; Music CD’s: 3 weeks, 2 renewals\nNew Adult Books: 2 weeks, 2 renewals\nPopular Reads: 2 week, 1 renewal\nMagazines; DVDs; Games: 1 week, 2 renewals\nAll Other Library Materials: up to 3 weeks, up to 2 renewals*\nThe maximum number of items a patron may have checked out on their account is 50, with the following limits:\nGames: Limit of 2\nMuseum Passes: Limit 1\nAll Other Library Materials: Limit Varies*",
+      "url": "https://www.mywpl.org/policies",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Overdue fines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Worcester charges no overdue fines. Other libraries may charge them.",
+      "quote": "The Worcester Public Library does not charge overdue fines, but materials from other libraries may be subject to overdue fines that are determined by the lending library.",
+      "url": "https://www.mywpl.org/policies",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting rooms",
+      "limits": "Normally one reservation at a time, two weeks to three months in advance.",
+      "restrictions": "unknown",
+      "details": "Apply for noncommercial public meetings when rooms are not needed by the library.",
+      "quote": "The Worcester Public Library and Branches encourage neighborhood and community groups to take advantage of the library’s versatile meeting rooms. Rooms are available to the public by application when these rooms are not needed for library purposes. These rooms are for non-commercial purposes and are open to organizations or individuals engaged in educational, cultural, intellectual, civic or charitable activities. Programs with the purpose of informing attendees of other programs or services for which fees are charged are not eligible. Applicants must be 18 years old or older.\nReservations and Applications (during normal library hours)\nReservations must be made at least two weeks in advance and no more than three months in advance. Only one reservation may be made at a time. If a subsequent reservation needs to be made, you may do so on the day of the first scheduled meeting. Reservations for meetings in series are exceptions and require approval of the Executive Director.\nTo make a reservation, fill out the online form on the library’s website. Please note, reservations are not approved until you receive confirmation from Worcester Public Library.\nOpen Access\nAll meetings must be open to the public. No fees may be charged in any form at any time. The Board of Directors may waive this regulation for library-sponsored events held at times other than normally scheduled hours of opening. The Board of Directors may permit the Friends of Worcester Public Library or the Worcester Public Library Foundation to charge admission for programs held to benefit the library. If there is a charge to enter a program during hours the library is open, this activity may not restrict access to regular library services.",
+      "url": "https://www.mywpl.org/policies",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study rooms and pods",
+      "limits": "Rooms seat up to four and pods up to two.",
+      "restrictions": "unknown",
+      "details": "Use free spaces by walk-in or reservation.",
+      "quote": "Study rooms, which can accommodate up to 4 people, and study pods, which can accommodate up to 2 people, may be used at no charge on a walk-in basis or by reserving online or calling the library at 508-799-1655 option 3 depending on availability. See our guidelines here.",
+      "url": "https://www.mywpl.org/policies",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Use internet, Office, games and reference resources with a library or visitor card.",
+      "quote": "Public use computers featuring Internet access, Microsoft Office software, education games, and reference resources are available during regular library hours. Only computer equipment and software owned and previously installed by the Library may be used on WPL computers. The library does not provide chat software, newsgroup services or e-mail accounts. A time management system, manual or automated, is only applied to the Internet workstations at the Main Library. Printing services are offered at all library facilities. There is a charge for printing except in the Main Library’s Children’s Room and the Great Brook Valley Branch Library.\nA user must register using his/her library card or visitor card for a session on an assigned Internet computer. Adjustments in the time of each session may be made depending on availability of computers.",
+      "url": "https://www.mywpl.org/policies",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wireless internet",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Connect a personal device to the wireless network.",
+      "quote": "2. Role Of The Library:\nProvides computers with network connections and a wireless network for Internet access for users with their own equipment;\nUses access and printing management systems on its public Internet computers to establish queuing, manage time limits and assess printing charges;\nRequires users to use their own CW MARS central Massachusetts library cards to log-on to a library Internet computer;\nOffers temporary visitor passes to out-of-state users for Internet access;",
+      "url": "https://www.mywpl.org/policies",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Visitor internet passes",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Temporary passes for out-of-state users.",
+      "quote": "2. Role Of The Library:\nProvides computers with network connections and a wireless network for Internet access for users with their own equipment;\nUses access and printing management systems on its public Internet computers to establish queuing, manage time limits and assess printing charges;\nRequires users to use their own CW MARS central Massachusetts library cards to log-on to a library Internet computer;\nOffers temporary visitor passes to out-of-state users for Internet access;",
+      "url": "https://www.mywpl.org/policies",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Print at all locations. Charges apply outside the Main Children’s Room and Great Brook Valley Branch.",
+      "quote": "Printing services are offered across all library facilities. There is a charge for printing except in the Main Library’s Children’s Room and the Great Brook Valley Branch Library.",
+      "url": "https://www.mywpl.org/policies",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "library_of_things",
+      "name": "Board & Card Games",
+      "limits": "Up to three weeks and two renewals depending on item and availability.",
+      "restrictions": "Valid CW MARS card in good standing. Adults sign the agreement. Minors need signed guardian consent for eligible items.",
+      "details": "Place a hold at the Main Library. Return at the lending location’s service desk.",
+      "quote": "Board & Card Games\nClick to place a hold on board games and puzzles at the Main Library.",
+      "url": "https://www.mywpl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "WPL Library of Things Lending Agreement Items in the Library of Things may be borrowed for up to three weeks with up to two renewals - dependent on the item, availability, and current wait period. The Worcester Public Library does not charge overdue fees; however, patrons are responsible for lost or damaged materials. Costs differ for each item, and they can be found at mywpl.org/?q=article/library-things.\nEligibility to Borrow a Thing:\n● Must be 18 or over to sign this agreement to borrow a Thing or have signed consent from a parent or guardian if under the age of 18 for applicable Things.\n● Must have a valid CWMARS Library card in good standing (i.e., the library account is not blocked by unpaid fees of $10.00 or more and/or lost materials that have not expired).",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "● To return the item to the service desk at the same library location from which it was borrowed.",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Board & Card Games\nClick to place a hold on board and card games at the Frances Perkins Branch.",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Craft & Hobby",
+      "limits": "Up to three weeks and two renewals depending on item and availability.",
+      "restrictions": "Valid CW MARS card in good standing. Adults sign the agreement. Minors need signed guardian consent for eligible items.",
+      "details": "Place a hold at the Main Library. Return at the lending location’s service desk.",
+      "quote": "Craft & Hobby\nClick to place a hold on craft and hobby items at the Main Library.",
+      "url": "https://www.mywpl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "WPL Library of Things Lending Agreement Items in the Library of Things may be borrowed for up to three weeks with up to two renewals - dependent on the item, availability, and current wait period. The Worcester Public Library does not charge overdue fees; however, patrons are responsible for lost or damaged materials. Costs differ for each item, and they can be found at mywpl.org/?q=article/library-things.\nEligibility to Borrow a Thing:\n● Must be 18 or over to sign this agreement to borrow a Thing or have signed consent from a parent or guardian if under the age of 18 for applicable Things.\n● Must have a valid CWMARS Library card in good standing (i.e., the library account is not blocked by unpaid fees of $10.00 or more and/or lost materials that have not expired).",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "● To return the item to the service desk at the same library location from which it was borrowed.",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Craft & Hobby\nClick to place a hold on craft and bobby items at the Frances Perkins Branch.",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Digital Access from Home",
+      "limits": "Up to three weeks and two renewals depending on item and availability.",
+      "restrictions": "Valid CW MARS card in good standing. Adults sign the agreement. Minors need signed guardian consent for eligible items.",
+      "details": "Place a hold at the Main Library. Return at the lending location’s service desk.",
+      "quote": "Digital Access from Home\nClick to place a hold on digital access items from Home at the Main Library.",
+      "url": "https://www.mywpl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "WPL Library of Things Lending Agreement Items in the Library of Things may be borrowed for up to three weeks with up to two renewals - dependent on the item, availability, and current wait period. The Worcester Public Library does not charge overdue fees; however, patrons are responsible for lost or damaged materials. Costs differ for each item, and they can be found at mywpl.org/?q=article/library-things.\nEligibility to Borrow a Thing:\n● Must be 18 or over to sign this agreement to borrow a Thing or have signed consent from a parent or guardian if under the age of 18 for applicable Things.\n● Must have a valid CWMARS Library card in good standing (i.e., the library account is not blocked by unpaid fees of $10.00 or more and/or lost materials that have not expired).",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "● To return the item to the service desk at the same library location from which it was borrowed.",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Digital Access from Home\nClick to place a hold on digital access items from Home at the Frances Perkins Branch.",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Digital Access from Home\nClick to place a hold on digital access items from home at the Great Brook Valley Branch.",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Entertainment",
+      "limits": "Up to three weeks and two renewals depending on item and availability.",
+      "restrictions": "Valid CW MARS card in good standing. Adults sign the agreement. Minors need signed guardian consent for eligible items.",
+      "details": "Place a hold at the Main Library. Return at the lending location’s service desk.",
+      "quote": "Entertainment\nClick to place a hold on entertainment items at the Main Library.",
+      "url": "https://www.mywpl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "WPL Library of Things Lending Agreement Items in the Library of Things may be borrowed for up to three weeks with up to two renewals - dependent on the item, availability, and current wait period. The Worcester Public Library does not charge overdue fees; however, patrons are responsible for lost or damaged materials. Costs differ for each item, and they can be found at mywpl.org/?q=article/library-things.\nEligibility to Borrow a Thing:\n● Must be 18 or over to sign this agreement to borrow a Thing or have signed consent from a parent or guardian if under the age of 18 for applicable Things.\n● Must have a valid CWMARS Library card in good standing (i.e., the library account is not blocked by unpaid fees of $10.00 or more and/or lost materials that have not expired).",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "● To return the item to the service desk at the same library location from which it was borrowed.",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Gaming",
+      "limits": "Up to three weeks and two renewals depending on item and availability.",
+      "restrictions": "Valid CW MARS card in good standing. Adults sign the agreement. Minors need signed guardian consent for eligible items.",
+      "details": "Place a hold at the Main Library. Return at the lending location’s service desk.",
+      "quote": "Gaming\nClick to place a hold on gaming items at the Main Library.",
+      "url": "https://www.mywpl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "WPL Library of Things Lending Agreement Items in the Library of Things may be borrowed for up to three weeks with up to two renewals - dependent on the item, availability, and current wait period. The Worcester Public Library does not charge overdue fees; however, patrons are responsible for lost or damaged materials. Costs differ for each item, and they can be found at mywpl.org/?q=article/library-things.\nEligibility to Borrow a Thing:\n● Must be 18 or over to sign this agreement to borrow a Thing or have signed consent from a parent or guardian if under the age of 18 for applicable Things.\n● Must have a valid CWMARS Library card in good standing (i.e., the library account is not blocked by unpaid fees of $10.00 or more and/or lost materials that have not expired).",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "● To return the item to the service desk at the same library location from which it was borrowed.",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Home Electronics",
+      "limits": "Up to three weeks and two renewals depending on item and availability.",
+      "restrictions": "Valid CW MARS card in good standing. Adults sign the agreement. Minors need signed guardian consent for eligible items.",
+      "details": "Place a hold at the Main Library. Return at the lending location’s service desk.",
+      "quote": "Home Electronics\nClick to place a hold on home electronics at the Main Library.",
+      "url": "https://www.mywpl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "WPL Library of Things Lending Agreement Items in the Library of Things may be borrowed for up to three weeks with up to two renewals - dependent on the item, availability, and current wait period. The Worcester Public Library does not charge overdue fees; however, patrons are responsible for lost or damaged materials. Costs differ for each item, and they can be found at mywpl.org/?q=article/library-things.\nEligibility to Borrow a Thing:\n● Must be 18 or over to sign this agreement to borrow a Thing or have signed consent from a parent or guardian if under the age of 18 for applicable Things.\n● Must have a valid CWMARS Library card in good standing (i.e., the library account is not blocked by unpaid fees of $10.00 or more and/or lost materials that have not expired).",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "● To return the item to the service desk at the same library location from which it was borrowed.",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Home Electronics\nClick to place a hold on home electronics at the Frances Perkins Branch.",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Home Equipment",
+      "limits": "Up to three weeks and two renewals depending on item and availability.",
+      "restrictions": "Valid CW MARS card in good standing. Adults sign the agreement. Minors need signed guardian consent for eligible items.",
+      "details": "Place a hold at the Main Library. Return at the lending location’s service desk.",
+      "quote": "Home Equipment\nClick to place a hold on home equipment at the Main Library.",
+      "url": "https://www.mywpl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "WPL Library of Things Lending Agreement Items in the Library of Things may be borrowed for up to three weeks with up to two renewals - dependent on the item, availability, and current wait period. The Worcester Public Library does not charge overdue fees; however, patrons are responsible for lost or damaged materials. Costs differ for each item, and they can be found at mywpl.org/?q=article/library-things.\nEligibility to Borrow a Thing:\n● Must be 18 or over to sign this agreement to borrow a Thing or have signed consent from a parent or guardian if under the age of 18 for applicable Things.\n● Must have a valid CWMARS Library card in good standing (i.e., the library account is not blocked by unpaid fees of $10.00 or more and/or lost materials that have not expired).",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "● To return the item to the service desk at the same library location from which it was borrowed.",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Home Equipment\nClick to place a hold on home equipment items at the Frances Perkins Branch.",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Home Improvement",
+      "limits": "Up to three weeks and two renewals depending on item and availability.",
+      "restrictions": "Valid CW MARS card in good standing. Adults sign the agreement. Minors need signed guardian consent for eligible items.",
+      "details": "Place a hold at the Main Library. Return at the lending location’s service desk.",
+      "quote": "Home Improvement\nClick to place a hold on home improvement items at the Main Library.",
+      "url": "https://www.mywpl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "WPL Library of Things Lending Agreement Items in the Library of Things may be borrowed for up to three weeks with up to two renewals - dependent on the item, availability, and current wait period. The Worcester Public Library does not charge overdue fees; however, patrons are responsible for lost or damaged materials. Costs differ for each item, and they can be found at mywpl.org/?q=article/library-things.\nEligibility to Borrow a Thing:\n● Must be 18 or over to sign this agreement to borrow a Thing or have signed consent from a parent or guardian if under the age of 18 for applicable Things.\n● Must have a valid CWMARS Library card in good standing (i.e., the library account is not blocked by unpaid fees of $10.00 or more and/or lost materials that have not expired).",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "● To return the item to the service desk at the same library location from which it was borrowed.",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Musical Instruments",
+      "limits": "Up to three weeks and two renewals depending on item and availability.",
+      "restrictions": "Valid CW MARS card in good standing. Adults sign the agreement. Minors need signed guardian consent for eligible items.",
+      "details": "Place a hold at the Main Library. Return at the lending location’s service desk.",
+      "quote": "Musical Instruments\nClick to place a hold on musical instruments at the Main Library.",
+      "url": "https://www.mywpl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "WPL Library of Things Lending Agreement Items in the Library of Things may be borrowed for up to three weeks with up to two renewals - dependent on the item, availability, and current wait period. The Worcester Public Library does not charge overdue fees; however, patrons are responsible for lost or damaged materials. Costs differ for each item, and they can be found at mywpl.org/?q=article/library-things.\nEligibility to Borrow a Thing:\n● Must be 18 or over to sign this agreement to borrow a Thing or have signed consent from a parent or guardian if under the age of 18 for applicable Things.\n● Must have a valid CWMARS Library card in good standing (i.e., the library account is not blocked by unpaid fees of $10.00 or more and/or lost materials that have not expired).",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "● To return the item to the service desk at the same library location from which it was borrowed.",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Musical Instruments\nClick to place a hold on musical instruments at the Frances Perkins Branch.",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Musical Instruments\nClick to place a hold on musical instruments at the Great Brook Valley Branch.",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Outdoor Games",
+      "limits": "Up to three weeks and two renewals depending on item and availability.",
+      "restrictions": "Valid CW MARS card in good standing. Adults sign the agreement. Minors need signed guardian consent for eligible items.",
+      "details": "Place a hold at the Main Library. Return at the lending location’s service desk.",
+      "quote": "Outdoor Games\nClick to place a hold on outdoor games at the Main Library.",
+      "url": "https://www.mywpl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "WPL Library of Things Lending Agreement Items in the Library of Things may be borrowed for up to three weeks with up to two renewals - dependent on the item, availability, and current wait period. The Worcester Public Library does not charge overdue fees; however, patrons are responsible for lost or damaged materials. Costs differ for each item, and they can be found at mywpl.org/?q=article/library-things.\nEligibility to Borrow a Thing:\n● Must be 18 or over to sign this agreement to borrow a Thing or have signed consent from a parent or guardian if under the age of 18 for applicable Things.\n● Must have a valid CWMARS Library card in good standing (i.e., the library account is not blocked by unpaid fees of $10.00 or more and/or lost materials that have not expired).",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "● To return the item to the service desk at the same library location from which it was borrowed.",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Outdoor Games\nClick to place a hold on outdoor games from Home at the Frances Perkins Branch.",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Outdoor Recreation",
+      "limits": "Up to three weeks and two renewals depending on item and availability.",
+      "restrictions": "Valid CW MARS card in good standing. Adults sign the agreement. Minors need signed guardian consent for eligible items.",
+      "details": "Place a hold at the Main Library. Return at the lending location’s service desk.",
+      "quote": "Outdoor Recreation\nClick to place a hold on outdoor recreation items at the Main Library.",
+      "url": "https://www.mywpl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "WPL Library of Things Lending Agreement Items in the Library of Things may be borrowed for up to three weeks with up to two renewals - dependent on the item, availability, and current wait period. The Worcester Public Library does not charge overdue fees; however, patrons are responsible for lost or damaged materials. Costs differ for each item, and they can be found at mywpl.org/?q=article/library-things.\nEligibility to Borrow a Thing:\n● Must be 18 or over to sign this agreement to borrow a Thing or have signed consent from a parent or guardian if under the age of 18 for applicable Things.\n● Must have a valid CWMARS Library card in good standing (i.e., the library account is not blocked by unpaid fees of $10.00 or more and/or lost materials that have not expired).",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "● To return the item to the service desk at the same library location from which it was borrowed.",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "Outdoor Recreation\nClick to place a hold on outdoor recreation items at the Frances Perkins Branch.",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Wellness",
+      "limits": "Up to three weeks and two renewals depending on item and availability.",
+      "restrictions": "Valid CW MARS card in good standing. Adults sign the agreement. Minors need signed guardian consent for eligible items.",
+      "details": "Place a hold at the Main Library. Return at the lending location’s service desk.",
+      "quote": "Wellness\nClick to place a hold on wellness items at the Main Library.",
+      "url": "https://www.mywpl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "WPL Library of Things Lending Agreement Items in the Library of Things may be borrowed for up to three weeks with up to two renewals - dependent on the item, availability, and current wait period. The Worcester Public Library does not charge overdue fees; however, patrons are responsible for lost or damaged materials. Costs differ for each item, and they can be found at mywpl.org/?q=article/library-things.\nEligibility to Borrow a Thing:\n● Must be 18 or over to sign this agreement to borrow a Thing or have signed consent from a parent or guardian if under the age of 18 for applicable Things.\n● Must have a valid CWMARS Library card in good standing (i.e., the library account is not blocked by unpaid fees of $10.00 or more and/or lost materials that have not expired).",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "● To return the item to the service desk at the same library location from which it was borrowed.",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "library_of_things",
+      "name": "Yard Tools & Gardening",
+      "limits": "Up to three weeks and two renewals depending on item and availability.",
+      "restrictions": "Valid CW MARS card in good standing. Adults sign the agreement. Minors need signed guardian consent for eligible items.",
+      "details": "Place a hold at the Main Library. Return at the lending location’s service desk.",
+      "quote": "Yard Tools & Gardening\nClick to place a hold on yard tools and gardening items at the Main Library.",
+      "url": "https://www.mywpl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "WPL Library of Things Lending Agreement Items in the Library of Things may be borrowed for up to three weeks with up to two renewals - dependent on the item, availability, and current wait period. The Worcester Public Library does not charge overdue fees; however, patrons are responsible for lost or damaged materials. Costs differ for each item, and they can be found at mywpl.org/?q=article/library-things.\nEligibility to Borrow a Thing:\n● Must be 18 or over to sign this agreement to borrow a Thing or have signed consent from a parent or guardian if under the age of 18 for applicable Things.\n● Must have a valid CWMARS Library card in good standing (i.e., the library account is not blocked by unpaid fees of $10.00 or more and/or lost materials that have not expired).",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        },
+        {
+          "quote": "● To return the item to the service desk at the same library location from which it was borrowed.",
+          "url": "https://www.mywpl.org/library-of-things",
+          "date_read": "2027-01-02"
+        }
+      ]
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://www.mywpl.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-01.txt.gz"
+    },
+    {
+      "url": "https://www.mywpl.org/LibraryCard",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-02.txt.gz"
+    },
+    {
+      "url": "https://www.mywpl.org/Museum-Passes",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-03.txt.gz"
+    },
+    {
+      "url": "https://www.mywpl.org/research",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-04.txt.gz"
+    },
+    {
+      "url": "https://www.mywpl.org/policies",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-05.txt.gz"
+    },
+    {
+      "url": "https://www.mywpl.org/museum-passes",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://www.mywpl.org/library-of-things",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-07.txt.gz"
+    },
+    {
+      "url": "https://www.mywpl.org/Beyond_Books_Digital_Studio",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    }
+  ]
+}
