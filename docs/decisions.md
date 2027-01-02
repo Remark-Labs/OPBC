@@ -5725,6 +5725,23 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, Maine ME0173 through ME0206
+
+- Checked 28 systems. Saved 19 verified library identities and six access or discovery outcomes. Three remain pending. No confirmed wrong assignments, removals or re-citations.
+
+- ME0179 pending. [Maine directory](https://publiclibraries.com/state/maine/) and [Readfield Community Library](https://www.readfieldmaine.gov/readfield-community-library). The older [library site](https://readfieldlibrary.wordpress.com/) announced a move to the town website in July 2025. The town page returned HTTP 403. Current services remain unverified.
+- ME0182 pending. [Maine directory](https://publiclibraries.com/state/maine/) and [Rockport Public Library](https://www.rockportlibrary.net/robots.txt). Robots returned HTTP 403. No content request.
+- ME0173 has temporary town hall service. Omitted the closed room and ambiguous copy prices.
+- ME0183 lists two renewals on the [card page](https://rumfordpubliclibrary.org/how-to-get-a-library-card/) and three in the [FAQ](https://rumfordpubliclibrary.org/faqs/). The renewal count remains unknown.
+- ME0184 limits its [Maine Wildlife Park discount](https://dyerlibrarysacomuseum.org/park-museum-passes/) to 2026. Omitted it.
+- ME0196 has a [town page](https://solon.maine.gov/pages/library) naming Coolidge Public Library at 17 S Main St. The linked catalog disallows access. The survey lists 17 SOUTH MAIN STREET, ZIP 04979. Verified the abbreviation and registered the local name.
+- ME0197 redirected robots to an excluded path on cms6.revize.com. No library content requested.
+
+- ME0198 pending. [Maine directory](https://publiclibraries.com/state/maine/) and [Rutherford Library](https://www.librarycat.org/lib/RutherfordLibrary). The catalog returned HTTP 429 on January 2 at 06:31:04 UTC. Retry after January 3 at 06:31:05 UTC.
+- ME0174 and ME0199 prohibit GPTBot. ME0193 redirected robots to an excluded path on webgen1files1.revize.com. ME0194 gives contact details and resource links without a service statement. ME0195’s summer pass dates support only two attractions at the time of reading.
+- ME0201’s [services](https://swhplibrary.org/libraryservices/) describe both donations and per-sheet charges for printing. Left the rate unknown. The pass listings include past opening dates, so only the undated admission terms were used. ME0202 has an empty website field in the [state directory](https://www.maine.gov/msl/mainelibs/displaypub.shtml?id=41069) and no independently verified site.
+- ME0206’s directory domain returned an unrelated maintenance page. The [current library website](https://www.stonington.lib.me.us/) identifies Stonington Public Library at 64 Main Street in Stonington, ME 04681. Only that host supplied evidence.
+
 ## Worker 2, 2027-01-02, Maine ME0139 through ME0172
 
 - Checked 28 systems against the [Maine directory](https://publiclibraries.com/state/maine/). Verified 20 content identities, recorded five access or discovery outcomes and left three pending. No confirmed wrong assignments, removals or re-citations. Separately corrected ME0138’s Imagination Library type to other because the mailed books are gifts.
