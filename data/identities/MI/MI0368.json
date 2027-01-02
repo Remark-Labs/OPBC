@@ -10,6 +10,16 @@
       "sources": [
         "https://whitepine.biblionix.com/catalog/"
       ]
+    },
+    {
+      "url": "https://upnorth.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-07.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://upnorth.overdrive.com/support/card"
+      ],
+      "linked_to": "https://whitepine.biblionix.com/catalog/"
     }
   ],
   "unresolved": [
@@ -17,8 +27,7 @@
     "https://whitepinelibrary.org/?page_id=130",
     "https://whitepinelibrary.org/?page_id=2765",
     "https://whitepinelibrary.org/?page_id=896",
-    "https://whitepinelibrary.org/?page_id=9",
-    "https://upnorth.overdrive.com/support/card"
+    "https://whitepinelibrary.org/?page_id=9"
   ],
   "attempted": null
 }

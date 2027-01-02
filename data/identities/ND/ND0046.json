@@ -12,10 +12,18 @@
         "https://killdeerndlibrary.org/about-us/",
         "https://killdeerndlibrary.org/library-policies/"
       ]
+    },
+    {
+      "url": "https://ndlibrary2go.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://ndlibrary2go.overdrive.com/support/card"
+      ],
+      "linked_to": "https://killdeerndlibrary.org/"
     }
   ],
-  "unresolved": [
-    "https://ndlibrary2go.overdrive.com/support/card"
-  ],
+  "unresolved": [],
   "attempted": null
 }

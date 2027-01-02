@@ -11,10 +11,18 @@
         "https://stanleyndlibrary.com/",
         "https://stanleyndlibrary.com/about-us/"
       ]
+    },
+    {
+      "url": "https://ndlibrary2go.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-03.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://ndlibrary2go.overdrive.com/support/card"
+      ],
+      "linked_to": "https://stanleyndlibrary.com/about-us/"
     }
   ],
-  "unresolved": [
-    "https://ndlibrary2go.overdrive.com/support/card"
-  ],
+  "unresolved": [],
   "attempted": null
 }

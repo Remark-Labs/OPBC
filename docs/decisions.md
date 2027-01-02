@@ -66,6 +66,23 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Check what each location actually describes
+
+The Florida review withdrew FL0025’s Museum of Miami address. I screened
+1,707 local proofs for nearby survey street numbers and possible venue or
+listing references in the cached text and URL. Reviewing the 12 leads
+identified two more false location matches in my earlier work. NH0064 used
+Fuller Gardens and MI0056 used a local history book title. I re-read the
+library directions in North Hampton (239 Atlantic Avenue) and the library
+contact page in Cedar Springs (107 N. Main Street) and saved replacement
+proofs. FL0025 still needs verification.
+
+Count these three incorrect proofs separately from confirmed wrong-library
+assignments (zero identified here). The two new fixes leave all 60 perks
+unchanged, with zero removals and zero re-citations. The screening rules
+can miss other errors. Reject these pages as identity evidence for these
+IDs in validation and inspect the subject of each future location match.
+
 ## 2027-01-02 · Montana identity review and worker updates through PR #276
 
 - Resolved 29 flagged systems with 87 dated page entries. Re-read 20 local sites and nine public Montana State Library directory profiles. Read the [participant list](https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29) and [program description](https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/) once each, then retained the applicable excerpts for each system. Compared the 192 existing perks and every card claim against the prior records. No confirmed wrong assignments, removals or re-citations.
@@ -5040,6 +5057,12 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - Shard 6 · ND0092 · The directory spelling failed DNS. Williston’s consortium-listed site excluded automated reading. No content requested there. A vendor’s general card instructions did not substantiate a benefit.
 - Shard 6 · NE0046 · The services list contains labels without supporting sentences. No benefits recorded.
 - Shard 6 · AZ0036, AZ0048, AZ0110, AZ0161, AZ0163, AZ0164 · Matched the municipal sites and district entries against roster names and locations. Re-read Scottsdale’s uncited homepage for its address. Winslow’s district member page verifies the county sources only. The municipal sources remain unresolved.
+- Shard 6 · ND0057, ND0068, ND0070 and ND0071 · Mayville’s joint municipal title pairs Mayville and Portland. The library itself gives a Mayville address. New Town’s contact page gives 307 S Main Street in its address block while the survey omits South. Oakes and Park River match survey streets and ZIPs under alternate local names. Only Park River has an exact roster entry in the vendor list.
+- Shard 6 · ND0006, ND0018 and ND0021 · [Beulah Public Library](https://beulahndlibrary.com/contact/) matches the name and city but lists 120 Central Ave N where the survey has 116. Saved the current text and used no alias. Dickinson Public Library and South Central Area Library are not exact roster names for Dickinson Area Public Library and Edgeley Public Library. Kept both partner sources pending.
+- Shard 6 · MI0402 and MI0417 · The Redford database guide gives the Historical Commission’s address. Rejected that match. The [Alcona County branch page](https://alconalibrary.com/branches/library-branches/curtis-township-branch/) explicitly names Curtis Township Library, describes the branch relationship and gives the Glennie address. Restricted the proof to that page.
+- Shard 6 · MI0360 and MI0368 · The Watervliet and White Pine public catalogs each identify their library and address. Linked the corresponding named Southwest Michigan Digital Library and Up North Digital Collection entries. These links cannot cover other domains.
+- Shard 6 · MI0312, MI0323 and MI0335 · Sodus Township and Southwest Michigan Digital Library name Sodus Township Library. Eau Claire’s separate reciprocal pages remain unresolved. Saint Ignace and Saint Louis use different city spellings in the survey and street address lines. Left both pending.
+- Shard 6 · MI0295 and MI0300 · [Roseville’s borrowing policy](https://rosevillelibrary.org/services/borrowing-items/) explicitly identifies Roseville, Michigan residents as users of its homebound delivery program. Saline’s database page gives a geographic description of historical buildings, which does not establish the library’s location.
 - Shard 6 · MI0243 and MI0256 · [New Buffalo Township Library](https://newbuffalotownshiplibrary.org/) matches the original survey street and ZIP. The Dollar Bay school page omits North from the survey street and inserts a post office box. Kept that source unresolved.
 - Shard 6 · MI0184 and MI0187 · The school library pages for [L’Anse](https://lanseschools.org/district-library.php) and [Lake Linden](https://www.lakelindenschools.org/library.php) each give a library name and the matching FY 2024 street, city, state and ZIP. Kept the schools’ published names in the evidence.
 - Shard 6 · MI0146 · The [Hazel Park contact page](https://hazel-park.lib.mi.us/contact-us) matches the survey address under Hazel Park District Library. Preserved the dated page locally because the spreadsheet and Libby application page remain unverified and the existing record must stay unchanged.

@@ -10,10 +10,18 @@
       "sources": [
         "https://www.patmoslibrary.org/"
       ]
+    },
+    {
+      "url": "https://lakeland.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://lakeland.overdrive.com/support/card"
+      ],
+      "linked_to": "https://www.patmoslibrary.org/"
     }
   ],
-  "unresolved": [
-    "https://lakeland.overdrive.com/support/card"
-  ],
+  "unresolved": [],
   "attempted": null
 }
