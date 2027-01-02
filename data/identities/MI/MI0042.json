@@ -1,13 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://bridgmanlibrary.com/",
-    "https://bridgmanlibrary.com/about/",
-    "https://bridgmanlibrary.com/borrow/",
-    "https://bridgmanlibrary.com/faqs/",
-    "https://bridgmanlibrary.com/library-card/",
-    "https://bridgmanlibrary.com/resources/",
-    "https://bridgmanlibrary.com/services/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://bridgmanlibrary.com/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Bridgman Public Library",
+      "location": "Bridgman, MI",
+      "sources": [
+        "https://bridgmanlibrary.com/",
+        "https://bridgmanlibrary.com/about/",
+        "https://bridgmanlibrary.com/borrow/",
+        "https://bridgmanlibrary.com/faqs/",
+        "https://bridgmanlibrary.com/library-card/",
+        "https://bridgmanlibrary.com/resources/",
+        "https://bridgmanlibrary.com/services/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
