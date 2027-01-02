@@ -121,6 +121,22 @@ class IdentityTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "jurisdiction"):
             self.linked()
 
+    def test_member_county_must_match_survey_and_page_rule(self):
+        url = "https://consortium.example/borrow"
+        self.lib["county"] = "SANGAMON"
+        self.add_link(url, "name", "Illinois Consortium\nSpringfield Public Library (Sangamon Co.)")
+        with self.assertRaisesRegex(ValueError, "exact member"):
+            self.linked()
+        self.registry[url]["county_suffix"] = True
+        self.assertTrue(self.linked())
+        for field, value in (("county", "ADAMS"), ("name", "SPRINGFIELD LIBRARY")):
+            with self.subTest(field=field):
+                old = self.lib[field]
+                self.lib[field] = value
+                with self.assertRaises(ValueError):
+                    self.linked()
+                self.lib[field] = old
+
     def test_program_needs_the_right_membership(self):
         url = "https://state.example/collection"
         member = "https://consortium.example/members"

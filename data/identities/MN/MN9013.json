@@ -3,18 +3,25 @@
     {
       "role": "library",
       "url": "https://www.becity.org/index.php/departments/library",
-      "date_read": "2027-01-01",
-      "snapshot": "identity-1.txt.gz",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn9013-2027-01-02.txt.gz",
       "name": "Blue Earth Community Library",
       "location": "Blue Earth, MN",
       "sources": [
         "https://www.becity.org/index.php/departments/library"
       ]
+    },
+    {
+      "url": "https://tds.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mn-tds-2027-01-02.txt.gz",
+      "role": "vendor",
+      "linked_to": "https://www.becity.org/index.php/departments/library",
+      "sources": [
+        "https://tds.overdrive.com/support/card"
+      ]
     }
   ],
-  "unresolved": [
-    "https://tds.overdrive.com/support/card",
-    "https://www.rplmn.org/borrow/books-ebooks-and-audiobooks/"
-  ],
+  "unresolved": [],
   "attempted": null
 }
