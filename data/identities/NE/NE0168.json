@@ -1,0 +1,30 @@
+{
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://libs.ne.gov/?LibID=NE0168",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Oshkosh Public Library",
+      "location": "Oshkosh, Nebraska",
+      "sources": [
+        "https://libs.ne.gov/?LibID=NE0168",
+        "https://libs.ne.gov/services.asp?LibID=NE0168",
+        "https://libs.ne.gov/Policies.asp?City=Oshkosh"
+      ]
+    },
+    {
+      "role": "vendor",
+      "url": "https://oshkosh.biblionix.com/catalog/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-2.txt.gz",
+      "name": "Oshkosh Public Library",
+      "location": "Oshkosh, NE",
+      "sources": [
+        "https://oshkosh.biblionix.com/catalog/"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "attempted": null
+}
