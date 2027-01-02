@@ -1,5 +1,11 @@
 # Decisions
 
+## 2027-01-02 · Worker 5 · Location corrections
+
+- Checked the context of survey addresses and location excerpts. Logged 13 withdrawals in the [correction log](../data/identity-corrections.json). Three have independent replacement pages. Ten retain unresolved URLs, including MA0117 which already had an open partner URL. No library assignment, perk, card claim or page list changed.
+- IN0073’s Audio Reading Service is operated by the library and has a Fort Wayne address. MA0071’s homepage gives the Danvers street address. MA0091’s town services page identifies the Erving library directly. MA0103’s prior policy page also contains a valid library address but the new homepage excerpt makes its context explicit.
+- MA0128’s FAQ covers two locations. The original excerpt was the motor vehicle office. The library’s own 99 Main Street sentence is retained locally, and the FAQ remains withdrawn under the single-URL rule. MA0117’s history room describes the collection’s coverage. Its original service snapshot remains in place.
+
 ## 2027-01-02 · Worker 5 · Identity review 13
 
 - MA0269’s former site gives the Shutesbury address and telephone number for the library and its Friends group. Both match the original survey. Retained the blocked status for the separate current site and made no requests there.
