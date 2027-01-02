@@ -4906,3 +4906,11 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - AL0064 · [Sheffield](https://sheffieldalabama.gov/government/departments/library/) names Sheffield Library. The phone number matches both library catalog hosts. Verified those hosts separately and left the city page open.
 - AL0076 · The [library resource list](https://www.alcpl.org/online-resources/) includes a description of the City of Athens. A city description and a separate reference to a historical figure from Athens do not establish the library address.
 - AL0099 · The cooperative directory identifies Hueytown and links to its site. The eight pages in the record do not include this directory. Kept the supporting text locally for review.
+
+## 2027-01-02 · Worker 1 · Connecticut identity audit
+
+- CT0007. The [robots check](https://berlinpeck.org/robots.txt) explicitly excluded GPTBot from all six previously saved URLs. No new content request. Replaced 17 perks with blocked_by_robots, removed four snapshots and cleared the card fields. This is an access correction, not a wrong-library attribution.
+- CT0002–CT0128. Reviewed the first 25 identity flags in order. Verified CT0002, CT0003, CT0004, CT0009, CT0011, CT0052, CT0054, CT0066 and CT0080. CT0007 is blocked by robots. No confirmed wrong-library assignments. Removed 17 perks for access restrictions. No perks re-cited.
+- CT0005, CT0010, CT0022 and CT0107. Shared eGO source still needs library-specific proof. CT0005 has local geographic evidence held separately.
+- CT0030, CT0033, CT0038, CT0044, CT0094, CT0101, CT0109 and CT0128. No verified same-page match for the full name and location. Middle Haddam and Pomfret Center differ from the roster localities. No location inferred from unrelated addresses.
+- CT0073, CT0095 and CT0115. Eight pages already recorded, no exact match in saved source text. Kept pending.
