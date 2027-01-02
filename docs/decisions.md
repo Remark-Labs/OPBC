@@ -1,5 +1,11 @@
 # Decisions
 
+## 2027-01-02 · Worker 5 · Identity review 13
+
+- MA0269’s former site gives the Shutesbury address and telephone number for the library and its Friends group. Both match the original survey. Retained the blocked status for the separate current site and made no requests there.
+- MA0277 and MA0306 use shorter library names at the original survey address and ZIP. MA0282’s town page identifies the library with its physical address.
+- MA0263 ends one entry with the town name before an unrelated Massachusetts Archives heading. MA0271’s text identifies publication locations. Neither establishes a library address.
+
 ## 2027-01-02 · Worker 5 · Identity review 12
 
 - MA0218’s contact page matches the Oak Bluffs survey address and ZIP. Observed its ten-minute crawl delay. MA0248 and MA0249 list the Rockland and Rockport library addresses on their own pages.

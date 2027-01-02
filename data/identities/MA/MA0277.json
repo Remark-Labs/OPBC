@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.spencerpubliclibrary.org/",
-    "https://www.spencerpubliclibrary.org/library/",
-    "https://www.spencerpubliclibrary.org/research/",
-    "https://www.spencerpubliclibrary.org/resources/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.spencerpubliclibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Richard Sugden Library",
+      "location": "Spencer, MA",
+      "sources": [
+        "https://www.spencerpubliclibrary.org/",
+        "https://www.spencerpubliclibrary.org/resources/",
+        "https://www.spencerpubliclibrary.org/research/",
+        "https://www.spencerpubliclibrary.org/library/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
