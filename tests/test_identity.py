@@ -31,6 +31,20 @@ class IdentityTests(unittest.TestCase):
         self.proof["role"] = "parent"
         self.assertTrue(self.check())
 
+    def test_lowercase_state_requires_the_complete_survey_address(self):
+        self.lib.update(name="Shelby Library", state="IN", city="SHELBY")
+        self.proof.update(name="Shelby Library", location="Shelby, in")
+        office = dict(address="12 MAIN STREET", zip="46377")
+        def verify():
+            return check_identity(self.lib, self.record, self.meta, self.folder, office=office)
+        self.write("Shelby Library 12 Main St Shelby, in 46377")
+        self.assertTrue(verify())
+        for line in ("Shelby, in the local area", "13 Main St Shelby, in 46377",
+                     "12 Main St Shelby, in 46376", "12 Main St Shelby, in the county 46377"):
+            self.write("Shelby Library " + line)
+            with self.assertRaisesRegex(ValueError, "city or state"):
+                verify()
+
     def test_namesake(self):
         self.lib["state"] = "MO"
         with self.assertRaisesRegex(ValueError, "city or state"):
@@ -149,6 +163,38 @@ class IdentityTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     self.linked()
                 self.lib[field] = old
+
+    def test_state_table_identifies_city_but_cannot_establish_vendor_membership(self):
+        vendor = "https://consortium.example/members"
+        program = "https://state.example/ebooks"
+        self.add_link(vendor, "name", "Illinois Consortium\nSpringfield Public Library")
+        self.add_link(program, "program", "Illinois Consortium", "state_library")
+        self.registry[program]["membership_url"] = vendor
+        table = dict(role="state_library", state="IL", heading="Illinois Parks", match="name_city",
+                     table_section="Participating libraries", vendor_urls=[vendor])
+        self.registry[self.url] = table
+        self.proof.update(role="state_library", location="Springfield")
+        body = ("Illinois Parks\nParticipating libraries\nLIBRARY\nCITY\n"
+                "Springfield Public Library\nSpringfield")
+        self.write(body)
+        self.assertTrue(self.linked())
+        for bad in (body + " Heights", body.replace("Public ", ""), body.replace("Illinois", "Ohio"),
+                    body.replace("Participating libraries", "Nearby libraries")):
+            self.write(bad)
+            with self.assertRaisesRegex(ValueError, "exact library and city"):
+                self.linked()
+        self.write(body)
+        table["vendor_urls"] = ["https://other.example/"]
+        with self.assertRaisesRegex(ValueError, "approved state directory"):
+            self.linked()
+        table["vendor_urls"] = [vendor]
+        path = self.folder / "partner-name.txt.gz"
+        path.write_bytes(gzip.compress(b"Illinois Consortium\nShelbyville Public Library"))
+        with self.assertRaisesRegex(ValueError, "exact member"):
+            self.linked()
+        self.meta["proofs"].pop(1)
+        with self.assertRaisesRegex(ValueError, "matching program membership"):
+            self.linked()
 
     def test_city_prefix_is_exact_and_opt_in(self):
         url = "https://consortium.example/names"

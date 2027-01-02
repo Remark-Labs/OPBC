@@ -130,15 +130,23 @@ def partner_registry(root):
             required |= {"state_url", "vendor_urls"}
             require(rule["role"] == "directory" and rule["match"] == "survey_directory",
                     "directory must be identity-only")
+            state = partners.get(rule["state_url"], {})
+            require(state.get("role") == "state_library" and state.get("state") == rule["state"]
+                    and state.get("match") == "name", "directory needs a state name list")
+        if "table_section" in rule:
+            required |= {"table_section", "vendor_urls"}
+            text(rule["table_section"], "participation table section")
+            require(rule["match"] == "name_city" and rule["role"] == "state_library"
+                    and rule["state"] in STATE_NAMES and STATE_NAMES[rule["state"]] in rule["heading"],
+                    "participation table needs a state heading and name and city rows")
+        if "vendor_urls" in required:
             vendors = rule.get("vendor_urls")
             require(isinstance(vendors, list) and vendors and all(isinstance(v, str) for v in vendors)
                     and len(set(vendors)) == len(vendors), "expected distinct vendor URLs")
-            require(rule["state_url"] not in vendors, "state cannot corroborate itself")
-            for target in [rule["state_url"], *vendors]:
-                role = "state_library" if target == rule["state_url"] else "vendor"
+            for target in vendors:
                 named = partners.get(target, {})
-                require(named.get("role") == role and named.get("state") == rule["state"]
-                        and named.get("match") == "name", "directory needs state and vendor name lists")
+                require(named.get("role") == "vendor" and named.get("state") == rule["state"]
+                        and named.get("match") == "name", "expected vendor name list for the same state")
         if rule["match"] == "state_members":
             required.add("section")
             require(rule["role"] == "state_library" and rule["state"] in STATE_NAMES
@@ -216,7 +224,12 @@ def check_link(proof, lib, lines, rules, anchors, names):
     listed = (anchors.get(target) == "directory" and directory.get("match") == "survey_directory"
               and (url == directory["state_url"] or url in directory["vendor_urls"])
               and rule["match"] == "name")
-    require(anchors.get(target) == "library" or from_directory or listed,
+    # The table establishes geography only. Still require a complete unique
+    # member row on the approved provider page, including for program links.
+    from_table = (anchors.get(target) == "state_library" and "table_section" in directory
+                  and rule.get("membership_url", url) in directory["vendor_urls"]
+                  and member.get("match") == "name" and member.get("role") == "vendor")
+    require(anchors.get(target) == "library" or from_directory or listed or from_table,
             "partner lacks a direct local identity or approved state directory entry")
     if rule["match"] == "statewide":
         require(rule["quote"] in lines, "statewide service quote missing")
@@ -342,6 +355,15 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, offi
         check_link(proof, lib, lines, rules, anchors, names)
         return urls
     rule = rules.get(proof["url"], {})
+    if "table_section" in rule:
+        require(proof["role"] == rule["role"] == "state_library" and rule["state"] == lib["state"]
+                and urls == [proof["url"]], "state participation table only proves its own page")
+        name, city = proof["name"], proof["location"]
+        lines = [line.strip() for line in raw.splitlines() if line.strip()]
+        require(name_re(lib).fullmatch(plain(name)) and words(city) == words(lib["city"])
+                and lines == [rule["heading"], rule["table_section"], "LIBRARY", "CITY", name, city],
+                "expected the state participation heading and one exact library and city row")
+        return urls
     if rule.get("match") == "state_members":
         require(proof["role"] == rule["role"] == "state_library"
                 and lib["state"] == rule["state"] and urls == [proof["url"]],
@@ -359,7 +381,17 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, offi
         require(space(proof[field]) in body, f"identity {field} absent from snapshot")
     if not name_re(lib).fullmatch(plain(space(proof["name"]))):
         check_alias(proof, lib, raw, aliases)
-    require(location_re(lib).fullmatch(plain(space(proof["location"]))), "city or state differs from roster")
+    location = plain(space(proof["location"]))
+    if not location_re(lib).fullmatch(location):
+        # A lowercase postal code can be a preposition. Only accept it in
+        # an uninterrupted office address with the survey street and ZIP.
+        upper_code = location[:-2] + location[-2:].upper()
+        require(proof["role"] == "library" and office and location_re(lib).fullmatch(upper_code)
+                and location[-2:].upper() == lib["state"] and street(office["address"])
+                and re.fullmatch(r"[0-9]{5}", office["zip"])
+                and re.search(r"(?<![\w-])" + re.escape(street(office["address"])) + " "
+                              + re.escape(street(location)) + " " + office["zip"] + r"(?:-\d{4})?(?![\w-])",
+                              street(raw)), "city or state differs from roster")
     if proof["role"] != "library":
         # Avoid joining one entry's name to an unrelated city in a long directory.
         body = plain(body)

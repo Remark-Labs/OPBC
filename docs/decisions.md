@@ -86,6 +86,43 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · South Dakota park and digital membership audit
+
+Checked 40 systems flagged for the shared South Dakota sources. Resolved
+21 with 120 perks and 29 quoted card answers. Twelve of those 21 still
+have a separate local access review. No wrong-library assignments
+confirmed, no perks removed or re-cited and no card changes. The other
+19 still have unresolved sources, including alternate names and locations.
+
+Checked 84 shared perk citations against the January 2 captures. The
+[state park list](https://library.sd.gov/sdstateparks/participating.aspx)
+gave 19 exact library and town rows. The [digital consortium](https://southdakota.overdrive.com/support/card)
+separately named 14 systems. Require the provider match for digital loans
+even with a verified park row. Keep the [state lending terms](https://library.sd.gov/LIB/ERD/TitlesToGo.aspx)
+separate. Parkston’s archive is a vendor. Deadwood’s visitor directory
+does not count as a local review. At Edgemont the lower-case postal code
+is supported by the complete survey street, town and ZIP in one address.
+
+Preserve the following dated discovery visits here. None supplied a
+benefit, a card term or a citation snapshot. Keep only verified sources
+in the active page lists. Sisseton has independent library evidence.
+All other systems in this table retain their existing local review files.
+No retry credit for robots delays or denials.
+
+| ID | Visited | Link | Reason excluded from evidence |
+| --- | --- | --- | --- |
+| SD0009 | 2027-01-01 | [Discovery page](https://www.cityofdellrapids.org/departments/library.php) | City navigation and policy titles only. The library name is incomplete. |
+| SD0009 | 2027-01-01 | [Discovery page](https://www.cityofdellrapids.org/library_policies/index.php) | City navigation and policy titles only. The library name is incomplete. |
+| SD0017 | 2027-01-01 | [Discovery page](https://www.cityoflennoxsd.com/page/lennox-community-library/) | No policy or city and state evidence. The recheck stopped on Retry-After. |
+| SD0043 | 2027-01-01 | [Discovery page](https://grantcounty.sd.gov/contact/) | The county lists the office street but labels its entry only “Library”. |
+| SD0044 | 2027-01-01 | [Discovery page](https://www.sisseton.com/page/sisseton-memorial-library) | An auxiliary city page has no claim. The earlier robots check requested a delay. Use the library’s own site. |
+| SD0068 | 2027-01-01 | [Discovery page](https://www.cityofplankinton.com/contactus.html) | Directory and contact leads only. The park table supplies the full name and town together. |
+| SD0068 | 2027-01-01 | [Discovery page](https://www.cityofplankinton.com/community.html) | Directory and contact leads only. The park table supplies the full name and town together. |
+| SD0068 | 2027-01-01 | [Discovery page](https://library.sd.gov/SDSL/combo.aspx) | Directory and contact leads only. The park table supplies the full name and town together. |
+| SD0109 | 2027-01-01 | [Discovery page](https://www.lemmonsd.com/city-of-lemmon) | The municipal entry says only “Library”. Keep the certificate failure open. |
+| SD0118 | 2027-01-01 | [Discovery page](https://www.deadwood.com/business/non-profit/deadwood-public-library/) | Visitor directory only. Use the state participation row. The city refused robots access. |
+| SD0137 | 2027-01-01 | [Discovery page](https://www.grotonsd.gov/page/library) | Navigation and a heading only. The recheck stopped on Retry-After. |
+
 ## 2027-01-02 · Missouri exceptions and survey office checks
 
 Checked all 23 remaining Missouri Libraries 2Go cases plus Ferguson in
@@ -5628,6 +5665,23 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NY0213 and NY0214. GPTBot excluded from both sites. Livingston’s robots URL redirected to http://livingstonfreelibrary.org/robots.txt. No library content requested.
 - NY0215 through NY0219. Each site independently returned a robots file with a root exclusion for GPTBot. Recorded each exclusion without requesting library content.
 
+## 2027-01-02 · Worker 1 · Seventeenth collection batch
+
+- NY0220. Used the library’s own Beacon address rather than any attraction address. Paired the museum program’s full eligibility and checkout rules with the individual venue statements. The Mohonk Preserve description does not specify terms for age 15. Recorded only the stated ages. The Library of Things summary confirms the selected equipment categories. Omitted unrelated standalone inventory labels. No request to the excluded card registration host.
+- NY0221 through NY0224. Each robots file independently disallowed GPTBot at the root. The state directory distinguishes East Fishkill from Beekman in Hopewell Junction.
+- NY0225. The service page prints fractional cents for copying and laminating. Kept the original rates in the snapshot and reported the explicit free allotments without converting those rates to dollars. The hotspot and tool loan terms describe most items, without guaranteeing every item a 14-day loan. Temporary online registration provides digital access only until year-end.
+- NY0226. The Millerton site disallows GPTBot at the root.
+- NY0227. The library marks two museum passes inactive in 2025 and the Empire Pass as coming soon. No reactivation was confirmed. Recorded only the Lakeside waterfront passes. The detailed homebound page limits eligibility to Pawling, Whaley Lake and Holmes. Video games still incur late fines.
+- NY0228. Applied the Library of Things checkout rule only to circulating equipment and the museum pass. The drawing tablet, paper trimmers and laminator are for in-library use. The print rates specify per-side charges. Copy rates remain unspecified beyond color and page sides.
+- NY0229. The Pleasant Valley site excludes GPTBot.
+- NY0230. Poughkeepsie Public Library District lists Adriance Memorial Library at 93 Market Street, Poughkeepsie, NY 12601, the exact survey street and ZIP for Greater Poughkeepsie Library District. The district’s database page distinguishes on-site use from remote access. Kept the 20 free daily print pages specific to the Sadie Peterson Delaney branch.
+- NY0231. The state directory links laglib.org under Poughkeepsie. Dutchess County and the library itself identify 1110 Route 55, LaGrangeville, NY 12540, which matches the original survey. Museum passes have narrower residency rules than the general Library of Things. The FAQ separately describes temporary resident cards and temporary online access.
+- NY0232 and NY0233. The Beekman and Red Hook sites both disallow GPTBot at the root.
+- NY0234. Starr Library’s public address matches Starr Institute at 68 West Market Street, Rhinebeck, New York 12572. The borrowing page includes Rhinecliff in home delivery but the dedicated service page limits delivery to Rhinebeck. Retained both quotes with Rhinecliff unconfirmed. Applied the pass page’s specific $10 late fee. Omitted unnamed passes.
+- NY0235 through NY0239. Verified the GPTBot root exclusion on each library’s robots file before recording blocked status.
+- NY0240. The location page gives a service and price list with no sentence stating a specific benefit. The mission alone does not establish a free service. The online resources redirect reached a system catalog without the library’s identity, counted against the visit cap and excluded from the verified source set. No vendor citation.
+- NY0241 through NY0244. Each library’s robots file excluded GPTBot at the root. No library content requested.
+
 ### Worker 3 · Third identity review, after PR #264
 
 - CO0017. The municipal page names Cañon City Public Library and gives its location as Canon City, CO. Kept each spelling as published.
@@ -5693,3 +5747,16 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NJ0200 timed out on two service pages. Retained the four successful reads and identity evidence with site_unreachable and no claims. NJ0201 reported an internet outage, so omitted printing. NJ0204 identifies a temporary location during renovations.
 - NJ0209 gives conflicting general and format-specific renewal rules. Used the DVD policy and omitted disputed magazine terms.
 - NJ0210 and NJ0219 have named Monmouth County Library member profiles. Neither profile establishes access to all county services. NJ0210 lists services without supporting sentences. NJ0219’s municipal page confirms services at 810 Union Avenue. Its footer gives the separate borough office address.
+
+### Shard 3 · Morris County · 2027-01-02
+
+- NJ0221 lists a week on the museum page and four days in the loan table. Left the duration unknown. The database list uses both Home Access and Home Use for remote links.
+- NJ0223 has no local page pairing the library name with Butler, NJ in eight reads. Held the record pending. NJ0224 describes three historic sites on a single combined pass. Counted that pass once.
+- NJ0225 explicitly suspends museum pass loans during membership renewals. Omitted the passes and limited the overdue fine exemption to circulating books.
+- NJ0227 links to policy files and lists digital categories without service sentences. Recorded the appointment-only local history services. NJ0228 excludes ChatGPT-User at the root. Read no content.
+- NJ0238’s homepage promotes a theater discount for the 2026 season. Excluded it. NJ0240’s former municipal domain failed certificate verification. Matched the new library domain at 9 Elm Road via a separate directory. Both NJ0240 and NJ0243 exclude ChatGPT-User. Read no content from either.
+- NJ0233’s Library of Things page lists categories without a sentence describing loans. NJ0234’s equipment page describes products without stating borrowing terms. Omitted those entries. Madison’s free seed library explicitly allows four packets per household per season without a card.
+- NJ0238 lists a four-day museum loan but requests returns on day three. Kept both statements. NJ0241 limits its online application instructions to a temporary closure. Left present online registration unknown. NJ0242 labels the county historic sites pass valid only through October 2023 and notes a seasonal closure at Storm King.
+- NJ0232’s museum program gives four days and its service summary gives three. Retained both with no single duration. NJ0236’s site confirms Brookside at the survey address. Its May 2025 pass page differs from the current service page on overdue and lost pass fees. Omitted those fees. NJ0238 gives different maximum capacities on its meeting and services pages. Kept both sources without selecting a capacity.
+- NJ0244 has an ambiguous “coming soon” label and a seasonal closing notice on its museum page. Omitted the adjacent uncertain entries and the paused Thursday Zoom group. NJ0245 restricts three historic-site offers to 2026. Excluded them.
+- NJ0246 gives different automatic renewal counts and different Liberty Science Center discount amounts. Retained both statements for each benefit and left the disputed values unknown. Its Things 2 Share descriptions do not establish borrowing. NJ0247 did not establish the library name and location together in eight pages and remains pending.

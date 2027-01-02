@@ -28,8 +28,10 @@ a familiar domain, an area code or a matching library name alone cannot do this.
 - Copy the name and city with state verbatim from a single page listed
   in `pages_read`. The validator checks spelling against the roster with
   limited punctuation, capitalization and whitespace normalization.
-  It accepts the state name or uppercase postal abbreviation. Leave
-  a different name or city pending until the discrepancy is resolved.
+  It accepts the state name or uppercase postal abbreviation. A lowercase
+  or mixed-case postal code on a library page requires the full matching
+  survey street, city, code and ZIP together. Leave a different name or
+  city pending until the discrepancy is resolved.
   For partner pages, the name and address must refer to the same entry.
   A vendor must identify the actual library. A generic help page is insufficient.
 - Keep the evidence as trimmed text in the library’s usual gzip directory.
@@ -140,6 +142,16 @@ line in the dated snapshot, plus the evidence below.
   name. The uniqueness check counts both forms together within the state.
   Cite the vendor’s actual offer. Neither directory can support card terms
   or benefits. Keep the local access review open for partner-only records.
+- A state library’s `name_city` list registered with `table_section`
+  can establish identity directly. Save exactly the state program heading,
+  section title, LIBRARY and CITY column headings, then one complete name
+  and town pair in order. Preserve the town in `location`. See
+  [Brookings](../data/identities/SD/SD0004.json). Keep the actual program
+  terms in the citation snapshot. A provider in the table’s `vendor_urls`
+  must separately name the system on its own page. Check statewide name
+  uniqueness and link the provider proof to the table. A program using
+  this provider requires its own registered page and the same provider
+  membership proof. Keep a local access review open for partner-only cases.
 - `state_members` is a state library’s public membership list with the
   state in its heading. Save exactly the heading, the public library
   section heading and a single complete “Library Name, Town” row. Use
