@@ -4611,3 +4611,15 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - Shard 6 · ND0012 · Carnegie Regional Library gives explicit card requirements, but its service list and genealogy inventory, including the Ancestry entry, are fragments. Kept the card facts only.
 - Shard 6 · ND0013 · The same page gives conflicting fine thresholds for suspending borrowing at exactly $5. Omitted the threshold from the summary and retained both passages.
 - Shard 6 · ND0014 · The services page explicitly offers its listed services to patrons. Paired that offer with each named entry and limited equipment access to programming as stated. Left the separate Word inventory unopened.
+
+## 2027-01-02 · Worker 4 · AL0024
+
+Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lists $25 annually for eligible out-of-county residents. [About Us](https://www.headlandlibrary.org/about-us.html) lists $10 annually. Both passages are archived. Leave the fee unknown pending clarification.
+
+## 2027-01-02 · Worker 4 · AL0026–AL0048
+
+- AL0026 · The services page calls notarization free while the overview lists it among paid services. Retain both passages and omit a price.
+- AL0029, AL0033, AL0035 and AL0045 · No public library site identified after directory, name, municipality and telephone checks. See the [worker log](workers/4.md) for individual searches.
+- AL0034 · The circulation table allows one renewal and the prose allows two. Kept both passages and left the limit unknown.
+- AL0038 and AL0046 · Service names and price fragments alone do not establish availability in a sentence. No perks recorded.
+- AL0042 and AL0044 · Florala and the Luverne .org robots endpoints returned HTTP 404. No robots rules were published. Luverne’s municipal link points to content about Rock County, outside the assigned Alabama jurisdiction. Excluded that page from the Alabama evidence.

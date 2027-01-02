@@ -1,0 +1,442 @@
+{
+  "status": "done",
+  "card": {
+    "residents": {
+      "details": "Initial card is free. One card per person.",
+      "quote": "Library cards are initially available free of charge. An application must be completed for every person wishing to obtain a card and use Oxford Public Library’s services. Residency in Oxford’s city limits is not required. One card per person.",
+      "url": "https://www.oxfordpl.org/library-card.html",
+      "date_read": "2027-01-02"
+    },
+    "non_residents": {
+      "details": "Residence within Oxford city limits is not required.",
+      "quote": "Library cards are initially available free of charge. An application must be completed for every person wishing to obtain a card and use Oxford Public Library’s services. Residency in Oxford’s city limits is not required. One card per person.",
+      "url": "https://www.oxfordpl.org/library-card.html",
+      "date_read": "2027-01-02"
+    },
+    "non_resident_fee": {
+      "details": "Initial card is free regardless of city residence.",
+      "quote": "Library cards are initially available free of charge. An application must be completed for every person wishing to obtain a card and use Oxford Public Library’s services. Residency in Oxford’s city limits is not required. One card per person.",
+      "url": "https://www.oxfordpl.org/library-card.html",
+      "date_read": "2027-01-02"
+    },
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Online applications accepted. Full access requires an in-person visit.",
+      "quote": "Applications may be completed in-house during library hours or online any time; cards will be issued during normal operating hours. All applicants and responsible parties must be present for a full-access card to be issued. Online cards may be issued through email.",
+      "url": "https://www.oxfordpl.org/library-card.html",
+      "date_read": "2027-01-02"
+    }
+  },
+  "perks": [
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Online holds",
+      "details": "Reserve a book online",
+      "limits": "unknown",
+      "restrictions": "Library card number",
+      "quote": "Explore our large collection of books and audiovisual materials! You can even place a book on hold by signing in with your library card number.",
+      "url": "https://www.oxfordpl.org/library-card.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "First checkout",
+      "details": "Initial borrowing may be restricted",
+      "limits": "Two items on first use",
+      "restrictions": "unknown",
+      "quote": "The first use of the library card may allow two items to be checked out; upon second and future checkouts, this restriction is lifted.",
+      "url": "https://www.oxfordpl.org/library-card.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "ABDO Ebooks",
+      "details": "Interactive read-along books",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "ABDO Ebooks Interactive E-Books. Young readers may learn to read by listening to a book being read to them with text being highlighted as you go. Older readers enjoy the reading experience on the comuter.",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Adult literacy tutoring",
+      "details": "One-on-one reading instruction",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Adult Literacy Class For adults who would like to know how to read, they can learn to read in a private, one-on-one setting with a tutor. Call the library to sign up. Times are set up on an individual basis.",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Alabama Virtual Library",
+      "details": "Research database collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Alabama Virtual Library This is a collection of databases that provides legitimate, accurate information. There are 115 professional databases to choose from.",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Anniston Star",
+      "details": "Print and online access",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Anniston Star Papers are available in the library, and online access is provided.",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Big Timber Media",
+      "details": "Blastoff Readers online and offline",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Big Timber Media Blastoff Readers are a HUGE favorite with young readers at OPL. Now they are available online as an e-book. Other series are also available. You can read them in your browser or you can download them to your device to be read offline!",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "document_services",
+      "name": "Spiral binding",
+      "details": "Book binding for $5",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "If a patron needs a book to be spiral bound, the library can bind then book for $5.00.",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Books to Share",
+      "details": "Paperbacks without checkout",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "For those patrons who cannot get a library card or who are traveling and would rather take a mass-market paperback so losing it would not be a big deal, we have a collection that does not have to be checked out. The Books to Share section is at the top of the stairs.",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Device assistance",
+      "details": "Individual help with personal devices and OverDrive installation",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Bring your iPad, smartphone, tablet, or laptop, and we will help you learn how to use it. We will also install Overdrive on your device so you can take advantage of our ebook service. This service is available anytime the library is open, seven days a week! Please reserve a time at oxfordpl.org/byod",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Capstone E-Books",
+      "details": "Interactive read-along books",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Capstone E-Books Interactive E-Books. Young readers may learn to read by listening to a book being read to them with text being highlighted as you go. Older readers enjoy the reading experience on the computer.",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "details": "Free computers with internet access and Microsoft Office",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Computers are available in the adults' and children's departments. They are equipped with Microsoft Office, browsers for internet use, and connection to a printer. No charge for use of the computers.",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "other",
+      "name": "Driver license books",
+      "details": "Print and online driver manuals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "OPL has driver license books, in-house and online.",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Express Checkout",
+      "details": "Request a book by phone or email for front desk collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "If a patron needs a book quickly, he may call or email the library, and the staff will have the book waiting at the front desk.",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Homework Alabama",
+      "details": "Live homework help for school and college students",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Homework Alabama Provides live online help for homework for grade schoolers, high schoolers, and college students. Adult services include a live career specialist (helps look for jobs in your area, helps create a resume, helps prepare for the interview), and citizenship resources.",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Homework Alabama career help",
+      "details": "Live job search, resume and interview assistance for adults",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Homework Alabama Provides live online help for homework for grade schoolers, high schoolers, and college students. Adult services include a live career specialist (helps look for jobs in your area, helps create a resume, helps prepare for the interview), and citizenship resources.",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Knowledge City",
+      "details": "Online courses with completion certificates",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Knowledge City Over 12,000 courses are available on topics from computes to job safety to help build job and personal skills. At the completion of each course, the participant will receive a certificate of completion.",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "LegalForms",
+      "details": "State-specific legal forms and resources",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "LegalForms Access a wide selection of state-specific (and multi-state) legal forms and resources across the most popular legal areas.",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Alabama newspaper search",
+      "details": "Free article search and clipping tools",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Search newspaper articles from newspapers from Alabama for free! Get access to save clippings, create people profiles, and explore records.",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "details": "Reading recommendations",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Novelist The NoveList Plus database connects reader to their next book by making recommendations for what to read next.",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "OPL Academy",
+      "details": "Courses and library-created videos",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "OPL Academy Courses, videos, and library-created content is available.",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "other",
+      "name": "Oxford Room",
+      "details": "Local history materials and yearbooks",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "The Oxford Room houses documents, pictures, and other materials from the history of Oxford. Yearbooks are available from 1920.",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Test proctoring",
+      "details": "Proctoring for online courses and certifications",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "For students taking online courses or certifications, proctoring tests is available.",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "details": "Scan documents to email or USB drive",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Documents can be scanned to email or jump drive.",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study rooms",
+      "details": "Reserve a quiet room through reference staff",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Study areas and study rooms are available for quiet spaces. See the reference librarian to reserve a room.",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "in_person_services",
+      "name": "Tax preparation",
+      "details": "Free tax filing during tax season, first come, first served",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Taxes are filled out for free during tax season. First come, first serve. Check with the Library for times available. Entrance is in the bottom of the library parking lot.",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "other",
+      "name": "Voter registration forms",
+      "details": "Forms available on request",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "OPL has voter registration forms for patrons who request them.",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Wi-Fi",
+      "details": "Free wireless internet inside the library",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "Free wi-fi is available within the building.",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Homebound Program",
+      "details": "Delivery through hospice partners",
+      "limits": "unknown",
+      "restrictions": "Patrons unable to visit the library",
+      "quote": "For those patrons who are no longer able to make it to the library, the library will deliver materials to them through a partnership with Alacare and other hospice organizations.",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Community Room",
+      "details": "Room rental for $300 with a $100 cleaning deposit",
+      "limits": "Six hours",
+      "restrictions": "unknown",
+      "quote": "A large room may be rented out for events. The Community room is 60' x 42' and can be subdivided into a half and a quarter. The room rents out for six hours.",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Room Fee: $300.00 Cleaning Deposit: $100.00 Tables and chairs are provided, as well as equipment to view projected material on a large screen.",
+          "url": "https://www.oxfordpl.org/communityroom.html",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby",
+      "details": "Ebooks and audiobooks",
+      "limits": "unknown",
+      "restrictions": "Library card number",
+      "quote": "CAMELLIANET Check out our collection of over 56,000 e-books, e-audiobooks, videos, music, and magazines. Download the Libby App onto your device, and follow the prompts to connect to Oxford Public Library. You will need your library card number.",
+      "url": "https://www.oxfordpl.org/online-resources.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Libby",
+      "details": "Videos and music",
+      "limits": "unknown",
+      "restrictions": "Library card number",
+      "quote": "CAMELLIANET Check out our collection of over 56,000 e-books, e-audiobooks, videos, music, and magazines. Download the Libby App onto your device, and follow the prompts to connect to Oxford Public Library. You will need your library card number.",
+      "url": "https://www.oxfordpl.org/online-resources.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby",
+      "details": "Magazines",
+      "limits": "unknown",
+      "restrictions": "Library card number",
+      "quote": "CAMELLIANET Check out our collection of over 56,000 e-books, e-audiobooks, videos, music, and magazines. Download the Libby App onto your device, and follow the prompts to connect to Oxford Public Library. You will need your library card number.",
+      "url": "https://www.oxfordpl.org/online-resources.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "LearningExpress Library",
+      "details": "Practice exams, tutorials and career preparation",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "LEARNING EXPRESS LIBRARY Achieve your educational and career goals with educational resources--including more than 1,000 tutorials, practice exams, and eBooks--for basic skills mastery, academic success, job preparation, and career advancement.",
+      "url": "https://www.oxfordpl.org/online-resources.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry Library Edition",
+      "details": "Genealogy research",
+      "limits": "unknown",
+      "restrictions": "In-library use only",
+      "quote": "Please note: Ancestry Library Edition is available for use inside the library. The link will not work outside of the library building.",
+      "url": "https://www.oxfordpl.org/online-resources.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Curbside pickup",
+      "details": "Staff bring books to the car",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "quote": "OPL staff will bring the books of your choice directly to your car!",
+      "url": "https://www.oxfordpl.org/curbside.html",
+      "date_read": "2027-01-02"
+    }
+  ],
+  "pages_read": [
+    {
+      "snapshot": null,
+      "url": "https://www.oxfordal.gov/community/public-library",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": null,
+      "url": "https://www.oxfordpl.org/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": "2027-01-02-03.txt.gz",
+      "url": "https://www.oxfordpl.org/library-card.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": "2027-01-02-04.txt.gz",
+      "url": "https://www.oxfordpl.org/services.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": null,
+      "url": "https://www.oxfordpl.org/digital-content.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": "2027-01-02-06.txt.gz",
+      "url": "https://www.oxfordpl.org/online-resources.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": "2027-01-02-07.txt.gz",
+      "url": "https://www.oxfordpl.org/communityroom.html",
+      "date_read": "2027-01-02"
+    },
+    {
+      "snapshot": "2027-01-02-08.txt.gz",
+      "url": "https://www.oxfordpl.org/curbside.html",
+      "date_read": "2027-01-02"
+    }
+  ]
+}
