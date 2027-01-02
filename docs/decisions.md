@@ -5047,6 +5047,12 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
 - IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
 
+## Worker 2, 2027-01-02, final initial review and Camp Point recheck
+
+- IL0511, IL0512 and IL0519 lack a full local match in the eight available pages. The [Stockton contact page](https://stocktonlibrary.org/contact) gives “140 W. Benton St.” while the survey gives “140 WEST BENTON AVENUE”. Kept IL0513 unresolved despite the name and city match.
+- IL0072. Rechecked the [Camp Point homepage](https://www.camppointpubliclibrary.com/) under the updated address rules. The public name omits District. The survey street and ZIP match with “P.O. BOX 377” between the street and city. Preserved the exact text and original survey address.
+- Rechecked the unresolved inventory against cached text. Retained the exclusions for unrelated addresses, library foundation names, and partner pages that do not independently establish the local library or its participation.
+
 ## Worker 2, 2027-01-02, source review IL0422–IL0509
 
 - Verified Peru, Henry C. Adams, Rolling Meadows, Seneca, Sesser, Shawneetown, Shelbyville and Allin Township. Sesser’s municipal page identifies its own public library. Shelbyville’s homepage gives the full name and city with uppercase IL. Its About page confirms the full street and ZIP.
