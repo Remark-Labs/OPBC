@@ -50,6 +50,13 @@ to verify the office and the [state provider list](https://nh.overdrive.com/supp
 to confirm membership. The [state reader guide](https://nhsl.libguides.com/nhdbpatron/account)
 documents formats, card requirements and loan limits. Read January 2, 2027.
 
+The [New York phone extract](../data/new-york-phones.json) preserves the
+same administrative survey field for all 759 systems. The build and
+validator check the IDs and source data. The [New York directory](https://publiclibraries.com/state/new-york/)
+and [Southern Tier member list](https://stls.overdrive.com/support/card)
+were read on January 2, 2027. Match the directory row to the survey
+office and cite the guide for the benefit itself.
+
 The [Montana extract](../data/montana-survey.json) keeps the same file’s
 state-assigned `LIBID` and `PHONE` for all 84 Montana systems. The builder
 regenerates it and validation checks its digest and IDs. Use the state ID

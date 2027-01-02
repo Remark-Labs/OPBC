@@ -75,7 +75,8 @@ def build(archive):
         json.dumps(montana, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     for state, filename in (("IL", "illinois-phones.json"), ("MI", "michigan-phones.json"),
-                            ("MN", "minnesota-phones.json"), ("NH", "new-hampshire-phones.json")):
+                            ("MN", "minnesota-phones.json"), ("NH", "new-hampshire-phones.json"),
+                            ("NY", "new-york-phones.json")):
         phones = {k: r["PHONE"] for k, r in sorted(by_id.items()) if r["STABR"] == state}
         (ROOT / "data" / filename).write_text(json.dumps(phones, indent=2) + "\n", encoding="utf-8")
 

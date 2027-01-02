@@ -107,6 +107,18 @@ and library classification checks. Only the words “public”, “free”,
 at the end. Other words must match in order. The roster name must be unique
 in its state and the alternate cannot match another system there.
 
+For Southern Tier, register each digital guide as a `parent` program with
+the exact guide heading and named provider list. The guide and provider
+proofs use `linked_to` for the same independent library or office proof.
+Each regional perk needs the dated member entry as an additional source.
+The directory may only establish participation. The digital card guide
+supports online signup for service area residents.
+[Savona](../data/identities/NY/NY0095.json) needs the provider’s exact
+website link plus the alternate name on the verified Benedek homepage.
+[Wayland](../data/identities/NY/NY0096.json) uses an independent office
+row, the local page’s library name, matching survey phone and link to the
+system’s digital card guide. Preserve the link target next to its label.
+
 For Finger Lakes Library System, a `parent` proof saves the public
 guide heading, member section, county, town, exact link target and
 New York service area statement. Use `linked_to` for the independently

@@ -121,6 +121,12 @@ def tenant(url):
     return []
 
 
+SOUTHERN_TIER = "https://stls.overdrive.com/support/card"
+STLS_GUIDE = "https://stls.libguides.com/digitalresources"
+NY_OFFICES = "https://publiclibraries.com/state/new-york/"
+WAYLAND = "https://waylandfreelibrary.org/"
+
+
 # These identity-only lists require a separate, named program member.
 DIRECTORIES = {"state_offices", "state_counties", "county_offices", "office_row"}
 
@@ -276,8 +282,15 @@ def partner_registry(root):
                 "unknown partner match")
         if program:
             member = partners.get(rule["membership_url"], {})
-            require(rule["role"] == "state_library" and member.get("state") == rule["state"]
-                    and member.get("match") in {"name", "name_city", "state_members"}, "missing named membership list")
+            if rule["role"] == "parent":
+                require(rule["state"] == "NY" and rule["membership_url"] == SOUTHERN_TIER
+                        and member.get("role") == "vendor" and member.get("match") == "name"
+                        and host(url) == "stls.libguides.com" and "Southern Tier Library System" in rule["heading"]
+                        and "Southern Tier Library System" in member["heading"], "unrelated Southern Tier guide")
+            else:
+                require(rule["role"] == "state_library", "invalid program operator")
+            require(member.get("state") == rule["state"] and member.get("match") in
+                    {"name", "name_city", "state_members"}, "missing named membership list")
     # Reuse the state record's dated program statements as the reference
     # for the exact partner lists. They cannot establish local membership.
     michigan = load(root / "perks/_state/MI.json")
@@ -328,8 +341,14 @@ def check_link(proof, lib, lines, rules, anchors, names, aliases):
                 and names.get(name_key(lib)) == 1, "alternate member name needs a unique local system")
         other = dict(lib, name=label)
         require(name_key(other) not in names, "alternate member name collides with a roster system")
-        require(member_tokens(label) and member_tokens(label) == member_tokens(lib["name"])
-                and words(label)[-1] == "library", "alternate member name changes system identity")
+        if url == SOUTHERN_TIER and lib["id"] == "NY0095":
+            require(label == "Savona Free Library" and lib["city"] == "SAVONA"
+                    and target == "https://benedekmemoriallibrary.org/"
+                    and lines == [rule["heading"], label, target.rstrip("/")],
+                    "Savona membership needs the provider link to Benedek Memorial Library")
+        else:
+            require(member_tokens(label) and member_tokens(label) == member_tokens(lib["name"])
+                    and words(label)[-1] == "library", "alternate member name changes system identity")
         require(any(row == label and (rule["match"] == "name" or
                     (i + 1 < len(lines) and words(lines[i+1]) == words(lib["city"])))
                     and ("entry_type" not in rule or lines[i+2:i+3] == [rule["entry_type"]])
@@ -979,6 +998,17 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, offi
         for perk in record["perks"]:
             claims.extend([perk, *perk.get("additional_sources", [])])
         require(all(c["url"] != proof["url"] for c in claims), "ASPeN profile is identity only")
+    if linked and proof["url"] == WAYLAND:
+        # The provider lists an old domain. Verify the current site's title,
+        # survey phone and regional guide link against a separate office row.
+        require(lib["id"] == "NY0096" and proof["role"] == "library"
+                and proof["linked_to"] == NY_OFFICES and anchors.get(NY_OFFICES) == "directory"
+                and "member_name" not in proof and office and len(office["phone"]) == 10
+                and name_re(lib).search(plain(raw)) and len(raw) < 800
+                and re.search(r"(?<!\d)" + r"\.?".join(office["phone"]) + r"(?!\d)", raw)
+                and STLS_GUIDE + "/DigitalLibraryCard" in raw.splitlines(),
+                "Wayland needs its name, office phone and Southern Tier link")
+        return urls
     if proof["url"] == FINGER_LAKES:
         check_finger_lakes(proof, lib, raw, anchors)
         return urls
@@ -1024,6 +1054,8 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, offi
         require(office and street(office["address"]) and street(lines[5]) == street(office["address"])
                 and lines[6].split()[-1] == office["zip"], "directory must match the survey office address and ZIP")
         return urls
+    if rule.get("match") == "program" and rule["role"] == "parent":
+        require(linked and "member_name" not in proof, "regional guide requires named membership")
     if linked and rule.get("match") == "member_office":
         check_member_office(proof, lib, raw, rule, office, rules, anchors)
         return urls
@@ -1115,6 +1147,28 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, offi
 def digest(record):
     return hashlib.sha256(json.dumps(record, sort_keys=True, ensure_ascii=False,
                                      separators=(",", ":")).encode()).hexdigest()
+
+
+def check_regional_citations(record, proof, proofs, lib):
+    """Pair each guide claim with the same dated system member entry."""
+    target = proof["linked_to"]
+    member = next((p for p in proofs if p["url"] == SOUTHERN_TIER and p.get("linked_to") == target), None)
+    require(member and member["role"] == "vendor", "missing named Southern Tier membership")
+    name = member.get("member_name", lib["name"])
+    for perk in record["perks"]:
+        extra = perk.get("additional_sources", [])
+        cited = [c for c in [perk, *extra] if c["url"] == proof["url"]]
+        if cited:
+            require(all(c["date_read"] == proof["date_read"] for c in cited)
+                    and any(c["url"] == SOUTHERN_TIER and c["date_read"] == member["date_read"]
+                            and name_re(dict(lib, name=name)).fullmatch(plain(c["quote"])) for c in extra),
+                    "regional benefit needs its own dated member citation")
+    for field, answer in record["card"].items():
+        if isinstance(answer, dict) and answer["url"] == proof["url"]:
+            require(field == "online_signup" and proof["url"] == STLS_GUIDE + "/DigitalLibraryCard"
+                    and answer["date_read"] == proof["date_read"]
+                    and "Reside in the STLS service area? Sign up for a digital card from home!" in answer["quote"],
+                    "only regional digital signup is established")
 
 
 def check_collection(record, proof, rule, proofs, lib, aliases, rules):
@@ -1233,6 +1287,13 @@ def check_identity(lib, record, identity, folder, legacy=None, rules=None, names
             if alias.get("url") == target:
                 require(target in profiles and profiles[target]["name"] == alias["name"],
                         "alternate participant needs its complete profile")
+        if url == SOUTHERN_TIER:
+            require("linked_to" in proof and all(p["url"] != url for p in record["perks"])
+                    and all(c["url"] != url for c in record["card"].values() if isinstance(c, dict)),
+                    "Southern Tier member list cannot establish benefits or card rules")
+        if url == WAYLAND and "linked_to" in proof:
+            require((SOUTHERN_TIER, NY_OFFICES) in member_links,
+                    "Wayland needs independent regional membership")
         if url == FINGER_OVERDRIVE:
             require((FINGER_LAKES, proof["linked_to"]) in member_links, "missing home system link")
         if url == SENECA and lib["id"] != "NY0150":
@@ -1241,7 +1302,9 @@ def check_identity(lib, record, identity, folder, legacy=None, rules=None, names
             local = {p["url"]: p["sources"] for p in identity["proofs"] if p["role"] == "library"}
             check_statewide_use(record, proof, local, rules[proof["url"]])
         if "linked_to" in proof and rule.get("match") == "program":
-            required = (rules[proof["url"]]["membership_url"], proof["linked_to"])
+            if rule["role"] == "parent":
+                check_regional_citations(record, proof, identity["proofs"], lib)
+            required = (rule["membership_url"], proof["linked_to"])
             if rules.get(required[0], {}).get("match") != "state_members":
                 require(required in member_links, "no matching program membership proof")
         require(proven.isdisjoint(urls), "duplicate identity proof")
@@ -1252,6 +1315,9 @@ def check_identity(lib, record, identity, folder, legacy=None, rules=None, names
         local = next(p for p in identity["proofs"] if p["url"] == proof["linked_to"])
         with gzip.open(folder / local["snapshot"], "rt", encoding="utf-8") as f:
             excerpt = space(f.read())
+        if proof["url"] == SOUTHERN_TIER and lib["id"] == "NY0095":
+            require("Welcome to the Savona Free Library website." in excerpt,
+                    "Benedek homepage must confirm the Savona name")
         require(re.search(r"(?<!\w)" + re.escape(proof["member_name"]) + r"(?!\w)", excerpt)
                 and len(excerpt) <= 1200, "alternate member name missing from the local excerpt")
     pending = identity["unresolved"]

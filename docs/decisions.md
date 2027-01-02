@@ -86,6 +86,14 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Southern Tier Library System
+
+- Checked 12 flagged New York systems with 178 original perks. Resolved all 12 source identities. Confirmed wrong assignments 0. Removed two duplicate format entries and re-cited 123 perks, including 121 regional claims. Preserved the original card answers.
+- Matched each system to a named participant on the Southern Tier provider page. The membership list identifies the library. The system’s own digital guides establish what a digital card provides and who can sign up from home. Kept the dated membership entry with each regional citation. Removed unrelated statements about other services as supporting evidence.
+- The provider lists Savona Free Library and links directly to Benedek Memorial Library. Its verified homepage uses both names. The regional reference guide says 24 hours and the local page says 48. Preserved both statements without guaranteeing a turnaround.
+- For Wayland, the provider names the library but lists a different domain. Used the current site’s name, survey phone and Southern Tier guide link together with a directory row matching the full administrative office. Replaced “Available for check out!” with the archived sentence naming the Empire Pass.
+- Whitesville’s local list and the system guide described the same digital books and magazines as OverDrive and Libby. Retained both sources under one entry for each format. Included the local Mango Languages heading with the sentence about language access.
+
 ## 2027-01-02 · New Hampshire digital collection
 
 - Checked 18 flagged systems. All have verified source links. Confirmed wrong assignments 0. Removed 0 perks and re-cited 36 local perks. Re-cited the state book entry and added a separate state magazine entry. The state reader guide explicitly names all three formats, eligibility, book loan limits and magazine availability. The earlier collection policy described possible formats.
