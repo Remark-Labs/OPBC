@@ -1,0 +1,29 @@
+{
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://libs.ne.gov/?LibID=NE0002",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Albion Public Library",
+      "location": "Albion, Nebraska",
+      "sources": [
+        "https://libs.ne.gov/?LibID=NE0002",
+        "https://libs.ne.gov/services.asp?LibID=NE0002",
+        "https://libs.ne.gov/Policies.asp?City=Albion"
+      ]
+    },
+    {
+      "role": "vendor",
+      "url": "https://nebraska.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-member.txt.gz",
+      "linked_to": "https://libs.ne.gov/?LibID=NE0002",
+      "sources": [
+        "https://nebraska.overdrive.com/support/card"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "attempted": null
+}

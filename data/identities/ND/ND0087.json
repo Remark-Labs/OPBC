@@ -1,0 +1,33 @@
+{
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.co.ward.nd.us/161/Library",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Ward County Public Library",
+      "location": "Minot, ND",
+      "sources": [
+        "https://www.co.ward.nd.us/161/Library",
+        "https://www.co.ward.nd.us/191/Online-Library-Resources",
+        "https://www.co.ward.nd.us/186/Bookmobile-Schedule",
+        "https://www.co.ward.nd.us/185/Kenmare-Branch-Library",
+        "https://www.co.ward.nd.us/188/Kids-Pages",
+        "https://www.co.ward.nd.us/378/Teen-Page",
+        "https://www.co.ward.nd.us/445/Stuck-at-Home-Resources"
+      ]
+    },
+    {
+      "role": "vendor",
+      "url": "https://ndlibrary2go.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-member.txt.gz",
+      "linked_to": "https://www.co.ward.nd.us/161/Library",
+      "sources": [
+        "https://ndlibrary2go.overdrive.com/support/card"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "attempted": null
+}
