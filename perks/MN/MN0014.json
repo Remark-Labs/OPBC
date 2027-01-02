@@ -25,71 +25,19 @@
   },
   "perks": [
     {
+      "name": "Arrowhead Library System OverDrive / Libby",
       "type": "ebooks_and_audiobooks",
-      "name": "OverDrive",
-      "details": "Borrow e-books and audiobooks and place holds.",
+      "details": "Download e-books and audiobooks with OverDrive or Libby.",
       "limits": "unknown",
-      "restrictions": "Library card at a participating Arrowhead library.",
-      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
-      "url": "https://arrowhead.overdrive.com/support/card",
-      "date_read": "2027-01-01",
+      "restrictions": "Participating Arrowhead libraries.",
+      "quote": "OverDrive/Libby App, offering eBooks and audiobooks that can be downloaded onto devices for quick reading and listening",
+      "url": "https://www.alslib.info/blog/als-library-card-application-and-resources-available/",
+      "date_read": "2027-01-02",
       "additional_sources": [
         {
-          "quote": "Support - Arrowhead Library System - OverDrive",
           "url": "https://arrowhead.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
-          "url": "https://arrowhead.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
           "quote": "Ely Public Library",
-          "url": "https://arrowhead.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "EBOOKS",
-          "url": "https://arrowhead.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "AUDIOBOOKS",
-          "url": "https://arrowhead.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        }
-      ]
-    },
-    {
-      "type": "newspapers_and_magazines",
-      "name": "OverDrive",
-      "details": "Borrow digital magazines.",
-      "limits": "unknown",
-      "restrictions": "Library card at a participating Arrowhead library.",
-      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
-      "url": "https://arrowhead.overdrive.com/support/card",
-      "date_read": "2027-01-01",
-      "additional_sources": [
-        {
-          "quote": "Support - Arrowhead Library System - OverDrive",
-          "url": "https://arrowhead.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
-          "url": "https://arrowhead.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Ely Public Library",
-          "url": "https://arrowhead.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "MAGAZINES",
-          "url": "https://arrowhead.overdrive.com/support/card",
-          "date_read": "2027-01-01"
+          "date_read": "2027-01-02"
         }
       ]
     }
@@ -101,9 +49,24 @@
       "snapshot": "2027-01-01-mn-alsc.txt.gz"
     },
     {
-      "url": "https://arrowhead.overdrive.com/support/card",
+      "url": "https://www.alslib.info/connect-with-your-public-library-website/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-als-2027-01-02.txt.gz"
+    },
+    {
+      "url": "https://publiclibraries.com/state/minnesota/",
       "date_read": "2027-01-01",
-      "snapshot": "2027-01-01-mn-alsod.txt.gz"
+      "snapshot": "id-mn-office-2027-01-01.txt.gz"
+    },
+    {
+      "url": "https://arrowhead.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-arrowhead-2027-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.alslib.info/blog/als-library-card-application-and-resources-available/",
+      "date_read": "2027-01-02",
+      "snapshot": "als-overdrive-2027-01-02.txt.gz"
     }
   ]
 }

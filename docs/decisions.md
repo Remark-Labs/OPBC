@@ -86,6 +86,13 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
+## 2027-01-02 · Arrowhead member and collection evidence
+
+- Checked 15 Minnesota records. All 15 now have evidence tying their content sources to the library. Confirmed wrong assignments 0. Removed 14 local perks and re-cited 16. Removed one state perk and re-cited one.
+- The parent directory confirms 14 library names, towns, states, ZIPs and phones. International Falls also matches its listed website link, street and local site title. Mountain Iron’s verified library site anchors the provider’s “Mt. Iron Public Library” entry.
+- Kinney appears in the digital member list and matches the independent Minnesota office row. It is absent from the regional library directory. Withdrew three card answers and preserved the local website search in the review. The digital listing does not resolve local access.
+- Arrowhead’s April 2020 description explicitly assigns downloadable e-books and audiobooks to OverDrive. The current parent directory still lists OverDrive/Libby and the provider identifies the members. Preferred direct local format statements at Gilbert, International Falls and Virginia. Only Virginia explicitly supports Libby magazines. Removed unsupported holds and wish-list claims. Kept all local access exclusions.
+
 ## 2027-01-02 · SELCO and Traverse des Sioux
 
 - Checked the 35 SELCO and 19 Traverse des Sioux systems with generic vendor citations. All 54 now have complete source proofs. Cleared 14 open identities and found zero confirmed wrong-library assignments. Kept every local review, retry history and card answer. A partner list alone still does not count as a local read.

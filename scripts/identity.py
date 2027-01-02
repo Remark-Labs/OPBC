@@ -236,7 +236,8 @@ def partner_registry(root):
         if "member_labels" in rule:
             required.add("member_labels")
             require(rule["match"] == "name" and rule["role"] == "vendor" and rule["state"] == "MN"
-                    and url in {"https://selco.overdrive.com/support/card", "https://tds.overdrive.com/support/card"},
+                    and url in {"https://selco.overdrive.com/support/card", "https://tds.overdrive.com/support/card",
+                                "https://arrowhead.overdrive.com/support/card"},
                     "expected a Minnesota collection")
             labels = rule["member_labels"]
             require(isinstance(labels, dict) and labels, "missing reviewed labels")
@@ -639,9 +640,37 @@ def check_aspen(proof, lib, raw, office, aliases, record):
                 "academic profile alone cannot establish public benefits")
 
 
+ARROWHEAD = "https://www.alslib.info/connect-with-your-public-library-website/"
+
+
+def check_arrowhead(proof, lib, raw, office):
+    """Validate the parent directory entry, including any captured homepage href."""
+    lines = [line for line in raw.splitlines() if line]
+    site = proof.get("website")
+    require(lib["state"] == "MN" and office and proof["role"] == "parent"
+            and lines[:1] == ["CONNECT WITH YOUR PUBLIC LIBRARY WEBSITE"]
+            and len(lines) == (5 if site else 4), "expected one Arrowhead entry")
+    name, phone, address = lines[-3:]
+    require(name == proof["name"] and name_re(lib).fullmatch(plain(name))
+            and location_re(lib).fullmatch(plain(proof["location"]))
+            and address.endswith(", " + proof["location"] + " " + office["zip"])
+            and len(office["phone"]) == 10 and re.sub(r"\D", "", phone) == office["phone"],
+            "Arrowhead member name, phone or location mismatch")
+    if site:
+        require(lines[1] == site and site.startswith("https://") and urlsplit(site).path == "/"
+                and street(address.split(",")[0]) == street(office["address"]),
+                "Arrowhead website needs the listed link and survey street")
+
+
 def check_listed_site(proof, lib, raw, profiles, office, rule):
     """An official website link must reach the exact tenant or government department."""
     profile = profiles.get(proof["listed_by"])
+    if proof["listed_by"] == ARROWHEAD:
+        require(profile and lib["state"] == "MN" and proof["role"] == "library"
+                and "redirect_from" not in proof and proof["url"] == profile["website"]
+                and proof["name"] == profile["name"] and proof["name"] in raw.splitlines(),
+                "local homepage must match the Arrowhead link and member name")
+        return
     require(profile and lib["state"] == "MT" and office and profile["url"] == ASPEN + office["libid"],
             "missing survey-matched website listing")
     site = urlsplit(profile["website"])
@@ -734,7 +763,9 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, offi
                ({"redirect_from"} if "redirect_from" in proof and proof["role"] == "library" else set()))
     else:
         if "website" in proof:
-            require(not linked and proof["role"] == "state_library", "invalid website listing")
+            require(not linked and (proof["role"] == "state_library" or
+                                    (proof["role"] == "parent" and proof["url"] == ARROWHEAD)),
+                    "invalid website listing")
             required.add("website")
         fields(proof, required | ({"linked_to"} if linked else {"name", "location"}))
     require(proof["role"] in {"library", "parent", "state_library", "vendor", "directory", "association"},
@@ -782,6 +813,10 @@ def check_proof(proof, lib, record, folder, rules, anchors, names, aliases, offi
         for perk in record["perks"]:
             claims.extend([perk, *perk.get("additional_sources", [])])
         require(all(c["url"] != proof["url"] for c in claims), "ASPeN profile is identity only")
+    if proof["url"] == ARROWHEAD:
+        require(not linked and "listed_by" not in proof, "expected direct Arrowhead entry")
+        check_arrowhead(proof, lib, raw, office)
+        return urls
     if "website" in proof:
         check_aspen(proof, lib, raw, office, aliases, record)
         return urls

@@ -107,6 +107,15 @@ and library classification checks. Only the words “public”, “free”,
 at the end. Other words must match in order. The roster name must be unique
 in its state and the alternate cannot match another system there.
 
+For Minnesota’s Arrowhead Library System, a `parent` proof saves the
+directory heading and a single entry with the library name, phone and
+full address. Check the name, town, state, ZIP and phone against the survey.
+To use its homepage link as `website`, save the exact link target directly
+above the name and match the survey street too. The local `listed_by` proof
+must reproduce the same library name on the exact linked homepage. See
+[International Falls](../data/identities/MN/MN0021.json). A digital
+collection listing alone cannot establish regional card eligibility.
+
 A Montana ASPeN organization profile must match the state-assigned
 `LIBID` in the [survey extract](../data/montana-survey.json). It establishes
 identity only. To verify the listed website, save the directory heading,

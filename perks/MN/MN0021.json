@@ -339,49 +339,12 @@
     {
       "type": "ebooks_and_audiobooks",
       "name": "Libby",
-      "details": "Use the OverDrive app to access thousands of free e-books and audiobooks. Place holds through Arrowhead OverDrive.",
+      "details": "Access free e-books and audiobooks through Libby.",
       "limits": "unknown",
-      "restrictions": "Library card.",
+      "restrictions": "Valid library card required.",
       "quote": "Libby- Access thousands of free ebooks and audiobooks with a valid card. Overdrive powers this app that can be downloaded onto a smartphone or tablet.",
       "url": "https://www.internationalfallslibrary.us/online-library-new/",
-      "date_read": "2027-01-01",
-      "additional_sources": [
-        {
-          "quote": "A library card is required to use the Online Library programs.",
-          "url": "https://www.internationalfallslibrary.us/online-library-new/",
-          "date_read": "2027-01-01"
-        },
-        {
-          "url": "https://arrowhead.overdrive.com/support/card",
-          "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Support - Arrowhead Library System - OverDrive",
-          "url": "https://arrowhead.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
-          "url": "https://arrowhead.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "International Falls Public Library",
-          "url": "https://arrowhead.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "EBOOKS",
-          "url": "https://arrowhead.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "AUDIOBOOKS",
-          "url": "https://arrowhead.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        }
-      ]
+      "date_read": "2027-01-01"
     },
     {
       "type": "online_learning_and_tutoring",
@@ -524,38 +487,6 @@
       "quote": "Libratory\nDuring the school year, new take-home bags are available monthly.",
       "url": "https://www.internationalfallslibrary.us/online-library-new/junior-library/",
       "date_read": "2027-01-01"
-    },
-    {
-      "type": "newspapers_and_magazines",
-      "name": "OverDrive",
-      "details": "Borrow digital magazines.",
-      "limits": "unknown",
-      "restrictions": "Library card at a participating Arrowhead library.",
-      "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
-      "url": "https://arrowhead.overdrive.com/support/card",
-      "date_read": "2027-01-01",
-      "additional_sources": [
-        {
-          "quote": "Support - Arrowhead Library System - OverDrive",
-          "url": "https://arrowhead.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
-          "url": "https://arrowhead.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "International Falls Public Library",
-          "url": "https://arrowhead.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "MAGAZINES",
-          "url": "https://arrowhead.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        }
-      ]
     }
   ],
   "pages_read": [
@@ -590,9 +521,14 @@
       "snapshot": "2027-01-01-mn-alsc.txt.gz"
     },
     {
-      "url": "https://arrowhead.overdrive.com/support/card",
-      "date_read": "2027-01-01",
-      "snapshot": "2027-01-01-mn-alsod.txt.gz"
+      "url": "https://www.alslib.info/connect-with-your-public-library-website/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-als-2027-01-02.txt.gz"
+    },
+    {
+      "url": "https://www.internationalfallslibrary.us/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-local-2027-01-02.txt.gz"
     }
   ]
 }
