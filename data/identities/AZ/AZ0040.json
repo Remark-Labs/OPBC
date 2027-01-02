@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://wickenburgaz.gov/1403/Library",
-    "https://wickenburgaz.gov/1404/Books-and-More",
-    "https://wickenburgaz.gov/1407/Resources-Services",
-    "https://wickenburgaz.gov/1473/About"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://wickenburgaz.gov/1403/Library",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Wickenburg Public Library",
+      "location": "Wickenburg, AZ",
+      "sources": [
+        "https://wickenburgaz.gov/1403/Library",
+        "https://wickenburgaz.gov/1404/Books-and-More",
+        "https://wickenburgaz.gov/1407/Resources-Services",
+        "https://wickenburgaz.gov/1473/About"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

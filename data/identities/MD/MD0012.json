@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.relib.net/",
-    "https://www.relib.net/books-more",
-    "https://www.relib.net/books-more/marina",
-    "https://www.relib.net/faqs",
-    "https://www.relib.net/learning-research/resources-alpha",
-    "https://www.relib.net/one-on-one_tech-help",
-    "https://www.relib.net/policies",
-    "https://www.relib.net/services"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.relib.net/faqs",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Ruth Enlow Library",
+      "location": "Oakland, MD",
+      "sources": [
+        "https://www.relib.net/",
+        "https://www.relib.net/books-more",
+        "https://www.relib.net/books-more/marina",
+        "https://www.relib.net/faqs",
+        "https://www.relib.net/learning-research/resources-alpha",
+        "https://www.relib.net/one-on-one_tech-help",
+        "https://www.relib.net/policies",
+        "https://www.relib.net/services"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

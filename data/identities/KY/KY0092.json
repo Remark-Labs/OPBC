@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.perrycountylibrary.org/",
-    "https://www.perrycountylibrary.org/about/",
-    "https://www.perrycountylibrary.org/home/databases/",
-    "https://www.perrycountylibrary.org/home/services/",
-    "https://www.perrycountylibrary.org/wireless-printing/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.perrycountylibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Perry County Public Library",
+      "location": "Hazard, KY",
+      "sources": [
+        "https://www.perrycountylibrary.org/",
+        "https://www.perrycountylibrary.org/about/",
+        "https://www.perrycountylibrary.org/home/databases/",
+        "https://www.perrycountylibrary.org/home/services/",
+        "https://www.perrycountylibrary.org/wireless-printing/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

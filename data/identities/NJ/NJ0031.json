@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.haworthlibrary.org/",
-    "https://www.haworthlibrary.org/ebooks",
-    "https://www.haworthlibrary.org/museum-passes",
-    "https://www.haworthlibrary.org/policies",
-    "https://www.haworthlibrary.org/print-copy-scan-fax",
-    "https://www.haworthlibrary.org/streamingvideo",
-    "https://www.haworthlibrary.org/wifi-hotspots",
-    "https://www.haworthlibrary.org/wsj"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.haworthlibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Haworth Municipal Library",
+      "location": "Haworth, NJ",
+      "sources": [
+        "https://www.haworthlibrary.org/museum-passes",
+        "https://www.haworthlibrary.org/wifi-hotspots",
+        "https://www.haworthlibrary.org/ebooks",
+        "https://www.haworthlibrary.org/streamingvideo",
+        "https://www.haworthlibrary.org/print-copy-scan-fax",
+        "https://www.haworthlibrary.org/wsj",
+        "https://www.haworthlibrary.org/policies",
+        "https://www.haworthlibrary.org/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

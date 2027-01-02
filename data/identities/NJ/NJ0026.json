@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://garfieldnjbccls.org/",
-    "https://garfieldnjbccls.org/digital-library/",
-    "https://garfieldnjbccls.org/drivers-education/",
-    "https://garfieldnjbccls.org/kids/free-abc-mouse/",
-    "https://garfieldnjbccls.org/library-rules/",
-    "https://garfieldnjbccls.org/our-collection/",
-    "https://garfieldnjbccls.org/policies/",
-    "https://garfieldnjbccls.org/technology/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://garfieldnjbccls.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Garfield Public Library",
+      "location": "Garfield, NJ",
+      "sources": [
+        "https://garfieldnjbccls.org/",
+        "https://garfieldnjbccls.org/our-collection/",
+        "https://garfieldnjbccls.org/digital-library/",
+        "https://garfieldnjbccls.org/technology/",
+        "https://garfieldnjbccls.org/library-rules/",
+        "https://garfieldnjbccls.org/policies/",
+        "https://garfieldnjbccls.org/drivers-education/",
+        "https://garfieldnjbccls.org/kids/free-abc-mouse/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

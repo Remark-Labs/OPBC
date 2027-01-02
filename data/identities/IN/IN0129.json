@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://greentownlib.org/",
-    "https://greentownlib.org/community-room-2/",
-    "https://greentownlib.org/ebooks/",
-    "https://greentownlib.org/library-card/",
-    "https://greentownlib.org/notary-service-2/",
-    "https://greentownlib.org/projects/",
-    "https://greentownlib.org/services/",
-    "https://greentownlib.org/world-book-databases/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://greentownlib.org/notary-service-2/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Greentown Public Library",
+      "location": "Greentown, IN",
+      "sources": [
+        "https://greentownlib.org/",
+        "https://greentownlib.org/library-card/",
+        "https://greentownlib.org/ebooks/",
+        "https://greentownlib.org/services/",
+        "https://greentownlib.org/community-room-2/",
+        "https://greentownlib.org/world-book-databases/",
+        "https://greentownlib.org/notary-service-2/",
+        "https://greentownlib.org/projects/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

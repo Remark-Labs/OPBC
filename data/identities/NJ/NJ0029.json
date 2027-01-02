@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.harringtonpark.bccls.org/",
-    "https://www.harringtonpark.bccls.org/adults",
-    "https://www.harringtonpark.bccls.org/kids-corner",
-    "https://www.harringtonpark.bccls.org/policies",
-    "https://www.harringtonpark.bccls.org/services"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.harringtonpark.bccls.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Harrington Park Public Library",
+      "location": "Harrington Park, NJ",
+      "sources": [
+        "https://www.harringtonpark.bccls.org/services",
+        "https://www.harringtonpark.bccls.org/policies",
+        "https://www.harringtonpark.bccls.org/adults",
+        "https://www.harringtonpark.bccls.org/kids-corner",
+        "https://www.harringtonpark.bccls.org/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

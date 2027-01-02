@@ -1,11 +1,21 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://fultonpl.wixsite.com/fultonlibrary",
-    "https://fultonpl.wixsite.com/fultonlibrary/about-us",
-    "https://fultonpl.wixsite.com/fultonlibrary/bookmobile",
-    "https://fultonpl.wixsite.com/fultonlibrary/contact-us",
-    "https://fultonpl.wixsite.com/fultonlibrary/services"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://fultonpl.wixsite.com/fultonlibrary/contact-us",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Fulton Public Library",
+      "location": "Fulton, KY",
+      "sources": [
+        "https://fultonpl.wixsite.com/fultonlibrary",
+        "https://fultonpl.wixsite.com/fultonlibrary/about-us",
+        "https://fultonpl.wixsite.com/fultonlibrary/bookmobile",
+        "https://fultonpl.wixsite.com/fultonlibrary/contact-us",
+        "https://fultonpl.wixsite.com/fultonlibrary/services"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

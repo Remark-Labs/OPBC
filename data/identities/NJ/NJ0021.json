@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://englewoodlibrary.org/",
-    "https://englewoodlibrary.org/borrowing/",
-    "https://englewoodlibrary.org/borrowing/getting-a-library-card/",
-    "https://englewoodlibrary.org/research/",
-    "https://englewoodlibrary.org/research/jerseycat-guidelines/",
-    "https://englewoodlibrary.org/services/computers-and-wi-fi/",
-    "https://englewoodlibrary.org/services/museum-pass-program/",
-    "https://englewoodlibrary.org/services/printing-scanning-and-fax-services/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://englewoodlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Englewood Public Library",
+      "location": "Englewood, NJ",
+      "sources": [
+        "https://englewoodlibrary.org/",
+        "https://englewoodlibrary.org/borrowing/getting-a-library-card/",
+        "https://englewoodlibrary.org/borrowing/",
+        "https://englewoodlibrary.org/services/museum-pass-program/",
+        "https://englewoodlibrary.org/research/",
+        "https://englewoodlibrary.org/research/jerseycat-guidelines/",
+        "https://englewoodlibrary.org/services/computers-and-wi-fi/",
+        "https://englewoodlibrary.org/services/printing-scanning-and-fax-services/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

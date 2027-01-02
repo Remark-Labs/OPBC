@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://hfpl.org/",
-    "https://hfpl.org/about/policies/",
-    "https://hfpl.org/services/",
-    "https://hfpl.org/services/computers-and-internet/",
-    "https://hfpl.org/services/homebound-delivery-service/",
-    "https://hfpl.org/services/museum-passes-2/",
-    "https://hfpl.org/services/seed-library/",
-    "https://hfpl.org/tms-toolshed/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://hfpl.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Hillsdale Free Public Library",
+      "location": "Hillsdale, NJ",
+      "sources": [
+        "https://hfpl.org/services/",
+        "https://hfpl.org/services/museum-passes-2/",
+        "https://hfpl.org/tms-toolshed/",
+        "https://hfpl.org/services/seed-library/",
+        "https://hfpl.org/services/homebound-delivery-service/",
+        "https://hfpl.org/services/computers-and-internet/",
+        "https://hfpl.org/about/policies/",
+        "https://hfpl.org/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

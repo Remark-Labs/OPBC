@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.camdencountylibrary.org/",
-    "https://www.camdencountylibrary.org/curbside",
-    "https://www.camdencountylibrary.org/elibrary",
-    "https://www.camdencountylibrary.org/library-services",
-    "https://www.camdencountylibrary.org/member-communities",
-    "https://www.camdencountylibrary.org/pass",
-    "https://www.camdencountylibrary.org/personal-care-pantry",
-    "https://www.camdencountylibrary.org/social-worker"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.camdencountylibrary.org/personal-care-pantry",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Camden County Library",
+      "location": "Voorhees, NJ",
+      "sources": [
+        "https://www.camdencountylibrary.org/",
+        "https://www.camdencountylibrary.org/library-services",
+        "https://www.camdencountylibrary.org/member-communities",
+        "https://www.camdencountylibrary.org/elibrary",
+        "https://www.camdencountylibrary.org/curbside",
+        "https://www.camdencountylibrary.org/personal-care-pantry",
+        "https://www.camdencountylibrary.org/social-worker",
+        "https://www.camdencountylibrary.org/pass"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

@@ -7,7 +7,7 @@ The coordinator uses `--write` to refresh this report and the README together.
 | Condition | Done | Remaining | Blocker or detail |
 | --- | ---: | ---: | --- |
 | 1. Final library statuses | 3,547 | 5,702 | Missing files: 5,597. Provisional outages: 105. |
-| 2. Site coverage | 1,543 | 7,706 | 5,597 missing and 2,109 access or identity reviews open. Outstanding retry days: 109. |
+| 2. Site coverage | 1,592 | 7,657 | 5,597 missing and 2,060 access or identity reviews open. Outstanding retry days: 109. |
 | 3. Perk evidence | 66,563 perks checked | 5,597 systems and 52 state topics to review | Final perk count unknown until collection ends. See evidence checks below. |
 | 4. Card fields | 3,652 systems | 5,597 systems | 5,745 quoted answers, 5,745 checked against archived text. 1,672 records have all six answers unknown. |
 | 5. State and DC records | 38 | 13 | Files: 38. Topics reviewed: 152/204. Supported benefits: 1376. |
@@ -16,10 +16,10 @@ The coordinator uses `--write` to refresh this report and the README together.
 
 ## Source identity audit
 
-Checked 3,652 records. 1,569 have identity evidence for all content sources,
+Checked 3,652 records. 1,623 have identity evidence for all content sources,
 252 document an access or discovery attempt without content, and
-1,831 still need source verification. These flagged records contain 32,397 perks.
-Across library and host pairs, 2,038 have matching evidence and 2,407 remain unresolved.
+1,777 still need source verification. These flagged records contain 31,104 perks.
+Across library and host pairs, 2,095 have matching evidence and 2,350 remain unresolved.
 
 Confirmed wrong-library records: 0. Perks removed for identity errors: 0.
 Perks re-cited for identity errors: 0. These counts cover confirmed corrections only.
@@ -33,11 +33,11 @@ Records with unresolved sources are excluded from local reads. Their archived cl
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 1 | 1,548 | 350 | 238 | 1,198 | 96 |
 | 2 | 1,536 | 799 | 279 | 737 | 401 |
-| 3 | 1,536 | 633 | 276 | 903 | 325 |
-| 4 | 1,549 | 469 | 133 | 1,080 | 296 |
-| 5 | 1,537 | 690 | 325 | 847 | 278 |
-| 6 | 1,543 | 711 | 249 | 832 | 435 |
-| **All** | 9,249 | 3,652 | 1,500 | 5,597 | 1,831 |
+| 3 | 1,536 | 633 | 300 | 903 | 300 |
+| 4 | 1,549 | 469 | 134 | 1,080 | 295 |
+| 5 | 1,537 | 690 | 332 | 847 | 271 |
+| 6 | 1,543 | 711 | 266 | 832 | 414 |
+| **All** | 9,249 | 3,652 | 1,549 | 5,597 | 1,777 |
 
 `blocked_by_robots` 181 · `done` 3,313 · `no_website` 45 · `nothing_found` 81 · `site_unreachable` 32
 

@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://jlslibrary.org/",
-    "https://jlslibrary.org/about/",
-    "https://jlslibrary.org/additional-resources/",
-    "https://jlslibrary.org/catalog/",
-    "https://jlslibrary.org/fairholme/",
-    "https://jlslibrary.org/faq/",
-    "https://jlslibrary.org/lot/",
-    "https://jlslibrary.org/services-identogo-faxing/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://jlslibrary.org/faq/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "John L. Street Library",
+      "location": "Cadiz, KY",
+      "sources": [
+        "https://jlslibrary.org/",
+        "https://jlslibrary.org/about/",
+        "https://jlslibrary.org/additional-resources/",
+        "https://jlslibrary.org/catalog/",
+        "https://jlslibrary.org/fairholme/",
+        "https://jlslibrary.org/faq/",
+        "https://jlslibrary.org/lot/",
+        "https://jlslibrary.org/services-identogo-faxing/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

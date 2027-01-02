@@ -1,5 +1,10 @@
 # Decisions
 
+## 2027-01-02 · Worker 5 · Identity review 5
+
+- IN0064, IN0110 and IN0119 identify the library and location together on their contact pages. IN0115’s room list gives the Wyandotte and Wea Prairie branches in Lafayette. Excluded the West Lafayette entry from the identity excerpt.
+- IN0066, IN0083 and IN0129 use local name variants. Matched the public street, city, state and ZIP against the original FY 2024 administrative entity rows and saved each local name at its exact URL. IN0109 has a survey city spelling discrepancy. IN0131 lists a PO box between the street and city, so it remains pending. IN0094 lacks independent proof for the shared pages. IN0113 did not provide a linked location page. Other unresolved entries lack complete evidence within the reviewed pages.
+
 ## 2027-01-02 · Worker 5 · Identity review 4
 
 - AR0078 follow-up from review 2. Decatur’s official page names Iva Jane Peek Public Library. Its 121 N. Main St., Decatur, AR 72722 matches the coordinator’s original survey row at 121 N. MAIN STREET, ZIP 72722. Registered only that URL and retained both city name forms. AR0080 and IN0002 remain unresolved.
@@ -26,7 +31,7 @@
 - AR0005, AR0041 and AR0068 have name and location evidence on separate pages. AR0017 uses Conway & Central Arkansas instead of the city and state together. AR0023’s locations page lacks a usable address. No excerpts were combined across pages.
 - AR0013, AR0015 and AR0024 identify branches or use abbreviated system names. AR0027 uses Jackson County/W. A. Billingsley Memorial Library and AR0040 uses Mississippi County Library System. The state directory supports the candidate sites but those pages lack the roster names. Kept each unresolved.
 
-## 2027-01-02 · Montana identity review and worker updates through PR #272
+## 2027-01-02 · Montana identity review and worker updates through PR #276
 
 - Resolved 29 flagged systems with 87 dated page entries. Re-read 20 local sites and nine public Montana State Library directory profiles. Read the [participant list](https://mslservices.mt.gov/ASPeN/Services/Service_Detail?Service_ID=29) and [program description](https://www.msl.mt.gov/libraries/statewide_projects/montanalibrary2go/) once each, then retained the applicable excerpts for each system. Compared the 192 existing perks and every card claim against the prior records. No confirmed wrong assignments, removals or re-citations.
 - A direct public state directory entry can support a state program when it contains the full name, city and state. Require the exact registered directory path with a numeric profile ID, the same jurisdiction and the exact member name, city and public-library classification in the list. The directory does not count as a local read. All existing local access reviews and retry dates are unchanged.
@@ -4969,6 +4974,10 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - Shard 6 · ND0092 · The directory spelling failed DNS. Williston’s consortium-listed site excluded automated reading. No content requested there. A vendor’s general card instructions did not substantiate a benefit.
 - Shard 6 · NE0046 · The services list contains labels without supporting sentences. No benefits recorded.
 - Shard 6 · AZ0036, AZ0048, AZ0110, AZ0161, AZ0163, AZ0164 · Matched the municipal sites and district entries against roster names and locations. Re-read Scottsdale’s uncited homepage for its address. Winslow’s district member page verifies the county sources only. The municipal sources remain unresolved.
+- Shard 6 · MI0032, MI0047 and MI0058 · Linked exact member names in Great Lakes Digital Libraries, Woodlands Downloadable Library and Up North Digital Collection to the respective municipal or library pages. These proofs establish participation only. All three local content reviews remain open.
+- Shard 6 · AZ0103, AZ0184, KY0038 and MI0022 · Accepted the Colorado River Indian Tribes’ own library page only. A generic department label and a truncated site title cannot independently identify San Xavier or Grant County. The Great Lakes list qualifies Superior District Library with a Bayliss branch suffix, so it cannot establish an exact system entry.
+- Shard 6 · MD0012 · The [Ruth Enlow Library FAQ](https://www.relib.net/faqs) lists the Board of Trustees at the survey street address and ZIP in Oakland. Accepted the abbreviated institutional name for this site only.
+- Shard 6 · KY0106 and KY0115 · The [Cadiz FAQ](https://jlslibrary.org/faq/) identifies John L. Street Library and the [Versailles homepage](https://www.woodfordcountylibrary.org/) identifies Woodford County Library. Both match the FY 2024 administrative entity street address and ZIP. Recorded the exact names as aliases.
 - Shard 6 · AZ0112–AZ0116 · The [Culture Pass list](https://www.bensonaz.gov/202/Culture-Passes) names the libraries and the [Kanopy notice](https://www.bensonaz.gov/270/Kanopy-and-Kanopy-Kids) describes district support for independent city libraries. Benson’s address cannot establish the locations of the five other libraries. Retained their separate evidence pending verification.
 - Shard 6 · AZ0177 · [La Paz County](https://www.lapaz.gov/197/Libraries) lists Centennial in Salome and Bouse in Bouse. Neither branch address confirms the roster name La Paz County Services. Kept the system unresolved.
 - Shard 6 · KY0042 · The apparent Greenup geographic match spans unrelated text. Neither resource list identifies a Greenup, Kentucky library address. Kept the identity unresolved.
@@ -4985,6 +4994,8 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - AL0066 · [Hamilton](https://northwestregional.net/clyde-nix-public-library/) lists 350 Bexar Ave without the survey’s West.
 - AL0072 · [Vernon](https://northwestregional.net/mary-wallace-cobb-memorial-library/) lists 44425 Hwy 17. The survey gives 110 First Avenue West.
 - AL0073 · [Red Bay](https://northwestregional.net/weatherford-public-library/) lists 307 4th Ave SE. The survey gives South. No aliases added for these three cases.
+- AL0092 · [O’Neal Library](https://www.oneallibrary.org/temporary-location) gives 56 Church Street as its temporary location. The mention of 50 Oak Street describes a closed book return. Kept the two addresses separate.
+- AL0095 and AL0107 · [JCLC](https://www.jclc.org/info/libraries.aspx) gives 995 Rocket Way for Gardendale and 300 Montgomery Street for Warrior. Survey addresses are 995 Mt. Olive Road and 101 First Street, respectively. No alternate names registered against either address.
 
 ## 2027-01-02 · Worker 1 · Connecticut identity audit
 
@@ -5032,3 +5043,9 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - CO0017. The municipal page names Cañon City Public Library and gives its location as Canon City, CO. Kept each spelling as published.
 - CO0011 and MS0017. The original survey street and ZIP match the local contact details for Berthoud Library and The Library of Hattiesburg Petal & Forrest County. Registered the exact public names and URLs, resolving the earlier discrepancies.
 - CO0050 and CO0078. Kept the highway abbreviation and numbered street discrepancy pending. CO0087 includes an intervening postal box in the street address. Left that proof unresolved as well.
+
+### Worker 3 · Fourth identity review
+
+- NJ0019 and NJ0118. The Richard A. Mola Public Library and Livingston Public Library pages show the street, municipality, state and ZIP in the original administrative survey. Registered the published names and exact URLs.
+- NJ0025. The public address abbreviates Drive as DR. Kept the proof open because the address comparison does not equate those forms.
+- NJ0074. The county site identifies Beverly Free Library. Kept it out of this group while reviewing the scope of the separate county service pages.
