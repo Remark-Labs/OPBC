@@ -259,12 +259,12 @@ def validate(root):
             identity = load(identity_file)
             check_identity(lib, record, identity, folder, legacy.get(path.stem), rules, names, aliases,
                            withdrawn=withdrawn, permitted=withdrawals.get(path.stem, ()))
-            if (any(rules.get(p["url"], {}).get("match") == "state_members"
+            if (any(rules.get(p["url"], {}).get("match") in {"state_members", "survey_directory"}
                     for p in identity["proofs"]) and
                     not any(p["role"] == "library" for p in identity["proofs"])):
                 review_path = root / "data/reviews" / path.name
                 require(review_path.is_file() and "local_status" in load(review_path),
-                        "state membership alone requires a local access review")
+                        "partner membership alone requires a local access review")
             require(all((path.stem, p["url"]) not in withdrawn for p in identity["proofs"]),
                     "withdrawn location proof reused as identity evidence")
             count += 1

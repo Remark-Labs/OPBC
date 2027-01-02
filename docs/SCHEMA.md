@@ -21,7 +21,7 @@ confirm the roster name, city and state in the page itself. Search results,
 a familiar domain, an area code or a matching library name alone cannot do this.
 
 - `proofs` is an array. Each proof supplies `role` (`library`, `parent`,
-  `state_library` or `vendor`), `url`, `date_read`, `snapshot`, `name`,
+  `state_library`, `vendor` or identity-only `directory`), `url`, `date_read`, `snapshot`, `name`,
   `location` and `sources`. Use a library’s municipal department as
   `library`. Establish membership before using a cooperative. A library
   directory entry by itself establishes no entitlement to a service.
@@ -98,7 +98,8 @@ See [Centerville](../data/identities/SD/SD0006.json). Check the program and
 the jurisdiction before registering its exact page in
 [partners.json](../data/partners.json). For that page alone, use `linked_to`
 in place of `name` and `location`. Point it at an independently verified
-local proof in the same record. Keep the official program heading on its own
+local proof in the same record or the specific directory proof allowed
+below. Keep the official program heading on its own
 line in the dated snapshot, plus the evidence below.
 
 - `name_city` requires the full member name followed by its city on the next
@@ -120,6 +121,17 @@ line in the dated snapshot, plus the evidence below.
   statewide access. The URL, type, service and quote must match the
   state record. Include a separate citation from the linked local library
   naming the service. Never use a statewide benefit to infer local card rules.
+- `survey_directory` is for an identity-only `directory` entry. See
+  [Adair County](../data/identities/MO/MO0015.json). Keep the state heading,
+  FSCSKEY line, full system name, central library label, central name, street
+  and city/state/ZIP on seven nonempty lines from the same system entry.
+  Keep the original ZIP in `location`. The roster builder compares the street
+  and ZIP with the original survey. The directory can reproduce survey data,
+  so it cannot independently establish participation. Require the unique
+  system name on both the registered official state list and the registered
+  vendor page. Both proofs use `linked_to` with the directory URL.
+  Cite the vendor’s actual offer. Neither directory can support card terms
+  or benefits. Keep the local access review open for partner-only records.
 - `state_members` is a state library’s public membership list with the
   state in its heading. Save exactly the heading, the public library
   section heading and a single complete “Library Name, Town” row. Use

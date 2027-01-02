@@ -184,6 +184,41 @@ class IdentityTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "different state program"):
             self.linked()
 
+    def test_survey_directory_cannot_replace_state_or_provider(self):
+        state = "https://state.example/systems"
+        vendor = "https://consortium.example/members"
+        listing = "Illinois Consortium\nSpringfield Public Library"
+        self.add_link(state, "name", listing, "state_library")
+        self.add_link(vendor, "name", listing)
+        # Both lists are name matches, but they must be separate snapshots.
+        self.record["pages_read"][1]["snapshot"] = "state.txt.gz"
+        self.meta["proofs"][1]["snapshot"] = "state.txt.gz"
+        (self.folder / "state.txt.gz").write_bytes(gzip.compress(listing.encode()))
+        self.registry[self.url] = dict(role="directory", state="IL", match="survey_directory",
+                                       heading="Illinois systems", state_url=state, vendor_url=vendor)
+        self.proof.update(role="directory", location="Springfield IL 62701")
+        body = ("Illinois systems\nLIBRARY SYSTEM · IL0001\nSpringfield Public Library\n"
+                "Central library · IL\nSpringfield Public Library\n12 Main St\nSpringfield IL 62701")
+        self.write(body)
+        self.record.update(card={}, perks=[dict(url=vendor)])
+        self.assertTrue(self.linked())
+        for before, replacement in (("IL0001", "IL0002"), ("Springfield IL", "Decatur IL"),
+                                    ("Central library", "Branch"), ("Public Library", "District")):
+            self.write(body.replace(before, replacement))
+            with self.assertRaisesRegex(ValueError, "matching system"):
+                self.linked()
+        self.write(body)
+        for url in (self.url, state):
+            self.record["perks"][0]["url"] = url
+            with self.assertRaisesRegex(ValueError, "cannot substantiate"):
+                self.linked()
+        self.record["perks"][0]["url"] = vendor
+        for ix in (1, 2):
+            proof = self.meta["proofs"].pop(ix)
+            with self.assertRaisesRegex(ValueError, "missing corroborating"):
+                self.linked()
+            self.meta["proofs"].insert(ix, proof)
+
     def test_state_member_row_is_limited_to_one_named_program(self):
         directory = "https://state.example/members"
         program = "https://state.example/loans"

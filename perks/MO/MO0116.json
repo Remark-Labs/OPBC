@@ -10,56 +10,19 @@
   },
   "perks": [
     {
-      "type": "ebooks_and_audiobooks",
-      "name": "Missouri Libraries 2Go",
-      "details": "Borrow e-books and audiobooks through the shared digital collection.",
-      "limits": "unknown",
-      "restrictions": "Card from a participating library.",
-      "quote": "Check out an e-book, e-audiobook, or e-magazine from the library using Missouri Libraries 2 Go—access to over 28,000 titles!",
-      "url": "https://www.nplmo.org/ebooks-info",
-      "date_read": "2027-01-01",
-      "additional_sources": [
-        {
-          "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
-          "url": "https://molib2go.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
-          "url": "https://molib2go.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Texas County Library",
-          "url": "https://molib2go.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        }
-      ]
-    },
-    {
       "type": "newspapers_and_magazines",
       "name": "Missouri Libraries 2Go magazines",
-      "details": "Borrow digital magazines through the shared digital collection.",
+      "details": "Check out digital magazines through Missouri Libraries 2Go.",
       "limits": "unknown",
-      "restrictions": "Card from a participating library.",
-      "quote": "Check out an e-book, e-audiobook, or e-magazine from the library using Missouri Libraries 2 Go—access to over 28,000 titles!",
-      "url": "https://www.nplmo.org/ebooks-info",
-      "date_read": "2027-01-01",
+      "restrictions": "unknown",
+      "quote": "Magazines are Here...Check 'em out!",
+      "url": "https://molib2go.overdrive.com/support/card",
+      "date_read": "2027-01-02",
       "additional_sources": [
         {
-          "quote": "You need a library card to borrow digital titles, place holds, and add titles to your wish list.",
-          "url": "https://molib2go.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
-          "quote": "Begin typing your library’s name to see if it’s a member of this website, or click the down arrow to select from a list. Once you select a library, we'll show you the best way to get a library card.",
-          "url": "https://molib2go.overdrive.com/support/card",
-          "date_read": "2027-01-01"
-        },
-        {
           "quote": "Texas County Library",
-          "url": "https://molib2go.overdrive.com/support/card",
-          "date_read": "2027-01-01"
+          "date_read": "2027-01-02",
+          "url": "https://molib2go.overdrive.com/support/card"
         }
       ]
     }
@@ -71,9 +34,19 @@
       "snapshot": "2027-01-01-mo-members.txt.gz"
     },
     {
-      "url": "https://www.nplmo.org/ebooks-info",
-      "date_read": "2027-01-01",
-      "snapshot": "2027-01-01-mo-nevada.txt.gz"
+      "url": "https://librarycardcatalog.com/systems/mo/",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mo-city-catalog-2027-01-02.txt.gz"
+    },
+    {
+      "url": "https://s1.sos.mo.gov/library/LibraryDirectory",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mo-roster-2027-01-02.txt.gz"
+    },
+    {
+      "url": "https://molib2go.overdrive.com/support/card",
+      "date_read": "2027-01-02",
+      "snapshot": "id-mo-card-2027-01-02.txt.gz"
     }
   ]
 }
