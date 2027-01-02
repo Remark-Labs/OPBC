@@ -1,8 +1,27 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.enderlinnd.com/library",
-    "https://ndlibrary2go.overdrive.com/support/card"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.enderlinnd.com/library",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Enderlin Municipal Library",
+      "location": "Enderlin, ND",
+      "sources": [
+        "https://www.enderlinnd.com/library"
+      ]
+    },
+    {
+      "url": "https://ndlibrary2go.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://ndlibrary2go.overdrive.com/support/card"
+      ],
+      "linked_to": "https://www.enderlinnd.com/library"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

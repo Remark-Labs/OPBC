@@ -1,10 +1,29 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.lincoln-parklibrary.org/",
-    "https://www.lincoln-parklibrary.org/copy-of-policies-1",
-    "https://www.lincoln-parklibrary.org/policies",
-    "https://tln.overdrive.com/support/card"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.lincoln-parklibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Lincoln Park Public Library",
+      "location": "Lincoln Park, MI",
+      "sources": [
+        "https://www.lincoln-parklibrary.org/",
+        "https://www.lincoln-parklibrary.org/copy-of-policies-1",
+        "https://www.lincoln-parklibrary.org/policies"
+      ]
+    },
+    {
+      "url": "https://tln.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-04.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://tln.overdrive.com/support/card"
+      ],
+      "linked_to": "https://www.lincoln-parklibrary.org/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

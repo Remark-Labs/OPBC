@@ -10,10 +10,18 @@
       "sources": [
         "https://sebewaing.biblionix.com/catalog/"
       ]
+    },
+    {
+      "url": "https://fuelyourmind.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-02.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://fuelyourmind.overdrive.com/support/card"
+      ],
+      "linked_to": "https://sebewaing.biblionix.com/catalog/"
     }
   ],
-  "unresolved": [
-    "https://fuelyourmind.overdrive.com/support/card"
-  ],
+  "unresolved": [],
   "attempted": null
 }

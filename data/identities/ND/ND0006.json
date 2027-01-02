@@ -1,11 +1,31 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://beulahndlibrary.com/",
-    "https://beulahndlibrary.com/about/",
-    "https://beulahndlibrary.com/library-policies/",
-    "https://beulahndlibrary.com/services/",
-    "https://ndlibrary2go.overdrive.com/support/card"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://beulahndlibrary.com/contact/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Beulah Public Library",
+      "location": "Beulah, ND",
+      "sources": [
+        "https://beulahndlibrary.com/",
+        "https://beulahndlibrary.com/about/",
+        "https://beulahndlibrary.com/library-policies/",
+        "https://beulahndlibrary.com/services/",
+        "https://beulahndlibrary.com/contact/"
+      ]
+    },
+    {
+      "url": "https://ndlibrary2go.overdrive.com/support/card",
+      "date_read": "2027-01-01",
+      "snapshot": "2027-01-01-05.txt.gz",
+      "role": "vendor",
+      "sources": [
+        "https://ndlibrary2go.overdrive.com/support/card"
+      ],
+      "linked_to": "https://beulahndlibrary.com/contact/"
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
