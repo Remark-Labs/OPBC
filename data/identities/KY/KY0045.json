@@ -1,10 +1,20 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://harlancountylibraries.org/",
-    "https://harlancountylibraries.org/index.php/about-2/",
-    "https://harlancountylibraries.org/index.php/online-catalog/",
-    "https://harlancountylibraries.org/index.php/resources/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://harlancountylibraries.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Harlan County Public Libraries",
+      "location": "Harlan, KY",
+      "sources": [
+        "https://harlancountylibraries.org/",
+        "https://harlancountylibraries.org/index.php/about-2/",
+        "https://harlancountylibraries.org/index.php/online-catalog/",
+        "https://harlancountylibraries.org/index.php/resources/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

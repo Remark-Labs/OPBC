@@ -4974,6 +4974,10 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - Shard 6 · ND0092 · The directory spelling failed DNS. Williston’s consortium-listed site excluded automated reading. No content requested there. A vendor’s general card instructions did not substantiate a benefit.
 - Shard 6 · NE0046 · The services list contains labels without supporting sentences. No benefits recorded.
 - Shard 6 · AZ0036, AZ0048, AZ0110, AZ0161, AZ0163, AZ0164 · Matched the municipal sites and district entries against roster names and locations. Re-read Scottsdale’s uncited homepage for its address. Winslow’s district member page verifies the county sources only. The municipal sources remain unresolved.
+- Shard 6 · MI0032, MI0047 and MI0058 · Linked exact member names in Great Lakes Digital Libraries, Woodlands Downloadable Library and Up North Digital Collection to the respective municipal or library pages. These proofs establish participation only. All three local content reviews remain open.
+- Shard 6 · AZ0103, AZ0184, KY0038 and MI0022 · Accepted the Colorado River Indian Tribes’ own library page only. A generic department label and a truncated site title cannot independently identify San Xavier or Grant County. The Great Lakes list qualifies Superior District Library with a Bayliss branch suffix, so it cannot establish an exact system entry.
+- Shard 6 · MD0012 · The [Ruth Enlow Library FAQ](https://www.relib.net/faqs) lists the Board of Trustees at the survey street address and ZIP in Oakland. Accepted the abbreviated institutional name for this site only.
+- Shard 6 · KY0106 and KY0115 · The [Cadiz FAQ](https://jlslibrary.org/faq/) identifies John L. Street Library and the [Versailles homepage](https://www.woodfordcountylibrary.org/) identifies Woodford County Library. Both match the FY 2024 administrative entity street address and ZIP. Recorded the exact names as aliases.
 - Shard 6 · AZ0112–AZ0116 · The [Culture Pass list](https://www.bensonaz.gov/202/Culture-Passes) names the libraries and the [Kanopy notice](https://www.bensonaz.gov/270/Kanopy-and-Kanopy-Kids) describes district support for independent city libraries. Benson’s address cannot establish the locations of the five other libraries. Retained their separate evidence pending verification.
 - Shard 6 · AZ0177 · [La Paz County](https://www.lapaz.gov/197/Libraries) lists Centennial in Salome and Bouse in Bouse. Neither branch address confirms the roster name La Paz County Services. Kept the system unresolved.
 - Shard 6 · KY0042 · The apparent Greenup geographic match spans unrelated text. Neither resource list identifies a Greenup, Kentucky library address. Kept the identity unresolved.
@@ -4990,6 +4994,8 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - AL0066 · [Hamilton](https://northwestregional.net/clyde-nix-public-library/) lists 350 Bexar Ave without the survey’s West.
 - AL0072 · [Vernon](https://northwestregional.net/mary-wallace-cobb-memorial-library/) lists 44425 Hwy 17. The survey gives 110 First Avenue West.
 - AL0073 · [Red Bay](https://northwestregional.net/weatherford-public-library/) lists 307 4th Ave SE. The survey gives South. No aliases added for these three cases.
+- AL0092 · [O’Neal Library](https://www.oneallibrary.org/temporary-location) gives 56 Church Street as its temporary location. The mention of 50 Oak Street describes a closed book return. Kept the two addresses separate.
+- AL0095 and AL0107 · [JCLC](https://www.jclc.org/info/libraries.aspx) gives 995 Rocket Way for Gardendale and 300 Montgomery Street for Warrior. Survey addresses are 995 Mt. Olive Road and 101 First Street, respectively. No alternate names registered against either address.
 
 ## 2027-01-02 · Worker 1 · Connecticut identity audit
 
