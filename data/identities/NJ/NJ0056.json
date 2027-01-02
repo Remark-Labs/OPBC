@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.riveredgepubliclibrary.org/",
-    "https://www.riveredgepubliclibrary.org/digital-collection.html",
-    "https://www.riveredgepubliclibrary.org/free-premium-databases.html",
-    "https://www.riveredgepubliclibrary.org/homebound-delivery-service.html",
-    "https://www.riveredgepubliclibrary.org/loan-policies.html",
-    "https://www.riveredgepubliclibrary.org/meeting-room-use.html",
-    "https://www.riveredgepubliclibrary.org/museum-passes.html",
-    "https://www.riveredgepubliclibrary.org/printing-copies-and-more.html"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.riveredgepubliclibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "River Edge Public Library",
+      "location": "River Edge, NJ",
+      "sources": [
+        "https://www.riveredgepubliclibrary.org/",
+        "https://www.riveredgepubliclibrary.org/loan-policies.html",
+        "https://www.riveredgepubliclibrary.org/museum-passes.html",
+        "https://www.riveredgepubliclibrary.org/digital-collection.html",
+        "https://www.riveredgepubliclibrary.org/free-premium-databases.html",
+        "https://www.riveredgepubliclibrary.org/homebound-delivery-service.html",
+        "https://www.riveredgepubliclibrary.org/printing-copies-and-more.html",
+        "https://www.riveredgepubliclibrary.org/meeting-room-use.html"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

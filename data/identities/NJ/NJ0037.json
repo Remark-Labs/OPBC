@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://lyndhurstlibrary.org/",
-    "https://lyndhurstlibrary.org/11-tech-help/",
-    "https://lyndhurstlibrary.org/computer-access/",
-    "https://lyndhurstlibrary.org/digital-borrowing-streaming/",
-    "https://lyndhurstlibrary.org/mobile-printing/",
-    "https://lyndhurstlibrary.org/museum-passes/",
-    "https://lyndhurstlibrary.org/printing-copying/",
-    "https://lyndhurstlibrary.org/research-databases/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://lyndhurstlibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Lyndhurst Public Library",
+      "location": "Lyndhurst, NJ",
+      "sources": [
+        "https://lyndhurstlibrary.org/",
+        "https://lyndhurstlibrary.org/museum-passes/",
+        "https://lyndhurstlibrary.org/digital-borrowing-streaming/",
+        "https://lyndhurstlibrary.org/research-databases/",
+        "https://lyndhurstlibrary.org/computer-access/",
+        "https://lyndhurstlibrary.org/printing-copying/",
+        "https://lyndhurstlibrary.org/11-tech-help/",
+        "https://lyndhurstlibrary.org/mobile-printing/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

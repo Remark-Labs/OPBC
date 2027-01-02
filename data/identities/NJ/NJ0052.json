@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.ramseylibrary.org/",
-    "https://www.ramseylibrary.org/borrowing",
-    "https://www.ramseylibrary.org/digitalcollections",
-    "https://www.ramseylibrary.org/get-a-library-card-at-the-ramsey-free-public-library",
-    "https://www.ramseylibrary.org/homebounddelivery",
-    "https://www.ramseylibrary.org/libraryofthings",
-    "https://www.ramseylibrary.org/museumpass",
-    "https://www.ramseylibrary.org/seedlibrary"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.ramseylibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Ramsey Free Public Library",
+      "location": "Ramsey, NJ",
+      "sources": [
+        "https://www.ramseylibrary.org/get-a-library-card-at-the-ramsey-free-public-library",
+        "https://www.ramseylibrary.org/borrowing",
+        "https://www.ramseylibrary.org/museumpass",
+        "https://www.ramseylibrary.org/libraryofthings",
+        "https://www.ramseylibrary.org/seedlibrary",
+        "https://www.ramseylibrary.org/digitalcollections",
+        "https://www.ramseylibrary.org/homebounddelivery",
+        "https://www.ramseylibrary.org/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

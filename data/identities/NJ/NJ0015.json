@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.demarestlibrary.org/",
-    "https://www.demarestlibrary.org/about/policies/proctoring",
-    "https://www.demarestlibrary.org/services/digital-services",
-    "https://www.demarestlibrary.org/services/meeting-rooms",
-    "https://www.demarestlibrary.org/services/museum-passes",
-    "https://www.demarestlibrary.org/services/notary",
-    "https://www.demarestlibrary.org/services/technology",
-    "https://www.demarestlibrary.org/services/using-our-library"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.demarestlibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Demarest Free Public Library",
+      "location": "Demarest, NJ",
+      "sources": [
+        "https://www.demarestlibrary.org/",
+        "https://www.demarestlibrary.org/services/using-our-library",
+        "https://www.demarestlibrary.org/services/museum-passes",
+        "https://www.demarestlibrary.org/services/digital-services",
+        "https://www.demarestlibrary.org/services/technology",
+        "https://www.demarestlibrary.org/services/meeting-rooms",
+        "https://www.demarestlibrary.org/services/notary",
+        "https://www.demarestlibrary.org/about/policies/proctoring"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

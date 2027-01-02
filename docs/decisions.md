@@ -5031,3 +5031,9 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - CO0017. The municipal page names Cañon City Public Library and gives its location as Canon City, CO. Kept each spelling as published.
 - CO0011 and MS0017. The original survey street and ZIP match the local contact details for Berthoud Library and The Library of Hattiesburg Petal & Forrest County. Registered the exact public names and URLs, resolving the earlier discrepancies.
 - CO0050 and CO0078. Kept the highway abbreviation and numbered street discrepancy pending. CO0087 includes an intervening postal box in the street address. Left that proof unresolved as well.
+
+### Worker 3 · Fourth identity review
+
+- NJ0019 and NJ0118. The Richard A. Mola Public Library and Livingston Public Library pages show the street, municipality, state and ZIP in the original administrative survey. Registered the published names and exact URLs.
+- NJ0025. The public address abbreviates Drive as DR. Kept the proof open because the address comparison does not equate those forms.
+- NJ0074. The county site identifies Beverly Free Library. Kept it out of this group while reviewing the scope of the separate county service pages.

@@ -1,14 +1,24 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://www.hohokuslibrary.org/",
-    "https://www.hohokuslibrary.org/audiobooks-ebooks-and-more.html",
-    "https://www.hohokuslibrary.org/borough-hall-pickup.html",
-    "https://www.hohokuslibrary.org/digitization.html",
-    "https://www.hohokuslibrary.org/library-card.html",
-    "https://www.hohokuslibrary.org/library-of-things.html",
-    "https://www.hohokuslibrary.org/museum-passes.html",
-    "https://www.hohokuslibrary.org/research--resources.html"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://www.hohokuslibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Worth-Pinkham Memorial Library",
+      "location": "Ho-Ho-Kus, NJ",
+      "sources": [
+        "https://www.hohokuslibrary.org/",
+        "https://www.hohokuslibrary.org/library-card.html",
+        "https://www.hohokuslibrary.org/museum-passes.html",
+        "https://www.hohokuslibrary.org/library-of-things.html",
+        "https://www.hohokuslibrary.org/audiobooks-ebooks-and-more.html",
+        "https://www.hohokuslibrary.org/research--resources.html",
+        "https://www.hohokuslibrary.org/digitization.html",
+        "https://www.hohokuslibrary.org/borough-hall-pickup.html"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }

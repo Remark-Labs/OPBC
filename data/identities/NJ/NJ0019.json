@@ -1,13 +1,23 @@
 {
-  "proofs": [],
-  "unresolved": [
-    "https://richardmolalibrary.org/",
-    "https://richardmolalibrary.org/borrowing-information/",
-    "https://richardmolalibrary.org/copy-fax-scan/",
-    "https://richardmolalibrary.org/digital-borrowing/",
-    "https://richardmolalibrary.org/digital-newspapers/",
-    "https://richardmolalibrary.org/get-a-library-card/",
-    "https://richardmolalibrary.org/seed-library/"
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://richardmolalibrary.org/",
+      "date_read": "2027-01-01",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Richard A. Mola Public Library",
+      "location": "Elmwood Park, NJ",
+      "sources": [
+        "https://richardmolalibrary.org/",
+        "https://richardmolalibrary.org/get-a-library-card/",
+        "https://richardmolalibrary.org/borrowing-information/",
+        "https://richardmolalibrary.org/digital-borrowing/",
+        "https://richardmolalibrary.org/seed-library/",
+        "https://richardmolalibrary.org/digital-newspapers/",
+        "https://richardmolalibrary.org/copy-fax-scan/"
+      ]
+    }
   ],
+  "unresolved": [],
   "attempted": null
 }
