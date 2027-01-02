@@ -1,0 +1,589 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": "unknown"
+  },
+  "perks": [
+    {
+      "type": "library_of_things",
+      "name": "Library of Things",
+      "limits": "Pick up and return at Sharon.",
+      "restrictions": "OCLN card for borrowing. Only Sharon cards can place holds.",
+      "details": "Borrow at the Sharon circulation desk.",
+      "quote": "Only patrons with a Sharon Public Library card may place holds on our Library of Things collection. However, any patron with an OCLN card may check out a Library of Things item, as long as the item is picked up from and returned to SPL’s Circulation Desk. Loan periods and overdue fees vary by item.",
+      "url": "https://sharonpubliclibrary.org/library-of-things/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Academic OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search scholarly journals, magazines and news across every academic subject, with many full-text, peer-reviewed articles. A strong starting point for college papers and in-depth research.",
+      "quote": "Academic OneFile\nSearch scholarly journals, magazines and news across every academic subject, with many full-text, peer-reviewed articles. A strong starting point for college papers and in-depth research.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "American Ancestors",
+      "limits": "unknown",
+      "restrictions": "Access requires a valid library card for both in-library and remote access.",
+      "details": "Search the New England Historic Genealogical Society’s databases, a top source for New England and early American family history.",
+      "quote": "American Ancestors\nSearch the New England Historic Genealogical Society’s databases, a top source for New England and early American family history.\nAccess requires a valid library card for both in-library and remote access.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry",
+      "limits": "unknown",
+      "restrictions": "In-Library use only.",
+      "details": "Trace your family tree in billions of records, including census, birth, marriage, death, immigration and military records.",
+      "quote": "Ancestry\nTrace your family tree in billions of records, including census, birth, marriage, death, immigration and military records.\nIn-Library use only.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Boston Globe Article Archives 1997-current",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search and read full-text Boston Globe articles from 1997 to today. Good for local news, sports and Massachusetts history.",
+      "quote": "Boston Globe Article Archives 1997-current\nSearch and read full-text Boston Globe articles from 1997 to today. Good for local news, sports and Massachusetts history.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica Library Edition",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Look things up in Encyclopaedia Britannica, with trusted articles, images, videos and primary sources for adults and teens.",
+      "quote": "Britannica Library Edition\nLook things up in Encyclopaedia Britannica, with trusted articles, images, videos and primary sources for adults and teens.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Britannica School Edition",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "One encyclopedia with elementary, middle and high school reading levels, so every student finds articles, images and videos at the right level.",
+      "quote": "Britannica School Edition\nOne encyclopedia with elementary, middle and high school reading levels, so every student finds articles, images and videos at the right level.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports",
+      "limits": "unknown",
+      "restrictions": "Sign in with your library card number. Works in a web browser.",
+      "details": "Check unbiased ratings and reviews from Consumer Reports’ independent testing before you buy a car, appliance, phone or almost anything else.",
+      "quote": "Consumer Reports\nCheck unbiased ratings and reviews from Consumer Reports’ independent testing before you buy a car, appliance, phone or almost anything else.\nSign in with your library card number. Works in a web browser.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Digital Commonwealth: MA Collections Online",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Digital Commonwealth is a free online collection of Massachusetts history and culture. Browse photographs, postcards, maps, manuscripts, artwork, and audio recordings shared by libraries, museums, historical societies, and archives across the state. It’s a great starting point for local history, genealogy, and school projects. No library card is needed.",
+      "quote": "Digital Commonwealth: MA Collections Online\nDigital Commonwealth is a free online collection of Massachusetts history and culture. Browse photographs, postcards, maps, manuscripts, artwork, and audio recordings shared by libraries, museums, historical societies, and archives across the state. It’s a great starting point for local history, genealogy, and school projects. No library card is needed.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora Literary Reference Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research authors and their works with plot summaries, literary criticism, author biographies and full-text classics.",
+      "quote": "Explora Literary Reference Center\nResearch authors and their works with plot summaries, literary criticism, author biographies and full-text classics.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "FamilySearch",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search a huge free collection of historical records and family trees from around the world.",
+      "quote": "FamilySearch\nSearch a huge free collection of historical records and family trees from around the world.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Fold3 by Ancestry",
+      "limits": "unknown",
+      "restrictions": "Sign in with your library card. See the page’s Military Records Help.",
+      "details": "Find military records, such as service records, pension files, draft cards and photos, from the Revolutionary War to recent conflicts.",
+      "quote": "Fold3 by Ancestry\nFind military records, such as service records, pension files, draft cards and photos, from the Revolutionary War to recent conflicts.\nSign in with your library card. See the page’s Military Records Help.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "HeritageQuest by Ancestry",
+      "limits": "unknown",
+      "restrictions": "Sign in with your library card.",
+      "details": "Search obituaries and death notices from U.S. newspapers, past and present, for family history research.",
+      "quote": "HeritageQuest by Ancestry\nSearch obituaries and death notices from U.S. newspapers, past and present, for family history research.\nSign in with your library card.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Library of Congress Digital Collections",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Browse millions of free digitized photos, maps, manuscripts, newspapers, recordings and films from the nation’s library.",
+      "quote": "Library of Congress Digital Collections\nBrowse millions of free digitized photos, maps, manuscripts, newspapers, recordings and films from the nation’s library.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Massachusetts Archives",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search historic Massachusetts records, such as vital records, passenger lists and state censuses, for genealogy research.",
+      "quote": "Massachusetts Archives\nSearch historic Massachusetts records, such as vital records, passenger lists and state censuses, for genealogy research.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Morningstar Investing Center",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Research stocks, mutual funds and ETFs with Morningstar’s star ratings, analyst reports and portfolio tools.",
+      "quote": "Morningstar Investing Center\nResearch stocks, mutual funds and ETFs with Morningstar’s star ratings, analyst reports and portfolio tools.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "New York Times Article Archive",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search past New York Times articles for research on people, places and events.",
+      "quote": "New York Times Article Archive\nSearch past New York Times articles for research on people, places and events.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NewsBank / America’s News",
+      "limits": "unknown",
+      "restrictions": "One sign-in with your library card number opens all of Sharon’s NewsBank collections, including:",
+      "details": "Search current and past articles from U.S. newspapers and magazines, including many Massachusetts papers.",
+      "quote": "NewsBank / America’s News\nSearch current and past articles from U.S. newspapers and magazines, including many Massachusetts papers.\nOne sign-in with your library card number opens all of Sharon’s NewsBank collections, including:",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList K-8 Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Help young readers find their next favorite book, with read-alikes, series lists and reading lists for kindergarten through grade 8.",
+      "quote": "NoveList K-8 Plus\nHelp young readers find their next favorite book, with read-alikes, series lists and reading lists for kindergarten through grade 8.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find your next great read. Get read-alikes, book reviews, series in order and reading lists for fiction and nonfiction, for all ages.",
+      "quote": "NoveList Plus\nFind your next great read. Get read-alikes, book reviews, series in order and reading lists for fiction and nonfiction, for all ages.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Opposing Viewpoints",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explore both sides of today’s big issues, from climate change to immigration, with viewpoint essays, news, statistics and videos. Great for debates and persuasive essays.",
+      "quote": "Opposing Viewpoints\nExplore both sides of today’s big issues, from climate change to immigration, with viewpoint essays, news, statistics and videos. Great for debates and persuasive essays.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "PebbleGo – Animals and Biographies",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Kid-friendly research for grades K–3, with read-aloud articles, videos and activities about animals and famous people.",
+      "quote": "PebbleGo – Animals and Biographies\nKid-friendly research for grades K–3, with read-aloud articles, videos and activities about animals and famous people.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Power Search",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search many of the Gale databases at once, including journals, magazines, newspapers and reference books, from one search box.",
+      "quote": "Power Search\nSearch many of the Gale databases at once, including journals, magazines, newspapers and reference books, from one search box.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Sharon Newspapers Online",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Search and read Sharon’s local newspapers online, from 1883 until the print paper stopped publishing in 2022.",
+      "quote": "Sharon Newspapers Online\nSearch and read Sharon’s local newspapers online, from 1883 until the print paper stopped publishing in 2022.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ValueLine",
+      "limits": "unknown",
+      "restrictions": "Sign in with your Sharon Public Library card.",
+      "details": "Research stocks, ETFs and mutual funds with Value Line’s well-known ratings, reports and investment survey.",
+      "quote": "ValueLine\nResearch stocks, ETFs and mutual funds with Value Line’s well-known ratings, reports and investment survey.\nSign in with your Sharon Public Library card.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "hoopla",
+      "limits": "unknown",
+      "restrictions": "Up to 6 items per month. Sharon card holders only. BingePass gives 7 days of unlimited access to a collection for one borrow.",
+      "details": "Stream or download movies, TV shows, music, ebooks, audiobooks and comics, with no waiting lists. Use the hoopla app or hoopladigital.com.",
+      "quote": "hoopla\nStream or download movies, TV shows, music, ebooks, audiobooks and comics, with no waiting lists. Use the hoopla app or hoopladigital.com.\nUp to 6 items per month. Sharon card holders only. BingePass gives 7 days of unlimited access to a collection for one borrow.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Libby by OverDrive",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow ebooks and audiobooks free with your library card, using the Libby app or a web browser. Many titles can also be sent to a Kindle.",
+      "quote": "Libby by OverDrive\nBorrow ebooks and audiobooks free with your library card, using the Libby app or a web browser. Many titles can also be sent to a Kindle.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "TumbleBookLibrary",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "TumbleBook Library brings children’s books to life with animation, sound, and narration. Kids can watch and listen to picture books, follow the words in read-alongs, and explore chapter books, videos, and games. It’s a fun way to build reading skills at home or on the go.",
+      "quote": "TumbleBookLibrary\nTumbleBook Library brings children’s books to life with animation, sound, and narration. Kids can watch and listen to picture books, follow the words in read-alongs, and explore chapter books, videos, and games. It’s a fun way to build reading skills at home or on the go.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "biblio+",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Stream movies and TV series free, with no ads, no waiting and no monthly limit. Watch in a browser or with the biblio+ app on your phone, tablet or TV.",
+      "quote": "biblio+\nStream movies and TV series free, with no ads, no waiting and no monthly limit. Watch in a browser or with the biblio+ app on your phone, tablet or TV.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "hoopla",
+      "limits": "unknown",
+      "restrictions": "Up to 6 items per month. Sharon card holders only. BingePass gives 7 days of unlimited access to a collection for one borrow.",
+      "details": "Stream or download movies, TV shows, music, ebooks, audiobooks and comics, with no waiting lists. Use the hoopla app or hoopladigital.com.",
+      "quote": "hoopla\nStream or download movies, TV shows, music, ebooks, audiobooks and comics, with no waiting lists. Use the hoopla app or hoopladigital.com.\nUp to 6 items per month. Sharon card holders only. BingePass gives 7 days of unlimited access to a collection for one borrow.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "kanopy",
+      "limits": "unknown",
+      "restrictions": "Up to 9 tickets per month. Tickets reset on the 1st of the month.",
+      "details": "Stream award-winning films, documentaries, classic and world cinema, and The Great Courses.",
+      "quote": "kanopy\nStream award-winning films, documentaries, classic and world cinema, and The Great Courses.\nUp to 9 tickets per month. Tickets reset on the 1st of the month.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "kanopy – kids",
+      "limits": "unknown",
+      "restrictions": "Unlimited access.",
+      "details": "Kanopy Kids has shows and movies for children.",
+      "quote": "kanopy – kids\nKanopy Kids has shows and movies for children.\nUnlimited access.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Barron’s",
+      "limits": "unknown",
+      "restrictions": "72-hour access. Log in to OCLN account from link. Create an account; after 72 hours, log in again as an existing user.",
+      "details": "Read Barron’s weekly financial news, with market analysis, stock picks and investing ideas.",
+      "quote": "Barron’s\nRead Barron’s weekly financial news, with market analysis, stock picks and investing ideas.\n72-hour access. Log in to OCLN account from link. Create an account; after 72 hours, log in again as an existing user.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Libby by Overdrive Magazines",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read thousands of popular magazines, including the latest issues, in the Libby app. Magazines never have a waiting list.",
+      "quote": "Libby by Overdrive Magazines\nRead thousands of popular magazines, including the latest issues, in the Libby app. Magazines never have a waiting list.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "New York Times",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read the full New York Times online and in the NYT app, including breaking news, opinion and features.",
+      "quote": "New York Times\nRead the full New York Times online and in the NYT app, including breaking news, opinion and features.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "PressReader",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Read thousands of newspapers and magazines from more than 120 countries, in over 60 languages, often the day they hit the newsstand. Titles include The Boston Globe and USA TODAY, plus papers in Spanish, Portuguese, Arabic, Hebrew and Hindi.",
+      "quote": "PressReader\nRead thousands of newspapers and magazines from more than 120 countries, in over 60 languages, often the day they hit the newsstand. Titles include The Boston Globe and USA TODAY, plus papers in Spanish, Portuguese, Arabic, Hebrew and Hindi.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "newspapers_and_magazines",
+      "name": "Wall Street Journal",
+      "limits": "unknown",
+      "restrictions": "72-hour access. Log in or create an account; after 72 hours, log in again as an existing user.",
+      "details": "Read the Wall Street Journal online for business, markets, politics and world news.",
+      "quote": "Wall Street Journal\nRead the Wall Street Journal online for business, markets, politics and world news.\n72-hour access. Log in or create an account; after 72 hours, log in again as an existing user.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Driving-Test.org: MA Permit Practice",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Free RMV permit practice tests, including car, motorcycle, and CDL tests. Please Note: Driving-Test.org is not affiliated with or evaluated by the Massachusetts Registry of Motor Vehicles. The official RMV Driver’s Manual is available on their website.",
+      "quote": "Driving-Test.org: MA Permit Practice\nFree RMV permit practice tests, including car, motorcycle, and CDL tests. Please Note: Driving-Test.org is not affiliated with or evaluated by the Massachusetts Registry of Motor Vehicles. The official RMV Driver’s Manual is available on their website.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Mango Languages",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Learn a new language with short, conversation-based lessons that build practical speaking skills and cultural know-how. More than 70 languages, plus English courses for speakers of other languages.",
+      "quote": "Mango Languages\nLearn a new language with short, conversation-based lessons that build practical speaking skills and cultural know-how. More than 70 languages, plus English courses for speakers of other languages.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Omnipractice",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Join over 100 free, live, interactive fitness classes each week, such as yoga, meditation and strength training, from home.",
+      "quote": "Omnipractice\nJoin over 100 free, live, interactive fitness classes each week, such as yoga, meditation and strength training, from home.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Transparent Language for Libraries",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Study a language step by step, with lessons in speaking, reading, listening and writing. Over 100 languages, including English learning.",
+      "quote": "Transparent Language for Libraries\nStudy a language step by step, with lessons in speaking, reading, listening and writing. Over 100 languages, including English learning.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Udemy",
+      "limits": "unknown",
+      "restrictions": "Massachusetts residents only.",
+      "details": "Take on-demand video courses in business, technology, design, photography and personal interests, taught by industry experts.",
+      "quote": "Udemy\nTake on-demand video courses in business, technology, design, photography and personal interests, taught by industry experts.\nMassachusetts residents only.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "other",
+      "name": "New York Times Cooking",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Find tested recipes, cooking guides and how-to videos from NYT Cooking.",
+      "quote": "New York Times Cooking\nFind tested recipes, cooking guides and how-to videos from NYT Cooking.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "other",
+      "name": "New York Times Games",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Play the Crossword, Spelling Bee, Wordle, Connections and other NYT puzzles.",
+      "quote": "New York Times Games\nPlay the Crossword, Spelling Bee, Wordle, Connections and other NYT puzzles.",
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Providence Children’s Museum",
+      "limits": "Book up to 14 days ahead. Two passes weekly, one per institution. $1 daily late fee for circulating passes.",
+      "restrictions": "unknown",
+      "details": "Free one-day pass.",
+      "quote": "Thanks to a special donation by Dan and Marcia Shimshak, Providence Children’s Museum passes are now available.",
+      "url": "https://sharonpubliclibrary.org/museum-passes/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Passes are free.\nPasses are loaned for one day.\nPatrons may book two passes per week, but only one pass per week from the same institution.\nPatrons may book a museum pass up to 14 days in advance.\nCirculating museum passes may be checked out only the day before or the day of your museum visit (except for conflicting library closures). Physical passes that do not need to be returned to the library (non-circulating) may be checked out a few days before your museum visit.\nCirculating passes may be returned to the Adult Circulation Desk. Otherwise, they may be returned after hours in the Media Return slot at the lower entrance of the Library.\nOverdue circulating passes will accrue a late fee of $1.00 per day.",
+          "url": "https://sharonpubliclibrary.org/museum-passes/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Printing",
+      "limits": "Black and white $0.20 and color $0.30 per page. Maximum $10 per job. Pay at the library.",
+      "restrictions": "unknown",
+      "details": "Print from library computers or wireless devices.",
+      "quote": "The Sharon Public Library offers printing, copying, scanning, and wireless printing services. Patrons can print from Library public computers or from their own laptops, phones, and tablets.\nFaxing and printing from a USB flash drive are not available.\nAll print jobs must be submitted and paid for at the Library. Print jobs cannot be emailed to Library staff for printing. Patrons must send their documents through the Library’s printing system and complete payment at the Library before printing.",
+      "url": "https://sharonpubliclibrary.org/print-scan-copy/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Black & White Printing: $0.20 per page\nColor Printing: $0.30 per page\nScanning: Scan to email at no charge\nPayment Methods: Cash, coins, credit/debit cards, and Apple Pay\nImportant Printing Information\nThe maximum cost per print job is $10.00.\nBlack & White: Up to 50 pages\nColor: Up to 33 pages",
+          "url": "https://sharonpubliclibrary.org/print-scan-copy/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "public_computers_and_wifi",
+      "name": "Public computers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Visitors can request a guest pass from Adult Services.",
+      "quote": "The Library uses authentication for public computer access and print job retrieval.\nSharon Public Library cardholders may log in using their library card number.\nVisitors who need computer access may request a Guest Pass at the Adult Services Desk.",
+      "url": "https://sharonpubliclibrary.org/print-scan-copy/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "document_services",
+      "name": "Copies",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Black and white $0.20 or color $0.30 per page.",
+      "quote": "Copying is available using the Library’s copier and Payment Kiosk.\nCopying Costs\nBlack & White: $0.20 per page\nColor: $0.30 per page",
+      "url": "https://sharonpubliclibrary.org/print-scan-copy/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "document_services",
+      "name": "Scanning",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Free scanning to email. USB scanning unavailable.",
+      "quote": "Scanning to email is available at no charge.\nScan documents directly to an email address.\nScanning to a USB flash drive is not available.",
+      "url": "https://sharonpubliclibrary.org/print-scan-copy/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study rooms",
+      "limits": "30 minutes to two hours daily per user or group.",
+      "restrictions": "unknown",
+      "details": "Book up to two weeks ahead.",
+      "quote": "Study Rooms may be reserved up to two (2) weeks in advance. Patrons may reserve a room for thirty (30) minutes up to two (2) hours per day, per user/group. All reservations are subject to approval by Library Staff and to the conditions of the Study Room Use and Patron Behavior policies.",
+      "url": "https://sharonpubliclibrary.org/reserve-a-meeting-or-study-room/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Meeting rooms",
+      "limits": "Subject to approval.",
+      "restrictions": "Applicants 18 or older.",
+      "details": "Book up to sixty days ahead.",
+      "quote": "Meeting Rooms may be reserved up to sixty (60) days in advance by persons eighteen (18) years of age or older. Groups may reserve a room for one (1) hour up to three (3) hours per day. Students under the age of eighteen (18) may use meeting rooms if accompanied by an adult.\nAll reservations are subject to approval by the Library Director or designee, and to the conditions of the Meeting Room and Patron Behavior policies. Please note that some meeting rooms are prioritized for specific purposes.",
+      "url": "https://sharonpubliclibrary.org/reserve-a-meeting-or-study-room/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Community Room",
+      "limits": "Up to 100 with both sections combined in auditorium layout.",
+      "restrictions": "unknown",
+      "details": "Educational, recreational or civic use.",
+      "quote": "The Community Room is a general-purpose program room that is available for educational, recreational, and civic purposes, provided that such use does not interfere with Library services or programs. This room may be used as one large room (Community Room A/B) or divided into two smaller rooms (Community Room A or Community Room B). Reservations may be made up to sixty (60) days in advance by persons eighteen (18) years of age or older. Students under the age of eighteen (18) may not use the Community Room unless they are supervised by an adult for the entirety of the room reservation. All reservations are subject to approval by the Library Director or designee, and to the conditions of the Community Room and Patron Behavior policies. For-profit groups are charged for use of the Community Room(s) per the Community Room Policy. Private functions are not permitted at any time.\nMaximum occupancy (auditorium style seating): Community Room A (20); Community Room B (80); Combined A & B (100). We advise your group to visit the Library before requesting the room, to ensure that the space meets your needs.",
+      "url": "https://sharonpubliclibrary.org/reserve-a-meeting-or-study-room/",
+      "date_read": "2027-01-02"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://sharonpubliclibrary.org/",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://sharonpubliclibrary.org/library-of-things/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-02.txt.gz"
+    },
+    {
+      "url": "https://sharonpubliclibrary.org/eresources/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-03.txt.gz"
+    },
+    {
+      "url": "https://sharonpubliclibrary.org/resources-for-caregivers/",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://sharonpubliclibrary.org/library-policies/",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://sharonpubliclibrary.org/museum-passes/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-06.txt.gz"
+    },
+    {
+      "url": "https://sharonpubliclibrary.org/print-scan-copy/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-07.txt.gz"
+    },
+    {
+      "url": "https://sharonpubliclibrary.org/reserve-a-meeting-or-study-room/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-08.txt.gz"
+    }
+  ]
+}

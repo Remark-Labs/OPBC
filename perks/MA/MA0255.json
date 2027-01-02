@@ -1,0 +1,895 @@
+{
+  "status": "done",
+  "card": {
+    "residents": "unknown",
+    "non_residents": "unknown",
+    "non_resident_fee": "unknown",
+    "statewide": "unknown",
+    "reciprocal": "unknown",
+    "online_signup": {
+      "details": "Online registration is available. If address verification fails, upgrade the provisional card in person at a NOBLE library.",
+      "quote": "You can apply online for an account by filling out this form. If the system is unable to automatically verify your address, a temporary provisional card will be issued which can be upgraded to a permanent account by visiting any NOBLE library with photo ID and proof of address.\nA NOBLE eCard is a NOBLE library card that you can register for online to access electronic materials such as ebooks, audiobooks, magazines, and databases. There are some restrictions, please see https://salempl.org/ecard for more info.",
+      "url": "https://salempl.org/how-do-i/",
+      "date_read": "2027-01-02"
+    }
+  },
+  "perks": [
+    {
+      "type": "museum_and_attraction_passes",
+      "name": "Museum passes",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Reserve free or reduced admissions online, in person or by phone.",
+      "quote": "The Salem Public Library provides free or reduced rate passes to several Boston and North Shore museums. You may reserve passes online, reserve in person at the Reference Desk, or call the library at (978) 744-0860.",
+      "url": "https://salempl.org/services/museum-passes/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "interlibrary_loan",
+      "name": "NOBLE holds",
+      "limits": "Seven-day pickup window.",
+      "restrictions": "unknown",
+      "details": "Request items from other NOBLE libraries.",
+      "quote": "If an item is checked out or located at another Noble library, you can place a hold and have it sent to the library.\nPlace holds by logging in to YOUR NOBLE ACCOUNT, in person at the library, or on the phone by calling (978) 744-0860\nWe will notify you by email or by phone when the item is available for pickup and place it on our hold shelf for seven days.",
+      "url": "https://salempl.org/how-do-i/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Renewals",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Renew by phone, in person or online. Automatic renewal available.",
+      "quote": "Materials may be renewed at the library, by phone, or online at NOBLE My Account.\nPhone renewals require your library card number and/or the barcode number of each item you wish to renew.\nSalem Public Library will automatically renew your items",
+      "url": "https://salempl.org/how-do-i/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Lost or damaged item payments",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Pay in person or through NOBLE My Account.",
+      "quote": "Lost or damaged items may be paid for at the library or online at NOBLE My Account.",
+      "url": "https://salempl.org/how-do-i/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "rooms_and_spaces",
+      "name": "Study rooms",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Contact Reference for reservations.",
+      "quote": "…reserve a study room?\nContact the Salem Public Library at 978-744-0860 and ask for the Reference Department.",
+      "url": "https://salempl.org/how-do-i/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "borrowing_holds_and_fines",
+      "name": "Book drop",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Return items beside the main entrance.",
+      "quote": "Our book drop is located on the sidewalk, to the left of our main entrance stairs if you are facing the building. Items returned in our book drop before we open will be treated as if they were returned the previous day.",
+      "url": "https://salempl.org/how-do-i/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "document_services",
+      "name": "Wireless printing",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Print from a phone or personal computer.",
+      "quote": "You can print any document or web page from your mobile device or personal computer to our Reference Department printer (black & white prints only, single-sided, cost is $0.10 per page, cash only) by using one of the three methods described below:",
+      "url": "https://salempl.org/how-do-i/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "+ Documents received are placed in a secure print queue and will be printed when you arrive at the Reference Department (2nd floor) to claim your printed materials.\n+ If you do not show up to request your printed materials within 24 hours of submitting them, your print job will be deleted and you will need to submit them again.",
+          "url": "https://salempl.org/how-do-i/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "document_services",
+      "name": "Fax",
+      "limits": "First page $1, additional pages $0.50 each and cover letter free. Cash only.",
+      "restrictions": "unknown",
+      "details": "Get help faxing at Reference.",
+      "quote": "…FAX my documents?\nBring your items to the Reference desk located on the second floor and one of our Reference Librarians will assist you. Cost is $1.00 for the first page, $0.50 for subsequent pages. A FAX cover letter is free. Cash only.",
+      "url": "https://salempl.org/how-do-i/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "delivery_and_pickup",
+      "name": "Homebound delivery",
+      "limits": "unknown",
+      "restrictions": "Homebound Salem residents in ZIP code 01970.",
+      "details": "Apply for delivery during temporary or permanent confinement at home.",
+      "quote": "Salem residents who are not able to come to the library to check out physical library materials may apply for Homebound Delivery Service. “Homebound” is defined as being generally confined to the residence either temporarily, due to illness or accident, or permanently, due to age, disability, or other mobility issues. Patrons must be residents of a Salem, MA (01970) address in order to receive this service.",
+      "url": "https://salempl.org/services/homebound-delivery/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "OverDrive and Libby",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow digital books and audiobooks.",
+      "quote": "Overdrive digital collection includes fiction and nonfiction titles, children and teen selections, and is available in both eBook and audiobook formats. Simply browse, checkout, and download. Experience books by reading or listening to them on the go from your mobile device or access them from home on your computer. New titles are constantly being added via NOBLE and can be searched from the NOBLE catalog or directly on Overdrive.\nLibby\nLibby is an app released by OverDrive and is compatible with Android and iOS devices. You can borrow items instantly, for free, using just the device in your hand. Download books and audiobooks for offline reading, or stream them to save space. If you prefer reading on your Kindle, Libby can send your library books to it.",
+      "url": "https://salempl.org/services/ebooks-and-audiobooks/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "ebooks_and_audiobooks",
+      "name": "Hoopla",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow ebooks, comics and audiobooks.",
+      "quote": "Hoopla : Borrow movies, music, audiobooks, ebooks, comics and TV shows to enjoy on your computer, tablet, or phone – and even your TV!",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "streaming_video_and_music",
+      "name": "Hoopla",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Borrow music, movies and TV shows.",
+      "quote": "Hoopla : Borrow movies, music, audiobooks, ebooks, comics and TV shows to enjoy on your computer, tablet, or phone – and even your TV!",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Academic OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Academic OneFile : peer-reviewed, full-text articles from the world’s leading journals and reference sources.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Academic OneFile : peer-reviewed, full-text articles from the world’s leading journals and reference sources.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Academic Search Elite",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Academic Search Elite : full text for more than 1,500 peer-reviewed titles.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Academic Search Elite : full text for more than 1,500 peer-reviewed titles.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "ERIC",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "ERIC: a selection of more than 450 full-text academic journals in education.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "ERIC: a selection of more than 450 full-text academic journals in education.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Professional Development Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Professional Development Collection : collection of full-text education journals designed for professional educators.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Professional Development Collection : collection of full-text education journals designed for professional educators.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Business Source Premier",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Business Source Premier : includes company and industry profiles, country reports, and market research reports.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Business Source Premier : includes company and industry profiles, country reports, and market research reports.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Morningstar Online",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Morningstar Online (Salem residency required for remote access): in depth information and ratings on mutual funds. Online access is restricted to one user at a time; therefore, if you receive an ‘Access Denied’ message, please try again. This replaces the print edition of Morningstar. MorningStar video tutorial",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Morningstar Online (Salem residency required for remote access): in depth information and ratings on mutual funds. Online access is restricted to one user at a time; therefore, if you receive an ‘Access Denied’ message, please try again. This replaces the print edition of Morningstar. MorningStar video tutorial",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Business OneFile",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Gale Business OneFile: provides full-text coverage of all business disciplines including accounting, economics, finance, marketing, management, and strategy, as well as business theory and practice.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Gale Business OneFile: provides full-text coverage of all business disciplines including accounting, economics, finance, marketing, management, and strategy, as well as business theory and practice.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale Economics & Theory",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Gale Economics & Theory: full-text articles from peer-reviewed economics journals, newspapers, trade publications and magazines—with a strong emphasis on titles covered in the EconLit bibliographic index.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Gale Economics & Theory: full-text articles from peer-reviewed economics journals, newspapers, trade publications and magazines—with a strong emphasis on titles covered in the EconLit bibliographic index.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Ancestry",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Ancestry (available in library only) : database of genealogy information including census data, passenger lists, and birth, marriage and death records. Ancestry video tutorial",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Ancestry (available in library only) : database of genealogy information including census data, passenger lists, and birth, marriage and death records. Ancestry video tutorial",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "American Ancestors and New England Historic Genealogical Society",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "American Ancestors and New England Historic Genealogical Society (NEHGS) (available in library only) is America’s founding genealogical organization and the most respected name in family history.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "American Ancestors and New England Historic Genealogical Society (NEHGS) (available in library only) is America’s founding genealogical organization and the most respected name in family history.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Consumer Reports",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Consumer Reports: a nonprofit organization dedicated to helping consumers make informed choices about products, services, and safety.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Consumer Reports: a nonprofit organization dedicated to helping consumers make informed choices about products, services, and safety.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "EBSCOHost",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "EBSCOHost : collection of databases including resources for health, business, newspapers and professional development to search individually or all at once.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "EBSCOHost : collection of databases including resources for health, business, newspapers and professional development to search individually or all at once.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Environmental Studies and Policy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Environmental Studies and Policy: articles and resources on the environment.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Environmental Studies and Policy: articles and resources on the environment.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gender Studies",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Gender Studies: articles and resources on gender studies.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Gender Studies: articles and resources on gender studies.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health and Medicine",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Health and Medicine : multi-source database providing access to full-text of nursing and allied health journals.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Health and Medicine : multi-source database providing access to full-text of nursing and allied health journals.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Source",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Health Source: Consumer Edition : health information for the layperson.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Health Source: Consumer Edition : health information for the layperson.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Health Source",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Health Source: Nursing/Academic Edition : health information for medical professionals and medical students.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Health Source: Nursing/Academic Edition : health information for medical professionals and medical students.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MEDLINE",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "MEDLINE : collection of scholarly medical journals.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "MEDLINE : collection of scholarly medical journals.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "MedlinePlus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "MedlinePlus : The BEST online source for consumer health information.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "MedlinePlus : The BEST online source for consumer health information.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Nursing and Allied Health",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Nursing and Allied Health: medical research and resources.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Nursing and Allied Health: medical research and resources.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Physical Therapy and Sports Medicine",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Physical Therapy and Sports Medicine: medical research and resources.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Physical Therapy and Sports Medicine: medical research and resources.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gale OneFile Psychology",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Gale OneFile Psychology: supporting research in all fields of psychology— abnormal, biological, cognitive, comparative, developmental, personality, quantitative, social and all areas of applied psychology.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Gale OneFile Psychology: supporting research in all fields of psychology— abnormal, biological, cognitive, comparative, developmental, personality, quantitative, social and all areas of applied psychology.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Black Freedom Struggle in the U.S.",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Black Freedom Struggle in the U.S.: primary source documents, historical newspaper articles, pamphlets, diaries, correspondence, and more.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Black Freedom Struggle in the U.S.: primary source documents, historical newspaper articles, pamphlets, diaries, correspondence, and more.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "News",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "News: full-text newspaper resource allows users to search articles instantly by title, headline, date, author, newspaper section, or other fields.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "News: full-text newspaper resource allows users to search articles instantly by title, headline, date, author, newspaper section, or other fields.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Salem Links & Lore",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Salem Links & Lore is a collection of information about Salem, Massachusetts gathered by the staff of the Salem Public Library.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Salem Links & Lore is a collection of information about Salem, Massachusetts gathered by the staff of the Salem Public Library.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Agriculture",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Agriculture – practical aspects of farming to cutting-edge scientific research in horticulture.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Agriculture – practical aspects of farming to cutting-edge scientific research in horticulture.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Gardening and Horticulture",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Gardening and Horticulture: a comprehensive periodical collection supporting research in horticultural studies.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Gardening and Horticulture: a comprehensive periodical collection supporting research in horticultural studies.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Home Improvement Collection",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Home Improvement Collection: discover home improvement content that supports both hobbyists and professionals.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Home Improvement Collection: discover home improvement content that supports both hobbyists and professionals.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Hospitality and Tourism",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Hospitality and Tourism – cultural and economic aspects of travel and tourism",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Hospitality and Tourism – cultural and economic aspects of travel and tourism",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Vocations and Careers",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Vocations and Careers: career research and resources.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Vocations and Careers: career research and resources.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Newspaper Source",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Newspaper Source : articles from more than 200 regional, national, and international papers.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Newspaper Source : articles from more than 200 regional, national, and international papers.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "NoveList Plus : Allows readers of all ages use a favorite author or title as a template to locate other authors and titles of interest.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "NoveList Plus : Allows readers of all ages use a favorite author or title as a template to locate other authors and titles of interest.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "NoveList K-8 Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "NoveList K-8 Plus : Recommendations and Resources for Fiction and Narrative Nonfiction, Children and Teens.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "NoveList K-8 Plus : Recommendations and Resources for Fiction and Narrative Nonfiction, Children and Teens.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explora: Designed to meet the unique needs of its users, Explora supports both student research and classroom instruction.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Explora: Designed to meet the unique needs of its users, Explora supports both student research and classroom instruction.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora for Primary Schools",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explora for Primary Schools: A simple interface to articles and other resources appropriate for elementary school students",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Explora for Primary Schools: A simple interface to articles and other resources appropriate for elementary school students",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Explora for Secondary Schools",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Explora for Secondary Schools: An interface to articles and other resources suitable for middle school students",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Explora for Secondary Schools: An interface to articles and other resources suitable for middle school students",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Middle Search Plus",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Middle Search Plus : articles aimed at middle and junior high school research.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Middle Search Plus : articles aimed at middle and junior high school research.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "Opposing Viewpoints",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Opposing Viewpoints: online resource covering today’s hottest social issues, from capital punishment to immigration to marijuana.",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "Opposing Viewpoints: online resource covering today’s hottest social issues, from capital punishment to immigration to marijuana.",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "research_and_reference_databases",
+      "name": "PebbleGo",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "PebbleGo: Where Curious Students Go to Learn and Create",
+      "quote": "Residents of Northeast Massachusetts have access to high-quality local, state, and regionally funded databases of full-text periodicals, health and business resources, biographical and literary databases.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "additional_sources": [
+        {
+          "quote": "PebbleGo: Where Curious Students Go to Learn and Create",
+          "url": "https://salempl.org/onlineresources/",
+          "date_read": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Learning Express",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Learning Express: Video courses for computer basics and learning how to use popular software. Salem residency required.",
+      "quote": "Learning Express: Video courses for computer basics and learning how to use popular software. Salem residency required.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Niche Academy",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Niche Academy: a collection of videos to learn about computer programs and more.",
+      "quote": "Niche Academy: a collection of videos to learn about computer programs and more.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Pronunciator",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Pronunciator: an online language-learning tool that offers instruction for 80 languages and ESL for 50 non-English languages. Services include conversation groups, Citizenship Preparation, media, and classes for children. Pronunciator video tutorial",
+      "quote": "Pronunciator: an online language-learning tool that offers instruction for 80 languages and ESL for 50 non-English languages. Services include conversation groups, Citizenship Preparation, media, and classes for children. Pronunciator video tutorial",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "other",
+      "name": "NextReads",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "NextReads : a monthly e-mail newsletter service which will send you great book suggestions by email.",
+      "quote": "NextReads : a monthly e-mail newsletter service which will send you great book suggestions by email.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02"
+    },
+    {
+      "type": "online_learning_and_tutoring",
+      "name": "Learning Express Library",
+      "limits": "unknown",
+      "restrictions": "unknown",
+      "details": "Learning Express Library: access to over 300 online practice exams and quizzes for standardized test preparation (SAT, GED, U.S. Citizenship, TOEFL and more). Available with Spanish translation.",
+      "quote": "Learning Express Library: access to over 300 online practice exams and quizzes for standardized test preparation (SAT, GED, U.S. Citizenship, TOEFL and more). Available with Spanish translation.",
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02"
+    }
+  ],
+  "pages_read": [
+    {
+      "url": "https://salempl.org/",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://salempl.org/services/museum-passes/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-02.txt.gz"
+    },
+    {
+      "url": "https://salempl.org/onlineresources/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-03.txt.gz"
+    },
+    {
+      "url": "https://salempl.org/how-do-i/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-04.txt.gz"
+    },
+    {
+      "url": "https://salempl.org/services/ebooks-and-audiobooks/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-05.txt.gz"
+    },
+    {
+      "url": "https://salempl.org/contact-us/",
+      "date_read": "2027-01-02",
+      "snapshot": null
+    },
+    {
+      "url": "https://salempl.org/services/homebound-delivery/",
+      "date_read": "2027-01-02",
+      "snapshot": "2027-01-02-07.txt.gz"
+    }
+  ]
+}

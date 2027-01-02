@@ -2451,6 +2451,23 @@ Append dated entries with worker number, affected IDs, ambiguity and resolution.
 - AK0040. The city permits the library path in robots.txt but the library page returned HTTP 403. Deferred without treating access denial as an outage.
 - AK0041. The [operator’s closure notice](https://www.uaf.edu/news/chukchi-consortium-library-to-close-sept1.php) announced permanent closure on September 1, 2025. Recorded `nothing_found` for the official page. Continued campus internet access is not a cardholder benefit.
 
+## 2027-01-02 · Worker 5 · Batch 26
+
+- MA0255 used the online account instructions on the FAQ and omitted the separate eCard redirect destination. PDF-only policies were not opened.
+- MA0261 the state-listed Scituate host reset both connections with backoff before returning any HTTP response. Recorded site_unreachable.
+- MA0256 printing costs are written as fractional cents. Left pricing unknown instead of assuming dollar units. No attachment opened from the policies page.
+- MA0259 skipped retired Boston Herald access and the discontinued GreenFile entry. Counted duplicate subject and A–Z listings once.
+- MA0258 verified the municipal library page and checked the town robots file separately after the original domain redirected robots to a malformed path.
+- MA0262 retained both out-of-state annual pricing and the Town employee exception. Excluded equipment names supported by loan table rows alone.
+- MA0260 no library website identified in the state library listing, municipal directory or town collection survey announcement. Did not open the survey.
+- MA0270 an out-of-state fee may apply, but no amount is given. The online resource list alone was insufficient for services with no supporting text.
+- MA0264 the pass-specific fee overrides the general fine-free statement for overdue physical passes. Did not open wheelchair manuals or application forms.
+- MA0269 used the current site robots decision and omitted claims on the superseded M. N. Spear page.
+- MA0271 gives daily individual pass limits and weekly family limits on separate pages. Preserved both sources and left a combined limit unknown.
+- MA0276 omitted the pass brochure. The server identified the redirected response as non-text and the reader rejected it before reading the body.
+- MA0273 omitted explicitly expired 2025 and 2026 passes. Used the 14-day hotspot policy for that device and the general seven-day rule for other tools.
+- MA0281 excluded the databases listed as losing funding. Kept access explicitly documented in the current subscription section. The e-card excludes pass reservations.
+
 ## 2027-01-02 · Worker 5 · Batch 25
 
 - MA0218 completed after observing the ten-minute crawl delay. Omitted the museum promotional code and kept the admission description. The visitor fee applies to out-of-state cards, with a separate free worker card.
