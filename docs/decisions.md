@@ -1,5 +1,10 @@
 # Decisions
 
+## 2027-01-02 · Worker 5 · Identity review 11
+
+- MA0144 and MA0154 use the full library name on municipal borrowing and policy pages. MA0149’s contact page lists the association and Lee address together. MA0182’s contact page pairs the town and state in the title with the full public library name in the footer.
+- MA0142 has local proof but lacks complete evidence for its shared pages. MA0145’s abbreviated local name lacks a matching survey address in the saved text. Retained the remaining unverified sites as unresolved.
+
 ## 2027-01-02 · Worker 5 · Identity review 10
 
 - GA0011’s Athens-Clarke County branch page names the system and gives the Athens address. Observed the 600-second delay between the robots request, redirect and page. Retained the final URL.
