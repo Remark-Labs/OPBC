@@ -6369,6 +6369,34 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - NY0409 quotes both the FAQ and computer policy. Parental consent procedures conflict for ages 13–17. The FAQ describes nearby cards with fines over $5 and the local block starts at $5. No inference about reciprocal eligibility at exactly $5.
 - NY0412 has placeholder text for registration and several bare service labels. Omitted unsupported details and cited the FAQ for pass loans without inferring admission coverage.
 
+## 2027-01-02 · Worker 1 · Twenty-third collection batch
+
+- NY0413 excludes expired promotions. The Wi-Fi excerpt stops before network configuration details.
+- NY0414 lists services after “Here at the Macsherry Library we offer” and the full statement is retained. Books by Mail links to a form without explanatory text and is omitted.
+- NY0415 confirms Crosby Public Library at 59 Main St in Antwerp. Eight pages provided service links and titles without supporting sentences, so nothing_found records the evidence gap.
+- NY0416 had two 15-second home page timeouts after the robots check. No page text retrieved.
+- NY0417 had two home page timeouts at https://www.sallyploofhunterlibrary.org/ after robots permitted access.
+- NY0418 had two home page timeouts at https://www.brownvillelibrary.org/ after robots permitted access.
+- NY0419 had two home page timeouts at https://www.capevincentlibrary.org/ after robots permitted access.
+- NY0420 had two home page timeouts at https://www.carthagefreelibrary.org/ after robots permitted access.
+- NY0421 had two home page timeouts at https://www.lymefreelibrary.org/ after robots permitted access.
+- NY0422 had two home page timeouts at https://www.hawnmemoriallibrary.org/ after robots permitted access.
+- NY0423 had two home page timeouts at https://www.depauvillefreelibrary.org/ after robots permitted access.
+- NY0424 had two home page timeouts at https://www.dexterfreelibrary.org/ after robots permitted access.
+- NY0425 had two home page timeouts at https://www.easthounsfieldlibrary.org/ after robots permitted access.
+- NY0426 had two home page timeouts at https://www.ellisburglibrary.org/ after robots permitted access.
+- NY0427 had two home page timeouts at https://www.evansmillspubliclibrary.org/ after robots permitted access.
+- NY0428 had two home page timeouts at https://www.hendersonfreelibrary.org/ after robots permitted access.
+- NY0429 had two timeouts at https://www.lafargevillelibrary.org/ourlibrary/ after robots permitted access.
+- NY0430 had two timeouts at https://www.mannsvillelibrary.org/ after robots permitted access.
+- NY0431 had two timeouts at https://www.bodmanmemoriallibrary.org/ after robots permitted access.
+- NY0432 timed out once at https://www.rodmanpubliclibrary.org/ and the connection was reset by the peer on retry. No page retrieved.
+- NY0416–NY0432 failed twice in sequence despite readable robots files. The timeout increased from 15 to 35 seconds starting with NY0418. These are observations during collection, not confirmation of persistent outages.
+- NY0433 recovered on retry. Excluded the 2020 reopening plan and past craft examples. NY0434 explicitly reports the museum closed and Imagination Library participation still in progress. Omitted both.
+- NY0435 recovered on retry. The seasonal schedule is retained. No printing or laminating offer inferred from price rows alone.
+- NY0436 says the makerspace is in planning. The genealogy department lists 11 to 3 and the page footer lists noon to 4. Omitted hours and retained the service and charges.
+- NY0437 listed copy prices without a supporting sentence. Seven pages confirmed identity but yielded no supported benefits.
+
 ### Worker 3 · Third identity review, after PR #264
 
 - CO0017. The municipal page names Cañon City Public Library and gives its location as Canon City, CO. Kept each spelling as published.
