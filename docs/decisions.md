@@ -4765,6 +4765,26 @@ Headland’s [policy](https://www.headlandlibrary.org/library-policies.html) lis
 - AL0065–AL0074 · Applied the regional FAQ only to Northwest Regional and the seven members it names. Kept books by mail at the regional system only. Guin and Russellville were assessed separately.
 - AL0076 · Free walk-in study room use and paid advance reservations have different terms. AL0079’s database list did not clearly tie individual products to cardholder access. Omitted those claims.
 
+## Worker 2, 2027-01-02, thirty-first batch
+
+- IL0491. [Illinois L2](https://librarylearning.org/shorewood-troy-public-library-district) matches Shorewood. Cached robots rules prohibit access.
+- IL0493. The [Illinois library contact directory](https://hillsidelibrary.org/wp-content/uploads/Illinois-Courthouses-and-Public-Libraries-Contacts-Tech-Resources_Updated.pdf#page=12) and [SHARE](https://share.illinoisheartland.org/connect/member-libraries) both match 221 South David and 217-688-2332. The contact directory lists Facebook, denied by cached robots rules.
+- IL0494. Silvis issues cards to Rock River district residents by contract. Used the age requirement on the services page and the database access sentence with each resource label.
+- IL0496. [Illinois L2](https://librarylearning.org/somonauk-public-library-district) and the [University of Illinois](https://www.library.illinois.edu/inp/participant_results_wp.php?location=Somonauk+Public+Library+District) identify the same host. Both robots requests timed out connecting. No content requested.
+- IL0497. The policy rules out public meeting room use. Kept homebound delivery limits, adult-only equipment loans and the distinction between waived overdue fines and replacement costs.
+- IL0498. The [Illinois library contact directory](https://hillsidelibrary.org/wp-content/uploads/Illinois-Courthouses-and-Public-Libraries-Contacts-Tech-Resources_Updated.pdf#page=11) refers to [L2](https://librarylearning.org/south-county-public-library-district), which gives no website. Matched the Brussels location by telephone despite the different street numbers.
+- IL0502. Preserved the scanning service but omitted a fee since the price list mentions only additional pages. The homepage pass description is truncated.
+- IL0503. Used the card and archives pages for verifiable services. The service and resource indexes contain mostly “Read more” labels.
+- IL0507. [Illinois L2](https://librarylearning.org/staunton-public-library) lists the municipal site. The [library page](https://www.cityofstauntonil.com/our-library) contains location, phone and hours only.
+- IL0517 pending. [Illinois public library directory](https://publiclibraries.com/state/illinois/) and [Elizabeth Titus Memorial Library](http://www.sullivanil.us/library.html). [Illinois L2](https://librarylearning.org/elizabeth-titus-memorial-library) lists the city site. Both robots endpoints redirect to cms6.revize.com, whose own robots prohibit reading the destination. No Sullivan content requested.
+- IL0510. [Illinois L2](https://librarylearning.org/sterling-public-library) confirms the standalone Sterling library site. Regular collection fines are waived. GoGo Gadget kits have a separate overdue policy.
+- IL0511. The attraction list is dated 2019. Recorded both pass programs without assigning current participation to specific destinations.
+- IL0512. Omitted the retired service and kept its replacement. The card page describes in-person and remote registration separately.
+- IL0513. The current resources page supersedes the legacy ebook reference on the About page. The $65 fee is documented for annual renewals only.
+- IL0514. The [Illinois contact directory](https://hillsidelibrary.org/wp-content/uploads/Illinois-Courthouses-and-Public-Libraries-Contacts-Tech-Resources_Updated.pdf#page=12) lists the HTTP address. Two homepage requests returned 404 after a missing robots file. [Illinois L2](https://librarylearning.org/stonington-township-public-library) supplies no alternative site.
+- IL0515. Used the pass description on the second page despite its duplicated Explore More Illinois title. Omitted pricing-only notary and lamination entries.
+- IL0519. License renewal has only a placeholder. Kept the documented notary, voter registration and proctoring services.
+
 ## 2027-01-02 · Worker 3 · Batch 25
 
 - NJ0099. Counted both township pages toward the eight-page limit. The township board listing linked directly to Waterford Township Public Library, where the card terms, passes and hotspot policy were documented.
