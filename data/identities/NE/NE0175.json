@@ -1,0 +1,30 @@
+{
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://libs.ne.gov/?LibID=NE0175",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "Paxton Public Library",
+      "location": "Paxton, Nebraska",
+      "sources": [
+        "https://libs.ne.gov/?LibID=NE0175",
+        "https://libs.ne.gov/services.asp?LibID=NE0175",
+        "https://libs.ne.gov/Policies.asp?City=Paxton"
+      ]
+    },
+    {
+      "role": "vendor",
+      "url": "https://paxton.biblionix.com/catalog/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-2.txt.gz",
+      "name": "Paxton Public Library",
+      "location": "Paxton, NE",
+      "sources": [
+        "https://paxton.biblionix.com/catalog/"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "attempted": null
+}

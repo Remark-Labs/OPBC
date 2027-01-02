@@ -1,0 +1,30 @@
+{
+  "proofs": [
+    {
+      "role": "library",
+      "url": "https://libs.ne.gov/?LibID=NE0156",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-1.txt.gz",
+      "name": "North Bend Public Library",
+      "location": "North Bend, Nebraska",
+      "sources": [
+        "https://libs.ne.gov/?LibID=NE0156",
+        "https://libs.ne.gov/services.asp?LibID=NE0156",
+        "https://libs.ne.gov/Policies.asp?City=North%20Bend"
+      ]
+    },
+    {
+      "role": "vendor",
+      "url": "https://northbend.biblionix.com/catalog/",
+      "date_read": "2027-01-02",
+      "snapshot": "identity-2.txt.gz",
+      "name": "North Bend Public Library",
+      "location": "North Bend, NE",
+      "sources": [
+        "https://northbend.biblionix.com/catalog/"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "attempted": null
+}
